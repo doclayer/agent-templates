@@ -1,0 +1,362 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EU VAT Invoice Extraction Schema",
+  "description": "JSON Schema for extracted EU VAT invoice data compliant with EU VAT Directive 2006/112/EC",
+  "type": "object",
+  "required": [
+    "document_type",
+    "invoice_number",
+    "invoice_date",
+    "supplier",
+    "customer",
+    "totals"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "eu_vat_invoice",
+      "description": "Document type identifier"
+    },
+    "invoice_number": {
+      "type": "string",
+      "description": "Unique invoice number"
+    },
+    "invoice_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Invoice date"
+    },
+    "supply_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Supply date if different from invoice date"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Payment due date"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "description": "Currency code (EUR/GBP/SEK/etc.)"
+    },
+    "supplier": {
+      "type": "object",
+      "required": [
+        "name",
+        "vat_number"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Legal company name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "ISO 3166-1 alpha-2"
+            }
+          },
+          "description": "Address"
+        },
+        "vat_number": {
+          "type": "string",
+          "description": "VAT identification number"
+        },
+        "vat_country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "2-letter VAT prefix"
+        },
+        "company_registration": {
+          "type": "string",
+          "description": "Company registration number"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Email/phone if shown"
+        }
+      },
+      "description": "Supplier"
+    },
+    "customer": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Customer legal name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "ISO 3166-1 alpha-2"
+            }
+          },
+          "description": "Address"
+        },
+        "vat_number": {
+          "type": "string",
+          "description": "Customer VAT number"
+        },
+        "vat_country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "2-letter VAT prefix"
+        },
+        "is_business": {
+          "type": "boolean",
+          "description": "Whether customer is a business"
+        },
+        "customer_reference": {
+          "type": "string",
+          "description": "PO number or reference"
+        }
+      },
+      "description": "Customer"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "description": "Description of goods/services"
+          },
+          "quantity": {
+            "type": "string",
+            "description": "Quantity"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit of measure"
+          },
+          "unit_price_net": {
+            "type": "string",
+            "description": "Price per unit excluding VAT"
+          },
+          "discount_percent": {
+            "type": "string",
+            "description": "Discount percentage"
+          },
+          "discount_amount": {
+            "type": "string",
+            "description": "Discount amount"
+          },
+          "net_amount": {
+            "type": "string",
+            "description": "Line total excluding VAT"
+          },
+          "vat_rate": {
+            "type": "string",
+            "description": "VAT rate percentage"
+          },
+          "vat_amount": {
+            "type": "string",
+            "description": "VAT amount for line"
+          },
+          "gross_amount": {
+            "type": "string",
+            "description": "Line total including VAT"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "Customs code if shown"
+          },
+          "country_of_origin": {
+            "type": "string",
+            "description": "Origin country if shown"
+          }
+        }
+      },
+      "description": "Line items"
+    },
+    "vat_summary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "vat_rate": {
+            "type": "string",
+            "description": "VAT rate percentage"
+          },
+          "net_amount": {
+            "type": "string",
+            "description": "Taxable base at this rate"
+          },
+          "vat_amount": {
+            "type": "string",
+            "description": "VAT at this rate"
+          }
+        }
+      },
+      "description": "Vat summary"
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "subtotal_net": {
+          "type": "string",
+          "description": "Total excluding VAT"
+        },
+        "total_vat": {
+          "type": "string",
+          "description": "Total VAT amount"
+        },
+        "total_gross": {
+          "type": "string",
+          "description": "Total including VAT"
+        },
+        "amount_paid": {
+          "type": "string",
+          "description": "Amount already paid"
+        },
+        "amount_due": {
+          "type": "string",
+          "description": "Remaining balance"
+        }
+      },
+      "description": "Totals"
+    },
+    "special_schemes": {
+      "type": "object",
+      "properties": {
+        "reverse_charge": {
+          "type": "boolean",
+          "description": "Reverse charge applies"
+        },
+        "reverse_charge_text": {
+          "type": "string",
+          "description": "Reverse charge declaration if applicable"
+        },
+        "intra_community": {
+          "type": "boolean",
+          "description": "Intra-community supply"
+        },
+        "intra_community_text": {
+          "type": "string",
+          "description": "Intra-community supply declaration"
+        },
+        "export": {
+          "type": "boolean",
+          "description": "Export transaction"
+        },
+        "export_text": {
+          "type": "string",
+          "description": "Export declaration"
+        },
+        "margin_scheme": {
+          "type": "boolean",
+          "description": "Margin scheme applies"
+        },
+        "margin_scheme_type": {
+          "type": "string",
+          "description": "Type of margin scheme"
+        },
+        "vat_exempt": {
+          "type": "boolean",
+          "description": "VAT exempt transaction"
+        },
+        "exemption_reason": {
+          "type": "string",
+          "description": "Article reference for exemption"
+        }
+      },
+      "description": "Special schemes"
+    },
+    "payment": {
+      "type": "object",
+      "properties": {
+        "terms": {
+          "type": "string",
+          "description": "Payment terms"
+        },
+        "method": {
+          "type": "string",
+          "description": "Payment method"
+        },
+        "bank_name": {
+          "type": "string",
+          "description": "Bank name"
+        },
+        "iban": {
+          "type": "string",
+          "description": "IBAN"
+        },
+        "bic_swift": {
+          "type": "string",
+          "description": "BIC/SWIFT code"
+        },
+        "reference": {
+          "type": "string",
+          "description": "Payment reference"
+        }
+      },
+      "description": "Payment"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "vat_number_format_valid": {
+          "type": "boolean",
+          "description": "Vat number format valid"
+        },
+        "vat_calculation_correct": {
+          "type": "boolean",
+          "description": "Vat calculation correct"
+        },
+        "mandatory_fields_present": {
+          "type": "boolean",
+          "description": "Mandatory fields present"
+        },
+        "sequential_number": {
+          "type": "boolean",
+          "description": "Sequential number"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

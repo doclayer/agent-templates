@@ -1,0 +1,1 @@
+Example demonstrating extraction of German VAT return data. Captures sales, purchases, tax amounts, and compliance information from Umsatzsteuererklarung (UStA) forms.

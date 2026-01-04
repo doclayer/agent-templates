@@ -1,0 +1,128 @@
+{
+  "clusters": [
+    {
+      "name": "CRM Software - Core",
+      "keywords": [
+        "best crm software",
+        "crm software for small business",
+        "crm for small business",
+        "crm",
+        "customer relationship management"
+      ],
+      "intent": "commercial",
+      "deduplicated_from": 3,
+      "notes": "Consolidated duplicate entries with varying case"
+    },
+    {
+      "name": "Competitor Comparisons",
+      "keywords": [
+        "hubspot vs salesforce",
+        "salesforce alternatives cheap",
+        "zoho crm review",
+        "pipedrive pricing"
+      ],
+      "intent": "commercial",
+      "trademark_warning": ["salesforce", "hubspot", "zoho", "pipedrive"]
+    },
+    {
+      "name": "CRM Education",
+      "keywords": [
+        "what is crm",
+        "how to use crm",
+        "crm benefits",
+        "crm roi calculator"
+      ],
+      "intent": "informational"
+    },
+    {
+      "name": "CRM Implementation",
+      "keywords": [
+        "crm implementation",
+        "crm training",
+        "crm support services"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "name": "Industry-Specific CRM",
+      "keywords": [
+        "crm for real estate",
+        "crm for healthcare"
+      ],
+      "intent": "commercial",
+      "notes": "Niche segments - may require separate content strategy"
+    },
+    {
+      "name": "Related Tools",
+      "keywords": [
+        "marketing automation tools",
+        "email marketing software"
+      ],
+      "intent": "commercial",
+      "notes": "Adjacent category - consider for cross-linking strategy"
+    }
+  ],
+  "total_keywords": 21,
+  "total_clusters": 6,
+  "primary_cluster": "CRM Software - Core",
+  "data_quality_issues": {
+    "duplicates_removed": 3,
+    "outdated_keywords": [
+      "salesforce pricing 2024",
+      "crm software 2019"
+    ],
+    "invalid_entries_skipped": [
+      "#N/A",
+      "undefined",
+      "null",
+      "ERROR_KEYWORD_EXTRACTION_FAILED"
+    ],
+    "low_volume_flagged": [
+      "very specific long tail crm keyword for manufacturing",
+      "best crm software for 2 person team"
+    ],
+    "trademark_concerns": [
+      "Salesforce",
+      "HubSpot",
+      "Zoho CRM",
+      "Microsoft Dynamics 365"
+    ]
+  },
+  "excluded_keywords": [
+    {
+      "keyword": "#N/A",
+      "reason": "Invalid extraction placeholder"
+    },
+    {
+      "keyword": "undefined",
+      "reason": "Invalid extraction placeholder"
+    },
+    {
+      "keyword": "null",
+      "reason": "Invalid extraction placeholder"
+    },
+    {
+      "keyword": "ERROR_KEYWORD_EXTRACTION_FAILED",
+      "reason": "Extraction error marker"
+    },
+    {
+      "keyword": "crm software 2019",
+      "reason": "Outdated - 6+ years old"
+    }
+  ],
+  "warnings": [
+    "Volume data missing - unable to prioritize by search volume",
+    "Mixed data sources may have inconsistent metrics",
+    "Competitor brand names may have trademark restrictions for PPC",
+    "Some keywords dated 2024 may need freshness verification"
+  ],
+  "recommendations": [
+    "Re-export from single source with current volume data",
+    "Consult legal before using competitor brand names in ads",
+    "Consider creating dedicated content for industry-specific clusters"
+  ],
+  "source": "Multiple (SEMrush, manual, competitor scrape)",
+  "analysis_date": "2025-03-15T00:00:00Z",
+  "document_type": "keyword_cluster_analysis",
+  "data_quality_score": "low"
+}

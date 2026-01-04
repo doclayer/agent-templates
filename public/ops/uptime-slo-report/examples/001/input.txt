@@ -1,0 +1,20 @@
+UPTIME REPORT - January 2025
+
+Service: api.company.com
+SLO Target: 99.95% uptime
+
+Monthly Statistics:
+Total Minutes: 44,640
+Downtime Minutes: 15
+Uptime Percentage: 99.966%
+
+Incidents:
+- Jan 5: 8 min downtime (database failover)
+- Jan 18: 7 min downtime (deployment rollback)
+
+Error Budget:
+Monthly Budget: 22.3 minutes
+Used: 15 minutes
+Remaining: 7.3 minutes (32.7%)
+
+Status: SLO MET

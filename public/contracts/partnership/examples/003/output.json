@@ -1,0 +1,335 @@
+{
+  "document_type": "partnership_agreement",
+  "entity_type": "llc_series",
+  "effective_date": "2025-08-15",
+  "entity_name": "Horizon Ventures Holding Company, LLC",
+  "jurisdiction": "Delaware",
+  "agreement_status": "partially_executed",
+
+  "series_structure": {
+    "is_series_llc": true,
+    "number_of_series": 4,
+    "series": [
+      {
+        "name": "Series A - Real Estate Holdings",
+        "purpose": "Acquisition, development, and management of commercial real estate",
+        "total_capital": "$50,000,000",
+        "total_units": 1000,
+        "series_manager": "Pacific Growth Partners LLC"
+      },
+      {
+        "name": "Series B - Technology Investments",
+        "purpose": "Investment in and development of technology companies",
+        "total_capital": "$30,000,000",
+        "total_units": 3000,
+        "series_manager": "Vertex Technology Fund LP"
+      },
+      {
+        "name": "Series C - Healthcare Ventures",
+        "purpose": "Investment in healthcare and life sciences companies",
+        "total_capital": "$25,000,000",
+        "total_units": 250,
+        "series_manager": "Dr. Sarah Chen"
+      },
+      {
+        "name": "Series D - Infrastructure Fund",
+        "purpose": "Investment in infrastructure projects and assets",
+        "total_capital": "$0 funded, $75,000,000 committed",
+        "total_units": null,
+        "series_manager": "Pacific Growth Partners LLC",
+        "status": "Newly established, first capital call expected Q4 2025"
+      }
+    ],
+    "series_liability_segregation": "Debts of one Series not enforceable against assets of other Series"
+  },
+
+  "partners": [
+    {
+      "name": "Pacific Growth Partners LLC",
+      "type": "managing_member",
+      "series_memberships": [
+        {"series": "A", "units": 400, "percentage": "40%", "capital": "$20,000,000"},
+        {"series": "B", "units": 900, "percentage": "30%", "capital": "$9,000,000"},
+        {"series": "D", "commitment": "$22,500,000", "percentage": "30%"}
+      ],
+      "signature_status": "Signed",
+      "special_rights": "Co-investment rights in all Series"
+    },
+    {
+      "name": "Atlas Family Office",
+      "type": "member",
+      "series_memberships": [
+        {"series": "A", "units": 300, "percentage": "30%", "capital": "$15,000,000"},
+        {"series": "C", "units": 100, "percentage": "40%", "capital": "$10,000,000"}
+      ],
+      "signature_status": "Pending - Family Council review"
+    },
+    {
+      "name": "Westbrook Capital Inc.",
+      "type": "member",
+      "series_memberships": [
+        {"series": "A", "units": 200, "percentage": "20%", "capital": "$10,000,000"}
+      ],
+      "signature_status": "Signed - Subject to Settlement Agreement"
+    },
+    {
+      "name": "Vertex Technology Fund LP",
+      "type": "member",
+      "series_memberships": [
+        {"series": "B", "units": 1200, "percentage": "40%", "capital": "$12,000,000"}
+      ],
+      "signature_status": "Pending - Clawback dispute",
+      "carried_interest": "25% with disputed clawback"
+    },
+    {
+      "name": "Individual Investor Group",
+      "type": "member",
+      "series_memberships": [
+        {"series": "B", "units": 600, "percentage": "20%", "capital": "$6,000,000"}
+      ]
+    },
+    {
+      "name": "BioMed Capital Partners",
+      "type": "member",
+      "series_memberships": [
+        {"series": "C", "units": 75, "percentage": "30%", "capital": "$7,500,000"}
+      ],
+      "special_rights": "10% cumulative preferred return"
+    },
+    {
+      "name": "Dr. Sarah Chen",
+      "type": "member",
+      "role": "Series C Manager",
+      "series_memberships": [
+        {"series": "C", "units": 50, "percentage": "20%", "capital": "$5,000,000"}
+      ],
+      "profits_interest": {
+        "units": 25,
+        "percentage": "10%",
+        "vesting": "25% per year over 4 years (50% vested)"
+      }
+    },
+    {
+      "name": "Global Infrastructure LP",
+      "type": "member",
+      "series_memberships": [
+        {"series": "D", "commitment": "$26,250,000", "percentage": "35%"}
+      ]
+    },
+    {
+      "name": "Pension Fund Investor",
+      "type": "member",
+      "series_memberships": [
+        {"series": "D", "commitment": "$18,750,000", "percentage": "25%"}
+      ],
+      "side_letter": "ERISA protections, 30-day notice for capital calls, reduced fees (1.25%), New York arbitration"
+    }
+  ],
+
+  "disputed_interests": {
+    "series": "A",
+    "units": 100,
+    "percentage": "10%",
+    "capital": "$5,000,000",
+    "status": "Escrowed pending arbitration",
+    "dispute_parties": ["Pacific Growth Partners LLC", "Westbrook Capital Inc."],
+    "regarding": "2023 capital call dispute",
+    "resolution": "Arbitration hearing scheduled November 2025"
+  },
+
+  "reserved_interests": [
+    {"series": "B", "units": 300, "percentage": "10%", "purpose": "Reserved for ESOP"},
+    {"series": "D", "percentage": "10%", "purpose": "Manager Co-Invest"}
+  ],
+
+  "purpose": {
+    "business_purpose": "Investment across multiple asset classes through segregated Series",
+    "scope": "Real estate, technology, healthcare, and infrastructure investments"
+  },
+
+  "capital": {
+    "total_committed": "$180,000,000+",
+    "additional_contributions": {
+      "series_a_b": "Not required without Member consent",
+      "series_c": "Up to 150% of initial commitment may be called",
+      "series_d": "Per capital call with 15 days notice (30 days for Pension Fund)"
+    },
+    "failure_to_contribute": {
+      "penalty": "Forfeiture of 50% of unreturned capital, conversion to non-voting, distribution subordination",
+      "cure_period": "30 days with 18% default interest",
+      "erisa_concern": "Penalty may not be enforceable against Pension Fund Investor"
+    },
+    "capital_accounts": "Maintained per Treasury Regulations Section 1.704-1(b)(2)(iv)"
+  },
+
+  "governance": {
+    "management": "Manager-managed",
+    "managing_partner": "Pacific Growth Partners LLC",
+    "voting_requirements": {
+      "ordinary_matters": "Majority in Interest",
+      "major_decisions": "66.67% of affected Series"
+    },
+    "major_decisions": [
+      "Sale of all or substantially all assets",
+      "Merger or consolidation",
+      "Material amendments",
+      "Admission of new Members representing 25%+",
+      "Dissolution of a Series"
+    ],
+    "deadlock_resolution": "Mediation, then buy-sell or arbitration"
+  },
+
+  "profit_loss": {
+    "allocation": "Per Percentage Interests, subject to preferred return and carried interest",
+    "preferred_returns": {
+      "series_a": "8% cumulative",
+      "series_b": "6% non-cumulative",
+      "series_c": "10% cumulative (BioMed Capital Partners only)",
+      "series_d": "8% cumulative, compounded quarterly"
+    },
+    "carried_interest": {
+      "series_a": "20% to Pacific Growth Partners LLC",
+      "series_b": "25% to Vertex Technology Fund LP (clawback disputed)",
+      "series_c": "20% to Dr. Sarah Chen (through Profits Interest)",
+      "series_d": "20% split 60/40 between Managing Member and co-invest"
+    },
+    "distributions": {
+      "waterfall": [
+        "Return of Capital Contributions",
+        "Preferred Return",
+        "Catch-up to Carried Interest holder",
+        "80/20 split"
+      ],
+      "timing": "Quarterly (within 45 days); upon Liquidity Event (within 90 days)"
+    },
+    "tax_distributions": "Quarterly at highest marginal rate"
+  },
+
+  "clawback_dispute": {
+    "party": "Vertex Technology Fund LP",
+    "dispute": "Contends clawback should be deal-by-deal, not Series-wide",
+    "status": "Pending resolution"
+  },
+
+  "transfer_restrictions": {
+    "transfer_prohibited": true,
+    "managing_member_consent": "Required (may be withheld in sole discretion)",
+    "right_of_first_refusal": "30 days to other Members; 15 days to Company",
+    "tag_along": "If Pacific Growth transfers 50%+ of Units in any Series",
+    "drag_along": "If 75%+ approve sale of Series",
+    "permitted_transfers": null
+  },
+
+  "buy_sell": {
+    "trigger": "Deadlock or material dispute",
+    "mechanism": "Trigger Notice specifying price; receiving party has 60 days to elect buy or sell",
+    "default": "Failure to elect deemed election to sell",
+    "closing": "90 days from election"
+  },
+
+  "withdrawal_exit": {
+    "voluntary_withdrawal": null,
+    "expulsion": null,
+    "buyout": {
+      "trigger_events": ["Deadlock", "Material dispute"],
+      "valuation_method": "Per buy-sell provisions",
+      "payment_terms": null
+    },
+    "non_compete_on_exit": false
+  },
+
+  "dissolution": {
+    "company_dissolution_events": [
+      "75% Member consent",
+      "Judicial decree",
+      "Unlawful to continue"
+    ],
+    "series_dissolution_events": [
+      "66.67% of Series Members consent",
+      "Disposition of all Series assets"
+    ],
+    "winding_up": "Managing Member or liquidator",
+    "liquidation_priority": [
+      "Creditors (including Member creditors)",
+      "Reserves for contingent liabilities",
+      "Members per distribution waterfall"
+    ]
+  },
+
+  "fiduciary_duties": {
+    "duty_of_loyalty": true,
+    "duty_of_care": "Limited to gross negligence or willful misconduct",
+    "competing_activities": "Permitted without liability",
+    "affiliate_transactions": "Permitted if arm's length"
+  },
+
+  "management_fees": {
+    "series_a": "1.5% of committed capital",
+    "series_b": "2.0% during investment period, 1.5% thereafter",
+    "series_c": "2.0% of invested capital",
+    "series_d": "1.75% during investment period, 1.25% on invested thereafter",
+    "pension_fund_rate": "1.25% (per side letter)",
+    "transaction_fees": "1% of transaction value, 50% credited against management fee (100% for Pension Fund)"
+  },
+
+  "side_letters": [
+    {
+      "member": "Pacific Growth Partners LLC",
+      "provisions": "Co-investment rights in all Series"
+    },
+    {
+      "member": "Pension Fund Investor",
+      "provisions": "ERISA protections, modified default remedies, fee reductions (1.25%), 30-day capital call notice, New York arbitration"
+    },
+    {
+      "note": "Other side letters subject to confidentiality - not disclosed"
+    }
+  ],
+
+  "dispute_resolution": {
+    "mediation": true,
+    "arbitration": true,
+    "governing_law": "Delaware",
+    "venue": "Wilmington, Delaware (New York for Pension Fund Investor)"
+  },
+
+  "pending_disputes": [
+    {
+      "dispute": "Capital call dispute - Disputed Interest",
+      "parties": ["Pacific Growth Partners LLC", "Westbrook Capital Inc."],
+      "amount": "$5,000,000 (100 Units Series A)",
+      "resolution": "Arbitration November 2025"
+    },
+    {
+      "dispute": "Clawback calculation methodology",
+      "parties": ["Vertex Technology Fund LP", "Company"],
+      "issue": "Deal-by-deal vs. Series-wide clawback",
+      "resolution": "Pending"
+    }
+  ],
+
+  "signatures": {
+    "all_partners_signed": false,
+    "signed_members": ["Pacific Growth Partners LLC", "Westbrook Capital Inc. (subject to Settlement Agreement)"],
+    "pending_signatures": ["Atlas Family Office (Family Council review)", "Vertex Technology Fund LP (Clawback dispute)", "Others"],
+    "date_signed": "2025-08-15"
+  },
+
+  "incomplete_provisions": [
+    {"item": "Exhibit C - Valuation Methodology", "status": "To be agreed"},
+    {"item": "ERISA enforceability of default penalties", "status": "Legal review pending"},
+    {"item": "Atlas Family Office signature", "status": "Pending Family Council review"},
+    {"item": "Vertex Technology Fund LP signature", "status": "Pending clawback dispute resolution"}
+  ],
+
+  "validation": {
+    "entity_formed": true,
+    "partners_identified": true,
+    "capital_structure_clear": true,
+    "governance_defined": true,
+    "distribution_waterfall_specified": true,
+    "all_members_signed": false,
+    "active_disputes": true,
+    "document_status": "Partially executed with pending disputes and signature gaps"
+  }
+}

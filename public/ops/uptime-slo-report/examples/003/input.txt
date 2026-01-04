@@ -1,0 +1,69 @@
+SLO COMPLIANCE REPORT - Q1 2025
+
+Service: api.company.com
+SLO Target: 99.95% uptime
+
+ISSUE: Data discrepancy detected between monitoring systems
+
+==============================================================
+
+PRIMARY MONITORING (Datadog):
+Total Minutes: 129,600 (Q1)
+Reported Downtime: 42 minutes
+Calculated Uptime: 99.968%
+Status: SLO MET
+
+SECONDARY MONITORING (Synthetic checks):
+Total Checks Failed: 847 of 388,800
+Estimated Downtime: 156 minutes
+Calculated Uptime: 99.880%
+Status: SLO MISSED
+
+REAL USER MONITORING (RUM):
+Availability (based on client errors): 99.72%
+Note: Includes client-side failures which may not reflect server availability
+
+THIRD-PARTY STATUS MONITOR (StatusCake):
+Reported Uptime: 99.91%
+Downtime Events: 4
+Total Down Time: ~52 minutes
+
+==============================================================
+
+KNOWN ISSUES:
+
+1. Jan 15: Maintenance window (45 min)
+   - Datadog: Excluded from SLO calculation
+   - Synthetic: Included (was not excluded)
+   - Discrepancy: 45 minutes
+
+2. Feb 8: Network partition affecting US-East region
+   - Datadog: 12 min downtime recorded
+   - Synthetic: 38 min (probes in affected region saw extended issue)
+   - Discrepancy: 26 minutes
+
+3. Mar 22: Intermittent 504 errors
+   - Datadog: Captured 8 min degradation
+   - Synthetic: Captured 62 min degradation (sampling caught more failures)
+   - RUM: 15% of users affected for ~2 hours
+
+DISPUTED INCIDENTS:
+- Feb 3: Third-party CDN issue (should this count against our SLO?)
+- Mar 1-5: Gradual performance degradation (not technically "down")
+
+ERROR BUDGET STATUS:
+- If using Datadog: 22.8 min remaining (35%)
+- If using Synthetic: -91.2 min (BUDGET EXHAUSTED)
+- If using StatusCake: ~12.8 min remaining (20%)
+
+CUSTOMER COMPLAINTS:
+- 23 tickets mentioning downtime
+- 8 escalations to CSM
+- 2 enterprise customers requesting credits
+
+==============================================================
+
+NOTES FROM RELIABILITY TEAM:
+"We have a measurement problem. Until we agree on methodology, all numbers are suspect. Recommend establishing single source of truth for SLO calculation."
+
+No official SLO status can be declared for Q1 2025.

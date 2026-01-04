@@ -1,0 +1,168 @@
+EUROPEAN UNION
+SINGLE ADMINISTRATIVE DOCUMENT (SAD)
+IMPORT DECLARATION
+
+Declaration Type: IM (Import)
+Declaration Number: DE/2024/DEHAM/0892451
+MRN: 24DE000892451789A3
+Date: October 5, 2024
+
+Box 1 - Declaration Type: IM
+Box 2 - Consignor/Exporter:
+SUNRISE TEXTILES PVT LTD
+Plot 45, MIDC Industrial Area
+Bhiwandi, Maharashtra 421302
+India
+Tel: +91 22 2555 8900
+
+Box 8 - Consignee:
+MODESTYLE FASHION GMBH
+Spaldingstrasse 210
+20097 Hamburg
+Germany
+EORI: DE987654321000
+VAT ID: DE298765432
+
+Box 14 - Declarant/Representative:
+HAMBURG PORT CUSTOMS AGENCY GMBH
+Representative Status: Direct Representation
+EORI: DE123456789000
+Am Sandtorkai 50
+20457 Hamburg
+Germany
+Contact: Maria Schmidt
+Tel: +49 40 3789 5500
+
+Box 15 - Country of Dispatch/Export:
+India (IN)
+
+Box 17 - Country of Destination:
+Germany (DE)
+
+Box 18 - Identity and Nationality of Means of Transport at Departure:
+Vessel: MAERSK COPENHAGEN
+Flag: Denmark
+IMO: 9778791
+
+Box 19 - Container:
+MRKU8745632 - Seal: IND2024-5567
+MRKU8745633 - Seal: IND2024-5568
+
+Box 20 - Delivery Terms:
+CIF HAMBURG (Incoterms 2020)
+
+Box 21 - Identity of Active Means of Transport:
+MAERSK COPENHAGEN / IMO 9778791
+
+Box 22 - Invoice Currency and Total Amount:
+USD 485,750.00
+
+Box 25 - Mode of Transport at Border:
+1 - Sea transport
+
+Box 26 - Mode of Transport Inland:
+3 - Road transport
+
+Box 30 - Location of Goods:
+DEHAM - Hamburg Port, Terminal Altenwerder
+
+Box 31 - Packages and Description of Goods:
+1,850 CARTONS
+LADIES GARMENTS - COTTON
+- Dresses (Style 2024-F)
+- Blouses (Style 2024-B)
+- Skirts (Style 2024-S)
+Composition: 100% Cotton
+Made in India
+
+Box 32 - Item Number: 1 of 2
+
+Box 33 - Commodity Code:
+6204.42.0000
+(Women's or girls' dresses of cotton)
+
+Box 34 - Country of Origin Code: IN
+
+Box 35 - Gross Mass (kg): 8,250
+
+Box 37 - Procedure:
+4000 - Release for free circulation with simultaneous re-dispatch
+Previous Procedure: 00
+
+Box 38 - Net Mass (kg): 7,450
+
+Box 42 - Item Price:
+EUR 285,000.00
+
+Box 44 - Additional Information/Documents Produced:
+- Commercial Invoice: MS-INV-2024-08921
+- Packing List: MS-PL-2024-08921
+- Bill of Lading: MAEU245678901
+- Certificate of Origin: GSP Form A No. 567892
+- REACH Declaration: Compliant
+
+Box 46 - Statistical Value:
+EUR 285,000.00
+
+Box 47 - Calculation of Taxes:
+A00 - Customs Duty @ 12.0%: EUR 34,200.00
+B00 - VAT @ 19.0%: EUR 60,648.00
+Total Line 1: EUR 94,848.00
+
+---
+
+Box 32 - Item Number: 2 of 2
+
+Box 33 - Commodity Code:
+6206.30.0000
+(Women's or girls' blouses of cotton)
+
+Box 34 - Country of Origin Code: IN
+
+Box 35 - Gross Mass (kg): 3,150
+
+Box 38 - Net Mass (kg): 2,850
+
+Box 42 - Item Price:
+EUR 165,000.00
+
+Box 44 - Additional Information/Documents Produced:
+- Same as Item 1
+- GSP Preference Claimed
+
+Box 46 - Statistical Value:
+EUR 165,000.00
+
+Box 47 - Calculation of Taxes:
+A00 - Customs Duty @ 12.0%: EUR 19,800.00
+B00 - VAT @ 19.0%: EUR 35,112.00
+Total Line 2: EUR 54,912.00
+
+---
+
+TOTALS
+Total Packages: 1,850 CARTONS
+Total Gross Weight: 11,400 KG
+Total Net Weight: 10,300 KG
+Total Customs Value: EUR 450,000.00
+Total Duty: EUR 54,000.00
+Total VAT: EUR 95,760.00
+Grand Total Duties and Taxes: EUR 149,760.00
+
+Box 48 - Deferred Payment:
+Account Number: DE89370400440532013000
+Guarantee Reference: GTD-2024-DEHAM-789
+
+Box 54 - Place and Date:
+Hamburg, October 5, 2024
+
+Declarant/Representative Signature:
+HAMBURG PORT CUSTOMS AGENCY GMBH
+Maria Schmidt, Licensed Customs Agent
+
+[ELECTRONICALLY SUBMITTED VIA ATLAS]
+
+Declaration Status: ACCEPTED
+Customs Office: DE004300 - Hamburg-Hafen
+Release: GRANTED
+Release Date: October 6, 2024

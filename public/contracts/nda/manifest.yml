@@ -1,0 +1,316 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.nda
+  displayName: Non-Disclosure Agreement Extractor
+  version: 1.0.0
+  description: 'Extract confidentiality terms from NDAs, Confidentiality Agreements, and similar protective agreements. Captures disclosure scope, exclusions, term, and obligations.'
+  tags:
+  - contracts
+  - nda
+  - confidentiality
+  - legal
+  - non-disclosure
+  - trade-secrets
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Non-Disclosure Agreement (NDA) terms and obligations.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    NDA OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    NDA Types:
+    - Unilateral (One-way): One party discloses, one receives
+    - Bilateral (Mutual): Both parties may disclose and receive
+    - Multilateral: Multiple parties, various disclosure relationships
+
+    Common Purposes:
+    - M&A due diligence
+    - Partnership discussions
+    - Employment relationships
+    - Vendor evaluations
+    - Investor presentations
+    - Joint ventures
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "nda",
+      "nda_type": "unilateral/bilateral/multilateral",
+      "document_title": "Agreement title as stated",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "disclosing_party": {
+          "name": "Disclosing Party name",
+          "type": "corporation/llc/individual/partnership",
+          "jurisdiction": "State/Country of incorporation",
+          "address": "Full address",
+          "defined_term": "How referred to in agreement (e.g., 'Company')"
+        },
+        "receiving_party": {
+          "name": "Receiving Party name",
+          "type": "corporation/llc/individual/partnership",
+          "jurisdiction": "State/Country of incorporation",
+          "address": "Full address",
+          "defined_term": "How referred to (e.g., 'Recipient')"
+        },
+        "additional_parties": [
+          {
+            "name": "Additional party name",
+            "role": "Role in agreement"
+          }
+        ]
+      },
+
+      "purpose": {
+        "stated_purpose": "Purpose of disclosure as stated",
+        "permitted_use": "What receiving party may use information for",
+        "project_name": "Project code name if any"
+      },
+
+      "confidential_information": {
+        "definition": "Definition of Confidential Information",
+        "includes": [
+          "Trade secrets",
+          "Financial information",
+          "Technical data",
+          "Business plans",
+          "Customer lists"
+        ],
+        "marking_required": true/false,
+        "oral_disclosure_requirements": "How oral disclosures are handled",
+        "confirmation_period": "Days to confirm oral disclosures in writing"
+      },
+
+      "exclusions": {
+        "standard_exclusions": [
+          "Publicly available information",
+          "Previously known by recipient",
+          "Independently developed",
+          "Received from third party",
+          "Required by law"
+        ],
+        "custom_exclusions": ["Any additional exclusions"],
+        "exclusion_burden": "Party bearing burden of proof"
+      },
+
+      "obligations": {
+        "confidentiality_standard": "Reasonable care/Same as own/Highest degree",
+        "non_disclosure": "Obligation not to disclose",
+        "non_use": "Obligation not to use except for purpose",
+        "protection_measures": "Required protection measures",
+        "need_to_know": "Limited to employees with need to know",
+        "notification_of_breach": "Notification requirements if breach occurs"
+      },
+
+      "permitted_disclosures": {
+        "employees": true/false,
+        "contractors": true/false,
+        "advisors": true/false,
+        "affiliates": true/false,
+        "written_consent": "When written consent required",
+        "legal_requirement": "Process for legally required disclosure",
+        "prior_notice_required": true/false
+      },
+
+      "representatives": {
+        "may_disclose_to": ["Categories of representatives"],
+        "binding_requirements": "How representatives must be bound",
+        "liability_for_representatives": "Disclosing party liable for reps"
+      },
+
+      "term": {
+        "agreement_term": "Duration of agreement",
+        "term_years": "Number of years",
+        "term_start": "YYYY-MM-DD",
+        "term_end": "YYYY-MM-DD",
+        "confidentiality_survival": "How long obligations survive termination",
+        "survival_period_years": "Years obligations survive",
+        "perpetual_for_trade_secrets": true/false
+      },
+
+      "return_destruction": {
+        "trigger": "When return/destruction required",
+        "return_required": true/false,
+        "destruction_permitted": true/false,
+        "certification_required": true/false,
+        "retention_exceptions": "What may be retained",
+        "electronic_copies": "Handling of electronic copies",
+        "timeframe_days": "Days to complete return/destruction"
+      },
+
+      "remedies": {
+        "injunctive_relief": true/false,
+        "specific_performance": true/false,
+        "monetary_damages": true/false,
+        "attorneys_fees": "Prevailing party entitled",
+        "liquidated_damages": "Amount if specified"
+      },
+
+      "intellectual_property": {
+        "no_license_granted": true/false,
+        "ownership_retained": "Disclosing party retains all rights",
+        "no_implied_rights": true/false,
+        "feedback_ownership": "Who owns any feedback/improvements"
+      },
+
+      "non_solicitation": {
+        "present": true/false,
+        "scope": "Employees/Customers/Both",
+        "duration": "Period of restriction",
+        "trigger": "When period starts"
+      },
+
+      "non_compete": {
+        "present": true/false,
+        "scope": "Business area/Geographic scope",
+        "duration": "Period of restriction"
+      },
+
+      "warranties": {
+        "accuracy_warranty": true/false,
+        "authority_warranty": true/false,
+        "as_is_disclaimer": true/false,
+        "no_obligation_to_disclose": true/false
+      },
+
+      "governing_law": {
+        "jurisdiction": "Governing law state/country",
+        "venue": "Courts for disputes",
+        "jury_waiver": true/false,
+        "arbitration": true/false
+      },
+
+      "general_provisions": {
+        "entire_agreement": true/false,
+        "amendments": "How agreement may be amended",
+        "assignment": "Whether assignable",
+        "severability": true/false,
+        "waiver": "Effect of waiver",
+        "notices": "Notice requirements"
+      },
+
+      "signatures": {
+        "disclosing_party_signed": true/false,
+        "disclosing_party_signatory": "Name and title",
+        "receiving_party_signed": true/false,
+        "receiving_party_signatory": "Name and title",
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "risk_analysis": {
+        "risk_level": "low/medium/high",
+        "risk_factors": [
+          "Broad definition of confidential info",
+          "Long survival period",
+          "Asymmetric obligations",
+          "Non-compete provisions"
+        ],
+        "missing_protections": ["Standard clauses not present"],
+        "unusual_terms": ["Non-standard terms identified"]
+      },
+
+      "validation": {
+        "parties_identified": true/false,
+        "term_specified": true/false,
+        "confidential_info_defined": true/false,
+        "obligations_clear": true/false,
+        "signatures_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    STANDARD EXCLUSIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Information is NOT confidential if:
+    1. Was publicly available at time of disclosure
+    2. Becomes publicly available through no fault of recipient
+    3. Was already known to recipient before disclosure
+    4. Is independently developed by recipient
+    5. Is disclosed by a third party without restriction
+    6. Is required to be disclosed by law or court order
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    KEY RISK INDICATORS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    HIGH RISK:
+    - Perpetual confidentiality obligations
+    - Very broad definition of Confidential Information
+    - No standard exclusions
+    - Unilateral amendment rights
+    - Unlimited liability
+
+    MEDIUM RISK:
+    - Long survival period (5+ years)
+    - Non-solicitation provisions
+    - Extensive representative binding requirements
+    - Vague purpose clause
+
+    LOW RISK:
+    - Standard mutual NDA terms
+    - 2-3 year survival period
+    - Clear exclusions
+    - Balanced remedies
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract NDA terms and obligations
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - nda_analysis
+  - confidentiality_terms
+  - risk_assessment
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4500
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 70000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

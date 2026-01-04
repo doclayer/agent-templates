@@ -1,0 +1,1 @@
+Shipped on board Bill of Lading from Shanghai to Rotterdam via MSC Mediterranean Shipping Company. Demonstrates ocean freight documentation with shipper/consignee details, vessel information, cargo description, and complete port routing.

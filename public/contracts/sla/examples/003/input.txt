@@ -1,0 +1,304 @@
+SERVICE LEVEL AGREEMENT - EXHIBIT A
+(MULTI-TIER HYBRID CLOUD ENVIRONMENT)
+
+Effective Date: [Per Master Agreement]
+Last Updated: Draft v2.4 - December 1, 2025
+
+PARTIES:
+Provider: HybridCloud Solutions, Inc.
+Customer: [CUSTOMER NAME REDACTED - Healthcare Organization]
+
+This SLA forms part of the Master Cloud Services Agreement dated [DATE] between the parties.
+
+1. SERVICE DESCRIPTION
+
+1.1 Covered Services.
+- Tier 1: Mission Critical Healthcare Systems (EMR, PACS, Lab Systems)
+- Tier 2: Business Critical Systems (HR, Finance, Supply Chain)
+- Tier 3: Standard Business Systems (Email, Collaboration)
+- Tier 4: Development/Test Environments
+
+1.2 Excluded Services.
+- Third-party integrations not managed by Provider
+- Customer-managed virtual machines
+- Beta or preview features
+- Disaster recovery tests (scheduled)
+
+[NOTE: Customer requests inclusion of Epic EMR integration - Provider reviewing scope impact]
+
+2. AVAILABILITY SLA
+
+2.1 Uptime Targets by Tier.
+
+Tier 1 (Mission Critical):
+- Target: 99.99% (52.56 minutes downtime/year)
+- Measurement: 5-minute polling intervals
+- [DISPUTED: Customer requests 99.999% for EMR system specifically]
+
+Tier 2 (Business Critical):
+- Target: 99.95% (4.38 hours downtime/year)
+- Measurement: 5-minute polling intervals
+
+Tier 3 (Standard):
+- Target: 99.9% (8.76 hours downtime/year)
+- Measurement: 15-minute polling intervals
+
+Tier 4 (Dev/Test):
+- Target: 99.5% (43.8 hours downtime/year)
+- Measurement: Hourly polling
+- [NOTE: No credits for Tier 4 availability failures]
+
+2.2 Calculation Method.
+Uptime % = ((Total Minutes in Month - Downtime Minutes) / Total Minutes in Month) x 100
+
+Downtime excludes:
+- Scheduled Maintenance Windows
+- Emergency Maintenance (with notification)
+- Customer-caused outages
+- Force majeure events
+- Failures of Customer's network or equipment
+
+2.3 Maintenance Windows.
+
+Scheduled Maintenance:
+- Tier 1: Sunday 2:00-4:00 AM ET (monthly, 48-hour notice minimum)
+- Tier 2-4: Saturday 10:00 PM - Sunday 6:00 AM ET (weekly)
+- [Customer requested no Tier 1 maintenance during flu season - Nov-Feb; Provider declined]
+
+Emergency Maintenance:
+- Notification: Best efforts, minimum 1 hour when possible
+- Duration: Not counted against SLA if security-related
+
+3. PERFORMANCE SLA
+
+3.1 Response Time Targets.
+
+Tier 1 Systems:
+- API Response: < 200ms (95th percentile)
+- Page Load: < 2 seconds
+- Database Query: < 100ms
+
+Tier 2 Systems:
+- API Response: < 500ms (95th percentile)
+- Page Load: < 3 seconds
+
+[NOTE: Current baseline shows Tier 1 API at 280ms - improvement plan required before go-live]
+
+3.2 Throughput.
+- Minimum sustained throughput: 10 Gbps between availability zones
+- Burst capacity: 40 Gbps for up to 15 minutes
+- [Customer requires 25 Gbps sustained for PACS imaging - capacity upgrade pending]
+
+4. SUPPORT SLA
+
+4.1 Severity Definitions.
+
+Severity 1 (Critical):
+- Definition: Complete service outage affecting patient care systems
+- Examples: EMR down, PACS unavailable, Lab system failure
+- [HIPAA implications noted - PHI access issues are automatic S1]
+
+Severity 2 (High):
+- Definition: Major functionality impaired, no workaround
+- Examples: Significant performance degradation, feature unavailable
+
+Severity 3 (Medium):
+- Definition: Functionality impaired, workaround available
+- Examples: Non-critical feature issues, intermittent problems
+
+Severity 4 (Low):
+- Definition: Minor issue, cosmetic, or enhancement request
+- Examples: Documentation updates, UI suggestions
+
+4.2 Response and Resolution Targets.
+
+                    Response Time    Update Frequency    Resolution Target
+Severity 1:         15 minutes       Every 30 minutes    4 hours
+Severity 2:         1 hour           Every 2 hours       8 hours
+Severity 3:         4 hours          Daily               3 business days
+Severity 4:         1 business day   Weekly              Next release
+
+[NOTE: Customer requests 10-minute S1 response - Provider infrastructure not currently capable]
+
+4.3 Escalation Path.
+
+Level 1 (0-30 min): On-call engineer
+Level 2 (30-60 min): Senior engineer + shift supervisor
+Level 3 (1-2 hours): Engineering manager + customer success manager
+Level 4 (2+ hours): VP Operations + Customer executive sponsor
+
+4.4 Support Hours.
+- Tier 1: 24x7x365
+- Tier 2: 24x7 (reduced staffing weekends)
+- Tier 3-4: Business hours (8 AM - 8 PM ET, M-F)
+
+5. SERVICE CREDITS
+
+5.1 Availability Credits.
+
+Tier 1:
+| Availability      | Credit (% of Monthly Tier 1 Fees) |
+|-------------------|-----------------------------------|
+| 99.9% - 99.99%    | 10%                               |
+| 99.0% - 99.9%     | 25%                               |
+| 95.0% - 99.0%     | 50%                               |
+| Below 95.0%       | 100% + Termination Right          |
+
+Tier 2:
+| Availability      | Credit (% of Monthly Tier 2 Fees) |
+|-------------------|-----------------------------------|
+| 99.5% - 99.95%    | 10%                               |
+| 99.0% - 99.5%     | 25%                               |
+| Below 99.0%       | 50%                               |
+
+[Tier 3 and 4 credits capped at 25% of applicable tier fees]
+
+5.2 Response Time Credits.
+
+Failure to meet Severity 1 response time:
+- First occurrence in month: Warning
+- Second occurrence: 5% credit
+- Third+ occurrence: 10% credit per occurrence
+
+[Customer requests credits from first S1 response failure - under negotiation]
+
+5.3 Credit Cap.
+- Maximum monthly credits: 100% of monthly fees for affected tier
+- Maximum annual credits: 200% of annual fees for affected tier
+- [DISPUTED: Customer wants overall 300% annual cap to cover transition costs]
+
+5.4 Credit Request Process.
+- Customer must request credits within 30 days of incident
+- Request must include incident ticket number and documentation
+- Provider has 15 business days to validate and apply credit
+- Credits applied to future invoices; no cash refunds
+
+[Customer requests automatic credit application without request requirement - Provider declined due to audit complexity]
+
+6. TERMINATION RIGHTS
+
+6.1 Chronic Failure.
+Customer may terminate without penalty if:
+- Tier 1 availability below 99.9% for 3 consecutive months
+- Tier 1 availability below 99.0% for any single month
+- Severity 1 response SLA missed more than 5 times in any quarter
+
+6.2 Termination Notice.
+- 30 days written notice following chronic failure
+- Provider has 30 days to cure before termination effective
+
+6.3 Transition Assistance.
+Upon termination for chronic failure:
+- Provider shall provide 6 months transition assistance at no additional cost
+- Data export within 30 days in industry-standard formats
+- [HIPAA-compliant data destruction certification required]
+
+7. DISASTER RECOVERY
+
+7.1 RTO/RPO Targets.
+
+Tier 1:
+- RTO: 1 hour
+- RPO: 15 minutes (continuous replication)
+- [NOTE: Current infrastructure supports 2-hour RTO; upgrade required for 1-hour target]
+
+Tier 2:
+- RTO: 4 hours
+- RPO: 1 hour
+
+Tier 3-4:
+- RTO: 24 hours
+- RPO: 24 hours
+
+7.2 DR Testing.
+- Tier 1: Quarterly failover tests (documented results provided to Customer)
+- Tier 2: Semi-annual tests
+- Tier 3-4: Annual tests
+
+[Q4 2025 DR test for Tier 1 resulted in 3.5-hour RTO - remediation in progress]
+
+7.3 Geographic Redundancy.
+- Primary: East Coast data center (Virginia)
+- Secondary: West Coast data center (Oregon)
+- [Customer requires third site for regulatory compliance - cost impact under review]
+
+8. SECURITY SLA
+
+8.1 Vulnerability Management.
+- Critical vulnerabilities: Patched within 24 hours
+- High vulnerabilities: Patched within 7 days
+- Medium vulnerabilities: Patched within 30 days
+- Low vulnerabilities: Patched within 90 days
+
+8.2 Security Incident Notification.
+- Potential PHI breach: 1 hour notification
+- Confirmed PHI breach: Immediate notification + 24-hour written report
+- Non-PHI security incident: 24-hour notification
+
+[Per HIPAA requirements and HITECH Act breach notification rules]
+
+8.3 Penetration Testing.
+- Annual third-party penetration test
+- Results shared with Customer within 30 days
+- [2025 pentest identified 3 high-severity findings - 2 remediated, 1 pending]
+
+9. REPORTING
+
+9.1 Monthly Reports.
+Provider shall deliver monthly reports within 10 business days including:
+- Availability metrics by tier
+- Incident summary with root cause analysis
+- Performance metrics
+- Credit calculations (if applicable)
+- Capacity utilization and forecasts
+
+9.2 Real-Time Dashboard.
+- Customer access to real-time status dashboard
+- API access to metrics data
+- [Dashboard development in progress - expected Q1 2026]
+
+10. MEASUREMENT AND DISPUTES
+
+10.1 Measurement Tools.
+- Provider monitoring: Datadog, PagerDuty
+- Customer may use independent monitoring; discrepancies resolved per Section 10.2
+
+10.2 Dispute Resolution.
+- Measurement disputes escalated to joint technical review
+- Independent third-party arbiter if joint review fails
+- Cost of arbiter split equally
+
+SIGNATURES:
+
+This SLA is incorporated into and governed by the Master Agreement.
+
+PROVIDER: HybridCloud Solutions, Inc.
+
+By: _________________________
+Name: [TBD]
+Title: VP Service Delivery
+
+
+CUSTOMER: [REDACTED]
+
+By: _________________________
+Name: [TBD]
+Title: Chief Information Officer
+
+
+OPEN ISSUES LOG:
+
+| # | Issue | Status | Owner |
+|---|-------|--------|-------|
+| 1 | 99.999% uptime for EMR | Disputed | Both |
+| 2 | Epic integration scope | Under review | Provider |
+| 3 | Current API latency 280ms vs 200ms target | Improvement plan needed | Provider |
+| 4 | PACS 25 Gbps throughput | Capacity upgrade pending | Provider |
+| 5 | 10-minute S1 response time | Infrastructure gap | Provider |
+| 6 | No maintenance during flu season | Declined | Provider |
+| 7 | Auto-credit application | Declined | Provider |
+| 8 | 300% annual credit cap | Disputed | Both |
+| 9 | 1-hour Tier 1 RTO (current 2 hr) | Upgrade required | Provider |
+| 10 | Third DR site | Cost review | Both |
+| 11 | Real-time dashboard | Q1 2026 | Provider |
+| 12 | 2025 pentest finding #3 | Pending remediation | Provider |

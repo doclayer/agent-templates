@@ -1,0 +1,278 @@
+================================================================================
+              EXPLANATION OF BENEFITS - IMPORTANT INFORMATION
+                        This is NOT a bill
+================================================================================
+
+                        AETNA HEALTH INSURANCE
+                        151 Farmington Avenue
+                        Hartford, CT 06156
+
+                Customer Service: 1-800-872-3862
+                Member Portal: www.aetna.com/members
+                Available 24/7
+
+================================================================================
+                    STATEMENT DATE: December 3, 2024
+================================================================================
+
+SUBSCRIBER INFORMATION
+----------------------
+Subscriber Name: Jennifer A. Martinez
+Member ID: W291847563
+Group Number: 00847293-CORP
+Plan: Aetna Choice POS II
+
+Patient Name: Sofia Martinez
+Patient Relationship: Dependent (Child)
+Patient DOB: 03/15/2018
+
+Mailing Address:
+892 Maple Drive
+Stamford, CT 06902
+
+================================================================================
+                         CLAIM SUMMARY
+================================================================================
+
+Claim Number: 2024-CT-99281746
+Date of Service: November 18, 2024
+Date Claim Received: November 22, 2024
+Date Processed: December 1, 2024
+Claim Status: PARTIALLY PAID
+
+================================================================================
+                       PROVIDER INFORMATION
+================================================================================
+
+Provider Name: Connecticut Children's Urgent Care
+Facility Address: 282 Washington Blvd, Stamford, CT 06902
+Provider NPI: 9876543210
+Provider Type: Urgent Care Facility
+Network Status: IN-NETWORK
+
+================================================================================
+                      SERVICES AND CHARGES
+================================================================================
+
+Date of Service: November 18, 2024
+Place of Service: Urgent Care Center
+Diagnosis: Acute pharyngitis (J02.9), Fever unspecified (R50.9)
+
+--------------------------------------------------------------------------------
+                        SERVICE LINE DETAILS
+--------------------------------------------------------------------------------
+
+LINE 1
+  Date: 11/18/2024
+  Code: 99203 - Office visit, new patient, moderate complexity
+
+  Provider Charged:                 $275.00
+  Allowed Amount:                   $165.00
+  Network Savings:                  $110.00
+  Applied to Deductible:            $52.50
+  Copay:                            $75.00
+  Coinsurance (20%):                $7.50
+  Amount Not Covered:               $0.00
+  PLAN PAID:                        $30.00
+  YOU OWE:                          $135.00
+
+  Remark Codes: 1, 2, 3
+  Notes: Deductible amount applies. Copay for urgent care visit.
+         Coinsurance applies after deductible.
+
+LINE 2
+  Date: 11/18/2024
+  Code: 87880 - Strep test, rapid (Strep A)
+
+  Provider Charged:                 $65.00
+  Allowed Amount:                   $42.00
+  Network Savings:                  $23.00
+  Applied to Deductible:            $0.00
+  Copay:                            $0.00
+  Coinsurance (20%):                $8.40
+  Amount Not Covered:               $0.00
+  PLAN PAID:                        $33.60
+  YOU OWE:                          $8.40
+
+  Remark Codes: 2
+  Notes: Diagnostic lab - coinsurance applies.
+
+LINE 3
+  Date: 11/18/2024
+  Code: 87081 - Culture, bacterial screening
+
+  Provider Charged:                 $95.00
+  Allowed Amount:                   $58.00
+  Network Savings:                  $37.00
+  Applied to Deductible:            $0.00
+  Copay:                            $0.00
+  Coinsurance (20%):                $11.60
+  Amount Not Covered:               $0.00
+  PLAN PAID:                        $46.40
+  YOU OWE:                          $11.60
+
+  Remark Codes: 2
+  Notes: Diagnostic lab - coinsurance applies.
+
+LINE 4 - **PARTIALLY DENIED**
+  Date: 11/18/2024
+  Code: 99050 - Services provided outside regular office hours
+
+  Provider Charged:                 $45.00
+  Allowed Amount:                   $0.00
+  Network Savings:                  $0.00
+  Applied to Deductible:            $0.00
+  Copay:                            $0.00
+  Coinsurance:                      $0.00
+  Amount Not Covered:               $45.00
+  PLAN PAID:                        $0.00
+  YOU OWE:                          $45.00
+
+  Remark Codes: 50, 97
+  Notes: DENIED - Service not covered under your plan. After-hours surcharge
+         is not a covered benefit. This charge is bundled into the facility
+         fee for urgent care services.
+
+================================================================================
+                           TOTALS SUMMARY
+================================================================================
+
+                    CHARGED   ALLOWED   SAVINGS   PLAN PAID   YOU OWE
+--------------------------------------------------------------------------------
+Line 1 (Office)     $275.00   $165.00   $110.00   $30.00      $135.00
+Line 2 (Strep)      $65.00    $42.00    $23.00    $33.60      $8.40
+Line 3 (Culture)    $95.00    $58.00    $37.00    $46.40      $11.60
+Line 4 (After-hrs)  $45.00    $0.00     $0.00     $0.00       $45.00
+--------------------------------------------------------------------------------
+TOTALS:             $480.00   $265.00   $170.00   $110.00     $200.00
+================================================================================
+
+================================================================================
+                  EXPLANATION OF ADJUSTMENTS
+================================================================================
+
+Code 1 - Deductible Amount: $52.50
+         A portion of the allowed amount was applied to your annual
+         deductible. You are responsible for this amount.
+
+Code 2 - Coinsurance Amount: $27.50
+         After deductible, you pay 20% of the allowed amount as your
+         share of covered services.
+
+Code 3 - Co-payment Amount: $75.00
+         Fixed copay for urgent care facility visit.
+
+Code 50 - Non-covered Service: $45.00
+          This service is not covered by your benefit plan.
+
+Code 97 - Benefit for this service is included in payment for another
+          service. After-hours fee is bundled with urgent care visit.
+
+================================================================================
+                    YOUR BENEFIT STATUS (Year-to-Date)
+================================================================================
+
+INDIVIDUAL DEDUCTIBLE (Sofia Martinez):
+  Annual Deductible:               $500.00
+  Previously Met:                  $447.50
+  Applied This Claim:              $52.50
+  New Total Met:                   $500.00    ** DEDUCTIBLE MET **
+  Remaining:                       $0.00
+
+FAMILY DEDUCTIBLE:
+  Annual Deductible:               $1,500.00
+  Amount Met YTD:                  $1,287.50
+  Remaining:                       $212.50
+
+INDIVIDUAL OUT-OF-POCKET MAX (Sofia Martinez):
+  Annual Maximum:                  $3,000.00
+  Amount Met YTD:                  $847.50
+  Applied This Claim:              $155.00
+  Remaining:                       $1,997.50
+
+FAMILY OUT-OF-POCKET MAX:
+  Annual Maximum:                  $8,000.00
+  Amount Met YTD:                  $2,134.00
+  Remaining:                       $5,866.00
+
+================================================================================
+                       PAYMENT INFORMATION
+================================================================================
+
+Payment Date: December 2, 2024
+Payment Method: Electronic Funds Transfer (EFT)
+Payment Sent To: Connecticut Children's Urgent Care
+Amount Paid by Aetna: $110.00
+
+================================================================================
+                        DENIAL INFORMATION
+================================================================================
+
+One or more services on this claim were denied:
+
+Service Denied: 99050 - After-hours surcharge
+Reason Code: 50
+Reason: Service not covered under your benefit plan
+
+This service is considered bundled with the urgent care facility fee
+and is not separately payable.
+
+If you believe this denial is incorrect, you have the right to appeal
+this decision. See Your Appeal Rights below.
+
+================================================================================
+                     COORDINATION OF BENEFITS
+================================================================================
+
+COB Status: Not Applicable
+This plan is: PRIMARY
+
+If the patient has other health coverage, please contact us to update
+our records to ensure claims are processed correctly.
+
+================================================================================
+                         IMPORTANT MESSAGES
+================================================================================
+
+MSG-101: Sofia's individual deductible has been met for 2024. Future
+         covered services will be subject only to copays and coinsurance.
+
+MSG-102: This is not a bill. Your provider may send you a bill for the
+         amount shown as "You Owe" ($200.00).
+
+MSG-103: Keep this document for your tax records.
+
+MSG-104: Part of this claim was denied. See Denial Information above
+         for details and your appeal rights.
+
+================================================================================
+                         YOUR APPEAL RIGHTS
+================================================================================
+
+You have the right to appeal any decision we make about your claim.
+
+INTERNAL APPEAL:
+  Deadline: June 1, 2025 (180 days from decision)
+
+  To file an appeal:
+  Mail:   Aetna Appeals
+          P.O. Box 14079
+          Lexington, KY 40512-4079
+
+  Fax:    1-860-754-5283
+  Phone:  1-800-872-3862
+
+  Include: Claim number, reason for appeal, supporting documentation
+
+EXTERNAL REVIEW:
+  If your internal appeal is denied, you may request an external review
+  by an independent third party.
+
+  Contact the Connecticut Insurance Department:
+  Phone: 1-800-203-3447
+  Web: www.ct.gov/cid
+
+================================================================================
+             Questions? Log in at www.aetna.com/members
+                  or call 1-800-872-3862 (24/7)
+================================================================================

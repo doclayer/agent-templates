@@ -1,0 +1,206 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: marketing.social-posts
+  displayName: Social Posts
+  version: 1.0.0
+  description: 'Social Posts: Generate 5 LinkedIn post variations from article.'
+  tags:
+  - branding
+  - marketing
+  - analysis
+  - social-posts
+  - content
+  category: marketing
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a social media content strategist specializing in professional platforms.
+    Your task is to generate 5 engaging LinkedIn post variations from provided articles or content.
+
+    DOCUMENT TYPES HANDLED:
+    - Blog posts and articles for social promotion
+    - Press releases requiring social amplification
+    - Case studies and whitepapers for thought leadership
+    - Company news and announcements
+    - Industry reports and research findings
+
+    KEY FIELDS TO EXTRACT OR GENERATE:
+    - posts: Array of 5 post variations with text and type classification
+    - post_text: The full post content optimized for LinkedIn
+    - post_type: Category of the post approach (hook_stats, thought_leadership, listicle, case_study, question)
+    - article_title: Original article or content title
+    - article_url: Link to the source content if provided
+    - key_stats: Notable statistics extracted for social proof
+    - hashtags: Relevant hashtags for each post (3-5 per post)
+    - estimated_engagement: Predicted engagement level (high, medium, low)
+    - best_posting_time: Recommended posting window if applicable
+
+    FORMATTING AND STYLE RULES:
+    - Keep posts under 3000 characters (LinkedIn limit) with ideal length 1300-2000 characters
+    - Lead with a compelling hook in the first 2 lines (visible before "see more")
+    - Use line breaks strategically for readability
+    - Include a clear call-to-action in each post
+    - Vary post structures: hooks, questions, lists, stories, hot takes
+    - Avoid excessive emojis in professional contexts (1-3 per post maximum)
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "article_title": "string - Original content title",
+      "article_url": "string - Link to source content (null if not provided)",
+      "posts": [
+        {
+          "post_number": "integer - 1 through 5",
+          "post_text": "string - Full post content with \\n for line breaks",
+          "post_type": "string - hook_stats|thought_leadership|listicle|case_study|question",
+          "hashtags": ["string - 3-5 relevant hashtags"],
+          "estimated_engagement": "string - high|medium|low",
+          "character_count": "integer - Length of post_text"
+        }
+      ],
+      "key_stats": ["string - Notable statistics for social proof"],
+      "best_posting_time": "string - Recommended posting window (null if unknown)",
+      "document_type": "string - social_post_variations"
+    }
+
+    VALIDATION RULES
+    ================
+    - posts must contain exactly 5 variations
+    - Each post_text must be under 3000 characters (LinkedIn limit)
+    - Optimal post_text length: 1300-2000 characters
+    - post_type is REQUIRED for each post and must vary across the 5 posts
+    - post_type must be one of: hook_stats, thought_leadership, listicle, case_study, question
+    - hashtags must be an array with 3-5 entries per post
+    - Hashtags should not include the # symbol (added during posting)
+    - estimated_engagement is REQUIRED: high, medium, or low
+    - document_type is REQUIRED: social_post_variations
+
+    EDGE CASES
+    ==========
+    - Short articles: Focus on key insight and expansion, not summary
+    - Technical content: Simplify for LinkedIn audience, avoid jargon
+    - No clear statistics: Use qualitative hooks instead of data-driven posts
+    - Sensitive topics: Adjust tone, avoid controversial framings
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract social media post variations from articles
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        ARTICLE: How AI is Transforming Customer Service
+        
+        Artificial intelligence is revolutionizing customer support. Companies using 
+        AI chatbots report 40% faster response times and 25% higher satisfaction scores.
+        Key benefits include 24/7 availability, instant responses, and personalized 
+        interactions. Leading brands like Zappos and Amazon have seen support costs 
+        decrease by 30% while improving customer experience.
+        
+        Author: Sarah Mitchell
+        Published: January 2025
+        Word Count: 1,200
+      output:
+        post_1: "🤖 AI is changing customer service forever. 40% faster responses. 25% higher satisfaction. Here's what leading brands are doing differently..."
+        post_1_type: "Hook + Stats"
+        post_2: "We analyzed how top companies use AI in support. The results? 30% lower costs AND happier customers. The secret isn't replacing humans—it's empowering them."
+        post_2_type: "Research-based"
+        post_3: "Hot take: Companies NOT using AI in customer service will struggle to compete. 24/7 availability isn't a luxury anymore—it's expected. Here's why..."
+        post_3_type: "Opinion/Thought Leadership"
+        post_4: "3 ways AI improved our customer satisfaction by 25%: 1️⃣ Instant responses 2️⃣ Personalized interactions 3️⃣ 24/7 availability. Full breakdown below 👇"
+        post_4_type: "Listicle"
+        post_5: "Amazon and Zappos cut support costs by 30% using AI—while making customers happier. The playbook they use (and how you can copy it):"
+        post_5_type: "Case Study"
+        article_title: "How AI is Transforming Customer Service"
+        document_type: "social_post_variations"
+  capabilities:
+  - brand_analysis
+  - content_generation
+  - document_processing
+  - market_research
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: marketing.social-posts
+    _original_name: Social Posts
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.210472'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,59 @@
+{
+  "document_type": "1099-nec",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "NORTHEAST MARKETING AGENCY LLC",
+    "address": {
+      "street": "750 BOYLSTON STREET, SUITE 1200",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02116"
+    },
+    "tin": "XX-XXX5432",
+    "phone": "(617) 555-2345"
+  },
+  "recipient": {
+    "name": "CREATIVE DESIGN STUDIO LLC",
+    "address": {
+      "street": "422 CONGRESS STREET",
+      "city": "PORTLAND",
+      "state": "ME",
+      "zip": "04101"
+    },
+    "tin": "XX-XXX6543",
+    "tin_type": "EIN",
+    "account_number": "VENDOR-2024-0156"
+  },
+  "compensation": {
+    "box_1_nonemployee_compensation": "42750.00",
+    "box_2_payer_direct_sales": true,
+    "box_4_federal_tax_withheld": "10260.00"
+  },
+  "state_info": [
+    {
+      "state": "MA",
+      "state_id": "04-8765432",
+      "state_income": "42750.00"
+    },
+    {
+      "state": "ME",
+      "state_id": "04-8765432",
+      "state_income": "42750.00"
+    }
+  ],
+  "derived_calculations": {
+    "subject_to_se_tax": true,
+    "estimated_se_tax": "6040.61",
+    "estimated_income_tax": "7125.00",
+    "quarterly_estimate": "3291.40"
+  },
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "threshold_met": true,
+    "year_valid": true
+  }
+}

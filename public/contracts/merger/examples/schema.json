@@ -1,0 +1,515 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "consideration",
+    "conditions_to_closing"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "merger_agreement",
+      "description": "Document type"
+    },
+    "transaction_type": {
+      "type": "string",
+      "enum": [
+        "merger",
+        "stock_acquisition",
+        "asset_acquisition",
+        "tender_offer"
+      ],
+      "description": "Transaction type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "acquirer",
+        "target"
+      ],
+      "properties": {
+        "acquirer": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            }
+          },
+          "description": "Acquirer"
+        },
+        "target": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            }
+          },
+          "description": "Target"
+        },
+        "merger_sub": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "Direct",
+                "Reverse triangular"
+              ],
+              "description": "Type"
+            }
+          },
+          "description": "Merger sub"
+        }
+      },
+      "description": "Parties"
+    },
+    "transaction_structure": {
+      "type": "object",
+      "properties": {
+        "structure": {
+          "type": "string",
+          "enum": [
+            "Forward merger",
+            "Reverse merger",
+            "Stock purchase"
+          ],
+          "description": "Structure"
+        },
+        "surviving_entity": {
+          "type": "string",
+          "description": "Surviving entity"
+        },
+        "effect_of_merger": {
+          "type": "string",
+          "description": "Effect of merger"
+        }
+      },
+      "description": "Transaction structure"
+    },
+    "consideration": {
+      "type": "object",
+      "properties": {
+        "total_consideration": {
+          "type": "string",
+          "description": "Total "
+        },
+        "per_share_price": {
+          "type": "string",
+          "description": "Per share price"
+        },
+        "consideration_type": {
+          "type": "string",
+          "enum": [
+            "Cash",
+            "Stock",
+            "Mixed"
+          ],
+          "description": "Consideration type"
+        },
+        "stock_consideration": {
+          "type": "object",
+          "properties": {
+            "exchange_ratio": {
+              "type": "string",
+              "description": "Exchange ratio"
+            },
+            "fixed_vs_floating": {
+              "type": "string",
+              "description": "Fixed vs floating"
+            },
+            "collar": {
+              "type": "string",
+              "description": "Collar"
+            }
+          },
+          "description": "Stock consideration"
+        },
+        "earnout": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean",
+              "description": "Applicable"
+            },
+            "structure": {
+              "type": "string",
+              "description": "Structure"
+            },
+            "maximum": {
+              "type": "string",
+              "description": "Maximum"
+            },
+            "period": {
+              "type": "string",
+              "description": "Period"
+            }
+          },
+          "description": "Earnout"
+        },
+        "adjustments": {
+          "type": "object",
+          "properties": {
+            "working_capital": {
+              "type": "boolean",
+              "description": "Working capital"
+            },
+            "net_debt": {
+              "type": "boolean",
+              "description": "Net debt"
+            },
+            "calculation": {
+              "type": "string",
+              "description": "Calculation"
+            }
+          },
+          "description": "Adjustments"
+        }
+      },
+      "description": "Consideration"
+    },
+    "treatment_of_securities": {
+      "type": "object",
+      "properties": {
+        "common_stock": {
+          "type": "string",
+          "description": "Common stock"
+        },
+        "preferred_stock": {
+          "type": "string",
+          "description": "Preferred stock"
+        },
+        "options": {
+          "type": "string",
+          "description": "Options"
+        },
+        "warrants": {
+          "type": "string",
+          "description": "Warrants"
+        },
+        "restricted_stock": {
+          "type": "string",
+          "description": "Restricted stock"
+        }
+      },
+      "description": "Treatment of securities"
+    },
+    "representations_warranties": {
+      "type": "object",
+      "properties": {
+        "target_reps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Target reps"
+        },
+        "acquirer_reps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Acquirer reps"
+        },
+        "survival": {
+          "type": "string",
+          "description": "Survival"
+        },
+        "disclosure_schedules": {
+          "type": "string",
+          "description": "Disclosure schedules"
+        }
+      },
+      "description": "Representations warranties"
+    },
+    "covenants": {
+      "type": "object",
+      "properties": {
+        "conduct_of_business": {
+          "type": "string",
+          "description": "Conduct of business"
+        },
+        "no_shop": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "exceptions": {
+              "type": "string",
+              "description": "Exceptions"
+            }
+          },
+          "description": "No shop"
+        },
+        "go_shop": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "period_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Period days"
+            }
+          },
+          "description": "Go shop"
+        },
+        "employee_matters": {
+          "type": "string",
+          "description": "Employee matters"
+        },
+        "access_to_information": {
+          "type": "string",
+          "description": "Access to information"
+        }
+      },
+      "description": "Covenants"
+    },
+    "conditions_to_closing": {
+      "type": "object",
+      "properties": {
+        "mutual_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Mutual conditions"
+        },
+        "acquirer_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Acquirer conditions"
+        },
+        "target_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Target conditions"
+        },
+        "regulatory_approvals": {
+          "type": "object",
+          "properties": {
+            "hsr": {
+              "type": "boolean",
+              "description": "Hsr"
+            },
+            "other_antitrust": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Other antitrust"
+            },
+            "cfius": {
+              "type": "boolean",
+              "description": "Cfius"
+            },
+            "industry_specific": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Industry specific"
+            }
+          },
+          "description": "Regulatory approvals"
+        },
+        "shareholder_approval": {
+          "type": "object",
+          "properties": {
+            "target_approval": {
+              "type": "boolean",
+              "description": "Target approval"
+            },
+            "acquirer_approval": {
+              "type": "boolean",
+              "description": "Acquirer approval"
+            },
+            "threshold": {
+              "type": "string",
+              "description": "Threshold"
+            }
+          },
+          "description": "Shareholder approval"
+        },
+        "financing_condition": {
+          "type": "boolean",
+          "description": "Financing condition"
+        },
+        "mac_out": {
+          "type": "boolean",
+          "description": "Mac out"
+        }
+      },
+      "description": "Conditions to closing"
+    },
+    "termination": {
+      "type": "object",
+      "properties": {
+        "termination_rights": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Termination rights"
+        },
+        "termination_fee": {
+          "type": "object",
+          "properties": {
+            "target_fee": {
+              "type": "string",
+              "description": "Target fee"
+            },
+            "acquirer_fee": {
+              "type": "string",
+              "description": "Acquirer fee"
+            },
+            "trigger_events": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Trigger events"
+            }
+          },
+          "description": "Termination fee"
+        },
+        "expense_reimbursement": {
+          "type": "string",
+          "description": "Expense reimbursement"
+        },
+        "specific_performance": {
+          "type": "boolean",
+          "description": "Specific performance"
+        }
+      },
+      "description": "Termination"
+    },
+    "closing": {
+      "type": "object",
+      "properties": {
+        "closing_date": {
+          "type": "string",
+          "description": "Closing date"
+        },
+        "outside_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Outside date"
+        },
+        "extension_rights": {
+          "type": "string",
+          "description": "Extension rights"
+        }
+      },
+      "description": "Closing"
+    },
+    "indemnification": {
+      "type": "object",
+      "properties": {
+        "survival_period": {
+          "type": "string",
+          "description": "Survival period"
+        },
+        "indemnification_cap": {
+          "type": "string",
+          "description": "Indemnification cap"
+        },
+        "basket_deductible": {
+          "type": "string",
+          "description": "Basket deductible"
+        },
+        "escrow": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "term": {
+              "type": "string",
+              "description": "Term"
+            },
+            "release": {
+              "type": "string",
+              "description": "Release"
+            }
+          },
+          "description": "Escrow"
+        },
+        "rw_insurance": {
+          "type": "boolean",
+          "description": "Rw insurance"
+        }
+      },
+      "description": "Indemnification"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "dispute_resolution": {
+      "type": "string",
+      "enum": [
+        "Litigation",
+        "Arbitration"
+      ],
+      "description": "Dispute resolution"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "acquirer_signed": {
+          "type": "boolean",
+          "description": "Acquirer signed"
+        },
+        "target_signed": {
+          "type": "boolean",
+          "description": "Target signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

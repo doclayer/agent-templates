@@ -1,0 +1,1 @@
+Pediatric/neonatal edge case: Newborn screening with critical TSH value indicating possible congenital hypothyroidism, multiple tests pending due to insufficient sample volume (QNS), preliminary report status, age-specific reference ranges, and special collection notes for capillary heel stick.

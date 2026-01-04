@@ -1,0 +1,28 @@
+def merge_sorted_arrays(
+    arr1: list[int],
+    arr2: list[int],
+    descending: bool = False
+) -> list[int]:
+    """Merge two sorted arrays into a single sorted array."""
+    result = []
+    i = j = 0
+
+    while i < len(arr1) and j < len(arr2):
+        if arr1[i] <= arr2[j]:
+            result.append(arr1[i])
+            i += 1
+        else:
+            result.append(arr2[j])
+            j += 1
+
+    result.extend(arr1[i:])
+    result.extend(arr2[j:])
+
+    if descending:
+        result.reverse()
+
+    return result
+
+# Usage:
+# merged = merge_sorted_arrays([1, 3, 5], [2, 4, 6])
+# merged_desc = merge_sorted_arrays([1, 3, 5], [2, 4, 6], descending=True)

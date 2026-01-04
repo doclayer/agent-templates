@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Paper Digest Output Schema",
+  "description": "Schema for academic paper digest extraction output",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "The exact title of the academic paper"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of all authors in publication order"
+    },
+    "publication_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Publication date in ISO 8601 format (YYYY-MM-DD or YYYY)"
+    },
+    "venue": {
+      "type": "string",
+      "description": "Journal, conference, or publication venue name"
+    },
+    "venue_type": {
+      "type": "string",
+      "enum": ["journal", "conference", "preprint", "workshop", "technical_report", "thesis"],
+      "description": "Type of publication venue"
+    },
+    "doi": {
+      "type": "string",
+      "description": "Digital Object Identifier if available"
+    },
+    "arxiv_id": {
+      "type": "string",
+      "description": "ArXiv identifier if applicable (e.g., 2301.00001)"
+    },
+    "abstract": {
+      "type": "string",
+      "description": "Summarized abstract or core contribution (1-2 sentences)"
+    },
+    "methodology": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key techniques, algorithms, or approaches used"
+    },
+    "results": {
+      "type": "string",
+      "description": "Primary findings with quantitative metrics when available"
+    },
+    "impact": {
+      "type": "string",
+      "description": "Significance to the field and potential applications"
+    },
+    "citation_count": {
+      "type": "integer",
+      "description": "Number of citations if available"
+    },
+    "key_contributions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "3-5 main contributions of the paper"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key terms or topics covered in the paper"
+    },
+    "research_field": {
+      "type": "string",
+      "description": "Primary research field or discipline"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": ["academic_paper", "conference_paper", "journal_article", "preprint", "technical_report", "thesis", "research_summary"],
+      "description": "Classification of the source document"
+    }
+  },
+  "required": [
+    "title",
+    "authors",
+    "publication_date",
+    "abstract",
+    "document_type"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,287 @@
+{
+  "type": "object",
+  "required": [
+    "document_type",
+    "reconciliation_date",
+    "account_info",
+    "bank_statement",
+    "book_balance",
+    "reconciliation",
+    "reconciled_balance",
+    "validation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "bank_reconciliation",
+      "description": "Document type"
+    },
+    "reconciliation_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Reconciliation date"
+    },
+    "prepared_by": {
+      "type": "string",
+      "description": "Prepared by"
+    },
+    "reviewed_by": {
+      "type": "string",
+      "description": "Reviewed by"
+    },
+    "account_info": {
+      "type": "object",
+      "properties": {
+        "company_name": {
+          "type": "string",
+          "description": "Company name"
+        },
+        "bank_name": {
+          "type": "string",
+          "description": "Bank name"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "account_type": {
+          "type": "string",
+          "description": "Account type"
+        },
+        "currency": {
+          "type": "string",
+          "description": "Currency"
+        }
+      },
+      "description": "Account info"
+    },
+    "bank_statement": {
+      "type": "object",
+      "properties": {
+        "statement_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Statement date"
+        },
+        "beginning_balance": {
+          "type": "string",
+          "description": "Beginning balance"
+        },
+        "total_deposits": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_withdrawals": {
+          "type": "string",
+          "description": "Total "
+        },
+        "ending_balance": {
+          "type": "string",
+          "description": "Ending balance"
+        }
+      },
+      "description": "Bank statement"
+    },
+    "book_balance": {
+      "type": "object",
+      "properties": {
+        "general_ledger_balance": {
+          "type": "string",
+          "description": "General ledger balance"
+        },
+        "as_of_date": {
+          "type": "string",
+          "format": "date",
+          "description": "As of date"
+        }
+      },
+      "description": "Book balance"
+    },
+    "reconciliation": {
+      "type": "object",
+      "properties": {
+        "starting_point": {
+          "type": "string",
+          "description": "Starting point"
+        },
+        "adjustments_to_bank": {
+          "type": "object",
+          "properties": {
+            "deposits_in_transit": {
+              "type": "object",
+              "description": "Deposits in transit"
+            },
+            "outstanding_checks": {
+              "type": "object",
+              "description": "Outstanding checks"
+            },
+            "bank_errors": {
+              "type": "object",
+              "description": "Bank errors"
+            },
+            "adjusted_bank_balance": {
+              "type": "string",
+              "description": "Adjusted bank balance"
+            }
+          },
+          "description": "Adjustments to bank"
+        },
+        "adjustments_to_books": {
+          "type": "object",
+          "properties": {
+            "bank_charges": {
+              "type": "object",
+              "description": "Bank charges"
+            },
+            "interest_earned": {
+              "type": "string",
+              "description": "Interest earned"
+            },
+            "nsf_checks": {
+              "type": "object",
+              "description": "Nsf checks"
+            },
+            "electronic_collections": {
+              "type": "string",
+              "description": "Electronic collections"
+            },
+            "electronic_payments": {
+              "type": "string",
+              "description": "Electronic payments"
+            },
+            "book_errors": {
+              "type": "object",
+              "description": "Book errors"
+            },
+            "adjusted_book_balance": {
+              "type": "string",
+              "description": "Adjusted book balance"
+            }
+          },
+          "description": "Adjustments to books"
+        }
+      },
+      "description": "Reconciliation"
+    },
+    "reconciled_balance": {
+      "type": "object",
+      "properties": {
+        "adjusted_bank_balance": {
+          "type": "string",
+          "description": "Adjusted bank balance"
+        },
+        "adjusted_book_balance": {
+          "type": "string",
+          "description": "Adjusted book balance"
+        },
+        "difference": {
+          "type": "string",
+          "description": "Difference"
+        },
+        "reconciled": {
+          "type": "boolean",
+          "description": "Reconciled"
+        }
+      },
+      "description": "Reconciled balance"
+    },
+    "outstanding_items_aging": {
+      "type": "object",
+      "properties": {
+        "current_0_30_days": {
+          "type": "string",
+          "description": "Current 0 30 days"
+        },
+        "aged_31_60_days": {
+          "type": "string",
+          "description": "Aged 31 60 days"
+        },
+        "aged_61_90_days": {
+          "type": "string",
+          "description": "Aged 61 90 days"
+        },
+        "aged_over_90_days": {
+          "type": "string",
+          "description": "Aged over 90 days"
+        }
+      },
+      "description": "Outstanding items aging"
+    },
+    "required_journal_entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "debit_account": {
+            "type": "string",
+            "description": "Debit account"
+          },
+          "debit_amount": {
+            "type": "string",
+            "description": "Debit amount"
+          },
+          "credit_account": {
+            "type": "string",
+            "description": "Credit account"
+          },
+          "credit_amount": {
+            "type": "string",
+            "description": "Credit amount"
+          }
+        }
+      },
+      "description": "Required journal entries"
+    },
+    "approvals": {
+      "type": "object",
+      "properties": {
+        "prepared_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Prepared date"
+        },
+        "prepared_signature": {
+          "type": "boolean",
+          "description": "Prepared signature"
+        },
+        "reviewed_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Reviewed date"
+        },
+        "reviewed_signature": {
+          "type": "boolean",
+          "description": "Reviewed signature"
+        }
+      },
+      "description": "Approvals"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "balances_reconcile": {
+          "type": "boolean",
+          "description": "Balances reconcile"
+        },
+        "outstanding_items_listed": {
+          "type": "boolean",
+          "description": "Outstanding items listed"
+        },
+        "adjustments_documented": {
+          "type": "boolean",
+          "description": "Adjustments documented"
+        },
+        "approvals_present": {
+          "type": "boolean",
+          "description": "Approvals present"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "additionalProperties": false
+}

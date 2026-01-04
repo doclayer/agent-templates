@@ -1,0 +1,112 @@
+{
+  "name": "Maria Elena Rodriguez",
+  "title": "Data Engineering Bootcamp Graduate",
+  "email": "m.rodriguez@protonmail.com",
+  "phone": "+44-20-7946-0958",
+  "location": "London, United Kingdom",
+  "experience": [
+    {
+      "company": "TechSwitch Academy",
+      "title": "Data Engineering Bootcamp Graduate",
+      "start_date": "2024-09",
+      "end_date": "2024-12",
+      "responsibilities": [
+        "Completed intensive 12-week data engineering program",
+        "Built ETL pipelines using Python, Apache Airflow, and AWS",
+        "Capstone project: Real-time stock data pipeline processing 1M+ events/day"
+      ]
+    },
+    {
+      "company": "Career Break",
+      "title": "Personal Development",
+      "start_date": "2023-01",
+      "end_date": "2024-08",
+      "responsibilities": [
+        "Self-study in Python, SQL, and cloud technologies",
+        "Completed AWS Solutions Architect Associate certification",
+        "Volunteered as data analyst for local charity"
+      ]
+    },
+    {
+      "company": "Barclays Investment Bank",
+      "title": "Senior Financial Analyst",
+      "start_date": "2018-03",
+      "end_date": "2022-12",
+      "responsibilities": [
+        "Analyzed portfolio performance for $2B+ in assets",
+        "Built Excel/VBA models for risk assessment",
+        "Led team of 3 junior analysts"
+      ]
+    },
+    {
+      "company": "HSBC",
+      "title": "Financial Analyst",
+      "start_date": "2015-07",
+      "end_date": "2018-02",
+      "responsibilities": [
+        "Performed quantitative analysis on equity derivatives",
+        "Created automated reporting dashboards"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "London School of Economics",
+      "degree": "MSc",
+      "field": "Finance",
+      "graduation_date": "2015-06",
+      "gpa": "Distinction"
+    },
+    {
+      "institution": "University of Manchester",
+      "degree": "BSc",
+      "field": "Mathematics",
+      "graduation_date": "2013-06",
+      "gpa": "First Class Honours"
+    }
+  ],
+  "skills": [
+    "Apache Airflow",
+    "AWS",
+    "Docker",
+    "Excel",
+    "Git",
+    "PostgreSQL",
+    "Python",
+    "Spark",
+    "SQL",
+    "VBA"
+  ],
+  "certifications": [
+    {
+      "name": "AWS Solutions Architect Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024"
+    },
+    {
+      "name": "Python for Data Science",
+      "issuer": "Coursera",
+      "date": "2023"
+    },
+    {
+      "name": "CFA Level II",
+      "issuer": "CFA Institute",
+      "date": "2019"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Native"
+    },
+    {
+      "language": "Spanish",
+      "proficiency": "Native"
+    },
+    {
+      "language": "French",
+      "proficiency": "Conversational"
+    }
+  ],
+  "experience_years": 9
+}

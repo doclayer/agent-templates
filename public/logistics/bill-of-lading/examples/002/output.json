@@ -1,0 +1,154 @@
+{
+  "document_type": "bill_of_lading",
+  "bl_type": "house",
+  "bl_number": "OBFF-2024-HK-002341",
+  "booking_number": null,
+  "document_date": "2024-03-22",
+  "carrier_info": {
+    "carrier_name": "Ocean Bridge Freight Forwarding Ltd",
+    "carrier_code": null,
+    "vessel_name": "COSCO SHIPPING ARIES",
+    "voyage_number": "058E",
+    "flag_state": "Hong Kong",
+    "imo_number": null
+  },
+  "shipper": {
+    "name": "TROPICAL HARVEST EXPORTERS PTY LTD",
+    "address": {
+      "street": "45 Dockside Drive",
+      "city": "Port Melbourne",
+      "state_province": "VIC",
+      "postal_code": "3207",
+      "country": "Australia",
+      "country_code": "AU"
+    },
+    "contact": "Sarah Mitchell",
+    "phone": "+61 3 9555 4321",
+    "email": "shipping@tropicalharvest.com.au"
+  },
+  "consignee": {
+    "name": "HSBC BANK (SINGAPORE) LIMITED",
+    "to_order": true,
+    "to_order_of": "HSBC BANK (SINGAPORE) LIMITED",
+    "address": {
+      "street": "21 Collyer Quay, HSBC Building",
+      "city": "Singapore",
+      "state_province": null,
+      "postal_code": "049320",
+      "country": "Singapore",
+      "country_code": "SG"
+    },
+    "contact": null,
+    "phone": null
+  },
+  "notify_party": {
+    "name": "ASIA PACIFIC FOOD IMPORTERS PTE LTD",
+    "address": "50 Jurong Gateway Road, #06-01 JEM, Singapore 608549",
+    "phone": "+65 6789 5555"
+  },
+  "routing": {
+    "port_of_loading": "Melbourne, Australia",
+    "port_of_loading_code": "AUMEL",
+    "port_of_discharge": "Singapore",
+    "port_of_discharge_code": "SGSIN",
+    "place_of_receipt": "Melbourne Cold Store",
+    "place_of_delivery": "Singapore Reefer Hub",
+    "transshipment_port": null,
+    "on_board_date": "2024-03-22",
+    "estimated_arrival": "2024-04-05"
+  },
+  "containers": [
+    {
+      "container_number": "CCLU7891234",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "ML789456",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 29250,
+      "vgm_method": null,
+      "temperature": "-18C",
+      "humidity": null
+    },
+    {
+      "container_number": "CCLU7891235",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "ML789457",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28890,
+      "vgm_method": null,
+      "temperature": "-18C",
+      "humidity": null
+    }
+  ],
+  "cargo_details": [
+    {
+      "marks_numbers": "APFI SINGAPORE L/C NO: 40LC2024SG1892 PO: APFI-2024-03-089 LOT: TH-2024-MEL-892 KEEP FROZEN -18C PRODUCT OF AUSTRALIA",
+      "description": "FROZEN AUSTRALIAN BEEF - GRASS-FED BEEF CUTS (VARIOUS), BEEF MINCE (LEAN), BEEF SAUSAGES",
+      "hs_code": "0202.30.0000",
+      "package_count": 1250,
+      "package_type": "CARTONS",
+      "gross_weight": 22500,
+      "gross_weight_unit": "KG",
+      "net_weight": 21200,
+      "net_weight_unit": "KG",
+      "volume": 56.8,
+      "volume_unit": "CBM"
+    }
+  ],
+  "cargo_totals": {
+    "total_packages": 1250,
+    "total_gross_weight": 22500,
+    "total_gross_weight_unit": "KG",
+    "total_volume": 56.8,
+    "total_volume_unit": "CBM",
+    "total_containers": 2
+  },
+  "freight_charges": {
+    "freight_terms": "Prepaid",
+    "freight_payable_at": null,
+    "freight_amount": null,
+    "currency": null,
+    "incoterms": "CIF",
+    "incoterms_place": "Singapore"
+  },
+  "bl_terms": {
+    "shipped_on_board": true,
+    "clean_bl": true,
+    "clauses": ["Shipper's Load, Stow and Count", "Said to Contain 1,250 Cartons"],
+    "number_of_originals": 3,
+    "negotiable": true,
+    "liner_terms": null
+  },
+  "documentary_credit": {
+    "lc_number": "40LC2024SG1892",
+    "lc_issuing_bank": "HSBC Bank (Singapore) Limited",
+    "lc_date": "2024-03-15"
+  },
+  "references": {
+    "shipper_reference": null,
+    "forwarder_reference": null,
+    "po_number": "APFI-2024-03-089",
+    "export_reference": "COSU6789012345"
+  },
+  "agent_info": {
+    "agent_name": null,
+    "agent_address": null
+  },
+  "issue_info": {
+    "place_of_issue": "Melbourne, Australia",
+    "date_of_issue": "2024-03-22",
+    "signatory": "James Wong, Operations Director"
+  },
+  "validation": {
+    "bl_number_present": true,
+    "parties_complete": true,
+    "container_numbers_valid": true,
+    "weights_provided": true,
+    "on_board_notation": true
+  }
+}

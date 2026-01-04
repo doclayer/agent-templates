@@ -1,0 +1,24 @@
+{
+  "process": null,
+  "control_id": null,
+  "control_description": null,
+  "control_owner": null,
+  "testing_frequency": "Quarterly",
+  "control_type": null,
+  "risk_level": null,
+  "evidence": [],
+  "document_type": "control_framework_assessment",
+  "company": "GlobalFinance Corp",
+  "assessment_period": "Q3 2024",
+  "total_controls": "78",
+  "implemented_controls": "73",
+  "missing_controls": "2",
+  "control_deficiencies": "3",
+  "overall_rating": "Needs Improvement",
+  "key_deficiencies": [
+    "IT-AC-003 (Access Controls) - Significant: User access reviews not completed within 90-day cycle",
+    "FIN-JE-002 (Journal Entry Approval) - Material Weakness: 15% of journal entries lacked dual approval",
+    "PTP-INV-004 (Invoice Three-Way Match) - Control Deficiency: Tolerance thresholds exceeded in 8% of transactions"
+  ],
+  "remediation_timeline": "6 months"
+}

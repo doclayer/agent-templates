@@ -1,0 +1,1 @@
+Salary benchmark analysis for a new hire position showing market data percentiles and competitive positioning. Tests extraction of role-specific compensation benchmarks and market positioning recommendations.

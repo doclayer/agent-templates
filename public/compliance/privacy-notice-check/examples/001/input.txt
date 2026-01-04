@@ -1,0 +1,101 @@
+PRIVACY NOTICE
+==============
+
+Effective Date: January 1, 2024
+Last Updated: March 15, 2024
+
+TechVentures Inc.
+Privacy Notice and Data Protection Statement
+
+1. DATA CONTROLLER
+------------------
+TechVentures Inc.
+500 Innovation Boulevard, Suite 200
+San Francisco, CA 94105
+United States
+
+Data Protection Officer Contact:
+Email: privacy@techventures.com
+Phone: +1 (415) 555-0199
+
+2. PERSONAL DATA WE COLLECT
+---------------------------
+We collect and process the following categories of personal data:
+- Name and contact information (email, phone number, mailing address)
+- Account credentials (username, password hash)
+- Payment information (credit card details, billing address)
+- Device information (IP address, browser type, operating system)
+- Usage data (pages visited, features used, timestamps)
+- Cookies and tracking identifiers
+- Location data (when enabled by user)
+
+3. PURPOSES OF PROCESSING
+-------------------------
+We process your personal data for the following purposes:
+- Service delivery and account management
+- Payment processing and fraud prevention
+- Customer support and communication
+- Product improvement and analytics
+- Marketing and promotional communications (with consent)
+- Legal compliance and security
+
+4. LEGAL BASIS FOR PROCESSING
+-----------------------------
+We rely on the following legal bases under GDPR:
+- Contract performance: To provide our services to you
+- Legitimate interests: For business operations, security, and fraud prevention
+- Consent: For marketing communications and non-essential cookies
+- Legal obligation: For regulatory compliance and tax purposes
+
+5. DATA SUBJECT RIGHTS
+----------------------
+Under GDPR and CCPA, you have the following rights:
+- Right to access your personal data
+- Right to rectification of inaccurate data
+- Right to erasure (right to be forgotten)
+- Right to data portability
+- Right to restrict processing
+- Right to object to processing
+- Right to withdraw consent
+- Right to lodge a complaint with a supervisory authority
+
+To exercise these rights, contact us at: privacy@techventures.com
+
+6. DATA RETENTION
+-----------------
+We retain your personal data for 5 years after account closure, unless:
+- Legal requirements mandate longer retention
+- You request earlier deletion
+- Data is needed for ongoing legal proceedings
+
+7. INTERNATIONAL TRANSFERS
+--------------------------
+We may transfer your data to:
+- United States (our primary servers)
+- European Union (backup facilities)
+
+For EU-US transfers, we rely on Standard Contractual Clauses (SCCs).
+
+8. THIRD-PARTY SHARING
+----------------------
+We share data with:
+- Payment processors (Stripe, PayPal)
+- Cloud service providers (AWS, Google Cloud)
+- Analytics providers (Google Analytics)
+- Marketing platforms (with your consent)
+
+9. AUTOMATED DECISION-MAKING
+----------------------------
+We use automated decision-making for:
+- Fraud detection and prevention
+- Personalized content recommendations
+
+You have the right to request human review of automated decisions.
+
+10. CONTACT INFORMATION
+-----------------------
+For privacy inquiries:
+Email: privacy@techventures.com
+Mail: Privacy Team, TechVentures Inc., 500 Innovation Boulevard, Suite 200, San Francisco, CA 94105
+
+Lead Supervisory Authority: Irish Data Protection Commission (for EU matters)

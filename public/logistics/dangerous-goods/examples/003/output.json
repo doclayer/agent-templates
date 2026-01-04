@@ -1,0 +1,212 @@
+{
+  "document_type": "dangerous_goods_declaration",
+  "declaration_type": "multimodal",
+  "form_type": "IMO DG Form",
+  "document_date": "2024-12-05",
+  "document_number": "MDGF-2024-NL-892567",
+
+  "shipper": {
+    "name": "PETTEN NUCLEAR RESEARCH CENTER (NRG)",
+    "address": "Westerduinweg 3, 1755 LE Petten",
+    "country": "Netherlands",
+    "contact": "Dr. Jan van der Berg, Radiation Protection Officer",
+    "phone": "+31 224 56 4321",
+    "email": "rpo@nrg.eu"
+  },
+
+  "consignee": {
+    "name": "BRUCE POWER L.P.",
+    "address": "177 Tie Road, B10, Tiverton, Ontario N0G 2T0",
+    "country": "Canada"
+  },
+
+  "transport_info": {
+    "air_waybill": null,
+    "bill_of_lading": "HAPAG-2024-ROT-892567",
+    "booking_reference": null,
+    "aircraft_type": null,
+    "vessel_name": "ATLANTIC STAR",
+    "vessel_imo": "9456789",
+    "voyage": "2024W-45",
+    "departure_airport_port": "Rotterdam, Netherlands",
+    "destination_airport_port": "Halifax, Canada",
+    "cargo_only": false,
+    "passenger_cargo": false,
+    "exclusive_use": true
+  },
+
+  "dangerous_goods": [
+    {
+      "item_number": "1",
+      "un_number": "UN3328",
+      "proper_shipping_name": "RADIOACTIVE MATERIAL, TYPE B(U) PACKAGE, FISSILE",
+      "technical_name": "Cobalt-60 sealed sources for medical/industrial use",
+      "class_division": "7",
+      "subsidiary_risks": [],
+      "packing_group": null,
+      "quantity": "1 OVERPACK containing 5 Type B(U) packages",
+      "quantity_unit": "packages",
+      "net_quantity_per_package": "450 KG",
+      "number_of_packages": 5,
+      "package_type": "Type B(U) Transport Container",
+      "packing_instruction": null,
+      "authorization": "NL/3065/B(U)F-96T",
+
+      "radioactive_info": {
+        "is_radioactive": true,
+        "radionuclide": "Cobalt-60 (Co-60)",
+        "activity": "185 TBq (5,000 Ci)",
+        "activity_per_source": "37 TBq (1,000 Ci) x 5 sources",
+        "category": "III-YELLOW (overpack), II-YELLOW (inner packages)",
+        "transport_index": 8.5,
+        "criticality_index": 0,
+        "physical_form": "Solid (Sealed sources)",
+        "chemical_form": "Metallic cobalt",
+        "special_form": true,
+        "special_form_certificate": "NL/306/S-96",
+        "package_type_code": "Type B(U)"
+      },
+
+      "limited_quantity": false,
+      "excepted_quantity": false,
+      "marine_pollutant": false,
+      "environmentally_hazardous": false,
+      "ems_number": "F-A, S-W",
+      "stowage_segregation": "Category A - ON DECK ONLY",
+
+      "labels_required": ["RADIOACTIVE III-YELLOW", "RADIOACTIVE II-YELLOW", "Type B package label", "UN3328"],
+      "marks_required": ["UN3328", "Consignor/Consignee labels"],
+      "placards_required": ["RADIOACTIVE placard", "UN3328 placard", "Transport Index: 8.5"]
+    }
+  ],
+
+  "package_details": {
+    "total_packages": 1,
+    "inner_packages": 5,
+    "package_types": ["Type B(U) Transport Container", "Overpack"],
+    "gross_weight": 3500,
+    "gross_weight_unit": "KG",
+    "net_weight": 2250,
+    "net_weight_unit": "KG"
+  },
+
+  "handling_info": {
+    "special_handling": [
+      "KEEP UPRIGHT AT ALL TIMES",
+      "DO NOT STACK",
+      "SEGREGATION FROM UNDEVELOPED PHOTOGRAPHIC FILM",
+      "EXCLUSIVE USE SHIPMENT",
+      "MAINTAIN 2M SEPARATION FROM OCCUPIED AREAS",
+      "REGULAR RADIATION MONITORING REQUIRED"
+    ],
+    "temperature_control": false,
+    "temperature_range": "Ambient",
+    "orientation_required": true,
+    "cargo_aircraft_only": false,
+    "state_variations": [],
+    "overpack_used": true,
+    "all_packed_one_overpack": true,
+    "exclusive_use": true
+  },
+
+  "emergency_info": {
+    "emergency_contact": "NRG Emergency Response",
+    "emergency_phone": "+31 224 56 4000",
+    "secondary_contact": "Nuclear Logistics International",
+    "secondary_phone": "+31 20 405 6000",
+    "erg_guide_number": "163",
+    "first_aid": null,
+    "fire_fighting": "EmS F-A",
+    "spill_response": "EmS S-W (Radioactive)"
+  },
+
+  "compliance_info": {
+    "iata_dgr_edition": null,
+    "imdg_code_amendment": "41-22",
+    "adr_version": "2023",
+    "dot_revision": null,
+    "iaea_ssr6_edition": "Rev. 1 (2018)",
+    "canadian_tdg": "SOR/2001-286",
+    "training_required": "IAEA Class 7 Transport, Valid through June 2026",
+    "competent_authority_approval": "NL/3065/B(U)F-96T, CA/3065/B(U)F-96T, NL-CA/RA/2024-00456"
+  },
+
+  "certifications": {
+    "shipper_declaration": "I hereby declare that the contents of this consignment are fully and accurately described by the proper shipping name and are classified, packaged, marked, labelled and placarded as required by the applicable international and national regulations.",
+    "signatory_name": "Dr. Jan van der Berg",
+    "signatory_title": "Radiation Protection Officer",
+    "signature_date": "2024-12-05",
+    "signature_place": "Petten, Netherlands",
+    "packed_according_to": "IAEA SSR-6, IMDG Code, ADR",
+    "shipper_certified": true
+  },
+
+  "aircraft_limitations": {
+    "passenger_aircraft_forbidden": false,
+    "cargo_aircraft_only": false,
+    "max_net_quantity_passenger": null,
+    "max_net_quantity_cargo": null
+  },
+
+  "sea_specific": {
+    "imdg_class": "7",
+    "flashpoint": null,
+    "ems_fire": "F-A",
+    "ems_spill": "S-W",
+    "stowage_category": "A (On deck only)",
+    "segregation_group": "Away from living quarters",
+    "container_packing_certificate": true,
+    "cpc_number": "CPC-2024-ROT-892567",
+    "cpc_date": "2024-12-08"
+  },
+
+  "competent_authority_approvals": [
+    {
+      "type": "Package Design",
+      "certificate_number": "NL/3065/B(U)F-96T",
+      "issuing_authority": "ANVS (Netherlands)"
+    },
+    {
+      "type": "Package Validation",
+      "certificate_number": "CA/3065/B(U)F-96T",
+      "issuing_authority": "CNSC (Canada)"
+    },
+    {
+      "type": "Bilateral Transport Approval",
+      "certificate_number": "NL-CA/RA/2024-00456",
+      "issuing_authority": "ANVS/CNSC Joint"
+    },
+    {
+      "type": "Special Form Certificate",
+      "certificate_number": "NL/306/S-96",
+      "issuing_authority": "ANVS (Netherlands)"
+    }
+  ],
+
+  "radiation_levels": {
+    "surface_level": "0.8 mSv/h (max)",
+    "level_at_1m": "0.085 mSv/h",
+    "level_at_2m_vehicle": "0.02 mSv/h",
+    "transport_index_total": 8.5,
+    "criticality_safety_index_total": 0
+  },
+
+  "container_info": {
+    "container_type": "20' ISO Tank Container (modified for RAM)",
+    "container_number": "NLRI-2024-001",
+    "seal_numbers": ["ANVS-2024-89567", "NRG-2024-45678"],
+    "nuclear_rated": true
+  },
+
+  "validation": {
+    "un_numbers_valid": true,
+    "proper_shipping_names_correct": true,
+    "packing_groups_valid": true,
+    "quantities_within_limits": true,
+    "declaration_complete": true,
+    "certification_signed": true,
+    "competent_authority_approvals_valid": true,
+    "container_packing_certificate_present": true,
+    "exclusive_use_confirmed": true
+  }
+}

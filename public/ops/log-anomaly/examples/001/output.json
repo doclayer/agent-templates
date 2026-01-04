@@ -1,0 +1,13 @@
+{
+  "anomaly_detected": "true",
+  "anomaly_type": "Database Connection Failure",
+  "severity": "Critical",
+  "start_time": "2024-01-15 14:30:01",
+  "end_time": "2024-01-15 14:32:01",
+  "duration": "2 minutes",
+  "error_count": "5",
+  "affected_services": "RequestHandler, PaymentService",
+  "root_cause": "Database connection pool exhausted",
+  "resolution": "Circuit breaker activated, auto-recovered",
+  "document_type": "log_anomaly_report"
+}

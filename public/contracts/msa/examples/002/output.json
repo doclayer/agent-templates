@@ -1,0 +1,392 @@
+{
+  "document_type": "msa",
+  "document_title": "Professional Services Agreement",
+  "effective_date": "2025-06-15",
+  "agreement_number": "PSA-2025-0892",
+
+  "parties": {
+    "service_provider": {
+      "name": "Strategic Consulting Partners LLP",
+      "type": "limited liability partnership",
+      "jurisdiction": "Delaware",
+      "address": "450 Park Avenue, 18th Floor, New York, NY 10022",
+      "defined_term": "Consultant"
+    },
+    "client": {
+      "name": "Midwest Manufacturing Corp.",
+      "type": "corporation",
+      "jurisdiction": "Ohio",
+      "address": "1200 Industrial Boulevard, Cleveland, OH 44114",
+      "defined_term": "Company"
+    }
+  },
+
+  "services_overview": {
+    "general_description": "Comprehensive operational transformation initiative including management consulting, operational improvement, and strategic advisory services",
+    "service_categories": [
+      "Operational assessment and diagnostic review",
+      "Process optimization and lean manufacturing implementation",
+      "Supply chain redesign and vendor management",
+      "Change management and organizational development",
+      "Technology roadmap and digital transformation planning"
+    ],
+    "excluded_services": [
+      "Legal, tax, or accounting advice",
+      "Recruitment or staffing services",
+      "IT system implementation"
+    ],
+    "sow_required": true,
+    "sow_process": "Services described in Exhibit A (Statement of Work)"
+  },
+
+  "term_termination": {
+    "initial_term": "18 months (estimated)",
+    "initial_term_years": 1.5,
+    "term_start": "2025-06-15",
+    "term_end": null,
+    "auto_renewal": false,
+    "renewal_term": null,
+    "renewal_notice_days": null,
+    "termination_for_convenience": true,
+    "convenience_notice_days": 45,
+    "termination_for_cause": {
+      "material_breach": true,
+      "cure_period_days": 30,
+      "bankruptcy": false,
+      "change_of_control": false
+    },
+    "effect_of_termination": "Consultant provides completed deliverables and work in progress; parties return confidential information within 10 days",
+    "survival_provisions": [
+      "Accrued rights and obligations"
+    ]
+  },
+
+  "pricing_payment": {
+    "pricing_model": "Hybrid - Fixed Fee and Time & Materials",
+    "rates": {
+      "rate_card_attached": false,
+      "hourly_rates": {
+        "senior_partner": "$750/hour",
+        "partner": "$600/hour",
+        "senior_manager": "$450/hour",
+        "manager": "$350/hour",
+        "consultant": "$275/hour"
+      },
+      "daily_rates": null,
+      "annual_increase": null
+    },
+    "project_fees": {
+      "phase_1_assessment": "$450,000",
+      "phase_2_design": "$675,000",
+      "phase_3_implementation": "$1,200,000 (estimated T&M)",
+      "phase_4_change_management": "$325,000",
+      "phase_5_knowledge_transfer": "$150,000",
+      "total_estimated": "$2,800,000"
+    },
+    "success_fee": {
+      "applicable": true,
+      "threshold": "$10,000,000 in operational savings within 24 months",
+      "rate": "5% of documented savings",
+      "cap": "$1,500,000"
+    },
+    "estimates": {
+      "binding": false,
+      "variance_allowed": null
+    },
+    "invoicing": {
+      "frequency": "Fixed fees per payment schedule; T&M monthly in arrears",
+      "invoice_timing": "Per Exhibit A schedule",
+      "detail_required": "Detailed time records for T&M; receipts for expenses over $100"
+    },
+    "payment": {
+      "payment_terms_days": 15,
+      "late_payment_interest": "18% per annum",
+      "disputed_invoice_process": null
+    },
+    "expenses": {
+      "reimbursable": true,
+      "pre_approval_required": false,
+      "expense_cap": null,
+      "markup_percentage": "None",
+      "airfare": "Economy (business for flights over 5 hours)",
+      "hotel": "Up to $350/night",
+      "meals": "Up to $100/day per person"
+    },
+    "taxes": {
+      "responsibility": null,
+      "tax_exempt": false
+    },
+    "termination_fee": "20% of remaining unpaid fixed fees plus wind-down costs"
+  },
+
+  "service_levels": {
+    "sla_included": false,
+    "sla_reference": null,
+    "key_metrics": [],
+    "service_credits": false,
+    "credit_calculation": null,
+    "credit_cap": null
+  },
+
+  "personnel": {
+    "key_personnel": {
+      "identified": true,
+      "individuals": [
+        {
+          "name": "James Morrison",
+          "title": "Senior Partner",
+          "role": "Project Sponsor"
+        },
+        {
+          "name": "Dr. Sarah Kim",
+          "title": "Partner",
+          "role": "Engagement Lead"
+        },
+        {
+          "name": "Michael Rodriguez",
+          "title": "Senior Manager",
+          "role": "Operations Lead"
+        }
+      ],
+      "removal_notice": "Prior written consent required except for termination of employment",
+      "replacement_approval": true
+    },
+    "subcontractors": {
+      "permitted": true,
+      "approval_required": true,
+      "pre_approved_list": "Exhibit B",
+      "liability_for_subs": null
+    },
+    "background_checks": false,
+    "training_requirements": null
+  },
+
+  "intellectual_property": {
+    "pre_existing_ip": {
+      "provider_retains": true,
+      "client_retains": true
+    },
+    "work_product": {
+      "ownership": "Company (upon payment in full)",
+      "work_for_hire": false,
+      "assignment": "Deliverables created specifically for Company shall be owned by Company upon payment"
+    },
+    "license_grants": {
+      "provider_to_client": "Perpetual, royalty-free, non-exclusive license to use Consultant IP embedded in deliverables for internal purposes",
+      "client_to_provider": null
+    },
+    "background_ip_license": "Perpetual, royalty-free, non-exclusive for internal use",
+    "joint_developments": "Improvements to Consultant methodologies owned by Consultant; Company receives perpetual license for internal use"
+  },
+
+  "confidentiality": {
+    "mutual": true,
+    "definition": "Proprietary or confidential information including financial data, business plans, customer/supplier information, manufacturing processes, trade secrets, personnel information, and Agreement terms",
+    "obligations": "Maintain in confidence; disclose only to those with need to know bound by confidentiality obligations",
+    "term_years": 7,
+    "trade_secrets_perpetual": true,
+    "return_destruction": "Return or destroy within 30 days of termination; certify destruction in writing"
+  },
+
+  "representations_warranties": {
+    "provider_warranties": [
+      "Services performed with degree of skill and care expected of leading management consulting firms",
+      "Full authority to enter into Agreement",
+      "Key Personnel have qualifications and experience represented",
+      "Deliverables are original work not infringing third-party rights",
+      "Compliance with all applicable laws"
+    ],
+    "service_warranty": {
+      "standard": "Degree of skill and care expected of leading management consulting firms",
+      "warranty_period_days": null,
+      "remedy": "Re-perform deficient work at no additional cost within 30 days"
+    },
+    "deliverable_warranty": {
+      "defect_free": false,
+      "conformance_to_specs": true,
+      "warranty_period": null
+    },
+    "disclaimers": [
+      "No implied warranties",
+      "No warranty of merchantability",
+      "No warranty of fitness for particular purpose",
+      "No warranty of particular business results"
+    ]
+  },
+
+  "indemnification": {
+    "provider_indemnifies": {
+      "ip_infringement": true,
+      "third_party_claims": false,
+      "negligence": true,
+      "breach": true,
+      "personal_injury": true
+    },
+    "client_indemnifies": {
+      "content_claims": true,
+      "third_party_claims": true,
+      "negligence": true
+    },
+    "indemnification_process": {
+      "notice_required": true,
+      "control_of_defense": "Indemnifying party",
+      "cooperation": "Cooperate as reasonably requested",
+      "settlement_approval": false
+    }
+  },
+
+  "limitation_of_liability": {
+    "cap": {
+      "amount": "Greater of 2x fees paid or $3,000,000",
+      "calculation": "Two times fees actually paid under Agreement",
+      "per_claim_vs_aggregate": "Total"
+    },
+    "exclusions_from_cap": [
+      "Breach of confidentiality",
+      "IP indemnification",
+      "Gross negligence or willful misconduct",
+      "Payment obligations"
+    ],
+    "consequential_damages": {
+      "excluded": true,
+      "types_excluded": [
+        "Consequential damages",
+        "Indirect damages",
+        "Incidental damages",
+        "Punitive damages",
+        "Special damages",
+        "Lost profits",
+        "Lost savings",
+        "Business interruption"
+      ]
+    },
+    "mutual": true
+  },
+
+  "insurance": {
+    "required": true,
+    "types": [
+      {
+        "type": "Professional Liability",
+        "minimum_coverage": "$10,000,000",
+        "per_occurrence": "$10,000,000",
+        "aggregate": "$10,000,000"
+      },
+      {
+        "type": "General Liability",
+        "minimum_coverage": "$2,000,000",
+        "per_occurrence": "$2,000,000",
+        "aggregate": "$5,000,000"
+      },
+      {
+        "type": "Workers' Compensation",
+        "minimum_coverage": "Statutory limits",
+        "per_occurrence": null,
+        "aggregate": null
+      },
+      {
+        "type": "Umbrella Liability",
+        "minimum_coverage": "$5,000,000",
+        "per_occurrence": null,
+        "aggregate": null
+      }
+    ],
+    "additional_insured": false,
+    "certificate_required": true
+  },
+
+  "data_protection": {
+    "data_processing_terms": false,
+    "gdpr_compliance": false,
+    "ccpa_compliance": false,
+    "data_security_requirements": null,
+    "breach_notification": {
+      "required": false,
+      "timeframe_hours": null
+    },
+    "data_return_deletion": null
+  },
+
+  "audit_rights": {
+    "financial_audit": false,
+    "security_audit": false,
+    "compliance_audit": false,
+    "frequency": null,
+    "notice_days": null,
+    "cost_responsibility": null
+  },
+
+  "governing_law": {
+    "jurisdiction": "Ohio",
+    "venue": "State or federal courts of Ohio",
+    "arbitration": false,
+    "arbitration_rules": null,
+    "jury_waiver": false,
+    "escalation": "Senior executives for 30 days",
+    "mediation": "Non-binding mediation under JAMS rules before litigation",
+    "attorneys_fees": "Prevailing party entitled"
+  },
+
+  "general_provisions": {
+    "entire_agreement": true,
+    "amendments": "In writing signed by authorized representatives of both parties",
+    "assignment": {
+      "permitted": false,
+      "consent_required": true,
+      "change_of_control": "May assign to affiliate or successor in merger"
+    },
+    "force_majeure": false,
+    "notices": "Overnight courier or certified mail; copy by email",
+    "severability": true,
+    "waiver": "Waiver of breach does not waive subsequent breach",
+    "counterparts": true,
+    "order_of_precedence": "Agreement > Exhibit A (SOW) > other exhibits"
+  },
+
+  "exhibits_attachments": [
+    {
+      "exhibit_id": "Exhibit A",
+      "title": "Statement of Work",
+      "description": "Detailed project plan, milestones, and payment schedule"
+    },
+    {
+      "exhibit_id": "Exhibit B",
+      "title": "Approved Subcontractors",
+      "description": "List of pre-approved subcontractors"
+    }
+  ],
+
+  "signatures": {
+    "provider_signed": true,
+    "provider_signatory": "Margaret O'Brien, Managing Partner",
+    "client_signed": true,
+    "client_signatory": "William Thompson, President and CEO",
+    "date_signed": "2025-06-15"
+  },
+
+  "risk_analysis": {
+    "risk_level": "low",
+    "key_risks": [
+      "Success fee tied to savings achievement"
+    ],
+    "favorable_terms": [
+      "Higher liability cap (2x fees or $3M)",
+      "Key personnel protections",
+      "Comprehensive professional liability insurance ($10M)",
+      "Clear deliverable acceptance process",
+      "Termination fee protection for Consultant"
+    ],
+    "unfavorable_terms": [
+      "20% termination fee if Client terminates for convenience"
+    ]
+  },
+
+  "validation": {
+    "parties_identified": true,
+    "services_defined": true,
+    "pricing_clear": true,
+    "term_specified": true,
+    "liability_addressed": true,
+    "ip_ownership_clear": true
+  }
+}

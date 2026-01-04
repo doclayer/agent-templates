@@ -1,0 +1,429 @@
+{
+  "type": "object",
+  "required": [
+    "document_type",
+    "statement_type",
+    "statement_date",
+    "account_info",
+    "account_summary",
+    "holdings",
+    "validation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "investment_statement",
+      "description": "Document type"
+    },
+    "statement_type": {
+      "type": "string",
+      "enum": [
+        "brokerage",
+        "ira",
+        "401k",
+        "529",
+        "trust"
+      ],
+      "description": "Statement type"
+    },
+    "statement_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Statement date"
+    },
+    "statement_period": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        }
+      },
+      "description": "Statement period"
+    },
+    "account_info": {
+      "type": "object",
+      "properties": {
+        "institution_name": {
+          "type": "string",
+          "description": "Institution name"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "account_type": {
+          "type": "string",
+          "description": "Account type"
+        },
+        "account_holder": {
+          "type": "string",
+          "description": "Account holder"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Tax id"
+        },
+        "advisor": {
+          "type": "string",
+          "description": "Advisor"
+        }
+      },
+      "description": "Account info"
+    },
+    "account_summary": {
+      "type": "object",
+      "properties": {
+        "beginning_value": {
+          "type": "string",
+          "description": "Beginning value"
+        },
+        "ending_value": {
+          "type": "string",
+          "description": "Ending value"
+        },
+        "net_change": {
+          "type": "string",
+          "description": "Net change"
+        },
+        "net_change_percent": {
+          "type": "string",
+          "description": "Net change percent"
+        },
+        "cash_balance": {
+          "type": "string",
+          "description": "Cash balance"
+        },
+        "margin_balance": {
+          "type": "string",
+          "description": "Margin balance"
+        },
+        "margin_equity": {
+          "type": "string",
+          "description": "Margin equity"
+        }
+      },
+      "description": "Account summary"
+    },
+    "activity_summary": {
+      "type": "object",
+      "properties": {
+        "deposits": {
+          "type": "string",
+          "description": "Deposits"
+        },
+        "withdrawals": {
+          "type": "string",
+          "description": "Withdrawals"
+        },
+        "transfers_in": {
+          "type": "string",
+          "description": "Transfers in"
+        },
+        "transfers_out": {
+          "type": "string",
+          "description": "Transfers out"
+        },
+        "dividends": {
+          "type": "string",
+          "description": "Dividends"
+        },
+        "interest": {
+          "type": "string",
+          "description": "Interest"
+        },
+        "capital_gains": {
+          "type": "string",
+          "description": "Capital gains"
+        },
+        "fees": {
+          "type": "string",
+          "description": "Fees"
+        }
+      },
+      "description": "Activity summary"
+    },
+    "holdings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Symbol"
+          },
+          "cusip": {
+            "type": "string",
+            "description": "Cusip"
+          },
+          "security_name": {
+            "type": "string",
+            "description": "Security name"
+          },
+          "security_type": {
+            "type": "string",
+            "description": "Security type"
+          },
+          "quantity": {
+            "type": "string",
+            "description": "Quantity"
+          },
+          "price": {
+            "type": "string",
+            "description": "Price"
+          },
+          "market_value": {
+            "type": "string",
+            "description": "Market value"
+          },
+          "cost_basis": {
+            "type": "string",
+            "description": "Cost basis"
+          },
+          "unrealized_gain_loss": {
+            "type": "string",
+            "description": "Unrealized gain loss"
+          },
+          "unrealized_gain_loss_percent": {
+            "type": "string",
+            "description": "Unrealized gain loss percent"
+          },
+          "yield": {
+            "type": "string",
+            "description": "Yield"
+          },
+          "annual_income": {
+            "type": "string",
+            "description": "Annual income"
+          },
+          "percent_of_portfolio": {
+            "type": "string",
+            "description": "Percent of portfolio"
+          }
+        }
+      },
+      "description": "Holdings"
+    },
+    "asset_allocation": {
+      "type": "object",
+      "properties": {
+        "stocks": {
+          "type": "object",
+          "description": "Stocks"
+        },
+        "bonds": {
+          "type": "object",
+          "description": "Bonds"
+        },
+        "cash": {
+          "type": "object",
+          "description": "Cash"
+        },
+        "alternatives": {
+          "type": "object",
+          "description": "Alternatives"
+        }
+      },
+      "description": "Asset allocation"
+    },
+    "transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "settlement_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Settlement date"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "symbol": {
+            "type": "string",
+            "description": "Symbol"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "quantity": {
+            "type": "string",
+            "description": "Quantity"
+          },
+          "price": {
+            "type": "string",
+            "description": "Price"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "fees_commissions": {
+            "type": "string",
+            "description": "Fees commissions"
+          }
+        }
+      },
+      "description": "Transactions"
+    },
+    "dividends_interest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "symbol": {
+            "type": "string",
+            "description": "Symbol"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "reinvested": {
+            "type": "boolean",
+            "description": "Reinvested"
+          }
+        }
+      },
+      "description": "Dividends interest"
+    },
+    "fees_charges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          }
+        }
+      },
+      "description": "Fees charges"
+    },
+    "retirement_specific": {
+      "type": "object",
+      "properties": {
+        "account_type": {
+          "type": "string",
+          "description": "Account type"
+        },
+        "contributions_ytd": {
+          "type": "string",
+          "description": "Contributions ytd"
+        },
+        "employer_match_ytd": {
+          "type": "string",
+          "description": "Employer match ytd"
+        },
+        "contribution_limit": {
+          "type": "string",
+          "description": "Contribution limit"
+        },
+        "remaining_contribution_room": {
+          "type": "string",
+          "description": "Remaining contribution room"
+        },
+        "rmd_required": {
+          "type": "boolean",
+          "description": "Rmd required"
+        },
+        "rmd_amount": {
+          "type": "string",
+          "description": "Rmd amount"
+        }
+      },
+      "description": "Retirement specific"
+    },
+    "tax_information": {
+      "type": "object",
+      "properties": {
+        "taxable_dividends": {
+          "type": "string",
+          "description": "Taxable dividends"
+        },
+        "qualified_dividends": {
+          "type": "string",
+          "description": "Qualified dividends"
+        },
+        "tax_exempt_interest": {
+          "type": "string",
+          "description": "Tax exempt interest"
+        },
+        "short_term_gains": {
+          "type": "string",
+          "description": "Short term gains"
+        },
+        "long_term_gains": {
+          "type": "string",
+          "description": "Long term gains"
+        },
+        "foreign_taxes_paid": {
+          "type": "string",
+          "description": "Foreign taxes paid"
+        }
+      },
+      "description": "Tax information"
+    },
+    "important_notices": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Important notices"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "holdings_sum_to_total": {
+          "type": "boolean",
+          "description": "Holdings sum to total"
+        },
+        "transactions_reconcile": {
+          "type": "boolean",
+          "description": "Transactions reconcile"
+        },
+        "account_info_complete": {
+          "type": "boolean",
+          "description": "Account info complete"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "additionalProperties": false
+}

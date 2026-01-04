@@ -1,0 +1,1 @@
+Example COVID-19 vaccination record with travel certification and booster doses. Demonstrates extraction of recent vaccine data with international certification requirements.

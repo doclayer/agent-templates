@@ -1,0 +1,164 @@
+{
+  "document_type": "tax_residency_certificate",
+  "certificate_type": "corporate",
+  "form_reference": "CERFA 5000",
+
+  "certificate_details": {
+    "certificate_number": "CERFA-DGFiP-2024-FR-789456123",
+    "issue_date": "2024-11-15",
+    "valid_from": "2024-01-01",
+    "valid_to": "2024-12-31",
+    "tax_year": "2024",
+    "purpose": "Treaty claim",
+    "dgfip_control_number": "2024-IFU-FR-789456"
+  },
+
+  "issuing_authority": {
+    "country": "France",
+    "country_code": "FR",
+    "authority_name": "Direction Generale des Finances Publiques",
+    "authority_division": "Service des Impots des Entreprises Paris 16eme Ouest",
+    "authority_address": "5 Rue Fresnel, 75016 Paris, France",
+    "contact": "+33 1 40 22 XX XX",
+    "email": "sie.paris16ouest@dgfip.finances.gouv.fr",
+    "signatory_name": "Isabelle MARTIN",
+    "signatory_title": "Inspectrice Principale des Finances Publiques"
+  },
+
+  "taxpayer_individual": {},
+
+  "taxpayer_entity": {
+    "legal_name": "GROUPE INVESTMENT PARTNERS SAS",
+    "trading_name": "",
+    "registration_number": "123 456 789",
+    "siren": "123 456 789",
+    "siret": "123 456 789 00015",
+    "tax_id": "FR 12 123456789",
+    "tax_id_type": "TVA Intracommunautaire",
+    "legal_form": "Societe par Actions Simplifiee (SAS)",
+    "date_of_incorporation": "",
+    "place_of_incorporation": "France",
+    "registered_address": {
+      "street": "18 Avenue Montaigne",
+      "city": "Paris",
+      "state_province": "",
+      "postal_code": "75008",
+      "country": "France"
+    }
+  },
+
+  "residency_status": {
+    "is_resident": true,
+    "residency_basis": "Constituted in France with effective management seat in France",
+    "residency_start_date": "",
+    "residency_articles": "Article 4 bis du Code general des impots, Article 4 de la Convention fiscale applicable"
+  },
+
+  "treaty_information": {
+    "treaty_country": "United Arab Emirates",
+    "treaty_reference": "Convention France-UAE signed 19 July 1989, modified 6 December 1993",
+    "treaty_effective_date": "1990-05-01",
+    "treaty_articles": "Article 10 (Dividends), Article 11 (Interest), Article 12 (Royalties), Article 7 (Business Profits)",
+    "income_types_covered": ["dividends", "interest", "royalties", "business_profits"],
+    "reduced_rates": {
+      "dividends": "0%",
+      "interest": "0%",
+      "royalties": "0%"
+    },
+    "dividend_participation_threshold": "10%",
+    "limitation_on_benefits_article": "Article 28"
+  },
+
+  "income_details": {
+    "estimated_total_2024": "12500000.00",
+    "currency": "EUR",
+    "breakdown": [
+      {
+        "type": "dividends",
+        "source": "GIP Middle East FZ-LLC",
+        "amount": "8000000.00"
+      },
+      {
+        "type": "royalties",
+        "description": "Trademark license royalties",
+        "amount": "3500000.00"
+      },
+      {
+        "type": "interest",
+        "description": "Intra-group loans",
+        "amount": "1000000.00"
+      }
+    ]
+  },
+
+  "group_structure": {
+    "ultimate_parent": "Groupe Investment Partners SAS (France)",
+    "subsidiary": "GIP Middle East FZ-LLC",
+    "subsidiary_jurisdiction": "DIFC, UAE",
+    "ownership_percentage": 100
+  },
+
+  "beneficial_owner_declaration": {
+    "is_beneficial_owner": true,
+    "not_collective_investment_fund": true,
+    "not_transparent_entity": true,
+    "no_permanent_establishment_in_source_country": true
+  },
+
+  "tax_status": {
+    "subject_to_corporate_tax": true,
+    "tax_rate": "25%",
+    "tax_regime": "Regime de droit commun de l'impot sur les societes",
+    "fiscal_year": "Calendar year",
+    "last_filed_balance_sheet": "2023-12-31"
+  },
+
+  "certification_text": {
+    "full_text": "Il est certifie que GROUPE INVESTMENT PARTNERS SAS est resident fiscal en France pour l'exercice fiscal 2024 au sens de l'article 4 bis du Code general des impots et de l'article 4 de la Convention fiscale applicable.",
+    "key_statements": [
+      "Tax resident of France",
+      "For tax year 2024",
+      "Eligible for treaty benefits under France-UAE Convention",
+      "Beneficial owner of income",
+      "No permanent establishment in UAE"
+    ]
+  },
+
+  "authentication": {
+    "signature_present": true,
+    "official_stamp_present": true,
+    "electronic_signature": true,
+    "electronic_signature_type": "Qualified electronic seal (eIDAS)",
+    "electronic_signature_reference": "DGFIP-SIE-PARIS16-2024-789456",
+    "apostille": true,
+    "apostille_details": "APO-2024-FR-456789, dated 18 November 2024, Procureur de la Republique pres le Tribunal judiciaire de Paris",
+    "notarization": false,
+    "embassy_attestation": false,
+    "verification_url": "https://www.impots.gouv.fr/verification",
+    "verification_code": "VERIF-2024-FR-789456123-XXXX"
+  },
+
+  "document_metadata": {
+    "generation_timestamp": "2024-11-15T14:32:15+01:00",
+    "sha256_hash": "8a7f...3c2e",
+    "languages": ["French", "English", "German"]
+  },
+
+  "legal_references": [
+    "Article 4 bis du Code general des impots",
+    "Article 46 ter de l'annexe III au Code general des impots",
+    "Instruction administrative BOI-INT-CVB-ARE-10-20",
+    "Convention fiscale France-EAU du 19 juillet 1989"
+  ],
+
+  "validation": {
+    "certificate_valid": true,
+    "within_validity_period": true,
+    "all_required_fields_present": true,
+    "tax_id_format_valid": true,
+    "apostille_present": true,
+    "electronic_signature_valid": true,
+    "beneficial_owner_declared": true,
+    "notes": ["Multi-language certificate", "Digitally signed with eIDAS qualified seal"]
+  }
+}

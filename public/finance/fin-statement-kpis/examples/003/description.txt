@@ -1,0 +1,1 @@
+Restated financial statement with prior period adjustments, discontinued operations, ASC 606 revenue recognition changes, and non-GAAP reconciliations. Demonstrates edge cases including negative revenue adjustments, inventory valuation corrections, comprehensive income components, adjusted EBITDA calculations, and comparison between restated and as-reported figures.

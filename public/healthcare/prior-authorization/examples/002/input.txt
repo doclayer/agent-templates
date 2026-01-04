@@ -1,0 +1,190 @@
+===============================================================================
+              PRIOR AUTHORIZATION DETERMINATION NOTICE
+                          ADVERSE DETERMINATION
+===============================================================================
+
+                        SUMMIT HEALTH INSURANCE
+                     Prior Authorization Department
+                     P.O. Box 12345, Chicago, IL 60601
+                     Phone: 1-800-555-AUTH | Fax: 1-800-555-1234
+
+===============================================================================
+                           DETERMINATION DETAILS
+===============================================================================
+
+Date of Notice: December 3, 2024
+Authorization Request Number: PA-2024-1128-92847
+Original Request Date: November 28, 2024
+Determination Date: December 3, 2024
+
+Decision: DENIED
+
+Urgency Classification: Standard
+Turnaround Time: 5 calendar days
+
+===============================================================================
+                           MEMBER INFORMATION
+===============================================================================
+
+Member Name: Linda Marie Thompson
+Member ID: SHI-998877665
+Date of Birth: 09/12/1965
+Group Number: GRP-TECHCORP-2024
+Plan Name: Summit Select HMO
+
+Address:
+789 Oak Boulevard, Apt 4B
+Evanston, IL 60201
+
+===============================================================================
+                      REQUESTING PROVIDER INFORMATION
+===============================================================================
+
+Provider Name: Dr. Michael Rodriguez, MD
+NPI: 5556667778
+Specialty: Rheumatology
+Practice Name: Chicago Rheumatology Specialists
+
+Address:
+250 East Superior Street, Suite 1500
+Chicago, IL 60611
+
+Phone: (312) 555-8900
+Fax: (312) 555-8901
+
+===============================================================================
+                       SERVICE REQUESTED & DENIED
+===============================================================================
+
+Service Type: Medication
+
+Medication Requested:
+  Drug Name: Humira (adalimumab)
+  Strength: 40mg/0.4mL
+  Dosage Form: Pre-filled pen
+  Quantity: 2 pens
+  Days Supply: 28 days
+  Refills: 12
+
+Diagnosis Codes:
+  Primary: M06.9 - Rheumatoid arthritis, unspecified
+
+Requested Start Date: December 10, 2024
+
+===============================================================================
+                           DENIAL INFORMATION
+===============================================================================
+
+Denial Reason Code: ST-001
+
+Denial Reason: Step Therapy Requirements Not Met
+
+Detailed Explanation:
+The requested medication, Humira (adalimumab), is a biologic disease-modifying
+antirheumatic drug (DMARD) that requires completion of step therapy with
+conventional DMARDs before coverage can be approved.
+
+Per Summit Health Insurance Medical Policy MP-RH-2024-003, coverage for
+biologic DMARDs requires:
+
+1. Trial and failure of methotrexate at therapeutic dose (15-25mg/week) for
+   at least 12 weeks, unless contraindicated
+2. Trial and failure of at least one other conventional DMARD (leflunomide,
+   sulfasalazine, or hydroxychloroquine) for at least 12 weeks
+
+Documentation Review:
+Medical records indicate patient has tried methotrexate for only 6 weeks at
+a dose of 10mg weekly. This does not meet the required 12-week trial at
+therapeutic dosing (15-25mg weekly).
+
+No documentation of trial with second conventional DMARD was provided.
+
+Clinical Rationale for Denial:
+Based on current evidence-based guidelines and medical policy, the standard
+of care for rheumatoid arthritis treatment begins with conventional DMARDs.
+Biologic agents are reserved for patients who have failed adequate trials
+of conventional therapy. The clinical documentation provided does not
+demonstrate that step therapy requirements have been fulfilled.
+
+Reviewing Physician:
+Name: Dr. Patricia Williams, MD, FACR
+Specialty: Rheumatology
+NPI: 1112223334
+
+Alternative Recommendation:
+Continue methotrexate therapy, increasing dose to 20-25mg weekly for a
+minimum of 12 weeks total. If inadequate response after therapeutic trial,
+resubmit authorization request with documentation of:
+- Duration of methotrexate at therapeutic dose
+- Disease activity measures (DAS28, CDAI)
+- Trial of second conventional DMARD if combination therapy attempted
+
+===============================================================================
+                         YOUR APPEAL RIGHTS
+===============================================================================
+
+You have the right to appeal this decision. Appeals must be filed within
+180 days of this notice.
+
+FIRST LEVEL APPEAL (Internal):
+- Submit in writing to the address below
+- Include any additional clinical documentation
+- Decision within 30 calendar days (standard) or 72 hours (expedited)
+
+Appeal Address:
+Summit Health Insurance - Appeals Department
+P.O. Box 54321
+Chicago, IL 60601
+
+Appeal Phone: 1-800-555-APPL (2775)
+Appeal Fax: 1-800-555-4321
+
+PEER-TO-PEER REVIEW:
+Your provider may request a peer-to-peer review to discuss this case with
+our Medical Director.
+P2P Scheduling Line: 1-800-555-P2PR (7277)
+Available Monday-Friday, 8:00 AM - 5:00 PM CT
+
+EXTERNAL REVIEW (Independent Review Organization):
+If your internal appeal is denied, you may request an external review by
+an independent third party. External review requests must be filed within
+4 months of receiving the final internal appeal decision.
+
+External Review Request Line: 1-800-555-EXTL (3985)
+
+Important Deadlines:
+- Internal Appeal Deadline: June 1, 2025 (180 days)
+- External Review: Within 4 months of final internal decision
+
+===============================================================================
+                       ADDITIONAL INFORMATION
+===============================================================================
+
+This determination was made based on:
+- Summit Health Insurance Medical Policy MP-RH-2024-003
+- ACR/EULAR Guidelines for Rheumatoid Arthritis Treatment 2021
+- Clinical documentation submitted with request
+
+If you have questions about this determination, please contact Member
+Services at 1-800-555-MEMB (6362).
+
+For assistance in a language other than English, or if you need help
+understanding this notice, please call 1-800-555-LANG.
+
+===============================================================================
+                         REGULATORY INFORMATION
+===============================================================================
+
+This notice is provided in accordance with applicable state and federal
+regulations. Summit Health Insurance complies with all ERISA requirements
+for self-funded plans and state insurance regulations for fully-insured
+plans.
+
+Plan Type: Fully-insured (subject to Illinois Department of Insurance)
+
+===============================================================================
+
+Notice ID: DN-2024-1203-92847-001
+Generated: December 3, 2024, 14:32:05 CST
+
+===============================================================================

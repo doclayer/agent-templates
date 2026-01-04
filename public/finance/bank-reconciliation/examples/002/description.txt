@@ -1,0 +1,1 @@
+Multi-account bank reconciliation spanning multiple currencies and reconciling items including interest, fees, and foreign exchange adjustments. Shows consolidation of various bank statement reconciliations.

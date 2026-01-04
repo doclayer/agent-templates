@@ -1,0 +1,230 @@
+{
+  "document_type": "delivery_note",
+  "document_subtype": "cmr",
+  "document_number": "CMR-2024-DE-FR-45892",
+  "document_date": "2024-11-15",
+
+  "sender": {
+    "name": "Maschinenbau Weber GmbH",
+    "address": {
+      "street": "Industriepark Sued 78",
+      "city": "Stuttgart",
+      "state_province": null,
+      "postal_code": "70565",
+      "country": "Germany"
+    },
+    "contact": "Hans Mueller",
+    "phone": "+49 711 8920 4500",
+    "email": "logistics@weber-maschinenbau.de"
+  },
+
+  "recipient": {
+    "name": "Equipements Industriels Lyon SAS",
+    "address": {
+      "street": "Zone Industrielle de Corbas, 45 Rue des Ateliers",
+      "city": "Corbas, Lyon",
+      "state_province": null,
+      "postal_code": "69960",
+      "country": "France"
+    },
+    "contact": "Pierre Dupont",
+    "phone": "+33 4 7890 5500",
+    "delivery_instructions": "Call 30 minutes before arrival"
+  },
+
+  "carrier_info": {
+    "carrier_name": "EuroTrans Spedition AG",
+    "driver_name": "Klaus Becker",
+    "vehicle_number": "FR-ET 4521",
+    "trailer_number": "FR-TR 8921",
+    "tracking_number": null
+  },
+
+  "shipment_details": {
+    "ship_date": "2024-11-15",
+    "ship_time": "06:00",
+    "expected_delivery_date": "2024-11-16",
+    "expected_delivery_time": null,
+    "service_type": "Standard",
+    "priority": "Normal"
+  },
+
+  "delivery_details": {
+    "delivery_date": "2024-11-16",
+    "delivery_time": "14:30",
+    "delivery_status": "Delivered",
+    "delivery_location": "Zone Industrielle de Corbas",
+    "delivery_attempt": 1,
+    "left_with": null
+  },
+
+  "items": [
+    {
+      "line_number": "1",
+      "item_number": null,
+      "description": "CNC Spindle Motor Assembly",
+      "quantity_ordered": 2,
+      "quantity_shipped": 2,
+      "quantity_received": 2,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "unit": "PCS",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Good"
+    },
+    {
+      "line_number": "2",
+      "item_number": null,
+      "description": "Control Panel Unit",
+      "quantity_ordered": 1,
+      "quantity_shipped": 1,
+      "quantity_received": 1,
+      "quantity_damaged": 1,
+      "quantity_short": 0,
+      "unit": "PCS",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Damaged"
+    },
+    {
+      "line_number": "3",
+      "item_number": null,
+      "description": "Precision Ball Screws Set",
+      "quantity_ordered": 1,
+      "quantity_shipped": 1,
+      "quantity_received": 1,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "unit": "SET",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Good"
+    },
+    {
+      "line_number": "4",
+      "item_number": null,
+      "description": "Servo Motors",
+      "quantity_ordered": 4,
+      "quantity_shipped": 4,
+      "quantity_received": 4,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "unit": "PCS",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Good"
+    },
+    {
+      "line_number": "5",
+      "item_number": null,
+      "description": "Mounting Hardware Kit",
+      "quantity_ordered": 2,
+      "quantity_shipped": 2,
+      "quantity_received": 2,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "unit": "KITS",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Good"
+    }
+  ],
+
+  "package_info": {
+    "total_packages": 6,
+    "package_types": ["Wooden Crates"],
+    "packages_received": 6,
+    "total_weight": 2450,
+    "weight_unit": "KG",
+    "total_volume": 8.5,
+    "volume_unit": "CBM"
+  },
+
+  "references": {
+    "order_number": "EIL-2024-FR-892",
+    "purchase_order": "EIL-2024-FR-892",
+    "sales_order": null,
+    "invoice_number": "MW-INV-2024-8921",
+    "asn_number": null,
+    "bill_of_lading": null,
+    "shipment_id": null
+  },
+
+  "receipt_confirmation": {
+    "received_by": "Pierre Dupont",
+    "signature_captured": true,
+    "signature_type": "Physical",
+    "printed_name": "Pierre Dupont",
+    "title_position": "Warehouse Manager",
+    "company_stamp": true,
+    "date_signed": "2024-11-16",
+    "time_signed": "14:45"
+  },
+
+  "condition_notes": {
+    "goods_condition": "Mixed",
+    "packaging_condition": "Damaged",
+    "damage_description": "Crate 3 (Control Panel Unit): External damage to wooden crate observed. Corner crushed approximately 15cm x 10cm. Internal inspection revealed minor cosmetic damage to control panel housing. Functionality not verified at time of delivery.",
+    "photos_taken": true,
+    "photo_count": 4,
+    "discrepancies": ["Crate 3 received with visible external damage"],
+    "shortages": [],
+    "overages": []
+  },
+
+  "exceptions": {
+    "exception_type": "Damage",
+    "exception_description": "Crate 3 (Control Panel Unit) received with visible external damage. Corner crushed. Internal cosmetic damage noted.",
+    "reported_to": "EuroTrans Spedition AG",
+    "exception_date": "2024-11-16",
+    "claim_filed": true,
+    "claim_number": "CLM-2024-ET-DE-FR-002"
+  },
+
+  "cmr_specific": {
+    "cmr_number": "CMR-2024-DE-FR-45892",
+    "sender_instructions": "Handle with extreme care, Keep dry and protected, Do not stack, Temperature: Ambient (15-25C), Notify consignee 1 hour before delivery",
+    "payment_instructions": "Freight Prepaid",
+    "goods_nature": "Industrial CNC Machine Components",
+    "adr_class": null,
+    "customs_info": null,
+    "successive_carriers": [],
+    "reservations": "Crate 3 received with visible external damage. Contents to be inspected. Damage noted before signing."
+  },
+
+  "timestamps": {
+    "created_date": null,
+    "dispatched_date": "2024-11-15 06:00",
+    "in_transit_date": null,
+    "out_for_delivery_date": null,
+    "delivered_date": "2024-11-16 14:30",
+    "confirmed_date": "2024-11-16 14:45"
+  },
+
+  "special_services": {
+    "signature_required": true,
+    "age_verification": false,
+    "id_checked": false,
+    "temperature_monitored": false,
+    "temperature_reading": null,
+    "white_glove": false,
+    "installation": false,
+    "return_pickup": false
+  },
+
+  "return_info": {
+    "returns_included": false,
+    "return_items": [],
+    "return_reason": null,
+    "return_authorization": null
+  },
+
+  "validation": {
+    "document_complete": true,
+    "quantities_match": true,
+    "signature_present": true,
+    "delivery_confirmed": true,
+    "exceptions_documented": true
+  }
+}

@@ -1,0 +1,63 @@
+UNITED STATES DISTRICT COURT
+NORTHERN DISTRICT OF CALIFORNIA
+SAN JOSE DIVISION
+
+MARTINEZ TECHNOLOGIES, INC.,
+    Plaintiff,
+                                        Case No. 5:23-cv-04521-EJD
+v.
+
+QUANTUM SOLUTIONS GROUP, LLC,
+    Defendant.
+
+MEMORANDUM OPINION AND ORDER GRANTING PLAINTIFF'S MOTION FOR SUMMARY JUDGMENT
+
+Before the Court is Plaintiff Martinez Technologies, Inc.'s Motion for Summary Judgment on its breach of contract claim against Defendant Quantum Solutions Group, LLC. Having considered the parties' submissions, the evidence in the record, and the applicable law, the Court GRANTS Plaintiff's motion.
+
+I. BACKGROUND
+
+On March 15, 2021, Martinez Technologies, Inc. ("Martinez") and Quantum Solutions Group, LLC ("Quantum") entered into a Master Services Agreement (the "Agreement") whereby Quantum agreed to provide cloud infrastructure services to Martinez for a term of three years. Section 4.3 of the Agreement required Quantum to maintain a minimum service uptime of 99.9% and to provide Martinez with detailed monthly performance reports by the fifth business day of each month.
+
+Beginning in September 2022, Quantum failed to deliver the required monthly performance reports on time. In November 2022, Martinez documented seventeen separate incidents where Quantum's service uptime fell below the contractual threshold, including a critical 48-hour outage on November 12-14, 2022, that caused Martinez to lose access to mission-critical applications.
+
+Despite written notice of these deficiencies sent on December 1, 2022, and a 30-day cure period provided under Section 12.2 of the Agreement, Quantum failed to remedy its performance failures. Martinez terminated the Agreement on January 15, 2023, and subsequently filed this action seeking damages for breach of contract.
+
+II. LEGAL STANDARD
+
+Summary judgment is appropriate when "the movant shows that there is no genuine dispute as to any material fact and the movant is entitled to judgment as a matter of law." Fed. R. Civ. P. 56(a). The Court must view the evidence in the light most favorable to the nonmoving party. Anderson v. Liberty Lobby, Inc., 477 U.S. 242, 255 (1986).
+
+III. DISCUSSION
+
+A. Breach of Contract Elements
+
+Under California law, to prevail on a breach of contract claim, a plaintiff must prove: (1) the existence of a contract; (2) plaintiff's performance or excuse for nonperformance; (3) defendant's breach; and (4) resulting damages. Oasis West Realty, LLC v. Goldman, 51 Cal. 4th 811, 821 (2011).
+
+B. Application
+
+1. Existence of Contract
+
+The undisputed evidence establishes that the parties entered into a valid and enforceable Master Services Agreement on March 15, 2021. Both parties have stipulated to the authenticity and enforceability of this Agreement.
+
+2. Plaintiff's Performance
+
+Martinez has demonstrated through sworn declarations and documentary evidence that it performed all material obligations under the Agreement, including timely payment of all invoices totaling $847,500 during the contract period.
+
+3. Defendant's Breach
+
+The record conclusively establishes that Quantum breached the Agreement in two material respects. First, Quantum failed to deliver monthly performance reports as required by Section 4.3. The undisputed evidence shows that from September 2022 through January 2023, Quantum delivered zero of the five required monthly reports on time. Second, Quantum failed to maintain the required 99.9% service uptime, with documented uptime falling to 94.7% in November 2022 alone. See Restatement (Second) of Contracts Section 241 (1981) (factors in determining whether breach is material).
+
+4. Damages
+
+Martinez has presented unrebutted expert testimony establishing damages of $1,250,000, consisting of: (a) $450,000 in direct costs from the November 2022 outage; (b) $525,000 in migration costs to a replacement provider; and (c) $275,000 in lost productivity. See GHK Associates v. Mayer Group, Inc., 224 Cal. App. 3d 856, 873 (1990) (consequential damages recoverable where foreseeable at time of contracting).
+
+IV. CONCLUSION
+
+For the foregoing reasons, Plaintiff's Motion for Summary Judgment is GRANTED. Plaintiff Martinez Technologies, Inc. is awarded damages in the amount of $1,250,000 against Defendant Quantum Solutions Group, LLC, plus pre-judgment interest at the legal rate from January 15, 2023. Defendant shall also pay Plaintiff's reasonable attorneys' fees and costs as provided under Section 15.4 of the Agreement, with the amount to be determined upon proper application.
+
+IT IS SO ORDERED.
+
+Dated: June 28, 2024
+
+_________________________________
+HON. EDWARD J. DAVILA
+United States District Judge

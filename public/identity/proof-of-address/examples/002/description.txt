@@ -1,0 +1,1 @@
+UK bank statement showing address and account holder name for KYC verification. Tests extraction of address from financial statements for international proof-of-address scenarios.

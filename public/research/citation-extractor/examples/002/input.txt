@@ -1,0 +1,15 @@
+REFERENCES
+
+[1] K. Nakamura and T. Yoshida, "Efficient GPU implementations of graph neural networks," IEEE Trans. Parallel Distrib. Syst., vol. 34, no. 8, pp. 2145-2158, Aug. 2023, doi: 10.1109/TPDS.2023.3287654.
+
+[2] OpenAI, "GPT-4 technical report," 2023. [Online]. Available: https://arxiv.org/abs/2303.08774
+
+[3] M. Brown, Machine Learning for Beginners, 2nd ed. New York, NY, USA: Academic Press, 2022, pp. 100-250.
+
+[4] Data incomplete - Author unknown. "Title possibly: Neural networks in 2024" Some Journal 2024.
+
+[5] L. Garcia, "Quantum computing applications in drug discovery," presented at Int. Conf. Quantum Computing, Barcelona, Spain, Mar. 15-17, 2024.
+
+[6] S. Kim and J. Lee. Natural Language Processing with Python (Version 3.2) [Software]. GitHub. 2023. Available: https://github.com/nlp-team/nlp-python
+
+[7] European Patent Office, "Method for real-time anomaly detection in IoT networks," EU Patent 3 845 621, Jul. 2023.

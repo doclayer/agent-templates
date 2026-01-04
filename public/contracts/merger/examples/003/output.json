@@ -1,0 +1,174 @@
+{
+  "document_type": "merger_agreement",
+  "transaction_type": "asset_acquisition",
+  "effective_date": "2025-09-01",
+
+  "parties": {
+    "acquirer": {
+      "name": "PrecisionTech Manufacturing, Inc. (SpinCo)",
+      "jurisdiction": "Delaware"
+    },
+    "target": {
+      "name": "Consolidated Industrial Holdings, Inc. (Parent) - Precision Business Division",
+      "jurisdiction": "Delaware"
+    },
+    "merger_sub": {
+      "name": "N/A - Carve-out/Spin-off structure with Contribution and Distribution",
+      "type": "Direct"
+    }
+  },
+
+  "transaction_structure": {
+    "structure": "Stock purchase",
+    "surviving_entity": "PrecisionTech Manufacturing, Inc. (SpinCo) as independent publicly traded company",
+    "effect_of_merger": "Parent contributes Precision Business Assets to SpinCo in exchange for all SpinCo Common Stock (Type D reorganization), then distributes SpinCo shares to Parent stockholders pro rata (Section 355 tax-free distribution). SpinCo operates Precision Business independently; Parent retains other businesses."
+  },
+
+  "consideration": {
+    "total_consideration": "Pro rata stock distribution to Parent stockholders; no cash consideration. SpinCo equity value approximately $1 billion based on carved-out financials.",
+    "per_share_price": "0.25 shares of SpinCo Common Stock per share of Parent Common Stock (1:4 distribution ratio)",
+    "consideration_type": "Stock",
+    "stock_consideration": {
+      "exchange_ratio": "1:4 (one SpinCo share for every four Parent shares)",
+      "fixed_vs_floating": "Fixed",
+      "collar": null
+    },
+    "earnout": {
+      "applicable": true,
+      "structure": "Contingent Value Rights (CVRs) attached to SpinCo shares: Milestone 1: $1.00/CVR if 2026 Adjusted EBITDA exceeds $150M; Milestone 2: additional $1.50/CVR if 2027 Adjusted EBITDA exceeds $175M",
+      "maximum": "$2.50 per CVR",
+      "period": "24 months from Distribution Date"
+    },
+    "adjustments": {
+      "working_capital": true,
+      "net_debt": true,
+      "calculation": "Target Net Working Capital: $85M (adjustment if differs by >$5M); Target Net Debt: $175M (cash transfer adjusted to achieve target). Determination within 90 days post-Distribution per Schedule 4.6."
+    }
+  },
+
+  "treatment_of_securities": {
+    "common_stock": "Parent Common Stock remains outstanding; Parent stockholders receive SpinCo shares at 1:4 ratio. Cash in lieu of fractional shares.",
+    "preferred_stock": "None outstanding",
+    "options": "Parent options/SARs adjusted using pre/post Distribution stock price ratio to preserve economic value",
+    "warrants": "N/A",
+    "restricted_stock": "Holders receive additional shares to reflect Distribution value; RSUs converted into RSUs of both Parent and SpinCo proportionally"
+  },
+
+  "representations_warranties": {
+    "target_reps": [
+      "Organization and good standing of Parent and subsidiaries",
+      "Authority to execute Agreement",
+      "No conflicts with organizational documents or contracts",
+      "Good title to Precision Business Assets free of liens (except disclosed)",
+      "Carved-out financial statements fairly present financial condition",
+      "No undisclosed material liabilities",
+      "Intellectual property ownership or rights",
+      "Compliance with applicable laws",
+      "Material contracts valid and in force",
+      "No material pending or threatened litigation",
+      "No material environmental violations or liabilities not disclosed",
+      "Complete and accurate employee lists",
+      "All tax returns filed and taxes paid"
+    ],
+    "acquirer_reps": [
+      "Organization under Delaware law",
+      "Authority to execute Agreement",
+      "Capitalization as set forth in Agreement",
+      "SEC filings (Form 10) accurate and complete"
+    ],
+    "survival": "General representations: 18 months. Fundamental representations (organization, authority, capitalization): indefinite. Tax matters: statute of limitations plus 60 days. Environmental: 7 years.",
+    "disclosure_schedules": "Parent delivered disclosure schedules with exceptions to representations"
+  },
+
+  "covenants": {
+    "conduct_of_business": "Operate Precision Business in ordinary course; no material acquisitions/dispositions; no material contracts outside ordinary course; preserve customer/supplier relationships; no compensation changes outside ordinary course",
+    "no_shop": {
+      "present": false,
+      "exceptions": "Not applicable - spin-off transaction"
+    },
+    "go_shop": {
+      "present": false,
+      "period_days": null
+    },
+    "employee_matters": "Approximately 2,800 employees transfer to SpinCo; substantially comparable compensation and benefits for 12 months; full service credit for Parent tenure; SpinCo responsible for post-Distribution severance",
+    "access_to_information": "Reasonable access to records for regulatory, litigation, tax, and operational purposes. Transition Services for up to 24 months at cost plus 5% markup."
+  },
+
+  "conditions_to_closing": {
+    "mutual_conditions": [
+      "No court order or injunction prohibiting Distribution",
+      "SEC effectiveness of SpinCo Form 10",
+      "NYSE listing approval for SpinCo (symbol PTEC)",
+      "IRS private letter ruling or tax opinion confirming Section 355 qualification",
+      "Execution of ancillary agreements (TSA, TMA, EMA, IP Agreement)",
+      "SpinCo debt refinancing completed"
+    ],
+    "acquirer_conditions": [
+      "N/A - SpinCo is newly formed subsidiary"
+    ],
+    "target_conditions": [
+      "Parent Board final approval",
+      "No material adverse change in Precision Business",
+      "Solvency opinion for Parent and SpinCo post-Distribution",
+      "Separation of shared IT systems substantially complete"
+    ],
+    "regulatory_approvals": {
+      "hsr": false,
+      "other_antitrust": [],
+      "cfius": false,
+      "industry_specific": []
+    },
+    "shareholder_approval": {
+      "target_approval": false,
+      "acquirer_approval": false,
+      "threshold": "No stockholder vote required (Distribution authorized by Board under Delaware law)"
+    },
+    "financing_condition": true,
+    "mac_out": true
+  },
+
+  "termination": {
+    "termination_rights": [
+      "Mutual written consent",
+      "Parent sole discretion at any time prior to Distribution",
+      "Condition cannot be reasonably satisfied by Outside Date",
+      "Automatic if Distribution not completed by March 31, 2026"
+    ],
+    "termination_fee": {
+      "target_fee": "Not applicable (Parent owns SpinCo)",
+      "acquirer_fee": "Not applicable",
+      "trigger_events": [
+        "No termination fees in spin-off structure"
+      ]
+    },
+    "expense_reimbursement": "Each party bears own costs if terminated",
+    "specific_performance": true
+  },
+
+  "closing": {
+    "closing_date": "Distribution Date: November 15, 2025, or such other date as Parent determines",
+    "outside_date": "2026-03-31",
+    "extension_rights": "Parent may extend Outside Date by up to 90 days if only regulatory approvals or SEC effectiveness outstanding"
+  },
+
+  "indemnification": {
+    "survival_period": "General: 18 months. Fundamental: indefinite. Tax: statute of limitations + 60 days. Environmental: 7 years.",
+    "indemnification_cap": "$100 million (approximately 10% of Precision Business equity value); no cap for fundamental representations and fraud",
+    "basket_deductible": "$10 million aggregate deductible; $500,000 per-claim threshold; first dollar recovery above deductible",
+    "escrow": {
+      "amount": "Not applicable (SpinCo is independent company)",
+      "term": null,
+      "release": null
+    },
+    "rw_insurance": true
+  },
+
+  "governing_law": "State of Delaware",
+  "dispute_resolution": "Litigation",
+
+  "signatures": {
+    "acquirer_signed": true,
+    "target_signed": true,
+    "date_signed": "2025-09-01"
+  }
+}

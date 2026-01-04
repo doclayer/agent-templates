@@ -1,0 +1,251 @@
+{
+  "document_type": "bank_reconciliation",
+  "reconciliation_date": "2025-01-08",
+  "prepared_by": "Chen Wei",
+  "reviewed_by": "Maria Santos",
+  "account_info": {
+    "company_name": "GlobalTrade Partners LLC",
+    "bank_name": "HSBC International",
+    "account_number": "XXXX-7892",
+    "account_type": "Multi-Currency Operating Account",
+    "currency": "USD (with EUR and GBP sub-accounts)"
+  },
+  "bank_statement": {
+    "statement_date": "2024-12-31",
+    "beginning_balance": "$345,678.90",
+    "total_deposits": "$567,890.45",
+    "total_withdrawals": "$478,234.56",
+    "ending_balance": "$435,334.79",
+    "multi_currency_balances": {
+      "usd_balance": "$435,334.79",
+      "eur_balance": "EUR 98,500.00 ($106,380.00 USD)",
+      "gbp_balance": "GBP 52,800.00 ($67,056.00 USD)",
+      "combined_usd_balance": "$608,770.79"
+    }
+  },
+  "book_balance": {
+    "general_ledger_balance": "$612,445.29",
+    "as_of_date": "2024-12-31",
+    "prior_period_adjustment": {
+      "description": "December 2023 bank charge not recorded",
+      "amount": "$125.00"
+    }
+  },
+  "reconciliation": {
+    "starting_point": "Bank balance",
+    "adjustments_to_bank": {
+      "deposits_in_transit": {
+        "total": "$82,024.50",
+        "items": [
+          {
+            "date": "2024-12-28",
+            "description": "Wire from EUR customer (converted)",
+            "amount": "$45,678.00"
+          },
+          {
+            "date": "2024-12-30",
+            "description": "ACH from domestic customer",
+            "amount": "$23,456.00"
+          },
+          {
+            "date": "2024-12-31",
+            "description": "Year-end customer payment",
+            "amount": "$12,890.50"
+          }
+        ]
+      },
+      "outstanding_checks": {
+        "total": "$29,350.00",
+        "items": [
+          {
+            "check_number": "8901",
+            "date": "2024-12-15",
+            "payee": "Vendor (USD)",
+            "amount": "$8,450.00"
+          },
+          {
+            "check_number": "8912",
+            "date": "2024-12-22",
+            "payee": "Supplier (EUR converted)",
+            "amount": "$12,340.00"
+          },
+          {
+            "check_number": "8915",
+            "date": "2024-12-28",
+            "payee": "Contractor",
+            "amount": "$5,670.00"
+          },
+          {
+            "check_number": "8918",
+            "date": "2024-12-30",
+            "payee": "Utilities",
+            "amount": "$2,890.00"
+          }
+        ]
+      },
+      "bank_errors": {
+        "total": "$250.00",
+        "items": [
+          "Bank incorrectly debited account for another customer's wire transfer fee - to be credited back"
+        ]
+      },
+      "fx_adjustments": {
+        "eur_unrealized_loss": "-$2,450.00",
+        "gbp_unrealized_gain": "$1,890.00",
+        "net_fx_adjustment": "-$560.00"
+      },
+      "adjusted_bank_balance": "$661,135.29"
+    },
+    "adjustments_to_books": {
+      "bank_charges": {
+        "total": "$290.00",
+        "items": [
+          {
+            "date": "2024-12-31",
+            "description": "Monthly maintenance",
+            "amount": "$75.00"
+          },
+          {
+            "date": "2024-12-31",
+            "description": "Wire transfer fees (3 wires)",
+            "amount": "$90.00"
+          },
+          {
+            "date": "2024-12-31",
+            "description": "FX conversion fees",
+            "amount": "$125.00"
+          }
+        ]
+      },
+      "interest_earned": "$234.00",
+      "nsf_checks": {
+        "total": "$1,245.00",
+        "items": [
+          {
+            "date": "2024-12-31",
+            "from": "ABC Corp",
+            "amount": "$1,245.00"
+          }
+        ]
+      },
+      "electronic_collections": "$48,500.00",
+      "electronic_payments": "$1,394.00",
+      "fx_gains_losses": {
+        "gbp_gain": "$1,890.00",
+        "eur_loss": "-$2,450.00"
+      },
+      "prior_period_adjustment": "$125.00",
+      "book_errors": {
+        "total": "$90.00",
+        "items": [
+          "Transposition error on Check #8905: recorded as $3,560 instead of $3,650"
+        ]
+      },
+      "adjusted_book_balance": "$661,135.29"
+    }
+  },
+  "reconciled_balance": {
+    "adjusted_bank_balance": "$661,135.29",
+    "adjusted_book_balance": "$661,135.29",
+    "difference": "$0.00",
+    "reconciled": true
+  },
+  "outstanding_items_aging": {
+    "current_0_30_days": "$29,350.00",
+    "aged_31_60_days": "$0.00",
+    "aged_61_90_days": "$0.00",
+    "aged_over_90_days": "$0.00"
+  },
+  "fx_exposure": {
+    "eur_exposure": "$106,380.00",
+    "gbp_exposure": "$67,056.00",
+    "total_non_usd_exposure": "$173,436.00",
+    "percentage_of_total_cash": "26.2%"
+  },
+  "required_journal_entries": [
+    {
+      "description": "Record Interest Income",
+      "debit_account": "Cash - Operating (1015)",
+      "debit_amount": "$234.00",
+      "credit_account": "Interest Income (4100)",
+      "credit_amount": "$234.00"
+    },
+    {
+      "description": "Record FX Gain",
+      "debit_account": "Cash - Operating (1015)",
+      "debit_amount": "$1,890.00",
+      "credit_account": "FX Gain (4200)",
+      "credit_amount": "$1,890.00"
+    },
+    {
+      "description": "Record FX Loss",
+      "debit_account": "FX Loss (6300)",
+      "debit_amount": "$2,450.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$2,450.00"
+    },
+    {
+      "description": "Record Bank Charges",
+      "debit_account": "Bank Service Charges (6100)",
+      "debit_amount": "$290.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$290.00"
+    },
+    {
+      "description": "Record Prior Period Adjustment",
+      "debit_account": "Retained Earnings (3000)",
+      "debit_amount": "$125.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$125.00"
+    },
+    {
+      "description": "Record NSF Check",
+      "debit_account": "Accounts Receivable (1200)",
+      "debit_amount": "$1,245.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$1,245.00"
+    },
+    {
+      "description": "Record Intercompany Collection",
+      "debit_account": "Cash - Operating (1015)",
+      "debit_amount": "$48,500.00",
+      "credit_account": "Intercompany Receivable (1300)",
+      "credit_amount": "$48,500.00"
+    },
+    {
+      "description": "Record Insurance Payment",
+      "debit_account": "Prepaid Insurance (1400)",
+      "debit_amount": "$1,850.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$1,850.00"
+    },
+    {
+      "description": "Record Software Refund",
+      "debit_account": "Cash - Operating (1015)",
+      "debit_amount": "$456.00",
+      "credit_account": "Software Expense (6400)",
+      "credit_amount": "$456.00"
+    },
+    {
+      "description": "Correct Transposition Error",
+      "debit_account": "Accounts Payable (2000)",
+      "debit_amount": "$90.00",
+      "credit_account": "Cash - Operating (1015)",
+      "credit_amount": "$90.00"
+    }
+  ],
+  "approvals": {
+    "prepared_date": "2025-01-08",
+    "prepared_signature": true,
+    "reviewed_date": "2025-01-09",
+    "reviewed_signature": true
+  },
+  "validation": {
+    "balances_reconcile": true,
+    "outstanding_items_listed": true,
+    "adjustments_documented": true,
+    "approvals_present": true,
+    "multi_currency_handled": true,
+    "prior_period_adjustment_disclosed": true
+  }
+}

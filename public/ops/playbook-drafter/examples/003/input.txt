@@ -1,0 +1,68 @@
+SERVICE DOCUMENTATION: legacy-billing-system
+
+Last Updated: 2019-04-15 (WARNING: MAY BE OUTDATED)
+
+Service: billing-monolith-v1
+Owner: [DEPARTED] Tom Wilson (tom.wilson@company.com - no longer with company)
+On-call: Unknown - rotation may have been deprecated
+
+NOTE FROM NEW TEAM LEAD:
+I inherited this system 2 months ago. This is all the documentation I could find.
+Most of the original team has left. Proceed with caution.
+
+---
+
+WHAT WE KNOW:
+
+Technology Stack (probably):
+- Java 8 (or maybe 11? unsure)
+- Oracle Database (connection string lost)
+- Some kind of message queue? RabbitMQ or ActiveMQ
+- Deployed on bare metal servers in datacenter
+
+Dependencies (unverified):
+- Connects to something called "customer-db-prod"
+- May integrate with legacy ERP system (SAP?)
+- Possibly has Stripe integration for newer features
+
+Critical Metrics:
+- Not instrumented for modern monitoring
+- Some JMX metrics exposed on port ???
+- No Prometheus/Datadog integration
+
+Common Issues (tribal knowledge from old Slack messages):
+1. "It crashes sometimes on the 1st of the month" - billing runs?
+2. "Restart the thing if it hangs" - unclear what "the thing" is
+3. "Don't deploy on Fridays" - no explanation provided
+4. Someone mentioned "check the logs in /var/log/billing" but servers have been reimaged
+
+Recovery Procedures:
+- No documented restart command
+- No known failover process
+- Backups: supposedly run nightly but backup location unknown
+
+Health Check:
+- Maybe /health endpoint? Or /ping? Or /status?
+- Port unknown (8080? 8443? 9000?)
+
+Contacts:
+- Previous owner: gone
+- Original developer: retired
+- DBA who knew the system: moved to different company
+- Maybe Sarah in Finance knows how to read the output?
+
+Infrastructure:
+- Physical servers in rack 42? Or maybe moved to cloud?
+- IP addresses in old wiki (wiki is now offline)
+
+SLO:
+- None defined
+- "It's critical because billing" - per leadership
+
+Known Risks:
+- Single point of failure
+- No documentation
+- No tests
+- No active development budget
+- Java version may be EOL
+- Oracle license status unclear

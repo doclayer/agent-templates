@@ -1,0 +1,34 @@
+PRIVACY POLICY
+==============
+
+QuickServe Mobile App
+Version 2.1
+
+About This Policy
+-----------------
+This privacy policy explains how we handle your information when you use our app.
+
+What We Collect
+---------------
+When you use QuickServe, we may collect:
+- Your email address when you sign up
+- Order history and preferences
+- Location when you search for nearby restaurants
+
+How We Use Your Data
+--------------------
+We use your information to:
+- Process your food orders
+- Send you order confirmations
+- Show you nearby restaurants
+- Improve our service
+
+Contact Us
+----------
+If you have questions, email us at: help@quickserve.io
+
+Changes to This Policy
+----------------------
+We may update this policy from time to time. Check back regularly for updates.
+
+Last Updated: November 2023

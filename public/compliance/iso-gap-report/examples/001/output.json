@@ -1,0 +1,322 @@
+{
+  "organization": "Meridian Financial Technologies Ltd",
+  "assessment_date": "2024-04-15",
+  "iso_standard_version": "ISO 27001:2022",
+  "assessor_name": "Sarah Chen, CISM, ISO 27001 Lead Auditor",
+  "assessor_organization": "SecureAudit Partners LLP",
+  "scope": "Information Security Management System (ISMS) for core banking platform operations, including data centers in London and Frankfurt, and all supporting IT infrastructure and personnel",
+  "controls_total": 93,
+  "controls_implemented": 65,
+  "controls_partially_implemented": 8,
+  "controls_not_implemented": 20,
+  "controls_not_applicable": 0,
+  "compliance_score": 0.78,
+  "category_scores": {
+    "organizational": 0.81,
+    "people": 0.88,
+    "physical": 0.89,
+    "technological": 0.62
+  },
+  "missing_controls": [
+    {
+      "control_id": "A.5.7",
+      "control_name": "Threat intelligence",
+      "category": "Organizational",
+      "priority": "HIGH",
+      "evidence_required": ["Threat intelligence feeds", "Analysis procedures", "Integration with security operations"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.5.23",
+      "control_name": "Information security for use of cloud services",
+      "category": "Organizational",
+      "priority": "HIGH",
+      "evidence_required": ["Cloud security policy", "Vendor assessments", "Shared responsibility matrix"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.5.30",
+      "control_name": "ICT readiness for business continuity",
+      "category": "Organizational",
+      "priority": "MEDIUM",
+      "evidence_required": ["Business continuity plan", "ICT recovery procedures", "Test results"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.5.35",
+      "control_name": "Independent review of information security",
+      "category": "Organizational",
+      "priority": "MEDIUM",
+      "evidence_required": ["Independent audit reports", "Review schedule"],
+      "remediation_effort": "LOW"
+    },
+    {
+      "control_id": "A.5.36",
+      "control_name": "Compliance with policies, rules and standards",
+      "category": "Organizational",
+      "priority": "LOW",
+      "evidence_required": ["Compliance review records", "Exception management process"],
+      "remediation_effort": "LOW"
+    },
+    {
+      "control_id": "A.6.3",
+      "control_name": "Information security awareness, education and training",
+      "category": "People",
+      "priority": "MEDIUM",
+      "evidence_required": ["Training program", "Attendance records", "Awareness materials"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.7.4",
+      "control_name": "Physical security monitoring",
+      "category": "Physical",
+      "priority": "MEDIUM",
+      "evidence_required": ["CCTV coverage", "Monitoring procedures", "Incident response"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.8.8",
+      "control_name": "Management of technical vulnerabilities",
+      "category": "Technological",
+      "priority": "CRITICAL",
+      "evidence_required": ["Vulnerability management procedure", "Scanning reports", "Patch management records"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.9",
+      "control_name": "Configuration management",
+      "category": "Technological",
+      "priority": "HIGH",
+      "evidence_required": ["Configuration standards", "Baseline documentation", "Change records"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.11",
+      "control_name": "Data masking",
+      "category": "Technological",
+      "priority": "MEDIUM",
+      "evidence_required": ["Data masking procedures", "Implementation evidence"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.8.12",
+      "control_name": "Data leakage prevention",
+      "category": "Technological",
+      "priority": "HIGH",
+      "evidence_required": ["DLP policy", "Tool deployment", "Monitoring reports"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.15",
+      "control_name": "Logging",
+      "category": "Technological",
+      "priority": "MEDIUM",
+      "evidence_required": ["Logging policy", "Log retention", "Log review procedures"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.8.16",
+      "control_name": "Monitoring activities",
+      "category": "Technological",
+      "priority": "CRITICAL",
+      "evidence_required": ["SIEM implementation", "Monitoring procedures", "Alert rules"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.20",
+      "control_name": "Networks security",
+      "category": "Technological",
+      "priority": "MEDIUM",
+      "evidence_required": ["Network security policy", "Firewall rules", "Network diagrams"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.8.21",
+      "control_name": "Security of network services",
+      "category": "Technological",
+      "priority": "MEDIUM",
+      "evidence_required": ["Service agreements", "Security requirements", "Monitoring"],
+      "remediation_effort": "LOW"
+    },
+    {
+      "control_id": "A.8.22",
+      "control_name": "Segregation of networks",
+      "category": "Technological",
+      "priority": "HIGH",
+      "evidence_required": ["Network segmentation design", "VLAN documentation", "Access controls"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.23",
+      "control_name": "Web filtering",
+      "category": "Technological",
+      "priority": "LOW",
+      "evidence_required": ["Web filtering policy", "Tool configuration", "Exception process"],
+      "remediation_effort": "LOW"
+    },
+    {
+      "control_id": "A.8.25",
+      "control_name": "Secure development life cycle",
+      "category": "Technological",
+      "priority": "HIGH",
+      "evidence_required": ["SDLC procedures", "Security gates", "Code review process"],
+      "remediation_effort": "HIGH"
+    },
+    {
+      "control_id": "A.8.28",
+      "control_name": "Secure coding",
+      "category": "Technological",
+      "priority": "MEDIUM",
+      "evidence_required": ["Coding standards", "Training records", "Code review evidence"],
+      "remediation_effort": "MEDIUM"
+    },
+    {
+      "control_id": "A.8.29",
+      "control_name": "Security testing in development and acceptance",
+      "category": "Technological",
+      "priority": "HIGH",
+      "evidence_required": ["Testing procedures", "Penetration test reports", "Acceptance criteria"],
+      "remediation_effort": "MEDIUM"
+    }
+  ],
+  "implemented_controls": [
+    {
+      "control_id": "A.5.1",
+      "control_name": "Policies for information security",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.75,
+      "evidence_available": ["Information security policy"],
+      "last_reviewed": "2024-03-01"
+    },
+    {
+      "control_id": "A.5.2",
+      "control_name": "Information security roles and responsibilities",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["RACI matrix", "Job descriptions", "Organization chart"],
+      "last_reviewed": "2024-03-01"
+    },
+    {
+      "control_id": "A.5.4",
+      "control_name": "Management responsibilities",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Information security policy", "Management commitment statement"],
+      "last_reviewed": "2024-02-15"
+    },
+    {
+      "control_id": "A.5.10",
+      "control_name": "Acceptable use of information",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.60,
+      "evidence_available": ["Acceptable use policy"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.5.15",
+      "control_name": "Access control",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.80,
+      "evidence_available": ["Access control policy"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.5.18",
+      "control_name": "Access rights",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.70,
+      "evidence_available": ["Access management procedures"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.6.1",
+      "control_name": "Screening",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Background check procedures", "Pre-employment verification records"],
+      "last_reviewed": "2024-01-20"
+    },
+    {
+      "control_id": "A.7.1",
+      "control_name": "Physical security perimeters",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Building access controls", "Security zones documentation"],
+      "last_reviewed": "2024-03-10"
+    },
+    {
+      "control_id": "A.7.9",
+      "control_name": "Security of assets off-premises",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.50,
+      "evidence_available": ["Asset management policy"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.1",
+      "control_name": "User endpoint devices",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["MDM policy", "Endpoint protection deployment records"],
+      "last_reviewed": "2024-04-01"
+    },
+    {
+      "control_id": "A.8.2",
+      "control_name": "Privileged access rights",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.65,
+      "evidence_available": ["PAM solution deployment records"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.5",
+      "control_name": "Secure authentication",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.85,
+      "evidence_available": ["Authentication policy", "MFA deployment records"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.24",
+      "control_name": "Use of cryptography",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.70,
+      "evidence_available": ["Cryptography policy", "Encryption implementation records"],
+      "last_reviewed": null
+    }
+  ],
+  "critical_gaps": [
+    {
+      "control_id": "A.8.8",
+      "control_name": "Management of technical vulnerabilities",
+      "risk_impact": "High exposure to known vulnerabilities; potential data breach",
+      "recommended_timeline": "30 days"
+    },
+    {
+      "control_id": "A.8.16",
+      "control_name": "Monitoring activities",
+      "risk_impact": "Unable to detect security incidents in real-time",
+      "recommended_timeline": "60 days"
+    },
+    {
+      "control_id": "A.5.7",
+      "control_name": "Threat intelligence",
+      "risk_impact": "Reactive security posture; unable to anticipate threats",
+      "recommended_timeline": "45 days"
+    }
+  ],
+  "risk_level": "MEDIUM",
+  "certification_readiness": "SIGNIFICANT_GAPS",
+  "remediation_timeline": "4-6 months",
+  "next_review_date": "2024-08-15",
+  "recommendations": [
+    "Prioritize implementation of vulnerability management program (A.8.8)",
+    "Deploy SIEM solution and establish 24/7 monitoring capability (A.8.16)",
+    "Subscribe to threat intelligence feeds and integrate with SOC (A.5.7)",
+    "Implement network segmentation for critical systems (A.8.22)",
+    "Establish secure SDLC practices for in-house development (A.8.25, A.8.28, A.8.29)",
+    "Complete deployment of privileged access management solution (A.8.2)",
+    "Formalize and test business continuity plans (A.5.30)"
+  ],
+  "document_type": "iso_gap_analysis"
+}

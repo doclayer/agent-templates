@@ -1,0 +1,98 @@
+AML ENHANCED DUE DILIGENCE REPORT
+==================================
+
+Case Reference: EDD-2024-03921
+Assessment Date: 2024-06-28
+Screening Provider: ComplyAdvantage
+
+ENTITY DETAILS
+--------------
+Entity Name: Viktor Andrei Volkov
+Also Known As (AKAs):
+  - Viktor A. Volkov
+  - V. Volkov
+  - Wiktor Wolkow
+Entity Type: Individual
+Date of Birth: 1965-11-03
+Place of Birth: Moscow, Russian Federation
+Nationality: Russian
+Secondary Nationality: Cypriot (naturalized 2015)
+Current Residence: Limassol, Cyprus
+
+SANCTIONS SCREENING RESULTS
+---------------------------
+
+OFAC SDN LIST: POTENTIAL MATCH (Fuzzy)
+Match Details:
+  - Matched Name: Viktor Andreyevich Volkov
+  - SDN ID: SDNRUS-78234
+  - Program: RUSSIA-EO14024
+  - Listing Date: 2022-04-06
+  - Match Confidence: 87%
+  - Match Type: Phonetic/Fuzzy
+  - Listed Reason: Senior official at Russian state-owned enterprise under sanctions
+Note: Name similarity detected. DOB mismatch (listed DOB: 1963-11-03).
+Requires manual review to confirm or dismiss match.
+
+EU CONSOLIDATED LIST: NEGATIVE
+No direct matches found.
+
+UN SECURITY COUNCIL: NEGATIVE
+No direct matches found.
+
+PEP STATUS CHECK: CONFIRMED
+PEP Classification: DIRECT
+Position: Former Deputy Director, Russian Federal Energy Agency
+Country: Russian Federation
+Tenure: 2008-2016
+Current Status: No longer in position
+PEP Risk: Former senior government official with ongoing influence
+
+CLOSE ASSOCIATES CHECK:
+- Marina Volkova (spouse): No adverse findings
+- Dmitri Volkov (son): No adverse findings
+
+ADVERSE MEDIA SCREENING
+-----------------------
+Items Found: 3
+
+1. Date: 2023-02-14
+   Source: Financial Times
+   Category: Sanctions Evasion
+   Summary: Article discusses potential sanctions circumvention by Russian businessmen
+   using Cyprus as a hub. Viktor Volkov mentioned as person of interest.
+
+2. Date: 2022-09-08
+   Source: Reuters
+   Category: Political Connections
+   Summary: Report on former Russian energy officials and their business activities
+   in EU member states following 2022 sanctions.
+
+3. Date: 2021-05-22
+   Source: OCCRP (Organized Crime and Corruption Reporting Project)
+   Category: Financial Crime
+   Summary: Investigation into offshore holdings of Russian politically connected
+   individuals. Volkov family mentioned in connection with Cyprus-registered companies.
+
+RISK ASSESSMENT
+---------------
+Overall Risk Level: HIGH
+
+Contributing Risk Factors:
+- Former high-ranking Russian government official (PEP)
+- Potential OFAC SDN match requiring verification
+- Adverse media coverage related to sanctions evasion
+- High-risk jurisdiction connections (Russia, Cyprus)
+- Complex corporate structure involvement
+- Recent naturalization in EU member state
+
+RECOMMENDED ACTION: ESCALATE
+This case requires escalation to Senior Compliance Committee for review.
+Additional documentation required:
+- Source of wealth verification
+- Clarification on OFAC potential match
+- Corporate structure documentation
+- Enhanced ongoing monitoring if relationship proceeds
+
+Report prepared by: K. Petrakis, Compliance Analyst
+Review deadline: 2024-07-12

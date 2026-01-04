@@ -1,0 +1,30 @@
+[US PASSPORT DATA PAGE IMAGE - EXPIRING SOON]
+
+UNITED STATES OF AMERICA
+PASSPORT
+
+Type: P
+Code: USA
+Passport No: 891234567
+
+Surname: O'BRIEN
+Given Names: SARAH ELIZABETH ANN
+
+Nationality: UNITED STATES
+Date of Birth: 03 NOV 1995
+Sex: F
+Place of Birth: BOSTON, MASSACHUSETTS, U.S.A.
+
+Date of Issue: 20 APR 2016
+Date of Expiration: 19 APR 2026
+
+Authority: United States Department of State
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+Endorsement: SEE PAGE 27
+
+MRZ:
+P<USAOBRIEN<<SARAH<ELIZABETH<ANN<<<<<<<<<<<<<
+8912345673USA9511030F2604190<<<<<<<<<<<<<<04

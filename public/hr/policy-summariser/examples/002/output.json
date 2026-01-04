@@ -1,0 +1,108 @@
+{
+  "policy_name": "Anti-Harassment and Non-Discrimination Policy",
+  "section": null,
+  "policy_number": "COMP-2024-001",
+  "effective_date": "2024-03-01",
+  "last_updated": null,
+  "version": "2.0",
+  "purpose": "To provide a work environment free from harassment, discrimination, and retaliation. Prohibits harassment and discrimination based on any protected characteristic.",
+  "scope": "All employees, contractors, vendors, clients, and visitors of BrightPath Consulting.",
+  "eligibility": "All individuals interacting with BrightPath Consulting",
+  "key_provisions": [
+    "Prohibits discrimination based on race, sex, age, disability, religion, and other protected characteristics",
+    "Covers sexual harassment (quid pro quo and hostile environment)",
+    "Prohibits retaliation against reporters or investigation participants",
+    "Multiple reporting channels including anonymous hotline",
+    "Investigations completed within 10-30 business days",
+    "Corrective action up to and including termination"
+  ],
+  "procedures": [
+    {
+      "step": 1,
+      "action": "Report harassment through supervisor, HR, or anonymous hotline",
+      "responsible_party": "Employee/Witness"
+    },
+    {
+      "step": 2,
+      "action": "Acknowledge receipt within 24 hours",
+      "responsible_party": "HR Department"
+    },
+    {
+      "step": 3,
+      "action": "Implement interim protective measures if necessary",
+      "responsible_party": "HR Department"
+    },
+    {
+      "step": 4,
+      "action": "Conduct investigation with interviews and evidence review",
+      "responsible_party": "HR Investigator/External Counsel"
+    },
+    {
+      "step": 5,
+      "action": "Provide written findings and determine corrective action",
+      "responsible_party": "HR Department"
+    },
+    {
+      "step": 6,
+      "action": "Follow up with complainant to prevent recurrence",
+      "responsible_party": "HR Department"
+    }
+  ],
+  "approval_process": "Reports can be made verbally or in writing through multiple channels; no approval needed to file a complaint",
+  "time_limits": {
+    "notice_required": "Report immediately upon experiencing or witnessing harassment",
+    "processing_time": "HR acknowledges within 24 hours; investigation 10-30 business days",
+    "duration_limits": null
+  },
+  "reporting_channels": [
+    {
+      "option": "Direct Supervisor",
+      "contact": "If not involved in complaint"
+    },
+    {
+      "option": "HR Department",
+      "email": "ethics@brightpath.com",
+      "phone": "1-888-555-0100"
+    },
+    {
+      "option": "Anonymous Ethics Hotline",
+      "web": "https://ethics.brightpath.com",
+      "phone": "1-888-555-0101"
+    },
+    {
+      "option": "Chief People Officer",
+      "use_case": "Executive-level complaints"
+    }
+  ],
+  "training_requirements": {
+    "all_employees": "1 hour annual anti-harassment training",
+    "managers": "2 hours within 30 days of hire/promotion",
+    "california_specific": "AB 1825/SB 1343 compliant training"
+  },
+  "compliance_requirements": [
+    "Title VII of the Civil Rights Act of 1964",
+    "Age Discrimination in Employment Act (ADEA)",
+    "Americans with Disabilities Act (ADA)",
+    "Genetic Information Nondiscrimination Act (GINA)",
+    "California AB 1825/SB 1343",
+    "State and local fair employment laws"
+  ],
+  "disciplinary_actions": [
+    "Verbal or written warning",
+    "Mandatory training",
+    "Demotion or transfer",
+    "Suspension without pay",
+    "Termination of employment"
+  ],
+  "exceptions": [
+    "Non-employees may face removal from premises or termination of business relationship"
+  ],
+  "related_policies": [],
+  "contact_info": {
+    "department": "Human Resources",
+    "email": "ethics@brightpath.com",
+    "phone": "1-888-555-0100"
+  },
+  "geographic_scope": "All locations; special provisions for California employees",
+  "document_type": "compliance_policy"
+}

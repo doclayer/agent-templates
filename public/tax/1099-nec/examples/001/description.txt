@@ -1,0 +1,1 @@
+Example demonstrating extraction of non-employee compensation from Form 1099-NEC. Captures independent contractor income, payments, and tax withholding for self-employment reporting.

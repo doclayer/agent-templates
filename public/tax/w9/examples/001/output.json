@@ -1,0 +1,48 @@
+{
+  "document_type": "w9",
+  "form_revision_date": "Rev. March 2024",
+  "taxpayer_info": {
+    "name": "SARAH J ANDERSON",
+    "business_name": "ANDERSON CONSULTING SERVICES",
+    "tax_classification": {
+      "type": "individual",
+      "llc_tax_classification": "",
+      "other_description": ""
+    },
+    "exempt_payee_code": "",
+    "fatca_exemption_code": ""
+  },
+  "address": {
+    "street": "4521 MAPLE RIDGE DRIVE",
+    "city": "DENVER",
+    "state": "CO",
+    "zip": "80210",
+    "requester_name_address": "MOUNTAIN VIEW TECHNOLOGIES LLC, 1000 TECH CENTER DRIVE, BOULDER, CO 80301"
+  },
+  "account_numbers": "VENDOR-2024-00892",
+  "tin": {
+    "type": "SSN",
+    "number": "XXX-XX-9012",
+    "last_4": "9012",
+    "format_valid": true
+  },
+  "certification": {
+    "signed": true,
+    "signature_date": "2024-02-15",
+    "backup_withholding_exempt": false,
+    "certifications": [
+      "TIN is correct",
+      "Not subject to backup withholding",
+      "US citizen or resident alien",
+      "FATCA codes are correct"
+    ]
+  },
+  "validation": {
+    "name_present": true,
+    "tin_present": true,
+    "classification_selected": true,
+    "signature_present": true,
+    "date_present": true,
+    "form_complete": true
+  }
+}

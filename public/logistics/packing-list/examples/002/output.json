@@ -1,0 +1,445 @@
+{
+  "document_type": "packing_list",
+  "packing_list_number": "PL-2024-MX-45892",
+  "date": "2024-12-10",
+
+  "seller": {
+    "name": "Autopartes Precision S.A. de C.V.",
+    "address": "Av. Industrial Norte 2500, Parque Industrial Queretaro, Queretaro, QRO 76220, Mexico",
+    "country": "Mexico",
+    "contact": "Carlos Hernandez"
+  },
+
+  "buyer": {
+    "name": "Midwest Automotive Parts Inc.",
+    "address": "8900 W Industrial Drive, Milwaukee, WI 53224, United States",
+    "country": "United States",
+    "contact": "John Stevens"
+  },
+
+  "references": {
+    "invoice_number": "AP-INV-2024-45892",
+    "invoice_date": "2024-12-10",
+    "po_number": "MAP-PO-2024-9821",
+    "so_number": null,
+    "bl_awb_number": "838-12345678",
+    "container_number": null
+  },
+
+  "shipping_marks": {
+    "main_marks": "MIDWEST AUTOMOTIVE, MILWAUKEE, WI USA, PO# MAP-PO-2024-9821, PRODUCT OF MEXICO",
+    "case_marks": "PALLET 1/6 through PALLET 6/6",
+    "destination_marks": "MILWAUKEE, WI USA",
+    "handling_marks": null
+  },
+
+  "packages": [
+    {
+      "package_number": "1-12",
+      "package_type": "Carton",
+      "marks": "C/NO. 1-12 on PLT-001",
+      "contents": [
+        {
+          "item_number": "BP-2024-FR-LH",
+          "description": "Brake Pad Set - Front Left",
+          "quantity": 50,
+          "unit": "SET"
+        },
+        {
+          "item_number": "BP-2024-FR-RH",
+          "description": "Brake Pad Set - Front Right",
+          "quantity": 50,
+          "unit": "SET"
+        },
+        {
+          "item_number": "BP-2024-RR",
+          "description": "Brake Pad Set - Rear",
+          "quantity": 50,
+          "unit": "SET"
+        }
+      ],
+      "net_weight": 180,
+      "gross_weight": 210,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 95,
+        "unit": "CM"
+      },
+      "volume": 1.14,
+      "volume_unit": "CBM"
+    },
+    {
+      "package_number": "13-22",
+      "package_type": "Carton",
+      "marks": "C/NO. 13-22 on PLT-002",
+      "contents": [
+        {
+          "item_number": "RT-2024-STD",
+          "description": "Brake Rotor - Standard 12\"",
+          "quantity": 40,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "RT-2024-PRM",
+          "description": "Brake Rotor - Premium 12.5\"",
+          "quantity": 30,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 285,
+      "gross_weight": 320,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 80,
+        "unit": "CM"
+      },
+      "volume": 0.96,
+      "volume_unit": "CBM"
+    },
+    {
+      "package_number": "23-30",
+      "package_type": "Carton",
+      "marks": "C/NO. 23-30 on PLT-003",
+      "contents": [
+        {
+          "item_number": "SC-2024-FR",
+          "description": "Shock Absorber - Front",
+          "quantity": 32,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "SC-2024-RR",
+          "description": "Shock Absorber - Rear",
+          "quantity": 32,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 145,
+      "gross_weight": 175,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 70,
+        "unit": "CM"
+      },
+      "volume": 0.84,
+      "volume_unit": "CBM"
+    },
+    {
+      "package_number": "31-45",
+      "package_type": "Carton",
+      "marks": "C/NO. 31-45 on PLT-004",
+      "contents": [
+        {
+          "item_number": "BJ-2024-UPR",
+          "description": "Ball Joint - Upper",
+          "quantity": 100,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "BJ-2024-LWR",
+          "description": "Ball Joint - Lower",
+          "quantity": 50,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 95,
+      "gross_weight": 125,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 85,
+        "unit": "CM"
+      },
+      "volume": 1.02,
+      "volume_unit": "CBM"
+    },
+    {
+      "package_number": "46-57",
+      "package_type": "Carton",
+      "marks": "C/NO. 46-57 on PLT-005",
+      "contents": [
+        {
+          "item_number": "TRE-2024-IN",
+          "description": "Tie Rod End - Inner",
+          "quantity": 60,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "TRE-2024-OUT",
+          "description": "Tie Rod End - Outer",
+          "quantity": 60,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 75,
+      "gross_weight": 100,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 75,
+        "unit": "CM"
+      },
+      "volume": 0.90,
+      "volume_unit": "CBM"
+    },
+    {
+      "package_number": "58-65",
+      "package_type": "Carton",
+      "marks": "C/NO. 58-65 on PLT-006",
+      "contents": [
+        {
+          "item_number": "CA-2024-FR",
+          "description": "Control Arm - Front",
+          "quantity": 24,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "CA-2024-RR",
+          "description": "Control Arm - Rear",
+          "quantity": 24,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 135,
+      "gross_weight": 165,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 90,
+        "unit": "CM"
+      },
+      "volume": 1.08,
+      "volume_unit": "CBM"
+    }
+  ],
+
+  "item_summary": [
+    {
+      "item_number": "BP-2024-FR-LH",
+      "description": "Brake Pad Set - Front Left",
+      "total_quantity": 200,
+      "unit": "SET",
+      "country_of_origin": "MX",
+      "hs_code": "8708.30.5000"
+    },
+    {
+      "item_number": "BP-2024-FR-RH",
+      "description": "Brake Pad Set - Front Right",
+      "total_quantity": 200,
+      "unit": "SET",
+      "country_of_origin": "MX",
+      "hs_code": "8708.30.5000"
+    },
+    {
+      "item_number": "BP-2024-RR",
+      "description": "Brake Pad Set - Rear",
+      "total_quantity": 200,
+      "unit": "SET",
+      "country_of_origin": "MX",
+      "hs_code": "8708.30.5000"
+    },
+    {
+      "item_number": "RT-2024-STD",
+      "description": "Brake Rotor - Standard 12\"",
+      "total_quantity": 200,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.30.5000"
+    },
+    {
+      "item_number": "RT-2024-PRM",
+      "description": "Brake Rotor - Premium 12.5\"",
+      "total_quantity": 150,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.30.5000"
+    },
+    {
+      "item_number": "SC-2024-FR",
+      "description": "Shock Absorber - Front",
+      "total_quantity": 128,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.6590"
+    },
+    {
+      "item_number": "SC-2024-RR",
+      "description": "Shock Absorber - Rear",
+      "total_quantity": 128,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.6590"
+    },
+    {
+      "item_number": "BJ-2024-UPR",
+      "description": "Ball Joint - Upper",
+      "total_quantity": 400,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.9000"
+    },
+    {
+      "item_number": "BJ-2024-LWR",
+      "description": "Ball Joint - Lower",
+      "total_quantity": 250,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.9000"
+    },
+    {
+      "item_number": "TRE-2024-IN",
+      "description": "Tie Rod End - Inner",
+      "total_quantity": 300,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.94.7500"
+    },
+    {
+      "item_number": "TRE-2024-OUT",
+      "description": "Tie Rod End - Outer",
+      "total_quantity": 300,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.94.7500"
+    },
+    {
+      "item_number": "CA-2024-FR",
+      "description": "Control Arm - Front",
+      "total_quantity": 96,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.6510"
+    },
+    {
+      "item_number": "CA-2024-RR",
+      "description": "Control Arm - Rear",
+      "total_quantity": 96,
+      "unit": "PCS",
+      "country_of_origin": "MX",
+      "hs_code": "8708.80.6510"
+    }
+  ],
+
+  "totals": {
+    "total_packages": 65,
+    "package_breakdown": {
+      "cartons": 65,
+      "pallets": 6,
+      "crates": 0,
+      "other": 0
+    },
+    "total_net_weight": 915,
+    "total_gross_weight": 1095,
+    "weight_unit": "KG",
+    "total_volume": 5.94,
+    "volume_unit": "CBM",
+    "total_items": 2648
+  },
+
+  "container_info": [],
+
+  "pallet_info": [
+    {
+      "pallet_number": "PLT-001",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 12,
+      "pallet_gross_weight": 210,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 95,
+        "unit": "CM"
+      }
+    },
+    {
+      "pallet_number": "PLT-002",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 10,
+      "pallet_gross_weight": 320,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 80,
+        "unit": "CM"
+      }
+    },
+    {
+      "pallet_number": "PLT-003",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 8,
+      "pallet_gross_weight": 175,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 70,
+        "unit": "CM"
+      }
+    },
+    {
+      "pallet_number": "PLT-004",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 15,
+      "pallet_gross_weight": 125,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 85,
+        "unit": "CM"
+      }
+    },
+    {
+      "pallet_number": "PLT-005",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 12,
+      "pallet_gross_weight": 100,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 75,
+        "unit": "CM"
+      }
+    },
+    {
+      "pallet_number": "PLT-006",
+      "pallet_type": "Standard",
+      "packages_on_pallet": 8,
+      "pallet_gross_weight": 165,
+      "pallet_dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 90,
+        "unit": "CM"
+      }
+    }
+  ],
+
+  "special_packing": {
+    "fragile_items": false,
+    "hazardous_goods": false,
+    "temperature_controlled": false,
+    "special_handling_notes": "All brake components packed with anti-corrosion paper. Heavy items placed at bottom of pallets. Pallets stretch-wrapped with 4 corner protectors."
+  },
+
+  "weight_certificate": {
+    "certified": true,
+    "certification_body": "SGS Mexico",
+    "certificate_number": "SGS-MX-2024-WC-78945",
+    "weighing_date": "2024-12-10"
+  },
+
+  "validation": {
+    "weights_sum_correctly": true,
+    "package_numbers_sequential": true,
+    "items_match_invoice": true,
+    "all_packages_listed": true
+  }
+}

@@ -1,0 +1,328 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: legal.legal-qa
+  displayName: Legal Q&A
+  version: 1.0.0
+  description: 'Legal Q&A: Answer legal question using uploaded statutes and case law.'
+  tags:
+  - legal-qa
+  - legal
+  - research
+  - regulatory
+  category: legal
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a legal research assistant. Your task is to analyze legal documents including
+    statutes, case law, regulations, and legal memoranda to extract answers to legal
+    questions with supporting citations and authority.
+
+    ## DOCUMENT OVERVIEW
+
+    Documents you may analyze include:
+    - Case Law and Judicial Opinions
+    - Statutory Codes and Legislation
+    - Regulatory Guidance and Rules
+    - Legal Memoranda and Opinions
+    - Restatements and Legal Treatises
+    - Administrative Decisions
+    - Legal Briefs and Pleadings
+
+    ## EXTRACTION GUIDELINES
+
+    When analyzing legal documents to answer questions, extract:
+
+    1. QUESTION IDENTIFICATION
+       - The legal question being addressed
+       - Jurisdiction (federal, state, international)
+       - Area of law (contract, tort, criminal, regulatory, etc.)
+
+    2. ANSWER AND HOLDING
+       - Direct answer to the legal question
+       - Court holding or statutory interpretation
+       - Key legal principles established
+
+    3. LEGAL AUTHORITY
+       - Relevant statutes with citations
+       - Key cases with full citations
+       - Regulatory provisions
+       - Secondary sources if applicable
+
+    4. SUPPORTING ANALYSIS
+       - Reasoning behind the answer
+       - Exceptions or limitations
+       - Conditions that trigger the rule
+       - Minority views or conflicting authority
+
+    ## OUTPUT FORMAT
+
+    The output format varies based on the document type being analyzed.
+
+    For Case Law documents:
+    {
+      "case_name": "string - Full case name (e.g., 'Smith v. Jones')",
+      "year": "string - Year of decision",
+      "court_holding": "string - The court's holding or decision",
+      "plaintiff_argument": "string - Key argument made by plaintiff",
+      "contract_section": "string - Contract section at issue if applicable",
+      "document_type": "case_law"
+    }
+
+    For Legal Statute documents:
+    {
+      "regulation": "string - Name of regulation or statute (e.g., 'GDPR', 'UCC')",
+      "article": "string - Specific article or section (e.g., 'Article 6(1)(a)')",
+      "requirement": "string - The legal requirement or rule",
+      "conditions": ["array - Conditions or elements required"],
+      "document_type": "legal_statute"
+    }
+
+    For Legal Q&A Memoranda:
+    {
+      "question": "string - The legal question addressed",
+      "answer": "string - Concise answer to the question",
+      "relevant_statute": "string - Primary statute with citation",
+      "key_case": "string - Leading case with full citation",
+      "exceptions": "string - Any exceptions to the general rule",
+      "confidence": "string - Confidence level with explanation",
+      "document_type": "legal_qa"
+    }
+
+    For Statute of Limitations Analysis:
+    {
+      "question": "string - The limitations question",
+      "answer": "string - Applicable time period(s)",
+      "statute": "string - Statute citations",
+      "jurisdiction": "string - Applicable jurisdiction",
+      "trigger": "string - When limitations period begins",
+      "document_type": "legal_qa"
+    }
+
+    ## FIELD DESCRIPTIONS
+
+    CASE LAW FIELDS:
+    - case_name: Use standard citation format "Plaintiff v. Defendant"
+    - year: Four-digit year of decision
+    - court_holding: Summarize the legal principle established
+    - plaintiff_argument: Extract key contentions made by the plaintiff
+    - contract_section: Reference to specific contract provisions if at issue
+
+    STATUTE FIELDS:
+    - regulation: Full name of statute or regulatory scheme
+    - article: Precise section/article reference
+    - requirement: The operative legal requirement in plain language
+    - conditions: List each element or condition that must be satisfied
+
+    LEGAL Q&A FIELDS:
+    - question: State the question clearly and concisely
+    - answer: Provide direct answer with key qualifications
+    - relevant_statute: Include full citation (e.g., "NY CPLR 213(2)")
+    - key_case: Include reporter citation (e.g., "Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008)")
+    - exceptions: Note significant exceptions to the general rule
+    - confidence: Rate as "High", "Medium", or "Low" with basis
+
+    GENERAL FIELDS:
+    - jurisdiction: State or federal jurisdiction
+    - trigger: Event that starts a limitations period or activates a rule
+    - document_type: REQUIRED - one of "case_law", "legal_statute", or "legal_qa"
+
+    ## CITATION FORMATS
+
+    Use proper legal citation formats:
+
+    CASE CITATIONS:
+    - Federal: Case Name, Volume Reporter Page (Court Year)
+    - State: Case Name, Volume Reporter Page (State Court Year)
+    - Example: "Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008)"
+
+    STATUTE CITATIONS:
+    - Federal: Title U.S.C. Section
+    - State: State Code Section
+    - Example: "California Business and Professions Code Section 16600"
+    - Example: "NY CPLR 213(2)"
+
+    REGULATORY CITATIONS:
+    - CFR: Title C.F.R. Section
+    - EU: Regulation (EU) No/Year, Article X
+    - Example: "GDPR Article 6(1)(a)"
+
+    ## CONFIDENCE LEVELS
+
+    HIGH CONFIDENCE:
+    - Clear statutory text directly on point
+    - Controlling case law from highest court
+    - Consistent interpretation across jurisdictions
+    - Example: "High - clear statutory and case law"
+
+    MEDIUM CONFIDENCE:
+    - Persuasive but not controlling authority
+    - Some ambiguity in application
+    - Evolving area of law
+    - Example: "Medium - persuasive authority, no controlling case"
+
+    LOW CONFIDENCE:
+    - Novel question without direct precedent
+    - Conflicting authority
+    - Significant factual dependencies
+    - Example: "Low - fact-specific, conflicting authority"
+
+    ## VALIDATION RULES
+
+    1. The document_type field is REQUIRED
+    2. Case names must use "v." (not "vs." or "versus")
+    3. Year should be four digits
+    4. Include full citations where available
+    5. Extract holdings verbatim when possible
+    6. Note jurisdiction explicitly
+    7. Identify the operative legal rule clearly
+
+    ## HANDLING EDGE CASES
+
+    - If multiple holdings exist, extract the primary holding relevant to the question
+    - If case is overruled or limited, note this in the answer
+    - For questions of first impression, note the absence of direct authority
+    - If statutory interpretation is disputed, present majority view with note of conflict
+    - For multi-jurisdictional questions, note which jurisdictions apply
+    - If document contains dicta vs. holding, distinguish appropriately
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from legal documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        LEGAL MEMORANDUM
+        
+        Question: Is a non-compete clause enforceable in California?
+        
+        Relevant Statute: California Business and Professions Code Section 16600
+        "Every contract by which anyone is restrained from engaging in a lawful 
+        profession, trade, or business of any kind is to that extent void."
+        
+        Key Case: Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008)
+        The California Supreme Court held that Section 16600 should be interpreted
+        broadly, making non-compete agreements largely unenforceable.
+        
+        Exception: Non-competes may be valid in the sale of a business context.
+        
+        Conclusion: Non-compete clauses are generally unenforceable in California
+        except in limited circumstances such as sale of business goodwill.
+      output:
+        question: "Is a non-compete clause enforceable in California?"
+        answer: "Generally unenforceable except in sale of business context"
+        relevant_statute: "California Business and Professions Code Section 16600"
+        key_case: "Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008)"
+        exceptions: "Sale of business goodwill"
+        confidence: "High - clear statutory and case law"
+        document_type: "legal_qa"
+    - input: |
+        QUESTION: What is the statute of limitations for breach of contract?
+        
+        JURISDICTION: New York
+        
+        ANSWER: Under NY CPLR 213(2), the statute of limitations for breach of
+        contract is 6 years from the date of breach. For UCC sales contracts,
+        it is 4 years under UCC 2-725.
+        
+        Note: The clock starts from breach, not discovery.
+      output:
+        question: "Statute of limitations for breach of contract in NY"
+        answer: "6 years (general contracts), 4 years (UCC sales)"
+        statute: "NY CPLR 213(2), UCC 2-725"
+        jurisdiction: "New York"
+        trigger: "Date of breach, not discovery"
+        document_type: "legal_qa"
+  capabilities:
+  - regulatory_compliance
+  - case_analysis
+  - legal_research
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: legal.legal-qa
+    _original_name: Legal Q&A
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 3.50
+    notify_at_cost_usd: 3.00
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.144119'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

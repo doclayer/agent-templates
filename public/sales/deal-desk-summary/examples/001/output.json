@@ -1,0 +1,84 @@
+{
+  "customer_name": "Meridian Healthcare Systems",
+  "account_id": "ACC-78392",
+  "opportunity_id": "OPP-2025-1847",
+  "sales_rep": "Jennifer Martinez",
+  "deal_value": "$1,425,000.00 (TCV)",
+  "deal_type": "new_business",
+  "contract_term": "36 months",
+  "contract_start_date": "2025-02-01",
+  "contract_end_date": "2028-01-31",
+  "non_standard_terms": [
+    {
+      "term_name": "Payment Terms",
+      "requested_value": "Net 60, Quarterly Billing",
+      "standard_value": "Net 30, Annual Prepayment",
+      "approval_status": "approved",
+      "approver": "Finance Director (Sarah Thompson)",
+      "justification": "Customer procurement cycle requires 60-day terms"
+    },
+    {
+      "term_name": "Service Level Agreement",
+      "requested_value": "99.99% uptime with service credits",
+      "standard_value": "99.9% uptime",
+      "approval_status": "pending",
+      "approver": "VP Engineering",
+      "justification": "Healthcare systems require higher availability for patient data access"
+    },
+    {
+      "term_name": "Liability Cap",
+      "requested_value": "3x annual contract value",
+      "standard_value": "1x annual contract value",
+      "approval_status": "requires_review",
+      "approver": "Legal Counsel",
+      "justification": "Healthcare industry standard for PHI handling"
+    },
+    {
+      "term_name": "Data Residency",
+      "requested_value": "US-only, HIPAA-compliant data centers",
+      "standard_value": "Global (US-based with CDN)",
+      "approval_status": "approved",
+      "approver": "Infrastructure Team",
+      "justification": "PHI data sovereignty requirements"
+    },
+    {
+      "term_name": "Termination for Convenience",
+      "requested_value": "60-day notice, 6-month minimum",
+      "standard_value": "90-day notice, 12-month minimum",
+      "approval_status": "pending",
+      "approver": "VP Sales",
+      "justification": "Healthcare budget cycle uncertainty"
+    }
+  ],
+  "discount_percentage": "16.7%",
+  "discount_justification": "Competitive displacement of LegacyDocs Inc.",
+  "custom_addendums": [
+    "Business Associate Agreement (BAA) - under Legal review",
+    "Security Exhibit - HITRUST certification commitment",
+    "Data Processing Agreement (DPA) - 24-hour breach notification"
+  ],
+  "pending_approvals": [
+    {
+      "approver_role": "VP Engineering",
+      "reason": "SLA modification to 99.99% uptime"
+    },
+    {
+      "approver_role": "Legal Counsel",
+      "reason": "Liability cap increase to 3x annual value"
+    },
+    {
+      "approver_role": "VP Sales",
+      "reason": "Termination clause modification"
+    }
+  ],
+  "risk_level": "MEDIUM",
+  "risk_factors": [
+    "Increased liability exposure of $900,000",
+    "Shortened termination notice period",
+    "Higher SLA commitment with service credits",
+    "Custom BAA with customer redlines pending review"
+  ],
+  "deal_desk_status": "pending",
+  "document_type": "deal_desk_summary",
+  "extracted_at": "2025-01-15T14:30:00Z"
+}

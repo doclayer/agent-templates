@@ -1,0 +1,1 @@
+Public company independent audit report with critical audit matters, including revenue recognition from multi-obligation contracts and goodwill impairment assessment. Demonstrates extraction of auditor credentials, audit scope, and key financial findings.

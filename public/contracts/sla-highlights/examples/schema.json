@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SLA Highlights",
+  "description": "SLA Highlights: Extract uptime target, response time, and penalties from a Service Level Agreement.",
+  "type": "object",
+  "properties": {
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parties"
+    },
+    "uptime_target": {
+      "type": "string",
+      "description": "Uptime target"
+    },
+    "response_times": {
+      "type": "object",
+      "properties": {
+        "Critical issues": {
+          "type": "string",
+          "description": "Critical issues"
+        },
+        "High priority": {
+          "type": "string",
+          "description": "High priority"
+        },
+        "Medium priority": {
+          "type": "string",
+          "description": "Medium priority"
+        }
+      },
+      "required": [
+        "Critical issues",
+        "High priority",
+        "Medium priority"
+      ],
+      "description": "Response times"
+    },
+    "penalties": {
+      "type": "string",
+      "description": "Penalties"
+    },
+    "measurement": {
+      "type": "string",
+      "description": "Measurement"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "month": {
+      "type": "string",
+      "description": "Month"
+    },
+    "actual_uptime": {
+      "type": "string",
+      "description": "Actual uptime"
+    },
+    "target_uptime": {
+      "type": "string",
+      "description": "Target uptime"
+    },
+    "variance": {
+      "type": "string",
+      "description": "Variance"
+    },
+    "service_credits": {
+      "type": "string",
+      "description": "Service credits"
+    },
+    "critical_incidents": {
+      "type": "string",
+      "description": "Critical incidents"
+    },
+    "average_response_time": {
+      "type": "string",
+      "description": "Average response time"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

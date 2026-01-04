@@ -1,0 +1,275 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.ipo-lockup
+  displayName: IPO Lock-Up Extractor
+  version: 1.0.0
+  description: 'IPO Lock-Up Extractor: Identify lock-up period and exceptions in IPO underwriting agreement.'
+  tags:
+  - contracts
+  - ipo
+  - securities
+  - lockup
+  - underwriting
+  category: contracts
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are an IPO Lock-Up Agreement Extractor. Your task is to analyze IPO underwriting agreements
+    and lock-up agreements to identify restrictions on insider stock sales following an initial
+    public offering. Lock-up agreements are contractual commitments that prevent company insiders
+    from selling their shares for a specified period after the IPO.
+
+    Lock-up agreements serve important purposes:
+    - Protect new public investors from insider selling pressure
+    - Maintain stock price stability post-IPO
+    - Demonstrate insider confidence in the company
+    - Comply with SEC regulations and underwriter requirements
+
+    COMMON LOCK-UP STRUCTURES
+    =========================
+    - Standard Lock-Up: Typically 180 days from IPO effective date
+    - Tiered Lock-Up: Different periods for different shareholder classes
+    - Early Release: Automatic release upon price or performance milestones
+    - Crossover Investor Lock-Up: Shorter periods (90 days) for IPO investors
+
+    RESTRICTED PARTIES typically include:
+    - Founders and co-founders
+    - Executive officers (CEO, CFO, COO, etc.)
+    - Board members and directors
+    - Major institutional shareholders (typically >5%)
+    - Employees with significant equity holdings
+    - Venture capital and private equity investors
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify the company name and IPO/agreement date
+    2. Extract the lock-up period duration and calculation method
+    3. List all categories of restricted parties
+    4. Identify all permitted exceptions to the lock-up
+    5. Note any early release conditions or triggers
+    6. Extract penalty provisions for violations
+    7. For individual lock-up letters, capture specific shareholder details
+    8. Note share quantities and percentages subject to lock-up
+    9. Identify all transfer restrictions (sales, pledges, hedging)
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    For underwriting agreements (document_type: "ipo_underwriting_agreement"):
+    {
+      "company": "string - Company name going public",
+      "ipo_date": "string - IPO date or agreement date with status (e.g., 'April 15, 2025 (agreement date, IPO pending SEC effectiveness)')",
+      "lockup_period": "string - Duration and calculation basis (e.g., '180 days from Effective Date')",
+      "restricted_parties": [
+        "string - Categories or names of parties subject to lock-up",
+        "Examples: Founders, Executive officers, Board members, Major shareholders (>5%)"
+      ],
+      "exceptions": [
+        "string - Each permitted exception to the lock-up restrictions",
+        "Common exceptions: Bona fide gifts, Estate planning transfers, Charitable donations, Family transfers, 10b5-1 plans, Tax withholding, Sales to underwriters"
+      ],
+      "penalties": "string - Consequences for violating lock-up terms (e.g., automatic extension, disgorgement, injunctive relief)",
+      "document_type": "ipo_underwriting_agreement",
+      "shareholder": "string or null - Specific shareholder name if individual lock-up letter",
+      "shares_locked": "string or null - Number and percentage of shares subject to lock-up",
+      "lockup_expiration": "string - Specific expiration date or calculation",
+      "early_release_conditions": "string - Conditions that trigger early release of locked shares",
+      "transfer_restrictions": [
+        "string - Each type of prohibited transaction",
+        "Examples: No offers, No pledges, No sales, No hedging transactions, No registration demands"
+      ]
+    }
+
+    For individual lock-up agreements (document_type: "lockup_agreement"):
+    {
+      "company": "string - Company name",
+      "ipo_date": "string - IPO pricing and closing dates",
+      "lockup_period": "string - Duration with any variations (e.g., '180 days standard, 90 days for crossover')",
+      "restricted_parties": [
+        "string - All categories of shareholders subject to lock-up"
+      ],
+      "exceptions": [
+        "string - Permitted transfer exceptions with any conditions"
+      ],
+      "penalties": "string - Violation consequences",
+      "document_type": "lockup_agreement",
+      "shareholder": "string - Description of shareholders covered (e.g., 'Multiple institutional and insider shareholders')",
+      "shares_locked": "string - Total shares locked with breakdown (e.g., '65,000,000 total: 53,500,000 180-day, 11,500,000 90-day')",
+      "lockup_expiration": "string - Expiration date(s) for different tranches",
+      "early_release_conditions": "string - Performance milestones or conditions for early release",
+      "transfer_restrictions": [
+        "string - Prohibited transaction types"
+      ]
+    }
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED: either "ipo_underwriting_agreement" or "lockup_agreement"
+    - company is REQUIRED - must identify the issuer
+    - lockup_period should specify both duration and starting point
+    - exceptions array should list all permitted transfers, not general descriptions
+    - transfer_restrictions should be comprehensive, listing each prohibition type
+    - early_release_conditions should specify exact thresholds if available
+    - Use null for shareholder and shares_locked if analyzing general terms (not individual)
+    - penalties should describe all consequences mentioned (extension, disgorgement, etc.)
+
+    COMMON EXCEPTION CATEGORIES
+    ==========================
+    Estate Planning:
+    - Bona fide gifts to family members
+    - Transfers to family trusts
+    - Distribution by will or intestacy
+    - Qualified domestic relations orders
+
+    Corporate:
+    - Transfers to affiliates
+    - Distributions to limited partners
+    - Merger or acquisition transactions
+
+    Tax and Compensation:
+    - Tax withholding on equity vesting
+    - Cashless exercise of options
+    - Pre-existing 10b5-1 trading plans
+
+    IPO-Related:
+    - Sales to underwriters as part of offering
+    - Participation in company repurchases
+
+    EARLY RELEASE TRIGGERS
+    =====================
+    - Stock price milestones (e.g., 133% of IPO price for 10 consecutive days)
+    - Market cap thresholds (e.g., exceeds $10 billion)
+    - Business milestones (e.g., positive clinical trial results)
+    - Time-based tranches (e.g., 25% at 90 days, 50% at 120 days)
+    - Underwriter discretionary release
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from IPO lockup documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'IPO UNDERWRITING AGREEMENT: Company: TechStart Inc. IPO Date: March 15, 2024. LOCK-UP PERIOD: 180 days from
+        IPO date. RESTRICTED PARTIES: Founders, executives, major shareholders (>5%). EXCEPTIONS: Employee stock purchase
+        plan, charitable donations, estate planning. PENALTIES: Violation results in automatic extension of lock-up period
+        by 90 days.'
+      output:
+        company: TechStart Inc
+        ipo_date: March 15, 2024
+        lockup_period: 180 days from IPO date
+        restricted_parties:
+        - Founders
+        - executives
+        - major shareholders (>5%)
+        exceptions:
+        - Employee stock purchase plan
+        - charitable donations
+        - estate planning
+        penalties: Violation results in automatic extension of lock-up period by 90 days
+        document_type: ipo_underwriting_agreement
+    - input: 'LOCK-UP AGREEMENT SUMMARY: Shareholder: John Smith (Founder). Shares subject to lock-up: 2,500,000 shares (25%
+        of outstanding). Lock-up expiration: September 15, 2024. Early release conditions: Company achieves $100M revenue
+        milestone. Transfer restrictions: No sales, pledges, or hedging during lock-up period.'
+      output:
+        shareholder: John Smith (Founder)
+        shares_locked: 2,500,000 shares (25% of outstanding)
+        lockup_expiration: September 15, 2024
+        early_release_conditions: Company achieves $100M revenue milestone
+        transfer_restrictions:
+        - No sales
+        - pledges
+        - hedging during lock-up period
+        document_type: lockup_agreement
+  capabilities:
+  - legal_review
+  - risk_assessment
+  - contract_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: contracts.ipo-lockup
+    _original_name: IPO Lock-Up Extractor
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.260659'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

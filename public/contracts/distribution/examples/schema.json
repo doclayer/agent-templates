@@ -1,0 +1,320 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "distribution_agreement",
+      "description": "Document type"
+    },
+    "agreement_type": {
+      "type": "string",
+      "enum": [
+        "distributor",
+        "reseller",
+        "agent",
+        "franchise"
+      ],
+      "description": "Agreement type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "supplier",
+        "distributor"
+      ],
+      "properties": {
+        "supplier": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Supplier"
+        },
+        "distributor": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Distributor"
+        }
+      },
+      "description": "Parties"
+    },
+    "products": {
+      "type": "object",
+      "properties": {
+        "product_description": {
+          "type": "string",
+          "description": "Product description"
+        },
+        "product_list": {
+          "type": "string",
+          "description": "Product list"
+        },
+        "new_products": {
+          "type": "string",
+          "description": "New products"
+        }
+      },
+      "description": "Products"
+    },
+    "territory_exclusivity": {
+      "type": "object",
+      "properties": {
+        "territory": {
+          "type": "string",
+          "description": "Territory"
+        },
+        "exclusivity": {
+          "type": "string",
+          "enum": [
+            "Exclusive",
+            "Non-exclusive"
+          ],
+          "description": "Exclusivity"
+        },
+        "customer_restrictions": {
+          "type": "string",
+          "description": "Customer restrictions"
+        },
+        "reserved_accounts": {
+          "type": "string",
+          "description": "Reserved accounts"
+        },
+        "cross_territory_sales": {
+          "type": "string",
+          "description": "Cross territory sales"
+        }
+      },
+      "description": "Territory exclusivity"
+    },
+    "appointment_rights": {
+      "type": "object",
+      "properties": {
+        "right_to_sell": {
+          "type": "string",
+          "description": "Right to sell"
+        },
+        "right_to_sublicense": {
+          "type": "boolean",
+          "description": "Right to sublicense"
+        },
+        "subdistributors": {
+          "type": "string",
+          "description": "Subdistributors"
+        }
+      },
+      "description": "Appointment rights"
+    },
+    "pricing_discounts": {
+      "type": "object",
+      "properties": {
+        "pricing": {
+          "type": "string",
+          "description": "Pricing"
+        },
+        "discount_schedule": {
+          "type": "string",
+          "description": "Discount schedule"
+        },
+        "resale_pricing": {
+          "type": "string",
+          "description": "Resale pricing"
+        },
+        "price_protection": {
+          "type": "string",
+          "description": "Price protection"
+        }
+      },
+      "description": "Pricing discounts"
+    },
+    "purchase_requirements": {
+      "type": "object",
+      "properties": {
+        "minimum_purchase": {
+          "type": "string",
+          "description": "Minimum purchase"
+        },
+        "purchase_targets": {
+          "type": "string",
+          "description": "Purchase targets"
+        },
+        "failure_to_meet": {
+          "type": "string",
+          "description": "Failure to meet"
+        },
+        "forecasting": {
+          "type": "string",
+          "description": "Forecasting"
+        }
+      },
+      "description": "Purchase requirements"
+    },
+    "marketing_promotion": {
+      "type": "object",
+      "properties": {
+        "marketing_obligations": {
+          "type": "string",
+          "description": "Marketing obligations"
+        },
+        "marketing_funds": {
+          "type": "string",
+          "description": "Marketing funds"
+        },
+        "trademark_usage": {
+          "type": "string",
+          "description": "Trademark usage"
+        },
+        "approval_requirements": {
+          "type": "string",
+          "description": "Approval requirements"
+        }
+      },
+      "description": "Marketing promotion"
+    },
+    "ordering_delivery": {
+      "type": "object",
+      "properties": {
+        "order_process": {
+          "type": "string",
+          "description": "Order process"
+        },
+        "delivery_terms": {
+          "type": "string",
+          "description": "Delivery terms"
+        },
+        "returns": {
+          "type": "string",
+          "description": "Returns"
+        }
+      },
+      "description": "Ordering delivery"
+    },
+    "term_termination": {
+      "type": "object",
+      "properties": {
+        "initial_term": {
+          "type": "string",
+          "description": "Initial term"
+        },
+        "renewal": {
+          "type": "string",
+          "description": "Renewal"
+        },
+        "termination_for_convenience": {
+          "type": "string",
+          "description": "Termination for convenience"
+        },
+        "termination_for_cause": {
+          "type": "string",
+          "description": "Termination for cause"
+        },
+        "post_termination": {
+          "type": "string",
+          "description": "Post termination"
+        }
+      },
+      "description": "Term termination"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "trademark_license": {
+          "type": "string",
+          "description": "Trademark license"
+        },
+        "restrictions": {
+          "type": "string",
+          "description": "Restrictions"
+        },
+        "ownership": {
+          "type": "string",
+          "description": "Ownership"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "reporting_audit": {
+      "type": "object",
+      "properties": {
+        "reporting": {
+          "type": "string",
+          "description": "Reporting"
+        },
+        "audit_rights": {
+          "type": "string",
+          "description": "Audit rights"
+        }
+      },
+      "description": "Reporting audit"
+    },
+    "warranties_indemnity": {
+      "type": "object",
+      "properties": {
+        "product_warranty": {
+          "type": "string",
+          "description": "Product warranty"
+        },
+        "indemnification": {
+          "type": "string",
+          "description": "Indemnification"
+        }
+      },
+      "description": "Warranties indemnity"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "supplier_signed": {
+          "type": "boolean",
+          "description": "Supplier signed"
+        },
+        "distributor_signed": {
+          "type": "boolean",
+          "description": "Distributor signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

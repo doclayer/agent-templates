@@ -1,0 +1,1 @@
+Example demonstrating extraction of employment income and withholding from Form W-2. Captures wages, federal/state taxes withheld, and retirement contributions for wage earner tax filing.

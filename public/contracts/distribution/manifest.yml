@@ -1,0 +1,168 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.distribution
+  displayName: Distribution Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from distribution agreements, reseller agreements, and channel partner contracts. Captures territory, exclusivity, pricing, and sales obligations.'
+  tags:
+  - contracts
+  - distribution
+  - reseller
+  - channel
+  - sales
+  - territory
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Distribution/Reseller Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "distribution_agreement",
+      "agreement_type": "distributor/reseller/agent/franchise",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "supplier": {
+          "name": "Supplier/Principal name",
+          "address": "Address"
+        },
+        "distributor": {
+          "name": "Distributor/Reseller name",
+          "address": "Address"
+        }
+      },
+
+      "products": {
+        "product_description": "Products covered",
+        "product_list": "Reference to product list",
+        "new_products": "Handling of new products"
+      },
+
+      "territory_exclusivity": {
+        "territory": "Geographic territory",
+        "exclusivity": "Exclusive/Non-exclusive",
+        "customer_restrictions": "Customer segment restrictions",
+        "reserved_accounts": "Accounts reserved by supplier",
+        "cross_territory_sales": "Policy on selling outside territory"
+      },
+
+      "appointment_rights": {
+        "right_to_sell": "Right to market and sell",
+        "right_to_sublicense": true/false,
+        "subdistributors": "Subdistributor rights"
+      },
+
+      "pricing_discounts": {
+        "pricing": "Pricing structure",
+        "discount_schedule": "Discount tiers",
+        "resale_pricing": "Control over resale pricing",
+        "price_protection": "Price protection provisions"
+      },
+
+      "purchase_requirements": {
+        "minimum_purchase": "Minimum purchase commitment",
+        "purchase_targets": "Annual targets",
+        "failure_to_meet": "Consequences of missing targets",
+        "forecasting": "Forecast requirements"
+      },
+
+      "marketing_promotion": {
+        "marketing_obligations": "Distributor marketing duties",
+        "marketing_funds": "Co-op marketing funds",
+        "trademark_usage": "Trademark license",
+        "approval_requirements": "Marketing approval process"
+      },
+
+      "ordering_delivery": {
+        "order_process": "How orders are placed",
+        "delivery_terms": "Incoterms/Shipping",
+        "returns": "Return policy"
+      },
+
+      "term_termination": {
+        "initial_term": "Duration",
+        "renewal": "Renewal terms",
+        "termination_for_convenience": "Notice period",
+        "termination_for_cause": "Cause provisions",
+        "post_termination": "Sell-off rights, inventory handling"
+      },
+
+      "intellectual_property": {
+        "trademark_license": "License to use marks",
+        "restrictions": "IP restrictions",
+        "ownership": "IP remains with supplier"
+      },
+
+      "reporting_audit": {
+        "reporting": "Sales reporting requirements",
+        "audit_rights": "Supplier audit rights"
+      },
+
+      "warranties_indemnity": {
+        "product_warranty": "Warranty pass-through",
+        "indemnification": "Indemnification provisions"
+      },
+
+      "governing_law": "Jurisdiction",
+
+      "signatures": {
+        "supplier_signed": true/false,
+        "distributor_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "distribution_agreement"
+    - agreement_type is REQUIRED: distributor, reseller, agent, or franchise
+    - parties.supplier.name and parties.distributor.name are REQUIRED
+    - territory_exclusivity.territory is REQUIRED (geographic scope)
+    - territory_exclusivity.exclusivity is REQUIRED: Exclusive or Non-exclusive
+    - All dates must be ISO 8601 format (YYYY-MM-DD)
+    - purchase_requirements.minimum_purchase should include currency and period
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract distribution agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - distribution_terms
+  - channel_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

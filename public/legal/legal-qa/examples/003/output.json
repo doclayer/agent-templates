@@ -1,0 +1,19 @@
+{
+  "question": "What are the applicable statutes of limitations for breach of contract, breach of fiduciary duty, and fraudulent misrepresentation claims in a multi-jurisdictional dispute governed by English law, and are the claims time-barred?",
+  "answer": "Breach of contract claim is NOT time-barred (6 years from June 2021 breach expires June 2027). Fraudulent misrepresentation claim is LIKELY NOT time-barred due to Section 32 postponement (6 years from February 2023 discovery expires February 2029, subject to reasonable diligence inquiry). Breach of fiduciary duty claim REQUIRES FURTHER ANALYSIS depending on whether fraud was involved (no limitation) or claim is analogous to damages (6 years by analogy).",
+  "relevant_statute": "Limitation Act 1980 (UK), Sections 2, 5, 21, 32, 36; Rome I Regulation (EC) No 593/2008, Article 12(1)(d); Rome II Regulation (EC) No 864/2007, Article 15(h)",
+  "key_case": "Pirelli General Cable Works Ltd v Oscar Faber & Partners [1983] 2 AC 1 (breach accrual date); Paragon Finance plc v D B Thakerar & Co [1999] 1 All ER 400 (fiduciary duty limitations); Barnstaple Boat Co Ltd v Jones [2008] 1 All ER 1124 (Section 32 fraud postponement)",
+  "jurisdiction": "England and Wales (primary); New York and Singapore analyzed as alternatives",
+  "exceptions": "Section 32 Limitation Act 1980 postpones limitation period where action is based on fraud until discovery or reasonable discoverability; Section 21(1)(a) provides no limitation for fraudulent breach of trust",
+  "trigger": "Breach of contract: date of breach (not discovery). Fraudulent misrepresentation: date of reliance, postponed by Section 32 to date of discovery. Fiduciary duty: depends on nature of claim and remedy sought.",
+  "confidence": "Medium - breach of contract analysis is straightforward with high confidence; fraud and fiduciary claims involve factual dependencies and require further analysis of discovery timing and nature of fiduciary relationship",
+  "document_type": "legal_qa",
+  "additional_findings": {
+    "conflict_of_laws": "Rome I and Rome II Regulations treat limitation as substantive (governed by applicable law), not procedural. Post-Brexit uncertainties exist for contracts after January 1, 2021, but this contract (March 2018) is governed by retained EU law.",
+    "alternative_fora": {
+      "new_york": "New York treats limitations as procedural, applying forum law. Similar 6-year periods under CPLR but different discovery rules for fraud.",
+      "singapore": "Would likely apply English law pursuant to choice of law clause under common law conflicts principles."
+    },
+    "practical_considerations": "Recommend obtaining client's contemporaneous records from 2021 to assess constructive knowledge of fraud; need to clarify nature of fiduciary relationship and whether fraud was involved in breach."
+  }
+}

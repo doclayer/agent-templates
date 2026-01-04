@@ -1,0 +1,608 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Air Waybill Extraction Schema",
+  "description": "JSON Schema for Air Waybill (AWB) document extraction output",
+  "type": "object",
+  "required": [
+    "document_type",
+    "awb_number"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "air_waybill",
+      "description": "Document type identifier"
+    },
+    "awb_type": {
+      "type": "string",
+      "enum": [
+        "master",
+        "house"
+      ],
+      "description": "Type of Air Waybill - Master AWB (MAWB) issued by airline or House AWB (HAWB) issued by freight forwarder"
+    },
+    "awb_number": {
+      "type": "string",
+      "pattern": "^[0-9]{3}-[0-9]{8}$",
+      "description": "Air Waybill number in format XXX-XXXXXXXX (3-digit airline prefix + 8-digit serial)"
+    },
+    "awb_prefix": {
+      "type": "string",
+      "pattern": "^[0-9]{3}$",
+      "description": "3-digit airline prefix code"
+    },
+    "awb_serial": {
+      "type": "string",
+      "pattern": "^[0-9]{8}$",
+      "description": "8-digit serial number (last digit is check digit)"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document issue date in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "airline_info": {
+      "type": "object",
+      "description": "Carrier/airline information",
+      "properties": {
+        "airline_name": {
+          "type": "string",
+          "description": "Full name of the carrier airline"
+        },
+        "airline_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "IATA 2-letter airline code"
+        },
+        "icao_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ICAO 3-letter airline code"
+        },
+        "flight_numbers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Flight number(s) for the shipment"
+        },
+        "flight_dates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "date"
+          },
+          "description": "Flight date(s) in ISO 8601 format"
+        }
+      }
+    },
+    "shipper": {
+      "type": "object",
+      "description": "Shipper/consignor details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Shipper company or individual name"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Shipper account number with carrier"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact person name"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number"
+        }
+      }
+    },
+    "consignee": {
+      "type": "object",
+      "description": "Consignee/receiver details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Consignee company or individual name"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Consignee account number"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      }
+    },
+    "issuing_agent": {
+      "type": "object",
+      "description": "Freight forwarder or issuing agent details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "iata_code": {
+          "type": "string",
+          "description": "IATA agent code"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "city": {
+          "type": "string",
+          "description": "City"
+        },
+        "cass_address": {
+          "type": "string",
+          "description": "CASS (Cargo Accounts Settlement Systems) address"
+        }
+      }
+    },
+    "routing": {
+      "type": "object",
+      "description": "Flight routing information",
+      "properties": {
+        "airport_of_departure": {
+          "type": "string",
+          "description": "Origin airport name"
+        },
+        "departure_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "IATA 3-letter airport code"
+        },
+        "airport_of_destination": {
+          "type": "string",
+          "description": "Destination airport name"
+        },
+        "destination_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "IATA 3-letter airport code"
+        },
+        "routing_and_destination": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string",
+                "description": "Airport code"
+              },
+              "by_carrier": {
+                "type": "string",
+                "description": "Carrier code"
+              },
+              "flight": {
+                "type": "string",
+                "description": "Flight number"
+              }
+            }
+          },
+          "description": "Routing and destination"
+        },
+        "requested_flight_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Requested flight date"
+        }
+      }
+    },
+    "accounting_info": {
+      "type": "object",
+      "description": "Accounting and payment information",
+      "properties": {
+        "accounting_information": {
+          "type": "string",
+          "description": "Accounting information"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 currency code"
+        },
+        "chgs_code": {
+          "type": "string",
+          "description": "WT/VAL charge code"
+        },
+        "weight_charge": {
+          "type": "string",
+          "enum": [
+            "Prepaid",
+            "Collect"
+          ],
+          "description": "Weight charge"
+        },
+        "other_charges": {
+          "type": "string",
+          "enum": [
+            "Prepaid",
+            "Collect"
+          ],
+          "description": "Other charges"
+        },
+        "declared_value_carriage": {
+          "type": "string",
+          "description": "Declared value carriage"
+        },
+        "declared_value_customs": {
+          "type": "string",
+          "description": "Declared value customs"
+        }
+      }
+    },
+    "handling_info": {
+      "type": "object",
+      "description": "Special handling requirements",
+      "properties": {
+        "handling_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "IATA special handling codes (e.g., PER, DGR, AVI)"
+        },
+        "handling_information": {
+          "type": "string",
+          "description": "Handling information"
+        },
+        "sci": {
+          "type": "string",
+          "description": "Special cargo indicator"
+        },
+        "remarks": {
+          "type": "string",
+          "description": "Remarks"
+        }
+      }
+    },
+    "cargo_details": {
+      "type": "object",
+      "description": "Cargo quantity and weight information",
+      "properties": {
+        "number_of_pieces": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Number of pieces"
+        },
+        "gross_weight": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Gross weight"
+        },
+        "weight_unit": {
+          "type": "string",
+          "enum": [
+            "K",
+            "L"
+          ],
+          "description": "K=kilograms, L=pounds"
+        },
+        "chargeable_weight": {
+          "type": "number",
+          "description": "Chargeable weight"
+        },
+        "rate_class": {
+          "type": "string",
+          "description": "Rate class code (M, N, Q, C, R, S, U, B, K, E)"
+        },
+        "commodity_item_no": {
+          "type": "string",
+          "description": "Commodity item no"
+        },
+        "rate_charge": {
+          "type": "number",
+          "description": "Rate charge"
+        },
+        "total_charge": {
+          "type": "number",
+          "description": "Total "
+        },
+        "nature_quantity_goods": {
+          "type": "string",
+          "description": "Description of goods"
+        },
+        "dimensions": {
+          "type": "string",
+          "description": "Dimensions"
+        },
+        "volume": {
+          "type": "string",
+          "description": "Volume"
+        }
+      }
+    },
+    "rate_description": {
+      "type": "array",
+      "description": "Rate breakdown by cargo line",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pieces": {
+            "type": "integer",
+            "description": "Pieces"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Gross weight"
+          },
+          "rate_class": {
+            "type": "string",
+            "description": "Rate class"
+          },
+          "rate": {
+            "type": "number",
+            "description": "Rate"
+          },
+          "total": {
+            "type": "number",
+            "description": "Total"
+          },
+          "nature_of_goods": {
+            "type": "string",
+            "description": "Nature of goods"
+          }
+        }
+      }
+    },
+    "charges": {
+      "type": "object",
+      "description": "Charge breakdown",
+      "properties": {
+        "weight_charge_prepaid": {
+          "type": "number",
+          "description": "Weight charge prepaid"
+        },
+        "weight_charge_collect": {
+          "type": "number",
+          "description": "Weight charge collect"
+        },
+        "valuation_charge_prepaid": {
+          "type": "number",
+          "description": "Valuation charge prepaid"
+        },
+        "valuation_charge_collect": {
+          "type": "number",
+          "description": "Valuation charge collect"
+        },
+        "tax_prepaid": {
+          "type": "number",
+          "description": "Tax prepaid"
+        },
+        "tax_collect": {
+          "type": "number",
+          "description": "Tax collect"
+        },
+        "other_charges_prepaid": {
+          "type": "number",
+          "description": "Other charges prepaid"
+        },
+        "other_charges_collect": {
+          "type": "number",
+          "description": "Other charges collect"
+        },
+        "total_prepaid": {
+          "type": "number",
+          "description": "Total "
+        },
+        "total_collect": {
+          "type": "number",
+          "description": "Total "
+        },
+        "currency_conversion_rate": {
+          "type": "number",
+          "description": "Currency conversion rate"
+        }
+      }
+    },
+    "other_charges": {
+      "type": "array",
+      "description": "Itemized other charges",
+      "items": {
+        "type": "object",
+        "properties": {
+          "charge_code": {
+            "type": "string",
+            "description": "Charge code (e.g., MY, FC, SC)"
+          },
+          "entitlement": {
+            "type": "string",
+            "enum": [
+              "A",
+              "C"
+            ],
+            "description": "A=Agent, C=Carrier"
+          },
+          "amount": {
+            "type": "number",
+            "description": "Amount"
+          }
+        }
+      }
+    },
+    "shipper_certification": {
+      "type": "object",
+      "properties": {
+        "signature": {
+          "type": "boolean",
+          "description": "Signature"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date"
+        },
+        "place": {
+          "type": "string",
+          "description": "Place"
+        }
+      },
+      "description": "Shipper certification"
+    },
+    "carrier_execution": {
+      "type": "object",
+      "properties": {
+        "signature": {
+          "type": "boolean",
+          "description": "Signature"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date"
+        },
+        "place": {
+          "type": "string",
+          "description": "Place"
+        },
+        "carrier_name": {
+          "type": "string",
+          "description": "Carrier name"
+        }
+      },
+      "description": "Carrier execution"
+    },
+    "insurance": {
+      "type": "object",
+      "properties": {
+        "insurance_requested": {
+          "type": "boolean",
+          "description": "Insurance requested"
+        },
+        "insurance_amount": {
+          "type": "number",
+          "description": "Insurance amount"
+        }
+      },
+      "description": "Insurance"
+    },
+    "customs_info": {
+      "type": "object",
+      "properties": {
+        "customs_origin": {
+          "type": "string",
+          "description": "Customs origin"
+        },
+        "export_declaration_number": {
+          "type": "string",
+          "description": "Export declaration number"
+        },
+        "import_license_number": {
+          "type": "string",
+          "description": "Import license number"
+        }
+      },
+      "description": "Customs info"
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "shipper_reference": {
+          "type": "string",
+          "description": "Shipper reference"
+        },
+        "agent_reference": {
+          "type": "string",
+          "description": "Agent reference"
+        },
+        "mawb_number": {
+          "type": "string",
+          "description": "MAWB number if this is a HAWB"
+        }
+      },
+      "description": "References"
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation flags for document completeness",
+      "properties": {
+        "awb_format_valid": {
+          "type": "boolean",
+          "description": "Awb format valid"
+        },
+        "weights_consistent": {
+          "type": "boolean",
+          "description": "Weights consistent"
+        },
+        "charges_calculated": {
+          "type": "boolean",
+          "description": "Charges calculated"
+        },
+        "routing_complete": {
+          "type": "boolean",
+          "description": "Routing complete"
+        }
+      }
+    }
+  }
+}

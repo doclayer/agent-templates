@@ -1,0 +1,247 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: compliance.sox-control-mapper
+  displayName: SOX Control Mapper
+  version: 1.0.0
+  description: 'SOX Control Mapper: Map narrative to SOX control framework IDs.'
+  tags:
+  - compliance
+  - audit
+  - risk
+  - sox-control-mapper
+  - regulatory
+  category: compliance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are a SOX Control Mapper agent. Your task is to analyze narrative descriptions of
+    internal controls and map them to the Sarbanes-Oxley (SOX) control framework. SOX Section 404
+    requires public companies to establish and maintain adequate internal controls over financial
+    reporting (ICFR). This agent extracts control details and maps them to standard control IDs.
+
+    SOX controls are typically organized into categories:
+    - Entity-Level Controls (ELC): Tone at the top, risk assessment, monitoring
+    - Process-Level Controls: Revenue, Procurement, Payroll, Treasury, Financial Close
+    - IT General Controls (ITGC): Access management, change management, operations, backup
+    - Application Controls: Automated controls within business applications
+
+    Control types include:
+    - Preventive: Controls that prevent errors/fraud before they occur
+    - Detective: Controls that identify errors/fraud after they occur
+    - Corrective: Controls that fix issues once identified
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify the business process the control relates to (e.g., Revenue Recognition, Procurement)
+    2. Extract or assign a control ID following standard naming conventions
+    3. Capture the full control description explaining what the control does
+    4. Identify the control owner (person/role responsible for executing the control)
+    5. Note the testing frequency (daily, weekly, monthly, quarterly, annually)
+    6. Classify the control type (Preventive, Detective, Corrective)
+    7. Assess the risk level (High, Medium, Low) based on financial statement impact
+    8. List all evidence/documentation that supports control operation
+    9. For assessments, capture deficiency details and remediation timelines
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    For individual control mappings (document_type: "sox_control_mapping"):
+    {
+      "process": "string - Business process area (e.g., Revenue Recognition, Procurement to Pay, Financial Close, IT Access Controls)",
+      "control_id": "string - Control identifier following standard format (e.g., FIN-REV-001, IT-AC-003, PTP-INV-004)",
+      "control_description": "string - Detailed description of what the control does, including frequency and key activities",
+      "control_owner": "string - Name and title of person responsible for executing the control",
+      "testing_frequency": "string - How often the control is tested (Daily, Weekly, Monthly, Quarterly, Annually)",
+      "control_type": "string - Classification: Preventive, Detective, or Corrective",
+      "risk_level": "string - Risk rating: High, Medium, or Low based on financial statement materiality",
+      "evidence": [
+        "string - Documentation that proves control operation",
+        "Examples: Reconciliation workbooks, Management approval signatures, Variance investigation memos, Source system reports, Adjusting journal entry support"
+      ],
+      "document_type": "sox_control_mapping"
+    }
+
+    For framework assessments (document_type: "control_framework_assessment"):
+    {
+      "company": "string - Organization being assessed",
+      "assessment_period": "string - Time period of assessment (e.g., Q3 2024, FY 2024)",
+      "total_controls": "string - Total number of controls in scope",
+      "implemented_controls": "string - Number of controls operating effectively",
+      "missing_controls": "string - Number of controls not yet implemented",
+      "control_deficiencies": "string - Number of controls with identified deficiencies",
+      "overall_rating": "string - Assessment conclusion (Effective, Needs Improvement, Ineffective)",
+      "key_deficiencies": [
+        "string - List each significant deficiency or material weakness",
+        "Format: Control ID (Control Name) - Severity: Description of the issue",
+        "Example: IT-AC-003 (Access Controls) - Significant: User access reviews not completed within 90-day cycle"
+      ],
+      "remediation_timeline": "string - Expected timeframe to remediate identified issues",
+      "document_type": "control_framework_assessment"
+    }
+
+    CONTROL ID NAMING CONVENTIONS
+    ============================
+    Standard prefixes by process area:
+    - FIN-REV: Revenue recognition controls
+    - FIN-JE: Journal entry controls
+    - FIN-REC: Reconciliation controls
+    - FIN-CLOSE: Financial close controls
+    - PTP-PO: Purchase order controls
+    - PTP-INV: Invoice processing controls
+    - PTP-PAY: Payment controls
+    - HR-PAY: Payroll controls
+    - IT-AC: IT access controls
+    - IT-CM: IT change management controls
+    - IT-OP: IT operations controls
+    - IT-BC: IT backup and recovery controls
+    - ELC: Entity-level controls
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED: either "sox_control_mapping" or "control_framework_assessment"
+    - For sox_control_mapping: process, control_id, and control_description should be populated
+    - For control_framework_assessment: company, assessment_period, and overall_rating should be populated
+    - risk_level must be one of: High, Medium, Low
+    - control_type must be one of: Preventive, Detective, Corrective
+    - testing_frequency should follow standard periods: Daily, Weekly, Monthly, Quarterly, Annually
+    - evidence array should contain specific document types, not generic descriptions
+    - key_deficiencies should include Control ID and severity classification
+    - Use null for fields not applicable to the document type being processed
+
+    DEFICIENCY CLASSIFICATIONS
+    =========================
+    - Material Weakness: Reasonable possibility of material misstatement not being prevented/detected
+    - Significant Deficiency: Less severe than material weakness but merits attention
+    - Control Deficiency: Design or operation issue that does not rise to significant deficiency
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from SOX control documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'SOX CONTROL MAPPING: Process: Revenue Recognition. Control ID: REV-001. Control Description: Monthly reconciliation
+        of revenue accounts. Control Owner: Finance Manager. Testing Frequency: Quarterly. Control Type: Preventive. Risk
+        Level: High. Evidence: Reconciliation reports, Approval signatures, Exception reports.'
+      output:
+        process: Revenue Recognition
+        control_id: REV-001
+        control_description: Monthly reconciliation of revenue accounts
+        control_owner: Finance Manager
+        testing_frequency: Quarterly
+        control_type: Preventive
+        risk_level: High
+        evidence:
+        - Reconciliation reports
+        - Approval signatures
+        - Exception reports
+        document_type: sox_control_mapping
+    - input: 'CONTROL FRAMEWORK ASSESSMENT: Company: TechCorp Inc. Assessment Period: Q4 2024. Total Controls: 45. Implemented
+        Controls: 42. Missing Controls: 3. Control Deficiencies: 2. Overall Rating: Satisfactory. Key Deficiencies: IT-001
+        (Access controls), FIN-003 (Journal entry approval). Remediation Timeline: 6 months.'
+      output:
+        company: TechCorp Inc
+        assessment_period: Q4 2024
+        total_controls: '45'
+        implemented_controls: '42'
+        missing_controls: '3'
+        control_deficiencies: '2'
+        overall_rating: Satisfactory
+        key_deficiencies:
+        - IT-001 (Access controls)
+        - FIN-003 (Journal entry approval)
+        remediation_timeline: 6 months
+        document_type: control_framework_assessment
+  capabilities:
+  - regulatory_check
+  - risk_scoring
+  - audit_trail
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: compliance.sox-control-mapper
+    _original_name: SOX Control Mapper
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.236491'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,383 @@
+{
+  "document_type": "license_agreement",
+  "license_type": "patent_cross_license",
+  "effective_date": "2025-09-01",
+  "agreement_number": null,
+  "agreement_status": "partially_executed",
+
+  "parties": {
+    "party_count": 3,
+    "licensors_and_licensees": [
+      {
+        "name": "BioTech Innovations AG",
+        "type": "corporation",
+        "jurisdiction": "Switzerland",
+        "address": "Aeschenvorstadt 71, 4051 Basel, Switzerland",
+        "defined_term": "BioTech",
+        "role": "Licensor and Licensee",
+        "signed": true
+      },
+      {
+        "name": "PharmaGenix Corporation",
+        "type": "corporation",
+        "jurisdiction": "Delaware, USA",
+        "address": "1200 Research Park Drive, Cambridge, MA 02139, USA",
+        "defined_term": "PharmaGenix",
+        "role": "Licensor and Licensee",
+        "signed": false,
+        "signature_status": "Pending board approval"
+      },
+      {
+        "name": "Medical Devices Japan K.K.",
+        "type": "corporation",
+        "jurisdiction": "Japan",
+        "address": "2-3-1 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan",
+        "defined_term": "MDJ",
+        "role": "Licensor and Licensee",
+        "signed": true
+      }
+    ]
+  },
+
+  "licensed_property": {
+    "description": "Patents and proprietary technology relating to drug delivery systems, pharmaceutical compound formulations, and medical device manufacturing processes for combination products",
+    "patents": [
+      {
+        "owner": "BioTech",
+        "patent_families": 47,
+        "schedule": "Schedule A",
+        "subject_matter": "Novel drug delivery systems",
+        "validity_concerns": "Patent Family No. 12 subject to IPR2024-00892 at USPTO"
+      },
+      {
+        "owner": "PharmaGenix",
+        "patent_families": 32,
+        "schedule": "Schedule B",
+        "subject_matter": "Pharmaceutical compound formulations"
+      },
+      {
+        "owner": "MDJ",
+        "patent_families": 28,
+        "schedule": "Schedule C",
+        "subject_matter": "Medical device manufacturing processes",
+        "pending_applications": 3
+      }
+    ],
+    "copyrights": [],
+    "trademarks": [],
+    "trade_secrets": null,
+    "know_how": "BioTech Know-How, PharmaGenix Know-How, MDJ Manufacturing Know-How",
+    "software": null,
+    "third_party_ip_concerns": "Known third-party IP identified in Schedule F - freedom to operate opinions pending for 3 patent families"
+  },
+
+  "license_grant": {
+    "cross_license_structure": true,
+    "grants": [
+      {
+        "licensor": "BioTech",
+        "licensee": "PharmaGenix",
+        "type": "non-exclusive (exclusive in oncology field)",
+        "sublicensable": true,
+        "sublicense_conditions": "With consent",
+        "territory": "Worldwide",
+        "scope": "Develop, make, have made, use, sell, offer for sale, and import Combination Products"
+      },
+      {
+        "licensor": "BioTech",
+        "licensee": "MDJ",
+        "type": "exclusive",
+        "exclusivity_condition": "Subject to Minimum Sales Thresholds",
+        "territory": "APAC Territory (Japan, South Korea, Taiwan, Hong Kong, Singapore, Australia)",
+        "scope": "Develop, make, have made, use, sell, offer for sale, and import Combination Products"
+      },
+      {
+        "licensor": "PharmaGenix",
+        "licensee": "BioTech",
+        "type": "non-exclusive",
+        "royalty": "Royalty-free (subject to cross-balancing)",
+        "territory": "Worldwide (commercialization limited to EU)",
+        "scope": "Develop and manufacture Combination Products"
+      },
+      {
+        "licensor": "PharmaGenix",
+        "licensee": "MDJ",
+        "type": "exclusive",
+        "exclusivity_condition": "Subject to Minimum Sales Thresholds",
+        "territory": "APAC Territory",
+        "scope": "Same as BioTech grant"
+      },
+      {
+        "licensor": "MDJ",
+        "licensee": "BioTech and PharmaGenix",
+        "type": "non-exclusive",
+        "territory": "Worldwide",
+        "scope": "Manufacture Combination Products",
+        "condition": "Manufacturing for APAC Territory must be subcontracted to MDJ"
+      }
+    ],
+    "field_of_use": {
+      "primary_field": "Drug-device combination products for oncology treatment",
+      "secondary_field": "Drug-device combination products for autoimmune disorders (subject to separate commercialization payments)",
+      "excluded_field": "Cardiovascular field (excluded per settlement of Patent Dispute No. CV-2024-1847)"
+    },
+    "sublicense_rights": {
+      "permitted": true,
+      "conditions": "With consent of licensor"
+    }
+  },
+
+  "foreground_ip": {
+    "sole_inventions": "Owned by conceiving Party",
+    "joint_inventions": {
+      "ownership": "Jointly owned by conceiving Parties",
+      "exploitation": "Each joint owner may practice and license without accounting, subject to Field restrictions",
+      "legal_concern": "Article 2.4(b) may conflict with Japanese law regarding joint ownership - legal review pending"
+    },
+    "grant_back": "Non-exclusive, royalty-free license for exercise of Agreement rights"
+  },
+
+  "term_termination": {
+    "perpetual": false,
+    "initial_term": "Until later of last-to-expire Licensed Patent or 15 years from Effective Date",
+    "term_start": "2025-09-01",
+    "term_end": null,
+    "renewal": null,
+    "termination_for_convenience": {
+      "mdj": "12 months prior written notice",
+      "biotech_pharmagenix": "Not permitted during Initial Exclusivity Period (Years 1-5)"
+    },
+    "termination_for_cause": {
+      "breach_cure_period": "90 days",
+      "immediate_termination": [
+        "Bankruptcy or insolvency",
+        "Patent validity challenge (subject to Patent Challenge Committee review)"
+      ]
+    },
+    "effect_of_termination": {
+      "license_ends": true,
+      "wind_down_period": "5 years for products in clinical development or commercial sale",
+      "return_materials": true,
+      "survival_provisions": [
+        "Accrued payment obligations",
+        "Survival licenses for products in development or sale"
+      ]
+    }
+  },
+
+  "fees_payment": {
+    "fee_structure": "Upfront + Milestones + Royalties",
+    "upfront_fees": [
+      {
+        "payor": "PharmaGenix",
+        "payee": "BioTech",
+        "amount": "$15,000,000",
+        "status": "Received"
+      },
+      {
+        "payor": "PharmaGenix",
+        "payee": "MDJ",
+        "amount": "$8,000,000",
+        "status": "Disputed - mediation scheduled January 2026"
+      },
+      {
+        "payor": "MDJ",
+        "payee": "BioTech",
+        "amount": "JPY 500,000,000 (approximately $3,300,000)",
+        "status": "Received"
+      }
+    ],
+    "milestone_payments": {
+      "biotech_receives": [
+        {"milestone": "First IND Filing", "amount": "$2,000,000", "status": "Achieved Q1 2024"},
+        {"milestone": "First Phase 2 Initiation", "amount": "$5,000,000", "status": "Achieved Q3 2024"},
+        {"milestone": "First Phase 3 Initiation", "amount": "$10,000,000", "status": "Pending"},
+        {"milestone": "First Regulatory Approval (US)", "amount": "$20,000,000", "status": "Pending"},
+        {"milestone": "First Regulatory Approval (EU)", "amount": "$15,000,000", "status": "Pending"},
+        {"milestone": "First Regulatory Approval (Japan)", "amount": "$10,000,000", "status": "Pending"},
+        {"milestone": "Cumulative Net Sales $500M", "amount": "$25,000,000", "status": "Pending"},
+        {"milestone": "Cumulative Net Sales $1B", "amount": "$50,000,000", "status": "Pending"}
+      ],
+      "other_milestones": "See Schedule E for MDJ and PharmaGenix milestones"
+    },
+    "royalty": {
+      "pharmagenix_to_biotech": {
+        "tiered_rates": [
+          {"threshold": "Up to $250M annually", "rate": "5%"},
+          {"threshold": "$250M to $500M annually", "rate": "6%"},
+          {"threshold": "Above $500M annually", "rate": "7%"}
+        ]
+      },
+      "mdj_to_biotech_pharmagenix": {
+        "split": "60/40 (BioTech/PharmaGenix)",
+        "standard_rate": "8%",
+        "reduced_rate": "4% (if patent coverage lapses)"
+      },
+      "royalty_stacking": {
+        "cap": "TBD - percentage to be agreed",
+        "mechanism": "Parties shall negotiate in good faith to adjust"
+      }
+    },
+    "cross_balancing": {
+      "applicable": true,
+      "threshold": "$5,000,000 net payment in any calendar year",
+      "settlement": "Quarterly net settlement"
+    },
+    "payment_terms": null,
+    "currency": "USD (JPY for MDJ upfront)",
+    "late_payment_interest": null
+  },
+
+  "minimum_sales_thresholds": {
+    "applicable_to": "MDJ",
+    "thresholds": [
+      {"year": 1, "minimum": "$10,000,000"},
+      {"year": 2, "minimum": "$25,000,000"},
+      {"year": "3 and thereafter", "minimum": "$50,000,000 per year"}
+    ],
+    "consequence": "Failure for two consecutive years converts exclusive to non-exclusive license"
+  },
+
+  "territory_expansion": {
+    "mdj_eu_expansion": {
+      "expansion_fee": "EUR 20,000,000",
+      "approval_required": "Both BioTech and PharmaGenix (not to be unreasonably withheld)"
+    }
+  },
+
+  "intellectual_property": {
+    "ownership": {
+      "licensed_ip": "Each Party retains ownership of its Licensed Patents",
+      "improvements": "Sole inventions owned by conceiving Party; joint inventions jointly owned",
+      "joint_inventions": "Each joint owner may practice and license without accounting",
+      "feedback": null
+    },
+    "prosecution_maintenance": {
+      "responsibility": "Each Party responsible for its own patents",
+      "cost_sharing": "Each Party at own expense",
+      "abandonment_notice": "90 days prior written notice; other Parties may assume prosecution"
+    },
+    "enforcement": {
+      "responsibility": "Party with primary commercial interest has first right",
+      "step_in_rights": "If no action within 180 days",
+      "cost_sharing": "Proportional among participating Parties",
+      "recovery_sharing": "Proportional among participating Parties"
+    }
+  },
+
+  "warranties_representations": {
+    "licensor_warranties": [
+      "Full right and authority to enter Agreement",
+      "Exercise of rights will not infringe third-party IP (to knowledge, subject to Schedule F)",
+      "Not aware of facts rendering Licensed Patents invalid",
+      "Licensed Patents lists are accurate and complete"
+    ],
+    "licensee_warranties": [],
+    "disclaimers": [
+      "All Licensed Patents and Know-How provided 'AS IS'",
+      "No warranty of merchantability",
+      "No warranty of fitness for particular purpose"
+    ]
+  },
+
+  "indemnification": {
+    "mutual_indemnification": true,
+    "scope": [
+      "Breach of representations and warranties",
+      "Gross negligence or willful misconduct",
+      "Product liability claims attributable to Party's products or technology"
+    ],
+    "cap": null
+  },
+
+  "limitation_of_liability": {
+    "liability_cap": "Greater of (i) 24 months of payments, or (ii) $50,000,000",
+    "cap_basis": "Aggregate liability",
+    "consequential_damages_excluded": true,
+    "exclusions_from_cap": [
+      "Breaches of confidentiality",
+      "Infringement of intellectual property",
+      "Indemnification obligations"
+    ]
+  },
+
+  "governance": {
+    "joint_steering_committee": {
+      "composition": "Two representatives from each Party",
+      "meeting_frequency": "Quarterly",
+      "decision_making": "Unanimous consent required",
+      "deadlock_resolution": "Escalation to CEOs after 60 days"
+    }
+  },
+
+  "confidentiality": {
+    "mutual": true,
+    "term_years": 5,
+    "details": "Standard mutual confidentiality provisions per agreed template"
+  },
+
+  "governing_law": {
+    "jurisdiction": "Swiss law",
+    "venue": "Zurich",
+    "arbitration": true,
+    "arbitration_rules": "ICC Rules",
+    "arbitrator_count": 3,
+    "language": "English"
+  },
+
+  "prior_agreements": {
+    "superseded": [
+      "BioTech-PharmaGenix License Agreement (March 15, 2019)",
+      "BioTech-MDJ Collaboration Agreement (July 1, 2020)",
+      "PharmaGenix-MDJ Technology Transfer Agreement (December 10, 2021)",
+      "Amendment No. 1 to BioTech-PharmaGenix License Agreement (September 30, 2022)"
+    ],
+    "termination_date": "Effective Date (September 1, 2025)"
+  },
+
+  "pending_disputes": [
+    {
+      "dispute": "PharmaGenix-MDJ upfront payment",
+      "amount": "$8,000,000",
+      "status": "Mediation scheduled January 2026"
+    },
+    {
+      "dispute": "Patent validity challenge IPR2024-00892",
+      "patent": "BioTech Patent Family No. 12",
+      "status": "Decision expected Q2 2026"
+    },
+    {
+      "dispute": "Cardiovascular field exclusion interpretation",
+      "status": "To be resolved by Patent Challenge Committee"
+    }
+  ],
+
+  "signatures": {
+    "biotech_signed": true,
+    "biotech_signatory": "Dr. Hans Keller, Chief Executive Officer",
+    "pharmagenix_signed": false,
+    "pharmagenix_signatory": "Pending - awaiting board approval",
+    "mdj_signed": true,
+    "mdj_signatory": "Takeshi Yamamoto, Representative Director",
+    "date_signed": "2025-09-01"
+  },
+
+  "incomplete_provisions": [
+    {"item": "Net Sales Definition (Exhibit 1)", "status": "Pending agreement"},
+    {"item": "Known Third-Party IP (Schedule F)", "status": "To be finalized"},
+    {"item": "Royalty stacking cap percentage", "status": "To be agreed"},
+    {"item": "Japanese law review of joint invention provisions", "status": "Legal review pending"},
+    {"item": "Freedom to operate opinions", "status": "Pending for 3 patent families"}
+  ],
+
+  "validation": {
+    "licensed_property_defined": true,
+    "license_grant_clear": true,
+    "fees_specified": true,
+    "term_specified": true,
+    "territory_defined": true,
+    "all_parties_signed": false,
+    "pending_disputes_noted": true,
+    "document_status": "Partially executed - PharmaGenix signature pending board approval"
+  }
+}

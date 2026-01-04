@@ -1,0 +1,83 @@
+MASTER SUPPLY AGREEMENT
+
+This Master Supply Agreement (the "Agreement") is entered into as of June 1, 2023 (the "Effective Date"), by and between:
+
+SUPPLIER: Precision Components Manufacturing, Inc., a Delaware corporation with its principal place of business at 1500 Industrial Parkway, Detroit, MI 48201 ("Supplier")
+
+CUSTOMER: Aurora Automotive Systems, LLC, a California limited liability company with its principal place of business at 2800 Innovation Drive, Fremont, CA 94538 ("Customer")
+
+RECITALS
+
+WHEREAS, Supplier manufactures precision automotive components including brake systems, steering assemblies, and safety sensors; and
+
+WHEREAS, Customer desires to purchase such components for incorporation into its electric vehicle manufacturing operations;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein, the parties agree as follows:
+
+ARTICLE 1 - SUPPLY COMMITMENT
+
+1.1 Exclusive Supply. During the Term of this Agreement, Supplier agrees to be the exclusive supplier of brake system components and steering assemblies to Customer for all of Customer's North American manufacturing facilities. Customer agrees to purchase not less than 80% of its requirements for such components from Supplier.
+
+1.2 Minimum Purchase Commitment. Customer commits to purchase a minimum of $50,000,000 (fifty million dollars) worth of components annually from Supplier. Failure to meet this minimum shall result in Customer paying a shortfall fee equal to 15% of the difference between actual purchases and the minimum commitment.
+
+ARTICLE 4 - TERM AND TERMINATION
+
+4.1 Initial Term. This Agreement shall commence on the Effective Date and continue for an initial term of seven (7) years (the "Initial Term").
+
+4.2 Renewal. Following the Initial Term, this Agreement shall automatically renew for successive two (2) year periods unless either party provides written notice of non-renewal at least twelve (12) months prior to the end of the then-current term.
+
+4.3 Termination for Cause. Either party may terminate this Agreement upon sixty (60) days' written notice if the other party commits a material breach of this Agreement and fails to cure such breach within the sixty (60) day notice period.
+
+4.4 Termination for Insolvency. Either party may terminate this Agreement immediately upon written notice if the other party: (a) becomes insolvent; (b) files or has filed against it a petition in bankruptcy; (c) makes an assignment for the benefit of creditors; or (d) has a receiver or trustee appointed for a substantial part of its assets.
+
+ARTICLE 7 - ASSIGNMENT AND CHANGE OF CONTROL
+
+7.1 Assignment Restrictions. Neither party may assign, transfer, or delegate any of its rights, duties, or obligations under this Agreement without the prior written consent of the other party, which consent may be withheld in such party's sole and absolute discretion.
+
+7.2 Change of Control Definition. For purposes of this Agreement, a "Change of Control" means: (a) any merger, consolidation, or reorganization of a party with or into another entity; (b) the sale, transfer, or other disposition of all or substantially all of a party's assets; (c) the acquisition by any person or group of persons acting in concert of more than 40% of a party's outstanding voting securities or equity interests; or (d) any transaction or series of related transactions that result in a change of the ultimate controlling person(s) of a party.
+
+7.3 Change of Control Consent Requirement. In the event of a Change of Control of either party:
+
+(a) The party undergoing the Change of Control shall provide written notice to the other party at least ninety (90) days prior to the anticipated closing of the Change of Control transaction.
+
+(b) The non-affected party shall have the right, in its sole and absolute discretion, to either: (i) consent to the Change of Control and continuation of this Agreement; or (ii) terminate this Agreement effective upon the closing of the Change of Control transaction.
+
+(c) If the non-affected party elects to terminate pursuant to Section 7.3(b)(ii), such termination shall not give rise to any liability or damages claim by the party undergoing the Change of Control.
+
+7.4 Competitor Restriction. Notwithstanding any other provision of this Agreement, neither party may assign this Agreement or undergo a Change of Control to or with a Competitor of the other party. "Competitor" means any entity engaged in the design, manufacture, or sale of products that compete with the products of a party. Any purported assignment or Change of Control in violation of this Section 7.4 shall be void and of no effect.
+
+7.5 Automatic Termination. If a party undergoes a Change of Control without obtaining the prior written consent of the other party as required by Section 7.3, this Agreement shall automatically terminate upon the closing of the Change of Control transaction, and the party undergoing the Change of Control shall be liable for: (a) all damages suffered by the non-affected party; (b) the present value of all remaining minimum purchase commitments for the balance of the Term; and (c) a termination fee equal to $10,000,000 (ten million dollars).
+
+ARTICLE 8 - INTELLECTUAL PROPERTY
+
+8.1 Background IP. Each party shall retain ownership of all intellectual property that it owned prior to the Effective Date or that it develops independently of this Agreement.
+
+8.2 Joint Developments. Any intellectual property jointly developed by the parties in connection with this Agreement shall be jointly owned by the parties. Neither party may license or assign its interest in jointly developed intellectual property without the prior written consent of the other party.
+
+8.3 IP Indemnification. Supplier shall indemnify and hold harmless Customer from any claims that the components supplied hereunder infringe any third party's intellectual property rights.
+
+ARTICLE 10 - CONFIDENTIALITY
+
+10.1 Confidential Information. Each party agrees to maintain in strict confidence all non-public information disclosed by the other party in connection with this Agreement, including without limitation technical data, trade secrets, pricing information, customer lists, and business strategies.
+
+10.2 Non-Disclosure. Neither party shall disclose Confidential Information to any third party without the prior written consent of the disclosing party, except to employees, contractors, and advisors who have a need to know and are bound by confidentiality obligations no less restrictive than those set forth herein.
+
+10.3 Survival. The obligations of confidentiality under this Article 10 shall survive termination or expiration of this Agreement for a period of ten (10) years.
+
+ARTICLE 12 - LIMITATION OF LIABILITY
+
+12.1 Consequential Damages Waiver. IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER PARTY FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, LOSS OF REVENUE, LOSS OF DATA, OR LOSS OF BUSINESS OPPORTUNITY, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+12.2 Liability Cap. EXCEPT FOR BREACHES OF ARTICLE 7 (ASSIGNMENT AND CHANGE OF CONTROL), ARTICLE 10 (CONFIDENTIALITY), OR A PARTY'S INDEMNIFICATION OBLIGATIONS, EACH PARTY'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE GREATER OF: (A) $25,000,000 (TWENTY-FIVE MILLION DOLLARS); OR (B) THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER TO SUPPLIER DURING THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.
+
+ARTICLE 15 - MISCELLANEOUS
+
+15.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict of laws principles.
+
+15.2 Dispute Resolution. Any dispute arising out of or relating to this Agreement shall be resolved by binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules, with the arbitration to be held in Wilmington, Delaware.
+
+15.3 Entire Agreement. This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior negotiations, representations, warranties, and agreements between the parties.
+
+15.4 Amendments. This Agreement may not be amended or modified except by a written instrument signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.

@@ -1,0 +1,81 @@
+{
+  "document_type": "distribution_agreement",
+  "agreement_type": "reseller",
+  "effective_date": "2025-05-15",
+  "parties": {
+    "supplier": {
+      "name": "CloudStack Software, Inc.",
+      "address": "1000 Cloud Avenue, Suite 2000, Seattle, WA 98101"
+    },
+    "distributor": {
+      "name": "Pacific Rim Technology Partners, Ltd.",
+      "address": "8 Marina Boulevard, #35-01, Singapore 018981"
+    }
+  },
+  "products": {
+    "product_description": "CloudStack Enterprise Suite and related add-on modules including CloudStack Core Platform, Analytics Module, Security Module, and Integration Gateway",
+    "product_list": "Schedule 1",
+    "new_products": "Not specified - agreement covers Products as defined in Schedule 1"
+  },
+  "territory_exclusivity": {
+    "territory": "Singapore, Malaysia, Indonesia, Thailand, Philippines, and Vietnam",
+    "exclusivity": "Non-exclusive",
+    "customer_restrictions": "None - Vendor reserves right to appoint additional resellers and sell directly",
+    "reserved_accounts": "No reserved accounts - Vendor may sell directly to any customer in Territory",
+    "cross_territory_sales": "Not addressed - no restrictions specified"
+  },
+  "appointment_rights": {
+    "right_to_sell": "Right to market and sell Products in Territory, subject to customer registration and order processes",
+    "right_to_sublicense": false,
+    "subdistributors": "Not permitted - no subdistributor rights granted"
+  },
+  "pricing_discounts": {
+    "pricing": "25% discount from Vendor's published list prices",
+    "discount_schedule": "Base discount: 25%; Deal registration may qualify for additional 15% discount",
+    "resale_pricing": "Reseller may set its own resale prices. Vendor's list prices are suggested retail prices only.",
+    "price_protection": "Not provided"
+  },
+  "purchase_requirements": {
+    "minimum_purchase": "No minimum purchase requirement. Must complete at least one (1) sale transaction per quarter to maintain active reseller status.",
+    "purchase_targets": "None specified",
+    "failure_to_meet": "Failure to complete at least one transaction in any two consecutive quarters may result in immediate termination",
+    "forecasting": "Not required"
+  },
+  "marketing_promotion": {
+    "marketing_obligations": "Use commercially reasonable efforts to promote and sell, employ knowledgeable sales personnel, conduct demonstrations, respond timely to inquiries, meet training/certification requirements",
+    "marketing_funds": "Not provided",
+    "trademark_usage": "Limited, non-exclusive, non-transferable license to use trademarks and marketing materials solely for marketing and selling Products",
+    "approval_requirements": "All marketing materials using Vendor's marks require prior approval"
+  },
+  "ordering_delivery": {
+    "order_process": "Customer registration via partner portal (valid 90 days), then submit orders through online ordering system with customer info, SKUs, quantities, promotion codes. Orders processed within 2 business days.",
+    "delivery_terms": "Vendor fulfills directly to end customer. Electronic delivery of licenses and access credentials.",
+    "returns": "Not addressed - subject to Vendor's standard EULA terms"
+  },
+  "term_termination": {
+    "initial_term": "One (1) year",
+    "renewal": "Automatic month-to-month renewal after Initial Term until terminated",
+    "termination_for_convenience": "Thirty (30) days' written notice by either party",
+    "termination_for_cause": "Vendor may terminate immediately for: uncured material breach (15 days), insolvency/bankruptcy, reputational harm, failure to meet training requirements, no transactions in two consecutive quarters",
+    "post_termination": "All license rights terminate immediately. No sell-off period or inventory repurchase rights. Outstanding invoices immediately due."
+  },
+  "intellectual_property": {
+    "trademark_license": "Limited, non-exclusive, non-transferable license to use trademarks, logos, and marketing materials for marketing and selling Products",
+    "restrictions": "Comply with brand guidelines, prior approval for materials, no domain names with Vendor trademarks",
+    "ownership": "All IP rights reserved by Vendor. Reseller acquires no IP rights in Products or marks."
+  },
+  "reporting_audit": {
+    "reporting": "Not specified beyond customer registration requirements",
+    "audit_rights": "Not specified"
+  },
+  "warranties_indemnity": {
+    "product_warranty": "Products substantially conform to documentation for thirty (30) days from delivery to end customer. All other warranties disclaimed.",
+    "indemnification": "Vendor defends against IP infringement claims. Reseller indemnifies for breach and unauthorized representations."
+  },
+  "governing_law": "State of Washington, USA (mediation in Seattle, then litigation)",
+  "signatures": {
+    "supplier_signed": true,
+    "distributor_signed": true,
+    "date_signed": "2025-05-15"
+  }
+}

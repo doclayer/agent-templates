@@ -1,0 +1,79 @@
+{
+  "document_type": "1005_voe",
+  "verification_type": "current",
+  "lender_info": {
+    "lender_name": "Coastal Home Loans, Inc.",
+    "lender_address": "2500 Financial Center Drive, Suite 400, San Diego, CA 92101",
+    "loan_number": "CHL-2024-789456"
+  },
+  "applicant": {
+    "name": "Michael David Rodriguez",
+    "ssn": "XXX-XX-5678",
+    "signature_authorization": true,
+    "authorization_date": "2024-09-15"
+  },
+  "employer": {
+    "name": "Pacific Technology Solutions Inc.",
+    "address": {
+      "street": "8800 Innovation Way, Suite 500",
+      "city": "San Jose",
+      "state": "CA",
+      "zip": "95134"
+    },
+    "phone": "(408) 555-7890",
+    "fax": "(408) 555-7891",
+    "contact_name": "Jennifer Martinez",
+    "contact_title": "HR Manager"
+  },
+  "employment_details": {
+    "currently_employed": true,
+    "employment_date_start": "2019-04-10",
+    "position_title": "Senior Network Engineer",
+    "employment_type": "full_time"
+  },
+  "current_income": {
+    "pay_frequency": "semi_monthly",
+    "current_gross_base": {
+      "amount": "125000.00",
+      "period": "per_year"
+    },
+    "year_to_date_earnings": {
+      "base_earnings": "93750.00",
+      "overtime": "2340.00",
+      "commissions": "0.00",
+      "bonus": "10000.00",
+      "total": "106090.00"
+    },
+    "prior_year_1": {
+      "year": "2023",
+      "base_earnings": "120000.00",
+      "overtime": "4200.00",
+      "commissions": "0.00",
+      "bonus": "15000.00",
+      "total": "139200.00"
+    },
+    "prior_year_2": {
+      "year": "2022",
+      "total": "128500.00"
+    }
+  },
+  "probability_continued_employment": {
+    "good": true,
+    "undetermined": false,
+    "unlikely": false,
+    "comments": "Employee is a valued team member with excellent performance reviews. Recently promoted to senior position. No anticipated changes in employment status."
+  },
+  "employer_certification": {
+    "completed_by": "Jennifer Martinez",
+    "title": "HR Manager",
+    "signature_date": "2024-09-20",
+    "phone": "(408) 555-7890 ext 234",
+    "email": "jmartinez@pacifictech.com"
+  },
+  "validation": {
+    "employer_signed": true,
+    "dates_verified": true,
+    "income_verified": true,
+    "current_employment_confirmed": true
+  }
+}

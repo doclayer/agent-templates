@@ -1,0 +1,125 @@
+{
+  "incident_id": "INC-20250312-001",
+  "severity": "P1/Critical",
+  "title": "Payment API Outage - Database Connection Pool Exhaustion",
+  "start_time": "2025-03-12T14:32:15Z",
+  "end_time": "2025-03-12T14:52:00Z",
+  "duration": "19m 45s",
+  "affected_services": [
+    "payment-api",
+    "payments-db-prod",
+    "pgbouncer"
+  ],
+  "root_cause": "Long-running analytics query from BI tool caused connection leak, exhausting the database connection pool (0/100 available connections)",
+  "impact": {
+    "users_affected": 2500,
+    "revenue_loss": "Estimated based on 2,500 failed payment attempts",
+    "description": "All payment methods (credit card, PayPal, bank transfer) were unavailable. Support received approximately 150 customer tickets.",
+    "error_rate_peak": "15%"
+  },
+  "timeline": [
+    {
+      "time": "2025-03-12T14:25:00Z",
+      "event": "Long-running analytics query started (identified later)",
+      "actor": "BI Tool"
+    },
+    {
+      "time": "2025-03-12T14:32:15Z",
+      "event": "Alert triggered - Payment API error rate exceeded 5% threshold (12.3%)",
+      "actor": "prometheus-alerts"
+    },
+    {
+      "time": "2025-03-12T14:33:01Z",
+      "event": "Incident acknowledged, Incident Commander role assigned",
+      "actor": "maria.santos"
+    },
+    {
+      "time": "2025-03-12T14:34:22Z",
+      "event": "Initial diagnosis - Database connection errors identified in logs",
+      "actor": "maria.santos"
+    },
+    {
+      "time": "2025-03-12T14:35:45Z",
+      "event": "Database team joined incident response",
+      "actor": "chen.wei"
+    },
+    {
+      "time": "2025-03-12T14:38:33Z",
+      "event": "Root cause identified - Connection pool exhausted (0/100 available)",
+      "actor": "chen.wei"
+    },
+    {
+      "time": "2025-03-12T14:40:15Z",
+      "event": "Blocking query from BI tool identified as source of connection leak",
+      "actor": "chen.wei"
+    },
+    {
+      "time": "2025-03-12T14:42:30Z",
+      "event": "Remediation started - Query terminated, pgbouncer restart initiated",
+      "actor": "chen.wei"
+    },
+    {
+      "time": "2025-03-12T14:44:18Z",
+      "event": "pgbouncer restarted, connections recovering",
+      "actor": "chen.wei"
+    },
+    {
+      "time": "2025-03-12T14:46:55Z",
+      "event": "Error rate declining to 3%, services recovering",
+      "actor": "maria.santos"
+    },
+    {
+      "time": "2025-03-12T14:52:00Z",
+      "event": "Alert resolved - Error rate normalized to 0.4%",
+      "actor": "prometheus-alerts"
+    }
+  ],
+  "participants": [
+    {
+      "name": "maria.santos",
+      "role": "Incident Commander"
+    },
+    {
+      "name": "chen.wei",
+      "role": "Database Team Responder"
+    },
+    {
+      "name": "pagerduty-bot",
+      "role": "Alerting System"
+    }
+  ],
+  "actions_taken": [
+    "Acknowledged alert and established incident command",
+    "Investigated payment-api logs for error patterns",
+    "Checked database connection pool status",
+    "Identified blocking analytics query from BI tool",
+    "Terminated long-running query",
+    "Restarted pgbouncer to recover connection pool"
+  ],
+  "resolution": "Terminated blocking analytics query and restarted pgbouncer to restore connection pool availability",
+  "follow_up_items": [
+    {
+      "item": "Add connection pool monitoring alert",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "item": "Implement query timeout for BI tool connections",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "item": "Schedule post-incident review",
+      "priority": "medium",
+      "owner": "maria.santos"
+    },
+    {
+      "item": "Update runbook for database connection issues",
+      "priority": "medium",
+      "owner": "TBD"
+    }
+  ],
+  "detection_time": "7 minutes (from query start to alert)",
+  "time_to_resolution": "19m 45s",
+  "document_type": "incident_report"
+}

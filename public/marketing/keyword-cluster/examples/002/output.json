@@ -1,0 +1,132 @@
+{
+  "clusters": [
+    {
+      "name": "Hiking Boots - Product",
+      "keywords": [
+        "hiking boots men",
+        "hiking boots women",
+        "best hiking boots 2025",
+        "waterproof hiking boots",
+        "hiking boots for wide feet",
+        "hiking boot brands",
+        "merrell hiking boots",
+        "salomon hiking boots",
+        "hiking boots near me",
+        "hiking boots sale",
+        "buy hiking boots online"
+      ],
+      "intent": "transactional",
+      "volume": 182000,
+      "difficulty_avg": 68,
+      "category_mapping": "Footwear > Hiking Boots"
+    },
+    {
+      "name": "Hiking Boots - Educational",
+      "keywords": [
+        "how to choose hiking boots",
+        "hiking boot size guide",
+        "break in hiking boots",
+        "hiking boot care tips"
+      ],
+      "intent": "informational",
+      "volume": 24000,
+      "difficulty_avg": 35,
+      "category_mapping": "Blog > Buying Guides"
+    },
+    {
+      "name": "Backpacks and Daypacks",
+      "keywords": [
+        "hiking backpack 40l",
+        "hiking backpack with frame",
+        "daypack for hiking",
+        "ultralight backpacking gear"
+      ],
+      "intent": "commercial",
+      "volume": 67000,
+      "difficulty_avg": 52,
+      "category_mapping": "Backpacks > Hiking Packs"
+    },
+    {
+      "name": "Tents and Shelter",
+      "keywords": [
+        "backpacking tent 2 person",
+        "lightweight camping tent",
+        "best camping tent for rain",
+        "tent with vestibule",
+        "camping tent setup guide"
+      ],
+      "intent": "commercial",
+      "volume": 89000,
+      "difficulty_avg": 58,
+      "category_mapping": "Camping > Tents"
+    },
+    {
+      "name": "Hiking Apparel",
+      "keywords": [
+        "waterproof hiking jacket",
+        "hiking pants men",
+        "hiking socks wool"
+      ],
+      "intent": "transactional",
+      "volume": 45000,
+      "difficulty_avg": 55,
+      "category_mapping": "Apparel > Hiking Clothing"
+    },
+    {
+      "name": "Hiking Accessories",
+      "keywords": [
+        "trekking poles adjustable",
+        "camping cookware set",
+        "portable water filter hiking"
+      ],
+      "intent": "transactional",
+      "volume": 38000,
+      "difficulty_avg": 48,
+      "category_mapping": "Accessories > Hiking Gear"
+    },
+    {
+      "name": "Beginner Guides",
+      "keywords": [
+        "camping checklist for beginners",
+        "best time to go hiking",
+        "hiking trails near me",
+        "camping gear essentials",
+        "hiking gear for beginners"
+      ],
+      "intent": "informational",
+      "volume": 95000,
+      "difficulty_avg": 32,
+      "category_mapping": "Blog > Beginner Resources"
+    }
+  ],
+  "total_keywords": 35,
+  "total_clusters": 7,
+  "primary_cluster": "Hiking Boots - Product",
+  "pillar_opportunities": [
+    "Complete Hiking Boots Buying Guide 2025",
+    "Camping Gear Essentials: Beginner to Expert",
+    "Backpacking Tent Selection: Weight, Weather, and Features"
+  ],
+  "cannibalization_risks": [
+    {
+      "keyword": "ultralight backpacking gear",
+      "clusters": ["Backpacks and Daypacks", "Beginner Guides"],
+      "recommendation": "Target in dedicated ultralight gear category page"
+    }
+  ],
+  "content_recommendations": [
+    {
+      "cluster": "Hiking Boots - Educational",
+      "action": "Create comprehensive guide linking to product pages",
+      "priority": "high"
+    },
+    {
+      "cluster": "Beginner Guides",
+      "action": "Develop resource hub for new hikers with internal links",
+      "priority": "high"
+    }
+  ],
+  "source": "SEMrush",
+  "analysis_date": "2025-03-01T00:00:00Z",
+  "document_type": "keyword_cluster_analysis"
+}

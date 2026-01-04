@@ -1,0 +1,105 @@
+VERIFICATION OF EMPLOYMENT
+Fannie Mae Form 1005 / Freddie Mac Form 90
+
+================================================================================
+PART I - REQUEST
+================================================================================
+
+LENDER INFORMATION:
+Lender: First Community Mortgage Corp.
+Address: 1200 Main Street, Floor 8, Boston, MA 02110
+Loan Number: FCM-2024-112233
+
+APPLICANT INFORMATION:
+Name: Amanda Lynn Peterson
+SSN: XXX-XX-9012
+Address: 78 Harbor View Road, Quincy, MA 02169
+
+AUTHORIZATION:
+I hereby authorize the release of verification information.
+Signature: Amanda Lynn Peterson
+Date: 10/01/2024
+
+================================================================================
+PART II - VERIFICATION OF PRESENT EMPLOYMENT
+================================================================================
+
+EMPLOYER INFORMATION:
+Employer Name: Massachusetts General Hospital
+Address: 55 Fruit Street
+         Boston, MA 02114
+Phone: (617) 555-4500
+Fax: (617) 555-4501
+
+PERSONNEL DEPARTMENT CONTACT:
+Name: Thomas Wilson
+Title: Human Resources Specialist
+Email: twilson@mgh.harvard.edu
+
+EMPLOYMENT DATA:
+Date of Employment: 09/01/2017
+Present Position: Registered Nurse - ICU
+Employment Type: [X] Full-time  [ ] Part-time  [ ] Seasonal  [ ] Contract
+
+Current Status:
+[X] Currently employed
+[ ] On leave (expected return: _________)
+[ ] Employment terminated on: _________
+
+================================================================================
+PART III - INCOME DATA
+================================================================================
+
+PAY INFORMATION:
+Current Pay Rate: $42.50 per hour (40 hours/week base)
+Pay Frequency: [ ] Semi-Monthly  [ ] Monthly  [X] Bi-weekly  [ ] Weekly
+
+YEAR-TO-DATE EARNINGS (through 09/30/2024):
+Base Earnings:     $66,300.00
+Overtime:          $12,450.00
+Commissions:       $0.00
+Bonus:             $3,000.00
+Shift Differential: $4,800.00
+Total YTD:         $86,550.00
+
+PRIOR YEAR EARNINGS (2023):
+Base Earnings:     $85,000.00
+Overtime:          $18,200.00
+Commissions:       $0.00
+Bonus:             $4,000.00
+Shift Differential: $6,400.00
+Total:             $113,600.00
+
+PRIOR YEAR EARNINGS (2022):
+Total:             $105,800.00
+
+================================================================================
+PART IV - PROBABILITY OF CONTINUED EMPLOYMENT
+================================================================================
+
+Probability of Continued Employment:
+[X] Good
+[ ] Undetermined
+[ ] Unlikely
+
+Comments: Ms. Peterson is a highly skilled ICU nurse with seven years of
+          tenure. She has received multiple commendations for patient care
+          and is scheduled for a pay increase effective January 2025.
+
+DATE OF NEXT PAY INCREASE: 01/01/2025
+AMOUNT OF INCREASE: 4% annual adjustment
+
+================================================================================
+PART V - EMPLOYER CERTIFICATION
+================================================================================
+
+The information provided above is true and accurate to the best of my knowledge.
+
+Completed by: Thomas Wilson
+Title: Human Resources Specialist
+Signature: Thomas Wilson
+Date: 10/08/2024
+Phone: (617) 555-4500 ext 2245
+Email: twilson@mgh.harvard.edu
+
+================================================================================

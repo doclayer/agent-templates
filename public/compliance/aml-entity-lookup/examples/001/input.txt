@@ -1,0 +1,49 @@
+SANCTIONS SCREENING REPORT
+===========================
+
+Reference ID: SCR-2024-00847
+Screening Date: 2024-03-15
+Screening Provider: GlobalWatch Compliance Services
+
+ENTITY INFORMATION
+------------------
+Name: Elena Kowalski
+Type: Individual
+Date of Birth: 1978-07-22
+Nationality: Polish
+Passport Number: AB1234567
+Current Address: 45 Riverside Drive, London, UK
+
+SCREENING RESULTS
+-----------------
+
+OFAC SDN LIST CHECK: NEGATIVE
+No matches found against the OFAC Specially Designated Nationals list.
+
+EU CONSOLIDATED SANCTIONS LIST: NEGATIVE
+No matches found against EU consolidated sanctions list.
+
+UN SECURITY COUNCIL SANCTIONS: NEGATIVE
+No matches found against UN Security Council consolidated list.
+
+PEP (POLITICALLY EXPOSED PERSON) CHECK: NEGATIVE
+No current or former politically exposed person status identified.
+No known PEP family members or close associates identified.
+
+ADVERSE MEDIA SCREENING: CLEAR
+No adverse media articles found in the past 5 years.
+Sources checked: LexisNexis, Dow Jones, World-Check
+
+OVERALL RISK ASSESSMENT
+-----------------------
+Risk Level: LOW
+Risk Score: 12/100
+
+Risk Factors: None identified
+
+RECOMMENDED ACTION: CLEAR
+Standard customer onboarding procedures may proceed.
+Next screening due: 2025-03-15
+
+Screening performed by: Compliance Team
+Approved by: J. Richardson, Compliance Officer

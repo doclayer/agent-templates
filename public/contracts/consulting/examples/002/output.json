@@ -1,0 +1,106 @@
+{
+  "document_type": "consulting_agreement",
+  "effective_date": "2025-04-15",
+  "parties": {
+    "company": {
+      "name": "FinTech Dynamics LLC",
+      "address": "1200 Financial District Plaza, 25th Floor, San Francisco, CA 94111"
+    },
+    "consultant": {
+      "name": "Apex Technology Consulting, Inc.",
+      "type": "company",
+      "address": "350 Madison Avenue, Suite 1500, New York, NY 10017",
+      "entity_type": "Corporation"
+    }
+  },
+  "services": {
+    "scope": "Specialized financial technology consulting services for the development and implementation of a real-time fraud detection system",
+    "deliverables": [
+      "Phase 1: Requirements & Design (by May 31, 2025)",
+      "Phase 2: Development (by August 31, 2025)",
+      "Phase 3: Testing & Integration (by October 31, 2025)",
+      "Phase 4: Deployment & Training (by December 31, 2025)"
+    ],
+    "project_name": "Real-time Fraud Detection System Implementation",
+    "acceptance_criteria": "Deliverables will materially conform to specifications for ninety (90) days following acceptance",
+    "change_order_process": "Modifications require written agreement signed by authorized representatives of both parties"
+  },
+  "term": {
+    "start_date": "2025-04-15",
+    "end_date": "2025-12-31",
+    "project_based": true,
+    "termination_notice_days": 14,
+    "termination_for_cause": "Either party may terminate immediately if the other party commits a material breach not cured within ten (10) days of written notice, or upon insolvency."
+  },
+  "compensation": {
+    "fee_type": "Fixed",
+    "rate": null,
+    "project_fee": "$475,000.00",
+    "retainer": null,
+    "payment_terms": "Net 15",
+    "invoicing": "Milestone-based payments: 20% upon execution ($95,000), 15% Phase 1 completion ($71,250), 25% Phase 2 completion ($118,750), 25% Phase 3 completion ($118,750), 15% final delivery & acceptance ($71,250)",
+    "expenses": {
+      "reimbursable": false,
+      "pre_approval": "All expenses included in fixed fee except Client-requested travel which requires prior written approval",
+      "markup": null
+    }
+  },
+  "intellectual_property": {
+    "work_for_hire": true,
+    "ip_assignment": "Contractor hereby assigns to Client all right, title, and interest in and to the Deliverables, including all patent, copyright, trade secret, and other intellectual property rights.",
+    "pre_existing_ip": "Contractor retains ownership of its proprietary tools, libraries, and frameworks existing prior to Agreement or developed independently. Client granted non-exclusive, perpetual, royalty-free license to use Contractor Tools incorporated into Deliverables.",
+    "license_back": "Contractor shall have no right to use the Deliverables after project completion"
+  },
+  "independent_contractor": {
+    "relationship_type": "Independent contractor. No employment relationship, agency, partnership, or joint venture.",
+    "no_benefits": true,
+    "own_taxes": true,
+    "own_insurance": true,
+    "control_over_work": "Contractor has sole control over the manner and means of performing the Services, subject only to the requirement to meet project milestones and specifications."
+  },
+  "confidentiality": {
+    "obligations": "Contractor shall protect Confidential Information using the same degree of care as for its own confidential information (no less than reasonable care), limit access to personnel with need to know, use only for performing Services, and not disclose without prior written consent. Special protections for financial data subject to GLBA, SOX, and state privacy laws.",
+    "term": "Five (5) years following completion or termination. Trade secrets protected indefinitely.",
+    "return_of_materials": "Upon completion or termination, Contractor shall return or securely destroy all Confidential Information and certify destruction in writing."
+  },
+  "non_solicitation": {
+    "present": true,
+    "scope": "Employees substantially involved in performing or receiving Services. Does not apply to general recruiting efforts not targeted at specific individuals.",
+    "duration": "Eighteen (18) months following termination"
+  },
+  "non_compete": {
+    "present": false,
+    "scope": null,
+    "duration": null
+  },
+  "representations_warranties": {
+    "authority": true,
+    "no_conflicts": true,
+    "professional_manner": true,
+    "compliance_with_laws": true
+  },
+  "indemnification": {
+    "consultant_indemnifies": "Client from third-party claims arising from: breach of Agreement, negligence or willful misconduct, IP infringement by Deliverables, failure to comply with applicable laws, and employment claims by Contractor's personnel.",
+    "company_indemnifies": "Contractor from third-party claims arising from: Client's breach, Client's use of Deliverables in violation of Agreement or law, and Client materials infringing third-party rights."
+  },
+  "limitation_of_liability": {
+    "cap": "$475,000 (total fees payable), except for breaches of confidentiality, IP infringement, and indemnification obligations",
+    "consequential_excluded": true
+  },
+  "insurance": {
+    "required": true,
+    "types": [
+      "Commercial General Liability",
+      "Professional Liability (E&O)",
+      "Cyber Liability",
+      "Workers' Compensation"
+    ],
+    "minimum_coverage": "CGL: $2,000,000 per occurrence; Professional Liability: $5,000,000 per claim; Cyber Liability: $5,000,000 per occurrence; Workers' Comp: As required by law"
+  },
+  "governing_law": "State of California",
+  "signatures": {
+    "company_signed": true,
+    "consultant_signed": true,
+    "date_signed": "2025-04-15"
+  }
+}

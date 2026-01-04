@@ -1,0 +1,20 @@
+SLO COMPLIANCE REPORT - Q4 2024
+
+Service: checkout-service
+SLO: 99.9% availability
+
+October: 99.92% (MET)
+November: 99.85% (BREACH)
+December: 99.91% (MET)
+
+Quarterly Average: 99.89%
+Quarterly Status: MISSED (target 99.9%)
+
+November Breach Details:
+- Total downtime: 64.8 minutes
+- Root cause: Memory leak in v2.3.1
+- Remediation: Hotfix v2.3.2 deployed
+
+Recommendations:
+- Implement memory monitoring alerts
+- Add canary deployments

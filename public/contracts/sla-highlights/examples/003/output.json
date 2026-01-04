@@ -1,0 +1,16 @@
+{
+  "parties": [
+    "CloudInfra Solutions Inc.",
+    "MegaRetail Corporation"
+  ],
+  "month": "July 2025 - December 2025 (Six-Month Cumulative)",
+  "actual_uptime": "DISPUTED: Customer claims 97.4% average (ranging 94.2%-99.1% monthly); Provider claims 98.7% average (ranging 97.3%-99.4% monthly)",
+  "target_uptime": "99.9%",
+  "variance": "DISPUTED: Customer claims -2.5% average variance; Provider claims -1.2% average variance",
+  "service_credits": "DISPUTED: Customer claims $847,000 total (including $325,000 availability credits + $37,500 response time credits + $112,500 resolution credits + $372,000 prior period adjustments); Provider acknowledges $162,500 only. Variance of $684,500. Customer additionally claims $3.4M consequential damages for lost holiday sales.",
+  "critical_incidents": "14 critical incidents in December 2025 alone (highest monthly total in contract history) with 56 hours 52 minutes total duration. Key incidents: DEC-007 network core switch failure (8h 45m), DEC-012 data center power event (7h 15m), DEC-004 storage array failure (6h 22m). Incidents DEC-007 and DEC-012 resulted in verified Customer revenue loss with damages claims pending.",
+  "average_response_time": "Critical issues: 13.8 minutes average (SLA: 15 minutes) - MET on average but 3 of 14 exceeded target. High priority: 29.6% failure rate (8 of 27 exceeded 1-hour SLA). Medium priority: 13.5% failure rate (12 of 89 exceeded 4-hour SLA).",
+  "document_type": "sla_performance_report",
+  "measurement_dispute": "Customer uses Catchpoint synthetic monitoring (60-second intervals, 15 global POPs, 2-second response threshold); Provider uses internal Datadog (5-minute intervals, data center only, health check status only). Key disputes: measurement location (external vs internal), response time threshold inclusion, measurement interval granularity, synthetic vs real user. Third-party audit by Deloitte Digital in progress, expected February 10, 2026.",
+  "termination_status": "Termination for Cause Notice served December 20, 2025 citing Chronic Failure (availability below 99.5% for 4 consecutive months per Customer calculation). Provider disputes validity using Provider methodology. 60-day cure period expires February 18, 2026. Provider cure plan submitted December 30, 2025 (infrastructure upgrade, dedicated support, $100,000 credit advance) - Customer response: acknowledged but not accepted as sufficient, requesting third-party managed services overlay, $500,000 credit advance, and performance bond."
+}

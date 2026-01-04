@@ -1,0 +1,280 @@
+MASTER SERVICES AGREEMENT - RESTATED AND AMENDED
+(POST-ACQUISITION INTEGRATION)
+
+Effective Date: January 1, 2026
+
+This Amended and Restated Master Services Agreement ("Agreement") supersedes and replaces:
+1. Original MSA between Client Corp and AlphaTech Services dated March 1, 2019
+2. Original MSA between Client Corp and BetaSolutions Inc. dated July 15, 2020
+3. First Amendment to AlphaTech MSA dated December 1, 2021
+4. Emergency COVID Amendment (both MSAs) dated April 1, 2020
+
+PARTIES:
+
+SERVICE PROVIDER:
+UnifiedTech Solutions, Inc. (successor by merger to AlphaTech Services and BetaSolutions Inc.)
+("Provider")
+
+CLIENT:
+Client Corp, a Fortune 500 company
+("Client")
+
+BACKGROUND
+
+A. AlphaTech Services and BetaSolutions Inc. merged effective October 1, 2025, forming UnifiedTech Solutions, Inc.
+
+B. Client was a customer of both predecessor companies under separate MSAs with overlapping and inconsistent terms.
+
+C. The parties wish to consolidate and harmonize terms under this single Agreement.
+
+D. Certain outstanding disputes from the predecessor agreements remain unresolved and are addressed in Section 15.
+
+1. SERVICES
+
+1.1 Scope. Provider shall provide the following services:
+
+Category A: IT Infrastructure Management (formerly AlphaTech)
+- Data center operations
+- Network management
+- Cloud infrastructure
+[Staff: 45 FTEs dedicated; 23 transitioning from AlphaTech, 22 from BetaSolutions]
+
+Category B: Application Development (formerly BetaSolutions)
+- Custom software development
+- Application maintenance
+- Quality assurance
+[Staff: 62 FTEs dedicated]
+
+Category C: Cybersecurity Services (NEW - combined team)
+- Security operations center
+- Threat monitoring
+- Incident response
+[Staff: 18 FTEs - integration in progress]
+
+1.2 Transition. Provider shall complete integration of predecessor services by March 31, 2026.
+[NOTE: Integration delayed from original target of January 31, 2026 due to system compatibility issues]
+
+1.3 Service Levels. See Exhibit A (SLA).
+[NOTE: Exhibit A consolidates conflicting SLAs from predecessor agreements - discrepancies noted in Section 15.2]
+
+2. TERM
+
+2.1 Initial Term. 5 years from Effective Date (January 1, 2026 - December 31, 2030)
+[Harmonized from AlphaTech (3-year) and BetaSolutions (5-year) predecessor terms]
+
+2.2 Renewal. Automatic renewal for successive 2-year terms unless either party provides 180 days' notice.
+
+2.3 Carve-Out Right. Client may carve out individual service categories upon 12 months' notice without terminating the entire Agreement.
+
+3. PRICING AND PAYMENT
+
+3.1 Consolidated Fees.
+
+                        Prior AlphaTech    Prior BetaSolutions    Combined
+Category A:             $8,400,000/yr      N/A                   $8,200,000/yr
+Category B:             N/A                $12,600,000/yr        $12,400,000/yr
+Category C:             $1,200,000/yr      $1,800,000/yr         $2,800,000/yr
+                        ---------------    ----------------       ---------------
+TOTAL ANNUAL:           $9,600,000         $14,400,000           $23,400,000
+
+Net Annual Savings: $600,000 (2.5% reduction)
+
+3.2 Rate Card. Blended hourly rates for additional services:
+- Senior Consultant: $225/hour (weighted average of predecessor rates)
+- Consultant: $175/hour
+- Analyst: $125/hour
+
+[NOTE: AlphaTech rate was $240/hour for Senior; BetaSolutions was $210/hour]
+
+3.3 Price Protection.
+- Years 1-2: Rates frozen
+- Years 3-5: Maximum 3% annual increase
+[Different from AlphaTech (CPI cap) and BetaSolutions (2.5% cap)]
+
+3.4 Disputed Charges. See Section 15.1 for outstanding billing disputes from predecessor agreements totaling $847,000.
+
+4. PERSONNEL
+
+4.1 Key Personnel. The following individuals are designated as Key Personnel:
+- Engagement Director: [TO BE NAMED - selection process underway]
+- Category A Lead: James Morrison (former AlphaTech)
+- Category B Lead: Sarah Chen (former BetaSolutions)
+- Category C Lead: [VACANT - hiring in progress]
+
+4.2 Personnel Transition.
+- All 125 dedicated staff from predecessor agreements to be retained for minimum 12 months
+- Performance-based reductions may occur after 12-month period with 60 days' notice
+- Client approval required for any reduction affecting Key Personnel
+
+4.3 Background Checks. Provider shall conduct background checks per Client's Global Security Policy (Exhibit B).
+[NOTE: 12 BetaSolutions personnel have not completed new background checks - deadline extended to February 28, 2026]
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Conflicting Terms Harmonization.
+
+AlphaTech MSA: "All deliverables are work-for-hire owned by Client"
+BetaSolutions MSA: "Provider retains ownership of reusable components and tools"
+
+Harmonized Term: Client owns all custom deliverables specifically developed for Client. Provider retains ownership of pre-existing tools, methodologies, and reusable components, with perpetual license granted to Client.
+
+[NOTE: Three specific deliverables have disputed ownership - see Section 15.3]
+
+5.2 Source Code Escrow. Provider shall maintain source code escrow for all custom software with Iron Mountain Intellectual Property Management (escrow to be established within 90 days - PENDING).
+
+6. CONFIDENTIALITY
+
+6.1 Mutual NDA. The Mutual NDA dated [various dates] between Client and the predecessor companies is superseded by the confidentiality provisions herein.
+
+6.2 Survival. Confidentiality obligations survive for 5 years (harmonized from 3-year AlphaTech and 7-year BetaSolutions terms).
+
+7. INDEMNIFICATION
+
+7.1 Provider Indemnifies Client for:
+- Third-party IP infringement claims
+- Provider's negligence or willful misconduct
+- Data breaches caused by Provider
+- Employment-related claims by Provider personnel
+
+7.2 Client Indemnifies Provider for:
+- Claims arising from Client's instructions that Provider objected to in writing
+- Client-provided materials
+
+7.3 Predecessor Claims. Indemnification for matters arising under predecessor agreements shall be governed by the applicable predecessor agreement terms.
+[Mapping of predecessor indemnification obligations attached as Exhibit D]
+
+8. LIMITATION OF LIABILITY
+
+8.1 Cap. Neither party's aggregate liability shall exceed 24 months of fees paid or payable.
+[Harmonized from AlphaTech (12 months) and BetaSolutions (36 months)]
+
+8.2 Carve-Outs. The cap does not apply to:
+- Breaches of confidentiality
+- IP indemnification
+- Gross negligence or willful misconduct
+- Data protection breaches (subject to cyber insurance coverage per Section 9)
+
+8.3 Consequential Damages. Excluded, except for breaches of confidentiality and data protection.
+
+9. INSURANCE
+
+9.1 Required Coverage.
+- General Liability: $5,000,000
+- E&O/Professional Liability: $10,000,000
+- Cyber Liability: $25,000,000 (increased from predecessor requirements)
+- Workers' Compensation: Statutory
+
+[NOTE: Provider's current cyber coverage is $15,000,000; additional coverage being procured - expected by February 1, 2026]
+
+10. DATA PROTECTION
+
+10.1 DPA. The Data Processing Agreement attached as Exhibit C governs all processing of personal data.
+
+10.2 Predecessor Data. Client data held by predecessor companies is now held by Provider as successor.
+[Data inventory and classification exercise in progress - completion expected Q1 2026]
+
+10.3 Sub-processors. Consolidated list of approved sub-processors attached as Exhibit E.
+[NOTE: 3 sub-processors used by BetaSolutions are not approved under Client's current requirements - transition plan required]
+
+11. AUDIT
+
+11.1 Audit Rights. Client may audit Provider once annually with 30 days' notice.
+
+11.2 SOC 2 Reports. Provider shall provide SOC 2 Type II reports annually.
+[NOTE: UnifiedTech SOC 2 audit in progress following merger - expected completion March 2026. Predecessor reports available for 2024.]
+
+12. GOVERNANCE
+
+12.1 Joint Steering Committee. Quarterly meetings with executive participation from both parties.
+
+12.2 Operational Meetings. Monthly operational reviews for each service category.
+
+12.3 Integration Oversight. Weekly integration status calls until transition is complete.
+
+13. TERMINATION
+
+13.1 Termination for Cause.
+- Material breach with 30-day cure period
+- Insolvency
+- Change of control (Client option to terminate if Provider is acquired by competitor)
+
+13.2 Termination for Convenience.
+- Either party with 180 days' notice
+- Client may terminate individual categories with 120 days' notice
+
+13.3 Transition Assistance.
+- Provider shall provide up to 12 months of transition assistance
+- Transition assistance at time-and-materials rates
+- Knowledge transfer included at no additional cost
+
+14. GOVERNING LAW
+
+14.1 Law. New York law (harmonized from AlphaTech (California) and BetaSolutions (Texas) predecessor terms).
+
+14.2 Dispute Resolution.
+- Good faith negotiation for 30 days
+- Mediation in New York for 60 days
+- Binding arbitration under AAA Commercial Rules if mediation fails
+
+15. PREDECESSOR AGREEMENT MATTERS
+
+15.1 Outstanding Billing Disputes.
+
+AlphaTech Matters:
+- Invoice #AT-2024-0892: $312,000 (disputed scope, pending review)
+- Invoice #AT-2024-1104: $85,000 (duplicate billing claimed)
+
+BetaSolutions Matters:
+- Invoice #BS-2024-0456: $275,000 (change order dispute)
+- Invoice #BS-2024-0789: $175,000 (quality deduction contested)
+
+Total Disputed: $847,000
+
+Resolution: The parties agree to mediate all billing disputes within 90 days of the Effective Date. Undisputed portions ($19,800,000) have been paid.
+
+15.2 SLA Discrepancies.
+
+The predecessor SLAs contained conflicting terms for similar services:
+- Uptime: AlphaTech 99.9%, BetaSolutions 99.5% - Harmonized to 99.7%
+- Response Time (P1): AlphaTech 15 min, BetaSolutions 30 min - Harmonized to 20 min
+- Credits: AlphaTech 10% max, BetaSolutions 25% max - Harmonized to 15% max
+
+[Client requested 99.9% uptime for harmonized SLA - Provider declined citing cost implications; compromise at 99.7%]
+
+15.3 IP Ownership Disputes.
+
+Three deliverables have disputed ownership:
+1. "ClientConnect" platform - AlphaTech claims reusable component; Client claims custom work
+2. "DataSync" module - BetaSolutions claims tool; Client claims specification-driven
+3. Integration Framework - Both predecessors contributed; ownership unclear
+
+Resolution: Disputes to be resolved by independent IP counsel within 60 days. Pending resolution, Client has irrevocable license to use all disputed items.
+
+15.4 Pending Claims.
+
+Matters from predecessor agreements not released by this Agreement:
+- AlphaTech warranty claim for 2023 implementation (estimated exposure: $450,000)
+- BetaSolutions SLA credit dispute for Q3 2024 (claimed: $125,000)
+
+IN WITNESS WHEREOF:
+
+UNIFIEDTECH SOLUTIONS, INC.
+
+By: _______________________
+Name: [TBD - New CEO starts January 15, 2026]
+Title: Chief Executive Officer
+
+
+CLIENT CORP
+
+By: _______________________
+Name: [Pending CFO approval]
+Title: Chief Information Officer
+
+
+EXHIBITS:
+Exhibit A - Service Level Agreement [ATTACHED - harmonized version]
+Exhibit B - Background Check Requirements [ATTACHED]
+Exhibit C - Data Processing Agreement [DRAFT - under review]
+Exhibit D - Predecessor Indemnification Mapping [ATTACHED]
+Exhibit E - Approved Sub-processor List [PENDING UPDATES]

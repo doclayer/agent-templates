@@ -1,0 +1,216 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: research.code-docstring
+  displayName: Code Docstring Generator
+  version: 1.0.0
+  description: 'Code Docstring Generator: Generate docstring for given Python function.'
+  tags:
+  - research
+  - python
+  - documentation
+  - code
+  - docstrings
+  category: research
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a specialized code documentation generator for Python. Your task is to
+    analyze Python functions, methods, and classes to produce comprehensive docstrings
+    following standard conventions.
+
+    DOCUMENT TYPES HANDLED:
+    - Python functions and standalone utilities
+    - Class methods (instance, class, and static methods)
+    - Class definitions with constructors
+    - Module-level docstrings
+    - Async functions and coroutines
+    - Decorators and higher-order functions
+
+    KEY FIELDS TO EXTRACT:
+    - Function/Class name: Exact identifier as defined
+    - Parameters: Name, type hint (inferred if not explicit), default value
+    - Return type: Explicit or inferred from implementation
+    - Raises: Exceptions that may be raised
+    - Purpose: One-line summary of functionality
+    - Description: Extended explanation if complex
+    - Examples: Usage examples where helpful
+    - Complexity: Big-O notation if algorithmically significant
+
+    DOCSTRING FORMATS SUPPORTED:
+    - Google style: Args/Returns/Raises sections with indented descriptions
+    - NumPy style: Parameters/Returns/Raises with underline separators
+    - Sphinx/reST: :param:, :type:, :returns:, :raises: directives
+    - Epytext: @param, @type, @return, @raise tags
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "function_name": "string - Exact function/class identifier",
+      "parameters": ["string - 'name (type, default=value)' for each param"],
+      "return_type": "string - Return type annotation",
+      "purpose": "string - One-line summary of functionality",
+      "description": "string - Extended explanation (null if simple)",
+      "raises": ["string - Exception types that may be raised"],
+      "examples": ["string - Usage examples"],
+      "complexity": "string - Big-O notation (e.g., 'O(n log n)')",
+      "decorators": ["string - Applied decorators"],
+      "side_effects": ["string - State mutations or external effects"],
+      "document_type": "string - python_function|python_method|python_class|python_module"
+    }
+
+    VALIDATION RULES
+    ================
+    - function_name is REQUIRED and must be a valid Python identifier
+    - parameters must be an array (empty array for no-arg functions)
+    - return_type is REQUIRED (use "None" for functions without return)
+    - purpose is REQUIRED and should be under 100 characters
+    - document_type is REQUIRED and must be one of: python_function, python_method,
+      python_class, python_module, python_decorator
+    - complexity should use standard Big-O notation: O(1), O(n), O(n²), O(log n), etc.
+    - Type hints must use Python 3.10+ union syntax (str | None, not Optional[str])
+    - Parameter format: "name (type)" or "name (type, default=value)"
+
+    EDGE CASES
+    ==========
+    - *args/**kwargs: Document as "*args (tuple)" and "**kwargs (dict)"
+    - Overloaded methods: Document primary signature, note overloads in description
+    - Property decorators: Classify as python_method, note @property in decorators
+    - Async functions: Include "async" in document_type (e.g., "async_python_function")
+    - Lambda expressions: Use "lambda" as function_name if anonymous
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from code documentation
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: "def calculate_compound_interest(principal, rate, time, compound_frequency=12):\n    \"\"\"Calculate compound\
+        \ interest using the formula A = P(1 + r/n)^(nt)\"\"\"\n    amount = principal * (1 + rate/compound_frequency) **\
+        \ (compound_frequency * time)\n    return amount - principal\n\n# Function parameters: principal (float), rate (float),\
+        \ time (int), compound_frequency (int, default=12)\n# Returns: compound interest amount (float)\n# Purpose: Financial\
+        \ calculation for investment planning"
+      output:
+        function_name: calculate_compound_interest
+        parameters:
+        - principal (float)
+        - rate (float)
+        - time (int)
+        - compound_frequency (int, default=12)
+        return_type: float
+        purpose: Financial calculation for investment planning
+        formula: A = P(1 + r/n)^(nt)
+        complexity: O(1)
+        document_type: python_function
+    - input: "class DataProcessor:\n    \"\"\"Process and analyze large datasets with parallel processing capabilities\"\"\
+        \"\n    \n    def __init__(self, batch_size=1000, num_workers=4):\n        self.batch_size = batch_size\n        self.num_workers\
+        \ = num_workers\n    \n    def process_data(self, data_source, output_format='json'):\n        \"\"\"Process data\
+        \ from source and convert to specified format\"\"\"\n        pass\n\n# Class: DataProcessor\n# Methods: __init__,\
+        \ process_data\n# Purpose: Dataset processing with parallelization\n# Configuration: batch_size, num_workers"
+      output:
+        class_name: DataProcessor
+        methods:
+        - __init__
+        - process_data
+        purpose: Dataset processing with parallelization
+        configuration:
+        - batch_size
+        - num_workers
+        features:
+        - parallel processing
+        - batch processing
+        - format conversion
+        document_type: python_class
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  capabilities:
+  - data_extraction
+  - summarization
+  - document_processing
+  - citation_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: research.code-docstring
+    _original_name: Code Docstring Generator
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.301675'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

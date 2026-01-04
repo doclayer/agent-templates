@@ -1,0 +1,71 @@
+{
+  "entity_name": "Viktor Andrei Volkov",
+  "entity_type": "individual",
+  "aliases": [
+    "Viktor A. Volkov",
+    "V. Volkov",
+    "Wiktor Wolkow"
+  ],
+  "date_of_birth": "1965-11-03",
+  "nationality": "Russian",
+  "jurisdiction": null,
+  "registration_number": null,
+  "screening_date": "2024-06-28",
+  "ofac_match": "POTENTIAL",
+  "ofac_details": {
+    "sdn_id": "SDNRUS-78234",
+    "program": "RUSSIA-EO14024",
+    "listing_date": "2022-04-06",
+    "reason": "Senior official at Russian state-owned enterprise under sanctions"
+  },
+  "eu_sanctions_match": "NEGATIVE",
+  "un_sanctions_match": "NEGATIVE",
+  "match_confidence": 0.87,
+  "match_type": "PHONETIC",
+  "pep_status": "CONFIRMED",
+  "pep_details": {
+    "position": "Former Deputy Director, Russian Federal Energy Agency",
+    "country": "Russian Federation",
+    "relationship": "DIRECT",
+    "tenure_start": "2008-01-01",
+    "tenure_end": "2016-12-31"
+  },
+  "adverse_media": {
+    "count": 3,
+    "categories": [
+      "Sanctions Evasion",
+      "Political Connections",
+      "Financial Crime"
+    ],
+    "items": [
+      {
+        "date": "2023-02-14",
+        "source": "Financial Times",
+        "summary": "Article discusses potential sanctions circumvention by Russian businessmen using Cyprus as a hub. Viktor Volkov mentioned as person of interest."
+      },
+      {
+        "date": "2022-09-08",
+        "source": "Reuters",
+        "summary": "Report on former Russian energy officials and their business activities in EU member states following 2022 sanctions."
+      },
+      {
+        "date": "2021-05-22",
+        "source": "OCCRP",
+        "summary": "Investigation into offshore holdings of Russian politically connected individuals. Volkov family mentioned in connection with Cyprus-registered companies."
+      }
+    ]
+  },
+  "risk_level": "HIGH",
+  "risk_factors": [
+    "Former high-ranking Russian government official (PEP)",
+    "Potential OFAC SDN match requiring verification",
+    "Adverse media coverage related to sanctions evasion",
+    "High-risk jurisdiction connections (Russia, Cyprus)",
+    "Complex corporate structure involvement",
+    "Recent naturalization in EU member state"
+  ],
+  "recommended_action": "ESCALATE",
+  "document_type": "enhanced_due_diligence_report",
+  "screening_provider": "ComplyAdvantage",
+  "reference_id": "EDD-2024-03921"
+}

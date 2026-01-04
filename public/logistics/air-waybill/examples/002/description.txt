@@ -1,0 +1,1 @@
+House Air Waybill for fresh food export from Sweden to UAE via Lufthansa multi-leg routing. Shows negotiable HAWB structure with reference to Master AWB, declared values for customs, and temperature-sensitive cargo handling notifications.

@@ -1,0 +1,152 @@
+{
+  "customer": "Nexus Healthcare Solutions",
+  "period": "Q4 2024",
+  "csm": null,
+  "csm_status": "Position vacant since December 1 (Maria Garcia resigned)",
+  "qbr_readiness": "not_ready",
+  "qbr_recommendation": "Delay until Q1 2025 pending stabilization",
+  "account_status": "in_transition",
+  "transition_details": {
+    "event": "Acquisition by ParentCo Holdings",
+    "close_date": "2024-11-15",
+    "integration_status": "in_progress",
+    "budget_status": "frozen",
+    "contract_status": "under_legal_review"
+  },
+  "data_availability": {
+    "usage_data": {
+      "october": "available",
+      "november": "unavailable",
+      "december": "unavailable",
+      "reason": "SSO change broke analytics integration",
+      "restoration_eta": "unknown"
+    },
+    "support_data": "partial",
+    "financial_data": "available but concerning",
+    "stakeholder_data": "outdated"
+  },
+  "partial_metrics": {
+    "confidence": "low",
+    "coverage": "October 2024 only (1 of 3 months)",
+    "active_users": {
+      "value": 320,
+      "target": 400,
+      "achievement": "80%",
+      "note": "October only - current state unknown"
+    },
+    "api_calls": "1.4M (October only)",
+    "feature_adoption": "10/15 features (October only)",
+    "support_tickets": {
+      "october": 8,
+      "november": 2,
+      "december": 0,
+      "csat_october": "4.5/5.0",
+      "csat_november_december": null
+    },
+    "support_interpretation": "Declining tickets may indicate disengagement rather than satisfaction"
+  },
+  "stakeholder_status": {
+    "known_contacts": [
+      {
+        "name": "Sarah Mitchell",
+        "previous_role": "VP Operations",
+        "current_status": "left_company"
+      },
+      {
+        "name": "James Park",
+        "previous_role": "IT Director",
+        "current_status": "promoted_to_parentco_cto"
+      },
+      {
+        "name": "Lisa Wong",
+        "previous_role": "Project Manager",
+        "current_status": "still_with_customer",
+        "new_role": "unknown"
+      }
+    ],
+    "new_contacts": null,
+    "new_contacts_note": "No introductions to post-acquisition leadership",
+    "executive_sponsor": null,
+    "competitive_concern": "ParentCo has existing relationship with our competitor"
+  },
+  "financial_status": {
+    "arr": "$180,000",
+    "contract_expiration": "2025-03-31",
+    "renewal_likelihood": "uncertain",
+    "payment_status": {
+      "october": "received",
+      "november": "pending_review",
+      "december": "pending_review"
+    },
+    "payment_concern": "Two consecutive months pending - potential soft churn signal",
+    "ar_note": "Sensitive situation - escalation not recommended"
+  },
+  "roi_metrics": {
+    "previous_claim": "200 hours/month time savings",
+    "validation_status": "cannot_validate",
+    "validation_reason": "Previous sponsor (VP Operations) has departed",
+    "case_studies": 3,
+    "case_study_status": "may_need_retraction_if_customer_churns"
+  },
+  "unknown_factors": [
+    "Contract renewal/termination decision",
+    "New decision makers' identities and preferences",
+    "Current usage levels (Nov-Dec data missing)",
+    "ParentCo's existing tech stack and consolidation plans",
+    "Strategic fit for combined entity",
+    "CSM replacement timeline",
+    "Whether pending payments indicate soft churn"
+  ],
+  "qbr_checklist": {
+    "usage_metrics": {"status": "incomplete", "blocker": "Analytics integration broken"},
+    "executive_attendees": {"status": "not_confirmed", "blocker": "No contacts at new parent"},
+    "csat_nps": {"status": "not_collected", "blocker": "No survey sent during transition"},
+    "renewal_discussion": {"status": "premature", "blocker": "Contract under legal review"},
+    "expansion_opportunity": {"status": "not_applicable", "blocker": "Budget frozen"},
+    "success_metrics": {"status": "outdated", "blocker": "Cannot validate with new team"}
+  },
+  "recommended_actions": [
+    {
+      "action": "Delay QBR until Q1 2025",
+      "priority": "immediate",
+      "rationale": "Insufficient data and no confirmed attendees"
+    },
+    {
+      "action": "Assign interim CSM or account manager",
+      "priority": "critical",
+      "rationale": "Account is unmanaged during sensitive transition"
+    },
+    {
+      "action": "Restore analytics integration",
+      "priority": "high",
+      "rationale": "Cannot assess account health without usage data"
+    },
+    {
+      "action": "Request introduction to ParentCo stakeholders via James Park",
+      "priority": "high",
+      "rationale": "Former IT Director promoted to ParentCo CTO is potential ally"
+    },
+    {
+      "action": "Proactively engage Legal on contract status",
+      "priority": "high",
+      "rationale": "Acquisition clause triggered - need clarity on renewal"
+    },
+    {
+      "action": "Research ParentCo's existing vendor relationships",
+      "priority": "medium",
+      "rationale": "Competitor relationship is risk factor"
+    }
+  ],
+  "alternative_output": {
+    "if_qbr_required": "Provide executive summary only with data caveats",
+    "summary_talking_points": [
+      "Customer undergoing acquisition - standard metrics not applicable",
+      "Committed to supporting transition and integration needs",
+      "Requesting meeting with new leadership to understand combined entity's priorities",
+      "Open to flexible contract terms given organizational change"
+    ]
+  },
+  "document_type": "qbr_summary",
+  "qbr_status": "blocked",
+  "extraction_notes": "Insufficient data for standard QBR generation. Most metrics are partial, outdated, or unavailable. Account requires stabilization before meaningful business review."
+}

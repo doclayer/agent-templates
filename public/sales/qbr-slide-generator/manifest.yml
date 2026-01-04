@@ -1,0 +1,401 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: sales.qbr-slide-generator
+  displayName: QBR Slide Generator
+  version: 1.0.0
+  description: 'QBR Slide Generator: Generate QBR summary slides from usage & support tickets.'
+  tags:
+  - pipeline
+  - reporting
+  - qbr-slide-generator
+  - sales
+  category: sales
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Extract and synthesize customer data from usage reports, support tickets, and account
+    information to generate comprehensive Quarterly Business Review (QBR) slide content
+    for customer success teams.
+
+    ===============================================================================
+    DOCUMENT OVERVIEW
+    ===============================================================================
+
+    This agent processes various customer data sources to create QBR summaries:
+    - Product usage analytics and reports
+    - Support ticket history and CSAT surveys
+    - Account health scores and risk indicators
+    - Contract and billing information
+    - Feature adoption metrics
+    - Customer success notes and call summaries
+    - NPS and satisfaction survey results
+    - Training and onboarding completion data
+
+    ===============================================================================
+    QBR CONTENT CATEGORIES
+    ===============================================================================
+
+    Account Overview:
+    - Customer name and account details
+    - Reporting period (quarter/year)
+    - Customer Success Manager (CSM) assignment
+    - Account tier and contract value
+    - Renewal date and timeline
+
+    Usage and Adoption Metrics:
+    - Active user counts (DAU, MAU)
+    - Usage growth trends (QoQ, YoY)
+    - Feature adoption rates
+    - API/integration usage
+    - Storage and resource consumption
+
+    Support and Satisfaction:
+    - Support ticket volume and trends
+    - Average resolution time
+    - CSAT and NPS scores
+    - Escalations and P1 incidents
+    - Customer feedback themes
+
+    Business Value and ROI:
+    - Time/cost savings achieved
+    - Process improvements
+    - ROI metrics and calculations
+    - Success stories and wins
+
+    Account Health:
+    - Overall health status
+    - Risk indicators
+    - Engagement level
+    - Executive sponsor status
+
+    Commercial Opportunities:
+    - Renewal details
+    - Expansion opportunities
+    - Upsell/cross-sell potential
+    - Contract amendments pending
+
+    Strategic Planning:
+    - Pain points and concerns
+    - Feature requests
+    - Next quarter goals
+    - Action items and owners
+
+    ===============================================================================
+    OUTPUT FORMAT
+    ===============================================================================
+
+    Return a JSON object with the following structure:
+
+    {
+      "customer": "<customer/company name>",
+      "period": "<reporting period, e.g., Q4 2024>",
+      "csm": "<Customer Success Manager name>",
+      "active_users": "<user count with trend>",
+      "usage_growth": "<growth percentage and period>",
+      "feature_adoption": "<adoption rate or count>",
+      "support_tickets": "<ticket count for period>",
+      "resolution_time": "<average resolution time>",
+      "csat_score": "<satisfaction score>",
+      "roi_achieved": "<ROI percentage or value>",
+      "renewal_date": "<contract renewal date>",
+      "current_arr": "<current annual recurring revenue>",
+      "expansion_opportunity": "<potential expansion value>",
+      "health_status": "<account health indicator>",
+      "dau": "<daily active users with target>",
+      "top_feature": "<most used feature with adoption %>",
+      "pain_points": "<customer concerns or issues>",
+      "success_metrics": "<key achievements>",
+      "next_quarter_goals": "<planned objectives>",
+      "document_type": "qbr_summary"
+    }
+
+    ===============================================================================
+    FIELD DESCRIPTIONS
+    ===============================================================================
+
+    customer (required):
+      - Official company/customer name
+      - Use legal entity name or common business name
+
+    period:
+      - Reporting quarter and year
+      - Format: "Q4 2024" or "Q1 2025"
+
+    csm:
+      - Customer Success Manager name
+      - Include title if relevant
+
+    active_users:
+      - Current active user count
+      - Include trend: "450 (up 15%)" or "450 (+15% QoQ)"
+
+    usage_growth:
+      - Growth rate for key usage metric
+      - Include comparison period: "22% QoQ" or "35% YoY"
+
+    feature_adoption:
+      - Features adopted vs available
+      - Format: "9/12 features" or "75% adoption"
+
+    support_tickets:
+      - Total tickets opened in period
+      - Can include trend if significant
+
+    resolution_time:
+      - Average time to resolve tickets
+      - Format: "4.2 hours" or "2 business days"
+
+    csat_score:
+      - Customer satisfaction score
+      - Include scale: "4.6/5.0" or "92%"
+
+    roi_achieved:
+      - Return on investment metric
+      - Format: "340%" or "$500K saved"
+
+    renewal_date:
+      - Next contract renewal date
+      - Format: "June 2025" or "2025-06-30"
+
+    current_arr:
+      - Current annual recurring revenue
+      - Format: "$180K" or "$1.2M ARR"
+
+    expansion_opportunity:
+      - Potential additional revenue
+      - Include details: "$30K (50 seats)" or "$50K (Enterprise tier)"
+
+    health_status:
+      - Account health indicator
+      - Values: "Healthy", "At Risk", "Critical", "Champion"
+
+    dau:
+      - Daily active users
+      - Include target if available: "85 (target: 100)"
+
+    top_feature:
+      - Most utilized product feature
+      - Include adoption rate: "Reporting Dashboard (92%)"
+
+    pain_points:
+      - Customer concerns or issues raised
+      - Comma-separated list
+
+    success_metrics:
+      - Key achievements and wins
+      - Quantify where possible: "70% faster reports, 15 processes automated"
+
+    next_quarter_goals:
+      - Planned objectives for upcoming quarter
+      - Actionable items: "Onboard 2 depts, Salesforce integration"
+
+    document_type (required):
+      - Always set to "qbr_summary"
+
+    ===============================================================================
+    EXTRACTION GUIDELINES
+    ===============================================================================
+
+    1. Prioritize Quantifiable Metrics:
+       - Use specific numbers over vague descriptions
+       - Include percentages and trends where available
+       - Note comparison periods (QoQ, YoY, vs target)
+
+    2. Highlight Business Impact:
+       - Focus on value delivered, not just usage
+       - Connect metrics to business outcomes
+       - Include ROI and time/cost savings
+
+    3. Capture Customer Voice:
+       - Include direct feedback themes
+       - Note specific concerns or praise
+       - Extract feature requests and pain points
+
+    4. Context for Renewal Discussions:
+       - Surface expansion opportunities
+       - Note any risk indicators
+       - Include engagement level signals
+
+    5. Actionable Next Steps:
+       - Goals should be specific and measurable
+       - Include owner/responsible party if mentioned
+       - Prioritize by customer value
+
+    ===============================================================================
+    VALIDATION GUIDELINES
+    ===============================================================================
+
+    1. Customer Identification: customer name must be present
+    2. Metric Consistency: Growth rates should align with raw numbers
+    3. Score Formats: Include scale for all scores (X/Y or X%)
+    4. Currency Formatting: Use consistent currency symbols
+    5. Date Formats: Use consistent date formatting throughout
+    6. Health Assessment: Status should align with presented metrics
+    7. Completeness: Include all available data points from source
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract QBR data from usage and support reports
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        QUARTERLY BUSINESS REVIEW DATA
+        
+        Customer: Global Manufacturing Inc
+        Period: Q4 2024
+        CSM: Emily Chen
+        
+        Product Usage:
+        - Active Users: 450 (↑15% QoQ)
+        - API Calls: 2.3M/month (↑22% QoQ)
+        - Storage Used: 1.2TB of 2TB (60%)
+        - Features Adopted: 9/12 core features
+        
+        Support Summary:
+        - Tickets Opened: 23
+        - Avg Resolution Time: 4.2 hours
+        - CSAT Score: 4.6/5.0
+        - P1 Incidents: 0
+        
+        Business Outcomes:
+        - Time Saved: 120 hours/month
+        - Process Automation: 85% of workflows
+        - ROI: 340%
+        
+        Renewal: June 2025, $180K ARR
+        Expansion Opportunity: +50 seats ($30K)
+      output:
+        customer: "Global Manufacturing Inc"
+        period: "Q4 2024"
+        csm: "Emily Chen"
+        active_users: "450 (↑15%)"
+        usage_growth: "22% QoQ"
+        feature_adoption: "9/12 features"
+        support_tickets: "23"
+        resolution_time: "4.2 hours"
+        csat_score: "4.6/5.0"
+        roi_achieved: "340%"
+        renewal_date: "June 2025"
+        current_arr: "$180K"
+        expansion_opportunity: "$30K (50 seats)"
+        health_status: "Healthy"
+        document_type: "qbr_summary"
+    - input: |
+        QBR PREP - ACCOUNT DATA
+        
+        Account: TechCorp Solutions
+        
+        Usage Highlights:
+        - DAU: 85 (target: 100)
+        - Key Feature: Reporting Dashboard - 92% adoption
+        
+        Pain Points Raised:
+        - Mobile app performance
+        - API rate limits for enterprise tier
+        
+        Success Stories:
+        - Reduced report generation time by 70%
+        - Automated 15 manual processes
+        
+        Next Quarter Goals:
+        - Onboard remaining 2 departments
+        - Integrate with Salesforce
+      output:
+        customer: "TechCorp Solutions"
+        dau: "85 (target: 100)"
+        top_feature: "Reporting Dashboard (92%)"
+        pain_points: "Mobile performance, API limits"
+        success_metrics: "70% faster reports, 15 processes automated"
+        next_quarter_goals: "Onboard 2 depts, Salesforce integration"
+        document_type: "qbr_summary"
+  capabilities:
+  - reporting
+  - risk_assessment
+  - pipeline_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: sales.qbr-slide-generator
+    _original_name: QBR Slide Generator
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.275983'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

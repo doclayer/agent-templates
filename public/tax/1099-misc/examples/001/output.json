@@ -1,0 +1,60 @@
+{
+  "document_type": "1099-misc",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "SUNRISE PROPERTY MANAGEMENT LLC",
+    "address": {
+      "street": "4500 COMMERCIAL CENTER DRIVE, SUITE 300",
+      "city": "DENVER",
+      "state": "CO",
+      "zip": "80202"
+    },
+    "tin": "XX-XXX7890",
+    "phone": "(303) 555-7890"
+  },
+  "recipient": {
+    "name": "DAVID R THOMPSON",
+    "address": {
+      "street": "8742 MOUNTAIN VIEW ROAD",
+      "city": "BOULDER",
+      "state": "CO",
+      "zip": "80301"
+    },
+    "tin": "XXX-XX-7890",
+    "tin_type": "SSN",
+    "account_number": "PROP-2024-1567"
+  },
+  "income_amounts": {
+    "box_1_rents": "36000.00",
+    "box_2_royalties": "0.00",
+    "box_3_other_income": "0.00",
+    "box_4_federal_tax_withheld": "0.00",
+    "box_5_fishing_boat_proceeds": "0.00",
+    "box_6_medical_payments": "0.00",
+    "box_7_payer_direct_sales": "",
+    "box_8_substitute_payments": "0.00",
+    "box_9_crop_insurance": "0.00",
+    "box_10_gross_proceeds_attorney": "0.00",
+    "box_11_fish_resale": "0.00",
+    "box_12_section_409a_deferrals": "0.00",
+    "box_13_fatca_filing": false,
+    "box_14_excess_golden_parachute": "0.00",
+    "box_15_nonqualified_deferred_comp": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "CO",
+      "state_id": "84-2567890",
+      "state_income": "36000.00"
+    }
+  ],
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "amounts_present": true,
+    "year_valid": true
+  }
+}

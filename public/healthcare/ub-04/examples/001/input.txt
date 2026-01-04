@@ -1,0 +1,206 @@
+===============================================================================
+                              UB-04 (CMS-1450)
+                         INSTITUTIONAL CLAIM FORM
+===============================================================================
+
+PAGE 1 OF 1                                    CREATION DATE: 12/15/2024
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 1-5)
+===============================================================================
+
+FL 1 - PROVIDER NAME, ADDRESS, TELEPHONE:
+        MIDWEST REGIONAL MEDICAL CENTER
+        2500 HEALTHCARE DRIVE
+        SPRINGFIELD, IL 62701
+        TEL: (217) 555-1000
+
+FL 2 - PAY-TO NAME AND ADDRESS (if different):
+        [SAME AS ABOVE]
+
+FL 3a - PATIENT CONTROL NUMBER: MR-2024-885521
+
+FL 3b - MEDICAL RECORD NUMBER: MRN-445566778
+
+FL 4 - TYPE OF BILL: 0111
+        (Hospital Inpatient - Admit Through Discharge)
+
+FL 5 - FEDERAL TAX NUMBER: 37-XXXXXXX
+
+===============================================================================
+                    PATIENT INFORMATION (FL 8-17)
+===============================================================================
+
+FL 8a - PATIENT IDENTIFIER: ID-998877665
+
+FL 8b - PATIENT NAME: ANDERSON, JAMES MICHAEL
+
+FL 9 - PATIENT ADDRESS:
+        1847 MAPLE STREET
+        SPRINGFIELD, IL 62704
+        USA
+
+FL 10 - BIRTHDATE: 03/25/1958
+
+FL 11 - SEX: M
+
+FL 12 - ADMISSION DATE: 12/08/2024
+
+FL 13 - ADMISSION HOUR: 14
+
+FL 14 - TYPE OF ADMISSION: 1 (Emergency)
+
+FL 15 - SOURCE OF ADMISSION: 7 (Emergency Room)
+
+FL 16 - DISCHARGE HOUR: 11
+
+FL 17 - PATIENT STATUS: 01 (Discharged to Home)
+
+===============================================================================
+                    CONDITION CODES (FL 18-28)
+===============================================================================
+
+FL 18-28: P7, 02
+
+===============================================================================
+                    OCCURRENCE CODES AND DATES (FL 31-34)
+===============================================================================
+
+FL 31: Code 11  Date: 12/08/2024  (Onset of Current Symptoms)
+FL 32: Code 17  Date: 12/08/2024  (Date of Admission to IP)
+
+===============================================================================
+                    VALUE CODES AND AMOUNTS (FL 39-41)
+===============================================================================
+
+FL 39: Code 01  Amount: $0.00      (Most Common Semi-Private Rate)
+FL 40: Code 06  Amount: $2,500.00  (Medicare Blood Deductible)
+
+===============================================================================
+                    REVENUE CODES AND CHARGES (FL 42-48)
+===============================================================================
+
+LINE  REV CD  DESCRIPTION                HCPCS      UNITS  CHARGES    NON-COV
+----  ------  -------------------------  ---------  -----  ---------  --------
+001   0121    ROOM-BOARD/SEMI            -          7      $14,000.00   $0.00
+002   0250    PHARMACY                   -          1      $3,847.50    $0.00
+003   0258    IV SOLUTIONS               -          1      $1,245.00    $0.00
+004   0270    MED-SUR SUPPLIES           -          1      $892.75      $0.00
+005   0300    LABORATORY                 -          1      $2,156.00    $0.00
+006   0320    DX X-RAY                   71046      2      $845.00      $0.00
+007   0351    CT SCAN-HEAD               70450      1      $2,450.00    $0.00
+008   0730    EKG/ECG                    93000      1      $425.00      $0.00
+009   0410    RESPIRATORY SVC            94640      8      $1,680.00    $0.00
+010   0272    STERILE SUPPLY             -          1      $567.25      $0.00
+011   0001    TOTAL CHARGES              -          -      $28,108.50   $0.00
+
+===============================================================================
+                    PAYER INFORMATION (FL 50-65)
+===============================================================================
+
+                           PRIMARY (A)           SECONDARY (B)
+                           ---------------       ---------------
+FL 50 - PAYER NAME:        MEDICARE PART A       AARP MEDIGAP
+FL 51 - HEALTH PLAN ID:    00308                 62308
+FL 52 - RELEASE INFO:      Y                     Y
+FL 53 - ASSIGNMENT:        Y                     Y
+FL 54 - PRIOR PAYMENTS:    $0.00                 $0.00
+FL 55 - EST AMOUNT DUE:    $22,486.80            $4,217.00
+FL 58 - INSURED'S NAME:    ANDERSON, JAMES M     ANDERSON, JAMES M
+FL 59 - PATIENT REL:       01 (Self)             01 (Self)
+FL 60 - INSURED'S ID:      1EG4-TE5-MK72         AARP-8899776655
+FL 61 - GROUP NAME:        MEDICARE              AARP SUPPLEMENTAL
+FL 62 - INS GROUP NO:      -                     GRP-AARP-IL
+FL 63 - TREATMENT AUTH:    -                     -
+FL 64 - DOC CONTROL NO:    -                     -
+FL 65 - EMPLOYER NAME:     RETIRED               RETIRED
+
+===============================================================================
+                    DIAGNOSIS CODES (FL 66-72)
+===============================================================================
+
+FL 66 - ICD VERSION INDICATOR: 0 (ICD-10-CM)
+
+FL 67 - PRINCIPAL DIAGNOSIS:
+        Code: J18.9        POA: Y
+        (Pneumonia, unspecified organism)
+
+FL 67A-Q - OTHER DIAGNOSIS CODES:
+        A: J96.01   POA: N  (Acute respiratory failure with hypoxia)
+        B: I10      POA: Y  (Essential hypertension)
+        C: E11.9    POA: Y  (Type 2 diabetes mellitus without complications)
+        D: J44.1    POA: Y  (COPD with acute exacerbation)
+
+FL 69 - ADMITTING DIAGNOSIS: J18.9 (Pneumonia, unspecified)
+
+FL 70 - PATIENT'S REASON FOR VISIT:
+        a: R05.9 (Cough)
+        b: R06.02 (Shortness of breath)
+        c: R50.9 (Fever, unspecified)
+
+FL 71 - PPS CODE (DRG): 193
+        (Simple Pneumonia & Pleurisy with MCC)
+
+FL 72 - EXTERNAL CAUSE OF INJURY: [Not applicable]
+
+===============================================================================
+                    PROCEDURE CODES (FL 74)
+===============================================================================
+
+FL 74 - PRINCIPAL PROCEDURE CODE:
+        [No surgical procedures performed]
+
+FL 74A-E - OTHER PROCEDURE CODES:
+        [Not applicable - medical admission]
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 76-79)
+===============================================================================
+
+FL 76 - ATTENDING PROVIDER:
+        NPI: 1122334455
+        CHEN, DAVID L MD
+
+FL 77 - OPERATING PROVIDER:
+        [Not applicable]
+
+FL 78-79 - OTHER PROVIDER:
+        NPI: 2233445566
+        Qualifier: DN (Referring)
+        PATEL, MEERA K MD
+
+===============================================================================
+                    REMARKS (FL 80)
+===============================================================================
+
+FL 80 - REMARKS:
+        Patient admitted via ER with community-acquired pneumonia.
+        Responded well to IV antibiotics. Discharged home in stable condition
+        with oral antibiotics and follow-up in 7 days.
+
+===============================================================================
+                    CERTIFICATION (FL 81)
+===============================================================================
+
+FL 81 - CODE-CODE FIELD:
+        A1 - 1122334455 (Attending NPI)
+
+===============================================================================
+                    TOTALS
+===============================================================================
+
+TOTAL CHARGES (FL 47):           $28,108.50
+TOTAL NON-COVERED (FL 48):       $0.00
+ESTIMATED PATIENT RESPONSIBILITY: $1,404.70
+
+===============================================================================
+                    FACILITY CERTIFICATION
+===============================================================================
+
+FL 56 - FACILITY NPI: 1987654321
+FL 57 - OTHER PROVIDER ID: IL-HSP-0012345
+
+PREPARED BY: Medical Records Department
+DATE: 12/15/2024
+
+===============================================================================

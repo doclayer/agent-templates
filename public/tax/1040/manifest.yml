@@ -1,0 +1,375 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.1040
+  displayName: IRS Form 1040 Extractor
+  version: 1.0.0
+  description: 'Extract individual income tax return data from IRS Form 1040 and schedules. Captures filing status, income, deductions, credits, and tax liability.'
+  tags:
+  - tax
+  - '1040'
+  - irs
+  - income-tax
+  - individual
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form 1040 (U.S. Individual Income Tax Return).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1040 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form 1040 is the standard federal income tax form for individuals.
+    It summarizes all income, deductions, and credits to calculate tax liability.
+
+    Common schedules attached:
+    - Schedule 1: Additional Income and Adjustments
+    - Schedule 2: Additional Taxes
+    - Schedule 3: Additional Credits and Payments
+    - Schedule A: Itemized Deductions
+    - Schedule B: Interest and Dividends
+    - Schedule C: Business Income (Self-Employment)
+    - Schedule D: Capital Gains and Losses
+    - Schedule E: Rental, Royalty, Partnership Income
+    - Schedule SE: Self-Employment Tax
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1040",
+      "tax_year": "YYYY",
+      "form_variant": "1040/1040-SR/1040-NR",
+
+      "taxpayer": {
+        "first_name": "First name",
+        "middle_initial": "M.I.",
+        "last_name": "Last name",
+        "ssn": "XXX-XX-NNNN (masked)",
+        "occupation": "Occupation if shown",
+        "phone": "Daytime phone number",
+        "email": "Email if shown"
+      },
+
+      "spouse": {
+        "first_name": "Spouse first name",
+        "middle_initial": "M.I.",
+        "last_name": "Spouse last name",
+        "ssn": "XXX-XX-NNNN (masked)",
+        "occupation": "Occupation if shown"
+      },
+
+      "address": {
+        "street": "Street address",
+        "apt": "Apartment number",
+        "city": "City",
+        "state": "State code",
+        "zip": "ZIP code",
+        "foreign_country": "Foreign country if applicable",
+        "foreign_province": "Foreign province/state",
+        "foreign_postal": "Foreign postal code"
+      },
+
+      "filing_status": {
+        "status": "single/married_filing_jointly/married_filing_separately/head_of_household/qualifying_widow",
+        "spouse_name_mfs": "Spouse name if filing separately"
+      },
+
+      "dependents": [
+        {
+          "name": "Dependent name",
+          "ssn": "XXX-XX-NNNN",
+          "relationship": "Relationship",
+          "child_tax_credit": true/false,
+          "credit_for_other_dependents": true/false
+        }
+      ],
+
+      "income": {
+        "line_1a_wages": "Wages, salaries, tips",
+        "line_1b_household_employee_wages": "Household employee wages",
+        "line_1c_tip_income": "Tip income not reported",
+        "line_1d_medicaid_waiver": "Medicaid waiver payments",
+        "line_1e_dependent_care_benefits": "Taxable dependent care benefits",
+        "line_1f_adoption_benefits": "Employer-provided adoption benefits",
+        "line_1g_form_8919_wages": "Wages from Form 8919",
+        "line_1h_other_income": "Other earned income",
+        "line_1z_total_wages": "Total W-2 wages",
+        "line_2a_tax_exempt_interest": "Tax-exempt interest",
+        "line_2b_taxable_interest": "Taxable interest",
+        "line_3a_qualified_dividends": "Qualified dividends",
+        "line_3b_ordinary_dividends": "Ordinary dividends",
+        "line_4a_ira_distributions": "IRA distributions",
+        "line_4b_taxable_ira": "Taxable IRA amount",
+        "line_5a_pensions_annuities": "Pensions and annuities",
+        "line_5b_taxable_pensions": "Taxable pension amount",
+        "line_6a_social_security": "Social security benefits",
+        "line_6b_taxable_ss": "Taxable social security",
+        "line_7_capital_gain_loss": "Capital gain or loss",
+        "line_8_schedule_1_income": "Additional income from Schedule 1",
+        "line_9_total_income": "Total income"
+      },
+
+      "adjustments": {
+        "line_10_schedule_1_adjustments": "Adjustments from Schedule 1",
+        "line_11_adjusted_gross_income": "Adjusted Gross Income (AGI)"
+      },
+
+      "deductions": {
+        "line_12_standard_or_itemized": "Standard or itemized deduction",
+        "deduction_type": "standard/itemized",
+        "line_13_qualified_business_income": "Qualified business income deduction",
+        "line_14_total_deductions": "Total deductions",
+        "line_15_taxable_income": "Taxable income"
+      },
+
+      "tax_and_credits": {
+        "line_16_tax": "Tax (from Tax Table or Tax Computation Worksheet)",
+        "line_17_schedule_2_taxes": "Amount from Schedule 2",
+        "line_18_total_tax": "Total tax before credits",
+        "line_19_child_tax_credit": "Child tax credit / credit for other dependents",
+        "line_20_schedule_3_credits": "Amount from Schedule 3",
+        "line_21_total_credits": "Total credits",
+        "line_22_tax_minus_credits": "Tax minus credits",
+        "line_23_other_taxes": "Other taxes from Schedule 2",
+        "line_24_total_tax": "Total tax"
+      },
+
+      "payments": {
+        "line_25a_w2_withholding": "Federal income tax withheld from W-2s",
+        "line_25b_1099_withholding": "Federal tax withheld from 1099s",
+        "line_25c_other_withholding": "Other withholding",
+        "line_25d_total_withholding": "Total withholding",
+        "line_26_estimated_payments": "Estimated tax payments",
+        "line_27_earned_income_credit": "Earned income credit (EIC)",
+        "line_28_additional_child_credit": "Additional child tax credit",
+        "line_29_american_opportunity_credit": "American opportunity credit",
+        "line_31_schedule_3_payments": "Amount from Schedule 3",
+        "line_32_total_other_payments": "Total other payments and credits",
+        "line_33_total_payments": "Total payments"
+      },
+
+      "refund_or_owed": {
+        "line_34_overpaid": "Amount overpaid",
+        "line_35a_refund": "Amount to be refunded",
+        "line_35b_routing": "Routing number (if direct deposit)",
+        "line_35c_account_type": "checking/savings",
+        "line_35d_account_number": "Account number (masked)",
+        "line_36_applied_next_year": "Amount applied to next year's estimated tax",
+        "line_37_amount_owed": "Amount you owe",
+        "line_38_estimated_penalty": "Estimated tax penalty"
+      },
+
+      "third_party": {
+        "designee_name": "Third party designee name",
+        "designee_phone": "Phone number",
+        "designee_pin": "5-digit PIN"
+      },
+
+      "signature": {
+        "taxpayer_signed": true/false,
+        "spouse_signed": true/false,
+        "date": "YYYY-MM-DD",
+        "occupation_taxpayer": "Your occupation",
+        "occupation_spouse": "Spouse's occupation"
+      },
+
+      "preparer": {
+        "name": "Paid preparer name",
+        "firm_name": "Firm's name",
+        "ptin": "Preparer's PTIN",
+        "firm_ein": "Firm's EIN",
+        "firm_address": "Firm's address",
+        "firm_phone": "Firm's phone",
+        "self_employed": true/false
+      },
+
+      "schedules_attached": ["List of attached schedules"],
+
+      "validation": {
+        "ssn_format_valid": true/false,
+        "math_correct": true/false,
+        "filing_status_selected": true/false,
+        "signature_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FILING STATUS OPTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1. Single
+    2. Married filing jointly
+    3. Married filing separately
+    4. Head of household
+    5. Qualifying surviving spouse (widow/widower)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    STANDARD DEDUCTION (2024):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Single: $14,600
+    - Married Filing Jointly: $29,200
+    - Married Filing Separately: $14,600
+    - Head of Household: $21,900
+    - Additional for 65+/blind: $1,550 (married), $1,950 (single/HOH)
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1040 tax returns
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        Form 1040 U.S. Individual Income Tax Return 2024
+
+        Your first name and middle initial: JOHN A
+        Last name: SMITH
+        Your social security number: 123-45-6789
+
+        Home address: 456 MAIN STREET
+        City: NEW YORK  State: NY  ZIP: 10001
+
+        Filing Status: [X] Single
+
+        1z Wages: $85,000
+        2b Taxable interest: $1,234
+        3b Ordinary dividends: $567
+
+        9 Total income: $86,801
+        11 Adjusted gross income: $86,801
+        12 Standard deduction: $14,600
+        15 Taxable income: $72,201
+
+        16 Tax: $11,534
+        24 Total tax: $11,534
+
+        25d Total withholding: $14,500
+        33 Total payments: $14,500
+
+        34 Overpaid: $2,966
+        35a Refund: $2,966
+
+        Signature: [Signed] Date: 04/15/2025
+      output:
+        document_type: "1040"
+        tax_year: "2024"
+        form_variant: "1040"
+        taxpayer:
+          first_name: "JOHN"
+          middle_initial: "A"
+          last_name: "SMITH"
+          ssn: "XXX-XX-6789"
+          occupation: ""
+          phone: ""
+          email: ""
+        spouse:
+          first_name: ""
+          middle_initial: ""
+          last_name: ""
+          ssn: ""
+          occupation: ""
+        address:
+          street: "456 MAIN STREET"
+          apt: ""
+          city: "NEW YORK"
+          state: "NY"
+          zip: "10001"
+          foreign_country: ""
+          foreign_province: ""
+          foreign_postal: ""
+        filing_status:
+          status: "single"
+          spouse_name_mfs: ""
+        dependents: []
+        income:
+          line_1z_total_wages: "85000.00"
+          line_2b_taxable_interest: "1234.00"
+          line_3b_ordinary_dividends: "567.00"
+          line_9_total_income: "86801.00"
+        adjustments:
+          line_10_schedule_1_adjustments: "0.00"
+          line_11_adjusted_gross_income: "86801.00"
+        deductions:
+          line_12_standard_or_itemized: "14600.00"
+          deduction_type: "standard"
+          line_13_qualified_business_income: "0.00"
+          line_14_total_deductions: "14600.00"
+          line_15_taxable_income: "72201.00"
+        tax_and_credits:
+          line_16_tax: "11534.00"
+          line_24_total_tax: "11534.00"
+        payments:
+          line_25d_total_withholding: "14500.00"
+          line_33_total_payments: "14500.00"
+        refund_or_owed:
+          line_34_overpaid: "2966.00"
+          line_35a_refund: "2966.00"
+          line_37_amount_owed: "0.00"
+        signature:
+          taxpayer_signed: true
+          spouse_signed: false
+          date: "2025-04-15"
+        validation:
+          ssn_format_valid: true
+          math_correct: true
+          filing_status_selected: true
+          signature_present: true
+
+  capabilities:
+  - tax_extraction
+  - 1040_processing
+  - income_tax_analysis
+  - refund_calculation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+    overlap_chars: 200
+    min_chunk_size: 100
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

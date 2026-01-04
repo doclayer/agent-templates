@@ -1,0 +1,25 @@
+SERVICE DOCUMENTATION: Payment Gateway
+
+Service: payment-gateway-v2
+Owner: Payments Team (payments@company.com)
+On-call: PagerDuty rotation "payments-oncall"
+
+Dependencies:
+- PostgreSQL database (payments-db-prod)
+- Redis cache (payments-cache)
+- Stripe API (external)
+- Auth Service (internal)
+
+Critical Metrics:
+- Transaction success rate (SLO: 99.9%)
+- P99 latency < 500ms
+- Error rate < 0.1%
+
+Common Issues:
+1. Database connection exhaustion
+2. Stripe API rate limiting
+3. Cache invalidation failures
+
+Recovery Procedures:
+- Restart: kubectl rollout restart deployment/payment-gateway
+- Failover: Switch to backup database via config flag

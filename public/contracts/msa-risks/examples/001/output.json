@@ -1,0 +1,13 @@
+{
+  "parties": "DataCloud Solutions Inc., Northern Bank Corporation",
+  "liability_cap": "$500,000 or 12 months of fees, whichever is greater",
+  "termination_notice": "90 days notice for convenience termination",
+  "termination_for_cause": "Immediate termination for material breach uncured after 30 days, or insolvency/bankruptcy",
+  "indemnification": "Provider indemnifies for negligence, IP infringement, data protection breaches, and bodily injury; Client indemnifies for its data and content",
+  "force_majeure_period": "90 days (either party may terminate affected SOWs after this period)",
+  "document_type": "msa_agreement",
+  "contract_type": null,
+  "high_risk_clauses": null,
+  "medium_risk_clauses": null,
+  "low_risk_clauses": null
+}

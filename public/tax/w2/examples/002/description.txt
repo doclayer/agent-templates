@@ -1,0 +1,1 @@
+Example showing extraction of Form W-2 with multiple employment records, state-specific taxes, and pre-tax benefit deductions. Handles aggregate income reporting for employees with multiple employers.

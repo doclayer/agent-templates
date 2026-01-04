@@ -1,0 +1,45 @@
+# WARNING: This code has issues that make documentation challenging
+
+def process_data(x, y, z=None, *args, flag1=True, flag2=False, **kwargs):
+    """TODO: add docstring later"""
+
+    # Magic number - what does 42 mean?
+    if x > 42:
+        result = _helper(y)  # calls undefined helper
+    else:
+        result = y * 2.5  # why 2.5?
+
+    # Unclear variable naming
+    a = kwargs.get('a')  # what is 'a'?
+    b = kwargs.get('b', [])  # and 'b'?
+
+    # Type ambiguity - x could be int, float, or list?
+    if isinstance(x, list):
+        for item in x:
+            # recursive call with different signature
+            process_data(item, y)
+
+    # Side effect: modifies global state
+    global GLOBAL_COUNTER
+    GLOBAL_COUNTER += 1
+
+    # Multiple return types
+    if flag1:
+        return result
+    elif flag2:
+        return None
+    elif a:
+        return {'status': 'ok', 'data': result}
+    else:
+        raise ValueError("Something went wrong")  # vague error
+
+    # Dead code - unreachable
+    print("This never executes")
+    return -1
+
+
+# Additional context from git blame:
+# - Original author: left company 3 years ago
+# - Last modified: emergency hotfix, no review
+# - 47 callers in codebase
+# - No tests exist

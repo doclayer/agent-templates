@@ -1,0 +1,305 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.1005-voe
+  displayName: Verification of Employment (Form 1005)
+  version: 1.0.0
+  description: 'Extract employment verification data from Fannie Mae Form 1005 (VOE). Captures employer details, employment dates, income, and probability of continued employment.'
+  tags:
+  - lending
+  - mortgage
+  - '1005'
+  - voe
+  - employment
+  - income-verification
+  - fannie-mae
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract all information from Verification of Employment (Form 1005/VOE).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1005 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The Verification of Employment (VOE) is used to verify:
+    - Current and previous employment
+    - Income amounts and types
+    - Employment dates
+    - Position/title
+    - Probability of continued employment
+
+    Completed by the employer and returned to the lender.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1005_voe",
+      "verification_type": "current/previous",
+
+      "lender_info": {
+        "lender_name": "Lender name",
+        "lender_address": "Address",
+        "loan_number": "Loan number"
+      },
+
+      "applicant": {
+        "name": "Applicant name",
+        "ssn": "XXX-XX-NNNN (masked)",
+        "signature_authorization": true/false,
+        "authorization_date": "YYYY-MM-DD"
+      },
+
+      "employer": {
+        "name": "Employer/Company name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "phone": "Phone number",
+        "fax": "Fax number",
+        "contact_name": "HR contact name",
+        "contact_title": "Contact title"
+      },
+
+      "employment_details": {
+        "currently_employed": true/false,
+        "employment_date_start": "YYYY-MM-DD",
+        "employment_date_end": "YYYY-MM-DD (if terminated)",
+        "position_title": "Job title",
+        "employment_type": "full_time/part_time/seasonal/contract",
+        "if_on_leave": {
+          "currently_on_leave": true/false,
+          "leave_type": "medical/parental/sabbatical/other",
+          "expected_return_date": "YYYY-MM-DD"
+        }
+      },
+
+      "current_income": {
+        "pay_frequency": "weekly/biweekly/semi_monthly/monthly/annually",
+        "current_gross_base": {
+          "amount": "Base pay amount",
+          "period": "per_hour/per_week/per_month/per_year"
+        },
+        "year_to_date_earnings": {
+          "base_earnings": "YTD base",
+          "overtime": "YTD overtime",
+          "commissions": "YTD commissions",
+          "bonus": "YTD bonus",
+          "total": "YTD total"
+        },
+        "prior_year_1": {
+          "year": "YYYY",
+          "base_earnings": "Annual base",
+          "overtime": "Annual overtime",
+          "commissions": "Annual commissions",
+          "bonus": "Annual bonus",
+          "total": "Annual total"
+        },
+        "prior_year_2": {
+          "year": "YYYY",
+          "total": "Annual total"
+        }
+      },
+
+      "probability_continued_employment": {
+        "good": true/false,
+        "undetermined": true/false,
+        "unlikely": true/false,
+        "comments": "Employer comments"
+      },
+
+      "additional_information": {
+        "date_of_next_pay_increase": "YYYY-MM-DD",
+        "amount_of_next_increase": "Amount or percentage",
+        "military_info": {
+          "is_military": true/false,
+          "pay_grade": "Pay grade",
+          "monthly_base_pay": "Base pay",
+          "rations_quarters": "R&Q allowance",
+          "flight_hazard": "Flight/hazard pay",
+          "variable_housing": "Variable housing allowance"
+        }
+      },
+
+      "employer_certification": {
+        "completed_by": "Name of person completing",
+        "title": "Title",
+        "signature_date": "YYYY-MM-DD",
+        "phone": "Phone number",
+        "email": "Email"
+      },
+
+      "validation": {
+        "employer_signed": true/false,
+        "dates_verified": true/false,
+        "income_verified": true/false,
+        "current_employment_confirmed": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INCOME CALCULATION GUIDANCE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Hourly: Hourly rate × hours/week × 52 ÷ 12 = Monthly
+    Weekly: Weekly pay × 52 ÷ 12 = Monthly
+    Bi-weekly: Bi-weekly × 26 ÷ 12 = Monthly
+    Semi-monthly: Semi-monthly × 2 = Monthly
+    Monthly: As stated
+    Annual: Annual ÷ 12 = Monthly
+
+    Variable income (OT, bonus, commission): Typically 2-year average
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1005 VOE
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        VERIFICATION OF EMPLOYMENT
+        Fannie Mae Form 1005
+
+        Lender: ABC Mortgage  Loan #: 2024-001234
+        Applicant: JOHN SMITH  SSN: XXX-XX-6789
+
+        EMPLOYER INFORMATION
+        Employer: Tech Solutions Inc.
+        Address: 100 Corporate Drive, San Francisco, CA 94102
+        Phone: (415) 555-1234
+        Contact: Sarah Johnson, HR Manager
+
+        EMPLOYMENT DATA
+        Currently Employed: [X] Yes [ ] No
+        Date of Employment: 06/15/2018
+        Position: Senior Software Engineer
+        Type: [X] Full-time
+
+        CURRENT INCOME
+        Base Pay: $150,000.00/year
+        Pay Frequency: Semi-monthly
+
+        Year-to-Date (as of 09/30/2024):
+        Base: $112,500.00
+        Overtime: $0.00
+        Bonus: $15,000.00
+        Total: $127,500.00
+
+        2023 Annual:
+        Base: $145,000.00
+        Bonus: $20,000.00
+        Total: $165,000.00
+
+        PROBABILITY OF CONTINUED EMPLOYMENT
+        [X] Good [ ] Undetermined [ ] Unlikely
+
+        Completed by: Sarah Johnson, HR Manager
+        Date: 10/05/2024
+        Phone: (415) 555-1235
+      output:
+        document_type: "1005_voe"
+        verification_type: "current"
+        lender_info:
+          lender_name: "ABC Mortgage"
+          loan_number: "2024-001234"
+        applicant:
+          name: "JOHN SMITH"
+          ssn: "XXX-XX-6789"
+        employer:
+          name: "Tech Solutions Inc."
+          address:
+            street: "100 Corporate Drive"
+            city: "San Francisco"
+            state: "CA"
+            zip: "94102"
+          phone: "(415) 555-1234"
+          contact_name: "Sarah Johnson"
+          contact_title: "HR Manager"
+        employment_details:
+          currently_employed: true
+          employment_date_start: "2018-06-15"
+          position_title: "Senior Software Engineer"
+          employment_type: "full_time"
+        current_income:
+          pay_frequency: "semi_monthly"
+          current_gross_base:
+            amount: "150000.00"
+            period: "per_year"
+          year_to_date_earnings:
+            base_earnings: "112500.00"
+            overtime: "0.00"
+            bonus: "15000.00"
+            total: "127500.00"
+          prior_year_1:
+            year: "2023"
+            base_earnings: "145000.00"
+            bonus: "20000.00"
+            total: "165000.00"
+        probability_continued_employment:
+          good: true
+          undetermined: false
+          unlikely: false
+        employer_certification:
+          completed_by: "Sarah Johnson"
+          title: "HR Manager"
+          signature_date: "2024-10-05"
+          phone: "(415) 555-1235"
+        validation:
+          employer_signed: true
+          dates_verified: true
+          income_verified: true
+          current_employment_confirmed: true
+
+  capabilities:
+  - lending_extraction
+  - employment_verification
+  - income_analysis
+  - underwriting_support
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

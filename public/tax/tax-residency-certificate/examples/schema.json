@@ -1,0 +1,355 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tax Residency Certificate Extraction Schema",
+  "description": "JSON Schema for extracted Tax Residency Certificate (TRC) and Certificate of Residence data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "certificate_type",
+    "certificate_details",
+    "issuing_authority"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "tax_residency_certificate",
+      "description": "Document type identifier"
+    },
+    "certificate_type": {
+      "type": "string",
+      "enum": [
+        "individual",
+        "corporate",
+        "partnership",
+        "trust"
+      ],
+      "description": "Type of certificate"
+    },
+    "certificate_details": {
+      "type": "object",
+      "properties": {
+        "certificate_number": {
+          "type": "string",
+          "description": "Unique certificate reference"
+        },
+        "issue_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of issue"
+        },
+        "valid_from": {
+          "type": "string",
+          "format": "date",
+          "description": "Validity start date"
+        },
+        "valid_to": {
+          "type": "string",
+          "format": "date",
+          "description": "Validity end date"
+        },
+        "tax_year": {
+          "type": "string",
+          "description": "Tax year or fiscal year period"
+        },
+        "purpose": {
+          "type": "string",
+          "description": "General/Treaty claim/Specific country"
+        }
+      },
+      "description": "Certificate details"
+    },
+    "issuing_authority": {
+      "type": "object",
+      "required": [
+        "country",
+        "authority_name"
+      ],
+      "properties": {
+        "country": {
+          "type": "string",
+          "description": "Country name"
+        },
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2"
+        },
+        "authority_name": {
+          "type": "string",
+          "description": "Tax authority name"
+        },
+        "authority_address": {
+          "type": "string",
+          "description": "Authority address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Phone/email if shown"
+        },
+        "signatory_name": {
+          "type": "string",
+          "description": "Name of signing official"
+        },
+        "signatory_title": {
+          "type": "string",
+          "description": "Official's title"
+        }
+      },
+      "description": "Issuing authority"
+    },
+    "taxpayer_individual": {
+      "type": "object",
+      "properties": {
+        "full_name": {
+          "type": "string",
+          "description": "Full legal name"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "place_of_birth": {
+          "type": "string",
+          "description": "City, Country"
+        },
+        "nationality": {
+          "type": "string",
+          "description": "Nationality"
+        },
+        "passport_number": {
+          "type": "string",
+          "description": "Passport number if shown"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Tax identification number"
+        },
+        "tax_id_type": {
+          "type": "string",
+          "description": "SSN/TIN/NI/etc."
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        }
+      },
+      "description": "Taxpayer individual"
+    },
+    "taxpayer_entity": {
+      "type": "object",
+      "properties": {
+        "legal_name": {
+          "type": "string",
+          "description": "Registered company name"
+        },
+        "trading_name": {
+          "type": "string",
+          "description": "DBA/Trading name"
+        },
+        "registration_number": {
+          "type": "string",
+          "description": "Company registration number"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Corporate tax ID"
+        },
+        "tax_id_type": {
+          "type": "string",
+          "description": "EIN/VAT/CRN/etc."
+        },
+        "legal_form": {
+          "type": "string",
+          "description": "Corporation/LLC/Partnership/etc."
+        },
+        "date_of_incorporation": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of incorporation"
+        },
+        "place_of_incorporation": {
+          "type": "string",
+          "description": "Jurisdiction"
+        },
+        "registered_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Registered address"
+        }
+      },
+      "description": "Taxpayer entity"
+    },
+    "residency_status": {
+      "type": "object",
+      "properties": {
+        "is_resident": {
+          "type": "boolean",
+          "description": "Whether confirmed as resident"
+        },
+        "residency_basis": {
+          "type": "string",
+          "description": "Domicile/Management/Incorporation/183-day rule/etc."
+        },
+        "residency_start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Residency start date if shown"
+        },
+        "residency_articles": {
+          "type": "string",
+          "description": "Legal articles confirming residency"
+        }
+      },
+      "description": "Residency status"
+    },
+    "treaty_information": {
+      "type": "object",
+      "properties": {
+        "treaty_country": {
+          "type": "string",
+          "description": "Country with which treaty benefits claimed"
+        },
+        "treaty_reference": {
+          "type": "string",
+          "description": "DTA reference if specified"
+        },
+        "treaty_articles": {
+          "type": "string",
+          "description": "Specific treaty articles referenced"
+        },
+        "income_types_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Income types covered (dividends, interest, royalties, capital_gains, etc.)"
+        },
+        "reduced_rate_claimed": {
+          "type": "string",
+          "description": "Reduced withholding rate if specified"
+        }
+      },
+      "description": "Treaty information"
+    },
+    "certification_text": {
+      "type": "object",
+      "properties": {
+        "full_text": {
+          "type": "string",
+          "description": "Complete certification statement"
+        },
+        "key_statements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of key certification statements"
+        }
+      },
+      "description": "Certification text"
+    },
+    "authentication": {
+      "type": "object",
+      "properties": {
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        },
+        "official_stamp_present": {
+          "type": "boolean",
+          "description": "Official stamp present"
+        },
+        "apostille": {
+          "type": "boolean",
+          "description": "Apostille"
+        },
+        "apostille_details": {
+          "type": "string",
+          "description": "Apostille number and date if applicable"
+        },
+        "notarization": {
+          "type": "boolean",
+          "description": "Notarization"
+        },
+        "embassy_attestation": {
+          "type": "boolean",
+          "description": "Embassy attestation"
+        }
+      },
+      "description": "Authentication"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "certificate_valid": {
+          "type": "boolean",
+          "description": "Certificate valid"
+        },
+        "within_validity_period": {
+          "type": "boolean",
+          "description": "Within validity period"
+        },
+        "all_required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields present"
+        },
+        "tax_id_format_valid": {
+          "type": "boolean",
+          "description": "Tax id format valid"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Any validation notes or concerns"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

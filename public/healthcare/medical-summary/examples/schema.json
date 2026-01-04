@@ -1,0 +1,763 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Medical Summary Extraction Schema",
+  "description": "Schema for extracted clinical information from medical summaries and discharge documents",
+  "type": "object",
+  "required": [
+    "document_type",
+    "document_date",
+    "patient_demographics"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "medical_summary",
+      "description": "Document type"
+    },
+    "summary_type": {
+      "type": "string",
+      "enum": [
+        "discharge",
+        "admission",
+        "h_and_p",
+        "operative",
+        "consultation",
+        "progress"
+      ],
+      "description": "Type of medical summary document"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date"
+    },
+    "document_status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Final",
+        "Addendum"
+      ],
+      "description": "Document status"
+    },
+    "facility_info": {
+      "type": "object",
+      "properties": {
+        "facility_name": {
+          "type": "string",
+          "description": "Facility name"
+        },
+        "facility_type": {
+          "type": "string",
+          "description": "Facility type"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "department": {
+          "type": "string",
+          "description": "Department"
+        }
+      },
+      "description": "Facility info"
+    },
+    "patient_demographics": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "age": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Age"
+        },
+        "gender": {
+          "type": "string",
+          "description": "Gender"
+        },
+        "mrn": {
+          "type": "string",
+          "description": "Mrn"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        }
+      },
+      "description": "Patient demographics"
+    },
+    "encounter_info": {
+      "type": "object",
+      "properties": {
+        "admission_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Admission date"
+        },
+        "admission_time": {
+          "type": "string",
+          "description": "Admission time"
+        },
+        "discharge_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Discharge date"
+        },
+        "discharge_time": {
+          "type": "string",
+          "description": "Discharge time"
+        },
+        "length_of_stay": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Length of stay"
+        },
+        "admission_type": {
+          "type": "string",
+          "description": "Admission type"
+        },
+        "admission_source": {
+          "type": "string",
+          "description": "Admission source"
+        },
+        "discharge_disposition": {
+          "type": "string",
+          "description": "Discharge disposition"
+        }
+      },
+      "description": "Encounter info"
+    },
+    "care_team": {
+      "type": "object",
+      "properties": {
+        "attending_physician": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "specialty": {
+              "type": "string",
+              "description": "Specialty"
+            },
+            "npi": {
+              "type": "string",
+              "description": "Npi"
+            }
+          },
+          "description": "Attending physician"
+        },
+        "admitting_physician": {
+          "type": "string",
+          "description": "Admitting physician"
+        },
+        "consulting_physicians": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name"
+              },
+              "specialty": {
+                "type": "string",
+                "description": "Specialty"
+              },
+              "reason": {
+                "type": "string",
+                "description": "Reason"
+              }
+            }
+          },
+          "description": "Consulting physicians"
+        },
+        "primary_care_physician": {
+          "type": "string",
+          "description": "Primary care physician"
+        },
+        "surgeon": {
+          "type": "string",
+          "description": "Surgeon"
+        }
+      },
+      "description": "Care team"
+    },
+    "chief_complaint": {
+      "type": "string",
+      "description": "Chief complaint"
+    },
+    "history_of_present_illness": {
+      "type": "string",
+      "description": "History of present illness"
+    },
+    "past_medical_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "condition": {
+            "type": "string",
+            "description": "Condition"
+          },
+          "icd_code": {
+            "type": "string",
+            "description": "Icd code"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status"
+          },
+          "onset_date": {
+            "type": "string",
+            "description": "Onset date"
+          }
+        }
+      },
+      "description": "Past medical history"
+    },
+    "past_surgical_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "procedure": {
+            "type": "string",
+            "description": "Procedure"
+          },
+          "date": {
+            "type": "string",
+            "description": "Date"
+          },
+          "surgeon": {
+            "type": "string",
+            "description": "Surgeon"
+          }
+        }
+      },
+      "description": "Past surgical history"
+    },
+    "family_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "condition": {
+            "type": "string",
+            "description": "Condition"
+          },
+          "relative": {
+            "type": "string",
+            "description": "Relative"
+          }
+        }
+      },
+      "description": "Family history"
+    },
+    "social_history": {
+      "type": "object",
+      "properties": {
+        "tobacco_use": {
+          "type": "string",
+          "description": "Tobacco use"
+        },
+        "tobacco_details": {
+          "type": "string",
+          "description": "Tobacco details"
+        },
+        "alcohol_use": {
+          "type": "string",
+          "description": "Alcohol use"
+        },
+        "alcohol_details": {
+          "type": "string",
+          "description": "Alcohol details"
+        },
+        "drug_use": {
+          "type": "string",
+          "description": "Drug use"
+        },
+        "drug_details": {
+          "type": "string",
+          "description": "Drug details"
+        },
+        "occupation": {
+          "type": "string",
+          "description": "Occupation"
+        },
+        "living_situation": {
+          "type": "string",
+          "description": "Living situation"
+        },
+        "marital_status": {
+          "type": "string",
+          "description": "Marital status"
+        }
+      },
+      "description": "Social history"
+    },
+    "allergies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "allergen": {
+            "type": "string",
+            "description": "Allergen"
+          },
+          "reaction": {
+            "type": "string",
+            "description": "Reaction"
+          },
+          "severity": {
+            "type": "string",
+            "description": "Severity"
+          },
+          "verified": {
+            "type": "boolean",
+            "description": "Verified"
+          }
+        }
+      },
+      "description": "Allergies"
+    },
+    "admission_diagnoses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "diagnosis": {
+            "type": "string",
+            "description": "Diagnosis"
+          },
+          "icd_code": {
+            "type": "string",
+            "description": "Icd code"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "poa": {
+            "type": "string",
+            "description": "Poa"
+          }
+        }
+      },
+      "description": "Admission diagnoses"
+    },
+    "discharge_diagnoses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "diagnosis": {
+            "type": "string",
+            "description": "Diagnosis"
+          },
+          "icd_code": {
+            "type": "string",
+            "description": "Icd code"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          }
+        }
+      },
+      "description": "Discharge diagnoses"
+    },
+    "procedures_performed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "procedure": {
+            "type": "string",
+            "description": "Procedure"
+          },
+          "cpt_code": {
+            "type": "string",
+            "description": "Cpt code"
+          },
+          "icd_pcs_code": {
+            "type": "string",
+            "description": "Icd pcs code"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "surgeon": {
+            "type": "string",
+            "description": "Surgeon"
+          },
+          "anesthesia": {
+            "type": "string",
+            "description": "Anesthesia"
+          }
+        }
+      },
+      "description": "Procedures performed"
+    },
+    "hospital_course": {
+      "type": "string",
+      "description": "Hospital course"
+    },
+    "physical_exam": {
+      "type": "object",
+      "properties": {
+        "vitals": {
+          "type": "object",
+          "properties": {
+            "temperature": {
+              "type": "string",
+              "description": "Temperature"
+            },
+            "heart_rate": {
+              "type": "string",
+              "description": "Heart rate"
+            },
+            "blood_pressure": {
+              "type": "string",
+              "description": "Blood pressure"
+            },
+            "respiratory_rate": {
+              "type": "string",
+              "description": "Respiratory rate"
+            },
+            "oxygen_saturation": {
+              "type": "string",
+              "description": "Oxygen saturation"
+            },
+            "weight": {
+              "type": "string",
+              "description": "Weight"
+            },
+            "height": {
+              "type": "string",
+              "description": "Height"
+            },
+            "bmi": {
+              "type": "string",
+              "description": "Bmi"
+            }
+          },
+          "description": "Vitals"
+        },
+        "general": {
+          "type": "string",
+          "description": "General"
+        },
+        "heent": {
+          "type": "string",
+          "description": "Heent"
+        },
+        "cardiovascular": {
+          "type": "string",
+          "description": "Cardiovascular"
+        },
+        "pulmonary": {
+          "type": "string",
+          "description": "Pulmonary"
+        },
+        "abdomen": {
+          "type": "string",
+          "description": "Abdomen"
+        },
+        "extremities": {
+          "type": "string",
+          "description": "Extremities"
+        },
+        "neurological": {
+          "type": "string",
+          "description": "Neurological"
+        },
+        "skin": {
+          "type": "string",
+          "description": "Skin"
+        },
+        "psychiatric": {
+          "type": "string",
+          "description": "Psychiatric"
+        }
+      },
+      "description": "Physical exam"
+    },
+    "admission_medications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "medication": {
+            "type": "string",
+            "description": "Medication"
+          },
+          "dose": {
+            "type": "string",
+            "description": "Dose"
+          },
+          "frequency": {
+            "type": "string",
+            "description": "Frequency"
+          },
+          "route": {
+            "type": "string",
+            "description": "Route"
+          }
+        }
+      },
+      "description": "Admission medications"
+    },
+    "discharge_medications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "medication": {
+            "type": "string",
+            "description": "Medication"
+          },
+          "dose": {
+            "type": "string",
+            "description": "Dose"
+          },
+          "frequency": {
+            "type": "string",
+            "description": "Frequency"
+          },
+          "route": {
+            "type": "string",
+            "description": "Route"
+          },
+          "duration": {
+            "type": "string",
+            "description": "Duration"
+          },
+          "new_medication": {
+            "type": "boolean",
+            "description": "New medication"
+          },
+          "changed": {
+            "type": "boolean",
+            "description": "Changed"
+          },
+          "discontinued": {
+            "type": "boolean",
+            "description": "Discontinued"
+          },
+          "instructions": {
+            "type": "string",
+            "description": "Instructions"
+          }
+        }
+      },
+      "description": "Discharge medications"
+    },
+    "discharge_instructions": {
+      "type": "object",
+      "properties": {
+        "activity": {
+          "type": "string",
+          "description": "Activity"
+        },
+        "diet": {
+          "type": "string",
+          "description": "Diet"
+        },
+        "wound_care": {
+          "type": "string",
+          "description": "Wound care"
+        },
+        "symptoms_to_watch": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Symptoms to watch"
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Restrictions"
+        },
+        "when_to_seek_care": {
+          "type": "string",
+          "description": "When to seek care"
+        }
+      },
+      "description": "Discharge instructions"
+    },
+    "follow_up_appointments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "description": "Provider"
+          },
+          "specialty": {
+            "type": "string",
+            "description": "Specialty"
+          },
+          "timeframe": {
+            "type": "string",
+            "description": "Timeframe"
+          },
+          "scheduled_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Scheduled date"
+          },
+          "phone": {
+            "type": "string",
+            "description": "Phone"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Reason"
+          }
+        }
+      },
+      "description": "Follow up appointments"
+    },
+    "pending_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test": {
+            "type": "string",
+            "description": "Test"
+          },
+          "expected_date": {
+            "type": "string",
+            "description": "Expected date"
+          },
+          "follow_up_with": {
+            "type": "string",
+            "description": "Follow up with"
+          }
+        }
+      },
+      "description": "Pending results"
+    },
+    "code_status": {
+      "type": "string",
+      "description": "Code status"
+    },
+    "advance_directives": {
+      "type": "object",
+      "properties": {
+        "living_will": {
+          "type": "boolean",
+          "description": "Living will"
+        },
+        "healthcare_proxy": {
+          "type": "string",
+          "description": "Healthcare proxy"
+        },
+        "polst": {
+          "type": "boolean",
+          "description": "Polst"
+        }
+      },
+      "description": "Advance directives"
+    },
+    "functional_status": {
+      "type": "object",
+      "properties": {
+        "prior_to_admission": {
+          "type": "string",
+          "description": "Prior to admission"
+        },
+        "at_discharge": {
+          "type": "string",
+          "description": "At discharge"
+        },
+        "mobility": {
+          "type": "string",
+          "description": "Mobility"
+        },
+        "adls": {
+          "type": "string",
+          "description": "Adls"
+        }
+      },
+      "description": "Functional status"
+    },
+    "discharge_condition": {
+      "type": "string",
+      "description": "Discharge condition"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "author": {
+          "type": "string",
+          "description": "Author"
+        },
+        "author_credentials": {
+          "type": "string",
+          "description": "Author credentials"
+        },
+        "signed_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signed date"
+        },
+        "cosigner": {
+          "type": "string",
+          "description": "Cosigner"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_sections_complete": {
+          "type": "boolean",
+          "description": "All sections complete"
+        },
+        "diagnoses_coded": {
+          "type": "boolean",
+          "description": "Diagnoses coded"
+        },
+        "medications_reconciled": {
+          "type": "boolean",
+          "description": "Medications reconciled"
+        },
+        "follow_up_documented": {
+          "type": "boolean",
+          "description": "Follow up documented"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

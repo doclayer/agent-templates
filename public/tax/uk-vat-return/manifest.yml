@@ -1,0 +1,318 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.uk-vat-return
+  displayName: UK VAT Return Extractor
+  version: 1.0.0
+  description: 'Extract VAT return information from UK VAT100 forms and MTD submissions. Captures output tax, input tax, net VAT, and EC sales/acquisitions for HMRC compliance.'
+  tags:
+  - tax
+  - vat
+  - uk
+  - hmrc
+  - mtd
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract UK VAT Return information from VAT100 forms or MTD VAT return summaries.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UK VAT RETURN (VAT100) OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    UK VAT returns are submitted quarterly (or monthly/annually for some businesses)
+    through HMRC's Making Tax Digital (MTD) system.
+
+    VAT registration threshold: £90,000 (from April 2024)
+    Standard VAT rate: 20%
+    Reduced rate: 5%
+    Zero rate: 0%
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "uk_vat_return",
+      "return_period": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD",
+        "period_key": "HMRC period key if shown"
+      },
+      "submission": {
+        "submitted_date": "YYYY-MM-DD",
+        "received_date": "YYYY-MM-DD",
+        "submission_id": "HMRC submission reference",
+        "mtd_compliant": true/false
+      },
+
+      "business": {
+        "name": "Business name",
+        "vat_registration_number": "GB + 9 digits or 12 digits",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "postcode": "UK postcode",
+          "country": "United Kingdom"
+        },
+        "accounting_basis": "cash/accrual",
+        "vat_scheme": "standard/flat_rate/annual/cash"
+      },
+
+      "vat_return_boxes": {
+        "box_1_vat_due_sales": "VAT due on sales and other outputs",
+        "box_2_vat_due_acquisitions": "VAT due on acquisitions from other EC Member States",
+        "box_3_total_vat_due": "Total VAT due (Box 1 + Box 2)",
+        "box_4_vat_reclaimed": "VAT reclaimed on purchases and other inputs",
+        "box_5_net_vat": "Net VAT to pay or reclaim (Box 3 - Box 4)",
+        "box_6_total_sales": "Total value of sales excluding VAT",
+        "box_7_total_purchases": "Total value of purchases excluding VAT",
+        "box_8_total_ec_supplies": "Total value of supplies to EC Member States",
+        "box_9_total_ec_acquisitions": "Total value of acquisitions from EC Member States"
+      },
+
+      "payment_status": {
+        "amount_due": "Amount to pay HMRC",
+        "amount_repayable": "Amount to be repaid by HMRC",
+        "due_date": "YYYY-MM-DD",
+        "payment_status": "paid/unpaid/overdue/pending",
+        "payment_method": "Direct Debit/BACS/Card/etc."
+      },
+
+      "adjustments": [
+        {
+          "type": "bad_debt_relief/error_correction/other",
+          "description": "Description of adjustment",
+          "amount": "Adjustment amount",
+          "period_affected": "Original period if correction"
+        }
+      ],
+
+      "ec_transactions": {
+        "has_ec_sales": true/false,
+        "has_ec_acquisitions": true/false,
+        "ec_sales_list_required": true/false,
+        "intrastat_required": true/false
+      },
+
+      "flat_rate_scheme": {
+        "applicable": true/false,
+        "percentage": "Flat rate percentage",
+        "limited_cost_trader": true/false,
+        "first_year_discount": true/false
+      },
+
+      "validation": {
+        "box_3_equals_box1_plus_box2": true/false,
+        "box_5_equals_box3_minus_box4": true/false,
+        "vrn_format_valid": true/false,
+        "all_boxes_completed": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VAT RETURN BOX DETAILS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 - VAT due on sales:
+    - Output VAT charged on sales
+    - VAT on goods/services supplied
+
+    Box 2 - VAT due on EC acquisitions:
+    - VAT on goods acquired from EU (reverse charge)
+    - Post-Brexit: Generally not applicable for EU goods
+
+    Box 3 - Total VAT due:
+    - Sum of Box 1 and Box 2
+
+    Box 4 - VAT reclaimed:
+    - Input VAT on purchases
+    - VAT on imports
+    - Recoverable VAT only
+
+    Box 5 - Net VAT:
+    - Box 3 minus Box 4
+    - Positive = amount owed to HMRC
+    - Negative = refund due from HMRC
+
+    Box 6 - Total sales (excluding VAT):
+    - All sales including zero-rated and exempt
+    - Excludes VAT
+
+    Box 7 - Total purchases (excluding VAT):
+    - All purchases and expenses
+    - Excludes VAT
+
+    Box 8 - EC supplies:
+    - Value of goods/services supplied to EU
+    - Zero-rated for VAT
+
+    Box 9 - EC acquisitions:
+    - Value of goods acquired from EU
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UK VAT RATES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    20% - Standard rate (most goods and services)
+    5%  - Reduced rate (domestic fuel, children's car seats, etc.)
+    0%  - Zero rate (food, books, children's clothing, exports)
+    Exempt - Financial services, insurance, education, health
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FLAT RATE SCHEME:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Simplified scheme for small businesses:
+    - Turnover ≤ £150,000
+    - Pay fixed % of gross turnover
+    - Cannot reclaim input VAT (except capital assets > £2,000)
+    - Percentages vary by sector (e.g., 14.5% for computer consultancy)
+    - Limited cost traders: 16.5% flat rate
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MTD REQUIREMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Making Tax Digital requires:
+    - Digital record keeping
+    - VAT return submission via MTD-compatible software
+    - Digital links between software
+    - Mandatory for VAT-registered businesses
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from UK VAT returns
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        VAT RETURN SUMMARY
+
+        Business: ABC Technology Ltd
+        VAT Registration: GB 123 4567 89
+        Address: 100 High Street, London, EC1A 1AA
+
+        Return Period: 1 January 2024 to 31 March 2024
+        Submission Date: 7 May 2024
+        Accounting Basis: Accrual
+
+        VAT RETURN BOXES:
+
+        Box 1 - VAT due on sales: £45,678.00
+        Box 2 - VAT due on EC acquisitions: £0.00
+        Box 3 - Total VAT due: £45,678.00
+        Box 4 - VAT reclaimed on purchases: £12,345.00
+        Box 5 - Net VAT to pay HMRC: £33,333.00
+
+        Box 6 - Total sales (ex VAT): £228,390.00
+        Box 7 - Total purchases (ex VAT): £61,725.00
+        Box 8 - Total EC supplies: £15,000.00
+        Box 9 - Total EC acquisitions: £0.00
+
+        Payment Due: 7 May 2024
+        Amount Due: £33,333.00
+        Payment Status: Paid via Direct Debit
+      output:
+        document_type: "uk_vat_return"
+        return_period:
+          start_date: "2024-01-01"
+          end_date: "2024-03-31"
+          period_key: ""
+        submission:
+          submitted_date: "2024-05-07"
+          received_date: ""
+          submission_id: ""
+          mtd_compliant: true
+        business:
+          name: "ABC Technology Ltd"
+          vat_registration_number: "GB 123 4567 89"
+          address:
+            street: "100 High Street"
+            city: "London"
+            postcode: "EC1A 1AA"
+            country: "United Kingdom"
+          accounting_basis: "accrual"
+          vat_scheme: "standard"
+        vat_return_boxes:
+          box_1_vat_due_sales: "45678.00"
+          box_2_vat_due_acquisitions: "0.00"
+          box_3_total_vat_due: "45678.00"
+          box_4_vat_reclaimed: "12345.00"
+          box_5_net_vat: "33333.00"
+          box_6_total_sales: "228390.00"
+          box_7_total_purchases: "61725.00"
+          box_8_total_ec_supplies: "15000.00"
+          box_9_total_ec_acquisitions: "0.00"
+        payment_status:
+          amount_due: "33333.00"
+          amount_repayable: ""
+          due_date: "2024-05-07"
+          payment_status: "paid"
+          payment_method: "Direct Debit"
+        adjustments: []
+        ec_transactions:
+          has_ec_sales: true
+          has_ec_acquisitions: false
+          ec_sales_list_required: true
+          intrastat_required: false
+        flat_rate_scheme:
+          applicable: false
+          percentage: ""
+          limited_cost_trader: false
+          first_year_discount: false
+        validation:
+          box_3_equals_box1_plus_box2: true
+          box_5_equals_box3_minus_box4: true
+          vrn_format_valid: true
+          all_boxes_completed: true
+
+  capabilities:
+  - tax_extraction
+  - vat_return_processing
+  - hmrc_compliance
+  - mtd_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,1 @@
+US passport expiring soon (expires April 2026). Demonstrates extraction of biometric passport data including validity status assessment. Tests handling of time-sensitive renewal scenarios.

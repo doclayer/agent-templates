@@ -1,0 +1,56 @@
+{
+  "document_type": "payroll_variance_report",
+  "company": "Acme Technologies Inc.",
+  "month": "February 2025",
+  "previous_month": "January 2025",
+  "total_payroll": "$892,500.00",
+  "previous_payroll": "$785,000.00",
+  "employee_count": "45",
+  "previous_employee_count": "40",
+  "average_salary": "$19,833.33",
+  "previous_average_salary": "$19,625.00",
+  "variance_amount": "+$107,500.00",
+  "variance_percentage": "+13.69%",
+  "variance_severity": "ALERT",
+  "new_hires": "5 employees (+$51,500/mo impact)",
+  "terminations": "0 employees",
+  "salary_increases": "3% merit increase for 40 employees (+$23,550.00)",
+  "promotion_adjustments": "2 employees (+$5,500/mo combined)",
+  "overtime_change": "-$3,500.00 (-29.2%)",
+  "pay_type_breakdown": {
+    "regular_wages": {
+      "current": "$765,000.00",
+      "previous": "$680,000.00",
+      "variance": "+$85,000.00",
+      "variance_pct": "+12.5%"
+    },
+    "overtime": {
+      "current": "$8,500.00",
+      "previous": "$12,000.00",
+      "variance": "-$3,500.00",
+      "variance_pct": "-29.2%"
+    },
+    "bonuses": {
+      "current": "$45,000.00",
+      "previous": "$35,000.00",
+      "variance": "+$10,000.00",
+      "variance_pct": "+28.6%"
+    },
+    "commissions": {
+      "current": "$74,000.00",
+      "previous": "$58,000.00",
+      "variance": "+$16,000.00",
+      "variance_pct": "+27.6%"
+    }
+  },
+  "variance_drivers": [
+    "New hires: 5 employees adding $51,500/mo",
+    "Merit increases: 3% for existing staff (+$23,550)",
+    "Promotions: 2 employees (+$5,500/mo)",
+    "Higher commissions due to strong sales (+$16,000)",
+    "Reduced overtime post-project (-$3,500)"
+  ],
+  "report_date": "2025-03-01",
+  "prepared_by": "HR Payroll Department",
+  "approved_by": "CFO Sarah Mitchell"
+}

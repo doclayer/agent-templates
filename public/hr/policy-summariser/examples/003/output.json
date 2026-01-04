@@ -1,0 +1,160 @@
+{
+  "policy_name": "Workplace Flexibility and Remote Work Guidelines",
+  "policy_title_full": "Unified Global Workforce Policy",
+  "section": null,
+  "policy_number": "HR-FLEX-2024-GLOBAL-001",
+  "effective_date": null,
+  "effective_date_note": "TO BE DETERMINED (target Q1 2025)",
+  "last_updated": "2024-12-01",
+  "version": "2.1",
+  "document_status": "DRAFT - Pending final approval",
+  "purpose": "Establishes unified guidelines for workplace flexibility and remote work arrangements across all Nexus Corporation global entities, replacing multiple regional policies.",
+  "scope": {
+    "applicable_entities": [
+      "Nexus Corporation (USA - Delaware)",
+      "Nexus Technologies Ltd (UK)",
+      "Nexus GmbH (Germany)",
+      "Nexus SAS (France)",
+      "Nexus Pte Ltd (Singapore)",
+      "Nexus Japan K.K."
+    ],
+    "additional_entities_pending": true,
+    "exclusions": [
+      "Contractors (covered under separate policy)",
+      "Employees in unionized locations",
+      "Employees in jurisdictions where policy conflicts with local law"
+    ],
+    "conflict_of_laws": "Local employment law, collective bargaining agreements, and works council agreements prevail where they conflict with this policy"
+  },
+  "eligibility": {
+    "requirements": [
+      "Completion of probationary period (90 days US, varies by jurisdiction)",
+      "Good standing performance rating",
+      "Role suitability as determined by management",
+      "Manager approval required"
+    ],
+    "ineligible_positions": [
+      "Manufacturing floor personnel",
+      "On-site security staff"
+    ],
+    "ineligible_list_status": "Incomplete - HR to finalize with Operations",
+    "pending_consultation": [
+      "Works Council input (Germany)",
+      "Union consultation (UK)"
+    ]
+  },
+  "key_provisions": [
+    "Three work arrangement options: Full Remote, Hybrid, Full On-Site",
+    "Hybrid (3 days office, 2 days remote) is the default for eligible employees",
+    "Full Remote requires VP approval for limited roles",
+    "Core hours vary by region (typically 10:00-15:00 local time)",
+    "Right to disconnect: Statutory in France/Portugal, courtesy policy elsewhere",
+    "Home office stipend provided (amounts vary by country)"
+  ],
+  "work_arrangements": {
+    "option_a_full_remote": {
+      "availability": "Limited roles",
+      "approval_required": "VP approval",
+      "details_status": "To be detailed in final version"
+    },
+    "option_b_hybrid": {
+      "default": true,
+      "structure": "3 days office, 2 days remote",
+      "core_office_days_by_region": {
+        "US": "Typically Tuesday, Wednesday, Thursday",
+        "UK": "Pending consultation",
+        "Germany": "Subject to Betriebsrat agreement",
+        "France": "Subject to CSE consultation"
+      }
+    },
+    "option_c_full_onsite": {
+      "applicability": "Required for ineligible positions, optional for employees preferring on-site"
+    }
+  },
+  "core_hours_by_region": {
+    "US": "10:00 AM - 3:00 PM local time",
+    "UK": "10:00 - 15:00 GMT",
+    "Germany": "Typically 10:00-15:00 (subject to Arbeitszeitgesetz)",
+    "France": "May not apply due to 35-hour week rules and RTT",
+    "Singapore": "10:00 - 16:00 SGT",
+    "Japan": "Pending consultation with labor standards inspector"
+  },
+  "expenses_and_equipment": {
+    "equipment_provided": ["Laptop computer"],
+    "equipment_additional": "TBD per regional budget approval",
+    "home_office_stipend": {
+      "US": {"one_time": 500, "monthly": 50, "currency": "USD"},
+      "UK": {"one_time": 400, "monthly": null, "currency": "GBP", "note": "Monthly TBD"},
+      "Germany": {"one_time": null, "currency": "EUR", "note": "Amount pending works council input"},
+      "France": {"one_time": 550, "monthly": "subject to URSSAF guidelines", "currency": "EUR"},
+      "APAC": {"note": "Regional policy to follow"}
+    }
+  },
+  "compliance_requirements": {
+    "data_security": "Section pending CISO and DPO review - not yet finalized",
+    "gdpr_considerations": [
+      "Employee monitoring requires GDPR Article 6 lawful basis",
+      "Article 13 transparency requirements apply",
+      "Monitoring disclosure required before implementation"
+    ],
+    "regional_statutory_requirements": {
+      "France": "Right to disconnect per El Khomri law (Code du travail L.2242-17)",
+      "Germany": "Subject to Arbeitszeitgesetz and works council agreements",
+      "Portugal": "Right to disconnect per Labor Code amendments"
+    }
+  },
+  "superseded_policies": [
+    "US Remote Work Policy v3.2 (2022)",
+    "UK Flexible Working Policy (2021)",
+    "Germany Homeoffice Regelung (2023)",
+    "France - never formalized",
+    "APAC - no prior formal policy existed"
+  ],
+  "approval_status": {
+    "general_counsel": "PENDING REVIEW",
+    "chro": "Approved with comments",
+    "cfo": "Pending budget confirmation",
+    "ceo": "Not yet submitted",
+    "regional_hr_directors": "Partial approval (3 of 6)",
+    "works_council_germany": "Consultation in progress",
+    "cse_france": "Not yet consulted",
+    "uk_employee_forum": "Consultation scheduled"
+  },
+  "document_incomplete_sections": [
+    "Sections 5-8: Not yet drafted",
+    "Section 10: Equipment and expenses incomplete",
+    "Section 11: Data security pending review",
+    "Page 4 of original document not scanned",
+    "Flex Time definition under review",
+    "Ineligible positions list incomplete"
+  ],
+  "pending_consultations": [
+    "Germany Betriebsrat (works council)",
+    "France CSE (Comite Social et Economique)",
+    "UK Employee Forum",
+    "UK Union",
+    "Japan labor standards inspector"
+  ],
+  "geographic_scope": "Global (US, UK, Germany, France, Singapore, Japan, additional entities pending)",
+  "document_type": "hr_policy_draft",
+  "extraction_confidence": 0.75,
+  "extraction_notes": [
+    "Document is a draft with multiple incomplete sections",
+    "Effective date not yet determined",
+    "Multiple approval signatures pending",
+    "Regional variations require separate supplement documents",
+    "Some content missing due to incomplete scan"
+  ],
+  "data_quality_issues": [
+    "Document marked DRAFT - NOT FOR DISTRIBUTION",
+    "Multiple placeholder sections",
+    "Regional amounts incomplete",
+    "Approval chain not complete",
+    "Conflict of laws clause affects applicability"
+  ],
+  "pii_handling_notes": [
+    "Policy document - no individual PII",
+    "Mentions employee monitoring with GDPR requirements",
+    "Data protection considerations for remote work"
+  ]
+}

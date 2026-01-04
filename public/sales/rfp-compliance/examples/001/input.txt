@@ -1,0 +1,24 @@
+RFP REQUIREMENTS DOCUMENT
+
+RFP ID: RFP-2025-001
+Issuer: State Department of Education
+Due Date: February 28, 2025
+
+MANDATORY REQUIREMENTS:
+M1. SOC 2 Type II certification - REQUIRED
+M2. FERPA compliance - REQUIRED
+M3. Data residency in US - REQUIRED
+M4. 99.9% uptime SLA - REQUIRED
+M5. SSO/SAML integration - REQUIRED
+
+PREFERRED REQUIREMENTS:
+P1. Mobile application (iOS/Android)
+P2. Offline mode capability
+P3. Real-time collaboration features
+P4. Custom reporting builder
+
+TECHNICAL REQUIREMENTS:
+T1. REST API with documentation
+T2. Bulk data import/export (CSV, JSON)
+T3. Webhook notifications
+T4. Role-based access control (min 5 roles)

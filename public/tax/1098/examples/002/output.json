@@ -1,0 +1,64 @@
+{
+  "document_type": "1098",
+  "tax_year": "2024",
+  "form_variant": "1098",
+  "corrected": true,
+  "lender": {
+    "name": "PACIFIC COAST BANK",
+    "address": {
+      "street": "1500 FINANCIAL PLAZA",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94111"
+    },
+    "tin": "XX-XXX0000",
+    "phone": "(888) 555-2000"
+  },
+  "borrower": {
+    "name": "MICHAEL AND SARAH CHANG",
+    "address": {
+      "street": "456 MARINA BOULEVARD APT 1201",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94123"
+    },
+    "tin": "XXX-XX-5678",
+    "account_number": "LOAN-2019-887654"
+  },
+  "mortgage_info": {
+    "box_1_mortgage_interest": "42567.89",
+    "box_2_outstanding_principal": "875000.00",
+    "box_3_origination_date": "2019-11-01",
+    "box_4_refund_overpaid_interest": "234.56",
+    "box_5_mortgage_insurance_premiums": "0.00",
+    "box_6_points_paid": "8750.00",
+    "box_7_property_address_different": true,
+    "box_8_property_address": "789 HILLSIDE TERRACE, MILL VALLEY, CA 94941",
+    "box_9_properties_securing_mortgage": "1",
+    "box_10_other": "Property taxes paid from escrow: $12,500.00",
+    "box_11_acquisition_date": "2019-11-01"
+  },
+  "property": {
+    "address": "789 HILLSIDE TERRACE, MILL VALLEY, CA 94941",
+    "is_primary_residence": true,
+    "number_of_units": "1"
+  },
+  "deduction_info": {
+    "total_deductible_interest": "42567.89",
+    "acquisition_debt_limit_applies": true,
+    "home_equity_debt_limit_applies": false,
+    "notes": [
+      "Mortgage exceeds $750,000 limit - partial interest deduction may apply",
+      "Originated after 12/15/2017 - new $750,000 limit applies",
+      "Points paid of $8,750.00 may be amortized over loan term",
+      "Interest refund of $234.56 may reduce current year deduction",
+      "This is a CORRECTED form - use instead of original"
+    ]
+  },
+  "validation": {
+    "lender_tin_valid": true,
+    "borrower_tin_valid": true,
+    "interest_reported": true,
+    "year_valid": true
+  }
+}

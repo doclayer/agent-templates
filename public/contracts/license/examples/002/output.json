@@ -1,0 +1,274 @@
+{
+  "document_type": "license_agreement",
+  "license_type": "patent",
+  "effective_date": "2025-03-15",
+  "agreement_number": null,
+
+  "parties": {
+    "licensor": {
+      "name": "Stanford University",
+      "type": "university",
+      "address": "1705 El Camino Real, Palo Alto, CA 94306",
+      "defined_term": "Licensor"
+    },
+    "licensee": {
+      "name": "Nextera Therapeutics Inc.",
+      "type": "corporation",
+      "address": "450 Kendall Street, Cambridge, MA 02142",
+      "defined_term": "Licensee"
+    }
+  },
+
+  "licensed_property": {
+    "description": "Novel gene therapy delivery mechanisms including lipid nanoparticle delivery systems and modified AAV vectors for enhanced tissue targeting",
+    "patents": [
+      {
+        "patent_number": "U.S. Patent No. 11,234,567",
+        "title": "Lipid Nanoparticle Delivery System for Gene Therapy",
+        "jurisdiction": "United States",
+        "expiration": "2040-03-10"
+      },
+      {
+        "patent_number": "U.S. Patent Application No. 17/456,789",
+        "title": "Modified AAV Vectors for Enhanced Tissue Targeting",
+        "jurisdiction": "United States",
+        "expiration": null
+      },
+      {
+        "patent_number": "PCT/US2023/012345",
+        "title": "Combination Gene Therapy Delivery Platform",
+        "jurisdiction": "PCT (US, EU, Japan, China)",
+        "expiration": null
+      },
+      {
+        "patent_number": "EP 3,456,789",
+        "title": "Lipid Nanoparticle Delivery System for Gene Therapy",
+        "jurisdiction": "Europe (DE, FR, UK, IT, ES)",
+        "expiration": "2040-03-10"
+      }
+    ],
+    "copyrights": [],
+    "trademarks": [],
+    "trade_secrets": null,
+    "know_how": null,
+    "software": null
+  },
+
+  "license_grant": {
+    "type": "exclusive",
+    "scope": "Make, have made, use, sell, offer to sell, and import Licensed Products; practice Licensed Patents in Field of Use",
+    "rights_granted": [
+      "Make and have made",
+      "Use",
+      "Sell and offer to sell",
+      "Import",
+      "Grant sublicenses"
+    ],
+    "rights_reserved": [
+      "Non-commercial research and educational use by Licensor",
+      "U.S. Government rights under Bayh-Dole Act"
+    ],
+    "territory": "Worldwide",
+    "field_of_use": "Treatment of genetic disorders affecting the liver, including hemophilia, familial hypercholesterolemia, and metabolic liver diseases",
+    "industry_restrictions": [],
+    "sublicense_rights": {
+      "permitted": true,
+      "conditions": "Sublicenses must include consistent terms; 30-day notice required; sublicensee audit rights; 50% of sublicense income to Stanford",
+      "consent_required": false
+    }
+  },
+
+  "term_termination": {
+    "perpetual": false,
+    "initial_term": "Until last Licensed Patent expires",
+    "term_start": "2025-03-15",
+    "term_end": "2040-03-10",
+    "renewal": {
+      "automatic": false,
+      "renewal_term": null,
+      "notice_to_terminate": null
+    },
+    "termination_for_convenience": {
+      "licensor": null,
+      "licensee": "90 days notice"
+    },
+    "termination_for_cause": {
+      "breach_cure_period": "60 days",
+      "immediate_termination": [
+        "Insolvency or bankruptcy",
+        "Patent validity challenge by Licensee"
+      ]
+    },
+    "effect_of_termination": {
+      "license_ends": true,
+      "wind_down_period": null,
+      "return_materials": false,
+      "survival_provisions": [
+        "Indemnification",
+        "Limitation of Liability",
+        "Confidentiality",
+        "Audit Rights"
+      ]
+    }
+  },
+
+  "fees_payment": {
+    "fee_structure": "Hybrid",
+    "upfront_fee": "$500,000",
+    "annual_fee": "$100,000-$350,000 (escalating)",
+    "royalty": {
+      "rate": "4.5% of Net Sales",
+      "basis": "Net Sales",
+      "minimum_royalty": "$250,000-$1,000,000 (escalating from Year 4)",
+      "maximum_royalty": null
+    },
+    "milestone_payments": [
+      { "milestone": "IND Filing (first indication)", "amount": "$200,000" },
+      { "milestone": "Phase 1 Clinical Trial Initiation", "amount": "$300,000" },
+      { "milestone": "Phase 2 Clinical Trial Initiation", "amount": "$500,000" },
+      { "milestone": "Phase 3 Clinical Trial Initiation", "amount": "$1,000,000" },
+      { "milestone": "FDA Approval (first indication)", "amount": "$2,500,000" },
+      { "milestone": "First Commercial Sale (USA)", "amount": "$1,000,000" },
+      { "milestone": "EMA Approval", "amount": "$1,500,000" },
+      { "milestone": "First Commercial Sale (EU)", "amount": "$750,000" },
+      { "milestone": "$100M Cumulative Net Sales", "amount": "$2,000,000" },
+      { "milestone": "$500M Cumulative Net Sales", "amount": "$5,000,000" }
+    ],
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "late_payment_interest": "Prime rate plus 3%"
+  },
+
+  "reporting_audit": {
+    "royalty_reports": {
+      "frequency": "Quarterly",
+      "due_date": "60 days after calendar quarter",
+      "content": "Net Sales by country, royalties due, sublicense income, calculation methodology"
+    },
+    "audit_rights": {
+      "permitted": true,
+      "frequency": "Once per calendar year",
+      "notice_days": "30 days",
+      "cost_responsibility": "Licensor, unless underpayment exceeds 5%",
+      "underpayment_threshold": "5%"
+    },
+    "records_retention": "5 years"
+  },
+
+  "intellectual_property": {
+    "ownership": {
+      "licensed_ip": "Licensor retains ownership",
+      "improvements": "Sole inventions owned by inventor; joint inventions jointly owned",
+      "joint_inventions": "Jointly owned; each party may practice without accounting",
+      "feedback": null
+    },
+    "prosecution_maintenance": {
+      "responsibility": "Licensor controls prosecution at Licensor's expense",
+      "cost_sharing": "Licensee pays for additional jurisdictions upon request",
+      "abandonment_notice": "60 days prior notice"
+    },
+    "enforcement": {
+      "responsibility": "Licensee has first right to enforce",
+      "cooperation": "Each party notifies other of infringement",
+      "cost_sharing": "Enforcing party bears costs",
+      "recovery_sharing": "75% to Licensee, 25% to Licensor (after cost reimbursement)"
+    }
+  },
+
+  "warranties_representations": {
+    "licensor_warranties": [
+      "Authority to grant license",
+      "Licensed Patents valid and enforceable to Licensor's knowledge",
+      "No inconsistent prior grants"
+    ],
+    "licensee_warranties": [
+      "Authority to enter Agreement",
+      "Capability to develop and commercialize Licensed Products"
+    ],
+    "disclaimers": [
+      "Licensed Patents provided AS IS",
+      "No warranty of merchantability",
+      "No warranty of fitness for particular purpose",
+      "No warranty of non-infringement",
+      "No warranty patents will issue or are valid/enforceable"
+    ]
+  },
+
+  "indemnification": {
+    "licensor_indemnifies": {
+      "ip_infringement": false,
+      "third_party_claims": false,
+      "cap": null
+    },
+    "licensee_indemnifies": {
+      "misuse": false,
+      "products_liability": true,
+      "third_party_claims": true
+    },
+    "indemnification_procedure": "Licensee controls defense; Licensor may participate at its expense"
+  },
+
+  "limitation_of_liability": {
+    "liability_cap": "Fees paid under Agreement",
+    "cap_basis": "Total fees paid",
+    "consequential_damages_excluded": true,
+    "exclusions_from_cap": []
+  },
+
+  "confidentiality": {
+    "mutual": true,
+    "confidential_info_defined": null,
+    "obligations": null,
+    "term_years": null
+  },
+
+  "restrictions": {
+    "use_restrictions": [
+      "Limited to Field of Use",
+      "Subject to U.S. Government rights"
+    ],
+    "reverse_engineering": null,
+    "modification": null,
+    "competitive_use": null,
+    "export_controls": "Subject to export control laws and regulations"
+  },
+
+  "support_maintenance": {
+    "included": false,
+    "support_level": null,
+    "updates_included": false,
+    "upgrades_included": false,
+    "separate_agreement": null
+  },
+
+  "governing_law": {
+    "jurisdiction": "State of California",
+    "venue": "Palo Alto, California",
+    "arbitration": true,
+    "arbitration_rules": "AAA"
+  },
+
+  "general_provisions": {
+    "assignment": "Requires consent, except to acquirer of substantially all business",
+    "entire_agreement": true,
+    "amendment": "Written, signed by both parties",
+    "severability": false,
+    "notices": "In writing to addresses provided"
+  },
+
+  "signatures": {
+    "licensor_signed": true,
+    "licensor_signatory": "Dr. Emily Chen, Director, Office of Technology Licensing",
+    "licensee_signed": true,
+    "licensee_signatory": "Michael Torres, Vice President, Business Development",
+    "date_signed": "2025-03-15"
+  },
+
+  "validation": {
+    "licensed_property_defined": true,
+    "license_grant_clear": true,
+    "fees_specified": true,
+    "term_specified": true,
+    "territory_defined": true
+  }
+}

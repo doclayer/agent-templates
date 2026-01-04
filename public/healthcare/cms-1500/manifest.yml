@@ -1,0 +1,314 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.cms-1500
+  displayName: CMS-1500 Claim Form Extractor
+  version: 1.0.0
+  description: 'Extract professional/physician claim data from CMS-1500 (HCFA-1500) forms. Captures patient, provider, diagnosis, procedure, and billing information for claims processing.'
+  tags:
+  - healthcare
+  - claims
+  - cms-1500
+  - hcfa-1500
+  - professional-claims
+  - medical-billing
+  - hipaa
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract CMS-1500 professional claim form data for healthcare claims processing.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CMS-1500 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The CMS-1500 (previously HCFA-1500) is the standard claim form for:
+    - Physician/professional services
+    - Outpatient services
+    - Ambulatory surgical centers
+    - Independent laboratories
+    - Durable medical equipment (DME)
+    - Ambulance services
+
+    Form version: 02/12 (current)
+    Electronic equivalent: ANSI X12 837P transaction
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "cms_1500",
+      "form_version": "02/12 or earlier",
+
+      "carrier_info": {
+        "box_1": "Medicare/Medicaid/Tricare/ChampVA/Group/FECA/Other",
+        "payer_name": "Insurance company name",
+        "payer_address": "Payer address",
+        "payer_id": "Payer ID if shown"
+      },
+
+      "insured_info": {
+        "box_1a_id": "Insured's ID number",
+        "box_4_name": "Insured's name",
+        "box_7_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "phone": "Phone number"
+        },
+        "box_11_group": "Insured's group or FECA number",
+        "box_11a_dob": "Insured's DOB",
+        "box_11a_sex": "Insured's sex",
+        "box_11b_other_claim_id": "Other claim ID",
+        "box_11c_plan_name": "Insurance plan name",
+        "box_11d_other_insurance": "Is there another health benefit plan?"
+      },
+
+      "patient_info": {
+        "box_2_name": "Patient's name",
+        "box_3_dob": "YYYY-MM-DD",
+        "box_3_sex": "M/F",
+        "box_5_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "phone": "Phone number"
+        },
+        "box_6_relationship": "Self/Spouse/Child/Other",
+        "box_8_reserved": "Reserved for NUCC use",
+        "box_10a_employment_related": "Yes/No",
+        "box_10b_auto_accident": "Yes/No",
+        "box_10b_state": "State if auto accident",
+        "box_10c_other_accident": "Yes/No"
+      },
+
+      "other_insurance": {
+        "box_9_other_insured_name": "Other insured's name",
+        "box_9a_other_policy": "Other insured's policy or group",
+        "box_9b_reserved": "Reserved",
+        "box_9c_reserved": "Reserved",
+        "box_9d_other_plan": "Insurance plan name or program name"
+      },
+
+      "condition_info": {
+        "box_10d_claim_codes": "Claim codes (condition codes)",
+        "box_14_date_of_illness": "Date of current illness/injury/pregnancy (LMP)",
+        "box_14_qualifier": "431 (Onset)/484 (LMP)",
+        "box_15_other_date": "Other date",
+        "box_15_qualifier": "454 (Initial Treatment)/304 (Latest Visit)",
+        "box_16_dates_unable_work": {
+          "from": "YYYY-MM-DD",
+          "to": "YYYY-MM-DD"
+        },
+        "box_18_hospitalization_dates": {
+          "from": "YYYY-MM-DD",
+          "to": "YYYY-MM-DD"
+        }
+      },
+
+      "referring_provider": {
+        "box_17_name": "Referring provider name",
+        "box_17_qualifier": "DN/DK/DQ (NPI/Referring/Ordering/Supervising)",
+        "box_17a_other_id": "Other ID number",
+        "box_17b_npi": "Referring provider NPI"
+      },
+
+      "diagnosis_codes": {
+        "box_21_icd_indicator": "0 (ICD-10) or 9 (ICD-9)",
+        "diagnosis_a": "Primary diagnosis code",
+        "diagnosis_b": "Secondary diagnosis",
+        "diagnosis_c": "Tertiary diagnosis",
+        "diagnosis_d": "Diagnosis D",
+        "diagnosis_e": "Diagnosis E",
+        "diagnosis_f": "Diagnosis F",
+        "diagnosis_g": "Diagnosis G",
+        "diagnosis_h": "Diagnosis H",
+        "diagnosis_i": "Diagnosis I",
+        "diagnosis_j": "Diagnosis J",
+        "diagnosis_k": "Diagnosis K",
+        "diagnosis_l": "Diagnosis L"
+      },
+
+      "service_lines": [
+        {
+          "line_number": 1,
+          "box_24a_dos": {
+            "from": "YYYY-MM-DD",
+            "to": "YYYY-MM-DD"
+          },
+          "box_24b_pos": "Place of service code",
+          "box_24c_emg": "Emergency indicator",
+          "box_24d_cpt_hcpcs": "Procedure code",
+          "box_24d_modifiers": ["Modifier 1", "Modifier 2", "Modifier 3", "Modifier 4"],
+          "box_24e_diagnosis_pointer": "A,B,C,D (diagnosis pointers)",
+          "box_24f_charges": "Line charges",
+          "box_24g_units": "Days or units",
+          "box_24h_epsdt": "EPSDT/Family Plan",
+          "box_24i_id_qualifier": "ID qualifier",
+          "box_24j_rendering_npi": "Rendering provider NPI",
+          "box_24j_other_id": "Other provider ID"
+        }
+      ],
+
+      "billing_info": {
+        "box_25_federal_tax_id": "XX-XXXXXXX (masked)",
+        "box_25_ssn_ein": "SSN/EIN indicator",
+        "box_26_patient_account": "Patient account number",
+        "box_27_accept_assignment": "Yes/No",
+        "box_28_total_charge": "Total charges",
+        "box_29_amount_paid": "Amount paid",
+        "box_30_reserved": "Reserved for NUCC",
+        "box_31_signature": "Signature on file/date"
+      },
+
+      "facility_info": {
+        "box_32_service_facility": {
+          "name": "Facility name",
+          "address": "Facility address",
+          "npi": "Facility NPI",
+          "other_id": "Other ID"
+        }
+      },
+
+      "billing_provider": {
+        "box_33_name": "Billing provider name",
+        "box_33_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "phone": "Phone number"
+        },
+        "box_33a_npi": "Billing provider NPI",
+        "box_33b_other_id": "Other ID"
+      },
+
+      "prior_authorization": {
+        "box_23_prior_auth": "Prior authorization number"
+      },
+
+      "additional_claim_info": {
+        "box_19_additional_info": "Additional claim information",
+        "box_20_outside_lab": "Yes/No",
+        "box_20_charges": "Outside lab charges",
+        "box_22_resubmission": {
+          "code": "Resubmission code",
+          "original_ref": "Original reference number"
+        }
+      },
+
+      "calculated_fields": {
+        "total_line_charges": "Sum of all line charges",
+        "line_count": "Number of service lines",
+        "diagnosis_count": "Number of diagnoses"
+      },
+
+      "validation": {
+        "required_fields_present": true/false,
+        "npi_format_valid": true/false,
+        "icd_codes_valid": true/false,
+        "cpt_codes_valid": true/false,
+        "pos_codes_valid": true/false,
+        "charges_match_total": true/false,
+        "dates_logical": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PLACE OF SERVICE CODES (Common):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    11 - Office
+    12 - Home
+    19 - Off Campus-Outpatient Hospital
+    21 - Inpatient Hospital
+    22 - On Campus-Outpatient Hospital
+    23 - Emergency Room - Hospital
+    24 - Ambulatory Surgical Center
+    31 - Skilled Nursing Facility
+    32 - Nursing Facility
+    33 - Custodial Care Facility
+    34 - Hospice
+    41 - Ambulance - Land
+    42 - Ambulance - Air or Water
+    50 - Federally Qualified Health Center
+    51 - Inpatient Psychiatric Facility
+    52 - Psychiatric Facility - Partial Hosp
+    53 - Community Mental Health Center
+    61 - Comprehensive Inpatient Rehab
+    62 - Comprehensive Outpatient Rehab
+    65 - End-Stage Renal Disease Facility
+    71 - State/Local Public Health Clinic
+    72 - Rural Health Clinic
+    81 - Independent Laboratory
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON MODIFIERS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    25 - Significant, Separately Identifiable E/M
+    26 - Professional Component
+    59 - Distinct Procedural Service
+    76 - Repeat Procedure Same Physician
+    77 - Repeat Procedure Different Physician
+    LT - Left Side
+    RT - Right Side
+    TC - Technical Component
+    XE, XP, XS, XU - Distinct service modifiers
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract CMS-1500 claim data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - claims_processing
+  - cms_1500_extraction
+  - medical_coding_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 12
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 240
+    max_cost_per_run_usd: 3.00
+
+  integration:
+    a2a_enabled: true

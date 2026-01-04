@@ -1,0 +1,167 @@
+PACKING LIST
+
+Packing List No: PL-2024-SZ-08956
+Date: September 28, 2024
+
+SELLER/SHIPPER
+Shenzhen Brilliant Electronics Co., Ltd
+No. 168 Technology Park Road
+Nanshan District
+Shenzhen 518057, Guangdong
+China
+Contact: Wang Lei
+Tel: +86 755 8888 9000
+Email: export@brilliantelec.cn
+
+BUYER/CONSIGNEE
+Nordic Electronics Distributors AB
+Sveavagen 125
+SE-113 50 Stockholm
+Sweden
+Contact: Erik Lindqvist
+Tel: +46 8 555 12 00
+Email: purchasing@nordicelec.se
+
+REFERENCES
+Invoice Number: BE-INV-2024-08956
+Invoice Date: September 28, 2024
+PO Number: NED-PO-2024-4521
+SO Number: BE-SO-2024-08956
+B/L Number: COSU2409789456
+Container Number: COSU7891234
+
+SHIPPING MARKS
+┌─────────────────────────────┐
+│   NORDIC ELECTRONICS AB     │
+│   STOCKHOLM, SWEDEN         │
+│   PO# NED-PO-2024-4521      │
+│   MADE IN CHINA             │
+│   C/NO. __/__               │
+│   G.W.: ___ KG              │
+│   N.W.: ___ KG              │
+│   MEAS: ___x___x___ CM      │
+└─────────────────────────────┘
+
+PACKAGE DETAILS
+
+CARTON 1/25
+Marks: C/NO. 1/25
+Contents:
+- SKU: WH-BT-500: Wireless Bluetooth Headphones - 100 PCS
+Net Weight: 18.0 KG
+Gross Weight: 20.5 KG
+Dimensions: 60 x 40 x 35 CM
+Volume: 0.084 CBM
+
+CARTON 2/25
+Marks: C/NO. 2/25
+Contents:
+- SKU: WH-BT-500: Wireless Bluetooth Headphones - 100 PCS
+Net Weight: 18.0 KG
+Gross Weight: 20.5 KG
+Dimensions: 60 x 40 x 35 CM
+Volume: 0.084 CBM
+
+CARTON 3/25
+Marks: C/NO. 3/25
+Contents:
+- SKU: WH-BT-500: Wireless Bluetooth Headphones - 100 PCS
+Net Weight: 18.0 KG
+Gross Weight: 20.5 KG
+Dimensions: 60 x 40 x 35 CM
+Volume: 0.084 CBM
+
+CARTON 4/25
+Marks: C/NO. 4/25
+Contents:
+- SKU: WH-BT-500: Wireless Bluetooth Headphones - 100 PCS
+Net Weight: 18.0 KG
+Gross Weight: 20.5 KG
+Dimensions: 60 x 40 x 35 CM
+Volume: 0.084 CBM
+
+CARTON 5/25
+Marks: C/NO. 5/25
+Contents:
+- SKU: WH-BT-500: Wireless Bluetooth Headphones - 100 PCS
+Net Weight: 18.0 KG
+Gross Weight: 20.5 KG
+Dimensions: 60 x 40 x 35 CM
+Volume: 0.084 CBM
+
+CARTONS 6-15 (10 cartons)
+Marks: C/NO. 6/25 through C/NO. 15/25
+Contents per carton:
+- SKU: TWS-PRO-100: True Wireless Earbuds Pro - 200 PCS each
+Net Weight per carton: 8.0 KG
+Gross Weight per carton: 10.0 KG
+Dimensions per carton: 50 x 40 x 30 CM
+Volume per carton: 0.060 CBM
+Total for cartons 6-15:
+Net Weight: 80.0 KG
+Gross Weight: 100.0 KG
+Total Volume: 0.600 CBM
+
+CARTONS 16-20 (5 cartons)
+Marks: C/NO. 16/25 through C/NO. 20/25
+Contents per carton:
+- SKU: SPK-BT-300: Portable Bluetooth Speaker - 50 PCS each
+Net Weight per carton: 25.0 KG
+Gross Weight per carton: 28.0 KG
+Dimensions per carton: 55 x 45 x 40 CM
+Volume per carton: 0.099 CBM
+Total for cartons 16-20:
+Net Weight: 125.0 KG
+Gross Weight: 140.0 KG
+Total Volume: 0.495 CBM
+
+CARTONS 21-25 (5 cartons)
+Marks: C/NO. 21/25 through C/NO. 25/25
+Contents per carton:
+- SKU: CHG-USB-C: USB-C Fast Charger 65W - 200 PCS each
+Net Weight per carton: 12.0 KG
+Gross Weight per carton: 14.5 KG
+Dimensions per carton: 45 x 35 x 30 CM
+Volume per carton: 0.047 CBM
+Total for cartons 21-25:
+Net Weight: 60.0 KG
+Gross Weight: 72.5 KG
+Total Volume: 0.235 CBM
+
+ITEM SUMMARY
+| Item No | Description                       | Total Qty | Unit | Origin | HS Code      |
+|---------|-----------------------------------|-----------|------|--------|--------------|
+| WH-BT-500| Wireless Bluetooth Headphones    | 500       | PCS  | CN     | 8518.30.2000 |
+| TWS-PRO-100| True Wireless Earbuds Pro      | 2,000     | PCS  | CN     | 8518.30.2000 |
+| SPK-BT-300| Portable Bluetooth Speaker      | 250       | PCS  | CN     | 8518.22.0000 |
+| CHG-USB-C| USB-C Fast Charger 65W          | 1,000     | PCS  | CN     | 8504.40.9000 |
+
+TOTALS
+Total Cartons: 25
+Total Net Weight: 373.0 KG
+Total Gross Weight: 435.0 KG
+Weight Unit: KG
+Total Volume: 1.75 CBM
+Volume Unit: CBM
+Total Items: 3,750 PCS
+
+CONTAINER INFORMATION
+Container Number: COSU7891234
+Container Type: 20GP (20' General Purpose)
+Seal Number: CN2024-SZ-78945
+Packages in Container: 25 CARTONS
+Container Gross Weight: 435 KG + Tare
+Volume Utilized: 1.75 CBM / 33 CBM capacity
+
+SPECIAL PACKING NOTES
+- All items individually boxed within master cartons
+- Fragile items padded with foam protection
+- No hazardous goods
+- No temperature control required
+
+Prepared By: Chen Wei
+Position: Export Documentation
+Date: September 28, 2024
+Signature: [SIGNED]
+
+For Shenzhen Brilliant Electronics Co., Ltd

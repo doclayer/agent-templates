@@ -1,0 +1,66 @@
+HSBC UK BANK PLC
+
+                                    SAVINGS ACCOUNT STATEMENT
+
+Mrs Sarah Elizabeth Thompson
+Flat 12, Kensington Court
+48 Holland Road
+London
+W14 8BA
+United Kingdom
+
+Account Number: ****8934
+Sort Code: 40-02-50
+Statement Number: 247
+
+Statement Period: 1 October 2025 to 31 October 2025
+
+═══════════════════════════════════════════════════════════════════
+ACCOUNT SUMMARY
+═══════════════════════════════════════════════════════════════════
+
+Opening Balance on 1 October 2025:              £12,456.78
+Total Money In:                                  £2,500.00
+Total Money Out:                                   £750.00
+                                                -----------
+Closing Balance on 31 October 2025:             £14,206.78
+
+Interest Earned This Period:                        £18.45
+Interest Rate (AER):                                 1.75%
+
+═══════════════════════════════════════════════════════════════════
+TRANSACTION DETAILS
+═══════════════════════════════════════════════════════════════════
+
+Date        Description                     Paid Out    Paid In     Balance
+-------------------------------------------------------------------------------
+01 Oct      Balance Brought Forward                                 £12,456.78
+05 Oct      TRANSFER FROM CURRENT ACC                   £1,500.00   £13,956.78
+12 Oct      STANDING ORDER - ISA                £500.00             £13,456.78
+15 Oct      TRANSFER FROM CURRENT ACC                   £1,000.00   £14,456.78
+20 Oct      WITHDRAWAL - ATM                    £250.00             £14,206.78
+31 Oct      INTEREST PAYMENT                                £18.45  £14,225.23
+31 Oct      Balance Carried Forward                                 £14,225.23
+
+═══════════════════════════════════════════════════════════════════
+IMPORTANT INFORMATION
+═══════════════════════════════════════════════════════════════════
+
+Your savings are protected by the Financial Services Compensation
+Scheme (FSCS) up to £85,000 per person, per institution.
+
+For queries about this statement, please contact us:
+- Online: www.hsbc.co.uk
+- Phone: 03457 404 404
+- In branch: Visit any HSBC branch
+
+═══════════════════════════════════════════════════════════════════
+
+HSBC UK Bank plc
+Registered Office: 1 Centenary Square, Birmingham, B1 1HQ
+Registered in England and Wales. Company Number: 09928412
+Authorised by the Prudential Regulation Authority and regulated
+by the Financial Conduct Authority and the Prudential Regulation
+Authority. FCA Registration Number: 765112.
+
+Statement generated: 2 November 2025

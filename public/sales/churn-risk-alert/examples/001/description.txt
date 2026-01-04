@@ -1,0 +1,1 @@
+Example showing identification of high-risk enterprise account with 39% usage decline and negative NPS. Demonstrates extraction of churn indicators including executive sponsor departure and poor support sentiment for risk assessment.

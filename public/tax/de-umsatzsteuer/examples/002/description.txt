@@ -1,0 +1,1 @@
+Example showing extraction of German VAT return with intra-EU transactions and reverse charge mechanisms. Demonstrates handling of complex VAT scenarios for cross-border commerce.

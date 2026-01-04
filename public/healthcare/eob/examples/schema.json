@@ -1,0 +1,523 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Explanation of Benefits (EOB) Extraction Schema",
+  "description": "Schema for extracted EOB data from health insurance explanation of benefits statements",
+  "type": "object",
+  "required": [
+    "document_type",
+    "statement_date",
+    "insurance_info",
+    "member_info",
+    "claim_info",
+    "claim_lines",
+    "summary_totals"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "eob",
+      "description": "Document type identifier"
+    },
+    "statement_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the EOB statement was generated in ISO 8601 format"
+    },
+    "insurance_info": {
+      "type": "object",
+      "required": [
+        "payer_name"
+      ],
+      "properties": {
+        "payer_name": {
+          "type": "string",
+          "description": "Insurance company name"
+        },
+        "payer_address": {
+          "type": "string",
+          "description": "Payer mailing address"
+        },
+        "payer_phone": {
+          "type": "string",
+          "description": "Customer service phone number"
+        },
+        "payer_website": {
+          "type": "string",
+          "description": "Member portal URL"
+        },
+        "plan_name": {
+          "type": "string",
+          "description": "Name of the insurance plan"
+        }
+      },
+      "description": "Insurance info"
+    },
+    "member_info": {
+      "type": "object",
+      "required": [
+        "member_name",
+        "member_id"
+      ],
+      "properties": {
+        "member_name": {
+          "type": "string",
+          "description": "Primary member/subscriber name"
+        },
+        "member_id": {
+          "type": "string",
+          "description": "Member ID number on insurance card"
+        },
+        "group_number": {
+          "type": "string",
+          "description": "Employer/group number"
+        },
+        "patient_name": {
+          "type": "string",
+          "description": "Patient name if different from member"
+        },
+        "patient_relationship": {
+          "type": "string",
+          "enum": [
+            "Self",
+            "Spouse",
+            "Dependent",
+            "Other"
+          ],
+          "description": "Patient relationship to subscriber"
+        },
+        "address": {
+          "type": "string",
+          "description": "Member mailing address"
+        }
+      },
+      "description": "Member info"
+    },
+    "claim_info": {
+      "type": "object",
+      "required": [
+        "claim_number"
+      ],
+      "properties": {
+        "claim_number": {
+          "type": "string",
+          "description": "Unique claim reference number"
+        },
+        "date_received": {
+          "type": "string",
+          "format": "date",
+          "description": "Date claim was received by payer"
+        },
+        "date_processed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date claim was adjudicated"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Paid",
+            "Denied",
+            "Pending",
+            "Adjusted",
+            "Partially Paid"
+          ],
+          "description": "Current claim status"
+        }
+      },
+      "description": "Claim info"
+    },
+    "provider_info": {
+      "type": "object",
+      "properties": {
+        "provider_name": {
+          "type": "string",
+          "description": "Provider or facility name"
+        },
+        "provider_address": {
+          "type": "string",
+          "description": "Provider address"
+        },
+        "provider_npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "National Provider Identifier"
+        },
+        "provider_type": {
+          "type": "string",
+          "description": "Type of provider (Physician, Hospital, Lab, etc.)"
+        },
+        "network_status": {
+          "type": "string",
+          "enum": [
+            "In-Network",
+            "Out-of-Network",
+            "Non-Participating"
+          ],
+          "description": "Provider network participation status"
+        }
+      },
+      "description": "Provider info"
+    },
+    "service_info": {
+      "type": "object",
+      "properties": {
+        "date_of_service": {
+          "type": "string",
+          "description": "Service date or date range"
+        },
+        "place_of_service": {
+          "type": "string",
+          "description": "Location where services were rendered"
+        },
+        "type_of_service": {
+          "type": "string",
+          "description": "Category of service provided"
+        }
+      },
+      "description": "Service info"
+    },
+    "claim_lines": {
+      "type": "array",
+      "description": "Individual line items for each service",
+      "items": {
+        "type": "object",
+        "required": [
+          "description",
+          "billed_amount"
+        ],
+        "properties": {
+          "service_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date service was rendered"
+          },
+          "procedure_code": {
+            "type": "string",
+            "description": "CPT or HCPCS procedure code"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of service provided"
+          },
+          "billed_amount": {
+            "type": "string",
+            "description": "Amount billed by provider"
+          },
+          "allowed_amount": {
+            "type": "string",
+            "description": "Plan's maximum allowed amount for service"
+          },
+          "plan_discount": {
+            "type": "string",
+            "description": "Provider discount or contractual write-off"
+          },
+          "deductible_applied": {
+            "type": "string",
+            "description": "Amount applied to annual deductible"
+          },
+          "copay": {
+            "type": "string",
+            "description": "Fixed copay amount"
+          },
+          "coinsurance": {
+            "type": "string",
+            "description": "Coinsurance percentage amount"
+          },
+          "not_covered": {
+            "type": "string",
+            "description": "Amount not covered by plan"
+          },
+          "plan_paid": {
+            "type": "string",
+            "description": "Amount paid by insurance plan"
+          },
+          "patient_responsibility": {
+            "type": "string",
+            "description": "Total amount patient is responsible for"
+          },
+          "remark_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Remark or reason codes"
+          },
+          "remark_messages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Explanation messages for adjustments"
+          }
+        }
+      }
+    },
+    "summary_totals": {
+      "type": "object",
+      "required": [
+        "total_billed",
+        "total_plan_paid",
+        "total_patient_responsibility"
+      ],
+      "properties": {
+        "total_billed": {
+          "type": "string",
+          "description": "Sum of all billed amounts"
+        },
+        "total_allowed": {
+          "type": "string",
+          "description": "Sum of all allowed amounts"
+        },
+        "total_plan_discount": {
+          "type": "string",
+          "description": "Total savings from network discounts"
+        },
+        "total_deductible": {
+          "type": "string",
+          "description": "Total applied to deductible"
+        },
+        "total_copay": {
+          "type": "string",
+          "description": "Total copay amounts"
+        },
+        "total_coinsurance": {
+          "type": "string",
+          "description": "Total coinsurance amounts"
+        },
+        "total_not_covered": {
+          "type": "string",
+          "description": "Total non-covered amounts"
+        },
+        "total_plan_paid": {
+          "type": "string",
+          "description": "Total amount plan paid to provider"
+        },
+        "total_patient_responsibility": {
+          "type": "string",
+          "description": "Total amount patient owes"
+        }
+      },
+      "description": "Summary totals"
+    },
+    "benefit_information": {
+      "type": "object",
+      "properties": {
+        "deductible_info": {
+          "type": "object",
+          "properties": {
+            "individual_deductible": {
+              "type": "string",
+              "description": "Annual individual deductible amount"
+            },
+            "family_deductible": {
+              "type": "string",
+              "description": "Annual family deductible amount"
+            },
+            "deductible_met_ytd": {
+              "type": "string",
+              "description": "Deductible amount met year-to-date"
+            },
+            "deductible_remaining": {
+              "type": "string",
+              "description": "Remaining deductible for the year"
+            }
+          },
+          "description": "Deductible info"
+        },
+        "out_of_pocket_info": {
+          "type": "object",
+          "properties": {
+            "individual_oop_max": {
+              "type": "string",
+              "description": "Individual out-of-pocket maximum"
+            },
+            "family_oop_max": {
+              "type": "string",
+              "description": "Family out-of-pocket maximum"
+            },
+            "oop_met_ytd": {
+              "type": "string",
+              "description": "Out-of-pocket amount met year-to-date"
+            },
+            "oop_remaining": {
+              "type": "string",
+              "description": "Remaining out-of-pocket for the year"
+            }
+          },
+          "description": "Out of pocket info"
+        }
+      },
+      "description": "Benefit information"
+    },
+    "adjustment_reasons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Adjustment reason code"
+          },
+          "description": {
+            "type": "string",
+            "description": "Explanation of adjustment"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Adjustment amount"
+          }
+        }
+      },
+      "description": "Adjustment reasons"
+    },
+    "denial_info": {
+      "type": "object",
+      "properties": {
+        "denied": {
+          "type": "boolean",
+          "description": "Whether claim was fully or partially denied"
+        },
+        "denial_reason_code": {
+          "type": "string",
+          "description": "Code indicating reason for denial"
+        },
+        "denial_reason": {
+          "type": "string",
+          "description": "Full explanation of denial reason"
+        },
+        "appeal_deadline": {
+          "type": "string",
+          "format": "date",
+          "description": "Deadline to file appeal"
+        },
+        "appeal_instructions": {
+          "type": "string",
+          "description": "Instructions for filing appeal"
+        }
+      },
+      "description": "Denial info"
+    },
+    "coordination_of_benefits": {
+      "type": "object",
+      "properties": {
+        "cob_applicable": {
+          "type": "boolean",
+          "description": "Whether coordination of benefits applies"
+        },
+        "primary_payer": {
+          "type": "string",
+          "description": "Primary insurance name"
+        },
+        "primary_paid": {
+          "type": "string",
+          "description": "Amount primary insurance paid"
+        },
+        "this_plan_is": {
+          "type": "string",
+          "enum": [
+            "Primary",
+            "Secondary",
+            "Tertiary"
+          ],
+          "description": "This plan's payment order"
+        }
+      },
+      "description": "Coordination of benefits"
+    },
+    "payment_info": {
+      "type": "object",
+      "properties": {
+        "payment_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date payment was issued"
+        },
+        "payment_method": {
+          "type": "string",
+          "enum": [
+            "Check",
+            "EFT",
+            "ACH",
+            "Direct Deposit"
+          ],
+          "description": "How payment was made"
+        },
+        "check_number": {
+          "type": "string",
+          "description": "Check number if applicable"
+        },
+        "paid_to": {
+          "type": "string",
+          "description": "Payment recipient (provider or member)"
+        }
+      },
+      "description": "Payment info"
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Message code"
+          },
+          "message": {
+            "type": "string",
+            "description": "Informational message text"
+          }
+        }
+      },
+      "description": "Messages"
+    },
+    "appeal_rights": {
+      "type": "object",
+      "properties": {
+        "appeal_available": {
+          "type": "boolean",
+          "description": "Whether appeal option is available"
+        },
+        "appeal_deadline": {
+          "type": "string",
+          "format": "date",
+          "description": "Deadline to submit appeal"
+        },
+        "appeal_address": {
+          "type": "string",
+          "description": "Address for submitting appeals"
+        },
+        "appeal_phone": {
+          "type": "string",
+          "description": "Phone number for appeals"
+        },
+        "external_review_available": {
+          "type": "boolean",
+          "description": "Whether external review is available"
+        }
+      },
+      "description": "Appeal rights"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "amounts_balance": {
+          "type": "boolean",
+          "description": "Whether calculated amounts balance correctly"
+        },
+        "all_lines_have_disposition": {
+          "type": "boolean",
+          "description": "Whether all claim lines have final status"
+        },
+        "dates_logical": {
+          "type": "boolean",
+          "description": "Whether all dates are in logical order"
+        },
+        "member_id_matches": {
+          "type": "boolean",
+          "description": "Whether member ID is consistent throughout"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

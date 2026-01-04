@@ -1,0 +1,1 @@
+Example demonstrating extraction of academic and technical citations from a reference section. Shows parsing of multiple citation formats (APA, IEEE, etc.) with proper author, year, title, journal, and DOI normalization for structured output.

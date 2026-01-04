@@ -1,0 +1,90 @@
+[CROATIAN PASSPORT DATA PAGE - RECENT SCHENGEN MEMBER]
+
+REPUBLIKA HRVATSKA / REPUBLIC OF CROATIA
+EUROPSKA UNIJA / EUROPEAN UNION
+PUTOVNICA / PASSPORT / PASSEPORT
+
+Type / Tip: P
+Code / Kod: HRV
+Passport No / Broj putovnice: 012345678
+
+Prezime / Surname: HORVAT
+(Note: One of the most common Croatian surnames)
+
+Ime / Given names: IVAN
+(Note: Appears to be single given name - some Croatian naming conventions differ)
+
+Drzavljanstvo / Nationality: HRVATSKO / CROATIAN
+Datum rodenja / Date of birth: 05.03.1995
+Spol / Sex: M
+Mjesto rodenja / Place of birth: SPLIT
+
+Datum izdavanja / Date of issue: 20.12.2023
+Datum isteka / Date of expiry: 20.12.2033
+
+Izdavatelj / Authority: MUP RH
+(Ministry of Interior of Republic of Croatia)
+
+[Photo of holder - clear]
+[Biometric chip symbol visible]
+[Croatian coat of arms]
+
+[SCHENGEN STATUS NOTE]
+Croatia joined the Schengen Area on 01.01.2023
+This passport was issued AFTER Schengen accession
+Full Schengen travel rights apply
+
+MRZ:
+P<HRVHORVAT<<IVAN<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+0123456789HRV9503051M3312206<<<<<<<<<<<<<<04
+
+[MRZ VALIDATION NOTES]
+Line 1: P<HRVHORVAT<<IVAN<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+- Document type: P (Passport)
+- Country: HRV (Croatia)
+- Name: HORVAT<<IVAN (Surname<<Given name)
+
+Line 2: 0123456789HRV9503051M3312206<<<<<<<<<<<<<<04
+- Passport number: 012345678 + check digit 9
+- Nationality: HRV
+- DOB: 950305 (1995-03-05) + check digit 1
+- Sex: M
+- Expiry: 331220 (2033-12-20) + check digit 6
+- Optional data: (empty)
+- Composite check digit: 04
+
+[SPECIAL CONSIDERATIONS]
+
+1. RECENT EU/SCHENGEN MEMBER:
+   - Croatia joined EU: 01.07.2013
+   - Croatia joined Schengen: 01.01.2023
+   - Croatia adopted Euro: 01.01.2023
+   - Some legacy systems may not recognize HRV in Schengen zone
+
+2. NAME TRANSLITERATION:
+   Croatian uses Latin alphabet with special characters: C, C, D, S, Z
+   This passport shows "HORVAT" (no special characters in this name)
+   MRZ correctly reflects the name
+
+3. FORMER YUGOSLAV REPUBLIC:
+   For individuals born before 1991, place of birth may show:
+   - "SPLIT, YUGOSLAVIA" or "SPLIT, SFR YUGOSLAVIA"
+   This holder born 1995 - shows "SPLIT" (Croatia independent)
+
+4. DUAL CITIZENSHIP POSSIBILITY:
+   Croatia permits dual citizenship
+   Holder may possess additional nationality not shown on this document
+
+[TRAVEL RESTRICTIONS CHECK]
+- No apparent travel restrictions
+- Valid for worldwide travel
+- Schengen zone: Unrestricted (member state)
+- USA: ESTA/Visa Waiver eligible (Croatia joined VWP 2021)
+- UK: Visa-free for short stays (post-Brexit agreement)
+
+[DOCUMENT INTEGRITY]
+- Document appears genuine
+- All security features present and valid
+- MRZ check digits validate correctly
+- Biometric chip symbol present (ePassport)
+- Issue date consistent with new Schengen member format

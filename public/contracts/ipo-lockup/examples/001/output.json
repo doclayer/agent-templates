@@ -1,0 +1,35 @@
+{
+  "document_type": "ipo_underwriting_agreement",
+  "company": "NexGen Technologies, Inc.",
+  "ipo_date": "April 15, 2025 (agreement date, IPO pending SEC effectiveness)",
+  "lockup_period": "180 days from Effective Date (SEC declaration of Registration Statement effectiveness)",
+  "restricted_parties": [
+    "Michael Chen (Co-Founder and Chief Technology Officer)"
+  ],
+  "exceptions": [
+    "Bona fide gifts and estate planning",
+    "Transfers to immediate family members or family trusts",
+    "Charitable donations to 501(c)(3) organizations",
+    "Transfers to affiliates (for entity holders)",
+    "Transfers to trusts for benefit of holder or family",
+    "Distribution by will or intestacy upon death",
+    "Qualified domestic orders or divorce settlements",
+    "Pre-existing 10b5-1 trading plans (no sales during lock-up)",
+    "Exercise of stock options (shares remain locked)",
+    "Tax withholding on option exercise or RSU vesting",
+    "Sales to Underwriters as part of IPO"
+  ],
+  "penalties": "Violation results in automatic 90-day extension of Lock-Up Period, disgorgement of profits to Company, and entitlement to specific performance and injunctive relief",
+  "shareholder": "Michael Chen (Co-Founder and Chief Technology Officer)",
+  "shares_locked": "3,200,000 shares total: 2,500,000 common stock, 500,000 shares underlying vested options, 200,000 unvested RSUs (approximately 8.5% of post-IPO outstanding shares)",
+  "lockup_expiration": "180 days after SEC declares Registration Statement effective",
+  "early_release_conditions": "25% automatic release if Company market cap exceeds $10 billion for 20 consecutive trading days after 90th day post-Effective Date. Discretionary release by Underwriter Representatives at any time with 2-day advance notice for officers/directors.",
+  "transfer_restrictions": [
+    "No offers, pledges, sales, or contracts to sell",
+    "No options or warrants to purchase",
+    "No lending or other transfers or dispositions",
+    "No swaps or arrangements transferring economic consequences",
+    "No demands for or exercises of registration rights",
+    "No public disclosure of intention to do any of the foregoing"
+  ]
+}

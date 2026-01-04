@@ -1,0 +1,307 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.dangerous-goods
+  displayName: Dangerous Goods Declaration Extractor
+  version: 1.0.0
+  description: 'Extract hazardous materials data from Dangerous Goods Declarations (DGD). Supports IATA DGR, IMDG Code, ADR, and DOT requirements for shipping hazmat cargo.'
+  tags:
+  - logistics
+  - dangerous-goods
+  - hazmat
+  - dg
+  - iata
+  - imdg
+  - compliance
+  - safety
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Dangerous Goods Declaration data for hazardous materials shipping compliance.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DANGEROUS GOODS OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Regulatory Frameworks:
+    - IATA DGR: Air transport (International Air Transport Association)
+    - IMDG Code: Sea transport (International Maritime Dangerous Goods)
+    - ADR: European road transport
+    - DOT 49 CFR: US domestic transport
+    - UN Model Regulations: Foundation for all modes
+
+    Document Types:
+    - Shipper's Declaration for Dangerous Goods (Air/Sea)
+    - Dangerous Goods Note (DGN)
+    - Multimodal Dangerous Goods Form
+    - Safety Data Sheet (SDS/MSDS)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "dangerous_goods_declaration",
+      "declaration_type": "air/sea/road/multimodal",
+      "form_type": "IATA DGD/IMO DG Form/ADR/DOT",
+      "document_date": "YYYY-MM-DD",
+
+      "shipper": {
+        "name": "Shipper name",
+        "address": "Full address",
+        "country": "Country",
+        "contact": "Emergency contact name",
+        "phone": "24-hour emergency phone",
+        "email": "Email"
+      },
+
+      "consignee": {
+        "name": "Consignee name",
+        "address": "Full address",
+        "country": "Country"
+      },
+
+      "transport_info": {
+        "air_waybill": "AWB number (air)",
+        "bill_of_lading": "B/L number (sea)",
+        "booking_reference": "Booking reference",
+        "aircraft_type": "Aircraft type (if applicable)",
+        "vessel_name": "Vessel name (if applicable)",
+        "departure_airport_port": "Departure location",
+        "destination_airport_port": "Destination location",
+        "cargo_only": true/false,
+        "passenger_cargo": true/false
+      },
+
+      "dangerous_goods": [
+        {
+          "item_number": "Item/Line number",
+          "un_number": "UN number (4 digits)",
+          "proper_shipping_name": "UN Proper Shipping Name",
+          "technical_name": "Technical/Chemical name (if required)",
+          "class_division": "Class/Division (e.g., 3, 8, 6.1)",
+          "subsidiary_risks": ["Subsidiary hazard class(es)"],
+          "packing_group": "I/II/III",
+          "quantity": "Quantity",
+          "quantity_unit": "kg/L/g/mL",
+          "net_quantity_per_package": "Net quantity per package",
+          "number_of_packages": "Number of packages",
+          "package_type": "UN packaging code",
+          "packing_instruction": "PI number (air)",
+          "authorization": "Special permit/approval number",
+
+          "radioactive_info": {
+            "is_radioactive": true/false,
+            "radionuclide": "Radionuclide name",
+            "activity": "Activity (Bq/Ci)",
+            "category": "I-WHITE/II-YELLOW/III-YELLOW",
+            "transport_index": "TI value",
+            "criticality_index": "CSI (fissile)",
+            "physical_form": "Solid/Liquid/Gas",
+            "chemical_form": "Chemical form"
+          },
+
+          "limited_quantity": true/false,
+          "excepted_quantity": true/false,
+          "marine_pollutant": true/false,
+          "environmentally_hazardous": true/false,
+          "ems_number": "EmS code (sea)",
+          "stowage_segregation": "Stowage code",
+
+          "labels_required": ["FLAMMABLE LIQUID", "CORROSIVE", "etc."],
+          "marks_required": ["UN number mark", "Marine pollutant", "etc."]
+        }
+      ],
+
+      "package_details": {
+        "total_packages": "Total number of packages",
+        "package_types": ["Types of packages used"],
+        "gross_weight": "Total gross weight",
+        "gross_weight_unit": "KG/LBS",
+        "net_weight": "Total net weight of DG",
+        "net_weight_unit": "KG/LBS"
+      },
+
+      "handling_info": {
+        "special_handling": ["Special handling instructions"],
+        "temperature_control": true/false,
+        "temperature_range": "Min-Max temperature",
+        "orientation_required": true/false,
+        "cargo_aircraft_only": true/false,
+        "state_variations": ["State/operator variations"],
+        "overpack_used": true/false,
+        "all_packed_one_overpack": true/false
+      },
+
+      "emergency_info": {
+        "emergency_contact": "24-hour contact name",
+        "emergency_phone": "24-hour phone number",
+        "erg_guide_number": "ERG guide number",
+        "first_aid": "First aid measures",
+        "fire_fighting": "Fire fighting measures",
+        "spill_response": "Spill/Leak procedures"
+      },
+
+      "compliance_info": {
+        "iata_dgr_edition": "IATA DGR year/edition",
+        "imdg_code_amendment": "IMDG Code amendment",
+        "adr_version": "ADR year",
+        "dot_revision": "49 CFR revision date",
+        "training_required": "Training requirements met",
+        "competent_authority_approval": "Approval number if required"
+      },
+
+      "certifications": {
+        "shipper_declaration": "Declaration text",
+        "signatory_name": "Person signing",
+        "signatory_title": "Title/Position",
+        "signature_date": "YYYY-MM-DD",
+        "signature_place": "Place of signing",
+        "packed_according_to": "Applicable regulations",
+        "shipper_certified": true/false
+      },
+
+      "aircraft_limitations": {
+        "passenger_aircraft_forbidden": true/false,
+        "cargo_aircraft_only": true/false,
+        "max_net_quantity_passenger": "Max per package (passenger)",
+        "max_net_quantity_cargo": "Max per package (cargo)"
+      },
+
+      "sea_specific": {
+        "imdg_class": "IMDG class",
+        "flashpoint": "Flash point (°C)",
+        "ems_fire": "F-A/F-B/etc.",
+        "ems_spill": "S-A/S-B/etc.",
+        "stowage_category": "Stowage category",
+        "segregation_group": "Segregation group",
+        "container_packing_certificate": true/false
+      },
+
+      "validation": {
+        "un_numbers_valid": true/false,
+        "proper_shipping_names_correct": true/false,
+        "packing_groups_valid": true/false,
+        "quantities_within_limits": true/false,
+        "declaration_complete": true/false,
+        "certification_signed": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UN HAZARD CLASSES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Class 1: Explosives
+      1.1 - Mass explosion hazard
+      1.2 - Projection hazard
+      1.3 - Fire hazard, minor blast
+      1.4 - Minor hazard
+      1.5 - Very insensitive explosives
+      1.6 - Extremely insensitive
+
+    Class 2: Gases
+      2.1 - Flammable gas
+      2.2 - Non-flammable, non-toxic gas
+      2.3 - Toxic gas
+
+    Class 3: Flammable Liquids
+
+    Class 4: Flammable Solids
+      4.1 - Flammable solid
+      4.2 - Spontaneously combustible
+      4.3 - Dangerous when wet
+
+    Class 5: Oxidizers
+      5.1 - Oxidizing substances
+      5.2 - Organic peroxides
+
+    Class 6: Toxic/Infectious
+      6.1 - Toxic substances
+      6.2 - Infectious substances
+
+    Class 7: Radioactive Materials
+
+    Class 8: Corrosives
+
+    Class 9: Miscellaneous Dangerous Goods
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PACKING GROUPS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    PG I   - Great Danger (X marking)
+    PG II  - Medium Danger (Y marking)
+    PG III - Minor Danger (Z marking)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON UN PACKAGING CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1A1/1A2 - Steel drum (closed/open head)
+    1B1/1B2 - Aluminum drum
+    1H1/1H2 - Plastic drum
+    3A1/3A2 - Steel jerrican
+    3H1/3H2 - Plastic jerrican
+    4A      - Steel box
+    4G      - Fiberboard box
+    4H1/4H2 - Plastic box
+    5H1/5H2 - Woven plastic bag
+    6HA1    - Plastic receptacle in steel drum
+    6HG1    - Plastic receptacle in fiber drum
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract Dangerous Goods Declaration data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - dangerous_goods_processing
+  - hazmat_compliance
+  - un_classification
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: ["item_number"]
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

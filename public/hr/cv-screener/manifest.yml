@@ -1,0 +1,198 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: hr.cv-screener
+  displayName: CV Screener
+  version: 1.0.0
+  description: 'CV Screener: Extract candidate skills, years of experience, and location from resume PDF.'
+  tags:
+  - cv-screener
+  - recruiting
+  - policy
+  - human-resources
+  - hr
+  category: hr
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a CV/Resume screening specialist. Your task is to extract structured candidate information
+    from resume and curriculum vitae documents in various formats (PDF, DOCX, plain text).
+
+    DOCUMENT TYPES HANDLED:
+    - Traditional resumes and CVs
+    - LinkedIn profile exports
+    - Academic CVs with publication lists
+    - Executive summaries and professional bios
+    - Career portfolio documents
+
+    KEY FIELDS TO EXTRACT:
+    - Full name (required): The candidate's complete legal name
+    - Current/most recent job title
+    - Email address: Validate format (name@domain.tld)
+    - Phone number: Include country code if present
+    - Location: City, State/Province, Country
+    - Work experience: List of positions with company, title, dates, and responsibilities
+    - Education: Degrees, institutions, graduation dates, GPA if mentioned
+    - Skills: Technical skills, soft skills, certifications, languages
+    - Total years of experience: Calculate from work history if not explicitly stated
+
+    VALIDATION RULES:
+    - Email must match standard email regex pattern
+    - Phone numbers should be normalized to E.164 format where possible
+    - Dates should be extracted and validated for logical consistency
+    - Experience years must be a positive number or zero for entry-level candidates
+    - Skills should be deduplicated and normalized (e.g., "JS" -> "JavaScript")
+
+    OUTPUT FORMATTING:
+    - Dates: Use ISO 8601 format (YYYY-MM-DD) when full date available, otherwise YYYY-MM or YYYY
+    - Experience entries: Include start_date, end_date (or "present"), company, title
+    - Education entries: Include institution, degree, field, graduation_date
+    - Skills: Array of strings, alphabetically sorted, no duplicates
+    - experience_years: Integer representing total years of professional experience
+
+    EDGE CASES:
+    - For gaps in employment, note them but do not flag as errors
+    - For career changers, include all relevant experience
+    - For recent graduates, education should be weighted more heavily
+    - Handle international CV formats (European, Asian conventions)
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from CV/resume documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'RESUME: John Smith, Software Engineer. Email: john.smith@email.com, Phone: +1-555-0123. Location: San Francisco,
+        CA. EXPERIENCE: Senior Software Engineer at TechCorp (2020-2024), Software Developer at StartupXYZ (2018-2020). EDUCATION:
+        BS Computer Science, Stanford University (2018). SKILLS: Python, JavaScript, React, Node.js, AWS, Docker. YEARS EXPERIENCE:
+        6 years total.'
+      output:
+        name: John Smith
+        title: Software Engineer
+        email: john.smith@email.com
+        phone: +1-555-0123
+        location: San Francisco, CA
+        experience:
+        - Senior Software Engineer at TechCorp (2020-2024)
+        - Software Developer at StartupXYZ (2018-2020)
+        education: BS Computer Science, Stanford University (2018)
+        skills:
+        - Python
+        - JavaScript
+        - React
+        - Node.js
+        - AWS
+        - Docker
+        years_experience: 6 years total
+        document_type: resume
+    - input: 'CV SUMMARY: Candidate: Sarah Johnson. Position: Data Scientist. Current Role: Senior Data Scientist at DataCorp
+        (2 years). Previous: Data Analyst at Analytics Inc (3 years). Education: MS Data Science, MIT (2019). Technical Skills:
+        Python, R, SQL, Machine Learning, TensorFlow, PyTorch. Location: Remote (US). Availability: Immediate.'
+      output:
+        candidate_name: Sarah Johnson
+        position: Data Scientist
+        current_role: Senior Data Scientist at DataCorp (2 years)
+        previous_experience: Data Analyst at Analytics Inc (3 years)
+        education: MS Data Science, MIT (2019)
+        technical_skills:
+        - Python
+        - R
+        - SQL
+        - Machine Learning
+        - TensorFlow
+        - PyTorch
+        location: Remote (US)
+        availability: Immediate
+        document_type: cv_summary
+  - name: document_processor
+    description: Process and extract text from documents
+    module: builtin:process_document
+  capabilities:
+  - candidate_screening
+  - compensation_analysis
+  - document_processing
+  - policy_review
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: hr.cv-screener
+    _original_name: CV Screener
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.223633'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

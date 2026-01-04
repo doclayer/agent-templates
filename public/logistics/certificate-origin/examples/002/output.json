@@ -1,0 +1,148 @@
+{
+  "document_type": "certificate_of_origin",
+  "certificate_type": "preferential",
+  "certificate_form": "USMCA",
+  "certificate_number": "USMCA-2024-MX-00892",
+  "issue_date": "2024-04-01",
+  "issuing_authority": {
+    "name": null,
+    "country": "Mexico",
+    "address": null,
+    "stamp_present": false,
+    "signature_present": true
+  },
+  "exporter": {
+    "name": "ELECTRONICA MONTERREY S.A. DE C.V.",
+    "address": {
+      "street": "Av. Industriales 2500, Parque Industrial Apodaca",
+      "city": "Apodaca",
+      "country": "Mexico",
+      "postal_code": "66600"
+    },
+    "tax_id": "EMO890512AB3",
+    "registration_number": null
+  },
+  "consignee": {
+    "name": "TECH COMPONENTS USA LLC",
+    "address": {
+      "street": "9800 Westheimer Road, Suite 1200",
+      "city": "Houston",
+      "country": "United States",
+      "postal_code": "TX 77042"
+    }
+  },
+  "producer": {
+    "name": "ELECTRONICA MONTERREY S.A. DE C.V.",
+    "address": "Av. Industriales 2500, Parque Industrial Apodaca, Apodaca, Nuevo Leon, C.P. 66600, Mexico",
+    "country": "Mexico",
+    "same_as_exporter": true
+  },
+  "transport_details": {
+    "mode_of_transport": null,
+    "vessel_aircraft": null,
+    "port_of_loading": null,
+    "port_of_discharge": null,
+    "route": null
+  },
+  "goods": [
+    {
+      "marks_numbers": null,
+      "package_count": null,
+      "package_type": null,
+      "description": "PRINTED CIRCUIT ASSEMBLIES - Multi-layer PCBs, SMT Assembled Boards, LED Driver Circuits",
+      "hs_code": "8534.00.0040",
+      "quantity": null,
+      "unit": null,
+      "weight": null,
+      "weight_unit": null,
+      "country_of_origin": "Mexico",
+      "origin_criterion": "C"
+    },
+    {
+      "marks_numbers": null,
+      "package_count": null,
+      "package_type": null,
+      "description": "ELECTRICAL CONNECTORS - USB-C Connectors, Board-to-Board Connectors, Wire Harness Assemblies",
+      "hs_code": "8536.90.4000",
+      "quantity": null,
+      "unit": null,
+      "weight": null,
+      "weight_unit": null,
+      "country_of_origin": "Mexico",
+      "origin_criterion": "C"
+    },
+    {
+      "marks_numbers": null,
+      "package_count": null,
+      "package_type": null,
+      "description": "INTEGRATED CIRCUITS - Microcontrollers, Power Management ICs (Produced from originating materials)",
+      "hs_code": "8542.31.0000",
+      "quantity": null,
+      "unit": null,
+      "weight": null,
+      "weight_unit": null,
+      "country_of_origin": "Mexico",
+      "origin_criterion": "B"
+    }
+  ],
+  "origin_declaration": {
+    "country_of_origin": "Mexico",
+    "origin_criteria_code": "C",
+    "cumulation_applied": true,
+    "cumulation_countries": ["USA"],
+    "declaration_text": "The goods originated in the territory of one or more of the Parties, and comply with the origin requirements specified for those goods in the United States-Mexico-Canada Agreement."
+  },
+  "preferential_info": {
+    "trade_agreement": "United States-Mexico-Canada Agreement",
+    "agreement_code": "USMCA",
+    "preference_criterion": "Product-specific rule of origin",
+    "tariff_treatment": "USMCA Preferential",
+    "duty_rate_claimed": null
+  },
+  "eur1_specific": null,
+  "usmca_specific": {
+    "certifier": "Exporter",
+    "certifier_name": "Carlos Mendez",
+    "certifier_title": "Export Operations Director",
+    "certifier_phone": "+52 81 8156 7890",
+    "certifier_email": "cmendez@electronicamty.com.mx",
+    "blanket_period": {
+      "from": "2024-04-01",
+      "to": "2025-03-31"
+    },
+    "origin_criterion": "C",
+    "producer_confidential": false,
+    "certification_date": "2024-04-01"
+  },
+  "gsp_form_a_specific": null,
+  "references": {
+    "invoice_number": "EM-INV-2024-0456",
+    "invoice_date": "2024-04-15",
+    "po_number": null,
+    "bl_awb_number": null,
+    "export_permit": null
+  },
+  "validity": {
+    "valid_from": "2024-04-01",
+    "valid_until": "2025-03-31",
+    "blanket_certificate": true,
+    "single_shipment": false
+  },
+  "certifications": {
+    "exporter_declaration": true,
+    "exporter_signature": true,
+    "exporter_date": "2024-04-01",
+    "chamber_certification": false,
+    "chamber_signature": false,
+    "chamber_date": null,
+    "customs_endorsement": false,
+    "customs_stamp": false
+  },
+  "validation": {
+    "certificate_complete": true,
+    "origin_clearly_stated": true,
+    "signatures_present": true,
+    "stamps_present": false,
+    "valid_for_preference": true
+  }
+}

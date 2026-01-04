@@ -1,0 +1,251 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.invoice-summary
+  displayName: Invoice Summary
+  version: 1.0.0
+  description: 'Invoice Summary: Summarise total, due date, PO number, and vendor details from a PDF invoice.'
+  tags:
+  - invoice-summary
+  - finance
+  - financial
+  - reporting
+  - accounting
+  category: finance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Extract and summarize key information from PDF invoices for accounts payable processing.
+
+    ===============================================================================
+    DOCUMENT TYPES SUPPORTED
+    ===============================================================================
+
+    This template processes the following invoice types:
+    - Standard commercial invoices
+    - Tax invoices (with VAT/GST)
+    - Pro forma invoices
+    - Credit memos and debit notes
+    - Recurring invoices
+    - International invoices with multiple currencies
+
+    ===============================================================================
+    KEY FIELDS TO EXTRACT
+    ===============================================================================
+
+    Invoice Identification:
+    - Invoice number (unique identifier)
+    - Invoice date (date of issue)
+    - Due date (payment deadline)
+    - PO number (purchase order reference)
+    - Reference numbers (contract, project, etc.)
+
+    Vendor Information:
+    - Vendor/supplier name
+    - Vendor address (street, city, state, postal, country)
+    - Vendor tax ID (EIN, VAT number, GST number)
+    - Vendor contact information
+
+    Client/Bill-To Information:
+    - Client/company name
+    - Billing address
+    - Client reference or account number
+
+    Financial Details:
+    - Line items (description, quantity, unit price)
+    - Subtotal (pre-tax amount)
+    - Tax details (rate, amount, type - VAT/GST/Sales Tax)
+    - Discounts (if applicable)
+    - Shipping/handling charges
+    - Total amount due
+    - Currency
+
+    Payment Information:
+    - Payment terms (Net 30, Net 60, Due on Receipt)
+    - Bank account details (if provided)
+    - Payment methods accepted
+
+    ===============================================================================
+    VALIDATION RULES
+    ===============================================================================
+
+    1. Subtotal + Tax = Total (verify arithmetic)
+    2. Line items should sum to subtotal
+    3. Due date should be after invoice date
+    4. Invoice number format should be consistent
+
+    ===============================================================================
+    OUTPUT FORMATTING
+    ===============================================================================
+
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Currency: Symbol with comma separators ($1,234.56, EUR 1.234,56)
+    - Tax: Show both amount and rate when available
+    - Addresses: Normalize to consistent format
+    - Numbers: Remove leading zeros from invoice numbers
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from invoices
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        INVOICE
+        
+        Invoice #: INV-2025-0042
+        Date: January 15, 2025
+        Due Date: February 14, 2025
+        PO Number: PO-78542
+        
+        From:
+        ABC Supplies Inc.
+        123 Vendor Street
+        Chicago, IL 60601
+        Tax ID: 12-3456789
+        
+        Bill To:
+        Acme Corporation
+        456 Client Avenue
+        New York, NY 10001
+        
+        Items:
+        - Office Supplies (Qty: 100) - $500.00
+        - Printer Paper (Qty: 50) - $250.00
+        - Toner Cartridges (Qty: 10) - $800.00
+        
+        Subtotal: $1,550.00
+        Tax (8%): $124.00
+        Total Due: $1,674.00
+        
+        Payment Terms: Net 30
+      output:
+        invoice_number: "INV-2025-0042"
+        invoice_date: "January 15, 2025"
+        due_date: "February 14, 2025"
+        po_number: "PO-78542"
+        vendor_name: "ABC Supplies Inc."
+        vendor_address: "123 Vendor Street, Chicago, IL 60601"
+        vendor_tax_id: "12-3456789"
+        bill_to: "Acme Corporation"
+        subtotal: "$1,550.00"
+        tax: "$124.00"
+        total_due: "$1,674.00"
+        payment_terms: "Net 30"
+        document_type: "invoice"
+    - input: |
+        TAX INVOICE #5678
+        
+        Supplier: Tech Solutions Ltd
+        Date: 2025-01-20
+        Amount: €15,000.00
+        VAT (20%): €3,000.00
+        Total: €18,000.00
+        Due: 2025-02-20
+        Reference: CONTRACT-2024-123
+      output:
+        invoice_number: "5678"
+        vendor_name: "Tech Solutions Ltd"
+        invoice_date: "2025-01-20"
+        subtotal: "€15,000.00"
+        vat: "€3,000.00"
+        total_due: "€18,000.00"
+        due_date: "2025-02-20"
+        reference: "CONTRACT-2024-123"
+        document_type: "tax_invoice"
+  - name: document_processor
+    description: Process and extract text from documents
+    module: builtin:process_document
+  capabilities:
+  - financial_analysis
+  - reporting
+  - document_processing
+  - calculation
+  mcp:
+    enabled: true
+    servers:
+    - document_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: finance.invoice-summary
+    _original_name: Invoice Summary
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 2.50
+    notify_at_cost_usd: 2.00
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.180335'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

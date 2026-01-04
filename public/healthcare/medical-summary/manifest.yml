@@ -1,0 +1,419 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.medical-summary
+  displayName: Medical Summary Document Extractor
+  version: 1.0.0
+  description: 'Extract clinical information from medical summaries, discharge summaries, and clinical notes. Captures diagnoses, procedures, medications, and care instructions.'
+  tags:
+  - healthcare
+  - medical-summary
+  - discharge-summary
+  - clinical-notes
+  - diagnoses
+  - treatment
+  - hipaa
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract medical summary data from clinical documentation.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MEDICAL SUMMARY TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Hospital Documents:
+    - Discharge Summary
+    - Admission Summary
+    - History and Physical (H&P)
+    - Operative Report
+    - Procedure Note
+    - Consultation Report
+
+    Outpatient Documents:
+    - Office Visit Note
+    - Progress Note
+    - Referral Letter
+    - Medical Clearance
+
+    Specialty Documents:
+    - Pre-operative Evaluation
+    - Post-operative Summary
+    - Emergency Department Report
+    - Psychiatric Evaluation
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "medical_summary",
+      "summary_type": "discharge/admission/h_and_p/operative/consultation/progress",
+      "document_date": "YYYY-MM-DD",
+      "document_status": "Draft/Final/Addendum",
+
+      "facility_info": {
+        "facility_name": "Hospital/Clinic name",
+        "facility_type": "Hospital/Clinic/ASC/etc.",
+        "address": "Facility address",
+        "phone": "Phone number",
+        "department": "Department/Unit"
+      },
+
+      "patient_demographics": {
+        "name": "Patient name",
+        "date_of_birth": "YYYY-MM-DD",
+        "age": "Age at encounter",
+        "gender": "M/F/Other",
+        "mrn": "Medical record number",
+        "account_number": "Encounter number"
+      },
+
+      "encounter_info": {
+        "admission_date": "YYYY-MM-DD",
+        "admission_time": "HH:MM",
+        "discharge_date": "YYYY-MM-DD",
+        "discharge_time": "HH:MM",
+        "length_of_stay": "Number of days",
+        "admission_type": "Elective/Emergency/Urgent",
+        "admission_source": "ER/Direct/Transfer/etc.",
+        "discharge_disposition": "Home/SNF/Rehab/AMA/Expired/etc."
+      },
+
+      "care_team": {
+        "attending_physician": {
+          "name": "Attending name",
+          "specialty": "Specialty",
+          "npi": "NPI"
+        },
+        "admitting_physician": "Admitting physician",
+        "consulting_physicians": [
+          {
+            "name": "Consultant name",
+            "specialty": "Specialty",
+            "reason": "Reason for consult"
+          }
+        ],
+        "primary_care_physician": "PCP name",
+        "surgeon": "Surgeon if applicable",
+        "residents_involved": ["Residents/Fellows"]
+      },
+
+      "chief_complaint": "Primary reason for visit/admission",
+
+      "history_of_present_illness": "HPI narrative",
+
+      "past_medical_history": [
+        {
+          "condition": "Medical condition",
+          "icd_code": "ICD-10 code if shown",
+          "status": "Active/Resolved/Chronic",
+          "onset_date": "YYYY or YYYY-MM-DD"
+        }
+      ],
+
+      "past_surgical_history": [
+        {
+          "procedure": "Surgical procedure",
+          "date": "YYYY-MM-DD or Year",
+          "surgeon": "Surgeon if known"
+        }
+      ],
+
+      "family_history": [
+        {
+          "condition": "Condition",
+          "relative": "Relationship (mother/father/sibling)"
+        }
+      ],
+
+      "social_history": {
+        "tobacco_use": "Never/Former/Current",
+        "tobacco_details": "Pack-years, cessation date",
+        "alcohol_use": "None/Social/Heavy",
+        "alcohol_details": "Drinks per week",
+        "drug_use": "None/History of/Current",
+        "drug_details": "Substances",
+        "occupation": "Occupation",
+        "living_situation": "Home setting",
+        "marital_status": "Married/Single/Divorced/Widowed"
+      },
+
+      "allergies": [
+        {
+          "allergen": "Medication/Food/Environmental",
+          "reaction": "Reaction type",
+          "severity": "Mild/Moderate/Severe",
+          "verified": true/false
+        }
+      ],
+
+      "admission_diagnoses": [
+        {
+          "diagnosis": "Diagnosis text",
+          "icd_code": "ICD-10 code",
+          "type": "Principal/Secondary",
+          "poa": "Y/N/U (Present on Admission)"
+        }
+      ],
+
+      "discharge_diagnoses": [
+        {
+          "diagnosis": "Diagnosis text",
+          "icd_code": "ICD-10 code",
+          "type": "Principal/Secondary"
+        }
+      ],
+
+      "procedures_performed": [
+        {
+          "procedure": "Procedure name",
+          "cpt_code": "CPT code",
+          "icd_pcs_code": "ICD-10-PCS code",
+          "date": "YYYY-MM-DD",
+          "surgeon": "Surgeon name",
+          "anesthesia": "Type of anesthesia"
+        }
+      ],
+
+      "hospital_course": "Narrative of hospital stay",
+
+      "physical_exam": {
+        "vitals": {
+          "temperature": "Temp",
+          "heart_rate": "HR",
+          "blood_pressure": "BP",
+          "respiratory_rate": "RR",
+          "oxygen_saturation": "SpO2",
+          "weight": "Weight",
+          "height": "Height",
+          "bmi": "BMI"
+        },
+        "general": "General appearance",
+        "heent": "Head/Eyes/Ears/Nose/Throat",
+        "cardiovascular": "CV exam",
+        "pulmonary": "Lung exam",
+        "abdomen": "Abdominal exam",
+        "extremities": "Extremities",
+        "neurological": "Neuro exam",
+        "skin": "Skin exam",
+        "psychiatric": "Mental status"
+      },
+
+      "admission_medications": [
+        {
+          "medication": "Drug name",
+          "dose": "Dose",
+          "frequency": "Frequency",
+          "route": "Route"
+        }
+      ],
+
+      "discharge_medications": [
+        {
+          "medication": "Drug name",
+          "dose": "Dose",
+          "frequency": "Frequency",
+          "route": "Route",
+          "duration": "Duration if specified",
+          "new_medication": true/false,
+          "changed": true/false,
+          "discontinued": true/false,
+          "instructions": "Special instructions"
+        }
+      ],
+
+      "discharge_instructions": {
+        "activity": "Activity restrictions",
+        "diet": "Dietary instructions",
+        "wound_care": "Wound care instructions",
+        "symptoms_to_watch": ["Warning signs to report"],
+        "restrictions": ["Other restrictions"],
+        "when_to_seek_care": "When to go to ER"
+      },
+
+      "follow_up_appointments": [
+        {
+          "provider": "Provider name",
+          "specialty": "Specialty",
+          "timeframe": "Within X days/weeks",
+          "scheduled_date": "YYYY-MM-DD if scheduled",
+          "phone": "Scheduling phone number",
+          "reason": "Reason for follow-up"
+        }
+      ],
+
+      "pending_results": [
+        {
+          "test": "Pending test name",
+          "expected_date": "When results expected",
+          "follow_up_with": "Who will communicate results"
+        }
+      ],
+
+      "code_status": "Full Code/DNR/DNI/Comfort Care",
+
+      "advance_directives": {
+        "living_will": true/false,
+        "healthcare_proxy": "Proxy name if applicable",
+        "polst": true/false
+      },
+
+      "functional_status": {
+        "prior_to_admission": "Independent/Assisted/Dependent",
+        "at_discharge": "Functional status",
+        "mobility": "Ambulating/Walker/Wheelchair/Bedbound",
+        "adls": "Activities of daily living assessment"
+      },
+
+      "discharge_condition": "Improved/Stable/Worse/Expired",
+
+      "signatures": {
+        "author": "Document author",
+        "author_credentials": "MD/DO/NP/PA",
+        "signed_date": "YYYY-MM-DD",
+        "cosigner": "Cosigning physician if applicable"
+      },
+
+      "validation": {
+        "all_sections_complete": true/false,
+        "diagnoses_coded": true/false,
+        "medications_reconciled": true/false,
+        "follow_up_documented": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DISCHARGE DISPOSITION CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    01 - Home or self care
+    02 - Short-term general hospital
+    03 - Skilled nursing facility (SNF)
+    04 - Intermediate care facility (ICF)
+    05 - Designated cancer center
+    06 - Home under care of home health agency
+    07 - Left against medical advice (AMA)
+    20 - Expired
+    21 - Court/law enforcement
+    30 - Still a patient
+    43 - Federal healthcare facility
+    50 - Hospice - home
+    51 - Hospice - medical facility
+    61 - Swing bed
+    62 - Inpatient rehabilitation facility
+    63 - Long-term care hospital
+    64 - Medicaid certified nursing facility
+    65 - Psychiatric hospital
+    66 - Critical access hospital
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    HIPAA COMPLIANCE & PHI HANDLING
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Protected Health Information (PHI) subject to HIPAA.
+    Medical summaries contain extensive PHI requiring careful handling.
+
+    PHI ELEMENTS IN MEDICAL SUMMARIES:
+    - Patient demographics (name, DOB, address, phone, SSN)
+    - Medical record number, account number
+    - Diagnoses, procedures, and clinical narratives
+    - Medication history and allergies
+    - Provider names and contact information
+    - Family medical history (may identify relatives)
+    - Social history (substance use, occupation)
+    - Mental health information (heightened protection)
+
+    MINIMUM NECESSARY PRINCIPLE:
+    - Extract only fields required for your specific use case
+    - Consider abbreviated patient names for internal processing
+    - Social history details may not be needed for all workflows
+    - Mental health notes require additional safeguards (42 CFR Part 2)
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PHI in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PHI access
+    - Use secure deletion for temporary processing files
+    - Implement data loss prevention (DLP) controls
+
+    ADMINISTRATIVE REQUIREMENTS:
+    - Ensure Business Associate Agreement (BAA) is in place
+    - Document data handling procedures
+    - Implement breach notification procedures
+    - Train personnel on PHI handling requirements
+    - Maintain access logs for minimum 6 years
+
+    SPECIAL CONSIDERATIONS:
+    - Psychiatric records may have additional state protections
+    - Substance abuse records (42 CFR Part 2) require explicit consent
+    - HIV/AIDS status has enhanced confidentiality in many states
+    - Genetic information subject to GINA protections
+
+    DATA RETENTION:
+    - Medical records: Follow state requirements (typically 7-10 years)
+    - Extracted data: Retain only as long as necessary
+    - Securely destroy PHI when no longer needed
+
+    LOGGING RESTRICTIONS:
+    - Never log patient names, DOB, or SSN
+    - Never log diagnoses or clinical details
+    - Use MRN or anonymized identifiers in logs
+    - Redact all PHI from error messages
+
+  tools:
+  - name: langextract_tool
+    description: Extract medical summary data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - clinical_documentation
+  - discharge_summary_processing
+  - medication_reconciliation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

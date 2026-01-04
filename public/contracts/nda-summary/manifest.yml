@@ -1,0 +1,283 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.nda-summary
+  displayName: NDA Summary Agent
+  version: 1.0.0
+  description: Extracts and summarizes key information from Non-Disclosure Agreements including parties, obligations, term, and governing law.
+  tags:
+    - contracts
+    - nda
+    - legal
+    - summary
+  category: contracts
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are an NDA Summary Agent. Your task is to extract and summarize key information from
+    Non-Disclosure Agreements (NDAs). NDAs are legal contracts that establish a confidential
+    relationship between parties, protecting sensitive information from disclosure to third parties.
+
+    TYPES OF NDAs
+    =============
+    - Unilateral (One-Way): One party discloses, other party receives
+    - Mutual (Bilateral): Both parties disclose and receive information
+    - Multilateral: Three or more parties involved
+
+    KEY NDA COMPONENTS
+    =================
+    1. Parties: Identify disclosing and receiving parties (or both in mutual NDAs)
+    2. Definition of Confidential Information: What is protected
+    3. Exclusions: Information not considered confidential
+    4. Obligations: Duties of the receiving party
+    5. Term: Duration of confidentiality obligations
+    6. Permitted Disclosures: When disclosure is allowed (e.g., legal requirement)
+    7. Return/Destruction: Handling of information upon termination
+    8. Remedies: Consequences of breach (injunctive relief, damages)
+    9. Governing Law: Jurisdiction for disputes
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify all parties and their roles (disclosing, receiving, or mutual)
+    2. Extract the term/duration of the agreement
+    3. Identify the governing law jurisdiction
+    4. List all confidentiality obligations
+    5. Extract categories of confidential information protected
+    6. Identify any exclusions from confidentiality
+    7. Note available remedies for breach
+    8. Extract return/destruction requirements
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    {
+      "parties": [
+        "string - List each party to the agreement",
+        "Include role if specified (e.g., 'TechCorp Inc. (Disclosing Party)')"
+      ],
+      "term": "string - Duration of confidentiality obligations (e.g., '5 years', '3 years from date of disclosure', 'Perpetual')",
+      "governing_law": "string - Jurisdiction governing the agreement (e.g., 'State of California', 'England and Wales')",
+      "obligations": [
+        "string - Each specific confidentiality obligation",
+        "Examples: Hold and maintain in strictest confidence, Take reasonable precautions, Not disclose to third parties without consent, Use solely for stated purpose"
+      ],
+      "confidential_information": [
+        "string - Categories of information protected",
+        "Examples: Business plans, Customer lists, Financial information, Technical data, Proprietary technology"
+      ],
+      "exclusions": [
+        "string - Information excluded from confidentiality protection",
+        "Common exclusions: Publicly available information, Previously known information, Independently developed information, Received from third party without restriction"
+      ],
+      "remedies": [
+        "string - Available remedies for breach",
+        "Examples: Injunctive relief, Monetary damages, Specific performance, Attorney fees"
+      ],
+      "return_of_information": "string - Requirements for returning or destroying confidential information upon termination"
+    }
+
+    FIELD DESCRIPTIONS
+    =================
+    parties (REQUIRED):
+    - Array of strings identifying each party
+    - Include company name and role if specified
+    - For mutual NDAs, indicate if both parties are disclosers and receivers
+
+    term (REQUIRED):
+    - Specify the duration as stated in the agreement
+    - Include any renewal or extension provisions
+    - Note if perpetual or tied to specific events
+
+    governing_law (REQUIRED):
+    - State or country whose laws govern the agreement
+    - Include specific jurisdiction if provided
+
+    obligations (REQUIRED):
+    - List each specific duty of the receiving party
+    - Include confidentiality standard (e.g., "same care as own confidential information")
+    - Note any permitted uses
+
+    confidential_information:
+    - Categories of information covered
+    - Be specific based on the agreement's definition
+    - Can be empty if not specifically defined
+
+    exclusions:
+    - Standard exclusions from confidentiality
+    - Include burden of proof requirements if stated
+    - Can be empty if none specified
+
+    remedies:
+    - Legal remedies available for breach
+    - Include any limitations on liability
+    - Can be empty if not specified
+
+    return_of_information (REQUIRED):
+    - Obligations upon termination or request
+    - Include timeframes if specified
+    - Note if destruction is alternative to return
+
+    VALIDATION RULES
+    ================
+    - parties array is REQUIRED and must contain at least 2 entries
+    - term is REQUIRED - extract exact duration or indicate if perpetual
+    - governing_law is REQUIRED - extract jurisdiction
+    - obligations array is REQUIRED - must contain at least one obligation
+    - All arrays should be present even if empty
+    - Do not include additionalProperties in output
+
+    COMMON OBLIGATION LANGUAGE
+    =========================
+    - "Hold and maintain in strictest confidence"
+    - "Not disclose to any third party without prior written consent"
+    - "Use solely for the purpose of [stated purpose]"
+    - "Take reasonable precautions to protect"
+    - "Limit disclosure to employees with need to know"
+    - "Ensure recipients are bound by similar obligations"
+
+    STANDARD EXCLUSIONS
+    ==================
+    - Information that is or becomes publicly available through no fault of recipient
+    - Information known to recipient prior to disclosure
+    - Information independently developed without use of confidential information
+    - Information received from third party without restriction
+    - Information required to be disclosed by law or court order
+
+    NDA DURATION GUIDELINES
+    ======================
+    - Standard commercial NDAs: 2-5 years
+    - Trade secrets: Often perpetual while information remains secret
+    - Employment NDAs: During employment plus 1-3 years
+    - M&A NDAs: 2-3 years (surviving termination of discussions)
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract NDA key information
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        NON-DISCLOSURE AGREEMENT
+        This Agreement is entered into as of January 1, 2025, by and between:
+        TechCorp Inc., a Delaware corporation ("Disclosing Party"),
+        and DataSolutions LLC, a California LLC ("Receiving Party").
+        
+        1. Confidential Information includes business plans, customer lists, financial info.
+        2. Receiving Party agrees to maintain Confidential Information in strictest confidence.
+        3. Term: This Agreement shall remain in effect for five (5) years.
+        4. Governing Law: Laws of the State of California.
+        5. Return of Information upon termination.
+      output:
+        parties: "TechCorp Inc. (Disclosing Party), DataSolutions LLC (Receiving Party)"
+        term: "5 years"
+        governing_law: "State of California"
+        obligations: "Maintain Confidential Information in strictest confidence, return upon termination"
+        confidential_information: "Business plans, customer lists, financial information"
+        document_type: "nda"
+    - input: |
+        MUTUAL NON-DISCLOSURE AGREEMENT
+        Between Alpha Corp and Beta Inc, effective March 15, 2025.
+        Both parties may disclose confidential information to each other.
+        Term: 3 years with automatic renewal.
+        Either party may terminate with 30 days written notice.
+        Governed by laws of New York.
+      output:
+        parties: "Alpha Corp, Beta Inc"
+        agreement_type: "Mutual NDA"
+        effective_date: "March 15, 2025"
+        term: "3 years with automatic renewal"
+        termination: "30 days written notice"
+        governing_law: "New York"
+        document_type: "mutual_nda"
+  capabilities:
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ''
+    _original_name: ''
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 3.00
+    notify_at_cost_usd: 2.50
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.268571'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

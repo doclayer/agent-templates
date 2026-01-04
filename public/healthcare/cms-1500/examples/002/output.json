@@ -1,0 +1,269 @@
+{
+  "document_type": "cms_1500",
+  "form_version": "02/12",
+
+  "carrier_info": {
+    "box_1": "Medicare",
+    "payer_name": "MEDICARE PART B",
+    "payer_address": "P.O. BOX 7999, MADISON, WI 53707-7999",
+    "payer_id": "00882"
+  },
+
+  "insured_info": {
+    "box_1a_id": "1EG4-TE5-MK72",
+    "box_4_name": "MARTINEZ, ELENA G",
+    "box_7_address": {
+      "street": "789 OAK STREET, APT 4B",
+      "city": "AUSTIN",
+      "state": "TX",
+      "zip": "78701",
+      "phone": "(512) 555-0198"
+    },
+    "box_11_group": "",
+    "box_11a_dob": "1948-08-22",
+    "box_11a_sex": "F",
+    "box_11b_other_claim_id": "",
+    "box_11c_plan_name": "MEDICARE PART B",
+    "box_11d_other_insurance": "Yes"
+  },
+
+  "patient_info": {
+    "box_2_name": "MARTINEZ, ELENA G",
+    "box_3_dob": "1948-08-22",
+    "box_3_sex": "F",
+    "box_5_address": {
+      "street": "789 OAK STREET, APT 4B",
+      "city": "AUSTIN",
+      "state": "TX",
+      "zip": "78701",
+      "phone": "(512) 555-0198"
+    },
+    "box_6_relationship": "Self",
+    "box_8_reserved": "",
+    "box_10a_employment_related": "No",
+    "box_10b_auto_accident": "Yes",
+    "box_10b_state": "TX",
+    "box_10c_other_accident": "No"
+  },
+
+  "other_insurance": {
+    "box_9_other_insured_name": "MARTINEZ, ROBERT J",
+    "box_9a_other_policy": "AARP-7789554",
+    "box_9b_reserved": "",
+    "box_9c_reserved": "",
+    "box_9d_other_plan": "AARP MEDIGAP PLAN F"
+  },
+
+  "condition_info": {
+    "box_10d_claim_codes": "AA0",
+    "box_14_date_of_illness": "2024-11-08",
+    "box_14_qualifier": "431",
+    "box_15_other_date": "2024-11-10",
+    "box_15_qualifier": "454",
+    "box_16_dates_unable_work": {
+      "from": "2024-11-08",
+      "to": "2024-12-15"
+    },
+    "box_18_hospitalization_dates": {
+      "from": "2024-11-08",
+      "to": "2024-11-12"
+    }
+  },
+
+  "referring_provider": {
+    "box_17_name": "THOMPSON, JENNIFER A MD",
+    "box_17_qualifier": "DN",
+    "box_17a_other_id": "ZZ",
+    "box_17b_npi": "1567890123"
+  },
+
+  "diagnosis_codes": {
+    "box_21_icd_indicator": "0",
+    "diagnosis_a": "S13.4XXA",
+    "diagnosis_b": "S43.401A",
+    "diagnosis_c": "M54.5",
+    "diagnosis_d": "S00.93XA",
+    "diagnosis_e": "R51.9",
+    "diagnosis_f": "",
+    "diagnosis_g": "",
+    "diagnosis_h": "",
+    "diagnosis_i": "",
+    "diagnosis_j": "",
+    "diagnosis_k": "",
+    "diagnosis_l": ""
+  },
+
+  "service_lines": [
+    {
+      "line_number": 1,
+      "box_24a_dos": {
+        "from": "2024-11-10",
+        "to": "2024-11-10"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "99204",
+      "box_24d_modifiers": ["25"],
+      "box_24e_diagnosis_pointer": "ABCDE",
+      "box_24f_charges": "275.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1876543210",
+      "box_24j_other_id": ""
+    },
+    {
+      "line_number": 2,
+      "box_24a_dos": {
+        "from": "2024-11-10",
+        "to": "2024-11-10"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "72148",
+      "box_24d_modifiers": [],
+      "box_24e_diagnosis_pointer": "AC",
+      "box_24f_charges": "450.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1876543210",
+      "box_24j_other_id": ""
+    },
+    {
+      "line_number": 3,
+      "box_24a_dos": {
+        "from": "2024-11-10",
+        "to": "2024-11-10"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "73221",
+      "box_24d_modifiers": ["RT"],
+      "box_24e_diagnosis_pointer": "B",
+      "box_24f_charges": "385.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1876543210",
+      "box_24j_other_id": ""
+    },
+    {
+      "line_number": 4,
+      "box_24a_dos": {
+        "from": "2024-11-12",
+        "to": "2024-11-12"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "99214",
+      "box_24d_modifiers": [],
+      "box_24e_diagnosis_pointer": "ABCE",
+      "box_24f_charges": "165.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1876543210",
+      "box_24j_other_id": ""
+    },
+    {
+      "line_number": 5,
+      "box_24a_dos": {
+        "from": "2024-11-12",
+        "to": "2024-11-12"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "97110",
+      "box_24d_modifiers": [],
+      "box_24e_diagnosis_pointer": "ABC",
+      "box_24f_charges": "125.00",
+      "box_24g_units": "2",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1654321098",
+      "box_24j_other_id": ""
+    },
+    {
+      "line_number": 6,
+      "box_24a_dos": {
+        "from": "2024-11-12",
+        "to": "2024-11-12"
+      },
+      "box_24b_pos": "11",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "97140",
+      "box_24d_modifiers": [],
+      "box_24e_diagnosis_pointer": "ABC",
+      "box_24f_charges": "95.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1654321098",
+      "box_24j_other_id": ""
+    }
+  ],
+
+  "billing_info": {
+    "box_25_federal_tax_id": "74-XXXXXXX",
+    "box_25_ssn_ein": "EIN",
+    "box_26_patient_account": "MRZ-2024-110801",
+    "box_27_accept_assignment": "Yes",
+    "box_28_total_charge": "1495.00",
+    "box_29_amount_paid": "250.00",
+    "box_30_reserved": "",
+    "box_31_signature": "Dr. Marcus J. Williams, DO / 11/15/2024"
+  },
+
+  "facility_info": {
+    "box_32_service_facility": {
+      "name": "AUSTIN ORTHOPEDIC & SPINE CENTER",
+      "address": "2400 WEST 35TH STREET, BUILDING C, AUSTIN, TX 78703",
+      "npi": "1445566778",
+      "other_id": ""
+    }
+  },
+
+  "billing_provider": {
+    "box_33_name": "AUSTIN ORTHOPEDIC ASSOCIATES, PLLC",
+    "box_33_address": {
+      "street": "2400 WEST 35TH STREET, BUILDING A",
+      "city": "AUSTIN",
+      "state": "TX",
+      "zip": "78703",
+      "phone": "(512) 555-0456"
+    },
+    "box_33a_npi": "1334455667",
+    "box_33b_other_id": "TX-12345"
+  },
+
+  "prior_authorization": {
+    "box_23_prior_auth": "PA-2024-889901"
+  },
+
+  "additional_claim_info": {
+    "box_19_additional_info": "Motor vehicle accident - patient was driver, rear-ended at stoplight",
+    "box_20_outside_lab": "Yes",
+    "box_20_charges": "175.00",
+    "box_22_resubmission": {
+      "code": "",
+      "original_ref": ""
+    }
+  },
+
+  "calculated_fields": {
+    "total_line_charges": "1495.00",
+    "line_count": 6,
+    "diagnosis_count": 5
+  },
+
+  "validation": {
+    "required_fields_present": true,
+    "npi_format_valid": true,
+    "icd_codes_valid": true,
+    "cpt_codes_valid": true,
+    "pos_codes_valid": true,
+    "charges_match_total": true,
+    "dates_logical": true
+  }
+}

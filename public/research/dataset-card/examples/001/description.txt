@@ -1,0 +1,1 @@
+Example illustrating extraction of dataset metadata including description, size, licensing, collection methodology, and feature documentation. Produces standardized dataset card with source attribution and usage guidelines.

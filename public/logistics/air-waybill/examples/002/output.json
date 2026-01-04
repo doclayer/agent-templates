@@ -1,0 +1,178 @@
+{
+  "document_type": "air_waybill",
+  "awb_type": "house",
+  "awb_number": "SCS-2024031598",
+  "awb_prefix": null,
+  "awb_serial": null,
+  "document_date": "2024-03-19",
+  "airline_info": {
+    "airline_name": "Lufthansa Cargo",
+    "airline_code": "LH",
+    "icao_code": "DLH",
+    "flight_numbers": ["LH811", "LH630"],
+    "flight_dates": ["2024-03-20", "2024-03-20"]
+  },
+  "shipper": {
+    "name": "NORDIC FRESH EXPORTS AB",
+    "account_number": null,
+    "address": {
+      "street": "Hamngatan 42",
+      "city": "Gothenburg",
+      "state_province": null,
+      "postal_code": "SE-411 14",
+      "country": "Sweden",
+      "country_code": "SE"
+    },
+    "contact": "Erik Lindqvist",
+    "phone": "+46 31 123 4567"
+  },
+  "consignee": {
+    "name": "ARABIAN GOURMET IMPORTS LLC",
+    "account_number": null,
+    "address": {
+      "street": "P.O. Box 28456, Dubai Investment Park",
+      "city": "Dubai",
+      "state_province": null,
+      "postal_code": null,
+      "country": "United Arab Emirates",
+      "country_code": "AE"
+    },
+    "contact": "Ahmed Al-Rashid",
+    "phone": "+971 4 885 6677"
+  },
+  "issuing_agent": {
+    "name": "SWIFTAIR CARGO SOLUTIONS",
+    "iata_code": "20-8 9876",
+    "account_number": null,
+    "city": "Landvetter",
+    "cass_address": null
+  },
+  "routing": {
+    "airport_of_departure": "Gothenburg Landvetter",
+    "departure_code": "GOT",
+    "airport_of_destination": "Dubai International",
+    "destination_code": "DXB",
+    "routing_and_destination": [
+      {
+        "to": "FRA",
+        "by_carrier": "LH",
+        "flight": "LH811"
+      },
+      {
+        "to": "DXB",
+        "by_carrier": "LH",
+        "flight": "LH630"
+      }
+    ],
+    "requested_flight_date": "2024-03-20"
+  },
+  "accounting_info": {
+    "accounting_information": null,
+    "currency": "EUR",
+    "chgs_code": null,
+    "weight_charge": "Prepaid",
+    "other_charges": "Prepaid",
+    "declared_value_carriage": "NVD",
+    "declared_value_customs": "EUR 45,000.00"
+  },
+  "handling_info": {
+    "handling_codes": ["PER"],
+    "handling_information": "PERISHABLE CARGO - TEMPERATURE CONTROLLED +2C TO +8C, KEEP REFRIGERATED AT ALL TIMES, PRIORITY HANDLING REQUIRED, DO NOT FREEZE",
+    "sci": "PER",
+    "remarks": "This shipment complies with IATA Perishable Cargo Regulations (PCR). Shipper has verified cold chain integrity."
+  },
+  "cargo_details": {
+    "number_of_pieces": 12,
+    "gross_weight": 2450.0,
+    "weight_unit": "K",
+    "chargeable_weight": 2450.0,
+    "rate_class": "C",
+    "commodity_item_no": null,
+    "rate_charge": 2.95,
+    "total_charge": 7227.50,
+    "nature_quantity_goods": "1. FRESH ATLANTIC SALMON FILLETS (HS: 0304.41.0000) 8 PALLETS - 1,850 KG NET; 2. NORWEGIAN KING CRAB LEGS (HS: 0306.14.9000) 4 PALLETS - 420 KG NET; PACKED IN INSULATED STYROFOAM BOXES WITH GEL PACKS; ORIGIN: NORWAY/SWEDEN",
+    "dimensions": "120x100x160 CM per pallet",
+    "volume": "23.04 CBM"
+  },
+  "rate_description": [
+    {
+      "pieces": 12,
+      "gross_weight": 2450.0,
+      "rate_class": "C",
+      "rate": 2.95,
+      "total": 7227.50,
+      "nature_of_goods": "FRESH ATLANTIC SALMON FILLETS, NORWEGIAN KING CRAB LEGS"
+    }
+  ],
+  "charges": {
+    "weight_charge_prepaid": 7227.50,
+    "weight_charge_collect": 0,
+    "valuation_charge_prepaid": 0,
+    "valuation_charge_collect": 0,
+    "tax_prepaid": 0,
+    "tax_collect": 0,
+    "other_charges_prepaid": 950.00,
+    "other_charges_collect": 0,
+    "total_prepaid": 8177.50,
+    "total_collect": 0,
+    "currency_conversion_rate": null
+  },
+  "other_charges": [
+    {
+      "charge_code": "CD",
+      "entitlement": "A",
+      "amount": 350.00
+    },
+    {
+      "charge_code": "TH",
+      "entitlement": "A",
+      "amount": 175.00
+    },
+    {
+      "charge_code": "FS",
+      "entitlement": "A",
+      "amount": 285.00
+    },
+    {
+      "charge_code": "SC",
+      "entitlement": "A",
+      "amount": 95.00
+    },
+    {
+      "charge_code": "AW",
+      "entitlement": "C",
+      "amount": 45.00
+    }
+  ],
+  "shipper_certification": {
+    "signature": true,
+    "date": "2024-03-19",
+    "place": "Gothenburg, Sweden"
+  },
+  "carrier_execution": {
+    "signature": true,
+    "date": "2024-03-19",
+    "place": "Landvetter Airport",
+    "carrier_name": "SWIFTAIR CARGO SOLUTIONS as Agent for LUFTHANSA CARGO"
+  },
+  "insurance": {
+    "insurance_requested": false,
+    "insurance_amount": null
+  },
+  "customs_info": {
+    "customs_origin": "Norway/Sweden",
+    "export_declaration_number": null,
+    "import_license_number": null
+  },
+  "references": {
+    "shipper_reference": null,
+    "agent_reference": null,
+    "mawb_number": "157-98765432"
+  },
+  "validation": {
+    "awb_format_valid": true,
+    "weights_consistent": true,
+    "charges_calculated": true,
+    "routing_complete": true
+  }
+}

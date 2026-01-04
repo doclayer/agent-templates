@@ -1,0 +1,15 @@
+INVOICE
+
+TechCorp Inc.
+
+Bill To: [CLIENT NAME REDACTED]
+
+Invoice Date: 2025-01-15
+
+Due: Net 30
+
+PO: N/A
+
+Services: Consulting - Project Alpha
+
+Amount Due: USD 7,500.50

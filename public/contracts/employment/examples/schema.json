@@ -1,0 +1,779 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "position"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "employment_agreement",
+      "description": "Document type"
+    },
+    "document_subtype": {
+      "type": "string",
+      "enum": [
+        "offer_letter",
+        "employment_contract",
+        "executive_agreement",
+        "amendment"
+      ],
+      "description": "Document subtype"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "employer",
+        "employee"
+      ],
+      "properties": {
+        "employer": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "state_of_incorporation": {
+              "type": "string",
+              "description": "State of incorporation"
+            }
+          },
+          "description": "Employer"
+        },
+        "employee": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Employee"
+        }
+      },
+      "description": "Parties"
+    },
+    "position": {
+      "type": "object",
+      "required": [
+        "title"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Title"
+        },
+        "department": {
+          "type": "string",
+          "description": "Department"
+        },
+        "reports_to": {
+          "type": "string",
+          "description": "Reports to"
+        },
+        "location": {
+          "type": "string",
+          "description": "Location"
+        },
+        "remote_work": {
+          "type": "string",
+          "enum": [
+            "Remote",
+            "Hybrid",
+            "On-site"
+          ],
+          "description": "Remote work"
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "employment_type": {
+          "type": "string",
+          "enum": [
+            "Full-time",
+            "Part-time",
+            "Temporary"
+          ],
+          "description": "Employment type"
+        },
+        "exempt_status": {
+          "type": "string",
+          "enum": [
+            "Exempt",
+            "Non-exempt"
+          ],
+          "description": "Exempt status"
+        },
+        "duties": {
+          "type": "string",
+          "description": "Duties"
+        }
+      },
+      "description": "Position"
+    },
+    "compensation": {
+      "type": "object",
+      "properties": {
+        "base_salary": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "pay_frequency": {
+              "type": "string",
+              "description": "Pay frequency"
+            },
+            "effective_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Effective date"
+            }
+          },
+          "description": "Base salary"
+        },
+        "bonus": {
+          "type": "object",
+          "properties": {
+            "target_bonus": {
+              "type": "string",
+              "description": "Target bonus"
+            },
+            "bonus_plan": {
+              "type": "string",
+              "description": "Bonus plan"
+            },
+            "discretionary": {
+              "type": "boolean",
+              "description": "Discretionary"
+            },
+            "payment_timing": {
+              "type": "string",
+              "description": "Payment timing"
+            },
+            "proration": {
+              "type": "string",
+              "description": "Proration"
+            }
+          },
+          "description": "Bonus"
+        },
+        "commission": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean",
+              "description": "Applicable"
+            },
+            "structure": {
+              "type": "string",
+              "description": "Structure"
+            },
+            "plan_reference": {
+              "type": "string",
+              "description": "Plan reference"
+            }
+          },
+          "description": "Commission"
+        },
+        "signing_bonus": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "payment_date": {
+              "type": "string",
+              "description": "Payment date"
+            },
+            "clawback": {
+              "type": "string",
+              "description": "Clawback"
+            }
+          },
+          "description": "Signing bonus"
+        }
+      },
+      "description": "Compensation"
+    },
+    "equity": {
+      "type": "object",
+      "properties": {
+        "stock_options": {
+          "type": "object",
+          "properties": {
+            "granted": {
+              "type": "boolean",
+              "description": "Granted"
+            },
+            "shares": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Shares"
+            },
+            "grant_type": {
+              "type": "string",
+              "enum": [
+                "ISO",
+                "NSO",
+                "RSU",
+                "RSA"
+              ],
+              "description": "Grant type"
+            },
+            "vesting_schedule": {
+              "type": "string",
+              "description": "Vesting schedule"
+            },
+            "vesting_start": {
+              "type": "string",
+              "format": "date",
+              "description": "Vesting start"
+            },
+            "exercise_price": {
+              "type": "string",
+              "description": "Exercise price"
+            },
+            "plan_reference": {
+              "type": "string",
+              "description": "Plan reference"
+            }
+          },
+          "description": "Stock options"
+        },
+        "acceleration": {
+          "type": "object",
+          "properties": {
+            "single_trigger": {
+              "type": "boolean",
+              "description": "Single trigger"
+            },
+            "double_trigger": {
+              "type": "boolean",
+              "description": "Double trigger"
+            },
+            "acceleration_percentage": {
+              "type": "string",
+              "description": "Acceleration percentage"
+            }
+          },
+          "description": "Acceleration"
+        }
+      },
+      "description": "Equity"
+    },
+    "benefits": {
+      "type": "object",
+      "properties": {
+        "health_insurance": {
+          "type": "boolean",
+          "description": "Health insurance"
+        },
+        "dental_vision": {
+          "type": "boolean",
+          "description": "Dental vision"
+        },
+        "life_insurance": {
+          "type": "boolean",
+          "description": "Life insurance"
+        },
+        "disability": {
+          "type": "boolean",
+          "description": "Disability"
+        },
+        "retirement_401k": {
+          "type": "object",
+          "properties": {
+            "offered": {
+              "type": "boolean",
+              "description": "Offered"
+            },
+            "match": {
+              "type": "string",
+              "description": "Match"
+            },
+            "vesting": {
+              "type": "string",
+              "description": "Vesting"
+            }
+          },
+          "description": "Retirement 401k"
+        },
+        "paid_time_off": {
+          "type": "object",
+          "properties": {
+            "vacation_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Vacation days"
+            },
+            "sick_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Sick days"
+            },
+            "personal_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Personal days"
+            },
+            "unlimited_pto": {
+              "type": "boolean",
+              "description": "Unlimited pto"
+            }
+          },
+          "description": "Paid time off"
+        },
+        "other_benefits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other benefits"
+        }
+      },
+      "description": "Benefits"
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "at_will": {
+          "type": "boolean",
+          "description": "At will"
+        },
+        "fixed_term": {
+          "type": "boolean",
+          "description": "Fixed term"
+        },
+        "term_length": {
+          "type": "string",
+          "description": "Term length"
+        },
+        "term_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Term end"
+        },
+        "renewal": {
+          "type": "string",
+          "description": "Renewal"
+        }
+      },
+      "description": "Term"
+    },
+    "termination": {
+      "type": "object",
+      "properties": {
+        "termination_by_employer": {
+          "type": "object",
+          "properties": {
+            "for_cause": {
+              "type": "object",
+              "properties": {
+                "notice_days": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ],
+                  "description": "Notice days"
+                },
+                "cause_definition": {
+                  "type": "string",
+                  "description": "Cause definition"
+                }
+              },
+              "description": "For cause"
+            },
+            "without_cause": {
+              "type": "object",
+              "properties": {
+                "notice_days": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ],
+                  "description": "Notice days"
+                },
+                "severance": {
+                  "type": "string",
+                  "description": "Severance"
+                }
+              },
+              "description": "Without cause"
+            }
+          },
+          "description": "Termination by employer"
+        },
+        "termination_by_employee": {
+          "type": "object",
+          "properties": {
+            "voluntary_resignation": {
+              "type": "object",
+              "properties": {
+                "notice_days": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ],
+                  "description": "Notice days"
+                }
+              },
+              "description": "Voluntary resignation"
+            },
+            "good_reason": {
+              "type": "object",
+              "properties": {
+                "available": {
+                  "type": "boolean",
+                  "description": "Available"
+                },
+                "definition": {
+                  "type": "string",
+                  "description": "Definition"
+                },
+                "cure_period_days": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ],
+                  "description": "Cure period days"
+                }
+              },
+              "description": "Good reason"
+            }
+          },
+          "description": "Termination by employee"
+        },
+        "severance": {
+          "type": "object",
+          "properties": {
+            "for_cause": {
+              "type": "string",
+              "description": "For cause"
+            },
+            "without_cause": {
+              "type": "string",
+              "description": "Without cause"
+            },
+            "resignation": {
+              "type": "string",
+              "description": "Resignation"
+            },
+            "severance_formula": {
+              "type": "string",
+              "description": "Severance formula"
+            },
+            "cobra_continuation": {
+              "type": "string",
+              "description": "Cobra continuation"
+            },
+            "benefits_continuation": {
+              "type": "string",
+              "description": "Benefits continuation"
+            }
+          },
+          "description": "Severance"
+        },
+        "release_required": {
+          "type": "boolean",
+          "description": "Release required"
+        },
+        "garden_leave": {
+          "type": "boolean",
+          "description": "Garden leave"
+        }
+      },
+      "description": "Termination"
+    },
+    "restrictive_covenants": {
+      "type": "object",
+      "properties": {
+        "non_compete": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "duration_months": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Duration months"
+            },
+            "geographic_scope": {
+              "type": "string",
+              "description": "Geographic scope"
+            },
+            "industry_scope": {
+              "type": "string",
+              "description": "Industry scope"
+            },
+            "consideration": {
+              "type": "string",
+              "description": "Consideration"
+            }
+          },
+          "description": "Non compete"
+        },
+        "non_solicitation_employees": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "duration_months": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Duration months"
+            },
+            "scope": {
+              "type": "string",
+              "description": "Scope"
+            }
+          },
+          "description": "Non solicitation employees"
+        },
+        "non_solicitation_customers": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "duration_months": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Duration months"
+            },
+            "scope": {
+              "type": "string",
+              "description": "Scope"
+            }
+          },
+          "description": "Non solicitation customers"
+        },
+        "non_disparagement": {
+          "type": "boolean",
+          "description": "Non disparagement"
+        },
+        "confidentiality": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "perpetual": {
+              "type": "boolean",
+              "description": "Perpetual"
+            },
+            "duration_years": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Duration years"
+            }
+          },
+          "description": "Confidentiality"
+        }
+      },
+      "description": "Restrictive covenants"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "invention_assignment": {
+          "type": "boolean",
+          "description": "Invention assignment"
+        },
+        "work_for_hire": {
+          "type": "boolean",
+          "description": "Work for hire"
+        },
+        "prior_inventions": {
+          "type": "string",
+          "description": "Prior inventions"
+        },
+        "disclosure_obligations": {
+          "type": "string",
+          "description": "Disclosure obligations"
+        },
+        "moral_rights_waiver": {
+          "type": "boolean",
+          "description": "Moral rights waiver"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "other_provisions": {
+      "type": "object",
+      "properties": {
+        "arbitration": {
+          "type": "boolean",
+          "description": "Arbitration"
+        },
+        "arbitration_rules": {
+          "type": "string",
+          "description": "Arbitration rules"
+        },
+        "class_action_waiver": {
+          "type": "boolean",
+          "description": "Class action waiver"
+        },
+        "governing_law": {
+          "type": "string",
+          "description": "Governing law"
+        },
+        "entire_agreement": {
+          "type": "boolean",
+          "description": "Entire agreement"
+        },
+        "amendment": {
+          "type": "string",
+          "description": "Amendment"
+        }
+      },
+      "description": "Other provisions"
+    },
+    "change_of_control": {
+      "type": "object",
+      "properties": {
+        "applicable": {
+          "type": "boolean",
+          "description": "Applicable"
+        },
+        "coc_definition": {
+          "type": "string",
+          "description": "Coc definition"
+        },
+        "acceleration": {
+          "type": "string",
+          "description": "Acceleration"
+        },
+        "severance_enhancement": {
+          "type": "string",
+          "description": "Severance enhancement"
+        }
+      },
+      "description": "Change of control"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "employer_signed": {
+          "type": "boolean",
+          "description": "Employer signed"
+        },
+        "employer_signatory": {
+          "type": "string",
+          "description": "Employer signatory"
+        },
+        "employee_signed": {
+          "type": "boolean",
+          "description": "Employee signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        },
+        "acceptance_deadline": {
+          "type": "string",
+          "format": "date",
+          "description": "Acceptance deadline"
+        }
+      },
+      "description": "Signatures"
+    },
+    "exhibits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exhibit_id": {
+            "type": "string",
+            "description": "Exhibit id"
+          },
+          "title": {
+            "type": "string",
+            "description": "Title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        }
+      },
+      "description": "Exhibits"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "position_defined": {
+          "type": "boolean",
+          "description": "Position defined"
+        },
+        "compensation_clear": {
+          "type": "boolean",
+          "description": "Compensation clear"
+        },
+        "start_date_specified": {
+          "type": "boolean",
+          "description": "Start date specified"
+        },
+        "at_will_or_term_specified": {
+          "type": "boolean",
+          "description": "At will or term specified"
+        },
+        "restrictive_covenants_enforceable": {
+          "type": "string",
+          "description": "Restrictive covenants enforceable"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

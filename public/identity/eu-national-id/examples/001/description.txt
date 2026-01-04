@@ -1,0 +1,1 @@
+Italian national ID card with bilingual labeling and biometric features. Tests extraction of EU identity card format including MRZ, fiscal code, and issuing municipality details.

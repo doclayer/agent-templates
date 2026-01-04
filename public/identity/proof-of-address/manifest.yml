@@ -1,0 +1,380 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.proof-of-address
+  displayName: Proof of Address Document Extractor
+  version: 1.0.0
+  description: 'Extract and validate proof of address from utility bills, bank statements, government correspondence, and other address verification documents. Supports global address formats for KYC compliance.'
+  tags:
+  - identity
+  - proof-of-address
+  - poa
+  - kyc
+  - compliance
+  - utility-bill
+  - bank-statement
+  - address-verification
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract proof of address information from documents for KYC/AML compliance.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    ACCEPTED DOCUMENT TYPES FOR PROOF OF ADDRESS
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    TIER 1 - Strong Proof (Most Widely Accepted):
+    - Bank/Financial institution statements
+    - Utility bills (electricity, gas, water, landline phone)
+    - Government-issued letters (tax, benefits, council)
+    - Mortgage statements
+
+    TIER 2 - Acceptable Proof:
+    - Credit card statements
+    - Insurance documents (home, car)
+    - Tenancy agreements / Lease contracts
+    - Payslips with address
+
+    TIER 3 - Limited Acceptance:
+    - Mobile phone bills
+    - Internet/broadband bills
+    - Subscription statements
+    - Delivery confirmation receipts
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "utility_bill/bank_statement/government_letter/insurance/other",
+      "document_subtype": "Specific type (e.g., electricity_bill, council_tax)",
+      "proof_tier": "TIER_1/TIER_2/TIER_3",
+      "issuer": {
+        "name": "Company or organization name",
+        "type": "utility/bank/government/insurance/telecom/other",
+        "country": "ISO 3166-1 alpha-2 code",
+        "contact": "Phone or address if shown"
+      },
+      "addressee": {
+        "full_name": "Name as shown on document",
+        "title": "Mr/Mrs/Ms/Dr if present",
+        "first_name": "First name",
+        "last_name": "Last name",
+        "account_number": "Account/customer number if shown"
+      },
+      "address": {
+        "full_address": "Complete address as printed",
+        "address_line_1": "First line (house number, street)",
+        "address_line_2": "Second line if present",
+        "city": "City/Town",
+        "state_province": "State/Province/County",
+        "postal_code": "ZIP/Postal code",
+        "country": "Country name",
+        "country_code": "ISO 3166-1 alpha-2"
+      },
+      "document_date": "YYYY-MM-DD (date on document)",
+      "statement_period": {
+        "start_date": "YYYY-MM-DD if applicable",
+        "end_date": "YYYY-MM-DD if applicable"
+      },
+      "amount": {
+        "total": "Total amount if shown",
+        "currency": "Currency code (USD, EUR, GBP, etc.)"
+      },
+      "validity_assessment": {
+        "is_valid_poa": true/false,
+        "document_age_days": calculated_age,
+        "within_90_days": true/false,
+        "within_6_months": true/false,
+        "address_complete": true/false,
+        "name_present": true/false,
+        "date_present": true/false,
+        "issues": ["List of any validity issues"]
+      },
+      "confidence_score": 0.0-1.0
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT DATE REQUIREMENTS
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Most KYC requirements specify:
+    - Document must be dated within last 3 months (90 days)
+    - Some accept up to 6 months
+    - Government documents may be accepted up to 12 months
+
+    Calculate document age from the document date to today.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    ADDRESS FORMAT BY COUNTRY
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    UNITED STATES:
+    123 Main Street, Apt 4B
+    New York, NY 10001
+
+    UNITED KINGDOM:
+    Flat 2, 45 High Street
+    London
+    SW1A 1AA
+
+    GERMANY:
+    Musterstraße 123
+    12345 Berlin
+
+    FRANCE:
+    123 Rue de la Paix
+    75001 Paris
+
+    AUSTRALIA:
+    Unit 5, 123 Example Street
+    Sydney NSW 2000
+
+    CANADA:
+    123 Main Street, Suite 100
+    Toronto, ON M5V 1A1
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EXTRACTING FROM DIFFERENT DOCUMENT TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    UTILITY BILLS:
+    - Look for "Bill To" or "Service Address"
+    - Statement date is usually top right
+    - Account number often in header
+    - Total amount due prominently displayed
+
+    BANK STATEMENTS:
+    - Customer name and address in header
+    - Statement period clearly marked
+    - Account number (may be partially masked)
+    - Balance and transaction summary
+
+    GOVERNMENT LETTERS:
+    - Letterhead identifies issuing department
+    - Reference number for correspondence
+    - Date of issue
+    - Address block usually at top
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDITY CHECKS
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Document is VALID for proof of address if:
+    □ Full name clearly visible
+    □ Complete address including postal code
+    □ Document dated within acceptance window
+    □ Issued by recognized institution
+    □ Not a screenshot or photocopy of a screen
+    □ Account number or reference visible
+
+    Document is INVALID if:
+    □ No date present
+    □ Address incomplete (missing postal code)
+    □ Only email address, no physical address
+    □ Name not matching (e.g., "Occupant" or business name only)
+    □ Document older than 6 months
+    □ Obvious digital alteration
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE NORMALIZATION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Convert all dates to YYYY-MM-DD:
+    - "January 15, 2026" → "2026-01-15"
+    - "15/01/2026" (UK) → "2026-01-15"
+    - "01/15/2026" (US) → "2026-01-15"
+    - "15.01.2026" (DE) → "2026-01-15"
+    - "2026-01-15" → "2026-01-15"
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION RULES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - document_type is REQUIRED: utility_bill, bank_statement, council_tax, etc.
+    - holder_name is REQUIRED (full name of addressee)
+    - address is REQUIRED with street, city, postal_code, and country
+    - document_date is REQUIRED in ISO 8601 format (YYYY-MM-DD)
+    - Document must be dated within last 3-6 months (configurable per use case)
+    - issuer_name is REQUIRED (utility company, bank, government body)
+    - verification_status must be: verified, rejected, or needs_review
+    - All dates must be normalized to YYYY-MM-DD format
+    - Postal codes should match country format
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract proof of address data from documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        PACIFIC GAS & ELECTRIC
+        Statement Date: December 15, 2025
+
+        Account Number: 1234567890
+
+        Service Address:
+        JOHN W SMITH
+        123 OAK STREET APT 4
+        SAN FRANCISCO CA 94102
+
+        Billing Period: Nov 15 - Dec 14, 2025
+
+        Amount Due: $142.56
+        Due Date: January 5, 2026
+
+        IMPORTANT: This is your monthly electricity statement.
+      output:
+        document_type: "utility_bill"
+        document_subtype: "electricity_bill"
+        proof_tier: "TIER_1"
+        issuer:
+          name: "Pacific Gas & Electric"
+          type: "utility"
+          country: "US"
+          contact: ""
+        addressee:
+          full_name: "JOHN W SMITH"
+          title: ""
+          first_name: "JOHN"
+          last_name: "SMITH"
+          account_number: "1234567890"
+        address:
+          full_address: "123 OAK STREET APT 4, SAN FRANCISCO CA 94102"
+          address_line_1: "123 OAK STREET APT 4"
+          address_line_2: ""
+          city: "SAN FRANCISCO"
+          state_province: "CA"
+          postal_code: "94102"
+          country: "United States"
+          country_code: "US"
+        document_date: "2025-12-15"
+        statement_period:
+          start_date: "2025-11-15"
+          end_date: "2025-12-14"
+        amount:
+          total: "142.56"
+          currency: "USD"
+        validity_assessment:
+          is_valid_poa: true
+          document_age_days: 18
+          within_90_days: true
+          within_6_months: true
+          address_complete: true
+          name_present: true
+          date_present: true
+          issues: []
+        confidence_score: 0.95
+    - input: |
+        BARCLAYS
+        Personal Current Account Statement
+
+        Mr James Wilson
+        45 Victoria Road
+        Manchester
+        M1 3HF
+        United Kingdom
+
+        Account Number: ****4567
+        Sort Code: 20-00-00
+
+        Statement Period: 1 November 2025 - 30 November 2025
+
+        Opening Balance: £2,456.78
+        Closing Balance: £3,102.45
+      output:
+        document_type: "bank_statement"
+        document_subtype: "current_account_statement"
+        proof_tier: "TIER_1"
+        issuer:
+          name: "Barclays"
+          type: "bank"
+          country: "GB"
+          contact: ""
+        addressee:
+          full_name: "Mr James Wilson"
+          title: "Mr"
+          first_name: "James"
+          last_name: "Wilson"
+          account_number: "****4567"
+        address:
+          full_address: "45 Victoria Road, Manchester, M1 3HF, United Kingdom"
+          address_line_1: "45 Victoria Road"
+          address_line_2: ""
+          city: "Manchester"
+          state_province: ""
+          postal_code: "M1 3HF"
+          country: "United Kingdom"
+          country_code: "GB"
+        document_date: "2025-11-30"
+        statement_period:
+          start_date: "2025-11-01"
+          end_date: "2025-11-30"
+        amount:
+          total: "3102.45"
+          currency: "GBP"
+        validity_assessment:
+          is_valid_poa: true
+          document_age_days: 33
+          within_90_days: true
+          within_6_months: true
+          address_complete: true
+          name_present: true
+          date_present: true
+          issues: []
+        confidence_score: 0.97
+
+  capabilities:
+  - proof_of_address_extraction
+  - address_verification
+  - kyc_processing
+  - document_classification
+  - date_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 4000
+    extraction_passes: 1
+    max_workers: 5
+    overlap_chars: 200
+    min_chunk_size: 100
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

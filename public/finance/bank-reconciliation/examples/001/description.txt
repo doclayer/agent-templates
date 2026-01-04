@@ -1,0 +1,1 @@
+Monthly operating account reconciliation with outstanding checks, deposits in transit, and timing differences. Demonstrates reconciliation of bank balance to book balance with identification of discrepancies.

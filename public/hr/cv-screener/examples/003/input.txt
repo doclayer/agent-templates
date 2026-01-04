@@ -1,0 +1,63 @@
+CURRICULUM VITAE / LEBENSLAUF
+
+[NOTE: Document partially in German with English translation incomplete]
+
+Persoenliche Daten / Personal Information:
+Name: Dr.-Ing. Hans-Peter Mueller-Schmidt
+Geburtsdatum: 15. Maerz 1975
+[Birthdate format: DD. Month YYYY - German style]
+Staatsangehoerigkeit: Deutsch/German
+Wohnort: [REDACTED FOR PRIVACY]
+
+Kontakt:
+E-Mail: hp.mueller-schmidt@email [incomplete - domain missing]
+Telefon: +49 [REDACTED]
+
+BERUFSERFAHRUNG / PROFESSIONAL EXPERIENCE
+
+[GAP: No employment listed 2019-2021 - Career break for personal reasons]
+
+2021 - Gegenwart (Present)
+Senior Entwickler / Senior Developer
+TechFirma GmbH, Munchen
+- Leitung eines Teams von 5 Entwicklern
+- [Additional responsibilities listed in German only]
+
+2015 - 2018
+[Company name illegible/partially visible]
+Software Architekt
+- Enterprise solutions development
+- Duration unclear due to document damage
+
+2008 - 2015
+Junior to Mid-Level Developer
+Various contracts (details not provided)
+
+Pre-2008: Student positions only
+
+AUSBILDUNG / EDUCATION
+
+2002 - 2008
+Technische Universitaet Muenchen
+Dr.-Ing. (Doctorate in Engineering) - Informatik/Computer Science
+[Note: German doctorate equivalent to PhD]
+
+1995 - 2002
+Diplom-Informatiker (equiv. MSc Computer Science)
+Universitaet Stuttgart
+Thesis: [Title in German, not translated]
+
+QUALIFIKATIONEN / SKILLS
+
+Programmiersprachen: Java, C++, Python (selbststaendig erlernt/self-taught)
+Frameworks: Spring, Hibernate, [list continues but cut off]
+Sprachen/Languages: Deutsch (Muttersprache), English (B2/C1 unclear), Franzoesisch (Grundkenntnisse)
+
+CERTIFICATIONS:
+- AWS Solutions Architect [year not specified]
+- [Additional certifications listed but dates missing]
+
+[Document appears to be a scan with some text cut off at margins]
+[Signature present but name partially visible]
+
+Note: This CV was translated from German original. Some information may be approximate or incomplete due to translation.

@@ -1,0 +1,1 @@
+Example demonstrating extraction of interest income from Form 1099-INT. Captures interest from savings accounts, bonds, and certificates of deposit for gross income calculation.

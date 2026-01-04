@@ -1,0 +1,64 @@
+PINNACLE SYSTEMS CORPORATION
+CONSOLIDATED STATEMENTS OF OPERATIONS
+For the Three Months Ended September 30, 2024 and 2023
+(Unaudited, in thousands except per share data)
+
+                                            Three Months Ended
+                                              September 30,
+                                            2024          2023        Change
+                                          --------      --------      ------
+NET REVENUES
+  Product revenue                        $ 425,000     $ 385,000       10.4%
+  Service revenue                          175,000       155,000       12.9%
+                                          --------      --------
+    Total net revenues                     600,000       540,000       11.1%
+
+COST OF REVENUES
+  Cost of product revenue                  212,500       200,200        6.1%
+  Cost of service revenue                   70,000        65,100        7.5%
+                                          --------      --------
+    Total cost of revenues                 282,500       265,300        6.5%
+
+GROSS PROFIT                               317,500       274,700       15.6%
+  Gross margin                              52.9%         50.9%
+
+OPERATING EXPENSES
+  Research and development                  72,000        63,000       14.3%
+  Sales and marketing                       90,000        81,000       11.1%
+  General and administrative                42,000        37,800       11.1%
+  Depreciation and amortization             18,000        16,200       11.1%
+                                          --------      --------
+    Total operating expenses               222,000       198,000       12.1%
+
+OPERATING INCOME                            95,500        76,700       24.5%
+  Operating margin                          15.9%         14.2%
+
+OTHER INCOME (EXPENSE)
+  Interest income                            3,500         2,800       25.0%
+  Interest expense                          (8,500)       (9,200)      -7.6%
+  Other income, net                          1,200           800       50.0%
+                                          --------      --------
+    Total other expense, net                (3,800)       (5,600)     -32.1%
+
+INCOME BEFORE INCOME TAXES                  91,700        71,100       29.0%
+
+PROVISION FOR INCOME TAXES                  22,925        17,775       29.0%
+  Effective tax rate                        25.0%         25.0%
+
+NET INCOME                               $  68,775     $  53,325       29.0%
+                                          ========      ========
+
+EARNINGS PER SHARE
+  Basic                                  $    1.38     $    1.10       25.5%
+  Diluted                                $    1.35     $    1.07       26.2%
+
+WEIGHTED AVERAGE SHARES OUTSTANDING
+  Basic                                     50,000        48,500
+  Diluted                                   51,000        49,800
+
+Supplemental Information:
+  EBITDA                                 $ 113,500     $  92,900       22.2%
+  EBITDA margin                             18.9%         17.2%
+  Free cash flow                         $  85,200     $  68,400       24.6%
+
+See accompanying notes to unaudited condensed consolidated financial statements.

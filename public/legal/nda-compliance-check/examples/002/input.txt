@@ -1,0 +1,70 @@
+MUTUAL CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT
+
+Effective Date: March 1, 2024
+
+PARTIES:
+1. ACME PHARMACEUTICALS, INC. ("ACME"), a corporation organized under the laws of New Jersey, USA
+2. BIOTECH INNOVATIONS LTD. ("BioTech"), a company incorporated in the United Kingdom
+3. RESEARCH PARTNERS AG ("Research Partners"), a company organized under the laws of Switzerland
+
+RECITALS:
+The Parties wish to explore a potential joint venture for the development of novel therapeutic compounds (the "Purpose") and in connection therewith, may disclose to each other certain confidential and proprietary information.
+
+AGREEMENT:
+
+1. CONFIDENTIAL INFORMATION
+For purposes of this Agreement, "Confidential Information" means any and all information, data, or materials disclosed by any Party to any other Party, including without limitation:
+- Research data and clinical trial results
+- Drug formulations and manufacturing processes
+- Patent applications and intellectual property strategies
+- Financial terms and business valuations
+- Regulatory submissions and correspondence
+
+Information need not be marked to be considered Confidential Information.
+
+2. PERMITTED DISCLOSURES
+A Receiving Party may disclose Confidential Information:
+(a) To its directors, officers, employees, and professional advisors who need to know such information for the Purpose
+(b) As required by applicable law, regulation, or legal process
+(c) To regulatory authorities as necessary for drug development activities
+
+3. TERM
+This Agreement shall remain in effect for a period of seven (7) years from the Effective Date.
+
+4. POST-TERMINATION OBLIGATIONS
+The confidentiality obligations under this Agreement shall continue indefinitely for trade secrets and for a period of ten (10) years following termination for all other Confidential Information.
+
+5. RETURN OR DESTRUCTION
+Upon termination or expiration of this Agreement, or upon written request, each Party shall return or destroy all tangible embodiments of the other Parties' Confidential Information.
+
+6. NO LICENSE
+Nothing in this Agreement grants any license or rights to any Party's intellectual property, patents, trademarks, or copyrights.
+
+7. NON-COMPETE
+During the term of this Agreement and for a period of two (2) years thereafter, no Party shall engage in any business that directly competes with the joint venture activities contemplated herein.
+
+8. ANTI-ASSIGNMENT
+This Agreement may not be assigned by any Party without the prior written consent of all other Parties.
+
+9. REMEDIES
+In the event of any breach or threatened breach of this Agreement, the non-breaching Party(ies) shall be entitled to seek specific performance and injunctive relief, without the necessity of proving actual damages.
+
+10. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement shall be governed by the laws of England and Wales. Any disputes shall be resolved by arbitration under the ICC Rules in London.
+
+11. ENTIRE AGREEMENT
+This Agreement constitutes the entire understanding between the Parties concerning the subject matter hereof.
+
+SIGNATURES:
+
+ACME PHARMACEUTICALS, INC.
+_______________________
+Dr. Elizabeth Warren, CEO
+
+BIOTECH INNOVATIONS LTD.
+_______________________
+James Morrison, Managing Director
+
+RESEARCH PARTNERS AG
+_______________________
+Dr. Hans Mueller, Vorstand

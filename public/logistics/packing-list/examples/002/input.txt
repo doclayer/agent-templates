@@ -1,0 +1,177 @@
+PACKING LIST
+
+Document No: PL-2024-MX-45892
+Date: December 10, 2024
+
+EXPORTER
+Autopartes Precision S.A. de C.V.
+Av. Industrial Norte 2500
+Parque Industrial Queretaro
+Queretaro, QRO 76220
+Mexico
+RFC: APR180215M9A
+Contact: Carlos Hernandez
+Tel: +52 442 295 8800
+Email: exports@autopartesprecision.mx
+
+IMPORTER
+Midwest Automotive Parts Inc.
+8900 W Industrial Drive
+Milwaukee, WI 53224
+United States
+EIN: 39-1987654
+Contact: John Stevens
+Tel: +1 414 555 8200
+Email: receiving@midwestauto.com
+
+DOCUMENT REFERENCES
+Commercial Invoice: AP-INV-2024-45892
+Invoice Date: December 10, 2024
+Purchase Order: MAP-PO-2024-9821
+Customer Reference: MIDWEST-DEC-2024
+AWB Number: 838-12345678
+Carrier: UPS Freight
+
+SHIPPING MARKS
+┌─────────────────────────────┐
+│   MIDWEST AUTOMOTIVE        │
+│   MILWAUKEE, WI USA         │
+│   PO# MAP-PO-2024-9821      │
+│   PRODUCT OF MEXICO         │
+│   PALLET __/6               │
+│   GROSS: ___ LBS            │
+│   NET: ___ LBS              │
+└─────────────────────────────┘
+
+PALLET BREAKDOWN
+
+PALLET 1/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-001
+Cartons on Pallet: 12 (C/NO. 1-12)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 1-4    | BP-2024-FR-LH | Brake Pad Set - Front Left    | 50   | SET  |
+| 5-8    | BP-2024-FR-RH | Brake Pad Set - Front Right   | 50   | SET  |
+| 9-12   | BP-2024-RR    | Brake Pad Set - Rear          | 50   | SET  |
+Pallet Net Weight: 180 KG / 397 LBS
+Pallet Gross Weight: 210 KG / 463 LBS
+Pallet Dimensions: 120 x 100 x 95 CM (47" x 39" x 37")
+Pallet Volume: 1.14 CBM
+
+PALLET 2/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-002
+Cartons on Pallet: 10 (C/NO. 13-22)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 13-17  | RT-2024-STD   | Brake Rotor - Standard 12"    | 40   | PCS  |
+| 18-22  | RT-2024-PRM   | Brake Rotor - Premium 12.5"   | 30   | PCS  |
+Pallet Net Weight: 285 KG / 628 LBS
+Pallet Gross Weight: 320 KG / 705 LBS
+Pallet Dimensions: 120 x 100 x 80 CM (47" x 39" x 31")
+Pallet Volume: 0.96 CBM
+
+PALLET 3/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-003
+Cartons on Pallet: 8 (C/NO. 23-30)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 23-26  | SC-2024-FR    | Shock Absorber - Front         | 32   | PCS  |
+| 27-30  | SC-2024-RR    | Shock Absorber - Rear          | 32   | PCS  |
+Pallet Net Weight: 145 KG / 320 LBS
+Pallet Gross Weight: 175 KG / 386 LBS
+Pallet Dimensions: 120 x 100 x 70 CM (47" x 39" x 28")
+Pallet Volume: 0.84 CBM
+
+PALLET 4/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-004
+Cartons on Pallet: 15 (C/NO. 31-45)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 31-40  | BJ-2024-UPR  | Ball Joint - Upper             | 100  | PCS  |
+| 41-45  | BJ-2024-LWR  | Ball Joint - Lower             | 50   | PCS  |
+Pallet Net Weight: 95 KG / 209 LBS
+Pallet Gross Weight: 125 KG / 276 LBS
+Pallet Dimensions: 120 x 100 x 85 CM (47" x 39" x 33")
+Pallet Volume: 1.02 CBM
+
+PALLET 5/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-005
+Cartons on Pallet: 12 (C/NO. 46-57)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 46-51  | TRE-2024-IN  | Tie Rod End - Inner            | 60   | PCS  |
+| 52-57  | TRE-2024-OUT | Tie Rod End - Outer            | 60   | PCS  |
+Pallet Net Weight: 75 KG / 165 LBS
+Pallet Gross Weight: 100 KG / 220 LBS
+Pallet Dimensions: 120 x 100 x 75 CM (47" x 39" x 30")
+Pallet Volume: 0.90 CBM
+
+PALLET 6/6
+Pallet Type: Standard (48" x 40")
+Pallet Number: PLT-006
+Cartons on Pallet: 8 (C/NO. 58-65)
+Contents:
+| Carton | Part Number    | Description                    | Qty  | Unit |
+|--------|----------------|--------------------------------|------|------|
+| 58-61  | CA-2024-FR   | Control Arm - Front            | 24   | PCS  |
+| 62-65  | CA-2024-RR   | Control Arm - Rear             | 24   | PCS  |
+Pallet Net Weight: 135 KG / 298 LBS
+Pallet Gross Weight: 165 KG / 364 LBS
+Pallet Dimensions: 120 x 100 x 90 CM (47" x 39" x 35")
+Pallet Volume: 1.08 CBM
+
+ITEM SUMMARY
+| Part Number    | Description                    | Total Qty | Unit | Origin | HS Code      |
+|----------------|--------------------------------|-----------|------|--------|--------------|
+| BP-2024-FR-LH  | Brake Pad Set - Front Left    | 200       | SET  | MX     | 8708.30.5000 |
+| BP-2024-FR-RH  | Brake Pad Set - Front Right   | 200       | SET  | MX     | 8708.30.5000 |
+| BP-2024-RR     | Brake Pad Set - Rear          | 200       | SET  | MX     | 8708.30.5000 |
+| RT-2024-STD    | Brake Rotor - Standard 12"    | 200       | PCS  | MX     | 8708.30.5000 |
+| RT-2024-PRM    | Brake Rotor - Premium 12.5"   | 150       | PCS  | MX     | 8708.30.5000 |
+| SC-2024-FR     | Shock Absorber - Front        | 128       | PCS  | MX     | 8708.80.6590 |
+| SC-2024-RR     | Shock Absorber - Rear         | 128       | PCS  | MX     | 8708.80.6590 |
+| BJ-2024-UPR    | Ball Joint - Upper            | 400       | PCS  | MX     | 8708.80.9000 |
+| BJ-2024-LWR    | Ball Joint - Lower            | 250       | PCS  | MX     | 8708.80.9000 |
+| TRE-2024-IN    | Tie Rod End - Inner           | 300       | PCS  | MX     | 8708.94.7500 |
+| TRE-2024-OUT   | Tie Rod End - Outer           | 300       | PCS  | MX     | 8708.94.7500 |
+| CA-2024-FR     | Control Arm - Front           | 96        | PCS  | MX     | 8708.80.6510 |
+| CA-2024-RR     | Control Arm - Rear            | 96        | PCS  | MX     | 8708.80.6510 |
+
+GRAND TOTALS
+Total Pallets: 6
+Total Cartons: 65
+Total Net Weight: 915 KG / 2,017 LBS
+Total Gross Weight: 1,095 KG / 2,414 LBS
+Weight Unit: KG (LBS shown for reference)
+Total Volume: 5.94 CBM / 210 CFT
+Total Line Items: 13
+Total Pieces: 2,648
+
+WEIGHT CERTIFICATE
+Certified By: SGS Mexico
+Certificate Number: SGS-MX-2024-WC-78945
+Weighing Date: December 10, 2024
+Certified Gross Weight: 1,095 KG
+
+PACKING NOTES
+- All brake components packed with anti-corrosion paper
+- Heavy items (rotors, control arms) placed at bottom of pallets
+- Pallets stretch-wrapped with 4 corner protectors
+- USMCA Certificate of Origin: Attached
+
+Prepared By: Maria Garcia
+Position: Export Documentation Supervisor
+Date: December 10, 2024
+Signature: [SIGNED]
+
+For Autopartes Precision S.A. de C.V.

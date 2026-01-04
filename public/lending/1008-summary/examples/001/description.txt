@@ -1,0 +1,1 @@
+Loan transmittal summary for purchase transaction with married borrowers and property details. Demonstrates extraction of lender identification, borrower info, and loan transaction details.

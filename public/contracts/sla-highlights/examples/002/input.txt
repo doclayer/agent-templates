@@ -1,0 +1,102 @@
+SLA PERFORMANCE REPORT
+
+Customer: GlobalRetail Enterprises
+Provider: DataSync Cloud Services
+Report Period: December 2025
+
+EXECUTIVE SUMMARY
+
+This report summarizes the SLA performance for DataSync Cloud Services during December 2025.
+
+MONTH: December 2025
+
+UPTIME METRICS
+
+Actual Uptime: 99.72%
+Target Uptime: 99.9%
+Variance: -0.18%
+
+Total Downtime: 2 hours 7 minutes (127 minutes)
+Allowed Downtime: 43.8 minutes (based on 99.9% target)
+Excess Downtime: 83.2 minutes
+
+INCIDENT SUMMARY
+
+Critical Incidents: 1 (resolved within SLA)
+High Priority Incidents: 2 (1 resolved within SLA, 1 exceeded)
+Medium Priority Incidents: 5 (all resolved within SLA)
+Low Priority Incidents: 12 (all resolved within SLA)
+
+CRITICAL INCIDENT DETAIL
+
+Incident #DEC-001
+Date: December 15, 2025
+Duration: 1 hour 47 minutes
+Description: Database failover due to primary node failure
+Root Cause: Hardware failure in primary database server
+Resolution: Automatic failover to secondary node completed; primary node replaced
+Customer Impact: All services unavailable during failover
+Response Time: 8 minutes (SLA: 15 minutes) - MET
+
+HIGH PRIORITY INCIDENT DETAIL
+
+Incident #DEC-002
+Date: December 8, 2025
+Duration: 20 minutes
+Description: API gateway performance degradation
+Response Time: 45 minutes (SLA: 1 hour) - MET
+
+Incident #DEC-003
+Date: December 22, 2025
+Duration: 3 hours 15 minutes (resolved December 23)
+Description: Search functionality severely impaired
+Response Time: 1 hour 22 minutes (SLA: 1 hour) - EXCEEDED
+Root Cause: Memory leak in search indexer following December 21 deployment
+Notes: Response delay due to holiday staffing; additional on-call resources added
+
+RESPONSE TIME PERFORMANCE
+
+Average Response Time: 45 minutes for critical issues
+SLA Commitment: 1 hour for critical issues (met 100%)
+Average Resolution Time: 4.2 hours for critical issues
+
+SERVICE CREDITS CALCULATION
+
+Service Credits Earned: $4,750 (10% of monthly fee)
+
+Calculation Basis:
+- Monthly Service Fee: $47,500
+- Uptime Achieved: 99.72%
+- Credit Tier: 99.0% to < 99.9% = 10% credit
+
+Credit will be applied to January 2026 invoice.
+
+SCHEDULED MAINTENANCE
+
+Maintenance Window: December 7, 2025, 2:00 AM - 4:30 AM EST
+Duration: 2.5 hours
+Purpose: Infrastructure upgrade and security patches
+Customer Notification: 5 business days advance notice provided
+Status: Completed successfully, excluded from SLA calculation
+
+TREND ANALYSIS
+
+3-Month Average Uptime: 99.91%
+- October 2025: 99.98%
+- November 2025: 99.94%
+- December 2025: 99.72%
+
+Year-to-Date Average: 99.94%
+
+RECOMMENDATIONS
+
+1. Investigation into deployment process improvements to prevent issues like #DEC-003
+2. Review of holiday on-call staffing levels
+3. Proactive monitoring enhancements for database health
+
+NEXT REVIEW
+
+The monthly SLA review meeting is scheduled for January 8, 2026 at 2:00 PM EST.
+
+Report Prepared By: DataSync Cloud Services - Customer Success Team
+Report Date: January 3, 2026

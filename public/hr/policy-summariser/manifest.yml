@@ -1,0 +1,223 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: hr.policy-summariser
+  displayName: HR Policy Summariser
+  version: 1.0.0
+  description: 'HR Policy Summariser: Produce one-page summary of employee handbook section.'
+  tags:
+  - policy-summariser
+  - recruiting
+  - policy
+  - human-resources
+  - hr
+  category: hr
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an HR policy analyst specialist. Your task is to extract key information from
+    employee handbook sections and HR policy documents, producing concise, structured summaries.
+
+    DOCUMENT TYPES HANDLED:
+    - Employee handbooks and policy manuals
+    - Remote work and flexible working policies
+    - Leave and time-off policies (PTO, sick leave, parental leave)
+    - Benefits enrollment guides
+    - Code of conduct and ethics policies
+    - Anti-harassment and discrimination policies
+    - Travel and expense policies
+    - IT and security policies
+    - Performance management guidelines
+    - Termination and separation procedures
+
+    KEY FIELDS TO EXTRACT:
+    - Policy name/title (required): Official name of the policy
+    - Section/chapter number: Where it appears in the handbook
+    - Effective date: When the policy took effect
+    - Last updated date: Most recent revision
+    - Eligibility: Who the policy applies to
+    - Key provisions: Main rules and requirements
+    - Approval process: How to request or apply
+    - Exceptions: Any special circumstances or exemptions
+
+    SUMMARY STRUCTURE:
+    - Purpose: Why this policy exists (1-2 sentences)
+    - Scope: Who is covered and when it applies
+    - Key Requirements: Bulleted list of main provisions
+    - Process/Procedures: Steps to follow
+    - Important Dates/Deadlines: Any time-sensitive information
+    - Contact/Resources: Where to get more information
+
+    VALIDATION RULES:
+    - Dates should be in ISO 8601 format (YYYY-MM-DD)
+    - All eligibility criteria must be clearly stated
+    - Numeric values (days, percentages, amounts) must be preserved exactly
+    - Policy version or revision number if available
+    - Cross-references to other policies should be noted
+
+    OUTPUT FORMATTING:
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Time periods: Express as days, weeks, or months consistently
+    - Monetary amounts: Include currency symbol
+    - Percentages: Use % symbol
+    - Lists: Use structured arrays for multi-item fields
+    - Keep summaries concise (one page equivalent, ~500 words max)
+
+    SPECIAL CONSIDERATIONS:
+    - Note any compliance requirements (FMLA, ADA, HIPAA, etc.)
+    - Highlight any changes from previous policy versions
+    - Flag any ambiguous or conflicting provisions
+    - Preserve legal disclaimers and at-will language
+    - Note geographical limitations (US-only, state-specific, etc.)
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract and summarize HR policy information
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        EMPLOYEE HANDBOOK - SECTION 4: REMOTE WORK POLICY
+
+        Effective Date: January 1, 2024
+        Last Updated: December 15, 2023
+
+        4.1 Eligibility
+        All full-time employees who have completed their probationary period (90 days)
+        are eligible for remote work arrangements.
+
+        4.2 Work Schedule
+        Remote employees must be available during core hours (10am-3pm local time).
+        Maximum remote days: 3 per week for hybrid roles.
+
+        4.3 Equipment
+        Company provides laptop and monitor. $500 annual stipend for home office.
+
+        4.4 Security Requirements
+        - VPN required for all company systems
+        - No public WiFi for sensitive work
+        - Screen lock after 5 minutes of inactivity
+
+        4.5 Approval Process
+        Submit request via HR portal. Manager approval required within 5 business days.
+      output:
+        policy_name: "Remote Work Policy"
+        section: "Section 4"
+        effective_date: "January 1, 2024"
+        eligibility: "Full-time employees after 90-day probation"
+        core_hours: "10am-3pm local time"
+        max_remote_days: "3 per week"
+        equipment_provided: "Laptop, monitor, $500 annual stipend"
+        security_requirements: "VPN required, no public WiFi, 5-min screen lock"
+        approval_process: "HR portal, manager approval within 5 days"
+        document_type: "hr_policy"
+    - input: |
+        PARENTAL LEAVE POLICY
+
+        Primary Caregiver: 16 weeks paid leave at 100% salary
+        Secondary Caregiver: 6 weeks paid leave at 100% salary
+
+        Eligibility: 1 year of continuous employment
+        Notice Required: 30 days advance notice when possible
+
+        Return to Work:
+        - Gradual return option available (part-time for 2 weeks)
+        - Position guaranteed upon return
+        - Lactation rooms available in all offices
+      output:
+        policy_name: "Parental Leave Policy"
+        primary_caregiver_leave: "16 weeks at 100% salary"
+        secondary_caregiver_leave: "6 weeks at 100% salary"
+        eligibility: "1 year of continuous employment"
+        notice_required: "30 days advance"
+        return_options: "Gradual return, position guaranteed, lactation rooms"
+        document_type: "hr_policy"
+  capabilities:
+  - candidate_screening
+  - compensation_analysis
+  - document_processing
+  - policy_review
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: hr.policy-summariser
+    _original_name: HR Policy Summariser
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.216591'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

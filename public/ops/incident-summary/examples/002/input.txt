@@ -1,0 +1,77 @@
+SLACK EXPORT - #incident-api-slowdown-20250320
+Channel: incident-response
+Date: March 20, 2025
+
+[09:15:33] @datadog-alerts
+WARNING: API Gateway P99 latency > 2s (current: 3.4s)
+Service: api-gateway-prod
+Region: us-east-1
+
+[09:16:45] @james.park
+Looking into this. Anyone else seeing slowness?
+
+[09:17:22] @sarah.chen
+Yes, customer complaints coming in about slow load times.
+
+[09:18:30] @james.park
+Taking IC. @sarah.chen can you track customer impact?
+I'll dig into the infrastructure side.
+
+[09:20:15] @james.park
+CPU on api-gateway pods looks normal. Memory is fine.
+Checking downstream services.
+
+[09:23:44] @james.park
+Found something. search-service is showing high latency.
+P99 went from 200ms to 2.8s starting around 09:10.
+
+[09:25:12] @alex.kumar
+I'm from search team. We deployed a new version at 09:05.
+Could be related?
+
+[09:26:30] @james.park
+@alex.kumar What changed in that deployment?
+
+[09:27:45] @alex.kumar
+Added a new search ranking algorithm. It's supposed to improve relevance but might be more compute intensive.
+
+[09:29:00] @james.park
+Let's rollback to be safe. Customer impact is growing.
+
+[09:30:15] @sarah.chen
+Customer update: Support queue up 40%. Getting reports of timeouts on product search and checkout pages.
+
+[09:31:22] @alex.kumar
+Starting rollback now. ETA 5 minutes for deployment.
+
+[09:36:48] @alex.kumar
+Rollback complete. Previous version deployed.
+
+[09:38:20] @james.park
+Latency improving. P99 down to 800ms.
+
+[09:42:15] @datadog-alerts
+INFO: API Gateway P99 latency normalized (current: 180ms)
+
+[09:43:30] @james.park
+Incident resolved. Search service rollback fixed the latency issue.
+
+Summary:
+- Duration: ~27 minutes
+- Impact: Degraded performance on search and checkout
+- Cause: New search ranking algorithm was too compute-intensive
+
+[09:45:00] @sarah.chen
+Customer impact final numbers:
+- 342 support tickets during incident
+- Estimated 5,000 users experienced slowness
+- 3 enterprise customers reached out directly
+
+[09:47:00] @james.park
+Action items:
+1. Search team to performance test new algorithm before next deploy
+2. Add latency-based canary deployment for search-service
+3. Create runbook for search-service performance issues
+4. Review deployment schedule - avoid peak hours
+
+Closing incident. PIR scheduled for Monday.

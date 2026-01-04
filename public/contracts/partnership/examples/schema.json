@@ -1,0 +1,333 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "entity_name",
+    "partners"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "partnership_agreement",
+      "description": "Document type"
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": [
+        "general_partnership",
+        "limited_partnership",
+        "llc",
+        "joint_venture"
+      ],
+      "description": "Entity type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "entity_name": {
+      "type": "string",
+      "description": "Entity name"
+    },
+    "partners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "general",
+              "limited",
+              "managing_member",
+              "member"
+            ],
+            "description": "Type"
+          },
+          "ownership_percentage": {
+            "type": "string",
+            "description": "Ownership percentage"
+          },
+          "capital_contribution": {
+            "type": "string",
+            "description": "Capital contribution"
+          },
+          "voting_percentage": {
+            "type": "string",
+            "description": "Voting percentage"
+          }
+        }
+      },
+      "description": "Partners"
+    },
+    "purpose": {
+      "type": "object",
+      "properties": {
+        "business_purpose": {
+          "type": "string",
+          "description": "Business purpose"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        }
+      },
+      "description": "Purpose"
+    },
+    "capital": {
+      "type": "object",
+      "properties": {
+        "initial_capital": {
+          "type": "string",
+          "description": "Initial capital"
+        },
+        "additional_contributions": {
+          "type": "string",
+          "description": "Additional contributions"
+        },
+        "failure_to_contribute": {
+          "type": "string",
+          "description": "Failure to contribute"
+        },
+        "capital_accounts": {
+          "type": "string",
+          "description": "Capital accounts"
+        },
+        "interest_on_capital": {
+          "type": "string",
+          "description": "Interest on capital"
+        }
+      },
+      "description": "Capital"
+    },
+    "governance": {
+      "type": "object",
+      "properties": {
+        "management": {
+          "type": "string",
+          "enum": [
+            "Partner-managed",
+            "Manager-managed"
+          ],
+          "description": "Management"
+        },
+        "managing_partner": {
+          "type": "string",
+          "description": "Managing partner"
+        },
+        "voting_requirements": {
+          "type": "object",
+          "properties": {
+            "ordinary_matters": {
+              "type": "string",
+              "description": "Ordinary matters"
+            },
+            "major_decisions": {
+              "type": "string",
+              "description": "Major decisions"
+            }
+          },
+          "description": "Voting requirements"
+        },
+        "major_decisions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Major decisions"
+        },
+        "meetings": {
+          "type": "string",
+          "description": "Meetings"
+        },
+        "deadlock_resolution": {
+          "type": "string",
+          "description": "Deadlock resolution"
+        }
+      },
+      "description": "Governance"
+    },
+    "profit_loss": {
+      "type": "object",
+      "properties": {
+        "allocation": {
+          "type": "string",
+          "description": "Allocation"
+        },
+        "distributions": {
+          "type": "object",
+          "properties": {
+            "timing": {
+              "type": "string",
+              "description": "Timing"
+            },
+            "priority": {
+              "type": "string",
+              "description": "Priority"
+            },
+            "tax_distributions": {
+              "type": "boolean",
+              "description": "Tax distributions"
+            }
+          },
+          "description": "Distributions"
+        },
+        "draws": {
+          "type": "string",
+          "description": "Draws"
+        }
+      },
+      "description": "Profit loss"
+    },
+    "transfer_restrictions": {
+      "type": "object",
+      "properties": {
+        "transfer_prohibited": {
+          "type": "boolean",
+          "description": "Transfer prohibited"
+        },
+        "right_of_first_refusal": {
+          "type": "boolean",
+          "description": "Right of first refusal"
+        },
+        "tag_along": {
+          "type": "boolean",
+          "description": "Tag along"
+        },
+        "drag_along": {
+          "type": "boolean",
+          "description": "Drag along"
+        },
+        "permitted_transfers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Permitted transfers"
+        }
+      },
+      "description": "Transfer restrictions"
+    },
+    "withdrawal_exit": {
+      "type": "object",
+      "properties": {
+        "voluntary_withdrawal": {
+          "type": "string",
+          "description": "Voluntary withdrawal"
+        },
+        "expulsion": {
+          "type": "string",
+          "description": "Expulsion"
+        },
+        "buyout": {
+          "type": "object",
+          "properties": {
+            "trigger_events": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Trigger events"
+            },
+            "valuation_method": {
+              "type": "string",
+              "description": "Valuation method"
+            },
+            "payment_terms": {
+              "type": "string",
+              "description": "Payment terms"
+            }
+          },
+          "description": "Buyout"
+        },
+        "non_compete_on_exit": {
+          "type": "boolean",
+          "description": "Non compete on exit"
+        }
+      },
+      "description": "Withdrawal exit"
+    },
+    "dissolution": {
+      "type": "object",
+      "properties": {
+        "dissolution_events": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Dissolution events"
+        },
+        "winding_up": {
+          "type": "string",
+          "description": "Winding up"
+        },
+        "liquidation_priority": {
+          "type": "string",
+          "description": "Liquidation priority"
+        }
+      },
+      "description": "Dissolution"
+    },
+    "fiduciary_duties": {
+      "type": "object",
+      "properties": {
+        "duty_of_loyalty": {
+          "type": "boolean",
+          "description": "Duty of loyalty"
+        },
+        "duty_of_care": {
+          "type": "boolean",
+          "description": "Duty of care"
+        },
+        "competing_activities": {
+          "type": "string",
+          "description": "Competing activities"
+        }
+      },
+      "description": "Fiduciary duties"
+    },
+    "dispute_resolution": {
+      "type": "object",
+      "properties": {
+        "mediation": {
+          "type": "boolean",
+          "description": "Mediation"
+        },
+        "arbitration": {
+          "type": "boolean",
+          "description": "Arbitration"
+        },
+        "governing_law": {
+          "type": "string",
+          "description": "Governing law"
+        }
+      },
+      "description": "Dispute resolution"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "all_partners_signed": {
+          "type": "boolean",
+          "description": "All partners signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

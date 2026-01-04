@@ -1,0 +1,289 @@
+SYNDICATED TERM LOAN FACILITY AGREEMENT
+
+This Syndicated Term Loan Facility Agreement (this "Agreement") is dated as of November 1, 2025
+
+AMONG:
+
+(1) GREENTECH RENEWABLE ENERGY HOLDINGS LIMITED, a company incorporated in the Cayman Islands with registered number MC-123456 (the "Borrower");
+
+(2) THE FINANCIAL INSTITUTIONS listed in Schedule 1 (the "Original Lenders");
+
+(3) GLOBAL CAPITAL BANK, N.A. as facility agent (the "Facility Agent"); and
+
+(4) INTERNATIONAL TRUST COMPANY as security agent (the "Security Agent").
+
+RECITALS
+
+(A) The Borrower has requested a term loan facility in an aggregate principal amount of USD 750,000,000 (the "Facility").
+
+(B) The Lenders have agreed to provide the Facility on the terms and conditions set forth herein for the purpose of (i) refinancing existing indebtedness, (ii) funding capital expenditures for the Project, and (iii) general corporate purposes.
+
+(C) This financing is structured as a limited recourse project finance facility.
+
+OPERATIVE PROVISIONS
+
+1. DEFINITIONS AND INTERPRETATION
+
+"Applicable Margin" means:
+(a) for Tranche A Loans: SOFR + 2.75% per annum during the Construction Period, stepping down to SOFR + 2.25% after Commercial Operation Date; and
+(b) for Tranche B Loans: SOFR + 3.50% per annum.
+
+"Commercial Operation Date" or "COD" means the date on which the Project achieves commercial operations as certified by the Independent Engineer.
+
+"Debt Service Coverage Ratio" or "DSCR" means [Formula intentionally omitted - see Annex B]
+
+"Event of Default" means any event or circumstance specified as such in Clause 22.
+
+"Limited Recourse" means recourse against the Borrower and the Collateral only, with no recourse against the Sponsors or their other assets except as expressly provided in the Completion Guarantee.
+
+"Project" means the 500 MW offshore wind farm to be constructed in [Location TBD] pursuant to the Project Documents.
+
+"Secured Obligations" means all present and future obligations of the Borrower to the Finance Parties under or in connection with the Finance Documents.
+
+2. THE FACILITY
+
+2.1 Commitment
+
+Subject to the terms of this Agreement, each Lender agrees to make available to the Borrower its Commitment as follows:
+
+                                        Commitment
+Tranche A (Construction):              USD 500,000,000
+Tranche B (Term):                      USD 250,000,000
+                                       ---------------
+Total:                                 USD 750,000,000
+
+Tranche A Lenders:
+- Global Capital Bank, N.A.            USD 150,000,000 (30%)
+- Northern European Bank               USD 125,000,000 (25%)
+- Asia Pacific Finance Corporation     USD 100,000,000 (20%)
+- [Additional Lender TBD]              USD 125,000,000 (25%)
+
+Tranche B Lenders:
+- Infrastructure Fund Partners         USD 100,000,000 (40%)
+- Green Energy Credit Fund             USD  75,000,000 (30%)
+- [Mezzanine Lender TBD]              USD  75,000,000 (30%)
+
+2.2 Purpose
+
+The Borrower shall apply all amounts borrowed under:
+(a) Tranche A: solely towards Project construction costs as set forth in the Construction Budget (Annex C);
+(b) Tranche B: towards debt service reserve funding, contingency funding, and permitted capital expenditures.
+
+3. CONDITIONS PRECEDENT
+
+3.1 Conditions to Initial Drawdown
+
+The Lenders shall not be obliged to make any Loan available unless the Facility Agent has received all of the following in form and substance satisfactory to the Lenders:
+
+(a) Constitutional Documents: Certificate of incorporation, memorandum and articles of association of the Borrower and each Guarantor;
+
+(b) Corporate Authorizations: Board resolutions and officer certificates authorizing the execution of Finance Documents;
+
+(c) Legal Opinions: Legal opinions from counsel in:
+    (i) Cayman Islands (Borrower jurisdiction)
+    (ii) England (governing law)
+    (iii) [Host Country - TBD] (Project jurisdiction)
+    (iv) New York (Facility Agent jurisdiction);
+
+(d) Project Documents: Executed copies of:
+    (i) EPC Contract with Certified Construction Consortium [Draft pending]
+    (ii) O&M Agreement [Not yet negotiated]
+    (iii) Power Purchase Agreement with [Offtaker TBD] [Under negotiation]
+    (iv) Grid Connection Agreement [Pending regulatory approval]
+    (v) Lease or License for offshore site [Subject to government tender];
+
+(e) Insurance: Evidence of required insurances per Clause 19;
+
+(f) Environmental: Environmental and social impact assessment acceptable to Equator Principles Lenders [Assessment in progress];
+
+(g) Financial Model: Base Case Financial Model approved by the Lenders' Technical Advisor showing:
+    (i) Minimum DSCR of 1.35x during Operations Period
+    (ii) Minimum Loan Life Coverage Ratio of 1.40x
+    [Model under development - v0.7 currently under review];
+
+(h) Equity Contribution: Evidence that USD 250,000,000 in equity has been contributed to the Borrower by the Sponsors [Pending - current contributions: USD 75,000,000];
+
+(i) KYC Documentation: Completed know-your-customer documentation for all parties [Incomplete for 2 Lenders].
+
+3.2 Conditions to Each Drawdown
+
+Each Drawdown is subject to:
+(a) No Event of Default is continuing or would result from the proposed Drawdown;
+(b) The Repeating Representations are true and correct;
+(c) The requested Drawdown is within the approved Construction Budget; and
+(d) The Independent Engineer has certified that all prior Drawdowns have been applied in accordance with this Agreement.
+
+4. INTEREST
+
+4.1 Interest Rate
+
+Subject to Clause 4.3, the rate of interest on each Loan for each Interest Period is the percentage rate per annum equal to the Applicable Margin plus Term SOFR.
+
+4.2 Payment Dates
+
+Accrued interest is payable on the last day of each Interest Period, provided that:
+(a) During the Construction Period: interest may be capitalized and added to principal ("PIK Interest") subject to the PIK Cap of USD 50,000,000;
+(b) After COD: interest is payable in cash quarterly in arrears.
+
+4.3 Default Interest
+
+If the Borrower fails to pay any amount when due, interest shall accrue on the overdue amount at a rate equal to 2.00% per annum above the rate otherwise applicable.
+
+5. REPAYMENT
+
+5.1 Scheduled Repayment
+
+The Borrower shall repay the Loans in installments on each Repayment Date in accordance with the amortization schedule set forth in Schedule 2.
+
+[Note: Schedule 2 to be finalized based on final Financial Model]
+
+Indicative repayment profile:
+- Years 1-3 (Construction): No principal payments
+- Years 4-10: Quarterly payments, sculpted to DSCR of 1.35x
+- Final Maturity: 15 years from Financial Close
+
+5.2 Mandatory Prepayment
+
+The Borrower shall prepay the Loans upon:
+(a) Sale of Project or change of control;
+(b) Receipt of insurance proceeds exceeding USD 25,000,000 (subject to Reinstatement Account provisions);
+(c) Excess Cash Flow Sweep: 75% of Excess Cash Flow after COD;
+(d) Illegality affecting any Lender.
+
+6. SECURITY
+
+6.1 Transaction Security
+
+The Security Agent shall hold the following security on behalf of the Finance Parties:
+
+(a) Share Charge: First priority charge over 100% of the shares in the Borrower;
+
+(b) Project Accounts Security: Security over all Project Accounts including:
+    - Construction Account
+    - Revenue Account
+    - Debt Service Reserve Account (to be funded with 6 months debt service)
+    - Maintenance Reserve Account;
+
+(c) Assignment of Project Documents: Collateral assignment of the Borrower's rights under all material Project Documents;
+
+(d) Offshore Asset Security: [Structure to be confirmed - dependent on host country law];
+
+(e) Floating Charge: Floating charge over all present and future assets of the Borrower (to the extent permitted by applicable law).
+
+7. REPRESENTATIONS AND WARRANTIES
+
+The Borrower makes the representations and warranties set out in this Clause 7 on each Drawdown Date.
+
+7.1 [Standard representations including corporate existence, power, authorization, no conflicts, etc. - per LMA form]
+
+7.2 Environmental and Social
+
+The Borrower represents that:
+(a) No material Environmental Claim has been made against the Borrower or in respect of the Project;
+(b) The Project is being developed in compliance with the Equator Principles;
+(c) An Environmental and Social Management Plan has been adopted [ESMP in draft form].
+
+7.3 Sanctions
+
+The Borrower represents that neither it nor any of its directors, officers, or Affiliates is a Sanctioned Person or is located, organized, or resident in a Sanctioned Country. [Note: Sponsor affiliate in Russia divested in 2023 - confirmation pending]
+
+8. FINANCIAL COVENANTS
+
+8.1 Minimum DSCR
+
+From and after COD, the Borrower shall ensure that the Debt Service Coverage Ratio is not less than:
+(a) 1.20x (Lock-up Event trigger)
+(b) 1.10x (Event of Default trigger)
+
+Cure Right: Sponsors may cure a DSCR breach by contributing additional equity within 30 days.
+
+8.2 Reserve Account Funding
+
+The Debt Service Reserve Account shall be funded to an amount equal to 6 months of projected debt service at all times following COD.
+
+[Note: Reserve letter of credit acceptable as alternative - terms TBD]
+
+9. INFORMATION COVENANTS
+
+The Borrower shall provide:
+(a) Quarterly: Unaudited financial statements within 45 days of quarter-end;
+(b) Annually: Audited financial statements within 120 days of fiscal year-end;
+(c) Monthly during Construction: Construction progress reports from Independent Engineer;
+(d) Promptly: Notice of any Event of Default or Potential Event of Default.
+
+22. EVENTS OF DEFAULT
+
+22.1 The following are Events of Default:
+
+(a) Non-payment of principal when due (no grace period);
+(b) Non-payment of interest or fees (5 Business Day grace period);
+(c) Breach of financial covenants (subject to Cure Right);
+(d) Breach of other obligations (30 day cure period if capable of cure);
+(e) Cross-default to other Financial Indebtedness exceeding USD 10,000,000;
+(f) Insolvency, winding up, or similar proceedings;
+(g) Material Adverse Change;
+(h) Project abandonment or cessation of operations for 90 consecutive days;
+(i) Termination or material breach of any Material Project Document;
+(j) Environmental Claim exceeding USD 25,000,000;
+(k) Failure to achieve COD by the Longstop Date [Date TBD - indicatively 36 months from Financial Close].
+
+23. GOVERNING LAW AND JURISDICTION
+
+23.1 This Agreement is governed by English law.
+
+23.2 The courts of England shall have non-exclusive jurisdiction.
+
+23.3 The Borrower irrevocably appoints [Agent to be appointed] as its agent for service of process in England.
+
+SCHEDULE 1 - ORIGINAL LENDERS
+
+[To be completed at signing]
+
+SCHEDULE 2 - REPAYMENT SCHEDULE
+
+[To be inserted based on final Financial Model]
+
+ANNEX A - FORM OF DRAWDOWN REQUEST
+
+[Per LMA standard form]
+
+ANNEX B - FINANCIAL RATIO DEFINITIONS
+
+[Under negotiation]
+
+ANNEX C - CONSTRUCTION BUDGET
+
+[Subject to final EPC pricing]
+
+IN WITNESS WHEREOF the parties have executed this Agreement as of the date first written above.
+
+THE BORROWER
+
+GREENTECH RENEWABLE ENERGY HOLDINGS LIMITED
+
+By: _________________________
+Name: [To be confirmed]
+Title: Director
+
+
+THE FACILITY AGENT
+
+GLOBAL CAPITAL BANK, N.A.
+
+By: _________________________
+Name: [To be confirmed]
+Title: Authorized Signatory
+
+
+THE SECURITY AGENT
+
+INTERNATIONAL TRUST COMPANY
+
+By: _________________________
+Name: [To be confirmed]
+Title: [To be confirmed]
+
+
+THE ORIGINAL LENDERS
+
+[Signature pages to follow]

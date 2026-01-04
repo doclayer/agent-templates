@@ -1,0 +1,285 @@
+{
+  "document_type": "closing_disclosure",
+  "form_date": "2024-11-08",
+  "closing_date": "2024-11-15",
+  "disbursement_date": "2024-11-18",
+  "transaction_info": {
+    "transaction_type": "refinance",
+    "refinance_type": "cash_out",
+    "product": "Fixed Rate",
+    "loan_type": "conventional",
+    "loan_id": "CT-2024-445892"
+  },
+  "parties": {
+    "borrower": {
+      "name": "David Anthony Richardson",
+      "address": "3892 Oakwood Drive, Charlotte, NC 28226"
+    },
+    "seller": null,
+    "lender": {
+      "name": "SouthTrust Mortgage Corporation",
+      "nmls": "445678",
+      "address": "1200 Banking Center Blvd., Raleigh, NC 27601"
+    }
+  },
+  "property": {
+    "address": {
+      "street": "3892 Oakwood Drive",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28226"
+    },
+    "sale_price": null,
+    "appraised_value": "485000.00"
+  },
+  "loan_terms": {
+    "loan_amount": "363750.00",
+    "interest_rate": "7.125",
+    "monthly_pi": "2450.63",
+    "prepayment_penalty": false,
+    "balloon_payment": false
+  },
+  "projected_payments": {
+    "year_1_5": {
+      "principal_interest": "2450.63",
+      "mortgage_insurance": "0.00",
+      "escrow": "485.00",
+      "total_monthly": "2935.63"
+    },
+    "year_6_onwards": {
+      "principal_interest": "2450.63",
+      "mortgage_insurance": "0.00",
+      "escrow": "485.00",
+      "total_monthly": "2935.63"
+    },
+    "escrow_includes": {
+      "property_taxes": true,
+      "homeowners_insurance": true,
+      "flood_insurance": true
+    }
+  },
+  "costs_at_closing": {
+    "closing_costs": "11287.50",
+    "cash_to_close": "-47462.50"
+  },
+  "payoff_information": {
+    "existing_first_mortgage": {
+      "lender": "First Carolina Bank",
+      "account": "XXXX-4521",
+      "payoff_amount": "245892.33",
+      "per_diem_interest": "45.12",
+      "recording_info": "Mecklenburg County, Book 45892, Page 112",
+      "original_amount": "320000.00"
+    },
+    "existing_second_mortgage": {
+      "lender": "Regional Credit Union",
+      "account": "XXXX-8934",
+      "loan_type": "HELOC",
+      "payoff_amount": "52345.67",
+      "per_diem_interest": "12.85",
+      "recording_info": "Mecklenburg County, Book 48234, Page 445",
+      "credit_limit": "75000.00"
+    },
+    "total_payoffs": "298238.00"
+  },
+  "loan_costs_section_a": {
+    "origination_charges": {
+      "points": "3637.50",
+      "points_percent": "1.00",
+      "application_fee": "0.00",
+      "processing_fee": "450.00",
+      "underwriting_fee": "462.50",
+      "total": "4550.00"
+    }
+  },
+  "loan_costs_section_b": {
+    "services_borrower_did_not_shop": {
+      "appraisal_fee": "575.00",
+      "credit_report": "65.00",
+      "flood_determination": "20.00",
+      "flood_monitoring": "32.00",
+      "tax_monitoring": "78.00",
+      "tax_status_research": "65.00",
+      "title_insurance_lender": "440.00",
+      "total": "1275.00"
+    }
+  },
+  "loan_costs_section_c": {
+    "services_borrower_did_shop": {
+      "settlement_agent": "350.00",
+      "title_search": "250.00",
+      "total": "600.00"
+    }
+  },
+  "total_loan_costs": "6425.00",
+  "other_costs_section_e": {
+    "taxes_government_fees": {
+      "recording_fees": "125.00",
+      "transfer_taxes": "0.00",
+      "state_mortgage_tax": "287.50",
+      "total": "412.50"
+    }
+  },
+  "other_costs_section_f": {
+    "prepaids": {
+      "homeowners_insurance_premium": "0.00",
+      "insurance_months": "0",
+      "prepaid_interest": "923.52",
+      "prepaid_interest_per_day": "71.04",
+      "prepaid_interest_days": "13",
+      "property_taxes": "620.00",
+      "flood_insurance": "360.00",
+      "flood_escrow": "60.00",
+      "total": "2125.00"
+    }
+  },
+  "other_costs_section_g": {
+    "initial_escrow": {
+      "homeowners_insurance": "290.00",
+      "insurance_months_escrow": "2",
+      "property_taxes": "1240.00",
+      "tax_months_escrow": "4",
+      "aggregate_adjustment": "-5.00",
+      "total": "1525.00"
+    }
+  },
+  "other_costs_section_h": {
+    "other": {
+      "items": [
+        {
+          "description": "Subordination Fee",
+          "amount": "250.00",
+          "paid_to": "Regional Credit Union"
+        },
+        {
+          "description": "HELOC Payoff Processing Fee",
+          "amount": "150.00",
+          "paid_to": "Regional Credit Union"
+        },
+        {
+          "description": "Recording Release - 1st Mortgage",
+          "amount": "50.00",
+          "paid_to": "Mecklenburg County"
+        },
+        {
+          "description": "Recording Release - 2nd Mortgage",
+          "amount": "50.00",
+          "paid_to": "Mecklenburg County"
+        },
+        {
+          "description": "Overnight/Wire Fee",
+          "amount": "75.00",
+          "paid_to": "Carolina Title"
+        },
+        {
+          "description": "Document Preparation Fee",
+          "amount": "125.00",
+          "paid_to": "Carolina Title"
+        },
+        {
+          "description": "Notary Fee",
+          "amount": "100.00",
+          "paid_to": "Carolina Title"
+        }
+      ],
+      "total": "800.00"
+    }
+  },
+  "total_other_costs": "4862.50",
+  "total_closing_costs": "11287.50",
+  "lender_credits": "2500.00",
+  "closing_costs_less_credits": "8787.50",
+  "calculating_cash_to_close": {
+    "loan_amount": "363750.00",
+    "total_closing_costs": "11287.50",
+    "lender_credits": "2500.00",
+    "first_mortgage_payoff": "245892.33",
+    "second_mortgage_payoff": "52345.67",
+    "total_payoffs": "298238.00",
+    "net_proceeds_to_borrower": "54224.50",
+    "cash_to_close": "-8787.50"
+  },
+  "summaries_of_transactions": {
+    "borrower_transaction": {
+      "loan_amount": "363750.00",
+      "payoffs": "298238.00",
+      "first_mortgage_payoff": "245892.33",
+      "second_mortgage_payoff": "52345.67",
+      "total_closing_costs": "11287.50",
+      "lender_credit": "2500.00",
+      "net_funds_to_borrower": "54224.50",
+      "cash_to_close_from_borrower": "-8787.50"
+    }
+  },
+  "cash_out_details": {
+    "purpose_of_cash_out": [
+      "Debt consolidation",
+      "Home improvements",
+      "Emergency reserves"
+    ],
+    "net_cash_to_borrower": "54224.50",
+    "ltv_after_refinance": "75.00",
+    "equity_remaining": "121250.00"
+  },
+  "rescission_rights": {
+    "applies": true,
+    "rescission_period_start": "2024-11-15",
+    "rescission_period_end": "2024-11-19",
+    "reason": "Refinance of primary residence"
+  },
+  "loan_disclosures": {
+    "assumption": "not_allowed",
+    "demand_feature": false,
+    "late_payment_grace_period": "15",
+    "late_payment_fee": "5% of monthly principal and interest payment",
+    "negative_amortization": false,
+    "escrow_account": true,
+    "escrow_monthly": "485.00"
+  },
+  "apr": "7.312",
+  "total_interest_percent": "144.54",
+  "total_of_payments": "882226.80",
+  "finance_charge": "527264.30",
+  "amount_financed": "354962.50",
+  "contact_information": {
+    "lender": {
+      "name": "SouthTrust Mortgage Corporation",
+      "nmls": "445678",
+      "address": "1200 Banking Center Blvd., Raleigh, NC 27601",
+      "contact_name": "Patricia Morrison",
+      "contact_nmls": "567890",
+      "phone": "(919) 555-4500",
+      "email": "pmorrison@southtrustmtg.com"
+    },
+    "settlement_agent": {
+      "name": "Carolina Title Services",
+      "license": "NC-T-78945",
+      "address": "400 Trade Street, Charlotte, NC 28202"
+    }
+  },
+  "lien_releases": [
+    {
+      "position": "first",
+      "lender": "First Carolina Bank",
+      "original_amount": "320000.00",
+      "recording_info": "Mecklenburg County, Book 45892, Page 112",
+      "payoff_amount": "245892.33"
+    },
+    {
+      "position": "second",
+      "lender": "Regional Credit Union",
+      "loan_type": "HELOC",
+      "credit_limit": "75000.00",
+      "recording_info": "Mecklenburg County, Book 48234, Page 445",
+      "payoff_amount": "52345.67"
+    }
+  ],
+  "validation": {
+    "cd_le_comparison_complete": true,
+    "tolerances_met": true,
+    "dates_valid": true,
+    "calculations_correct": true,
+    "payoff_amounts_verified": true,
+    "rescission_period_disclosed": true
+  }
+}

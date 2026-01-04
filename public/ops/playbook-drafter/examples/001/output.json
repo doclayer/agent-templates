@@ -1,0 +1,12 @@
+{
+  "service_name": "payment-gateway-v2",
+  "owner_team": "Payments Team",
+  "oncall_rotation": "payments-oncall",
+  "dependencies": "PostgreSQL, Redis, Stripe API, Auth Service",
+  "primary_slo": "99.9% transaction success rate",
+  "common_issues": "DB exhaustion, Stripe rate limits, cache failures",
+  "restart_command": "kubectl rollout restart deployment/payment-gateway",
+  "failover_procedure": "Switch to backup database via config flag",
+  "escalation_contact": "payments@company.com",
+  "document_type": "playbook_draft"
+}

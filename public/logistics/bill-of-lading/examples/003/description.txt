@@ -1,0 +1,1 @@
+Edge case: Negotiable order Bill of Lading with transshipment, reefer containers requiring temperature control, Letter of Credit reference, and claused/dirty B/L noting damage. Tests extraction of to-order consignee, L/C documentation, temperature-controlled cargo, and exception clauses.

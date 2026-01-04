@@ -1,0 +1,148 @@
+{
+  "document_type": "1040",
+  "tax_year": "2024",
+  "form_variant": "1040",
+  "taxpayer": {
+    "first_name": "DAVID",
+    "middle_initial": "R",
+    "last_name": "MARTINEZ",
+    "ssn": "XXX-XX-5678",
+    "occupation": "SENIOR MANAGER",
+    "phone": "",
+    "email": ""
+  },
+  "spouse": {
+    "first_name": "LISA",
+    "middle_initial": "M",
+    "last_name": "MARTINEZ",
+    "ssn": "XXX-XX-8765",
+    "occupation": "MARKETING DIRECTOR"
+  },
+  "address": {
+    "street": "456 OAK BOULEVARD",
+    "apt": "",
+    "city": "AUSTIN",
+    "state": "TX",
+    "zip": "78701",
+    "foreign_country": "",
+    "foreign_province": "",
+    "foreign_postal": ""
+  },
+  "filing_status": {
+    "status": "married_filing_jointly",
+    "spouse_name_mfs": ""
+  },
+  "dependents": [
+    {
+      "name": "EMMA MARTINEZ",
+      "ssn": "XXX-XX-1111",
+      "relationship": "Daughter",
+      "child_tax_credit": true,
+      "credit_for_other_dependents": false
+    },
+    {
+      "name": "JACOB MARTINEZ",
+      "ssn": "XXX-XX-2222",
+      "relationship": "Son",
+      "child_tax_credit": true,
+      "credit_for_other_dependents": false
+    }
+  ],
+  "income": {
+    "line_1a_wages": "145000.00",
+    "line_1z_total_wages": "145000.00",
+    "line_2a_tax_exempt_interest": "500.00",
+    "line_2b_taxable_interest": "3250.75",
+    "line_3a_qualified_dividends": "4500.00",
+    "line_3b_ordinary_dividends": "5200.00",
+    "line_4a_ira_distributions": "0.00",
+    "line_4b_taxable_ira": "0.00",
+    "line_5a_pensions_annuities": "0.00",
+    "line_5b_taxable_pensions": "0.00",
+    "line_6a_social_security": "0.00",
+    "line_6b_taxable_ss": "0.00",
+    "line_7_capital_gain_loss": "8750.00",
+    "line_8_schedule_1_income": "12000.00",
+    "line_9_total_income": "174200.75"
+  },
+  "adjustments": {
+    "line_10_schedule_1_adjustments": "6000.00",
+    "line_11_adjusted_gross_income": "168200.75"
+  },
+  "deductions": {
+    "line_12_standard_or_itemized": "35500.00",
+    "deduction_type": "itemized",
+    "line_13_qualified_business_income": "2400.00",
+    "line_14_total_deductions": "37900.00",
+    "line_15_taxable_income": "130300.75"
+  },
+  "tax_and_credits": {
+    "line_16_tax": "21458.00",
+    "line_17_schedule_2_taxes": "1695.00",
+    "line_18_total_tax": "23153.00",
+    "line_19_child_tax_credit": "4000.00",
+    "line_20_schedule_3_credits": "0.00",
+    "line_21_total_credits": "4000.00",
+    "line_22_tax_minus_credits": "19153.00",
+    "line_23_other_taxes": "0.00",
+    "line_24_total_tax": "19153.00"
+  },
+  "payments": {
+    "line_25a_w2_withholding": "22000.00",
+    "line_25b_1099_withholding": "650.00",
+    "line_25c_other_withholding": "0.00",
+    "line_25d_total_withholding": "22650.00",
+    "line_26_estimated_payments": "3000.00",
+    "line_27_earned_income_credit": "0.00",
+    "line_28_additional_child_credit": "0.00",
+    "line_29_american_opportunity_credit": "0.00",
+    "line_31_schedule_3_payments": "0.00",
+    "line_32_total_other_payments": "0.00",
+    "line_33_total_payments": "25650.00"
+  },
+  "refund_or_owed": {
+    "line_34_overpaid": "6497.00",
+    "line_35a_refund": "4497.00",
+    "line_35b_routing": "111000025",
+    "line_35c_account_type": "savings",
+    "line_35d_account_number": "XXXXXX4321",
+    "line_36_applied_next_year": "2000.00",
+    "line_37_amount_owed": "0.00",
+    "line_38_estimated_penalty": "0.00"
+  },
+  "third_party": {
+    "designee_name": "TAX HELPERS INC",
+    "designee_phone": "(555) 987-6543",
+    "designee_pin": "12345"
+  },
+  "signature": {
+    "taxpayer_signed": true,
+    "spouse_signed": true,
+    "date": "2025-04-12",
+    "occupation_taxpayer": "SENIOR MANAGER",
+    "occupation_spouse": "MARKETING DIRECTOR"
+  },
+  "preparer": {
+    "name": "CARLOS RODRIGUEZ",
+    "firm_name": "RODRIGUEZ TAX SERVICES LLC",
+    "ptin": "P00000000",
+    "firm_ein": "00-0000000",
+    "firm_address": "789 COMMERCE ST, AUSTIN, TX 78702",
+    "firm_phone": "(555) 456-7890",
+    "self_employed": true
+  },
+  "schedules_attached": [
+    "Schedule 1",
+    "Schedule A",
+    "Schedule D",
+    "Schedule E",
+    "Schedule SE",
+    "Form 8995"
+  ],
+  "validation": {
+    "ssn_format_valid": true,
+    "math_correct": true,
+    "filing_status_selected": true,
+    "signature_present": true
+  }
+}

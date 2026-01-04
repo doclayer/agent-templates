@@ -1,0 +1,146 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GDPR Clauses Extractor",
+  "description": "Extract GDPR-related clauses from contracts and rate their adequacy for compliance.",
+  "type": "object",
+  "properties": {
+    "gdpr_clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clause_type": {
+            "type": "string",
+            "description": "Type of GDPR clause (e.g., data_processing_agreement, lawful_basis, data_subject_rights)"
+          },
+          "clause_text": {
+            "type": "string",
+            "description": "Full verbatim text of the GDPR clause"
+          },
+          "gdpr_articles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "GDPR articles referenced or addressed by this clause"
+          },
+          "adequacy_rating": {
+            "type": "string",
+            "enum": [
+              "inadequate",
+              "partial",
+              "adequate",
+              "comprehensive"
+            ],
+            "description": "Rating of how well the clause addresses GDPR requirements"
+          },
+          "missing_elements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "GDPR requirements not addressed by this clause"
+          }
+        },
+        "required": [
+          "clause_type",
+          "clause_text",
+          "adequacy_rating"
+        ]
+      },
+      "description": "Gdpr clauses"
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parties involved in the agreement"
+    },
+    "data_controller": {
+      "type": "string",
+      "description": "Party acting as data controller"
+    },
+    "data_processor": {
+      "type": "string",
+      "description": "Party acting as data processor"
+    },
+    "effective_date": {
+      "type": "string",
+      "description": "Date the agreement becomes effective"
+    },
+    "data_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Types of personal data covered"
+    },
+    "data_subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Categories of data subjects"
+    },
+    "processing_purposes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Purposes for which personal data is processed"
+    },
+    "lawful_basis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Legal bases for processing under GDPR Article 6"
+    },
+    "international_transfers": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "destinations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Destinations"
+        },
+        "safeguards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Safeguards"
+        }
+      },
+      "description": "International data transfer provisions"
+    },
+    "overall_compliance_level": {
+      "type": "string",
+      "enum": [
+        "non_compliant",
+        "partially_compliant",
+        "compliant",
+        "best_practice"
+      ],
+      "description": "Overall GDPR compliance assessment"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommendations for improving GDPR compliance"
+    }
+  },
+  "required": [
+    "gdpr_clauses",
+    "overall_compliance_level"
+  ]
+}

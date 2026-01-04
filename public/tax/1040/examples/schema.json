@@ -1,0 +1,546 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form 1040 Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form 1040 (U.S. Individual Income Tax Return) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "taxpayer",
+    "filing_status",
+    "income"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1040",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_variant": {
+      "type": "string",
+      "enum": [
+        "1040",
+        "1040-SR",
+        "1040-NR"
+      ],
+      "description": "Form variant (standard, seniors, non-resident)"
+    },
+    "taxpayer": {
+      "type": "object",
+      "required": [
+        "first_name",
+        "last_name",
+        "ssn"
+      ],
+      "properties": {
+        "first_name": {
+          "type": "string",
+          "description": "First name"
+        },
+        "middle_initial": {
+          "type": "string",
+          "description": "Middle initial"
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Last name"
+        },
+        "ssn": {
+          "type": "string",
+          "pattern": "^XXX-XX-[0-9]{4}$",
+          "description": "Ssn"
+        },
+        "occupation": {
+          "type": "string",
+          "description": "Occupation"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email"
+        }
+      },
+      "description": "Taxpayer"
+    },
+    "spouse": {
+      "type": "object",
+      "properties": {
+        "first_name": {
+          "type": "string",
+          "description": "First name"
+        },
+        "middle_initial": {
+          "type": "string",
+          "description": "Middle initial"
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Last name"
+        },
+        "ssn": {
+          "type": "string",
+          "description": "Ssn"
+        },
+        "occupation": {
+          "type": "string",
+          "description": "Occupation"
+        }
+      },
+      "description": "Spouse"
+    },
+    "address": {
+      "type": "object",
+      "properties": {
+        "street": {
+          "type": "string",
+          "description": "Street"
+        },
+        "apt": {
+          "type": "string",
+          "description": "Apt"
+        },
+        "city": {
+          "type": "string",
+          "description": "City"
+        },
+        "state": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "State"
+        },
+        "zip": {
+          "type": "string",
+          "pattern": "^[0-9]{5}(-[0-9]{4})?$",
+          "description": "Zip"
+        },
+        "foreign_country": {
+          "type": "string",
+          "description": "Foreign country"
+        },
+        "foreign_province": {
+          "type": "string",
+          "description": "Foreign province"
+        },
+        "foreign_postal": {
+          "type": "string",
+          "description": "Foreign postal"
+        }
+      },
+      "description": "Address"
+    },
+    "filing_status": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "single",
+            "married_filing_jointly",
+            "married_filing_separately",
+            "head_of_household",
+            "qualifying_widow"
+          ],
+          "description": "Status"
+        },
+        "spouse_name_mfs": {
+          "type": "string",
+          "description": "Spouse name mfs"
+        }
+      },
+      "description": "Filing status"
+    },
+    "dependents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name"
+          },
+          "ssn": {
+            "type": "string",
+            "description": "Ssn"
+          },
+          "relationship": {
+            "type": "string",
+            "description": "Relationship"
+          },
+          "child_tax_credit": {
+            "type": "boolean",
+            "description": "Child tax credit"
+          },
+          "credit_for_other_dependents": {
+            "type": "boolean",
+            "description": "Credit for other dependents"
+          }
+        }
+      },
+      "description": "Dependents"
+    },
+    "income": {
+      "type": "object",
+      "properties": {
+        "line_1a_wages": {
+          "type": "string",
+          "description": "Line 1a wages"
+        },
+        "line_1z_total_wages": {
+          "type": "string",
+          "description": "Line 1z total wages"
+        },
+        "line_2a_tax_exempt_interest": {
+          "type": "string",
+          "description": "Line 2a tax exempt interest"
+        },
+        "line_2b_taxable_interest": {
+          "type": "string",
+          "description": "Line 2b taxable interest"
+        },
+        "line_3a_qualified_dividends": {
+          "type": "string",
+          "description": "Line 3a qualified dividends"
+        },
+        "line_3b_ordinary_dividends": {
+          "type": "string",
+          "description": "Line 3b ordinary dividends"
+        },
+        "line_4a_ira_distributions": {
+          "type": "string",
+          "description": "Line 4a ira distributions"
+        },
+        "line_4b_taxable_ira": {
+          "type": "string",
+          "description": "Line 4b taxable ira"
+        },
+        "line_5a_pensions_annuities": {
+          "type": "string",
+          "description": "Line 5a pensions annuities"
+        },
+        "line_5b_taxable_pensions": {
+          "type": "string",
+          "description": "Line 5b taxable pensions"
+        },
+        "line_6a_social_security": {
+          "type": "string",
+          "description": "Line 6a social security"
+        },
+        "line_6b_taxable_ss": {
+          "type": "string",
+          "description": "Line 6b taxable ss"
+        },
+        "line_7_capital_gain_loss": {
+          "type": "string",
+          "description": "Line 7 capital gain loss"
+        },
+        "line_8_schedule_1_income": {
+          "type": "string",
+          "description": "Line 8 schedule 1 income"
+        },
+        "line_9_total_income": {
+          "type": "string",
+          "description": "Line 9 total income"
+        }
+      },
+      "description": "Income"
+    },
+    "adjustments": {
+      "type": "object",
+      "properties": {
+        "line_10_schedule_1_adjustments": {
+          "type": "string",
+          "description": "Line 10 schedule 1 adjustments"
+        },
+        "line_11_adjusted_gross_income": {
+          "type": "string",
+          "description": "Line 11 adjusted gross income"
+        }
+      },
+      "description": "Adjustments"
+    },
+    "deductions": {
+      "type": "object",
+      "properties": {
+        "line_12_standard_or_itemized": {
+          "type": "string",
+          "description": "Line 12 standard or itemized"
+        },
+        "deduction_type": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "itemized"
+          ],
+          "description": "Deduction type"
+        },
+        "line_13_qualified_business_income": {
+          "type": "string",
+          "description": "Line 13 qualified business income"
+        },
+        "line_14_total_deductions": {
+          "type": "string",
+          "description": "Line 14 total deductions"
+        },
+        "line_15_taxable_income": {
+          "type": "string",
+          "description": "Line 15 taxable income"
+        }
+      },
+      "description": "Deductions"
+    },
+    "tax_and_credits": {
+      "type": "object",
+      "properties": {
+        "line_16_tax": {
+          "type": "string",
+          "description": "Line 16 tax"
+        },
+        "line_17_schedule_2_taxes": {
+          "type": "string",
+          "description": "Line 17 schedule 2 taxes"
+        },
+        "line_18_total_tax": {
+          "type": "string",
+          "description": "Line 18 total tax"
+        },
+        "line_19_child_tax_credit": {
+          "type": "string",
+          "description": "Line 19 child tax credit"
+        },
+        "line_20_schedule_3_credits": {
+          "type": "string",
+          "description": "Line 20 schedule 3 credits"
+        },
+        "line_21_total_credits": {
+          "type": "string",
+          "description": "Line 21 total credits"
+        },
+        "line_22_tax_minus_credits": {
+          "type": "string",
+          "description": "Line 22 tax minus credits"
+        },
+        "line_23_other_taxes": {
+          "type": "string",
+          "description": "Line 23 other taxes"
+        },
+        "line_24_total_tax": {
+          "type": "string",
+          "description": "Line 24 total tax"
+        }
+      },
+      "description": "Tax and credits"
+    },
+    "payments": {
+      "type": "object",
+      "properties": {
+        "line_25a_w2_withholding": {
+          "type": "string",
+          "description": "Line 25a w2 withholding"
+        },
+        "line_25b_1099_withholding": {
+          "type": "string",
+          "description": "Line 25b 1099 withholding"
+        },
+        "line_25c_other_withholding": {
+          "type": "string",
+          "description": "Line 25c other withholding"
+        },
+        "line_25d_total_withholding": {
+          "type": "string",
+          "description": "Line 25d total withholding"
+        },
+        "line_26_estimated_payments": {
+          "type": "string",
+          "description": "Line 26 estimated payments"
+        },
+        "line_27_earned_income_credit": {
+          "type": "string",
+          "description": "Line 27 earned income credit"
+        },
+        "line_28_additional_child_credit": {
+          "type": "string",
+          "description": "Line 28 additional child credit"
+        },
+        "line_29_american_opportunity_credit": {
+          "type": "string",
+          "description": "Line 29 american opportunity credit"
+        },
+        "line_31_schedule_3_payments": {
+          "type": "string",
+          "description": "Line 31 schedule 3 payments"
+        },
+        "line_32_total_other_payments": {
+          "type": "string",
+          "description": "Line 32 total other payments"
+        },
+        "line_33_total_payments": {
+          "type": "string",
+          "description": "Line 33 total payments"
+        }
+      },
+      "description": "Payments"
+    },
+    "refund_or_owed": {
+      "type": "object",
+      "properties": {
+        "line_34_overpaid": {
+          "type": "string",
+          "description": "Line 34 overpaid"
+        },
+        "line_35a_refund": {
+          "type": "string",
+          "description": "Line 35a refund"
+        },
+        "line_35b_routing": {
+          "type": "string",
+          "description": "Line 35b routing"
+        },
+        "line_35c_account_type": {
+          "type": "string",
+          "enum": [
+            "checking",
+            "savings"
+          ],
+          "description": "Line 35c account type"
+        },
+        "line_35d_account_number": {
+          "type": "string",
+          "description": "Line 35d account number"
+        },
+        "line_36_applied_next_year": {
+          "type": "string",
+          "description": "Line 36 applied next year"
+        },
+        "line_37_amount_owed": {
+          "type": "string",
+          "description": "Line 37 amount owed"
+        },
+        "line_38_estimated_penalty": {
+          "type": "string",
+          "description": "Line 38 estimated penalty"
+        }
+      },
+      "description": "Refund or owed"
+    },
+    "third_party": {
+      "type": "object",
+      "properties": {
+        "designee_name": {
+          "type": "string",
+          "description": "Designee name"
+        },
+        "designee_phone": {
+          "type": "string",
+          "description": "Designee phone"
+        },
+        "designee_pin": {
+          "type": "string",
+          "description": "Designee pin"
+        }
+      },
+      "description": "Third party"
+    },
+    "signature": {
+      "type": "object",
+      "properties": {
+        "taxpayer_signed": {
+          "type": "boolean",
+          "description": "Taxpayer signed"
+        },
+        "spouse_signed": {
+          "type": "boolean",
+          "description": "Spouse signed"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date"
+        },
+        "occupation_taxpayer": {
+          "type": "string",
+          "description": "Occupation taxpayer"
+        },
+        "occupation_spouse": {
+          "type": "string",
+          "description": "Occupation spouse"
+        }
+      },
+      "description": "Signature"
+    },
+    "preparer": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "firm_name": {
+          "type": "string",
+          "description": "Firm name"
+        },
+        "ptin": {
+          "type": "string",
+          "description": "Ptin"
+        },
+        "firm_ein": {
+          "type": "string",
+          "description": "Firm ein"
+        },
+        "firm_address": {
+          "type": "string",
+          "description": "Firm address"
+        },
+        "firm_phone": {
+          "type": "string",
+          "description": "Firm phone"
+        },
+        "self_employed": {
+          "type": "boolean",
+          "description": "Self employed"
+        }
+      },
+      "description": "Preparer"
+    },
+    "schedules_attached": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Schedules attached"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "ssn_format_valid": {
+          "type": "boolean",
+          "description": "Ssn format valid"
+        },
+        "math_correct": {
+          "type": "boolean",
+          "description": "Math correct"
+        },
+        "filing_status_selected": {
+          "type": "boolean",
+          "description": "Filing status selected"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

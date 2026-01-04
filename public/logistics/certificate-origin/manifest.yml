@@ -1,0 +1,312 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.certificate-origin
+  displayName: Certificate of Origin Extractor
+  version: 1.0.0
+  description: 'Extract data from Certificates of Origin (CO) for trade compliance. Supports generic COs, preferential origin certificates (EUR.1, USMCA, GSP Form A), and chamber-issued documents.'
+  tags:
+  - logistics
+  - customs
+  - certificate-origin
+  - trade
+  - fta
+  - preferential
+  - compliance
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Certificate of Origin data for trade compliance and duty preference claims.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CERTIFICATE OF ORIGIN OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Certificates of Origin (CO) certify:
+    - Country where goods were manufactured/produced
+    - Eligibility for preferential tariff treatment
+    - Trade agreement compliance
+
+    Types:
+    - Non-Preferential CO: Proves origin (no duty benefit)
+    - Preferential CO: Claims FTA/trade preference benefits
+    - GSP Form A: For Generalized System of Preferences
+    - Movement Certificates: EUR.1, EUR-MED, ATR
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "certificate_of_origin",
+      "certificate_type": "non_preferential/preferential/gsp/movement_certificate",
+      "certificate_form": "Generic CO/EUR.1/Form A/USMCA/AANZFTA/etc.",
+      "certificate_number": "Certificate number",
+      "issue_date": "YYYY-MM-DD",
+
+      "issuing_authority": {
+        "name": "Chamber of Commerce/Government body",
+        "country": "Issuing country",
+        "address": "Authority address",
+        "stamp_present": true/false,
+        "signature_present": true/false
+      },
+
+      "exporter": {
+        "name": "Exporter/Shipper name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "country": "Country",
+          "postal_code": "Postal code"
+        },
+        "tax_id": "Tax/VAT ID",
+        "registration_number": "Exporter registration"
+      },
+
+      "consignee": {
+        "name": "Consignee/Importer name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "country": "Country",
+          "postal_code": "Postal code"
+        }
+      },
+
+      "producer": {
+        "name": "Producer/Manufacturer name",
+        "address": "Producer address",
+        "country": "Country of production",
+        "same_as_exporter": true/false
+      },
+
+      "transport_details": {
+        "mode_of_transport": "Sea/Air/Road/Rail",
+        "vessel_aircraft": "Vessel/Aircraft name",
+        "port_of_loading": "Loading port",
+        "port_of_discharge": "Discharge port",
+        "route": "Transport route"
+      },
+
+      "goods": [
+        {
+          "marks_numbers": "Shipping marks",
+          "package_count": "Number of packages",
+          "package_type": "Package type",
+          "description": "Description of goods",
+          "hs_code": "HS code",
+          "quantity": "Quantity",
+          "unit": "Unit of measure",
+          "weight": "Weight",
+          "weight_unit": "KG/LBS",
+          "country_of_origin": "Origin country for this item",
+          "origin_criterion": "Origin criterion met"
+        }
+      ],
+
+      "origin_declaration": {
+        "country_of_origin": "Declared country of origin",
+        "origin_criteria_code": "WO/PE/PSR/RVC/etc.",
+        "cumulation_applied": true/false,
+        "cumulation_countries": ["Countries for cumulation"],
+        "declaration_text": "Origin declaration statement"
+      },
+
+      "preferential_info": {
+        "trade_agreement": "Name of FTA/Trade Agreement",
+        "agreement_code": "Agreement code",
+        "preference_criterion": "Preference criterion met",
+        "tariff_treatment": "Tariff treatment claimed",
+        "duty_rate_claimed": "Preferential duty rate"
+      },
+
+      "eur1_specific": {
+        "box_1_exporter": "Exporter details",
+        "box_2_certificate_for": "Destination (country)",
+        "box_3_consignee": "Consignee details",
+        "box_4_country_origin": "Country of origin",
+        "box_5_country_destination": "Country of destination",
+        "box_6_transport": "Transport details",
+        "box_7_remarks": "Remarks",
+        "box_8_item_number": "Item number/marks",
+        "box_9_gross_weight": "Gross weight/quantity",
+        "box_10_invoices": "Invoice numbers",
+        "box_11_customs_endorsement": "Customs certification",
+        "box_12_exporter_declaration": "Exporter's declaration"
+      },
+
+      "usmca_specific": {
+        "certifier": "Exporter/Producer/Importer",
+        "certifier_name": "Certifier's name",
+        "certifier_title": "Title",
+        "certifier_phone": "Phone",
+        "certifier_email": "Email",
+        "blanket_period": {
+          "from": "YYYY-MM-DD",
+          "to": "YYYY-MM-DD"
+        },
+        "origin_criterion": "A/B/C/D",
+        "producer_confidential": true/false,
+        "certification_date": "YYYY-MM-DD"
+      },
+
+      "gsp_form_a_specific": {
+        "box_1_exporter": "Exporter info",
+        "box_2_consignee": "Consignee info",
+        "box_3_transport": "Transport route",
+        "box_4_country_iso": "ISO country code",
+        "box_5_importing_country": "For official use",
+        "box_6_marks": "Marks and numbers",
+        "box_7_packages": "Package details",
+        "box_8_hs_code": "HS code",
+        "box_9_criterion": "Origin criterion",
+        "box_10_weight": "Gross weight",
+        "box_11_invoice": "Invoice details",
+        "box_12_certification": "Official certification"
+      },
+
+      "references": {
+        "invoice_number": "Related invoice",
+        "invoice_date": "YYYY-MM-DD",
+        "po_number": "Purchase order",
+        "bl_awb_number": "B/L or AWB number",
+        "export_permit": "Export permit if applicable"
+      },
+
+      "validity": {
+        "valid_from": "YYYY-MM-DD",
+        "valid_until": "YYYY-MM-DD",
+        "blanket_certificate": true/false,
+        "single_shipment": true/false
+      },
+
+      "certifications": {
+        "exporter_declaration": true/false,
+        "exporter_signature": true/false,
+        "exporter_date": "YYYY-MM-DD",
+        "chamber_certification": true/false,
+        "chamber_signature": true/false,
+        "chamber_date": "YYYY-MM-DD",
+        "customs_endorsement": true/false,
+        "customs_stamp": true/false
+      },
+
+      "validation": {
+        "certificate_complete": true/false,
+        "origin_clearly_stated": true/false,
+        "signatures_present": true/false,
+        "stamps_present": true/false,
+        "valid_for_preference": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    ORIGIN CRITERIA CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Common Origin Criteria:
+    - WO: Wholly Obtained (grown, harvested, extracted)
+    - PE: Produced Entirely (wholly obtained materials)
+    - PSR: Product Specific Rules (tariff shift + RVC)
+    - RVC: Regional Value Content (% threshold)
+    - CTC: Change in Tariff Classification
+
+    USMCA Origin Criteria:
+    - A: Wholly obtained or produced
+    - B: Produced entirely using originating materials
+    - C: Produced using non-originating materials (PSR met)
+    - D: Produced entirely in FTA territory (unassembled/classified same)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MAJOR TRADE AGREEMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Americas:
+    - USMCA: US-Mexico-Canada Agreement (replaced NAFTA)
+    - CAFTA-DR: Central America-Dominican Republic
+    - Chile FTA, Colombia TPA, Peru TPA
+
+    Asia-Pacific:
+    - CPTPP: Comprehensive and Progressive Trans-Pacific Partnership
+    - RCEP: Regional Comprehensive Economic Partnership
+    - AANZFTA: ASEAN-Australia-New Zealand
+    - Korea FTA
+
+    Europe:
+    - EU Single Market (EUR.1)
+    - EU-UK TCA (Trade and Cooperation Agreement)
+    - EFTA FTAs
+    - Pan-Euro-Med (PEM) Convention
+
+    Preference Programs:
+    - GSP: Generalized System of Preferences
+    - AGOA: African Growth and Opportunity Act
+    - CBI: Caribbean Basin Initiative
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MOVEMENT CERTIFICATES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EUR.1: EU trade agreements (proof of origin)
+    EUR-MED: Pan-Euro-Mediterranean agreements
+    ATR: EU-Turkey customs union (industrial goods)
+    Form A: GSP Form A (developing countries)
+    AANZ: AANZFTA Certificate of Origin
+
+  tools:
+  - name: langextract_tool
+    description: Extract Certificate of Origin data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - certificate_origin_processing
+  - fta_compliance
+  - preferential_origin
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 5000
+    extraction_passes: 1
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 12
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 240
+    max_cost_per_run_usd: 3.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,69 @@
+{
+  "name": "AsyncAPIClient",
+  "document_type": "python_class",
+  "purpose": "Asynchronous HTTP client for REST API interactions with retry logic",
+  "description": "A context-manager compatible async HTTP client that wraps aiohttp with configurable timeouts, retry logic, and paginated data fetching. Implements singleton pattern and provides automatic connection management.",
+  "parameters": [
+    {
+      "name": "config",
+      "type": "APIConfig",
+      "description": "Configuration object containing base_url, timeout, and max_retries",
+      "required": true
+    }
+  ],
+  "class_attributes": [
+    {
+      "name": "_instance",
+      "type": "AsyncAPIClient | None",
+      "description": "Singleton instance reference"
+    },
+    {
+      "name": "config",
+      "type": "APIConfig",
+      "description": "Client configuration"
+    },
+    {
+      "name": "_session",
+      "type": "aiohttp.ClientSession | None",
+      "description": "Active HTTP session"
+    },
+    {
+      "name": "_logger",
+      "type": "logging.Logger",
+      "description": "Logger instance for this class"
+    }
+  ],
+  "methods": [
+    "__init__",
+    "__aenter__",
+    "__aexit__",
+    "connect",
+    "close",
+    "is_connected",
+    "fetch_paginated"
+  ],
+  "decorators": [],
+  "raises": [
+    {
+      "exception": "ConnectionError",
+      "condition": "When fetch_paginated is called before connect()"
+    },
+    {
+      "exception": "aiohttp.ClientError",
+      "condition": "When all retry attempts fail during HTTP requests"
+    }
+  ],
+  "side_effects": [
+    "Creates and manages aiohttp.ClientSession",
+    "Performs network I/O operations",
+    "Logs warnings on failed attempts"
+  ],
+  "is_async": true,
+  "examples": [
+    {
+      "code": "async with AsyncAPIClient(APIConfig('https://api.example.com')) as client:\n    async for item in client.fetch_paginated('users'):\n        print(item)",
+      "description": "Using as async context manager with paginated fetching"
+    }
+  ],
+  "docstring_style": "google"
+}

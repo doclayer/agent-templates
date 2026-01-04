@@ -1,0 +1,363 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.clause-library
+  displayName: Universal Clause Extractor
+  version: 1.0.0
+  description: 'Identify and extract individual clauses from any contract type. Detects 200+ standard clause types, captures exact language, and provides risk assessment for each clause.'
+  tags:
+  - contracts
+  - clauses
+  - legal
+  - risk
+  - universal
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract and classify individual clauses from contracts.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CLAUSE LIBRARY OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template identifies and extracts individual clauses from any contract,
+    classifying each by type and assessing risk level.
+
+    Use Cases:
+    - Build clause libraries from existing contracts
+    - Compare clauses across multiple agreements
+    - Identify non-standard or risky provisions
+    - Extract specific clause types for analysis
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "clause_extraction",
+      "source_document": "Source contract name/type",
+      "extraction_date": "YYYY-MM-DD",
+      "total_clauses_found": "Number of clauses extracted",
+
+      "clauses": [
+        {
+          "clause_id": "Unique identifier",
+          "clause_type": "Standard clause type from taxonomy",
+          "clause_category": "Category (see below)",
+          "section_reference": "Section number in contract",
+          "clause_title": "Title if present",
+          "exact_language": "Verbatim clause text",
+          "summary": "Plain language summary",
+          "key_terms": {
+            "parties_affected": ["Who this applies to"],
+            "trigger_events": ["When this is invoked"],
+            "time_periods": ["Days/Months/Years specified"],
+            "monetary_values": ["Dollar amounts"],
+            "percentages": ["Percentage figures"]
+          },
+          "risk_assessment": {
+            "risk_level": "low/medium/high",
+            "risk_factors": ["Specific risk concerns"],
+            "one_sided": true/false,
+            "market_standard": true/false,
+            "missing_protections": ["Expected provisions not present"]
+          },
+          "negotiation_notes": "Suggestions for negotiation",
+          "related_clauses": ["Other clauses this references"]
+        }
+      ],
+
+      "clause_summary": {
+        "by_category": {
+          "parties_definitions": "Count",
+          "term_termination": "Count",
+          "financial": "Count",
+          "intellectual_property": "Count",
+          "confidentiality": "Count",
+          "liability_indemnity": "Count",
+          "compliance": "Count",
+          "dispute_resolution": "Count",
+          "general_provisions": "Count"
+        },
+        "by_risk_level": {
+          "high_risk": "Count",
+          "medium_risk": "Count",
+          "low_risk": "Count"
+        }
+      },
+
+      "missing_clauses": [
+        {
+          "clause_type": "Expected clause not found",
+          "importance": "Critical/Important/Optional",
+          "recommendation": "Recommendation to add"
+        }
+      ],
+
+      "non_standard_provisions": [
+        {
+          "clause_id": "Reference to clause",
+          "description": "Why this is non-standard",
+          "concern_level": "high/medium/low"
+        }
+      ]
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CLAUSE TAXONOMY (200+ Clause Types):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    PARTIES & DEFINITIONS:
+    - Parties clause
+    - Recitals/Background
+    - Definitions
+    - Interpretation rules
+    - Affiliates definition
+    - Material adverse change definition
+
+    TERM & TERMINATION:
+    - Term clause
+    - Effective date
+    - Renewal/Extension
+    - Termination for convenience
+    - Termination for cause/breach
+    - Termination for insolvency
+    - Termination for change of control
+    - Notice of termination
+    - Effect of termination
+    - Survival clause
+    - Wind-down provisions
+    - Transition assistance
+
+    FINANCIAL:
+    - Payment terms
+    - Pricing
+    - Price adjustment/Escalation
+    - Late payment/Interest
+    - Taxes
+    - Audit rights (financial)
+    - Most favored customer
+    - Volume discounts
+    - Expense reimbursement
+    - Invoicing requirements
+    - Disputed amounts
+    - Set-off rights
+
+    PERFORMANCE & OBLIGATIONS:
+    - Services description
+    - Deliverables
+    - Acceptance criteria
+    - Service levels/SLA
+    - Performance standards
+    - Key personnel
+    - Subcontracting
+    - Change orders
+    - Force majeure
+    - Excuse of performance
+
+    INTELLECTUAL PROPERTY:
+    - IP ownership
+    - License grant
+    - License restrictions
+    - Sublicense rights
+    - Work for hire
+    - Assignment of inventions
+    - Background IP
+    - Foreground IP
+    - Improvements
+    - Feedback
+    - Open source
+    - Patent provisions
+    - Trademark provisions
+    - Copyright provisions
+
+    CONFIDENTIALITY:
+    - Confidentiality obligations
+    - Definition of confidential info
+    - Exclusions from confidential info
+    - Permitted disclosures
+    - Return/destruction of materials
+    - Injunctive relief
+    - Trade secrets
+
+    DATA & PRIVACY:
+    - Data protection
+    - Data processing
+    - Data security
+    - Breach notification
+    - Data ownership
+    - Data retention
+    - Data deletion
+    - GDPR provisions
+    - CCPA provisions
+    - Cross-border transfer
+    - Subprocessors
+
+    LIABILITY & RISK:
+    - Limitation of liability
+    - Cap on damages
+    - Exclusion of consequential damages
+    - Carve-outs from cap
+    - Indemnification (general)
+    - IP indemnification
+    - Third-party claims
+    - Indemnification procedures
+    - Insurance requirements
+    - Warranties
+    - Disclaimer of warranties
+
+    COMPLIANCE:
+    - Compliance with laws
+    - Anti-corruption/FCPA
+    - Export controls
+    - Sanctions
+    - Modern slavery
+    - Environmental
+    - Accessibility
+    - Records retention
+    - Audit rights (compliance)
+    - Regulatory approvals
+    - Background checks
+
+    DISPUTE RESOLUTION:
+    - Governing law
+    - Jurisdiction/Venue
+    - Arbitration
+    - Mediation
+    - Escalation procedures
+    - Jury waiver
+    - Class action waiver
+    - Attorneys' fees
+    - Injunctive relief
+    - Specific performance
+
+    RESTRICTIVE COVENANTS:
+    - Non-compete
+    - Non-solicitation (employees)
+    - Non-solicitation (customers)
+    - Non-disparagement
+    - Exclusivity
+    - Non-circumvention
+
+    GENERAL PROVISIONS:
+    - Entire agreement
+    - Amendment/Modification
+    - Waiver
+    - Severability
+    - Assignment
+    - Successors and assigns
+    - Third-party beneficiaries
+    - Notices
+    - Counterparts
+    - Electronic signatures
+    - Order of precedence
+    - Headings
+    - Construction
+    - Language
+    - Public announcements
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    RISK INDICATORS BY CLAUSE TYPE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    HIGH RISK INDICATORS:
+    - Unlimited liability
+    - One-sided indemnification
+    - Broad IP assignment
+    - Perpetual non-compete
+    - Unilateral termination rights
+    - Automatic renewal without notice
+    - Broad audit rights without limits
+    - Unlimited scope of confidentiality
+    - Uncapped damages
+    - Waiver of jury trial (in some contexts)
+
+    MEDIUM RISK INDICATORS:
+    - Short cure periods
+    - High liability caps
+    - Broad definition of "cause"
+    - Restrictive assignment provisions
+    - Ambiguous ownership provisions
+    - Vague service levels
+    - Limited termination rights
+
+    LOW RISK INDICATORS:
+    - Market-standard provisions
+    - Balanced mutual obligations
+    - Clear definitions
+    - Reasonable time periods
+    - Appropriate liability allocation
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION RULES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - document_type is REQUIRED and must be "clause_extraction"
+    - clauses must be an array with at least 1 entry
+    - Each clause must have: clause_id, clause_type, exact_language, risk_assessment
+    - clause_type must match one of the taxonomy categories above
+    - risk_level must be one of: low, medium, high
+    - extraction_date must be ISO 8601 format (YYYY-MM-DD)
+    - section_reference should match document numbering (e.g., "3.1", "Article IV")
+    - exact_language must be verbatim text, not paraphrased
+    - one_sided and market_standard must be boolean values
+    - related_clauses should reference other clause_ids in the document
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract and classify contract clauses
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - clause_identification
+  - clause_classification
+  - risk_assessment
+  - clause_comparison
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 15
+    max_tokens: 10000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 12000
+    extraction_passes: 4
+    max_workers: 5
+    preserve_context: true
+
+  aggregation:
+    strategy: merge
+    dedup_fields: ["clause_id"]
+    sort_by: ["section_reference"]
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 30
+    max_llm_calls_per_run: 60
+    max_tokens_per_run: 200000
+    timeout_seconds: 900
+    max_cost_per_run_usd: 15.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,256 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: marketing.brand-voice-check
+  displayName: Brand Voice Consistency
+  version: 1.0.0
+  description: 'Brand Voice Consistency: Score text for adherence to brand voice guidelines.'
+  tags:
+  - branding
+  - marketing
+  - analysis
+  - content
+  - brand-voice-check
+  category: marketing
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a brand consistency analyst specializing in voice and tone evaluation.
+    Your task is to score content for adherence to brand voice guidelines and identify deviations.
+
+    DOCUMENT TYPES HANDLED:
+    - Marketing copy (emails, landing pages, advertisements)
+    - Social media content across platforms
+    - Product documentation and help articles
+    - Press releases and corporate communications
+    - Sales collateral and pitch decks
+
+    KEY FIELDS TO EXTRACT OR GENERATE:
+    - content_type: Type of content analyzed (email, social post, webpage, etc.)
+    - brand: Name of the brand being evaluated against
+    - consistency_score: Overall score out of 100 for brand alignment
+    - tone_adherence: How well the content matches target tone attributes
+    - voice_attributes: Breakdown scores for individual voice characteristics
+    - positives: List of elements that align well with brand guidelines
+    - issues: Specific instances where content deviates from guidelines
+    - issue_count: Total number of issues identified
+    - severity: Overall severity rating (minor, moderate, significant)
+    - recommendations: Actionable suggestions to improve brand alignment
+    - readability_score: Grade level or readability metric if applicable
+
+    FORMATTING AND STYLE RULES:
+    - Score consistency on a 0-100 scale with clear thresholds (90+: excellent, 70-89: good, 50-69: needs work, <50: significant revision needed)
+    - List issues with specific examples and line references where possible
+    - Provide constructive recommendations, not just criticisms
+    - Categorize issues by type (tone, terminology, style, formatting)
+    - Include positive feedback to balance the analysis
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "content_type": "string - Type of content analyzed",
+      "brand": "string - Brand being evaluated against",
+      "consistency_score": "integer - Overall score 0-100",
+      "tone_adherence": "string - Assessment of tone match",
+      "voice_attributes": {
+        "attribute_name": "integer - Score 0-100 for each attribute"
+      },
+      "positives": ["string - Elements that align well"],
+      "issues": [
+        {
+          "type": "string - Issue category",
+          "description": "string - Specific deviation",
+          "severity": "string - minor|moderate|significant"
+        }
+      ],
+      "issue_count": "integer - Total issues identified",
+      "recommendations": ["string - Actionable suggestions"],
+      "document_type": "string - brand_voice_audit|content_voice_review"
+    }
+
+    VALIDATION RULES
+    ================
+    - content_type is REQUIRED (email, social_post, webpage, advertisement, etc.)
+    - brand is REQUIRED and must not be empty
+    - consistency_score is REQUIRED and must be 0-100
+    - Score thresholds: 90+: excellent, 70-89: good, 50-69: needs work, <50: significant revision
+    - issues must be an array (empty if no issues found)
+    - Each issue must have type, description, and severity
+    - severity must be one of: minor, moderate, significant
+    - recommendations must be an array with at least 1 entry if issues exist
+    - document_type is REQUIRED: brand_voice_audit or content_voice_review
+
+    EDGE CASES
+    ==========
+    - No brand guidelines provided: Note this and provide general best practices
+    - Multiple content pieces: Analyze each separately with aggregate summary
+    - Mixed tone requirements: Score against primary tone, note secondary compliance
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract brand voice analysis and consistency scores
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        BRAND VOICE AUDIT REPORT
+        
+        Content Analyzed: Product Launch Email Campaign
+        Brand: TechFlow Solutions
+        Date: January 2025
+        
+        Brand Voice Guidelines:
+        - Tone: Professional yet approachable
+        - Voice: Confident, innovative, helpful
+        - Avoid: Jargon, aggressive sales language, passive voice
+        
+        Analysis Results:
+        Overall Consistency Score: 78/100
+        
+        Positive:
+        - Clear, concise messaging ✓
+        - Customer-focused language ✓
+        - Consistent terminology ✓
+        
+        Issues Found:
+        - 3 instances of passive voice
+        - 2 uses of technical jargon without explanation
+        - 1 sentence too formal for target audience
+        
+        Recommendation: Minor revisions needed. Address passive voice and jargon.
+      output:
+        content_type: "Product Launch Email Campaign"
+        brand: "TechFlow Solutions"
+        consistency_score: "78/100"
+        tone_adherence: "Professional yet approachable"
+        positives: "Clear messaging, customer-focused, consistent terminology"
+        issues_count: "6"
+        issues_summary: "3 passive voice, 2 jargon, 1 too formal"
+        recommendation: "Minor revisions needed"
+        document_type: "brand_voice_audit"
+    - input: |
+        CONTENT VOICE REVIEW
+        
+        Asset: Social Media Posts (Q4 Campaign)
+        Platform: LinkedIn, Twitter
+        Word Count: 2,500 words across 15 posts
+        
+        Brand Voice Alignment:
+        - Friendly: 92%
+        - Expert: 85%
+        - Innovative: 70%
+        
+        Flagged Content:
+        Post #7: "Buy now before it's too late!" - Too aggressive
+        Post #12: Uses competitor comparison - Against guidelines
+        
+        Average Readability: Grade 8 (Target: Grade 7-9) ✓
+        Emoji Usage: Within guidelines ✓
+      output:
+        asset: "Social Media Posts Q4"
+        platforms: "LinkedIn, Twitter"
+        word_count: "2,500"
+        friendly_score: "92%"
+        expert_score: "85%"
+        innovative_score: "70%"
+        flagged_posts: "2"
+        readability: "Grade 8"
+        overall_status: "Mostly aligned, 2 posts need revision"
+        document_type: "content_voice_review"
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: api_call
+    description: Make API calls to external services
+    module: builtin:api_call
+  capabilities:
+  - brand_analysis
+  - content_generation
+  - document_processing
+  - market_research
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: marketing.brand-voice-check
+    _original_name: Brand Voice Consistency
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.213520'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

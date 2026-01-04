@@ -1,0 +1,112 @@
+COMMERCIAL INVOICE
+
+MASCHINENBAU SCHMIDT GMBH
+Industriestrasse 125
+D-70565 Stuttgart
+Germany
+
+VAT: DE123456789
+EORI: DE123456789012345
+Tel: +49 711 123 4567
+Email: export@schmidt-maschinen.de
+
+Invoice No: MS-2024-INV-00892
+Invoice Date: March 28, 2024
+
+SOLD TO / BUYER:                              SHIP TO:
+AMERICAN MANUFACTURING SOLUTIONS INC.         Same as Buyer
+2500 Industrial Parkway
+Detroit, MI 48201
+United States
+EIN: 38-4567890
+Contact: Robert Johnson
+Tel: +1 313 555 8900
+Email: rjohnson@amsmfg.com
+
+REFERENCES:
+Purchase Order: AMS-PO-2024-0156
+Sales Order: MS-SO-2024-0789
+Proforma Invoice: MS-PI-2024-0654
+
+SHIPPING DETAILS:
+Ship Date: March 30, 2024
+Ship Via: Ocean Freight (FCL)
+Vessel: HAMBURG SUD EXPRESS V.025W
+Port of Loading: Hamburg, Germany
+Port of Discharge: Detroit, MI (via New York)
+Country of Origin: Germany
+Country of Export: Germany
+
+TERMS:
+Incoterms 2020: FOB HAMBURG
+Payment Terms: Net 60 Days
+Currency: EUR
+
+LINE ITEMS:
+-------------------------------------------------------------------------------
+Line  Part Number    Description                   HS Code      Qty    Unit    Unit Price    Total
+-------------------------------------------------------------------------------
+1     SM-CNC-500    CNC Milling Machine           8459.61.0040   2    PCS     45,000.00    90,000.00
+                    Model SM-500X
+                    5-Axis Vertical
+                    Made in Germany
+
+2     SM-CTRL-200   Control Panel Assembly        8537.10.9070   2    PCS      8,500.00    17,000.00
+                    Siemens SINUMERIK 840D
+                    Made in Germany
+
+3     SM-TOOL-KIT   Precision Tool Set            8207.70.0045   4    SET      2,250.00     9,000.00
+                    HSS & Carbide
+                    Made in Germany
+
+4     SM-SPARE-01   Spare Parts Package           8466.93.9885   2    PKG      3,500.00     7,000.00
+                    Spindle bearings, belts
+                    Made in Germany
+-------------------------------------------------------------------------------
+
+TOTALS:
+Subtotal:                           EUR 123,000.00
+Discount (5% Volume):               EUR  -6,150.00
+Net Amount:                         EUR 116,850.00
+Freight (to FOB point):             EUR   2,450.00
+Insurance:                          EUR       0.00
+TOTAL INVOICE VALUE:                EUR 119,300.00
+
+WEIGHT & MEASUREMENT:
+Total Packages: 8 Wooden Crates
+Total Net Weight: 4,250 KG
+Total Gross Weight: 4,890 KG
+Total Volume: 28.5 CBM
+
+SHIPPING MARKS:
+AMS DETROIT
+PO# AMS-PO-2024-0156
+CRATE 1/8 TO 8/8
+MADE IN GERMANY
+FRAGILE - HANDLE WITH CARE
+
+EXPORT INFORMATION:
+ECCN: EAR99
+AES/ITN: X20240328123456
+Reason for Export: SALE
+
+DECLARATION:
+We hereby certify that the goods described above are of German origin and
+the invoice value shown represents the true and correct value of the goods.
+
+These commodities, technology, or software were exported from Germany
+in accordance with applicable export control regulations.
+
+____________________________
+Hans Mueller
+Export Manager
+Maschinenbau Schmidt GmbH
+
+Date: March 28, 2024
+
+BANKING DETAILS:
+Bank: Deutsche Bank AG
+Address: Theodor-Heuss-Allee 70, 60486 Frankfurt, Germany
+Account: 1234567890
+IBAN: DE89370400440532013000
+SWIFT/BIC: DEUTDEDB

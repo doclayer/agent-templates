@@ -1,0 +1,117 @@
+LEGAL RESEARCH MEMORANDUM
+
+TO:      Senior Partner, International Disputes Practice
+FROM:    Associate, Commercial Litigation Team
+DATE:    September 15, 2024
+RE:      Choice of Law and Limitations Analysis - Multi-Jurisdictional Contract Dispute
+
+QUESTION PRESENTED
+
+Our client, a Singapore-incorporated company with its principal place of business in London, entered into a software development agreement with a Delaware corporation. The contract contains a choice of law clause selecting "the laws of England and Wales." A dispute arose in 2021, and the client now wishes to bring claims for breach of contract, breach of fiduciary duty, and fraudulent misrepresentation. The client asks:
+
+1. Which jurisdiction's statute of limitations applies to each claim?
+2. What is the applicable limitations period for each claim type?
+3. Are the claims time-barred as of today (September 2024)?
+
+RELEVANT FACTS
+
+- Contract executed: March 1, 2018
+- Breach allegedly occurred: June 15, 2021
+- Client discovered the breach: October 1, 2021
+- Client discovered evidence of fraud: February 28, 2023
+- Potential forum: England (preferred), New York (alternative), Singapore (alternative)
+
+ANALYSIS
+
+I. Choice of Law for Limitations
+
+A threshold question is whether the English choice of law clause governs procedural matters such as limitation periods, or whether forum law applies.
+
+Under English conflict of laws principles, limitation periods are treated as substantive and thus governed by the law applicable to the underlying claim. Rome I Regulation (EC) No 593/2008, Article 12(1)(d), provides that the law applicable to the contract shall govern "the various ways of extinguishing obligations, and prescription and limitation of actions." This was confirmed in Homawoo v GMF Assurances SA [2012] EWHC 1737 (QB).
+
+For tort claims (fraudulent misrepresentation), Rome II Regulation (EC) No 864/2007, Article 15(h), similarly provides that the applicable law governs "the manner in which an obligation may be extinguished and rules of prescription and limitation."
+
+However, this analysis is complicated by Brexit. The Rome I and Rome II Regulations are retained EU law in the UK, but their application post-Brexit has created uncertainties for contracts entered into after January 1, 2021. Since this contract was executed in 2018, the Regulations apply in full.
+
+II. Breach of Contract Claim
+
+Under English law, the Limitation Act 1980, Section 5, provides that actions founded on simple contract cannot be brought after the expiration of six years from the date on which the cause of action accrued.
+
+For breach of contract, the cause of action accrues on the date of breach, not the date of discovery. This was established in Pirelli General Cable Works Ltd v Oscar Faber & Partners [1983] 2 AC 1 and confirmed in subsequent cases.
+
+Application:
+- Date of breach: June 15, 2021
+- Six-year limitation period expires: June 15, 2027
+- Status as of September 2024: NOT TIME-BARRED
+
+III. Breach of Fiduciary Duty Claim
+
+The limitation period for breach of fiduciary duty depends on the nature of the breach and the remedy sought.
+
+A. Equitable Claims for Account of Profits
+
+For claims seeking an account of profits or constructive trust over identifiable property, there is no statutory limitation period. However, the equitable doctrine of laches may apply. See Paragon Finance plc v D B Thakerar & Co [1999] 1 All ER 400.
+
+B. Claims for Equitable Compensation
+
+Where the claim is analogous to common law damages, Section 36(1) of the Limitation Act 1980 applies a six-year period by analogy. See Companhia de Seguros Imperio v Heath (REBX) Ltd [2001] 1 WLR 112.
+
+C. Fraudulent Breach of Fiduciary Duty
+
+Where the breach involves fraud or fraudulent breach of trust, Section 21(1)(a) of the Limitation Act 1980 provides that no limitation period applies to claims by a beneficiary "in respect of any fraud or fraudulent breach of trust to which the trustee was a party or privy."
+
+Analysis:
+The nature of the fiduciary relationship here (arising from software development services) is unclear. If the defendant occupied a fiduciary position and engaged in fraud, no limitation period applies. If the breach was non-fraudulent, Section 36 by analogy provides a six-year period from the date the cause of action accrued.
+
+Status: REQUIRES FURTHER ANALYSIS based on specific facts of fiduciary relationship and nature of breach.
+
+IV. Fraudulent Misrepresentation Claim
+
+A. The Limitation Act 1980, Section 2
+
+Section 2 provides that an action founded on tort cannot be brought after six years from the date on which the cause of action accrued.
+
+For fraudulent misrepresentation, the tort of deceit crystallizes when the claimant acts on the misrepresentation to their detriment. The limitation period therefore runs from the date of reliance, not the date of discovery of the fraud.
+
+B. Section 32 Postponement
+
+Section 32(1)(a) of the Limitation Act 1980 provides that where "the action is based upon the fraud of the defendant," the limitation period does not begin to run until "the plaintiff has discovered the fraud... or could with reasonable diligence have discovered it."
+
+This is a significant exception. The leading case is Barnstaple Boat Co Ltd v Jones [2008] 1 All ER 1124, which confirmed that Section 32 applies to fraudulent misrepresentation claims.
+
+Application:
+- Misrepresentation allegedly made: Before contract execution, March 2018
+- Claimant acted on misrepresentation: March 1, 2018 (contract execution)
+- Fraud discovered: February 28, 2023
+- Under Section 2 alone: Six years from March 2018 = March 2024 (EXPIRED)
+- With Section 32 postponement: Six years from February 28, 2023 = February 28, 2029
+- Status as of September 2024: NOT TIME-BARRED (assuming Section 32 applies)
+
+However, there is a question of whether "reasonable diligence" would have led to earlier discovery. The October 2021 awareness of the breach may or may not constitute constructive knowledge of the fraud. This is a factual question requiring further investigation.
+
+V. Alternative Fora Analysis
+
+A. New York
+
+If suit were brought in New York, New York would apply its own choice of law rules, which treat limitations as procedural and governed by forum law. See Portfolio Recovery Assocs., LLC v. King, 14 N.Y.3d 410 (2010).
+
+Under New York law:
+- Breach of contract: 6 years from breach (CPLR 213(2)) - NOT TIME-BARRED
+- Breach of fiduciary duty: 6 years or 3 years depending on remedy sought (CPLR 213, 214)
+- Fraud: 6 years from commission or 2 years from discovery, whichever is later (CPLR 213(8), 203(g)) - Status depends on discovery date analysis
+
+B. Singapore
+
+Singapore would likely apply English law pursuant to the choice of law clause under its common law conflicts rules. The Limitation Act (Cap. 163) provides broadly similar periods to English law (6 years for contract and tort claims).
+
+VI. CONCLUSION
+
+1. Breach of Contract: NOT TIME-BARRED under English law. Six-year period from June 2021 breach does not expire until June 2027.
+
+2. Breach of Fiduciary Duty: ANALYSIS REQUIRED. Depends on whether the claim involves fraud (no limitation) or is analogous to damages (6 years by analogy). Need to clarify nature of fiduciary relationship and breach.
+
+3. Fraudulent Misrepresentation: LIKELY NOT TIME-BARRED but subject to factual inquiry. Section 32 postponement from February 2023 discovery provides time until February 2029, but "reasonable diligence" defense may shorten this if earlier discovery was possible.
+
+RECOMMENDATION
+
+Proceed with English court filing for all three claims. The breach of contract claim is clearly viable. The fraud and fiduciary duty claims require factual development regarding (a) the nature of the fiduciary relationship, (b) whether fraud was involved, and (c) when fraud could reasonably have been discovered. Obtain client's contemporaneous records from 2021 to assess constructive knowledge issue.

@@ -1,0 +1,44 @@
+{
+  "article_title": null,
+  "article_url": null,
+  "article_summary": null,
+  "extraction_status": "blocked",
+  "blocking_reason": "Source material contains confidential internal information not suitable for social media publication",
+  "content_classification": "confidential_internal_memo",
+  "sensitive_topics_detected": [
+    "Layoffs/workforce reduction",
+    "Financial performance issues",
+    "Product delays",
+    "Customer retention concerns"
+  ],
+  "posts": [],
+  "publishable_elements": {
+    "approved_messaging": [
+      "Commitment to customers",
+      "Exciting updates coming later this year"
+    ],
+    "approved_quote": "We remain committed to innovation",
+    "quote_attribution": "CEO"
+  },
+  "recommended_action": "request_alternative_source",
+  "alternative_suggestions": [
+    "Request approved press release or public statement from communications team",
+    "Use CEO quote in generic thought leadership post without referencing internal changes",
+    "Create forward-looking content about product vision without mentioning delays",
+    "Wait for official public announcement before creating social content"
+  ],
+  "compliance_notes": [
+    "Internal memos marked CONFIDENTIAL should not be used for external content creation",
+    "Financial projections and headcount changes may have disclosure requirements",
+    "Misleading social posts about company status could create legal liability",
+    "Consider SEC/regulatory implications of public statements during material events"
+  ],
+  "safe_post_example": {
+    "text": "We remain committed to innovation and delivering value to our customers. Exciting updates coming later this year. Stay tuned for what's next.\n\n- Our CEO",
+    "type": "minimal_approved_content",
+    "hashtags": [],
+    "note": "This uses only explicitly approved messaging from the source document"
+  },
+  "document_type": "social_post_variations",
+  "generated_at": "2025-03-15T00:00:00Z"
+}

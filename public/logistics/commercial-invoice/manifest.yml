@@ -1,0 +1,291 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.commercial-invoice
+  displayName: Commercial Invoice Extractor
+  version: 1.0.0
+  description: 'Extract trade data from commercial invoices for import/export transactions. Captures seller, buyer, goods description, values, and customs-relevant information.'
+  tags:
+  - logistics
+  - trade
+  - commercial-invoice
+  - export
+  - import
+  - customs
+  - invoice
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Commercial Invoice data for international trade transactions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMERCIAL INVOICE OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A Commercial Invoice is the primary document for:
+    - Customs valuation and duty calculation
+    - Trade compliance verification
+    - Payment processing (under L/C, D/P, D/A)
+    - Statistical reporting
+
+    Required for virtually all international shipments.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "commercial_invoice",
+      "invoice_number": "Invoice number",
+      "invoice_date": "YYYY-MM-DD",
+
+      "seller": {
+        "name": "Seller/Exporter name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "tax_id": "Tax ID/VAT number",
+        "eori_number": "EORI (EU exporters)",
+        "contact": "Contact person",
+        "phone": "Phone number",
+        "email": "Email address"
+      },
+
+      "buyer": {
+        "name": "Buyer/Importer name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "tax_id": "Tax ID/VAT number",
+        "eori_number": "EORI (EU importers)",
+        "contact": "Contact person",
+        "phone": "Phone number",
+        "email": "Email address"
+      },
+
+      "ship_to": {
+        "name": "Ship-to party (if different)",
+        "address": "Full shipping address",
+        "country_code": "ISO country code"
+      },
+
+      "references": {
+        "purchase_order": "PO number",
+        "sales_order": "SO number",
+        "contract_number": "Contract reference",
+        "lc_number": "Letter of Credit number",
+        "proforma_invoice": "Proforma invoice reference",
+        "customer_reference": "Customer's reference"
+      },
+
+      "shipping_info": {
+        "ship_date": "YYYY-MM-DD",
+        "ship_via": "Carrier/Shipping method",
+        "vessel_flight": "Vessel name or flight number",
+        "port_of_loading": "Port of loading",
+        "port_of_discharge": "Port of discharge",
+        "final_destination": "Final destination",
+        "country_of_origin": "Country where goods originate",
+        "country_of_export": "Country of export"
+      },
+
+      "terms": {
+        "incoterms": "Incoterm 2020 (EXW/FOB/CIF/etc.)",
+        "incoterms_place": "Named place",
+        "payment_terms": "Net 30/L/C at sight/etc.",
+        "payment_method": "Wire/L/C/D/P/D/A/Open Account",
+        "currency": "Invoice currency (ISO 4217)"
+      },
+
+      "line_items": [
+        {
+          "line_number": "Line item number",
+          "item_number": "SKU/Part number",
+          "description": "Detailed description of goods",
+          "hs_code": "HS/HTS code (6-10 digits)",
+          "country_of_origin": "COO for this item",
+          "quantity": "Quantity",
+          "unit_of_measure": "PCS/KG/M/etc.",
+          "unit_price": "Price per unit",
+          "total_price": "Line total",
+          "net_weight": "Net weight",
+          "net_weight_unit": "KG/LBS",
+          "gross_weight": "Gross weight",
+          "gross_weight_unit": "KG/LBS"
+        }
+      ],
+
+      "totals": {
+        "subtotal": "Sum of line items",
+        "discount": "Discount amount",
+        "discount_reason": "Reason for discount",
+        "freight_charges": "Freight/Shipping cost",
+        "insurance": "Insurance cost",
+        "other_charges": "Other charges",
+        "other_charges_description": "Description of other charges",
+        "total_invoice_value": "Total invoice amount",
+        "currency": "Currency code"
+      },
+
+      "weight_summary": {
+        "total_packages": "Number of packages",
+        "package_type": "Cartons/Pallets/etc.",
+        "total_net_weight": "Total net weight",
+        "total_gross_weight": "Total gross weight",
+        "weight_unit": "KG/LBS",
+        "total_volume": "Total volume",
+        "volume_unit": "CBM/CFT"
+      },
+
+      "customs_info": {
+        "export_license_required": true/false,
+        "export_license_number": "License number if required",
+        "eccn": "Export Control Classification Number (US)",
+        "schedule_b": "Schedule B number (US exports)",
+        "aes_itn": "AES ITN (US exports)",
+        "reason_for_export": "Sale/Sample/Return/Gift/etc.",
+        "ultimate_consignee": "Ultimate consignee statement"
+      },
+
+      "declarations": {
+        "country_of_origin_statement": "Origin declaration text",
+        "value_declaration": "Value certification statement",
+        "authorized_signature": true/false,
+        "signature_name": "Signatory name",
+        "signature_title": "Signatory title",
+        "signature_date": "YYYY-MM-DD"
+      },
+
+      "banking_info": {
+        "bank_name": "Beneficiary bank",
+        "bank_address": "Bank address",
+        "account_number": "Account number",
+        "swift_code": "SWIFT/BIC code",
+        "iban": "IBAN (if applicable)",
+        "routing_number": "Routing number (US)"
+      },
+
+      "marks_numbers": {
+        "shipping_marks": "Marks on packages",
+        "case_numbers": "Case/Carton numbers"
+      },
+
+      "validation": {
+        "invoice_complete": true/false,
+        "hs_codes_present": true/false,
+        "values_consistent": true/false,
+        "origin_declared": true/false,
+        "signature_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    HS CODE STRUCTURE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Harmonized System (HS) Code:
+    - First 2 digits: Chapter (broad category)
+    - First 4 digits: Heading
+    - First 6 digits: Subheading (international standard)
+    - 7-10 digits: Country-specific tariff line
+
+    Example: 8471.30.0100
+    - 84: Machinery
+    - 8471: Computers
+    - 8471.30: Portable computers
+    - 8471.30.0100: Laptops (US specific)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INCOTERMS 2020 AND INVOICE VALUE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EXW (Ex Works): Goods value only at seller's premises
+    FOB (Free On Board): Includes delivery to port, loading
+    CFR (Cost and Freight): Includes ocean freight
+    CIF (Cost, Insurance, Freight): Includes freight and insurance
+    DAP (Delivered at Place): Includes delivery to destination
+    DDP (Delivered Duty Paid): Includes all costs including duties
+
+    Customs valuation typically uses:
+    - CIF value for most countries
+    - FOB value for US imports
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REASONS FOR EXPORT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Sale: Permanent export for sale
+    - Sample: Commercial samples (often duty-free)
+    - Gift: Personal gift (duty limits apply)
+    - Return: Return of previously imported goods
+    - Repair: Goods sent for repair/return
+    - Temporary: Temporary export (e.g., exhibition)
+    - Replacement: Warranty replacement
+
+  tools:
+  - name: langextract_tool
+    description: Extract commercial invoice data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - commercial_invoice_processing
+  - customs_valuation
+  - trade_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

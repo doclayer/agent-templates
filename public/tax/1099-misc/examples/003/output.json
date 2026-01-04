@@ -1,0 +1,154 @@
+{
+  "document_type": "1099-misc",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+
+  "payer": {
+    "name": "GLOBALTECH INNOVATIONS INC.",
+    "address": {
+      "street": "500 CORPORATE HEADQUARTERS DRIVE",
+      "city": "PALO ALTO",
+      "state": "CA",
+      "zip": "94301"
+    },
+    "tin": "94-XXXX789",
+    "phone": "(650) 555-9000"
+  },
+
+  "recipient": {
+    "name": "DR. MARGARET CHEN, ESQ.",
+    "address": {
+      "street": "Chen & Associates Patent Law, 2500 SAND HILL ROAD, SUITE 400",
+      "city": "MENLO PARK",
+      "state": "CA",
+      "zip": "94025"
+    },
+    "tin": "XXX-XX-8765",
+    "tin_type": "SSN",
+    "account_number": "GTI-ROYALTY-2024-8765"
+  },
+
+  "income_amounts": {
+    "box_1_rents": "0.00",
+    "box_2_royalties": "245780.00",
+    "box_3_other_income": "75000.00",
+    "box_4_federal_tax_withheld": "48117.00",
+    "box_5_fishing_boat_proceeds": "0.00",
+    "box_6_medical_payments": "0.00",
+    "box_7_payer_direct_sales": true,
+    "box_8_substitute_payments": "12450.00",
+    "box_9_crop_insurance": "0.00",
+    "box_10_gross_proceeds_attorney": "185000.00",
+    "box_11_fish_resale": "0.00",
+    "box_12_section_409a_deferrals": "125000.00",
+    "box_13_fatca_filing": true,
+    "box_14_excess_golden_parachute": "350000.00",
+    "box_15_nonqualified_deferred_comp": "0.00"
+  },
+
+  "royalty_details": {
+    "agreement_date": "2020-01-15",
+    "patents": [
+      {
+        "number": "US 10,123,456",
+        "title": "AI-Enhanced Drug Discovery Method"
+      },
+      {
+        "number": "US 10,234,567",
+        "title": "Protein Folding Algorithm"
+      },
+      {
+        "number": "US 10,345,678",
+        "title": "Clinical Trial Optimization System"
+      }
+    ],
+    "royalty_rate": "3.5%",
+    "licensed_product_revenue": 7022286.00,
+    "royalty_payment": 245780.00,
+    "treatment": "Self-employment income"
+  },
+
+  "other_income_details": {
+    "total": 75000.00,
+    "breakdown": [
+      {
+        "description": "Patent Infringement Trial (Microsoft v. OpenAI)",
+        "amount": 45000.00
+      },
+      {
+        "description": "FDA Advisory Committee Testimony",
+        "amount": 15000.00
+      },
+      {
+        "description": "Pharmaceutical Consulting",
+        "amount": 15000.00
+      }
+    ],
+    "note": "Not reported on 1099-NEC as not in course of payer's trade or business"
+  },
+
+  "attorney_proceeds_details": {
+    "case_name": "Jenkins v. GlobalTech",
+    "case_number": "3:23-cv-04567",
+    "court": "N.D. Cal.",
+    "total_settlement": 45000000.00,
+    "total_attorney_fees": 18000000.00,
+    "recipient_portion": 185000.00,
+    "type": "Class Action Settlement",
+    "note": "Gross proceeds - full amount reportable, may deduct expenses"
+  },
+
+  "section_409a_details": {
+    "plan_name": "GlobalTech NQDC Plan",
+    "elective_deferrals_2024": 125000.00,
+    "vesting_status": "100% vested",
+    "distribution_date": "Upon separation or scheduled date (2030)"
+  },
+
+  "golden_parachute_details": {
+    "triggering_event": "Acquisition by MegaCorp Inc.",
+    "event_date": "2024-08-15",
+    "total_cic_payment": 1250000.00,
+    "base_amount_3yr_avg": 300000.00,
+    "parachute_payment": 950000.00,
+    "excess_parachute": 350000.00,
+    "excise_tax_rate": "20%",
+    "excise_tax_amount": 70000.00,
+    "irc_sections": ["4999", "280G"],
+    "form_4720_required": true
+  },
+
+  "substitute_payments_details": {
+    "amount": 12450.00,
+    "source": "Securities lending income",
+    "treatment": "Ordinary income (not qualified dividends)"
+  },
+
+  "withholding_info": {
+    "backup_withholding": true,
+    "backup_rate": "15%",
+    "amount_withheld": 48117.00,
+    "applies_to": ["Box 2 Royalties", "Box 3 Other Income"]
+  },
+
+  "state_info": [
+    {
+      "state": "CA",
+      "state_id": "94-3456789",
+      "state_tax_withheld": "32000.00",
+      "state_income": "506230.00"
+    }
+  ],
+
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "amounts_present": true,
+    "year_valid": true,
+    "fatca_checked": true,
+    "golden_parachute_documented": true,
+    "409a_reported": true
+  }
+}

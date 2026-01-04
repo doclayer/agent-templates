@@ -1,0 +1,400 @@
+{
+  "document_type": "credit_report",
+  "report_info": {
+    "report_date": "2024-10-20",
+    "report_number": "RMCR-2024-445566",
+    "report_type": "Tri-Merge Credit Report",
+    "ordered_by": "Fresh Start Mortgage Company"
+  },
+  "consumer": {
+    "name": "ROBERT WAYNE PATTERSON",
+    "ssn": "XXX-XX-3456",
+    "date_of_birth": "1975-11-08"
+  },
+  "addresses": {
+    "current": {
+      "street": "4521 Recovery Lane, Apt 8B",
+      "city": "Tampa",
+      "state": "FL",
+      "zip": "33609",
+      "reported_dates": "06/2022 - Present"
+    },
+    "previous": [
+      {
+        "street": "1892 Foreclosure Drive",
+        "city": "Tampa",
+        "state": "FL",
+        "zip": "33607",
+        "reported_dates": "03/2015 - 05/2022",
+        "notes": "Property foreclosed 05/2022"
+      },
+      {
+        "street": "789 Stable Street",
+        "city": "Orlando",
+        "state": "FL",
+        "zip": "32801",
+        "reported_dates": "01/2010 - 02/2015"
+      }
+    ]
+  },
+  "employment_history": [
+    {
+      "employer": "Tampa General Hospital",
+      "status": "Current",
+      "start_date": "2021-09"
+    },
+    {
+      "employer": "Self-Employed Contractor",
+      "dates": "01/2018 - 08/2021",
+      "notes": "Business closed"
+    },
+    {
+      "employer": "Tampa Bay Electric",
+      "dates": "06/2010 - 12/2017"
+    }
+  ],
+  "credit_scores": {
+    "equifax": {
+      "score": "612",
+      "score_type": "FICO Score 5",
+      "key_factors": [
+        "Serious delinquency/derogatory",
+        "Time since derogatory public record",
+        "Number of accounts with delinquency",
+        "Proportion of balances to limits"
+      ]
+    },
+    "experian": {
+      "score": "605",
+      "score_type": "FICO Score 2",
+      "key_factors": [
+        "Serious delinquency/derogatory",
+        "Time since delinquency too recent",
+        "Number of accounts with balances",
+        "Too few accounts currently paid"
+      ]
+    },
+    "transunion": {
+      "score": "618",
+      "score_type": "FICO Score 4",
+      "key_factors": [
+        "Derogatory public record",
+        "Proportion of loan balances to amounts",
+        "Too few accounts paid as agreed",
+        "Length of time accounts established"
+      ]
+    },
+    "representative_score": "612"
+  },
+  "credit_summary": {
+    "total_accounts": "22",
+    "open_accounts": "8",
+    "closed_accounts": "14",
+    "derogatory_accounts": "7",
+    "total_balance": "42890.00",
+    "total_monthly_payment": "1245.00",
+    "total_credit_limit": "18500.00",
+    "credit_utilization": "45",
+    "oldest_account_years": "14",
+    "average_account_age_years": "5.2"
+  },
+  "public_records": {
+    "bankruptcies": [
+      {
+        "type": "Chapter 7",
+        "case_number": "2022-BK-45678",
+        "court": "US Bankruptcy Court, Middle District of Florida",
+        "date_filed": "2022-06-15",
+        "date_discharged": "2022-09-28",
+        "liabilities_included": "185000.00",
+        "status": "discharged",
+        "debts_included": [
+          "Medical Center of Tampa: $78,000",
+          "Capital One: $12,500",
+          "Discover: $8,900",
+          "Chase Sapphire: $15,600",
+          "Home Depot: $4,200",
+          "Deficiency from foreclosure: $65,800"
+        ],
+        "months_since_discharge": 26
+      }
+    ],
+    "foreclosures": [
+      {
+        "property_address": "1892 Foreclosure Drive, Tampa, FL 33607",
+        "lender": "Bank of America",
+        "foreclosure_date": "2022-05-10",
+        "original_loan_amount": "285000.00",
+        "balance_at_foreclosure": "265800.00",
+        "sale_price": "200000.00",
+        "deficiency_balance": "65800.00",
+        "status": "satisfied_through_bankruptcy",
+        "months_since_foreclosure": 29
+      }
+    ],
+    "tax_liens": [],
+    "judgments": []
+  },
+  "tradelines": {
+    "accounts_in_good_standing": [
+      {
+        "creditor": "First Tech FCU",
+        "account_name": "Credit Builder Secured Card",
+        "account_number": "XXXX-8901",
+        "account_type": "secured_revolving",
+        "status": "open_current",
+        "date_opened": "2022-11",
+        "credit_limit": "500.00",
+        "current_balance": "125.00",
+        "monthly_payment": "25.00",
+        "payment_history": "0x30, 0x60, 0x90, 0x120",
+        "months_perfect_payments": 24
+      },
+      {
+        "creditor": "Capital One",
+        "account_name": "Platinum Secured",
+        "account_number": "XXXX-2345",
+        "account_type": "secured_revolving",
+        "status": "open_current",
+        "date_opened": "2023-01",
+        "credit_limit": "1000.00",
+        "current_balance": "280.00",
+        "monthly_payment": "50.00",
+        "payment_history": "0x30, 0x60, 0x90, 0x120",
+        "months_perfect_payments": 21,
+        "remarks": "Graduated to unsecured 07/2024"
+      },
+      {
+        "creditor": "Wells Fargo",
+        "account_name": "Auto Loan",
+        "account_number": "XXXX-6789",
+        "account_type": "installment_auto",
+        "status": "open_current",
+        "date_opened": "2023-04",
+        "original_amount": "18000.00",
+        "current_balance": "14200.00",
+        "monthly_payment": "425.00",
+        "months_remaining": 42,
+        "payment_history": "0x30, 0x60, 0x90, 0x120",
+        "months_perfect_payments": 18,
+        "interest_rate": "12.9"
+      },
+      {
+        "creditor": "Discover",
+        "account_name": "It Secured",
+        "account_number": "XXXX-3456",
+        "account_type": "secured_revolving",
+        "status": "open_current",
+        "date_opened": "2023-02",
+        "credit_limit": "1500.00",
+        "current_balance": "420.00",
+        "monthly_payment": "50.00",
+        "payment_history": "0x30, 0x60, 0x90, 0x120",
+        "months_perfect_payments": 20
+      },
+      {
+        "creditor": "Self Lender",
+        "account_name": "Credit Builder Loan",
+        "account_number": "XXXX-7890",
+        "account_type": "installment_credit_builder",
+        "status": "open_current",
+        "date_opened": "2022-10",
+        "original_amount": "1500.00",
+        "current_balance": "450.00",
+        "monthly_payment": "65.00",
+        "months_remaining": 7,
+        "payment_history": "0x30, 0x60, 0x90, 0x120",
+        "months_perfect_payments": 24
+      }
+    ],
+    "accounts_included_in_bankruptcy": [
+      {
+        "creditor": "Capital One QuickSilver",
+        "account_number": "XXXX-1111",
+        "status": "closed_bankruptcy",
+        "date_opened": "2016-03",
+        "date_closed": "2022-09",
+        "credit_limit": "8500.00",
+        "balance_at_bankruptcy": "12500.00",
+        "payment_history_prior": "3x30, 2x60, 1x90"
+      },
+      {
+        "creditor": "Discover IT Card",
+        "account_number": "XXXX-2222",
+        "status": "closed_bankruptcy",
+        "date_opened": "2014-07",
+        "date_closed": "2022-09",
+        "credit_limit": "12000.00",
+        "balance_at_bankruptcy": "8900.00",
+        "payment_history_prior": "2x30, 1x60, 0x90"
+      },
+      {
+        "creditor": "Chase Sapphire",
+        "account_number": "XXXX-3333",
+        "status": "closed_bankruptcy",
+        "date_opened": "2017-11",
+        "date_closed": "2022-09",
+        "credit_limit": "15000.00",
+        "balance_at_bankruptcy": "15600.00",
+        "payment_history_prior": "4x30, 2x60, 1x90"
+      },
+      {
+        "creditor": "Bank of America Mortgage",
+        "account_number": "XXXX-4444",
+        "account_type": "mortgage",
+        "status": "closed_foreclosure",
+        "date_opened": "2015-03",
+        "date_closed": "2022-05",
+        "original_amount": "285000.00",
+        "balance_at_foreclosure": "265800.00",
+        "payment_history_prior": "12x30, 6x60, 3x90, 2x120+"
+      }
+    ]
+  },
+  "collections": [
+    {
+      "creditor": "Florida Emergency Physicians",
+      "original_creditor": "Tampa General Hospital",
+      "account_number": "XXXX-5555",
+      "date_opened": "2021-02",
+      "original_balance": "45000.00",
+      "current_balance": "0.00",
+      "status": "closed_bankruptcy",
+      "is_medical": true
+    },
+    {
+      "creditor": "Quest Diagnostics",
+      "original_creditor": "Quest Diagnostics",
+      "account_number": "XXXX-6666",
+      "date_opened": "2021-04",
+      "original_balance": "2800.00",
+      "current_balance": "0.00",
+      "status": "closed_bankruptcy",
+      "is_medical": true
+    },
+    {
+      "creditor": "Sprint/T-Mobile",
+      "original_creditor": "T-Mobile",
+      "account_number": "XXXX-7777",
+      "date_opened": "2024-08",
+      "original_balance": "890.00",
+      "current_balance": "890.00",
+      "status": "disputed",
+      "is_medical": false,
+      "dispute_reason": "Identity theft",
+      "ftc_report_number": "2024-ID-567890"
+    }
+  ],
+  "inquiries": {
+    "hard_inquiries": [
+      {
+        "date": "2024-10-15",
+        "creditor": "Fresh Start Mortgage",
+        "type": "Mortgage"
+      },
+      {
+        "date": "2024-10-01",
+        "creditor": "Fresh Start Mortgage",
+        "type": "Mortgage (Pre-qual)"
+      },
+      {
+        "date": "2023-04-10",
+        "creditor": "Wells Fargo Dealer Svcs",
+        "type": "Auto"
+      },
+      {
+        "date": "2023-04-05",
+        "creditor": "CarMax Auto Finance",
+        "type": "Auto"
+      },
+      {
+        "date": "2023-01-15",
+        "creditor": "Capital One",
+        "type": "Credit Card"
+      },
+      {
+        "date": "2022-11-20",
+        "creditor": "First Tech FCU",
+        "type": "Credit Card"
+      }
+    ],
+    "inquiry_count_6_months": 2,
+    "inquiry_count_12_months": 2
+  },
+  "liabilities_for_underwriting": {
+    "total_revolving_payment": "125.00",
+    "total_installment_payment": "490.00",
+    "total_mortgage_payment": "0.00",
+    "total_monthly_liabilities": "615.00",
+    "collections_to_be_paid": "0.00",
+    "disputed_collections": "890.00",
+    "judgments_to_be_paid": "0.00"
+  },
+  "underwriting_flags": {
+    "disputed_accounts": true,
+    "disputed_count": 1,
+    "dispute_type": "identity_theft",
+    "major_derogatory_events": {
+      "chapter_7_bankruptcy": {
+        "date": "2022-09",
+        "months_ago": 26
+      },
+      "foreclosure": {
+        "date": "2022-05",
+        "months_ago": 29
+      }
+    },
+    "waiting_period_status": {
+      "fha_2_year": "satisfied",
+      "conventional_4_year_foreclosure": "not_met",
+      "va_2_year": "satisfied",
+      "notes": "FHA eligible with documented extenuating circumstances"
+    },
+    "authorized_user_accounts": 0,
+    "recent_derogatory_24_months": false,
+    "fraud_alert": true,
+    "fraud_alert_reason": "Identity theft dispute",
+    "credit_freeze": false,
+    "active_military": false,
+    "identity_verification": "passed"
+  },
+  "extenuating_circumstances": {
+    "documented": true,
+    "events": [
+      {
+        "type": "medical_event",
+        "period": "2020-2021",
+        "description": "Diagnosed with serious illness requiring extended treatment",
+        "impact": "Unable to work for 8 months",
+        "medical_debt_incurred": "78000.00"
+      },
+      {
+        "type": "income_loss",
+        "period": "2020-2021",
+        "description": "Construction business failed during pandemic",
+        "impact": "Lost $45,000 in receivables"
+      }
+    ],
+    "recovery_evidence": {
+      "stable_employment_since": "2021-09",
+      "current_employer": "Tampa General Hospital",
+      "current_income": "72000.00",
+      "years_stable_employment": 3,
+      "perfect_payment_months_since_bk": 24,
+      "credit_rebuilding_accounts_opened": 5
+    },
+    "supporting_documentation": [
+      "Letter from treating physician",
+      "Employer verification letter",
+      "FHA case number assigned"
+    ]
+  },
+  "validation": {
+    "all_bureaus_reporting": true,
+    "public_records_disclosed": true,
+    "bankruptcy_status_verified": true,
+    "foreclosure_status_verified": true,
+    "dispute_documented": true,
+    "extenuating_circumstances_documented": true
+  }
+}

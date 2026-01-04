@@ -1,0 +1,197 @@
+{
+  "document_type": "medical_summary",
+  "summary_type": "discharge",
+  "document_date": "2024-01-22",
+  "document_status": "Final",
+  "facility_info": {
+    "facility_name": "St. Luke's Medical Center",
+    "facility_type": "Hospital",
+    "address": "1200 Surgery Way, Phoenix, AZ 85001",
+    "phone": "(602) 555-5000",
+    "department": "General Surgery"
+  },
+  "patient_demographics": {
+    "name": "WILSON, THOMAS JAMES",
+    "date_of_birth": "1985-08-30",
+    "age": 38,
+    "gender": "Male",
+    "mrn": "MRN-334455",
+    "account_number": "SURG-2024-7890"
+  },
+  "encounter_info": {
+    "admission_date": "2024-01-20",
+    "admission_time": "02:15",
+    "discharge_date": "2024-01-22",
+    "discharge_time": "14:00",
+    "length_of_stay": 2,
+    "admission_type": "Emergency",
+    "admission_source": "Emergency Department",
+    "discharge_disposition": "Home (01)"
+  },
+  "care_team": {
+    "attending_physician": {
+      "name": "Dr. Michelle Chen, MD, FACS",
+      "specialty": "General Surgery",
+      "npi": "5566778899"
+    },
+    "admitting_physician": null,
+    "consulting_physicians": [
+      {
+        "name": "Dr. Andrew Park, MD",
+        "specialty": "Anesthesiology",
+        "reason": "Perioperative anesthesia management"
+      },
+      {
+        "name": "Dr. Lisa Nguyen, PharmD",
+        "specialty": "Clinical Pharmacy",
+        "reason": "Pain management optimization"
+      }
+    ],
+    "primary_care_physician": "Dr. James Miller, MD",
+    "surgeon": "Dr. Michelle Chen, MD, FACS"
+  },
+  "chief_complaint": "Right lower quadrant abdominal pain x 12 hours, worsening",
+  "history_of_present_illness": "Mr. Wilson is a 38-year-old male with no significant past medical history who presented to the ED with a 12-hour history of progressively worsening right lower quadrant abdominal pain. Pain initially began periumbilically and migrated to the RLQ. Associated symptoms include anorexia, nausea with one episode of vomiting, and low-grade fever (100.8F at home). No diarrhea or urinary symptoms. Physical exam revealed RLQ tenderness with positive McBurney's point, guarding, and positive Rovsing's sign. WBC was elevated at 14,500. CT abdomen/pelvis with contrast confirmed acute uncomplicated appendicitis with 9mm appendiceal diameter and periappendiceal fat stranding.",
+  "past_medical_history": [],
+  "past_surgical_history": [
+    {
+      "procedure": "Wisdom teeth extraction",
+      "date": "2008",
+      "surgeon": null
+    },
+    {
+      "procedure": "Right knee arthroscopy for meniscal tear",
+      "date": "2015",
+      "surgeon": null
+    }
+  ],
+  "family_history": [],
+  "social_history": null,
+  "allergies": [],
+  "admission_diagnoses": [
+    {
+      "diagnosis": "Acute appendicitis without perforation",
+      "icd_code": "K35.80",
+      "type": "Principal",
+      "poa": "Y"
+    }
+  ],
+  "discharge_diagnoses": [
+    {
+      "diagnosis": "Acute appendicitis without perforation, status post laparoscopic appendectomy",
+      "icd_code": "K35.80",
+      "type": "Principal"
+    },
+    {
+      "diagnosis": "Postoperative pain, controlled",
+      "icd_code": "G89.18",
+      "type": "Secondary"
+    }
+  ],
+  "procedures_performed": [
+    {
+      "procedure": "Laparoscopic Appendectomy",
+      "cpt_code": "44970",
+      "icd_pcs_code": "0DTJ4ZZ",
+      "date": "2024-01-20",
+      "surgeon": "Dr. Michelle Chen, MD, FACS",
+      "anesthesia": "General endotracheal anesthesia"
+    }
+  ],
+  "hospital_course": "Mr. Wilson underwent uncomplicated laparoscopic appendectomy approximately 2 hours after admission. He was monitored in the PACU for 2 hours post-operatively and then transferred to the surgical floor. Post-operative course was uncomplicated: POD#0: NPO, IV fluids, PCA morphine for pain control. Ambulated same evening. POD#1: Diet advanced to clear liquids then regular diet as tolerated. Transitioned to oral pain medication. Passed flatus. Voided without difficulty. POD#2: Tolerating regular diet, pain well controlled on oral medications, ambulatory without assistance, afebrile, bowel function returning. Incision sites clean, dry, intact with Steri-Strips in place. No signs of infection. Pathology returned: Acute appendicitis confirmed, no malignancy. Patient met all discharge criteria and was discharged home in stable condition with appropriate follow-up arranged.",
+  "physical_exam": null,
+  "admission_medications": [],
+  "discharge_medications": [
+    {
+      "medication": "Oxycodone/Acetaminophen 5/325mg (Percocet)",
+      "dose": "1-2 tablets",
+      "frequency": "Every 4-6 hours as needed",
+      "route": "PO",
+      "duration": "5-7 days maximum",
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "For moderate pain. Do not drive while taking. Do not exceed 4g acetaminophen/day."
+    },
+    {
+      "medication": "Ibuprofen",
+      "dose": "600mg",
+      "frequency": "Every 6 hours as needed",
+      "route": "PO",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "For mild pain. Take with food. Alternate with oxycodone as needed."
+    },
+    {
+      "medication": "Docusate Sodium",
+      "dose": "100mg",
+      "frequency": "Twice daily",
+      "route": "PO",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "Take while on opioid pain medication to prevent constipation"
+    },
+    {
+      "medication": "Ondansetron 4mg ODT",
+      "dose": "4mg",
+      "frequency": "Every 8 hours as needed",
+      "route": "Sublingual/Oral dissolving",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "For nausea. Take 1 tablet dissolved on tongue."
+    }
+  ],
+  "discharge_instructions": {
+    "activity": "No heavy lifting (>10 lbs) for 2 weeks. No strenuous exercise for 2 weeks. May shower 48 hours after surgery - pat incisions dry. No baths, swimming, or hot tubs for 2 weeks. May return to desk work in 3-5 days as tolerated. May resume driving when off narcotic pain medication.",
+    "diet": "Regular diet as tolerated. Increase fiber and fluids to prevent constipation. Avoid heavy or greasy foods for first few days.",
+    "wound_care": "Keep Steri-Strips in place - they will fall off naturally in 7-10 days. Keep incisions clean and dry. No ointments or creams on incisions. May cover with bandage if clothing irritates.",
+    "symptoms_to_watch": [
+      "Fever greater than 101.5F",
+      "Increasing redness, swelling, or drainage from incision sites",
+      "Worsening abdominal pain not controlled by medication",
+      "Persistent nausea or vomiting",
+      "Inability to tolerate liquids",
+      "No bowel movement for more than 3 days"
+    ],
+    "restrictions": [
+      "No heavy lifting (>10 lbs) for 2 weeks",
+      "No strenuous exercise for 2 weeks",
+      "No baths, swimming, or hot tubs for 2 weeks",
+      "No driving while on narcotic pain medication"
+    ],
+    "when_to_seek_care": "Return to ER immediately for: high fever, severe abdominal pain, significant wound drainage or opening, persistent vomiting, or signs of infection."
+  },
+  "follow_up_appointments": [
+    {
+      "provider": "Dr. Michelle Chen",
+      "specialty": "General Surgery",
+      "timeframe": null,
+      "scheduled_date": "2024-01-29",
+      "phone": "(602) 555-5100",
+      "reason": "Post-operative wound check, review pathology"
+    }
+  ],
+  "pending_results": [],
+  "code_status": "Full Code",
+  "advance_directives": null,
+  "functional_status": null,
+  "discharge_condition": "Stable/Good",
+  "signatures": {
+    "author": "Dr. Michelle Chen, MD, FACS",
+    "author_credentials": "MD, FACS",
+    "signed_date": "2024-01-22",
+    "cosigner": null
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "diagnoses_coded": true,
+    "medications_reconciled": true,
+    "follow_up_documented": true
+  }
+}

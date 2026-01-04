@@ -1,0 +1,29 @@
+[UK PASSPORT DATA PAGE - POST-BREXIT FORMAT]
+
+BRITISH PASSPORT
+UNITED KINGDOM OF GREAT BRITAIN
+AND NORTHERN IRELAND
+
+Type: P
+Code: GBR
+Passport No: 547832916
+
+Surname: FLETCHER
+Given names: EMMA LOUISE
+
+Nationality: BRITISH CITIZEN
+Date of birth: 08 SEP 1992
+Sex: F
+Place of birth: EDINBURGH
+
+Date of issue: 10 JUN 2023
+Date of expiry: 10 JUN 2033
+Authority: HMPO
+
+[Photo of holder]
+[Biometric chip symbol visible]
+[Blue passport cover]
+
+MRZ:
+P<GBRFLETCHER<<EMMA<LOUISE<<<<<<<<<<<<<<<<<<<<
+5478329162GBR9209081F3306109<<<<<<<<<<<<<<04

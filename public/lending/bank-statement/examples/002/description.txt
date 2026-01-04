@@ -1,0 +1,1 @@
+Credit union savings account statement showing individual account holder assets. Demonstrates extraction of liquid asset information for income/reserves documentation in loan applications.

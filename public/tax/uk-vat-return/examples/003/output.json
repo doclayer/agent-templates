@@ -1,0 +1,215 @@
+{
+  "document_type": "uk_vat_return",
+  "return_type": "error_correction",
+  "is_amendment": true,
+
+  "return_period": {
+    "start_date": "2024-07-01",
+    "end_date": "2024-09-30",
+    "period_key": "24A3"
+  },
+
+  "submission": {
+    "original_submitted_date": "2024-11-07",
+    "original_submission_id": "HMRC-VAT-2024-567890123",
+    "amendment_submitted_date": "2024-12-15",
+    "amendment_submission_id": "HMRC-VAT-2024-567890124",
+    "received_date": "2024-12-15",
+    "mtd_compliant": true
+  },
+
+  "business": {
+    "name": "GREENFIELD CONSTRUCTION GROUP LTD",
+    "vat_registration_number": "GB 456 7890 12",
+    "address": {
+      "street": "Victoria House, 45 Construction Way",
+      "city": "Birmingham",
+      "postcode": "B15 2TT",
+      "country": "United Kingdom"
+    },
+    "accounting_basis": "cash",
+    "vat_scheme": "flat_rate"
+  },
+
+  "original_vat_return_boxes": {
+    "box_1_vat_due_sales": "42680.00",
+    "box_2_vat_due_acquisitions": "0.00",
+    "box_3_total_vat_due": "42680.00",
+    "box_4_vat_reclaimed": "15230.00",
+    "box_5_net_vat": "27450.00",
+    "box_6_total_sales": "285200.00",
+    "box_7_total_purchases": "76150.00",
+    "box_8_total_ec_supplies": "0.00",
+    "box_9_total_ec_acquisitions": "0.00"
+  },
+
+  "vat_return_boxes": {
+    "box_1_vat_due_sales": "38560.00",
+    "box_1_breakdown": {
+      "standard_rated_20": "28400.00",
+      "flat_rate_scheme": "10160.00"
+    },
+    "box_2_vat_due_acquisitions": "0.00",
+    "box_3_total_vat_due": "38560.00",
+    "box_4_vat_reclaimed": "8450.00",
+    "box_4_breakdown": {
+      "capital_goods_over_2000": "8450.00"
+    },
+    "box_5_net_vat": "30110.00",
+    "box_6_total_sales": "342580.00",
+    "box_6_breakdown": {
+      "standard_rated_construction": "142000.00",
+      "flat_rate_scheme_supplies": "70080.00",
+      "domestic_reverse_charge_cis": "130500.00"
+    },
+    "box_7_total_purchases": "89420.00",
+    "box_7_breakdown": {
+      "materials_and_plant": "65200.00",
+      "subcontractor_services_drc": "24220.00"
+    },
+    "box_8_total_ec_supplies": "0.00",
+    "box_9_total_ec_acquisitions": "0.00"
+  },
+
+  "domestic_reverse_charge": {
+    "applicable": true,
+    "scheme": "CIS Construction",
+    "effective_date": "2021-03-01",
+    "drc_sales": {
+      "value": "130500.00",
+      "vat_amount_customer_accounts": "26100.00"
+    },
+    "drc_purchases": {
+      "value": "24220.00",
+      "reverse_charge_vat": "4844.00"
+    },
+    "subcontractors": [
+      {
+        "name": "BuildRight Contractors Ltd",
+        "amount": "15780.00",
+        "cis_verified": true
+      },
+      {
+        "name": "Apex Electrical Services",
+        "amount": "8440.00",
+        "cis_verified": true
+      }
+    ],
+    "gross_payment_status": false,
+    "cis_deduction_rate": "20%"
+  },
+
+  "flat_rate_scheme": {
+    "applicable": true,
+    "sector": "Construction/Building",
+    "percentage": "14.5",
+    "limited_cost_trader": false,
+    "first_year_discount": false,
+    "first_year_discount_expiry": "2024-06-30",
+    "calculation": {
+      "gross_turnover_subject_to_frs": "70080.00",
+      "frs_rate": "14.5",
+      "frs_vat_due": "10160.00"
+    }
+  },
+
+  "capital_goods_scheme": {
+    "applicable": true,
+    "assets": [
+      {
+        "description": "Excavator",
+        "purchase_date": "2024-07-01",
+        "cost_incl_vat": "52500.00",
+        "vat_recoverable": "8750.00",
+        "remaining_years": 5,
+        "asset_type": "plant"
+      }
+    ]
+  },
+
+  "error_correction": {
+    "exceeds_threshold": true,
+    "threshold": "10000.00",
+    "vat652_submitted": true,
+    "vat652_reference": "EC-2024-456789",
+    "periods_affected": ["Q2 2024", "Q3 2024"],
+    "error_descriptions": [
+      "Reverse charge for construction services incorrectly applied",
+      "Domestic reverse charge (CIS) supplies under-reported",
+      "Flat rate scheme first year discount expired mid-period"
+    ],
+    "original_box_5": "27450.00",
+    "corrected_box_5": "30110.00",
+    "this_return_correction": "2660.00",
+    "vat652_correction": "15790.00",
+    "vat652_breakdown": {
+      "q2_drc_under_reported": "12400.00",
+      "q2_frs_discount_incorrectly_claimed": "3390.00"
+    },
+    "total_correction": "18450.00"
+  },
+
+  "payment_status": {
+    "original_amount_due": "27450.00",
+    "original_payment_status": "paid",
+    "original_payment_date": "2024-11-07",
+    "additional_amount_due": "18450.00",
+    "interest_on_late_payment": "245.67",
+    "total_now_due": "18695.67",
+    "due_date": "2025-02-07",
+    "payment_status": "unpaid",
+    "payment_method": "BACS"
+  },
+
+  "adjustments": [
+    {
+      "type": "error_correction_vat652",
+      "description": "DRC supplies omitted from original return",
+      "period_affected": "Q2 2024",
+      "amount": "15790.00",
+      "direction": "underpayment"
+    },
+    {
+      "type": "flat_rate_scheme_correction",
+      "description": "1% first year discount claimed after expiry",
+      "period_affected": "Q3 2024",
+      "amount": "2660.00",
+      "direction": "underpayment"
+    }
+  ],
+
+  "ec_transactions": {
+    "has_ec_sales": false,
+    "has_ec_acquisitions": false,
+    "ec_sales_list_required": false,
+    "intrastat_required": false,
+    "post_brexit_note": "EC boxes not applicable post-Brexit"
+  },
+
+  "cis_details": {
+    "cis_registered": true,
+    "cis_verification_number": "V4567890123",
+    "last_cis_monthly_return": "2024-11-19"
+  },
+
+  "compliance": {
+    "mtd_vat_registered": true,
+    "cis_registered": true,
+    "flat_rate_scheme_registered": true,
+    "cash_accounting": false,
+    "annual_accounting": false,
+    "hmrc_inspection_scheduled": "Q1 2025",
+    "records_retention_years": 6
+  },
+
+  "validation": {
+    "box_3_equals_box1_plus_box2": true,
+    "box_5_equals_box3_minus_box4": true,
+    "vrn_format_valid": true,
+    "all_boxes_completed": true,
+    "error_correction_threshold_applied": true,
+    "vat652_properly_submitted": true,
+    "drc_correctly_applied": true,
+    "frs_correctly_calculated": true
+  }
+}

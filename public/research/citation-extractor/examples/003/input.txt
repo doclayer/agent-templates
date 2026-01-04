@@ -1,0 +1,39 @@
+References (OCR'd from scanned PDF - quality issues present)
+
+1. Sm1th, J. & Johnson, R.M. (2O23). Machine learning applications in
+   medica1 diagnosis: A comprehensive rev1ew. Journal of Artificia1
+   Intelligence in Medicine, l5(3), pp. 234-267.
+
+2. [Citation incomplete - page cut off in scan]
+   ... neural networks for image classification. Proceedings of
+   Conference on Computer Vision...
+
+3. Author Unknown (n.d.). Untitled working paper. Retrieved from
+   http://example.com/broken-link-404
+
+4. Brown et al., 2022 (as cited in Williams, 2024)
+
+5. 李明, 王晓 (2023). 人工智能在医疗诊断中的应用研究 [Research on
+   AI applications in medical diagnosis]. 中国医学杂志, 45(2), 112-128.
+
+6. Müller, K-F., O'Brien-Smith, J., & González-García, M.A. (2024).
+   Special characters and hyphenated names: A títle with ñ and ü.
+   Jourñal of Íñtérnätíöñäl Research [corrupted encoding], 12, 45-67.
+
+7. Conference presentation by Dr. Sarah Chen, "AI Ethics Panel",
+   Tech Summit 2024, San Francisco. No written proceedings available.
+
+8. Personal communication with Prof. Michael Brown, March 15, 2025.
+
+9. https://arxiv.org/abs/2401.12345 (accessed January 2025)
+
+10. See footnote 15 on page 42 of the original document.
+
+11. [REDACTED] (2024). Classified research on [REDACTED]. Internal report,
+    [Organization name withheld], pp. 1-50.
+
+12. Ibid., p. 45.
+
+13. Op. cit., Johnson (2023), chapter 4.
+
+14. forthcoming - Expected publication in Nature, Fall 2025

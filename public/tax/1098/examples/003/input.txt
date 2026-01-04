@@ -1,0 +1,128 @@
+Form 1098                                  2024
+Mortgage Interest Statement               Copy B
+                                          For Payer/Borrower
+
+This is important tax information and is being furnished to the IRS.
+If you are required to file a return, a negligence penalty or other
+sanction may be imposed on you if this income is taxable and the IRS
+determines that it has not been reported.
+
+*** CORRECTED ***
+
+RECIPIENT'S/LENDER'S name, street address, city, state, and ZIP code:
+BANK OF AMERICA, N.A.
+MORTGAGE SERVICING CENTER
+P.O. BOX 5170
+SIMI VALLEY, CA 93062-5170
+
+RECIPIENT'S telephone number: 1-800-669-6607
+
+RECIPIENT'S federal identification number: 56-0906609
+
+PAYER'S/BORROWER'S social security number: 000-00-7823
+
+PAYER'S/BORROWER'S name:
+CHEN, DAVID L AND CHEN, LISA M
+
+Street address (including apt. no.):
+2847 PACIFIC HEIGHTS BOULEVARD
+
+City or town, state or province, country, and ZIP or foreign postal code:
+SAN FRANCISCO, CA 94115
+
+Account number: 0089-7456-2341-8901
+
+1  Mortgage interest received from payer(s)/borrower(s) ........ $52,845.67
+
+2  Outstanding mortgage principal as of 1/1/2024 ............... $1,250,000.00
+
+3  Mortgage origination date ................................... 03/15/2022
+
+4  Refund of overpaid interest ................................. $0.00
+
+5  Mortgage insurance premiums ................................. $4,680.00
+
+6  Points paid on purchase of principal residence .............. $0.00
+
+7  If checked, the address of property securing
+   the mortgage is the same as PAYER'S/BORROWER'S
+   address above .............................................. [ ]
+   (Box is NOT checked - property addresses differ)
+
+8  Address or description of property securing mortgage:
+   PROPERTY 1: 2847 PACIFIC HEIGHTS BLVD, SAN FRANCISCO, CA 94115
+               (PRIMARY RESIDENCE)
+   PROPERTY 2: 1456 VINEYARD LANE, NAPA, CA 94558
+               (SECONDARY RESIDENCE/VACATION HOME)
+
+9  Number of properties securing the mortgage .................. 2
+
+10 Other:
+   REAL ESTATE TAXES PAID FROM ESCROW: $28,450.00
+   HOMEOWNER'S INSURANCE PAID: $8,200.00
+
+   *** IMPORTANT TAX INFORMATION ***
+   REFINANCE FROM PRIOR MORTGAGE DATED 06/20/2019
+   ORIGINAL ACQUISITION DEBT: $950,000.00
+   NEW ACQUISITION DEBT: $1,250,000.00
+   DEBT IN EXCESS OF $750,000 LIMIT: $500,000.00
+
+   DEDUCTIBLE INTEREST CALCULATION MAY BE REQUIRED.
+   CONSULT IRS PUB 936 FOR LIMITATIONS.
+
+11 Mortgage acquisition date .................................. 03/15/2022
+
+ADDITIONAL INFORMATION (from lender records):
+
+Property Details:
+Property 1 (Primary) - 2847 Pacific Heights Blvd:
+  Type: Single Family Residence
+  Appraised Value (at origination): $2,150,000.00
+  First Lien Position: Yes
+
+Property 2 (Secondary) - 1456 Vineyard Lane:
+  Type: Single Family Residence
+  Appraised Value (at origination): $1,450,000.00
+  Second Home Status: Verified
+
+Loan Details:
+Loan Type: Jumbo Conventional
+Loan Purpose: Refinance with Cash-Out
+Original Loan Amount: $1,250,000.00
+Current Balance (12/31/2024): $1,218,456.78
+Interest Rate: 4.25% Fixed
+Loan Term: 30 Years
+Monthly P&I Payment: $6,148.56
+
+Mortgage Insurance:
+PMI Provider: Arch Mortgage Insurance
+PMI Monthly Premium: $390.00
+PMI Cancellation Date (projected): 03/2027
+
+Escrow Account Activity (2024):
+Property Tax Disbursements:
+  - San Francisco (Property 1): $18,750.00
+  - Napa County (Property 2): $9,700.00
+  Total Property Taxes: $28,450.00
+
+Insurance Disbursements:
+  - Property 1 Insurance: $4,800.00
+  - Property 2 Insurance: $3,400.00
+  Total Insurance: $8,200.00
+
+Year-End Escrow Balance: $12,456.78
+
+Note to Borrower:
+Because your mortgage was originated after December 15, 2017, and exceeds
+$750,000 ($375,000 if married filing separately), your deduction for
+home mortgage interest may be limited. You may need to complete the
+"Home Mortgage Interest Deduction Worksheet" in IRS Publication 936.
+
+Only the interest on the first $750,000 of acquisition indebtedness
+may be deductible. Approximate deductible interest: $31,707.40
+(60% of total interest based on $750,000/$1,250,000 ratio)
+
+For questions about this form: 1-800-669-6607
+Online access: www.bankofamerica.com/taxforms
+
+Form 1098                    www.irs.gov/Form1098    Cat. No. 14402K

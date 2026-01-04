@@ -1,0 +1,171 @@
+INTERNATIONAL MARITIME DANGEROUS GOODS (IMDG)
+DANGEROUS GOODS DECLARATION
+MULTIMODAL DANGEROUS GOODS FORM
+
+Document Reference: DGD-2024-SG-00789
+Date: December 3, 2024
+
+SHIPPER/CONSIGNOR
+Pacific Petrochemicals Pte Ltd
+25 Jurong Port Road
+Singapore 619100
+Contact: Jennifer Lim, DG Compliance Manager
+24-Hour Emergency: +65 6265 HAZM (4296)
+Email: dgcompliance@pacpetro.com.sg
+
+CONSIGNEE
+Santos Quimica Industrial S.A.
+Avenida Industrial 4500
+Santos, SP 11013-000
+Brazil
+Contact: Carlos Mendes
+Tel: +55 13 3878 5500
+
+TRANSPORT DETAILS
+Bill of Lading: SGBR-2024-78945
+Booking Reference: CSLU-SIN-2024-4521
+Vessel: COSCO SHIPPING GEMINI
+IMO Number: 9785432
+Voyage: 025W
+Flag: Hong Kong
+
+Port of Loading: Singapore (SGSIN)
+Port of Discharge: Santos, Brazil (BRSSZ)
+Expected Departure: December 5, 2024
+Estimated Arrival: January 8, 2025
+
+CONTAINER DETAILS
+Container Number: CSLU7654321
+Type: 20' Tank Container (T11)
+Seal Number: SG-2024-DG-8891
+
+DANGEROUS GOODS INFORMATION
+
+Item 1:
+UN Number: UN1170
+Proper Shipping Name: ETHANOL (ETHYL ALCOHOL)
+Technical Name: Ethanol, denatured
+Class/Division: 3 - Flammable Liquid
+Subsidiary Risk: None
+Packing Group: II
+Flashpoint: 13°C (closed cup)
+
+Quantity: 18,000 L
+Net Quantity: 18,000 L
+Gross Weight: 15,200 KG
+Number of Packages: 1 (Tank Container)
+Package Type: T11 Tank Container
+UN Portable Tank Instruction: T4
+Tank Special Provision: TP1
+
+Marine Pollutant: NO
+Environmentally Hazardous: NO
+
+IMDG Code Details:
+EmS: F-E, S-D
+Stowage Category: B
+Stowage Code: SW1
+Segregation: SG35 - Away from strong oxidizers
+
+Labels Required:
+- FLAMMABLE LIQUID (Class 3)
+- UN Number Placard: UN1170
+
+Marks Required:
+- UN Number: UN1170
+- Proper Shipping Name
+- Marine Pollutant (if applicable): N/A
+
+Item 2:
+UN Number: UN1993
+Proper Shipping Name: FLAMMABLE LIQUID, N.O.S. (contains Toluene, Xylene)
+Technical Name: Toluene 60%, Xylene 40%
+Class/Division: 3 - Flammable Liquid
+Subsidiary Risk: None
+Packing Group: II
+Flashpoint: 4°C (closed cup)
+
+Quantity: 960 L (48 x 20L drums)
+Net Quantity per Package: 20 L
+Gross Weight: 920 KG
+Number of Packages: 48
+Package Type: 1A1 - Steel drums, closed head
+UN Specification Mark: UN/1A1/Y1.4/150/24
+
+Marine Pollutant: YES - contains Xylene
+Environmentally Hazardous: YES
+
+IMDG Code Details:
+EmS: F-E, S-E
+Stowage Category: B
+Stowage Code: SW1
+Segregation: SG35
+
+Labels Required:
+- FLAMMABLE LIQUID (Class 3)
+- MARINE POLLUTANT
+
+Marks Required:
+- UN Number: UN1993
+- Marine Pollutant Mark (fish and tree symbol)
+- Proper Shipping Name with Technical Name
+
+PACKAGE TOTALS
+Total Packages: 49 (1 tank container + 48 drums)
+Total Gross Weight: 16,120 KG
+Total Net Weight of DG: 18,960 L / 15,920 KG
+
+ADDITIONAL INFORMATION
+Container Packing Certificate: Attached (CPC-2024-SG-4521)
+Dangerous Goods Placard: Affixed on all 4 sides
+Orange Panel Numbers: 33/1170 and 33/1993
+
+EMERGENCY RESPONSE
+24-Hour Emergency Contact: Pacific Petrochemicals Emergency Response Team
+Emergency Telephone: +65 6265 HAZM (4296)
+Secondary Contact: CHEMTREC +1-703-527-3887
+
+ERG Guide Numbers:
+- UN1170 (Ethanol): Guide 127
+- UN1993 (Flammable Liquid NOS): Guide 128
+
+Fire Fighting Measures:
+- Use alcohol-resistant foam, dry chemical, CO2
+- Water spray to cool containers
+- Evacuate area if tank involved in fire
+
+Spill Response:
+- Eliminate ignition sources
+- Stop leak if safe to do so
+- Contain spill with absorbent material
+- Prevent entry to drains/waterways
+
+COMPLIANCE INFORMATION
+IMDG Code: Amendment 41-22 (2024)
+DOT 49 CFR: Current revision
+ADR: 2023
+
+DECLARATION
+
+I hereby declare that the contents of this consignment are fully and accurately described above by the proper shipping name and are classified, packaged, marked and labelled/placarded and are in all respects in proper condition for transport according to the applicable international and national government regulations.
+
+I declare that a container/vehicle packing certificate has been received for each container/vehicle loaded with packages of dangerous goods.
+
+Signature: [SIGNED]
+Name: Jennifer Lim
+Title: DG Compliance Manager
+Company: Pacific Petrochemicals Pte Ltd
+Date: December 3, 2024
+Place: Singapore
+
+CONTAINER PACKING CERTIFICATE
+I declare that the goods described above have been packed/loaded into the container/vehicle identified above in accordance with the applicable provisions.
+
+Responsible Person: Wong Chen Wei
+Position: Operations Supervisor
+Company: Singapore Container Terminal
+Date: December 3, 2024
+
+DECLARATION STATUS: APPROVED
+Approved By: Maritime Port Authority of Singapore
+Date: December 4, 2024

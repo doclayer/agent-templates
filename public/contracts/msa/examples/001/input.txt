@@ -1,0 +1,212 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of April 1, 2025 ("Effective Date"), by and between:
+
+NEXGEN TECHNOLOGY SOLUTIONS INC., a Delaware corporation with its principal place of business at 2500 Technology Park Drive, Suite 400, San Jose, CA 95131 ("Provider" or "Contractor"),
+
+and
+
+PACIFIC COAST FINANCIAL GROUP, a California corporation with its principal place of business at 100 Financial Center, 25th Floor, San Francisco, CA 94111 ("Client").
+
+RECITALS
+
+WHEREAS, Provider is engaged in the business of providing information technology consulting, software development, and related professional services; and
+
+WHEREAS, Client desires to engage Provider to perform certain services from time to time pursuant to individual Statements of Work;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein, the parties agree as follows:
+
+1. SERVICES
+
+1.1 Scope. Provider shall perform the services described in one or more Statements of Work ("SOW") executed by both parties. Each SOW shall reference this Agreement and shall describe the specific services, deliverables, timeline, and fees. In the event of a conflict between this Agreement and any SOW, this Agreement shall control unless the SOW expressly states otherwise.
+
+1.2 Service Categories. Services may include:
+(a) Custom software development
+(b) System integration and implementation
+(c) IT consulting and advisory services
+(d) Application maintenance and support
+(e) Cloud migration and infrastructure services
+
+1.3 Change Orders. Any changes to an SOW must be documented in a written Change Order signed by both parties, specifying the scope change, fee adjustment, and timeline impact.
+
+2. TERM AND TERMINATION
+
+2.1 Term. This Agreement shall commence on the Effective Date and continue for an initial term of three (3) years, unless earlier terminated in accordance with this Agreement.
+
+2.2 Renewal. Upon expiration of the initial term, this Agreement shall automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+2.3 Termination for Convenience. Either party may terminate this Agreement or any SOW for convenience upon sixty (60) days prior written notice to the other party.
+
+2.4 Termination for Cause. Either party may terminate this Agreement immediately upon written notice if the other party:
+(a) Commits a material breach that remains uncured for thirty (30) days after written notice;
+(b) Becomes insolvent or files for bankruptcy;
+(c) Undergoes a change of control.
+
+2.5 Effect of Termination. Upon termination:
+(a) Client shall pay for all services performed through the termination date;
+(b) Provider shall deliver all work product completed as of termination;
+(c) Each party shall return or destroy the other's confidential information;
+(d) Sections 5, 6, 7, 8, 9, 10, and 12 shall survive termination.
+
+3. FEES AND PAYMENT
+
+3.1 Fees. Client shall pay the fees specified in each SOW. Unless otherwise specified:
+(a) Time and materials engagements shall be billed at Provider's then-current rate card;
+(b) Fixed-fee engagements shall be billed upon milestone completion;
+(c) Retainer engagements shall be billed monthly in advance.
+
+3.2 Rate Card. Provider's standard hourly rates are:
+- Senior Consultant: $275/hour
+- Consultant: $225/hour
+- Associate: $175/hour
+- Technical Specialist: $300/hour
+
+Rates may be increased annually by up to 5% upon 60 days notice.
+
+3.3 Invoicing. Provider shall submit invoices monthly for time and materials work, or upon milestone completion for fixed-fee work. Invoices shall include reasonable supporting documentation.
+
+3.4 Payment Terms. Client shall pay all undisputed invoices within thirty (30) days of receipt. Late payments shall accrue interest at 1.5% per month or the maximum rate permitted by law, whichever is less.
+
+3.5 Expense Reimbursement. Client shall reimburse Provider for reasonable, pre-approved travel and out-of-pocket expenses. Expenses exceeding $500 require prior written approval. Expenses shall be reimbursed at cost without markup.
+
+3.6 Taxes. Fees are exclusive of taxes. Client shall pay all applicable sales, use, and value-added taxes. Provider is responsible for its own income taxes.
+
+3.7 Disputed Invoices. Client may dispute any invoice item in good faith within fifteen (15) days of receipt by providing written notice specifying the disputed amount and reason. Undisputed portions shall be paid when due.
+
+4. SERVICE LEVELS
+
+4.1 General Standard. Provider shall perform all services in a professional and workmanlike manner consistent with industry standards.
+
+4.2 Response Times. For support services, Provider shall respond to issues as follows:
+- Critical (system down): 1 hour response, 4 hour resolution target
+- High (major impact): 4 hour response, 24 hour resolution target
+- Medium (limited impact): 8 hour response, 3 business day resolution target
+- Low (minor issue): 24 hour response, 5 business day resolution target
+
+4.3 Service Credits. If Provider fails to meet response time SLAs for Critical issues in any calendar month, Client shall receive a service credit equal to 5% of the monthly fees, up to a maximum of 15% per month.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Client Materials. Client retains all rights in materials, data, and information provided to Provider ("Client Materials").
+
+5.2 Work Product. Subject to payment, Provider assigns to Client all right, title, and interest in deliverables created specifically for Client under an SOW ("Work Product"), excluding Provider Tools.
+
+5.3 Provider Tools. Provider retains all rights in its pre-existing tools, methodologies, frameworks, and reusable components ("Provider Tools"). Provider grants Client a perpetual, non-exclusive license to use Provider Tools incorporated in Work Product solely for Client's internal business purposes.
+
+5.4 Feedback. Any suggestions or feedback provided by Client regarding Provider's services or tools may be freely used by Provider without obligation.
+
+6. CONFIDENTIALITY
+
+6.1 Definition. "Confidential Information" means non-public information disclosed by either party that is marked confidential or reasonably understood to be confidential.
+
+6.2 Obligations. The receiving party shall: (a) maintain Confidential Information in strict confidence; (b) not disclose to third parties without prior written consent; (c) use only for the purposes of this Agreement; (d) limit access to personnel with a need to know.
+
+6.3 Exclusions. Confidential Information excludes information that: (a) is or becomes public without breach; (b) was known prior to disclosure; (c) is independently developed; (d) is received from a third party without restriction.
+
+6.4 Term. Confidentiality obligations survive termination for five (5) years.
+
+7. REPRESENTATIONS AND WARRANTIES
+
+7.1 Provider Warranties. Provider represents and warrants that:
+(a) It has authority to enter into this Agreement;
+(b) Services will be performed in a professional manner;
+(c) Work Product will conform to applicable specifications for ninety (90) days;
+(d) Provider and its personnel have the necessary skills and qualifications;
+(e) Services will not infringe third-party intellectual property rights.
+
+7.2 Client Warranties. Client represents and warrants that:
+(a) It has authority to enter into this Agreement;
+(b) Client Materials do not infringe third-party rights.
+
+7.3 Disclaimer. EXCEPT AS EXPRESSLY SET FORTH HEREIN, PROVIDER MAKES NO OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+8. INDEMNIFICATION
+
+8.1 Provider Indemnity. Provider shall indemnify, defend, and hold harmless Client from third-party claims arising from:
+(a) Provider's gross negligence or willful misconduct;
+(b) Infringement of intellectual property rights by the Work Product;
+(c) Provider's violation of applicable law;
+(d) Personal injury or property damage caused by Provider's personnel.
+
+8.2 Client Indemnity. Client shall indemnify, defend, and hold harmless Provider from third-party claims arising from:
+(a) Client Materials;
+(b) Client's use of Work Product in violation of this Agreement;
+(c) Client's gross negligence or willful misconduct.
+
+8.3 Procedure. The indemnifying party shall have control of the defense provided the indemnified party receives prompt notice and cooperates fully. No settlement shall impose obligations on the indemnified party without consent.
+
+9. LIMITATION OF LIABILITY
+
+9.1 Cap. EXCEPT FOR EXCLUDED CLAIMS, NEITHER PARTY'S AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL EXCEED THE GREATER OF (A) THE FEES PAID OR PAYABLE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR (B) ONE MILLION DOLLARS ($1,000,000).
+
+9.2 Consequential Damages. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS OR LOST DATA, EVEN IF ADVISED OF THE POSSIBILITY.
+
+9.3 Excluded Claims. The limitations in this Section 9 shall not apply to: (a) indemnification obligations; (b) breach of confidentiality; (c) gross negligence or willful misconduct; (d) infringement of intellectual property rights.
+
+10. INSURANCE
+
+10.1 Required Coverage. Provider shall maintain:
+(a) Commercial General Liability: $2,000,000 per occurrence, $4,000,000 aggregate
+(b) Professional Liability (E&O): $5,000,000 per claim, $5,000,000 aggregate
+(c) Cyber Liability: $3,000,000 per claim
+(d) Workers' Compensation: As required by law
+
+10.2 Evidence. Provider shall provide certificates of insurance upon request. Client shall be named as additional insured on CGL and Cyber policies.
+
+11. DATA PROTECTION
+
+11.1 Compliance. Each party shall comply with applicable data protection laws in performing its obligations.
+
+11.2 Data Processing. If Provider processes personal data on Client's behalf, the parties shall execute a Data Processing Agreement in compliance with GDPR and CCPA requirements.
+
+11.3 Security. Provider shall implement reasonable administrative, technical, and physical safeguards to protect Client data.
+
+11.4 Breach Notification. Provider shall notify Client of any data breach affecting Client data within 48 hours of discovery.
+
+12. GOVERNING LAW AND DISPUTES
+
+12.1 Governing Law. This Agreement shall be governed by the laws of the State of California, without regard to conflict of laws principles.
+
+12.2 Arbitration. Any dispute arising out of this Agreement shall be resolved by binding arbitration in San Francisco, California under the rules of JAMS. The arbitrator's decision shall be final and binding.
+
+12.3 Injunctive Relief. Notwithstanding Section 12.2, either party may seek injunctive relief in any court of competent jurisdiction to protect its intellectual property or confidential information.
+
+13. GENERAL PROVISIONS
+
+13.1 Entire Agreement. This Agreement, including all SOWs and exhibits, constitutes the entire agreement between the parties and supersedes all prior negotiations and agreements.
+
+13.2 Amendment. This Agreement may be amended only by written instrument signed by both parties.
+
+13.3 Assignment. Neither party may assign this Agreement without the other's written consent, except to an affiliate or in connection with a merger or sale of substantially all assets. Assignment shall not relieve the assignor of its obligations.
+
+13.4 Notices. All notices shall be in writing and delivered by hand, overnight courier, or email (with confirmation) to the addresses set forth above.
+
+13.5 Severability. If any provision is held unenforceable, the remaining provisions shall continue in full force.
+
+13.6 Waiver. No waiver shall be effective unless in writing. Failure to enforce any provision shall not constitute a waiver.
+
+13.7 Independent Contractor. Provider is an independent contractor. Nothing herein creates an employment, partnership, or joint venture relationship.
+
+13.8 Force Majeure. Neither party shall be liable for delays caused by events beyond its reasonable control.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+NEXGEN TECHNOLOGY SOLUTIONS INC.
+
+By: _________________________
+Name: Jennifer Martinez
+Title: Chief Executive Officer
+Date: April 1, 2025
+
+PACIFIC COAST FINANCIAL GROUP
+
+By: _________________________
+Name: Robert Chen
+Title: Chief Information Officer
+Date: April 1, 2025
+
+EXHIBIT A - RATE CARD
+[Attached]
+
+EXHIBIT B - FORM OF STATEMENT OF WORK
+[Attached]

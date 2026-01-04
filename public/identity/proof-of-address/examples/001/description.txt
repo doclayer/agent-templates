@@ -1,0 +1,1 @@
+Utility bill from Con Edison showing address verification with billing details. Tests extraction of address from utility statements for proof-of-residence requirements.

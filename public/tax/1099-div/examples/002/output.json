@@ -1,0 +1,70 @@
+{
+  "document_type": "1099-div",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": true,
+  "void": false,
+  "payer": {
+    "name": "VANGUARD REAL ESTATE FUND",
+    "address": {
+      "street": "PO BOX 2600",
+      "city": "VALLEY FORGE",
+      "state": "PA",
+      "zip": "19482"
+    },
+    "tin": "XX-XXX0000",
+    "phone": "(800) 555-8800"
+  },
+  "recipient": {
+    "name": "PACIFIC HOLDINGS LLC",
+    "address": {
+      "street": "1200 CORPORATE CENTER DRIVE",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90067"
+    },
+    "tin": "XX-XXX0000",
+    "tin_type": "EIN",
+    "account_number": "VG-REIT-445566"
+  },
+  "dividend_amounts": {
+    "box_1a_total_ordinary_dividends": "18750.00",
+    "box_1b_qualified_dividends": "2500.00",
+    "box_2a_total_capital_gain": "8250.00",
+    "box_2b_unrecaptured_1250_gain": "3500.00",
+    "box_2c_section_1202_gain": "0.00",
+    "box_2d_collectibles_28_rate_gain": "0.00",
+    "box_2e_section_897_ordinary_dividends": "1200.00",
+    "box_2f_section_897_capital_gain": "500.00",
+    "box_3_nondividend_distributions": "750.00",
+    "box_4_federal_tax_withheld": "4687.50",
+    "box_5_section_199a_dividends": "14000.00",
+    "box_6_investment_expenses": "125.00",
+    "box_7_foreign_tax_paid": "0.00",
+    "box_8_foreign_country": "",
+    "box_9_cash_liquidation": "0.00",
+    "box_10_noncash_liquidation": "0.00",
+    "box_11_fatca_filing": true,
+    "box_12_exempt_interest_dividends": "0.00",
+    "box_13_private_activity_bond_dividends": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "CA",
+      "state_id": "000-0000000",
+      "state_tax_withheld": "1875.00"
+    }
+  ],
+  "fund_specific": {
+    "fund_name": "VANGUARD REAL ESTATE FUND",
+    "cusip": "000000000",
+    "percentage_federal_obligation": ""
+  },
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "box_1b_le_box_1a": true,
+    "dividends_reported": true,
+    "year_valid": true
+  }
+}

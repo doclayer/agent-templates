@@ -1,0 +1,305 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "term_termination",
+    "pricing_payment"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "msa",
+      "description": "Document type"
+    },
+    "document_title": {
+      "type": "string",
+      "description": "Document title"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "agreement_number": {
+      "type": "string",
+      "description": "Agreement number"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "service_provider",
+        "client"
+      ],
+      "properties": {
+        "service_provider": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Service provider"
+        },
+        "client": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Client"
+        }
+      },
+      "description": "Parties"
+    },
+    "services_overview": {
+      "type": "object",
+      "properties": {
+        "general_description": {
+          "type": "string",
+          "description": "General description"
+        },
+        "service_categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Service categories"
+        },
+        "excluded_services": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Excluded services"
+        },
+        "sow_required": {
+          "type": "boolean",
+          "description": "Sow required"
+        },
+        "sow_process": {
+          "type": "string",
+          "description": "Sow process"
+        }
+      },
+      "description": "Services overview"
+    },
+    "term_termination": {
+      "type": "object",
+      "properties": {
+        "initial_term": {
+          "type": "string",
+          "description": "Initial term"
+        },
+        "initial_term_years": {
+          "type": "number",
+          "description": "Initial term years"
+        },
+        "term_start": {
+          "type": "string",
+          "format": "date",
+          "description": "Term start"
+        },
+        "term_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Term end"
+        },
+        "auto_renewal": {
+          "type": "boolean",
+          "description": "Auto renewal"
+        },
+        "renewal_term": {
+          "type": "string",
+          "description": "Renewal term"
+        },
+        "renewal_notice_days": {
+          "type": "integer",
+          "description": "Renewal notice days"
+        },
+        "termination_for_convenience": {
+          "type": "boolean",
+          "description": "Termination for convenience"
+        },
+        "convenience_notice_days": {
+          "type": "integer",
+          "description": "Convenience notice days"
+        },
+        "termination_for_cause": {
+          "type": "object",
+          "description": "Termination for cause"
+        },
+        "effect_of_termination": {
+          "type": "string",
+          "description": "Effect of termination"
+        },
+        "survival_provisions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Survival provisions"
+        }
+      },
+      "description": "Term termination"
+    },
+    "pricing_payment": {
+      "type": "object",
+      "properties": {
+        "pricing_model": {
+          "type": "string",
+          "description": "Pricing model"
+        },
+        "rates": {
+          "type": "object",
+          "description": "Rates"
+        },
+        "estimates": {
+          "type": "object",
+          "description": "Estimates"
+        },
+        "invoicing": {
+          "type": "object",
+          "description": "Invoicing"
+        },
+        "payment": {
+          "type": "object",
+          "description": "Payment"
+        },
+        "expenses": {
+          "type": "object",
+          "description": "Expenses"
+        },
+        "taxes": {
+          "type": "object",
+          "description": "Taxes"
+        }
+      },
+      "description": "Pricing payment"
+    },
+    "service_levels": {
+      "type": "object",
+      "description": "Service levels"
+    },
+    "personnel": {
+      "type": "object",
+      "description": "Personnel"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "description": "Intellectual property"
+    },
+    "confidentiality": {
+      "type": "object",
+      "description": "Confidentiality"
+    },
+    "representations_warranties": {
+      "type": "object",
+      "description": "Representations warranties"
+    },
+    "indemnification": {
+      "type": "object",
+      "description": "Indemnification"
+    },
+    "limitation_of_liability": {
+      "type": "object",
+      "description": "Limitation of liability"
+    },
+    "insurance": {
+      "type": "object",
+      "description": "Insurance"
+    },
+    "data_protection": {
+      "type": "object",
+      "description": "Data protection"
+    },
+    "audit_rights": {
+      "type": "object",
+      "description": "Audit rights"
+    },
+    "governing_law": {
+      "type": "object",
+      "description": "Governing law"
+    },
+    "general_provisions": {
+      "type": "object",
+      "description": "General provisions"
+    },
+    "exhibits_attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exhibit_id": {
+            "type": "string",
+            "description": "Exhibit id"
+          },
+          "title": {
+            "type": "string",
+            "description": "Title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        }
+      },
+      "description": "Exhibits attachments"
+    },
+    "signatures": {
+      "type": "object",
+      "description": "Signatures"
+    },
+    "risk_analysis": {
+      "type": "object",
+      "description": "Risk analysis"
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation"
+    }
+  }
+}

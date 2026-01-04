@@ -1,0 +1,116 @@
+EMPLOYEE LEAVE BALANCE REPORT - SPECIAL CIRCUMSTANCES
+Report Period: Q4 2025
+Generated: 2025-12-20
+
+===============================================================================
+EMPLOYEE INFORMATION
+===============================================================================
+
+Employee Name: Sarah Chen-Williams (formerly: Sarah Chen)
+Employee ID: EMP-7234
+Department: Legal
+Manager: [Position Vacant - Interim: HR Director]
+Hire Date: 2018-03-01
+Employment Status: Full-Time (returning from extended leave)
+
+NAME CHANGE NOTE: Legal name changed effective 2025-06-15 per marriage certificate.
+System update pending - some records may show former name.
+
+===============================================================================
+CURRENT LEAVE BALANCES
+===============================================================================
+
+Leave Type              Balance     Maximum     Status         Notes
+--------------------------------------------------------------------------------
+Annual Leave (PTO)      -8.5 days   30 days     NEGATIVE       See FMLA interaction
+Sick Leave              42 days     Unlimited   REVIEW         Accumulated during FMLA
+Personal Leave          0 days      5 days      OK
+FMLA Leave              0 wks       12 wks      EXHAUSTED      Exhausted 2025-11-30
+Parental Leave          0 wks       12 wks      USED           Combined with FMLA
+
+DISCREPANCY ALERT: System shows Annual Leave as 15 days, manual audit shows -8.5 days
+Reason: Overlapping leave periods not correctly deducted during FMLA transition
+
+===============================================================================
+LEAVE HISTORY - 2025
+===============================================================================
+
+Jan - Feb 2025:      Standard work
+Mar 2025:            5 days PTO taken (vacation)
+Apr - Jun 2025:      FMLA Leave began (pregnancy)
+Jul - Oct 2025:      Parental Leave (12 weeks) + FMLA continuation
+Nov 2025:            Returned to work Nov 15, 2025
+                     Requested 3 additional PTO days for childcare (Dec)
+Dec 2025:            Current - Intermittent FMLA requested for medical appointments
+
+===============================================================================
+COMPLIANCE FLAGS
+===============================================================================
+
+[X] NEGATIVE BALANCE: Annual leave balance shows -8.5 days
+[X] DISCREPANCY: System/manual balance mismatch (23.5 day variance)
+[X] FMLA PROTECTED: Employee under FMLA protection until Feb 2026
+[X] ADA ACCOMMODATION: Pending request for modified schedule
+[ ] CARRYOVER RISK: N/A
+[ ] NO LEAVE TAKEN: N/A
+
+CRITICAL: Employee is in protected leave status. Any adverse action requires
+         Legal/HR review. Leave calculations must account for:
+         - FMLA entitlement restoration
+         - State-specific leave laws (California CFRA)
+         - ADA reasonable accommodation request pending
+
+===============================================================================
+SPECIAL CIRCUMSTANCES
+===============================================================================
+
+1. MULTI-STATE ISSUE:
+   Employee relocated from Texas to California mid-year (July 2025)
+   California laws (CFRA, PDL) may apply retroactively
+   Texas office records being reconciled with California office
+
+2. SYSTEM MIGRATION:
+   Legacy HRIS data (2018-2024) imported October 2025
+   Some historical leave records may be incomplete
+   Previous system used hours; current system uses days
+   Conversion: 8 hours = 1 day (some rounding errors exist)
+
+3. MANAGER TRANSITION:
+   Direct manager resigned November 2025
+   Leave approvals during transition period may be irregular
+   Some requests approved by unauthorized personnel
+
+===============================================================================
+LEAVE LIABILITY
+===============================================================================
+
+Daily Rate: $538.46 (based on annual salary $140,000)
+Negative Balance Liability: -$4,576.91 (owed by employee if terminated)
+Currency: USD
+
+LEGAL NOTE: Recovery of negative balance may be restricted under FMLA regulations.
+            Consult legal counsel before any payroll deductions.
+
+===============================================================================
+RECOMMENDED ACTIONS
+===============================================================================
+
+1. IMMEDIATE: Reconcile system balance with manual audit (23.5 day variance)
+2. PRIORITY: Review California CFRA entitlements for returning employee
+3. REQUIRED: Process ADA accommodation request within 15 business days
+4. PENDING: Complete name change across all HR systems
+5. AUDIT: Verify leave approvals during manager transition period
+
+===============================================================================
+AUDIT STATUS: FLAGGED - MULTIPLE ISSUES
+===============================================================================
+
+Primary Issues:
+- Negative leave balance
+- System/manual discrepancy
+- Protected leave status
+- Pending ADA accommodation
+
+HR Contact: compliance@company.com
+Report ID: LBA-2025-Q4-7234
+Document Type: Leave Balance Audit - Complex Case

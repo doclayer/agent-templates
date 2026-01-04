@@ -1,0 +1,192 @@
+ENTERPRISE SAAS SUBSCRIPTION AGREEMENT - DRAFT v3.2
+(GOVERNMENT CUSTOMER WITH FEDRAMP REQUIREMENTS)
+
+This Enterprise SaaS Subscription Agreement ("Agreement") is entered into as of [DATE TBD], by and between:
+
+PROVIDER: CloudSecure Enterprise Solutions, Inc.
+Address: 2500 Technology Drive, Austin, TX 78701
+
+CUSTOMER: [REDACTED] Federal Agency
+Address: [REDACTED], Washington, DC
+
+AUTHORITY: This Agreement is entered into pursuant to GSA Schedule Contract No. GS-35F-XXXX and BPA Call No. [TBD].
+
+1. SERVICES AND SUBSCRIPTION
+
+1.1 Services. Provider shall provide Customer access to the CloudSecure Enterprise Platform (the "Service"), including:
+- Core Platform: Identity management, access control, security monitoring
+- Add-On Modules: [To be specified in Order Form]
+- FedRAMP High Authorization Level required
+
+1.2 Service Levels. Provider shall maintain:
+- Availability: 99.95% uptime (calculated monthly, excluding scheduled maintenance)
+- [NOTE: Customer requesting 99.99% - under negotiation]
+
+1.3 Subscription Term.
+- Initial Term: 3 years (Base Period + 2 Option Years)
+- Option Years: Exercisable at Customer's sole discretion
+- Current Order: Base Period only (Option Years subject to appropriations)
+
+2. FEES AND PAYMENT
+
+2.1 Subscription Fees.
+- Base Period (Year 1): $2,450,000
+- Option Year 1: $2,523,500 (3% escalation cap per GSA terms)
+- Option Year 2: $2,599,205
+
+2.2 Payment Terms.
+- Net 30 from receipt of proper invoice
+- Government Prompt Payment Act applies
+- Late payment interest per 31 U.S.C. 3902
+
+2.3 Funding Limitations.
+THIS AGREEMENT IS SUBJECT TO THE AVAILABILITY OF APPROPRIATED FUNDS. Nothing in this Agreement shall be interpreted to require obligation or payment of funds in violation of the Anti-Deficiency Act (31 U.S.C. 1341).
+
+3. DATA HANDLING
+
+3.1 Data Ownership. All Customer Data remains the sole property of Customer.
+
+3.2 Data Location.
+- All Customer Data shall be stored within the Continental United States (CONUS)
+- Provider shall not transfer Customer Data outside the U.S. without prior written authorization
+
+3.3 Data Classification.
+- Customer Data may include CUI (Controlled Unclassified Information)
+- Provider shall handle CUI in accordance with 32 CFR Part 2002
+- [NOTE: Some data may be classified up to SECRET - separate facility and personnel clearances required - SCIF availability TBD]
+
+3.4 Data Retention and Deletion.
+- Upon termination, Provider shall return all Customer Data within 30 days
+- Provider shall certify destruction of all copies within 60 days
+- Customer may request extended retention (up to 90 days) for transition purposes
+
+4. SECURITY AND COMPLIANCE
+
+4.1 FedRAMP Authorization.
+- Provider shall maintain FedRAMP High authorization throughout the Term
+- Provider's current authorization: FedRAMP Moderate (ATO granted April 2024)
+- [CRITICAL: FedRAMP High authorization in progress - expected Q1 2026]
+- [Customer cannot execute until FedRAMP High ATO is granted]
+
+4.2 Continuous Monitoring.
+- Monthly vulnerability scans and remediation
+- Annual third-party penetration testing
+- ConMon reports provided to Customer within 15 days of completion
+
+4.3 Incident Response.
+- Security incidents reported to Customer within 1 hour of discovery
+- Full incident report within 24 hours
+- [NOTE: Customer requires 30-minute initial notification - Provider seeking exception]
+
+4.4 Background Investigations.
+- All Provider personnel with access to Customer Data must hold valid:
+  - U.S. citizenship (verified)
+  - Favorably adjudicated background investigation (Tier 2/MBI minimum)
+  - [For classified data: Active SECRET clearance required]
+- Current status: 23 of 28 required personnel cleared; 5 in progress
+
+5. FEDERAL ACQUISITION REGULATIONS
+
+5.1 FAR/DFARS Clauses Incorporated by Reference.
+The following clauses are incorporated by reference with the same force and effect as if given in full text:
+- FAR 52.204-21: Basic Safeguarding of Covered Contractor Information Systems
+- FAR 52.212-4: Contract Terms and Conditions - Commercial Products and Commercial Services
+- FAR 52.227-14: Rights in Data - General
+- DFARS 252.204-7012: Safeguarding Covered Defense Information [if applicable]
+- [Additional clauses per GSA Schedule Contract]
+
+5.2 Organizational Conflict of Interest.
+Provider certifies that it has disclosed all actual or potential organizational conflicts of interest. [Disclosure pending review by agency OGC]
+
+5.3 Contractor Employee Whistleblower Rights.
+Provider shall inform its employees in writing of employee whistleblower rights and protections under 41 U.S.C. 4712.
+
+6. LIMITATION OF LIABILITY
+
+6.1 Provider Liability Cap.
+Provider's aggregate liability shall not exceed the greater of:
+(a) Total fees paid under this Agreement in the preceding 12 months; or
+(b) $5,000,000
+
+6.2 Exceptions. The cap does not apply to:
+- Willful misconduct or gross negligence
+- Unauthorized disclosure of Customer Data
+- Violation of applicable law
+- Indemnification obligations
+
+6.3 [NOTE: Customer's standard terms require unlimited liability for data breaches - under negotiation with Provider's insurance carrier]
+
+7. TERMINATION
+
+7.1 Termination for Convenience.
+Customer may terminate for convenience upon 30 days' written notice.
+
+7.2 Termination for Default.
+Either party may terminate for material breach that remains uncured for 30 days after written notice.
+
+7.3 Termination for Non-Appropriation.
+If funds are not appropriated or otherwise made available, this Agreement shall terminate without liability to Customer.
+
+7.4 Transition Assistance.
+Upon termination, Provider shall provide transition assistance for up to 6 months at then-current hourly rates.
+
+8. GOVERNMENT-SPECIFIC PROVISIONS
+
+8.1 Section 508 Compliance.
+The Service shall conform to Section 508 of the Rehabilitation Act (29 U.S.C. 794d) and WCAG 2.1 Level AA. [Provider's current VPAT indicates partial compliance - remediation plan required]
+
+8.2 Privacy Act.
+If Provider operates a system of records on behalf of Customer, Provider agrees to comply with the Privacy Act of 1974 (5 U.S.C. 552a).
+
+8.3 Records Retention.
+Provider shall maintain all records related to this Agreement for 6 years following final payment or termination, whichever is later.
+
+8.4 Audit Rights.
+Customer, GSA, the Comptroller General, or their designees may audit Provider's records related to this Agreement.
+
+9. ORDER OF PRECEDENCE
+
+In the event of conflict, the following order of precedence applies:
+1. GSA Schedule Contract
+2. BPA Terms
+3. This Agreement
+4. Order Form
+5. Provider's standard terms (to the extent not inconsistent)
+
+10. SIGNATURES
+
+[EXECUTION PENDING - CONDITIONS NOT YET SATISFIED]
+
+PROVIDER:
+CloudSecure Enterprise Solutions, Inc.
+
+By: _________________________
+Name: [TBD]
+Title: [TBD]
+Date: _________________________
+
+
+CUSTOMER:
+[REDACTED] Federal Agency
+
+By: _________________________
+Name: [TBD]
+Title: Contracting Officer
+Date: _________________________
+
+Warrant Authority: Unlimited
+
+
+OPEN ITEMS TRACKER:
+
+| Item | Status | Owner | Due Date |
+|------|--------|-------|----------|
+| FedRAMP High ATO | In Progress | Provider | Q1 2026 |
+| SLA 99.99% negotiation | Open | Both | TBD |
+| Personnel clearances (5) | In Progress | Provider | 60 days |
+| OCI disclosure review | Pending | Agency OGC | 30 days |
+| Data breach liability | Negotiating | Both | TBD |
+| VPAT remediation plan | Required | Provider | 45 days |
+| 30-min incident notification | Exception requested | Provider | 14 days |
+| SCIF availability for classified | TBD | Provider | TBD |
+| Option Year funding | Subject to appropriations | Customer | Annual |

@@ -1,0 +1,1 @@
+RESUME: John Smith, Software Engineer. Email: john.smith@email.com, Phone: +1-555-0123. Location: San Francisco, CA. EXPERIENCE: Senior Software Engineer at TechCorp (2020-2024), Software Developer at StartupXYZ (2018-2020). EDUCATION: BS Computer Science, Stanford University (2018). SKILLS: Python, JavaScript, React, Node.js, AWS, Docker. YEARS EXPERIENCE: 6 years total.

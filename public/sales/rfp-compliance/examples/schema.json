@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RFP Compliance Matrix",
+  "description": "RFP Compliance Matrix: Map RFP requirements to product features and compliance.",
+  "type": "object",
+  "properties": {
+    "rfp_id": {
+      "type": "string",
+      "description": "Rfp id"
+    },
+    "issuer": {
+      "type": "string",
+      "description": "Issuer"
+    },
+    "due_date": {
+      "type": "string",
+      "description": "Due date"
+    },
+    "mandatory_count": {
+      "type": "string",
+      "description": "Mandatory count"
+    },
+    "mandatory_requirements": {
+      "type": "string",
+      "description": "Mandatory requirements"
+    },
+    "preferred_count": {
+      "type": "string",
+      "description": "Preferred count"
+    },
+    "preferred_requirements": {
+      "type": "string",
+      "description": "Preferred requirements"
+    },
+    "technical_count": {
+      "type": "string",
+      "description": "Technical count"
+    },
+    "technical_requirements": {
+      "type": "string",
+      "description": "Technical requirements"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "requirement_m1": {
+      "type": "string",
+      "description": "Requirement m1"
+    },
+    "m1_status": {
+      "type": "string",
+      "description": "M1 status"
+    },
+    "m1_evidence": {
+      "type": "string",
+      "description": "M1 evidence"
+    },
+    "requirement_m2": {
+      "type": "string",
+      "description": "Requirement m2"
+    },
+    "m2_status": {
+      "type": "string",
+      "description": "M2 status"
+    },
+    "requirement_p1": {
+      "type": "string",
+      "description": "Requirement p1"
+    },
+    "p1_status": {
+      "type": "string",
+      "description": "P1 status"
+    },
+    "p1_gap": {
+      "type": "string",
+      "description": "P1 gap"
+    },
+    "requirement_t4": {
+      "type": "string",
+      "description": "Requirement t4"
+    },
+    "t4_status": {
+      "type": "string",
+      "description": "T4 status"
+    },
+    "overall_compliance": {
+      "type": "string",
+      "description": "Overall compliance"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

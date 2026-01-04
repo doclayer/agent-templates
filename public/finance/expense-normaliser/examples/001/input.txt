@@ -1,0 +1,31 @@
+STAPLES BUSINESS ADVANTAGE
+Store #4521
+1234 Commerce Boulevard
+San Francisco, CA 94102
+
+Date: 03/15/2025
+Time: 14:32
+
+Receipt #: SBA-2025-0315-4521-8842
+
+ITEMS PURCHASED:
+-----------------------------------------
+HP LaserJet Toner (Black)      $89.99
+Copy Paper 10-Ream Case        $54.99
+Staples Premium Pens (12pk)    $12.99
+Post-it Notes Variety Pack     $18.49
+Desk Organizer Set             $34.99
+-----------------------------------------
+SUBTOTAL                      $211.45
+Sales Tax (8.625%)             $18.24
+-----------------------------------------
+TOTAL                         $229.69
+
+Payment: Corporate Card ****4521
+Auth #: 847291
+
+Thank you for your business!
+Return policy: 30 days with receipt
+
+GL Code: 6200-Office Supplies
+Cost Center: Marketing-West

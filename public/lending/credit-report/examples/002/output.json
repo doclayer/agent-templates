@@ -1,0 +1,268 @@
+{
+  "document_type": "credit_report",
+  "report_date": "2024-09-28",
+  "report_type": "tri_merge",
+  "report_number": "RMCR-2024-654321",
+  "consumer_info": {
+    "name": "STEPHANIE ANN JOHNSON",
+    "ssn": "XXX-XX-8901",
+    "date_of_birth": "1988-07-22",
+    "current_address": {
+      "street": "567 Riverside Boulevard, Apt 12C",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60601",
+      "reported_date": "2021-08"
+    },
+    "previous_addresses": [
+      {
+        "address": "234 Lincoln Park Way, Chicago, IL 60614",
+        "dates": "03/2018 - 07/2021"
+      },
+      {
+        "address": "891 College Street, Champaign, IL 61820",
+        "dates": "08/2010 - 02/2018"
+      }
+    ],
+    "employers": [
+      {
+        "name": "Chicago Medical Center",
+        "dates": "Current - 01/2019"
+      },
+      {
+        "name": "University of Illinois Hospital",
+        "dates": "06/2014 - 12/2018"
+      }
+    ]
+  },
+  "credit_scores": {
+    "equifax": {
+      "score": 678,
+      "score_type": "FICO",
+      "model": "FICO Score 5",
+      "factors": [
+        "High credit card utilization",
+        "Recent late payment",
+        "Short credit history on newer accounts",
+        "Number of accounts with balances"
+      ]
+    },
+    "experian": {
+      "score": 685,
+      "score_type": "FICO",
+      "model": "FICO Score 2",
+      "factors": [
+        "Proportion of balances to limits",
+        "Recent delinquency",
+        "Too many accounts with balances",
+        "Length of time accounts open"
+      ]
+    },
+    "transunion": {
+      "score": 681,
+      "score_type": "FICO",
+      "model": "FICO Score 4",
+      "factors": [
+        "Amount owed on accounts",
+        "Recent late payment on accounts",
+        "Too few accounts with recent payment",
+        "Lack of recent installment info"
+      ]
+    },
+    "representative_score": 681
+  },
+  "credit_summary": {
+    "total_accounts": 12,
+    "open_accounts": 7,
+    "closed_accounts": 5,
+    "derogatory_accounts": 2,
+    "total_balance": "47850.00",
+    "total_monthly_payments": "1425.00",
+    "total_credit_limit": "42000.00",
+    "credit_utilization": "38%",
+    "oldest_account_age": "10 years",
+    "average_account_age": "4.2 years"
+  },
+  "tradelines": [
+    {
+      "creditor": "CAPITAL ONE - QUICKSILVER",
+      "account_number": "XXXX-3456",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2020-06",
+      "high_credit": "12000.00",
+      "current_balance": "8500.00",
+      "monthly_payment": "250.00",
+      "payment_history": {
+        "late_30": 1,
+        "late_60": 0,
+        "late_90": 0,
+        "late_120_plus": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Was 30 days past due"
+    },
+    {
+      "creditor": "CHASE BANK - SAPPHIRE",
+      "account_number": "XXXX-7890",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2019-09",
+      "high_credit": "18000.00",
+      "current_balance": "5200.00",
+      "monthly_payment": "175.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "DISCOVER IT",
+      "account_number": "XXXX-2345",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2018-03",
+      "high_credit": "8000.00",
+      "current_balance": "2300.00",
+      "monthly_payment": "75.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "HONDA FINANCIAL SERVICES",
+      "account_number": "XXXX-5678",
+      "account_type": "installment",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2022-11",
+      "high_credit": "28000.00",
+      "current_balance": "19850.00",
+      "monthly_payment": "525.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "GREAT LAKES - STUDENT LOAN",
+      "account_number": "XXXX-9012",
+      "account_type": "installment",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2014-09",
+      "high_credit": "65000.00",
+      "current_balance": "32000.00",
+      "monthly_payment": "400.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "AMERICAN EXPRESS - BLUE CASH",
+      "account_number": "XXXX-4567",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2021-01",
+      "high_credit": "4000.00",
+      "current_balance": "0.00",
+      "monthly_payment": "0.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    }
+  ],
+  "public_records": {
+    "bankruptcies": [],
+    "foreclosures": [],
+    "tax_liens": [],
+    "judgments": []
+  },
+  "collections": [
+    {
+      "collection_agency": "MIDLAND CREDIT MANAGEMENT",
+      "original_creditor": "Verizon Wireless",
+      "date_opened": "2022-02",
+      "balance": "450.00",
+      "status": "open",
+      "is_medical": false
+    }
+  ],
+  "inquiries": {
+    "hard_inquiries": [
+      {
+        "creditor": "Community First Mortgage",
+        "date": "2024-09-15",
+        "type": "mortgage"
+      },
+      {
+        "creditor": "Community First Mortgage",
+        "date": "2024-09-10",
+        "type": "mortgage"
+      },
+      {
+        "creditor": "Chase Bank",
+        "date": "2024-08-01",
+        "type": "credit_card"
+      },
+      {
+        "creditor": "Capital One",
+        "date": "2024-05-15",
+        "type": "credit_card"
+      },
+      {
+        "creditor": "Honda Financial",
+        "date": "2022-11-20",
+        "type": "auto"
+      }
+    ],
+    "inquiry_count_last_6_months": 4,
+    "inquiry_count_last_12_months": 4
+  },
+  "liabilities_for_underwriting": {
+    "total_revolving_payment": "500.00",
+    "total_installment_payment": "925.00",
+    "total_mortgage_payment": "0.00",
+    "total_monthly_liabilities": "1425.00",
+    "collections_to_be_paid": "450.00",
+    "judgments_to_be_paid": "0.00"
+  },
+  "underwriting_flags": {
+    "disputed_accounts": true,
+    "disputed_count": 1,
+    "authorized_user_accounts": 0,
+    "recent_derogatory": true,
+    "fraud_alert": false,
+    "credit_freeze": false,
+    "active_military": false,
+    "identity_verification_needed": false
+  },
+  "validation": {
+    "all_bureaus_reporting": true,
+    "ssn_variations": false,
+    "address_consistent": true,
+    "scores_available": true
+  }
+}

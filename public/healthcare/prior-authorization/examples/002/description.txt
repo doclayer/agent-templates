@@ -1,0 +1,1 @@
+Example prior authorization approval for advanced imaging procedure with clinical review notes. Demonstrates extraction of approval status, authorization numbers, and coverage limitations.

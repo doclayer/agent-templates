@@ -1,0 +1,1 @@
+Post-Series B capitalization table with multiple investor classes, options, and warrants. Shows verification of share math consistency, anti-dilution mechanics, and cap table reconciliation with company records.

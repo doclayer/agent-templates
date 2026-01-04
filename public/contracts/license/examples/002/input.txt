@@ -1,0 +1,262 @@
+PATENT LICENSE AGREEMENT
+
+This Patent License Agreement ("Agreement") is entered into as of March 15, 2025 ("Effective Date"), by and between:
+
+LICENSOR:
+STANFORD UNIVERSITY, through its Office of Technology Licensing ("Licensor" or "Stanford")
+Address: 1705 El Camino Real, Palo Alto, CA 94306
+Contact: Dr. Emily Chen, Director of Technology Licensing
+
+LICENSEE:
+NEXTERA THERAPEUTICS INC., a Delaware corporation ("Licensee" or "Nextera")
+Address: 450 Kendall Street, Cambridge, MA 02142
+Contact: Michael Torres, VP Business Development
+
+RECITALS
+
+WHEREAS, Stanford has developed certain inventions relating to novel gene therapy delivery mechanisms; and
+
+WHEREAS, Stanford desires to have such inventions developed and commercialized for the public benefit; and
+
+WHEREAS, Nextera has the capability and desire to develop and commercialize products incorporating such inventions;
+
+NOW, THEREFORE, the parties agree as follows:
+
+ARTICLE 1 - LICENSED PATENTS
+
+1.1 Licensed Patents. Licensor grants Licensee a license under the following patents and patent applications (collectively, "Licensed Patents"):
+
+(a) U.S. Patent No. 11,234,567 - "Lipid Nanoparticle Delivery System for Gene Therapy"
+    Filing Date: March 10, 2020
+    Issue Date: January 15, 2024
+    Inventors: Dr. Robert Kim, Dr. Sarah Lee
+    Expiration: March 10, 2040
+
+(b) U.S. Patent Application No. 17/456,789 - "Modified AAV Vectors for Enhanced Tissue Targeting"
+    Filing Date: July 22, 2022
+    Status: Pending
+    Inventors: Dr. Robert Kim, Dr. Jennifer Wu
+
+(c) PCT Application No. PCT/US2023/012345 - "Combination Gene Therapy Delivery Platform"
+    Filing Date: February 1, 2023
+    Status: National Phase Entry (US, EU, Japan, China)
+    Inventors: Dr. Robert Kim, Dr. Sarah Lee, Dr. Jennifer Wu
+
+(d) European Patent No. EP 3,456,789 - "Lipid Nanoparticle Delivery System for Gene Therapy"
+    Issue Date: August 20, 2024
+    Expiration: March 10, 2040
+    Jurisdictions: Germany, France, UK, Italy, Spain
+
+1.2 Patent Rights. The license includes rights under any continuations, continuations-in-part, divisionals, reissues, reexaminations, and foreign equivalents of the Licensed Patents.
+
+ARTICLE 2 - LICENSE GRANT
+
+2.1 Exclusive License. Subject to the terms of this Agreement, Licensor grants Licensee an EXCLUSIVE, worldwide license under the Licensed Patents to:
+
+(a) Make, have made, use, sell, offer to sell, and import Licensed Products;
+(b) Practice the Licensed Patents in the Field of Use;
+(c) Grant sublicenses to third parties, subject to Section 2.5.
+
+2.2 Field of Use. The license is limited to the following field of use: "Treatment of genetic disorders affecting the liver, including but not limited to hemophilia, familial hypercholesterolemia, and metabolic liver diseases" (the "Field of Use").
+
+2.3 Territory. The license is worldwide, subject to export control laws and regulations.
+
+2.4 Government Rights. This license is subject to any rights the U.S. Government may have pursuant to 35 U.S.C. Sections 200-212 (Bayh-Dole Act) and any applicable funding agreements.
+
+2.5 Sublicense Rights.
+
+(a) Licensee may grant sublicenses within the Field of Use, provided:
+    - Each sublicense includes terms consistent with this Agreement
+    - Licensee notifies Stanford within thirty (30) days of granting any sublicense
+    - Sublicensee agrees to audit rights
+
+(b) Licensee shall pay Stanford fifty percent (50%) of all Sublicense Income.
+
+2.6 Research License. Licensor retains the right to practice the Licensed Patents for non-commercial research and educational purposes.
+
+ARTICLE 3 - TERM
+
+3.1 Term. This Agreement shall remain in effect until the last to expire of the Licensed Patents, unless earlier terminated.
+
+3.2 Patent Term. Based on current patent terms:
+    - U.S. Patent 11,234,567: Expires March 10, 2040
+    - EP 3,456,789: Expires March 10, 2040
+    - Pending applications: Subject to issuance
+
+ARTICLE 4 - FEES AND ROYALTIES
+
+4.1 License Issue Fee. Licensee shall pay Licensor a non-refundable license issue fee of $500,000 upon execution of this Agreement.
+
+4.2 Annual License Maintenance Fees. Licensee shall pay Licensor annual maintenance fees as follows:
+    - Years 1-2: $100,000 per year
+    - Years 3-5: $200,000 per year
+    - Years 6+: $350,000 per year
+
+Annual fees are due on each anniversary of the Effective Date.
+
+4.3 Running Royalties. Licensee shall pay Licensor running royalties as follows:
+
+(a) For Net Sales of Licensed Products: 4.5% of Net Sales
+(b) Minimum Annual Royalty:
+    - Years 1-3: No minimum
+    - Year 4: $250,000
+    - Year 5: $500,000
+    - Year 6+: $1,000,000
+
+Minimum royalties are creditable against earned royalties for the same year.
+
+4.4 Sublicense Income. Licensee shall pay Licensor 50% of all Sublicense Income received from sublicensees, excluding royalties on Net Sales (which are subject to Section 4.3).
+
+4.5 Milestone Payments. Licensee shall pay Licensor the following milestone payments upon first achievement:
+
+(a) IND Filing (first indication): $200,000
+(b) Initiation of Phase 1 Clinical Trial: $300,000
+(c) Initiation of Phase 2 Clinical Trial: $500,000
+(d) Initiation of Phase 3 Clinical Trial: $1,000,000
+(e) FDA Approval (first indication): $2,500,000
+(f) First Commercial Sale (USA): $1,000,000
+(g) EMA Approval: $1,500,000
+(h) First Commercial Sale (EU): $750,000
+(i) Cumulative Net Sales reach $100 million: $2,000,000
+(j) Cumulative Net Sales reach $500 million: $5,000,000
+
+4.6 Net Sales Definition. "Net Sales" means gross revenues from the sale of Licensed Products, less:
+    - Trade discounts and rebates
+    - Returns and allowances
+    - Freight and insurance
+    - Customs duties
+    - Sales, use, and VAT taxes
+
+4.7 Payment Terms. All payments are due within thirty (30) days of invoice or triggering event. Payments shall be made in US Dollars.
+
+4.8 Late Payment Interest. Overdue payments shall bear interest at the prime rate plus 3%.
+
+ARTICLE 5 - REPORTING AND AUDITS
+
+5.1 Royalty Reports. Within sixty (60) days after each calendar quarter, Licensee shall provide a royalty report including:
+    - Net Sales of Licensed Products by country
+    - Royalties due
+    - Sublicense income received
+    - Calculation methodology
+
+5.2 Audit Rights. Licensor may audit Licensee's records once per calendar year upon thirty (30) days' notice. If an audit reveals underpayment exceeding 5%, Licensee shall pay audit costs.
+
+5.3 Records Retention. Licensee shall maintain records for five (5) years following the period to which they relate.
+
+ARTICLE 6 - DILIGENCE
+
+6.1 Development Diligence. Licensee shall use commercially reasonable efforts to develop and commercialize Licensed Products. Licensee shall achieve the following milestones:
+
+(a) Within 24 months: File IND with FDA
+(b) Within 36 months: Initiate Phase 1 clinical trial
+(c) Within 60 months: Initiate Phase 2 clinical trial
+(d) Within 84 months: Initiate Phase 3 clinical trial or file BLA
+
+6.2 Failure to Meet Milestones. If Licensee fails to meet a development milestone, Licensor may:
+(a) Convert the exclusive license to non-exclusive; or
+(b) Terminate this Agreement upon 90 days' notice if Licensee cannot demonstrate adequate progress
+
+ARTICLE 7 - INTELLECTUAL PROPERTY
+
+7.1 Ownership. Licensor retains ownership of the Licensed Patents. Licensee acknowledges that it has no ownership rights in the Licensed Patents.
+
+7.2 Patent Prosecution. Licensor shall control prosecution and maintenance of the Licensed Patents at Licensor's expense. Licensee may request filing in additional jurisdictions at Licensee's expense.
+
+7.3 Notice of Abandonment. Licensor shall notify Licensee at least sixty (60) days before abandoning any Licensed Patent, giving Licensee the opportunity to assume prosecution.
+
+7.4 Improvements.
+
+(a) Sole Inventions by Licensee: Owned by Licensee
+(b) Sole Inventions by Licensor: Licensed to Licensee under same terms
+(c) Joint Inventions: Jointly owned; each party may practice without accounting
+
+7.5 Infringement.
+
+(a) Notice: Each party shall promptly notify the other of any known infringement.
+(b) Enforcement: Licensee has the first right to enforce the Licensed Patents at its expense. Any recovery shall first reimburse Licensee's costs, with the remainder split 75% to Licensee and 25% to Licensor.
+(c) Licensor's Right: If Licensee does not initiate suit within 180 days, Licensor may enforce at its expense.
+
+ARTICLE 8 - REPRESENTATIONS AND WARRANTIES
+
+8.1 Licensor Representations.
+
+(a) Licensor has authority to grant this license;
+(b) To Licensor's knowledge, the Licensed Patents are valid and enforceable;
+(c) Licensor has not previously granted any rights inconsistent with this license.
+
+8.2 Licensee Representations.
+
+(a) Licensee has authority to enter into this Agreement;
+(b) Licensee has the capability to develop and commercialize Licensed Products.
+
+8.3 DISCLAIMER. THE LICENSED PATENTS ARE PROVIDED "AS IS." LICENSOR MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT ANY PATENT WILL ISSUE OR THAT ANY PATENT IS VALID OR ENFORCEABLE.
+
+ARTICLE 9 - INDEMNIFICATION
+
+9.1 Licensee Indemnification. Licensee shall indemnify and hold harmless Licensor against all claims, damages, and expenses arising from:
+    - Licensee's development, manufacture, or sale of Licensed Products
+    - Product liability claims
+    - Licensee's breach of this Agreement
+
+9.2 Procedure. Licensee shall have control of the defense, provided Licensor may participate at its expense.
+
+9.3 Insurance. Licensee shall maintain:
+    - Product liability insurance: $5,000,000 per occurrence upon first commercial sale
+    - Clinical trial insurance: $10,000,000 during clinical development
+
+ARTICLE 10 - LIMITATION OF LIABILITY
+
+10.1 Limitation. IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES ARISING OUT OF THIS AGREEMENT.
+
+10.2 Cap. LICENSOR'S TOTAL LIABILITY SHALL NOT EXCEED THE FEES PAID UNDER THIS AGREEMENT.
+
+ARTICLE 11 - TERMINATION
+
+11.1 Termination by Licensee. Licensee may terminate this Agreement upon ninety (90) days' written notice for any reason.
+
+11.2 Termination for Cause. Either party may terminate upon sixty (60) days' written notice if the other party:
+    - Materially breaches and fails to cure within 60 days
+    - Becomes insolvent or files for bankruptcy
+
+11.3 Termination for Patent Challenge. Licensor may terminate if Licensee challenges the validity of any Licensed Patent.
+
+11.4 Effect of Termination.
+
+(a) All licenses and rights shall terminate;
+(b) Existing sublicenses may survive at Licensor's option;
+(c) Licensee shall pay all amounts due through termination date;
+(d) Survival: Sections on Indemnification, Limitation of Liability, Confidentiality, and Audit Rights shall survive.
+
+ARTICLE 12 - GOVERNING LAW
+
+12.1 Governing Law. This Agreement shall be governed by the laws of the State of California.
+
+12.2 Dispute Resolution. Disputes shall be resolved by binding arbitration under AAA rules in Palo Alto, California.
+
+ARTICLE 13 - GENERAL PROVISIONS
+
+13.1 Assignment. Licensee may not assign without Licensor's consent, except to an acquirer of substantially all of Licensee's business.
+
+13.2 Entire Agreement. This Agreement constitutes the entire agreement between the parties.
+
+13.3 Amendment. Amendments must be in writing signed by both parties.
+
+13.4 Notices. All notices shall be in writing and sent to the addresses above.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+LICENSOR:
+STANFORD UNIVERSITY
+
+By: _________________________________
+Name: Dr. Emily Chen
+Title: Director, Office of Technology Licensing
+Date: March 15, 2025
+
+LICENSEE:
+NEXTERA THERAPEUTICS INC.
+
+By: _________________________________
+Name: Michael Torres
+Title: Vice President, Business Development
+Date: March 15, 2025

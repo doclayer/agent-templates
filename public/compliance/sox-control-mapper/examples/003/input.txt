@@ -1,0 +1,184 @@
+SOX CONTROL ASSESSMENT - DISPUTED / UNDER INVESTIGATION
+=========================================================
+
+CONFIDENTIAL - ATTORNEY-CLIENT PRIVILEGED (if applicable)
+Status: FINDINGS DISPUTED BY MANAGEMENT
+
+Company: [NAME WITHHELD PENDING INVESTIGATION]
+Assessment Period: FY 2024 (partial - Q1-Q2 only)
+Report Date: DRAFT - Not finalized
+External Auditor: [REDACTED] LLP
+
+DISCLAIMER
+----------
+This assessment contains preliminary findings that are subject to
+management response and ongoing investigation. Several findings are
+disputed and may be revised pending additional evidence review.
+
+ASSESSMENT SCOPE (INCOMPLETE)
+-----------------------------
+Original Scope: 120 controls
+Actually Tested: 87 controls
+Deferred: 18 controls (pending system access)
+Removed from Scope: 15 controls (acqusition-related - see note)
+
+Note: Company acquired SubsidiaryXYZ on June 1. Integration
+assessment in progress. SubsidiaryXYZ controls not yet mapped
+to parent company framework.
+
+PRELIMINARY RESULTS (Subject to change)
+---------------------------------------
+
+Controls Operating Effectively: 62 (or 67? - recount in progress)
+Controls with Deficiencies: 12-15 (classification disputed)
+Controls Not Tested: 18
+Controls - Inconclusive: 5
+
+Overall Rating: DISPUTED
+
+Management Position: "Needs Improvement"
+Auditor Position: "Ineffective"
+Audit Committee: Decision pending
+
+FINDINGS SUMMARY - CONTESTED STATUS
+-----------------------------------
+
+FINDING 1: ???-AC-??? (Control ID in dispute)
+Legacy ID: ACCESS-CTRL-7
+New ID Proposed: IT-AC-007 (not yet approved)
+Severity: Material Weakness (DISPUTED - management claims Significant)
+
+Description: Admin access to production financial systems granted
+to 23 users without documented business justification.
+
+Management Response: "These are IT operations staff who require
+access for maintenance. Business justification is implicit in their
+job roles. We disagree with the finding."
+
+Auditor Reply: "Job role does not substitute for documented risk
+assessment and approval. Finding stands."
+
+Status: ESCALATED TO AUDIT COMMITTEE
+
+FINDING 2: FIN-JE-??? (Number pending assignment)
+Severity: Material Weakness
+
+Description: Automated journal entries totaling $4.2M posted
+without management review or approval. System rule bypassed.
+
+Root Cause: System upgrade in March 2024 reset approval workflow
+configuration. Error not detected until August audit testing.
+
+Complication: March through July entries may be affected.
+Quantification in progress.
+Estimated entries affected: 200-500 (range pending analysis)
+Estimated dollar impact: $2M - $8M (unconfirmed)
+
+Remediation: System reconfigured immediately upon discovery.
+Retroactive review: IN PROGRESS
+Restatement risk: UNDER ASSESSMENT
+
+FINDING 3: REV-REC-004
+Severity: Significant Deficiency OR Control Deficiency (TBD)
+
+Description: Revenue cut-off testing identified $1.4M in
+transactions recorded in wrong period.
+
+Complication: Some transactions may be legitimate timing
+differences vs. errors. Classification pending.
+
+Direction Disputed:
+- Q4 cutoff moves $800K to Q1 (if intentional)
+- Q4 cutoff error $600K (definite misstatement)
+- Net effect: Uncertain
+
+FINDING 4: [REDACTED DUE TO FRAUD INVESTIGATION]
+Severity: UNDER INVESTIGATION
+Description: [SEALED]
+Status: Referred to legal and forensic accounting team
+
+FINDING 5: ITG-CHG-002/003 (Merged finding - unclear)
+Original Findings: 2 separate issues
+Current Status: May be single root cause
+
+Description: Change management failures across development and
+production environments. Testing identified:
+- 42 changes without approval documentation
+- 17 changes with post-facto approval only
+- 8 emergency changes exceeding policy limits
+- 3 changes by terminated employees (access not revoked)
+
+Aggregation Issue: Individually = multiple Control Deficiencies
+Aggregated = possible Material Weakness
+
+Auditor notes: "Pattern suggests systemic breakdown in change
+management process. Recommend aggregation as Material Weakness."
+
+Management notes: "Each incident is isolated. Aggregation
+inappropriate. Individual deficiencies only."
+
+LEGACY CONTROL ID MAPPING ISSUES
+--------------------------------
+
+The company transitioned from legacy control framework in Q2 2024.
+Multiple controls have not been properly mapped:
+
+Legacy ID          New ID           Status
+-----------------------------------------
+OLD-FIN-001        FIN-REV-001      Mapped
+OLD-FIN-002        FIN-REV-002      Mapped
+OLD-FIN-003        ???              UNMAPPED
+OLD-FIN-004        ???              UNMAPPED
+OLD-IT-001         IT-AC-001        Disputed
+OLD-IT-002         IT-AC-002        Mapped
+OLD-IT-003         DELETED?         Status unclear
+OLD-PAY-001        HR-PAY-001       Mapped
+OLD-PAY-002        Merged?          May be combined with HR-PAY-001
+
+Historical testing evidence: May not align with new control IDs
+Audit trail: Partially broken during transition
+
+QUANTIFICATION ISSUES
+---------------------
+Total controls (original scope): 120
+Controls tested: 87
+Control pass rate: 62/87 = 71.3% OR 67/87 = 77.0% (disputed)
+Controls with MW: 2 (maybe 3 if aggregated)
+Controls with SD: 2-4 (classification pending)
+Controls with CD: 6-8 (range)
+
+Financial Impact Assessment: INCOMPLETE
+- Revenue misstatement risk: $1.4M - $2.8M (range)
+- JE errors: $2M - $8M (unquantified)
+- Finding 4: UNKNOWN (investigation)
+- Aggregate materiality: CANNOT DETERMINE
+
+REMEDIATION TIMELINE
+--------------------
+Finding 1: 90 days (if accepted as written)
+Finding 2: 30 days (immediate priority) + retroactive review TBD
+Finding 3: 60 days (if cutoff error only)
+Finding 4: UNKNOWN - subject to investigation outcome
+Finding 5: 120 days (comprehensive CM overhaul)
+
+Overall timeline: 4-6 months (BEST CASE)
+              vs. 12+ months (if restatement required)
+
+OPEN QUESTIONS
+--------------
+[ ] Final control count after subsidiary integration
+[ ] Resolution of management/auditor disputes
+[ ] Fraud investigation outcome (Finding 4)
+[ ] Aggregation decision for IT change management
+[ ] Historical test evidence mapping
+[ ] Restatement necessity determination
+[ ] Audit Committee final assessment
+
+---
+DOCUMENT STATUS: PRELIMINARY DRAFT
+DO NOT DISTRIBUTE
+SUBJECT TO LEGAL PRIVILEGE
+FINDINGS MAY CHANGE
+
+Next Review Date: [TBD]
+External Auditor Sign-off: WITHHELD PENDING RESOLUTION

@@ -1,0 +1,245 @@
+{
+  "document_type": "1008_transmittal_summary",
+  "lender_info": {
+    "lender_name": "Heritage Bank and Trust",
+    "seller_servicer_number": "55667-88990",
+    "loan_number": "HBT-2024-ARM-00345",
+    "investor_loan_number": "INV-2024-998877"
+  },
+  "borrower_info": {
+    "borrower_name": "Kevin James O'Sullivan",
+    "borrower_ssn": "XXX-XX-6789",
+    "co_borrower_name": "Maria Elena O'Sullivan",
+    "co_borrower_ssn": "XXX-XX-1234"
+  },
+  "property_info": {
+    "address": {
+      "street": "8765 Hillcrest Manor Court",
+      "city": "McLean",
+      "state": "VA",
+      "zip": "22102",
+      "county": "Fairfax"
+    },
+    "property_type": "single_family",
+    "number_of_units": "1",
+    "year_built": "1998",
+    "occupancy": "primary_residence"
+  },
+  "loan_terms": {
+    "loan_type": "conventional",
+    "loan_purpose": "purchase",
+    "loan_amount": "1520000.00",
+    "interest_rate": "6.250",
+    "loan_term_months": "360",
+    "amortization_type": "arm",
+    "is_jumbo": true,
+    "arm_details": {
+      "product_type": "7/6 ARM",
+      "index": "SOFR (30-Day Average)",
+      "margin": "2.750",
+      "initial_rate_period_years": "7",
+      "first_adjustment_date": "2031-12-01",
+      "adjustment_frequency": "6 months",
+      "initial_cap": "5.000",
+      "periodic_cap": "1.000",
+      "lifetime_cap": "5.000",
+      "floor_rate": "2.750",
+      "maximum_rate": "11.250",
+      "qualified_rate_for_dti": "7.875",
+      "fully_indexed_rate": "8.125",
+      "current_index_value": "5.375"
+    },
+    "payment_frequency": "monthly",
+    "first_payment_date": "2025-01-01",
+    "maturity_date": "2054-12-01"
+  },
+  "property_valuation": {
+    "sales_price": "1900000.00",
+    "appraised_value": "1925000.00",
+    "lower_of_sale_appraised": "1900000.00",
+    "appraisal_type": "Full Interior/Exterior",
+    "appraisal_date": "2024-10-18"
+  },
+  "loan_to_value": {
+    "ltv": "80.00",
+    "cltv": "80.00",
+    "hcltv": "80.00",
+    "subordinate_financing": "0.00"
+  },
+  "qualifying_ratios": {
+    "at_qualifying_rate": {
+      "rate_used": "7.875",
+      "monthly_housing_expense": {
+        "first_mortgage_pi": "10987.45",
+        "other_financing_pi": "0.00",
+        "hazard_insurance": "425.00",
+        "real_estate_taxes": "1916.67",
+        "mortgage_insurance": "0.00",
+        "hoa_dues": "0.00",
+        "flood_insurance": "0.00",
+        "other": "0.00",
+        "total": "13329.12"
+      },
+      "housing_expense_ratio": "46.36",
+      "total_debt_ratio": "54.36"
+    },
+    "at_initial_rate": {
+      "rate_used": "6.250",
+      "monthly_housing_expense": {
+        "first_mortgage_pi": "9358.23",
+        "total": "11699.90"
+      },
+      "housing_expense_ratio": "40.69",
+      "total_debt_ratio": "48.69"
+    },
+    "total_monthly_income": {
+      "borrower_base": "16500.00",
+      "borrower_bonus_avg": "3333.33",
+      "co_borrower_base": "8916.67",
+      "rental_income": "0.00",
+      "total": "28750.00"
+    },
+    "total_monthly_debt": {
+      "proposed_housing": "13329.12",
+      "auto_loan_1": {
+        "creditor": "BMW",
+        "amount": "875.00",
+        "months_remaining": 24
+      },
+      "auto_lease": {
+        "creditor": "Lexus",
+        "amount": "625.00",
+        "months_remaining": 18
+      },
+      "student_loans": "450.00",
+      "credit_cards": "350.00",
+      "child_support_received": "-1500.00",
+      "total": "15629.12"
+    },
+    "compensating_factors": [
+      "Significant liquid reserves (18+ months PITIA)",
+      "Strong credit history (780 representative score)",
+      "Stable employment (12+ years same employer, borrower; 8 years, co-borrower)",
+      "Conservative LTV (80%)",
+      "DTI at initial rate under 50%",
+      "Declining debt (auto loans/lease expiring within 24 months)"
+    ]
+  },
+  "funds_to_close": {
+    "sales_price": "1900000.00",
+    "closing_costs": "28500.00",
+    "prepaid_items": "8750.00",
+    "discount_points": "15200.00",
+    "discount_points_description": "1 point for rate buydown",
+    "seller_credits": "-15000.00",
+    "total_funds_required": "1937450.00",
+    "loan_amount": "1520000.00",
+    "borrower_funds": "417450.00",
+    "source_of_funds": {
+      "personal_savings": "285000.00",
+      "stock_liquidation": "95000.00",
+      "gift_from_family": "50000.00",
+      "gift_donor": "Parents",
+      "total": "430000.00"
+    },
+    "reserves_after_closing": {
+      "checking_savings": "45000.00",
+      "retirement_accessible": "312000.00",
+      "brokerage": "89000.00",
+      "total": "446000.00",
+      "months_of_pitia": "33.5"
+    }
+  },
+  "mortgage_insurance": {
+    "required": false,
+    "type": "",
+    "coverage_percent": "",
+    "monthly_premium": "",
+    "upfront_premium": ""
+  },
+  "credit_info": {
+    "borrower_scores": {
+      "equifax": "785",
+      "experian": "778",
+      "transunion": "782",
+      "representative_score": "782"
+    },
+    "co_borrower_scores": {
+      "equifax": "772",
+      "experian": "780",
+      "transunion": "776",
+      "representative_score": "776"
+    },
+    "qualifying_representative_score": "776",
+    "credit_report_date": "2024-10-12",
+    "credit_notes": {
+      "derogatory_marks": false,
+      "late_payments_24_months": false,
+      "credit_utilization": "8%",
+      "average_account_age": "12 years"
+    }
+  },
+  "underwriting": {
+    "method": "manual",
+    "manual_underwriting_reasons": [
+      "Jumbo loan amount exceeds conforming limits",
+      "DTI at qualifying rate exceeds 50%",
+      "ARM product requires careful analysis of payment shock"
+    ],
+    "du_lp_findings": "",
+    "decision": "approved_with_conditions",
+    "underwriter_name": "Victoria Chang, CU",
+    "underwriter_id": "VC-2234",
+    "approval_date": "2024-10-28",
+    "second_level_review": {
+      "required": true,
+      "reviewer": "Thomas Mitchell, VP Underwriting",
+      "review_date": "2024-10-30",
+      "decision": "CONCUR WITH APPROVAL"
+    },
+    "conditions": [
+      "Verify funds to close 5 business days prior to closing",
+      "Final title insurance commitment with no exceptions",
+      "Verification of employment dated within 10 days of closing",
+      "Gift letter with donor bank statements (last 2 months)",
+      "CPA letter confirming bonus income sustainability",
+      "Borrower acknowledgment of ARM payment adjustment scenarios",
+      "Hazard insurance policy with lender clause",
+      "Flood zone determination (property not in flood zone - confirmed)"
+    ],
+    "compensating_factors_documented": [
+      "Substantial reserves (33+ months PITIA)",
+      "Excellent credit (776+ scores, clean history)",
+      "Long employment tenure (combined 20+ years)",
+      "80% LTV provides equity cushion",
+      "High-income profession with government contract stability",
+      "Two income sources reduces reliance on single earner",
+      "Declining installment debt over next 24 months"
+    ]
+  },
+  "special_features": {
+    "buydown": false,
+    "escrow_waiver": false,
+    "interest_only": false,
+    "prepayment_penalty": false,
+    "arm_disclosure_signed": true,
+    "worst_case_scenarios_provided": true,
+    "payment_scenarios": {
+      "initial_payment": "11699.90",
+      "year_8_max_increase": "14287.56",
+      "maximum_possible": "16892.34"
+    }
+  },
+  "certification": {
+    "lender_representative": "Victoria Chang",
+    "title": "Senior Underwriter - Jumbo Products",
+    "date": "2024-10-30"
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "arm_disclosures_complete": true,
+    "manual_underwriting_documented": true,
+    "compensating_factors_documented": true,
+    "second_level_review_complete": true
+  }
+}

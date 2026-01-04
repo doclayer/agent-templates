@@ -1,0 +1,196 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.loan
+  displayName: Loan Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from loan agreements, credit facilities, and promissory notes. Captures principal, interest, repayment terms, covenants, and security provisions.'
+  tags:
+  - contracts
+  - loan
+  - credit
+  - finance
+  - promissory-note
+  - debt
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Loan/Credit Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "loan_agreement",
+      "loan_type": "term_loan/revolving_credit/promissory_note/bridge_loan",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "lender": {
+          "name": "Lender name",
+          "type": "bank/fund/individual",
+          "address": "Address"
+        },
+        "borrower": {
+          "name": "Borrower name",
+          "type": "corporation/llc/individual",
+          "address": "Address"
+        },
+        "guarantors": [
+          {
+            "name": "Guarantor name",
+            "guarantee_type": "Full/Limited"
+          }
+        ]
+      },
+
+      "facility": {
+        "commitment_amount": "Total facility amount",
+        "term_loan_amount": "Term loan portion",
+        "revolver_amount": "Revolving credit portion",
+        "currency": "Loan currency",
+        "purpose": "Permitted use of proceeds"
+      },
+
+      "interest": {
+        "rate_type": "Fixed/Floating",
+        "base_rate": "SOFR/Prime/etc.",
+        "margin": "Spread over base rate",
+        "all_in_rate": "Total interest rate",
+        "default_rate": "Rate upon default",
+        "payment_frequency": "Monthly/Quarterly",
+        "day_count": "Actual/360/365"
+      },
+
+      "fees": {
+        "commitment_fee": "Unused commitment fee",
+        "origination_fee": "Closing/Origination fee",
+        "exit_fee": "Exit/Prepayment fee structure",
+        "other_fees": ["Other fees"]
+      },
+
+      "repayment": {
+        "maturity_date": "YYYY-MM-DD",
+        "amortization": "Amortization schedule",
+        "principal_payments": "Payment amounts and dates",
+        "bullet_payment": "Balloon payment at maturity",
+        "prepayment": {
+          "permitted": true/false,
+          "penalty": "Prepayment penalty",
+          "notice_days": "Days notice required"
+        }
+      },
+
+      "security": {
+        "secured": true/false,
+        "collateral": ["Description of collateral"],
+        "security_documents": ["Security agreement", "UCC-1", "Mortgage"],
+        "priority": "First lien/Second lien"
+      },
+
+      "covenants": {
+        "affirmative_covenants": [
+          "Maintain insurance",
+          "Financial reporting",
+          "Comply with laws"
+        ],
+        "negative_covenants": [
+          "No additional debt",
+          "No liens",
+          "No asset sales"
+        ],
+        "financial_covenants": [
+          {
+            "covenant": "Debt Service Coverage Ratio",
+            "requirement": "Minimum 1.25x",
+            "testing_frequency": "Quarterly"
+          }
+        ]
+      },
+
+      "events_of_default": {
+        "payment_default": "Failure to pay when due",
+        "covenant_default": "Breach of covenants",
+        "cross_default": true/false,
+        "material_adverse_change": true/false,
+        "bankruptcy": true/false,
+        "cure_periods": "Cure periods by default type"
+      },
+
+      "remedies": {
+        "acceleration": "Right to accelerate",
+        "foreclosure": "Foreclosure rights",
+        "setoff": "Right of setoff"
+      },
+
+      "representations_warranties": {
+        "borrower_reps": ["Key representations"],
+        "bring_down": "When reps must be true"
+      },
+
+      "conditions_precedent": {
+        "closing_conditions": ["Conditions to initial funding"],
+        "draw_conditions": ["Conditions to each draw"]
+      },
+
+      "governing_law": "Jurisdiction",
+
+      "signatures": {
+        "lender_signed": true/false,
+        "borrower_signed": true/false,
+        "guarantor_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "loan_agreement"
+    - loan_type is REQUIRED: term_loan, revolving_credit, promissory_note, or bridge_loan
+    - parties.lender.name and parties.borrower.name are REQUIRED
+    - facility.commitment_amount is REQUIRED with currency
+    - interest.rate_type is REQUIRED: Fixed or Floating
+    - repayment.maturity_date is REQUIRED in ISO 8601 format (YYYY-MM-DD)
+    - security.secured must be boolean; if true, collateral is REQUIRED
+    - All monetary values should include currency (e.g., "USD 1,000,000")
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract loan agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - loan_analysis
+  - covenant_extraction
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 35
+    max_tokens_per_run: 100000
+    timeout_seconds: 480
+    max_cost_per_run_usd: 7.00
+
+  integration:
+    a2a_enabled: true

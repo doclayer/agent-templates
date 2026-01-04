@@ -1,0 +1,1 @@
+Condensed SLA summary focusing on availability targets, incident response SLAs, and maintenance windows. Provides quick reference to service commitments and remedies for non-performance.

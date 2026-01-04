@@ -1,0 +1,149 @@
+FINANCIAL ANALYSIS REPORT
+================================================================================
+
+MIDWEST MANUFACTURING SOLUTIONS, INC.
+Annual Financial Review - Fiscal Year 2024
+Prepared: January 10, 2025
+
+================================================================================
+COMPANY PROFILE
+================================================================================
+
+Company Name: Midwest Manufacturing Solutions, Inc.
+Industry: Industrial Machinery & Equipment
+Sector: Industrials
+Type: Private Company (S-Corporation)
+Headquarters: Chicago, IL
+Employees: 485
+Year Founded: 1992
+
+================================================================================
+FISCAL YEAR 2024 FINANCIAL SUMMARY
+================================================================================
+
+INCOME STATEMENT (Year Ended December 31, 2024)
+-----------------------------------------------
+                                    FY 2024         FY 2023
+Net Sales                        $78,450,000     $72,150,000
+Cost of Sales                    $51,990,000     $48,340,000
+Gross Profit                     $26,460,000     $23,810,000
+
+Selling, General & Admin.        $15,230,000     $14,120,000
+Research & Development            $2,890,000      $2,650,000
+Depreciation & Amortization       $3,450,000      $3,180,000
+Operating Income                  $4,890,000      $3,860,000
+
+Interest Expense                    $890,000        $920,000
+Other Income                        $125,000         $85,000
+Pretax Income                     $4,125,000      $3,025,000
+
+Income Tax Provision              $1,030,000        $756,000
+Net Income                        $3,095,000      $2,269,000
+
+EBITDA                            $8,340,000      $7,040,000
+
+BALANCE SHEET (As of December 31, 2024)
+-----------------------------------------------
+CURRENT ASSETS
+Cash & Equivalents                $4,560,000
+Accounts Receivable              $12,890,000
+Inventory                        $15,780,000
+Prepaid Expenses                  $1,230,000
+Total Current Assets             $34,460,000
+
+PROPERTY, PLANT & EQUIPMENT
+Land & Buildings                  $8,920,000
+Machinery & Equipment            $18,450,000
+Less: Accumulated Depreciation  ($12,340,000)
+Net PP&E                         $15,030,000
+
+OTHER ASSETS
+Intangible Assets                 $2,450,000
+Other Long-term Assets            $1,890,000
+Total Assets                     $53,830,000
+
+CURRENT LIABILITIES
+Accounts Payable                  $8,670,000
+Accrued Liabilities               $4,120,000
+Current Portion LT Debt           $1,500,000
+Total Current Liabilities        $14,290,000
+
+LONG-TERM LIABILITIES
+Long-term Debt                   $12,500,000
+Deferred Tax Liabilities          $1,890,000
+Total Liabilities                $28,680,000
+
+SHAREHOLDERS' EQUITY
+Common Stock                        $500,000
+Retained Earnings                $24,650,000
+Total Equity                     $25,150,000
+
+Total Liabilities & Equity       $53,830,000
+
+CASH FLOW SUMMARY (FY 2024)
+-----------------------------------------------
+Operating Cash Flow               $5,890,000
+Capital Expenditures             ($2,340,000)
+Free Cash Flow                    $3,550,000
+Debt Repayment                   ($1,500,000)
+Distributions to Shareholders      ($750,000)
+
+================================================================================
+INDUSTRY BENCHMARKS (Industrial Machinery Sector)
+================================================================================
+
+Metric                      Company     Industry Avg    Top Quartile
+Gross Margin                  33.7%         30.2%          36.5%
+Operating Margin               6.2%          5.8%           8.5%
+Net Margin                     3.9%          3.5%           5.2%
+ROA                            5.7%          4.8%           7.2%
+ROE                           12.3%         10.5%          15.0%
+Current Ratio                  2.41          1.85           2.50
+Debt/Equity                    0.56          0.65           0.45
+Inventory Turnover             3.29          4.20           5.50
+DSO                           60 days       52 days        45 days
+Asset Turnover                 1.46          1.35           1.60
+
+================================================================================
+TREND ANALYSIS (3-Year Historical Data)
+================================================================================
+
+                          FY 2024      FY 2023      FY 2022
+Revenue                $78,450,000  $72,150,000  $65,890,000
+Gross Margin               33.7%        33.0%        31.8%
+Operating Margin            6.2%         5.4%         4.8%
+Net Income              $3,095,000   $2,269,000   $1,890,000
+ROE                        12.3%        10.2%         8.9%
+Current Ratio               2.41         2.25         2.10
+Debt/Equity                 0.56         0.62         0.68
+
+Revenue CAGR (3-year): 9.1%
+Net Income CAGR (3-year): 28.0%
+
+================================================================================
+KEY OBSERVATIONS
+================================================================================
+
+STRENGTHS:
+- Gross margin of 33.7% exceeds industry average by 350 bps
+- Strong liquidity with current ratio of 2.41
+- Consistent revenue growth (8.7% YoY)
+- Improving operating leverage demonstrated by margin expansion
+- Free cash flow generation supports debt reduction strategy
+
+AREAS FOR IMPROVEMENT:
+- Days Sales Outstanding (60 days) higher than industry average
+- Inventory turnover (3.29x) below industry benchmark
+- Working capital tied up in receivables and inventory
+
+================================================================================
+CREDIT METRICS
+================================================================================
+
+Debt Service Coverage Ratio: 4.15x
+Interest Coverage Ratio: 5.49x
+Total Debt / EBITDA: 1.68x
+Net Debt / EBITDA: 1.13x
+Fixed Charge Coverage: 3.85x
+
+Credit Assessment: Investment Grade Equivalent (BBB)

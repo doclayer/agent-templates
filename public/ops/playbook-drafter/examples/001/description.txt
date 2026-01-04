@@ -1,0 +1,1 @@
+Service documentation for payment gateway including dependencies, critical metrics, common issues, and recovery procedures. Foundation for automated playbook generation covering database failover, API rate limiting, and cache invalidation troubleshooting.

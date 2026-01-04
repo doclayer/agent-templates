@@ -1,0 +1,152 @@
+{
+  "customer_name": "Maria Garcia-Rodriguez",
+  "alternate_names": [
+    "Maria Garcia Rodriguez",
+    "Maria del Carmen Garcia Rodriguez"
+  ],
+  "customer_id": null,
+  "date_of_birth": "1988-03-15",
+  "ssn_last_four": null,
+  "national_id_country": "ES",
+  "verification_date": "2024-07-15T11:30:00+02:00",
+  "verification_provider": "TrustVerify International",
+  "session_id": "ERR-2024-07-15-INCOMPLETE",
+  "attempt_number": 3,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "category": "ADDRESS_HISTORY",
+      "question_text": "En cual de las siguientes ciudades ha vivido usted?",
+      "question_text_english": "In which of the following cities have you lived?",
+      "answer_provided": "Sevilla",
+      "correct_answer": "Sevilla",
+      "result": "MATCH",
+      "data_source": "Padron Municipal (Spanish Census Registry)",
+      "response_time_seconds": 42
+    },
+    {
+      "question_id": "Q2",
+      "category": "FINANCIAL",
+      "question_text": "Cual entidad bancaria tiene su hipoteca?",
+      "question_text_english": "Which bank holds your mortgage?",
+      "answer_provided": "BBVA",
+      "correct_answer": "Santander",
+      "result": "NO_MATCH",
+      "data_source": "Registro de la Propiedad (Spanish Property Registry)",
+      "response_time_seconds": 38,
+      "data_quality_note": "Customer may have refinanced - records may be outdated"
+    },
+    {
+      "question_id": "Q3",
+      "category": "PROPERTY",
+      "question_text": null,
+      "answer_provided": null,
+      "correct_answer": null,
+      "result": "TIMEOUT",
+      "data_source": null,
+      "response_time_seconds": 120,
+      "error_note": "Mobile connection dropped during question display"
+    },
+    {
+      "question_id": "Q4",
+      "category": "EMPLOYMENT",
+      "question_text": null,
+      "answer_provided": null,
+      "correct_answer": null,
+      "result": "SKIPPED",
+      "data_source": null,
+      "response_time_seconds": null,
+      "error_note": "Session terminated before question reached"
+    },
+    {
+      "question_id": "Q5",
+      "category": "PERSONAL",
+      "question_text": null,
+      "answer_provided": null,
+      "correct_answer": null,
+      "result": "SKIPPED",
+      "data_source": null,
+      "response_time_seconds": null,
+      "error_note": "Session terminated before question reached"
+    }
+  ],
+  "questions_total": 5,
+  "questions_correct": 1,
+  "questions_incorrect": 1,
+  "questions_timeout": 1,
+  "questions_no_data": 0,
+  "questions_skipped": 2,
+  "pass_threshold": 4,
+  "overall_result": "INCONCLUSIVE",
+  "confidence_score": null,
+  "verification_sources": [
+    "Padron Municipal (Spanish Census Registry)",
+    "Registro de la Propiedad (Spanish Property Registry)"
+  ],
+  "verification_sources_failed": [
+    "Seguridad Social (CONNECTION TIMEOUT)"
+  ],
+  "verification_sources_not_queried": [
+    "Agencia Tributaria",
+    "AEAT (Spanish Tax Agency)"
+  ],
+  "risk_indicators": [
+    {
+      "indicator_type": "MULTIPLE_ATTEMPTS",
+      "description": "Third attempt in 5 days. Previous attempts on 2024-07-10 and 2024-07-12 also incomplete or failed.",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator_type": "CONNECTION_INSTABILITY",
+      "description": "Mobile connection with known coverage issues in rural Spanish area.",
+      "severity": "LOW"
+    },
+    {
+      "indicator_type": "DATA_SOURCE_TIMEOUT",
+      "description": "Some government sources unresponsive. May indicate system maintenance window.",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator_type": "INTERNATIONAL_CUSTOMER",
+      "description": "Non-US verification with Spanish data sources and naming conventions.",
+      "severity": "INFO"
+    }
+  ],
+  "fraud_flags": [],
+  "session_duration_seconds": null,
+  "ip_address": null,
+  "device_info": null,
+  "geographic_location": "Madrid, Spain",
+  "recommended_action": "RETRY_ALLOWED",
+  "action_taken": null,
+  "reviewer_notes": "Session invalidated due to technical issues, not customer failure. Customer contacted support - frustrated after third attempt. Rural area with poor mobile coverage. Suggest retry from stable WiFi connection.",
+  "document_type": "kba_verification_incomplete",
+  "extraction_warnings": [
+    "Customer ID not recorded due to system error",
+    "Session end time unknown - abnormal termination",
+    "Session duration cannot be calculated",
+    "IP address partially captured due to logging failure",
+    "Device fingerprint not captured - connection lost",
+    "Question 3 text corrupted - data loss during recovery",
+    "Questions 4-5 not reached before session termination",
+    "Confidence score cannot be calculated - incomplete session",
+    "Date format in input was non-ISO (DD/MM/YYYY European format)"
+  ],
+  "session_errors": {
+    "error_code": "ERR_CONN_TIMEOUT_520",
+    "session_recoverable": false,
+    "technical_issue": true,
+    "customer_at_fault": false
+  },
+  "support_ticket": {
+    "ticket_id": "SUPP-2024-07892",
+    "status": "OPEN"
+  },
+  "international_verification": {
+    "country": "ES",
+    "naming_convention": "Spanish (paternal + maternal surnames)",
+    "date_format_source": "DD/MM/YYYY",
+    "dual_citizenship": ["Spain", "Mexico"],
+    "data_sources_type": "Spanish Government Registries"
+  }
+}

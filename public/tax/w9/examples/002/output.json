@@ -1,0 +1,48 @@
+{
+  "document_type": "w9",
+  "form_revision_date": "Rev. March 2024",
+  "taxpayer_info": {
+    "name": "PACIFIC COAST ENGINEERING LLC",
+    "business_name": "PCE CONSULTING",
+    "tax_classification": {
+      "type": "s_corp",
+      "llc_tax_classification": "",
+      "other_description": ""
+    },
+    "exempt_payee_code": "5",
+    "fatca_exemption_code": "D"
+  },
+  "address": {
+    "street": "8900 INNOVATION BOULEVARD, SUITE 450",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "zip": "94105",
+    "requester_name_address": "GOLDEN STATE CONSTRUCTION INC, 500 MISSION STREET, SAN FRANCISCO, CA 94103"
+  },
+  "account_numbers": "SUBCON-2024-5678, PROJECT-ALPHA-001",
+  "tin": {
+    "type": "EIN",
+    "number": "XX-XXX6789",
+    "last_4": "6789",
+    "format_valid": true
+  },
+  "certification": {
+    "signed": true,
+    "signature_date": "2024-03-22",
+    "backup_withholding_exempt": false,
+    "certifications": [
+      "TIN is correct",
+      "Not subject to backup withholding",
+      "US citizen or resident alien",
+      "FATCA codes are correct"
+    ]
+  },
+  "validation": {
+    "name_present": true,
+    "tin_present": true,
+    "classification_selected": true,
+    "signature_present": true,
+    "date_present": true,
+    "form_complete": true
+  }
+}

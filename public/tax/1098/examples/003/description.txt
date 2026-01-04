@@ -1,0 +1,1 @@
+Edge case: Form 1098 for multiple properties securing single mortgage, with mortgage acquisition after December 15, 2017 requiring debt limit calculations, points paid, and refinance adjustment. Tests extraction of multi-property mortgage, acquisition date rules, and debt limit applicability.

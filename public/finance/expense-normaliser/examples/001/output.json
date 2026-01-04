@@ -1,0 +1,25 @@
+{
+  "document_type": "expense_receipt",
+  "date": "2025-03-15",
+  "vendor": "Staples Business Advantage",
+  "vendor_address": "1234 Commerce Boulevard, San Francisco, CA 94102",
+  "receipt_number": "SBA-2025-0315-4521-8842",
+  "description": "Office supplies - toner, paper, pens, notes, organizer",
+  "category": "Office Supplies",
+  "line_items": [
+    {"item": "HP LaserJet Toner (Black)", "amount": "$89.99"},
+    {"item": "Copy Paper 10-Ream Case", "amount": "$54.99"},
+    {"item": "Staples Premium Pens (12pk)", "amount": "$12.99"},
+    {"item": "Post-it Notes Variety Pack", "amount": "$18.49"},
+    {"item": "Desk Organizer Set", "amount": "$34.99"}
+  ],
+  "amount": "$211.45",
+  "currency": "USD",
+  "tax_type": "Sales Tax",
+  "tax_rate": "8.625%",
+  "vat": "$18.24 (8.625%)",
+  "total": "$229.69",
+  "payment_method": "Corporate Card ****4521",
+  "gl_code": "6200-Office Supplies",
+  "cost_center": "Marketing-West"
+}

@@ -1,0 +1,253 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form 1099-INT Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form 1099-INT (Interest Income) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "payer",
+    "recipient",
+    "interest_amounts"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1099-int",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_copy": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "1",
+        "2"
+      ],
+      "description": "Copy designation"
+    },
+    "corrected": {
+      "type": "boolean",
+      "description": "Whether this is a corrected form"
+    },
+    "void": {
+      "type": "boolean",
+      "description": "Whether this form is void"
+    },
+    "payer": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Financial institution name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Payer TIN (masked)"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number if shown"
+        },
+        "rtq": {
+          "type": "string",
+          "description": "Payer's RTN (routing number) if shown"
+        }
+      },
+      "description": "Payer"
+    },
+    "recipient": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Recipient's name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Recipient TIN (masked)"
+        },
+        "tin_type": {
+          "type": "string",
+          "enum": [
+            "SSN",
+            "EIN"
+          ],
+          "description": "Type of TIN"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number if shown"
+        }
+      },
+      "description": "Recipient"
+    },
+    "interest_amounts": {
+      "type": "object",
+      "properties": {
+        "box_1_interest_income": {
+          "type": "string",
+          "description": "Interest income (not including Box 3)"
+        },
+        "box_2_early_withdrawal_penalty": {
+          "type": "string",
+          "description": "Early withdrawal penalty"
+        },
+        "box_3_us_savings_bonds": {
+          "type": "string",
+          "description": "Interest on U.S. Savings Bonds and Treasury obligations"
+        },
+        "box_4_federal_tax_withheld": {
+          "type": "string",
+          "description": "Federal income tax withheld"
+        },
+        "box_5_investment_expenses": {
+          "type": "string",
+          "description": "Investment expenses"
+        },
+        "box_6_foreign_tax_paid": {
+          "type": "string",
+          "description": "Foreign tax paid"
+        },
+        "box_7_foreign_country": {
+          "type": "string",
+          "description": "Foreign country or U.S. possession"
+        },
+        "box_8_tax_exempt_interest": {
+          "type": "string",
+          "description": "Tax-exempt interest"
+        },
+        "box_9_private_activity_bond": {
+          "type": "string",
+          "description": "Specified private activity bond interest"
+        },
+        "box_10_market_discount": {
+          "type": "string",
+          "description": "Market discount"
+        },
+        "box_11_bond_premium": {
+          "type": "string",
+          "description": "Bond premium"
+        },
+        "box_12_treasury_bond_premium": {
+          "type": "string",
+          "description": "Bond premium on Treasury obligations"
+        },
+        "box_13_tax_exempt_bond_premium": {
+          "type": "string",
+          "description": "Bond premium on tax-exempt bond"
+        },
+        "box_14_tin_code": {
+          "type": "string",
+          "description": "Tax-exempt and tax credit bond CUSIP no."
+        },
+        "box_15_state": {
+          "type": "string",
+          "description": "State"
+        },
+        "box_16_state_id": {
+          "type": "string",
+          "description": "State identification no."
+        },
+        "box_17_state_tax_withheld": {
+          "type": "string",
+          "description": "State tax withheld"
+        }
+      },
+      "description": "Interest amounts"
+    },
+    "fatca_filing": {
+      "type": "boolean",
+      "description": "FATCA filing requirement"
+    },
+    "cusip_numbers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of CUSIP numbers if present"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "payer_tin_valid": {
+          "type": "boolean",
+          "description": "Payer tin valid"
+        },
+        "recipient_tin_valid": {
+          "type": "boolean",
+          "description": "Recipient tin valid"
+        },
+        "interest_reported": {
+          "type": "boolean",
+          "description": "Interest reported"
+        },
+        "year_valid": {
+          "type": "boolean",
+          "description": "Year valid"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

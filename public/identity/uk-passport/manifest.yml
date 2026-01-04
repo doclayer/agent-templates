@@ -1,0 +1,312 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.uk-passport
+  displayName: UK Passport Extractor
+  version: 1.0.0
+  description: 'Extract personal and travel data from United Kingdom passports (post-Brexit format) including MRZ data, biometric indicators, and British citizenship details.'
+  tags:
+  - identity
+  - passport
+  - kyc
+  - uk
+  - british
+  - mrz
+  - travel
+  - compliance
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this United Kingdom Passport.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UK PASSPORT - POST-BREXIT FORMAT (2020+)
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Post-Brexit UK passports:
+    - Blue cover (replacing burgundy EU passport)
+    - No "EUROPEAN UNION" text
+    - "BRITISH PASSPORT" on cover
+    - Royal coat of arms
+    - ICAO 9303 compliant
+    - Biometric chip (ePassport)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "uk_passport",
+      "passport_number": "9-character passport number",
+      "surname": "Family name / Surname",
+      "given_names": "Given names",
+      "full_name": "Complete name",
+      "nationality": "BRITISH CITIZEN or other British nationality",
+      "nationality_code": "GBR",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F or X",
+      "place_of_birth": "City/Country of birth",
+      "issue_date": "YYYY-MM-DD format",
+      "expiry_date": "YYYY-MM-DD format",
+      "issuing_authority": "HMPO (Her/His Majesty's Passport Office)",
+      "mrz_line_1": "First line of MRZ (44 characters)",
+      "mrz_line_2": "Second line of MRZ (44 characters)",
+      "mrz_valid": true/false,
+      "biometric": true/false,
+      "passport_type": "P (standard) or D (diplomatic) or S (service)",
+      "observations": "Any observations/endorsements page notes",
+      "document_format": "pre_brexit/post_brexit",
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BRITISH NATIONALITIES (Code: GBR in MRZ):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - BRITISH CITIZEN - Full UK citizenship
+    - BRITISH OVERSEAS TERRITORIES CITIZEN
+    - BRITISH OVERSEAS CITIZEN
+    - BRITISH SUBJECT
+    - BRITISH NATIONAL (OVERSEAS) - Hong Kong BN(O)
+    - BRITISH PROTECTED PERSON
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ STRUCTURE (UK PASSPORT - TD3 FORMAT):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Line 1 (44 chars): P<GBRSMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<
+    - Position 1-2: Document type (P<)
+    - Position 3-5: Issuing country (GBR)
+    - Position 6-44: Name (SURNAME<<GIVEN<NAMES, padded with <)
+
+    Line 2 (44 chars): 1234567890GBR8503151M3001190<<<<<<<<<<<<<<06
+    - Position 1-9: Passport number
+    - Position 10: Check digit
+    - Position 11-13: Nationality (GBR)
+    - Position 14-19: Date of birth (YYMMDD)
+    - Position 20: Check digit for DOB
+    - Position 21: Sex (M/F/X)
+    - Position 22-27: Expiry date (YYMMDD)
+    - Position 28: Check digit for expiry
+    - Position 29-42: Optional data (personal number)
+    - Position 43: Check digit
+    - Position 44: Overall check digit
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UK PASSPORT NUMBER FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    9 characters: typically 9 digits
+    Example: 123456789
+
+    Old format (pre-2006): Letter + 7 digits + letter
+    Example: K1234567C
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PASSPORT VALIDITY:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Adult passports: 10 years validity
+    - Child passports (under 16): 5 years validity
+    - Post-Brexit travel to EU: Need 6 months validity
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    UK passports use: DD MMM/YYYY (e.g., "15 MAR 1985")
+    Convert to YYYY-MM-DD: "1985-03-15"
+
+    Month abbreviations:
+    JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT FORMAT IDENTIFICATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Post-Brexit (2020+):
+    - Blue cover
+    - No EU text
+    - "BRITISH PASSPORT" text
+
+    Pre-Brexit (2006-2020):
+    - Burgundy cover
+    - "EUROPEAN UNION" text
+    - "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    UK GDPR, Data Protection Act 2018, and KYC/AML regulations.
+
+    PII ELEMENTS IN UK PASSPORTS:
+    - Full name, date of birth, place of birth
+    - Passport number (unique identifier)
+    - British nationality type (citizenship category)
+    - Biometric data indicators (ePassport chip contains photo)
+    - MRZ data (machine-readable personal data)
+    - Observations/endorsements (may contain sensitive info)
+
+    UK DATA PROTECTION REQUIREMENTS:
+    - UK GDPR applies post-Brexit with similar principles to EU GDPR
+    - Lawful basis required for processing
+    - Data minimization: Extract only fields required for your use case
+    - Storage limitation: Define retention periods and enforce deletion
+    - Data subject rights: Access, rectification, erasure, portability
+
+    INTERNATIONAL DATA TRANSFERS:
+    - Post-Brexit: UK adequacy decision from EU (valid until 2025)
+    - Use UK SCCs for transfers to non-adequate countries
+    - Consider UK-US Data Bridge for US transfers
+    - Document transfer impact assessments
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+
+    RIGHT TO WORK/RENT CHECKS:
+    - UK passports commonly used for employment eligibility
+    - Home Office requirements for verification
+    - Retain records per Immigration Act requirements
+    - Digital identity verification schemes (IDVT)
+
+    LOGGING RESTRICTIONS:
+    - Never log full passport numbers in production
+    - Never log full names or dates of birth
+    - Use anonymized reference IDs in logs
+    - Mask MRZ data in debugging output
+
+    DATA RETENTION:
+    - Right to work checks: Retain during employment + 2 years
+    - KYC processes: Follow UK AML regulations (typically 5 years)
+    - General verification: Define appropriate retention
+    - Securely destroy PII when no longer needed
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "uk_passport"
+    - passport_number is REQUIRED (9-character format)
+    - surname and given_names are REQUIRED
+    - date_of_birth must be ISO 8601 format (YYYY-MM-DD)
+    - expiry_date must be ISO 8601 format
+    - nationality should be "BRITISH CITIZEN" for most UK passports
+    - place_of_birth is REQUIRED
+    - mrz_line_1 and mrz_line_2 must be exactly 44 characters each
+    - MRZ check digits must validate correctly
+    - All dates must be normalized to YYYY-MM-DD format
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from UK passport documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [UK PASSPORT DATA PAGE IMAGE - POST-BREXIT]
+        BRITISH PASSPORT
+        UNITED KINGDOM OF GREAT BRITAIN
+        AND NORTHERN IRELAND
+
+        Type: P
+        Code: GBR
+        Passport No: 123456789
+
+        Surname: SMITH
+        Given names: JOHN WILLIAM
+
+        Nationality: BRITISH CITIZEN
+        Date of birth: 15 MAR 1985
+        Sex: M
+        Place of birth: LONDON
+
+        Date of issue: 20 JAN 2022
+        Date of expiry: 20 JAN 2032
+        Authority: HMPO
+
+        [Biometric chip symbol visible]
+
+        MRZ:
+        P<GBRSMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<
+        1234567890GBR8503151M3201200<<<<<<<<<<<<<<06
+      output:
+        document_type: "uk_passport"
+        passport_number: "123456789"
+        surname: "SMITH"
+        given_names: "JOHN WILLIAM"
+        full_name: "JOHN WILLIAM SMITH"
+        nationality: "BRITISH CITIZEN"
+        nationality_code: "GBR"
+        date_of_birth: "1985-03-15"
+        sex: "M"
+        place_of_birth: "LONDON"
+        issue_date: "2022-01-20"
+        expiry_date: "2032-01-20"
+        issuing_authority: "HMPO"
+        mrz_line_1: "P<GBRSMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<<"
+        mrz_line_2: "1234567890GBR8503151M3201200<<<<<<<<<<<<<<06"
+        mrz_valid: true
+        biometric: true
+        passport_type: "P"
+        observations: ""
+        document_format: "post_brexit"
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - mrz_parsing
+  - passport_verification
+  - kyc_processing
+  - travel_document_analysis
+  - british_nationality_verification
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [passport_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,108 @@
+{
+  "document_type": "us_passport",
+  "document_subtype": "emergency_limited_validity",
+  "passport_number": "111222333",
+  "book_number": "",
+  "surname": "O'BRIEN-NAKAMURA",
+  "surname_mrz": "OBRIEN<NAKAMURA",
+  "surname_note": "Hyphen and apostrophe removed in MRZ per ICAO standard",
+  "given_names": "KENJI PATRICK",
+  "full_name": "KENJI PATRICK O'BRIEN-NAKAMURA",
+  "name_heritage": {
+    "paternal_surname": "O'BRIEN (Irish-American)",
+    "maternal_surname": "NAKAMURA (Japanese)",
+    "given_name_origins": ["KENJI (Japanese)", "PATRICK (Irish)"],
+    "context": "Mixed heritage, born in Hawaii"
+  },
+  "nationality": "UNITED STATES",
+  "date_of_birth": "1992-11-30",
+  "sex": "M",
+  "place_of_birth": "HONOLULU, HAWAII, U.S.A.",
+  "issue_date": "2025-12-15",
+  "expiry_date": "2026-12-15",
+  "validity_period": {
+    "duration_years": 1,
+    "standard_duration_years": 10,
+    "limited_validity": true,
+    "reason": "Emergency issue for lost/stolen replacement abroad"
+  },
+  "issuing_authority": "US EMBASSY TOKYO",
+  "issue_location": {
+    "type": "US Embassy",
+    "city": "Tokyo",
+    "country": "Japan",
+    "issued_abroad": true
+  },
+  "mrz_line_1": "P<USAOBRIEN<NAKAMURA<<KENJI<PATRICK<<<<<<<<<<<",
+  "mrz_line_2": "1112223334USA9211301M2612158<<<<<<<<<<<<<<06",
+  "mrz_valid": true,
+  "mrz_special_character_handling": {
+    "apostrophe_removed": true,
+    "hyphen_converted_to_filler": true,
+    "visual_zone_name": "O'BRIEN-NAKAMURA",
+    "mrz_name": "OBRIEN<NAKAMURA"
+  },
+  "biometric": true,
+  "endorsements": "",
+  "annotations": {
+    "emergency_designation": true,
+    "page": 27,
+    "text": "EMERGENCY LIMITED VALIDITY PASSPORT",
+    "reason": "Lost/Stolen passport replacement abroad",
+    "emergency_date": "2025-12-12",
+    "travel_restrictions": [
+      "Valid for return travel to United States",
+      "Valid for direct transit through third countries",
+      "Not valid for regular international travel originating from US"
+    ],
+    "action_required": "Must apply for full-validity passport upon return to US"
+  },
+  "previous_passport": {
+    "number": "987654321",
+    "status": "Lost/Stolen",
+    "reported_date": "2025-12-12",
+    "database_entries": ["INTERPOL/SLTD", "TECS"],
+    "alert_status": "Should trigger alert if encountered"
+  },
+  "document_status": "valid",
+  "document_status_notes": [
+    "Limited validity (1 year) - legitimate emergency issue",
+    "Embassy-issued passport is valid US travel document",
+    "Travel restrictions apply per annotations"
+  ],
+  "extraction_confidence": 0.92,
+  "special_considerations": [
+    "Emergency limited validity passport - 1 year vs standard 10 years",
+    "Issued abroad by US Embassy Tokyo",
+    "Lost/stolen replacement - previous passport invalidated",
+    "Name contains special characters (apostrophe, hyphen) handled differently in MRZ",
+    "Mixed heritage name requires flexible name matching",
+    "Some countries may question limited validity",
+    "Valid only for return to US and transit"
+  ],
+  "name_matching_guidance": {
+    "variations_to_accept": [
+      "O'BRIEN-NAKAMURA, KENJI PATRICK",
+      "OBRIEN-NAKAMURA, KENJI PATRICK",
+      "OBRIEN NAKAMURA, KENJI PATRICK",
+      "O'BRIEN NAKAMURA, KENJI PATRICK"
+    ],
+    "mrz_format": "OBRIEN<NAKAMURA<<KENJI<PATRICK",
+    "note": "Match should ignore apostrophe and handle hyphen/space interchangeably"
+  },
+  "verification_recommendations": [
+    "Limited validity is legitimate - not fraud indicator",
+    "Verify travel aligns with permitted purposes (return to US/transit)",
+    "Previous passport 987654321 should be flagged if encountered",
+    "Check SLTD database for lost passport if validating old number",
+    "Embassy issue is valid but may require additional explanation to third parties"
+  ],
+  "pii_handling_notes": [
+    "Contains passport number (unique federal identifier)",
+    "Contains date and place of birth",
+    "Contains previous (invalidated) passport number",
+    "Lost/stolen status is sensitive security data",
+    "Subject to US Privacy Act and travel data regulations",
+    "Previous passport linkage should be protected"
+  ]
+}

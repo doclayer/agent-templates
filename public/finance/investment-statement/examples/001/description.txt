@@ -1,0 +1,1 @@
+Individual brokerage account statement with holdings, positions, and account balances. Demonstrates extraction of portfolio composition, security details, and account summary information.

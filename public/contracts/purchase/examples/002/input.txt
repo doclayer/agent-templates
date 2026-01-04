@@ -1,0 +1,196 @@
+REAL PROPERTY PURCHASE AGREEMENT
+
+This Real Property Purchase Agreement ("Agreement") is made and entered into effective as of February 28, 2025 (the "Effective Date"), by and between:
+
+SELLER:
+Hartwell Family Trust, a California revocable trust, with an address at 445 Oak Lane, Palo Alto, California 94301 ("Seller"),
+
+and
+
+BUYER:
+Pacific Industrial Holdings Inc., a California corporation, with principal offices at 2100 Market Street, Floor 15, San Francisco, California 94114 ("Buyer").
+
+RECITALS
+
+WHEREAS, Seller owns that certain real property located at 8900 Industrial Boulevard, Oakland, California 94621, consisting of approximately 5.2 acres of land improved with a 125,000 square foot industrial warehouse facility (the "Property"); and
+
+WHEREAS, Buyer desires to purchase the Property from Seller, and Seller desires to sell the Property to Buyer, on the terms and conditions set forth herein;
+
+NOW, THEREFORE, for good and valuable consideration, the parties agree as follows:
+
+ARTICLE 1 - PROPERTY DESCRIPTION
+
+1.1 Real Property. Seller agrees to sell, and Buyer agrees to purchase, the following (collectively, the "Property"):
+
+(a) Land: Approximately 5.2 acres of land as more particularly described in Exhibit A attached hereto, including all improvements, structures, and fixtures thereon;
+(b) Improvements: The 125,000 square foot industrial warehouse facility, including all building systems, HVAC equipment, loading docks (12 dock-high doors), and parking areas;
+(c) Fixtures: All fixtures, equipment, and personal property attached to or used in connection with the Property as identified in Exhibit B;
+(d) Rights: All easements, rights-of-way, water rights, mineral rights, and development rights appurtenant to the land;
+(e) Permits: All permits, licenses, and approvals relating to the Property.
+
+1.2 Excluded Items. The following items are expressly excluded from this sale:
+
+(a) Seller's personal property and removable trade fixtures;
+(b) Any environmental remediation equipment temporarily on site;
+(c) Security deposits held by Seller from current tenants (to be credited at Closing).
+
+ARTICLE 2 - PURCHASE PRICE AND PAYMENT
+
+2.1 Purchase Price. The total purchase price for the Property shall be Eighteen Million Five Hundred Thousand Dollars ($18,500,000) (the "Purchase Price").
+
+2.2 Payment of Purchase Price. The Purchase Price shall be paid as follows:
+
+(a) Initial Deposit: $500,000, to be deposited with Chicago Title Insurance Company ("Escrow Agent") within five (5) business days of the Effective Date;
+(b) Additional Deposit: $1,000,000, to be deposited with Escrow Agent upon waiver of the Due Diligence Contingency;
+(c) Balance at Closing: $17,000,000, by wire transfer of immediately available funds at Closing.
+
+2.3 No Earnout. The parties acknowledge that no earnout or contingent payment provisions apply to this transaction.
+
+2.4 No Working Capital Adjustment. As this is a real property transaction, no working capital adjustment shall apply.
+
+ARTICLE 3 - DUE DILIGENCE PERIOD
+
+3.1 Due Diligence Period. Buyer shall have forty-five (45) days from the Effective Date (the "Due Diligence Period") to conduct its investigation of the Property, including:
+
+(a) Physical inspection of the Property and all improvements;
+(b) Review of all leases, contracts, and operating agreements;
+(c) Environmental site assessment (Phase I and, if necessary, Phase II);
+(d) Survey and title examination;
+(e) Review of zoning and land use compliance;
+(f) Financial review of Property operations.
+
+3.2 Termination Right. If Buyer is not satisfied with its due diligence for any reason, Buyer may terminate this Agreement by written notice to Seller prior to the expiration of the Due Diligence Period. Upon such termination, the Initial Deposit shall be returned to Buyer.
+
+ARTICLE 4 - TITLE AND SURVEY
+
+4.1 Title Insurance. Seller shall provide Buyer with an ALTA extended coverage owner's title insurance policy in the amount of the Purchase Price.
+
+4.2 Survey. Buyer shall obtain, at Buyer's expense, an updated ALTA/NSPS survey of the Property.
+
+4.3 Title Objections. Buyer may object to title matters within the Due Diligence Period. Seller shall have ten (10) days to cure any objections. If Seller cannot cure, Buyer may either accept title as-is or terminate and receive a refund of all deposits.
+
+ARTICLE 5 - CLOSING
+
+5.1 Closing Date. The Closing shall occur on the date that is fifteen (15) days after expiration of the Due Diligence Period, or on such other date as the parties may agree, but in no event later than May 15, 2025 (the "Closing Date").
+
+5.2 Conditions Precedent to Buyer's Obligation to Close:
+
+(a) Title company's commitment to issue the required title insurance policy;
+(b) All representations and warranties of Seller shall be true and correct as of Closing;
+(c) No material adverse change in the physical condition of the Property;
+(d) Receipt of estoppel certificates from tenants occupying at least 80% of the leased space;
+(e) Receipt of subordination, non-disturbance, and attornment agreements from major tenants;
+(f) Termination or assignment of existing property management agreement.
+
+5.3 Conditions Precedent to Seller's Obligation to Close:
+
+(a) All representations and warranties of Buyer shall be true and correct as of Closing;
+(b) Buyer shall have deposited all required funds with Escrow Agent;
+(c) Buyer shall have executed all required closing documents.
+
+5.4 Termination. If Closing does not occur by the Outside Date of May 15, 2025, due to Seller's default, Buyer may terminate and receive a full refund of all deposits plus reasonable out-of-pocket expenses. If due to Buyer's default, Seller may retain the deposits as liquidated damages.
+
+ARTICLE 6 - SELLER'S REPRESENTATIONS AND WARRANTIES
+
+Seller represents and warrants to Buyer as follows:
+
+(a) Authority: Seller has full power and authority to execute this Agreement and convey the Property;
+(b) Title: Seller has good and marketable fee simple title to the Property;
+(c) No Violations: Seller has received no notice of any violations of law, ordinance, or regulation;
+(d) Leases: The rent roll attached as Exhibit C is accurate and complete. There are three (3) tenants occupying approximately 85% of the building under leases with remaining terms of 2-5 years;
+(e) Environmental: To Seller's knowledge, no hazardous substances have been released on the Property except as disclosed in the Phase I report;
+(f) Litigation: There is no pending or threatened litigation affecting the Property;
+(g) Condemnation: No condemnation or eminent domain proceedings are pending or threatened;
+(h) Contracts: All service contracts are listed on Exhibit D and may be terminated on thirty (30) days' notice.
+
+6.2 Survival. Seller's representations and warranties shall survive Closing for a period of twelve (12) months.
+
+ARTICLE 7 - BUYER'S REPRESENTATIONS AND WARRANTIES
+
+Buyer represents and warrants to Seller as follows:
+
+(a) Authority: Buyer has full power and authority to execute this Agreement;
+(b) Funds: Buyer has or will have at Closing sufficient funds to consummate the purchase;
+(c) OFAC: Buyer is not a prohibited party under OFAC regulations.
+
+ARTICLE 8 - PRE-CLOSING COVENANTS
+
+8.1 Seller's Covenants. From the Effective Date until Closing, Seller shall:
+
+(a) Maintain the Property in its current condition, ordinary wear and tear excepted;
+(b) Maintain all existing insurance policies;
+(c) Not enter into any new leases or modify existing leases without Buyer's consent;
+(d) Not encumber the Property or grant any easements;
+(e) Promptly notify Buyer of any material changes or events affecting the Property.
+
+ARTICLE 9 - POST-CLOSING OBLIGATIONS
+
+9.1 Seller shall cooperate with Buyer to facilitate the transition of property management.
+
+9.2 Seller shall assign all warranties and guaranties relating to the Property improvements.
+
+9.3 Seller shall provide all records, files, and documentation relating to the Property.
+
+ARTICLE 10 - INDEMNIFICATION
+
+10.1 Seller's Indemnification. Seller shall indemnify Buyer against losses arising from:
+
+(a) Breach of any representation or warranty;
+(b) Any claims arising from Seller's ownership prior to Closing;
+(c) Environmental contamination occurring prior to Closing.
+
+10.2 Buyer's Indemnification. Buyer shall indemnify Seller against losses arising from:
+
+(a) Breach of any representation or warranty;
+(b) Any claims arising from Buyer's ownership after Closing.
+
+10.3 Basket. Neither party shall be liable for indemnification until losses exceed $50,000.
+
+10.4 Cap. Seller's aggregate liability under this Article shall not exceed $1,850,000 (10% of the Purchase Price), except for fraud or intentional misrepresentation.
+
+10.5 Survival. Indemnification obligations survive for twelve (12) months after Closing, except for environmental matters which survive for three (3) years.
+
+ARTICLE 11 - PRORATIONS AND CLOSING COSTS
+
+11.1 Prorations. The following items shall be prorated as of 11:59 p.m. on the day before Closing:
+
+(a) Real property taxes;
+(b) Rents and other income from tenants;
+(c) Utility charges;
+(d) Operating expenses;
+(e) Prepaid items.
+
+11.2 Closing Costs.
+
+(a) Seller shall pay: Documentary transfer taxes, one-half of escrow fees, and Seller's attorney fees;
+(b) Buyer shall pay: Recording fees, title insurance premiums, survey costs, one-half of escrow fees, and Buyer's attorney fees.
+
+ARTICLE 12 - GOVERNING LAW AND DISPUTE RESOLUTION
+
+12.1 Governing Law. This Agreement shall be governed by the laws of the State of California.
+
+12.2 Venue. Any disputes shall be resolved in the state or federal courts located in Alameda County, California.
+
+ARTICLE 13 - MISCELLANEOUS
+
+13.1 Entire Agreement. This Agreement constitutes the entire agreement between the parties.
+
+13.2 Amendments. This Agreement may be amended only by written instrument signed by both parties.
+
+13.3 Time of Essence. Time is of the essence with respect to all dates and deadlines.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+HARTWELL FAMILY TRUST
+
+By: _________________________
+Name: Robert Hartwell
+Title: Trustee
+Date: February 28, 2025
+
+PACIFIC INDUSTRIAL HOLDINGS INC.
+
+By: _________________________
+Name: Amanda Torres
+Title: Vice President, Acquisitions
+Date: February 28, 2025

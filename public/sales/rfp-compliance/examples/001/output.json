@@ -1,0 +1,12 @@
+{
+  "rfp_id": "RFP-2025-001",
+  "issuer": "State Department of Education",
+  "due_date": "February 28, 2025",
+  "mandatory_count": "5",
+  "mandatory_requirements": "SOC 2 Type II, FERPA, US data residency, 99.9% SLA, SSO/SAML",
+  "preferred_count": "4",
+  "preferred_requirements": "Mobile app, Offline mode, Collaboration, Custom reporting",
+  "technical_count": "4",
+  "technical_requirements": "REST API, Bulk import/export, Webhooks, RBAC (5 roles)",
+  "document_type": "rfp_compliance_matrix"
+}

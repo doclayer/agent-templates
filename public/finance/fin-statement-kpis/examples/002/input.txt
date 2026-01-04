@@ -1,0 +1,55 @@
+GLOBALTECH INDUSTRIES INC.
+CONSOLIDATED STATEMENT OF OPERATIONS
+For the Fiscal Year Ended December 31, 2024
+
+(In thousands, except per share data)
+
+                                        FY 2024         FY 2023
+                                        -------         -------
+NET REVENUES
+  Product Sales                      $  847,250      $  762,500
+  Service Revenue                       152,750         137,500
+                                     ----------      ----------
+  Total Net Revenues                 $1,000,000      $  900,000
+
+COST OF REVENUES
+  Cost of Products                      423,625         396,500
+  Cost of Services                       61,100          55,000
+                                     ----------      ----------
+  Total Cost of Revenues                484,725         451,500
+
+GROSS PROFIT                            515,275         448,500
+
+OPERATING EXPENSES
+  Research and Development              120,000         108,000
+  Sales and Marketing                   150,000         135,000
+  General and Administrative             85,000          76,500
+  Depreciation and Amortization          40,000          36,000
+                                     ----------      ----------
+  Total Operating Expenses              395,000         355,500
+
+OPERATING INCOME                        120,275          93,000
+
+OTHER INCOME (EXPENSE)
+  Interest Income                         5,000           4,000
+  Interest Expense                      (15,000)        (18,000)
+  Other, net                              2,000           1,500
+                                     ----------      ----------
+  Total Other Expense, net               (8,000)        (12,500)
+
+INCOME BEFORE INCOME TAXES              112,275          80,500
+
+PROVISION FOR INCOME TAXES               28,069          20,125
+
+NET INCOME                           $   84,206      $   60,375
+
+EARNINGS PER SHARE
+  Basic                              $     1.68      $     1.21
+  Diluted                            $     1.65      $     1.19
+
+Key Performance Metrics:
+  Revenue Growth YoY: 11.1%
+  Gross Margin: 51.5%
+  Operating Margin: 12.0%
+  EBITDA: $160,275 thousand
+  EBITDA Margin: 16.0%

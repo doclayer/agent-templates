@@ -1,0 +1,158 @@
+TRANSMITTAL SUMMARY
+Fannie Mae Form 1008
+
+================================================================================
+SECTION I - LENDER AND LOAN IDENTIFICATION
+================================================================================
+
+Lender: Pacific Coast Lending Group
+Seller/Servicer Number: 98765-43210
+Loan Number: PCLG-2024-334455
+Investor Loan Number: INV-2024-556677
+
+================================================================================
+SECTION II - BORROWER INFORMATION
+================================================================================
+
+Borrower: Jennifer Ann Nakamura
+SSN: XXX-XX-2345
+Co-Borrower: N/A
+
+================================================================================
+SECTION III - PROPERTY INFORMATION
+================================================================================
+
+Property Address: 892 Ocean View Terrace, Unit 405
+                  Long Beach, CA 90802
+County: Los Angeles
+State: CA
+
+Property Type: [ ] Single Family  [X] Condo  [ ] PUD  [ ] Co-op  [ ] Manufactured
+Number of Units: 1
+Year Built: 2018
+Occupancy: [X] Primary Residence  [ ] Second Home  [ ] Investment
+
+================================================================================
+SECTION IV - LOAN TERMS
+================================================================================
+
+Loan Type: [X] Conventional  [ ] FHA  [ ] VA  [ ] USDA
+Loan Purpose: [ ] Purchase  [ ] Cash-Out Refi  [X] Rate/Term Refi
+Loan Amount: $380,000.00
+Interest Rate: 6.125%
+Loan Term: 360 months
+Amortization Type: [X] Fixed Rate  [ ] ARM  [ ] Balloon
+Payment Frequency: Monthly
+First Payment Date: 11/01/2024
+Maturity Date: 10/01/2054
+
+================================================================================
+SECTION V - PROPERTY VALUATION
+================================================================================
+
+Sales Price: N/A (Refinance)
+Appraised Value: $525,000.00
+Appraisal Type: Desktop Appraisal
+Appraisal Date: 09/28/2024
+
+================================================================================
+SECTION VI - LOAN-TO-VALUE RATIOS
+================================================================================
+
+LTV: 72.38%
+CLTV: 72.38%
+HCLTV: 72.38%
+Subordinate Financing: $0.00
+
+================================================================================
+SECTION VII - QUALIFYING RATIOS
+================================================================================
+
+Monthly Housing Expense:
+  First Mortgage P&I:    $2,308.45
+  Other Financing P&I:   $0.00
+  Hazard Insurance:      $145.00
+  Real Estate Taxes:     $545.00
+  Mortgage Insurance:    $0.00
+  HOA Dues:              $425.00
+  Other:                 $0.00
+  TOTAL:                 $3,423.45
+
+Total Monthly Income: $11,250.00
+Total Monthly Debt: $4,173.45
+
+Housing Expense Ratio (Front-end DTI): 30.43%
+Total Debt Ratio (Back-end DTI): 37.10%
+
+================================================================================
+SECTION VIII - FUNDS REQUIRED TO CLOSE
+================================================================================
+
+Payoff Existing Loan:            $395,500.00
+Closing Costs:                   $8,750.00
+Prepaid Items:                   $2,100.00
+Discount Points:                 $950.00
+Less: Lender Credits:            ($6,500.00)
+TOTAL FUNDS REQUIRED:            $400,800.00
+
+Loan Amount:                     $380,000.00
+Borrower Funds:                  $20,800.00
+TOTAL:                           $400,800.00
+
+================================================================================
+SECTION IX - MORTGAGE INSURANCE
+================================================================================
+
+Mortgage Insurance Required: [ ] Yes  [X] No
+Type: N/A
+Coverage Percent: N/A
+Monthly Premium: N/A
+Upfront Premium: N/A
+
+================================================================================
+SECTION X - CREDIT INFORMATION
+================================================================================
+
+Borrower Credit Score:
+  Equifax: 728
+  Experian: 735
+  TransUnion: 731
+Representative Score: 731
+Credit Report Date: 09/25/2024
+
+================================================================================
+SECTION XI - UNDERWRITING
+================================================================================
+
+Underwriting Method: [ ] DU  [X] LP  [ ] Manual
+DU/LP Findings: Accept/Eligible
+Finding Case ID: LP-2024-112233445
+Underwriter Name: Robert Gonzalez
+Underwriter ID: RG-8901
+Approval Date: 10/05/2024
+
+Conditions:
+1. Payoff statement for existing mortgage within 15 days of closing
+2. Verification of employment dated within 10 days of closing
+3. Proof of homeowners insurance with lender clause
+
+================================================================================
+SECTION XII - SPECIAL FEATURES
+================================================================================
+
+Buydown: [ ] Yes  [X] No
+Escrow Waiver: [ ] Yes  [X] No
+Interest Only: [ ] Yes  [X] No
+Prepayment Penalty: [ ] Yes  [X] No
+
+================================================================================
+CERTIFICATION
+================================================================================
+
+I certify that all information provided is true and complete.
+
+Lender Representative: Maria Santos
+Title: Underwriting Manager
+Date: 10/08/2024
+
+================================================================================

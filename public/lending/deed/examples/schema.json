@@ -1,0 +1,335 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Property Deed Extraction",
+  "description": "Schema for extracted property deed data for title verification",
+  "type": "object",
+  "required": [
+    "document_type",
+    "deed_type",
+    "grantor",
+    "grantee",
+    "property"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "deed",
+      "description": "Document type"
+    },
+    "deed_type": {
+      "type": "string",
+      "enum": [
+        "warranty",
+        "special_warranty",
+        "quitclaim",
+        "trust_deed",
+        "grant",
+        "bargain_sale"
+      ],
+      "description": "Deed type"
+    },
+    "recording_info": {
+      "type": "object",
+      "properties": {
+        "recording_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Recording date"
+        },
+        "document_number": {
+          "type": "string",
+          "description": "Document number"
+        },
+        "book": {
+          "type": "string",
+          "description": "Book"
+        },
+        "page": {
+          "type": "string",
+          "description": "Page"
+        },
+        "county": {
+          "type": "string",
+          "description": "County"
+        },
+        "state": {
+          "type": "string",
+          "description": "State"
+        },
+        "recorder_office": {
+          "type": "string",
+          "description": "Recorder office"
+        }
+      },
+      "description": "Recording info"
+    },
+    "execution_info": {
+      "type": "object",
+      "properties": {
+        "execution_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Execution date"
+        },
+        "acknowledgment_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Acknowledgment date"
+        },
+        "notary_name": {
+          "type": "string",
+          "description": "Notary name"
+        },
+        "notary_county": {
+          "type": "string",
+          "description": "Notary county"
+        },
+        "notary_state": {
+          "type": "string",
+          "description": "Notary state"
+        },
+        "notary_commission_expiration": {
+          "type": "string",
+          "format": "date",
+          "description": "Notary commission expiration"
+        }
+      },
+      "description": "Execution info"
+    },
+    "grantor": {
+      "type": "object",
+      "properties": {
+        "names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names"
+        },
+        "type": {
+          "type": "string",
+          "description": "Type"
+        },
+        "marital_status": {
+          "type": "string",
+          "description": "Marital status"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "capacity": {
+          "type": "string",
+          "description": "Capacity"
+        }
+      },
+      "description": "Grantor"
+    },
+    "grantee": {
+      "type": "object",
+      "properties": {
+        "names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names"
+        },
+        "type": {
+          "type": "string",
+          "description": "Type"
+        },
+        "vesting": {
+          "type": "string",
+          "description": "Vesting"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        }
+      },
+      "description": "Grantee"
+    },
+    "property": {
+      "type": "object",
+      "properties": {
+        "property_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "county": {
+              "type": "string",
+              "description": "County"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Property address"
+        },
+        "legal_description": {
+          "type": "string",
+          "description": "Legal description"
+        },
+        "legal_description_type": {
+          "type": "string",
+          "description": "Legal description type"
+        },
+        "parcel_number": {
+          "type": "string",
+          "description": "Parcel number"
+        },
+        "subdivision": {
+          "type": "string",
+          "description": "Subdivision"
+        },
+        "lot": {
+          "type": "string",
+          "description": "Lot"
+        },
+        "block": {
+          "type": "string",
+          "description": "Block"
+        }
+      },
+      "description": "Property"
+    },
+    "consideration": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "string",
+          "description": "Amount"
+        },
+        "type": {
+          "type": "string",
+          "description": "Type"
+        },
+        "transfer_tax": {
+          "type": "string",
+          "description": "Transfer tax"
+        }
+      },
+      "description": "Consideration"
+    },
+    "covenants_warranties": {
+      "type": "object",
+      "properties": {
+        "covenant_of_seisin": {
+          "type": "boolean",
+          "description": "Covenant of seisin"
+        },
+        "covenant_of_right_to_convey": {
+          "type": "boolean",
+          "description": "Covenant of right to convey"
+        },
+        "covenant_against_encumbrances": {
+          "type": "boolean",
+          "description": "Covenant against encumbrances"
+        },
+        "covenant_of_quiet_enjoyment": {
+          "type": "boolean",
+          "description": "Covenant of quiet enjoyment"
+        },
+        "covenant_of_warranty": {
+          "type": "boolean",
+          "description": "Covenant of warranty"
+        },
+        "covenant_of_further_assurance": {
+          "type": "boolean",
+          "description": "Covenant of further assurance"
+        }
+      },
+      "description": "Covenants warranties"
+    },
+    "encumbrances_exceptions": {
+      "type": "object",
+      "properties": {
+        "subject_to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Subject to"
+        },
+        "easements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Easements"
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Restrictions"
+        }
+      },
+      "description": "Encumbrances exceptions"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "grantor_signed": {
+          "type": "boolean",
+          "description": "Grantor signed"
+        },
+        "notarized": {
+          "type": "boolean",
+          "description": "Notarized"
+        }
+      },
+      "description": "Signatures"
+    },
+    "title_references": {
+      "type": "object",
+      "properties": {
+        "prior_deed_reference": {
+          "type": "string",
+          "description": "Prior deed reference"
+        }
+      },
+      "description": "Title references"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "legally_sufficient": {
+          "type": "boolean",
+          "description": "Legally sufficient"
+        },
+        "properly_executed": {
+          "type": "boolean",
+          "description": "Properly executed"
+        },
+        "property_identified": {
+          "type": "boolean",
+          "description": "Property identified"
+        },
+        "recorded": {
+          "type": "boolean",
+          "description": "Recorded"
+        },
+        "notarization_complete": {
+          "type": "boolean",
+          "description": "Notarization complete"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

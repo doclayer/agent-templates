@@ -1,0 +1,165 @@
+{
+  "document_type": "closing_disclosure",
+  "form_date": "2024-11-01",
+  "closing_date": "2024-11-08",
+  "disbursement_date": "2024-11-08",
+  "transaction_info": {
+    "transaction_type": "refinance",
+    "product": "Fixed Rate",
+    "loan_type": "conventional",
+    "loan_id": "PST-2024-456123"
+  },
+  "parties": {
+    "borrower": {
+      "name": "Emily Rose Chen",
+      "address": "892 Apartment Way, Unit 4B, Seattle, WA 98101"
+    },
+    "lender": {
+      "name": "Northwest Mortgage Bank",
+      "nmls": "789012",
+      "address": "1200 Lake Union Way, Seattle, WA 98109"
+    }
+  },
+  "property": {
+    "address": {
+      "street": "2847 Lakewood Drive",
+      "city": "Bellevue",
+      "state": "WA",
+      "zip": "98004"
+    },
+    "sale_price": "825000.00"
+  },
+  "loan_terms": {
+    "loan_amount": "580000.00",
+    "interest_rate": "5.875",
+    "monthly_pi": "3432.64",
+    "prepayment_penalty": false,
+    "balloon_payment": false
+  },
+  "projected_payments": {
+    "year_1_5": {
+      "principal_interest": "3432.64",
+      "mortgage_insurance": "0.00",
+      "escrow": "856.25",
+      "total_monthly": "4288.89"
+    },
+    "escrow_includes": {
+      "property_taxes": true,
+      "homeowners_insurance": true,
+      "flood_insurance": false
+    }
+  },
+  "costs_at_closing": {
+    "closing_costs": "11234.00",
+    "cash_to_close": "8456.00"
+  },
+  "loan_costs_section_a": {
+    "origination_charges": {
+      "points": "1450.00",
+      "points_percent": "0.25",
+      "application_fee": "450.00",
+      "underwriting_fee": "995.00",
+      "other_origination": "585.00",
+      "total": "3480.00"
+    }
+  },
+  "loan_costs_section_b": {
+    "services_borrower_did_not_shop": {
+      "appraisal_fee": "650.00",
+      "credit_report": "65.00",
+      "flood_determination": "20.00",
+      "tax_monitoring": "75.00",
+      "title_insurance_lender": "540.00",
+      "total": "1350.00"
+    }
+  },
+  "loan_costs_section_c": {
+    "services_borrower_did_shop": {
+      "title_insurance": "425.00",
+      "settlement_agent": "275.00",
+      "other": "150.00",
+      "total": "850.00"
+    }
+  },
+  "total_loan_costs": "5680.00",
+  "other_costs_section_e": {
+    "taxes_government_fees": {
+      "recording_fees": "185.00",
+      "transfer_taxes": "100.00",
+      "total": "285.00"
+    }
+  },
+  "other_costs_section_f": {
+    "prepaids": {
+      "homeowners_insurance_premium": "2700.00",
+      "insurance_months": "12",
+      "prepaid_interest": "748.32",
+      "prepaid_interest_per_day": "93.54",
+      "prepaid_interest_days": "8",
+      "property_taxes": "1120.68",
+      "total": "4569.00"
+    }
+  },
+  "other_costs_section_g": {
+    "initial_escrow": {
+      "homeowners_insurance": "900.00",
+      "insurance_months_escrow": "4",
+      "property_taxes": "1893.75",
+      "tax_months_escrow": "3",
+      "aggregate_adjustment": "406.25",
+      "total": "3200.00"
+    }
+  },
+  "total_other_costs": "8054.00",
+  "total_closing_costs": "13734.00",
+  "lender_credits": "2500.00",
+  "closing_costs_less_credits": "11234.00",
+  "calculating_cash_to_close": {
+    "total_closing_costs": "11234.00",
+    "closing_costs_financed": "0.00",
+    "down_payment_funds": "0.00",
+    "cash_to_close": "8456.00"
+  },
+  "summaries_of_transactions": {
+    "borrower_transaction": {
+      "loan_amount": "580000.00",
+      "payoffs": "572778.00",
+      "cash_to_close_from_borrower": "8456.00"
+    }
+  },
+  "loan_disclosures": {
+    "assumption": "not_allowed",
+    "demand_feature": false,
+    "late_payment_grace_period": "15",
+    "late_payment_fee": "4% of monthly principal and interest payment",
+    "negative_amortization": false,
+    "escrow_account": true,
+    "escrow_monthly": "856.25"
+  },
+  "apr": "5.981",
+  "total_interest_percent": "113.21",
+  "total_of_payments": "1235750.40",
+  "finance_charge": "658528.40",
+  "amount_financed": "577222.00",
+  "contact_information": {
+    "lender": {
+      "name": "Northwest Mortgage Bank",
+      "nmls": "789012",
+      "address": "1200 Lake Union Way, Seattle, WA 98109",
+      "contact_name": "David Park",
+      "phone": "(206) 555-2345",
+      "email": "dpark@nwmortgagebank.com"
+    },
+    "settlement_agent": {
+      "name": "Puget Sound Title",
+      "license": "WA-T-78901",
+      "address": "500 First Avenue, Seattle, WA 98104"
+    }
+  },
+  "validation": {
+    "cd_le_comparison_complete": true,
+    "tolerances_met": true,
+    "dates_valid": true,
+    "calculations_correct": true
+  }
+}

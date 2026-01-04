@@ -1,0 +1,179 @@
+UNIFIED GLOBAL WORKFORCE POLICY
+Workplace Flexibility and Remote Work Guidelines
+
+Policy Number: HR-FLEX-2024-GLOBAL-001
+Version: 2.1 (DRAFT - Pending final approval)
+Effective Date: TO BE DETERMINED (target Q1 2025)
+Supersedes: Multiple regional policies (see Appendix A)
+
+IMPORTANT: This is a DRAFT policy currently under legal review in multiple jurisdictions.
+Some provisions may change before final publication. Regional variations may apply.
+
+===============================================================================
+SECTION 1: SCOPE AND APPLICABILITY
+===============================================================================
+
+This policy applies to all employees of Nexus Corporation and its subsidiaries:
+- Nexus Corporation (USA - Delaware)
+- Nexus Technologies Ltd (UK)
+- Nexus GmbH (Germany)
+- Nexus SAS (France)
+- Nexus Pte Ltd (Singapore)
+- Nexus Japan K.K.
+- [Additional entities pending - acquisition integration ongoing]
+
+EXCLUSIONS:
+- Contractors (covered under separate Contractor Work Arrangement Policy)
+- Employees in unionized locations (subject to collective bargaining)
+- Employees in jurisdictions where this policy conflicts with local law
+
+CONFLICT OF LAWS NOTE:
+Where this global policy conflicts with local employment law, collective bargaining
+agreements, or works council agreements, the local requirements SHALL prevail.
+See Regional Supplement documents for jurisdiction-specific modifications.
+
+===============================================================================
+SECTION 2: DEFINITIONS (Partial - Additional definitions in Regional Supplements)
+===============================================================================
+
+"Remote Work" - Work performed outside company premises
+"Hybrid Work" - Combination of remote and in-office work
+"Core Hours" - Hours during which employees must be available (varies by region)
+"Flex Time" - [DEFINITION UNDER REVIEW - differs between US and EU interpretation]
+
+NOTE: The term "exempt/non-exempt" applies only to US employees per FLSA.
+      EU/UK employees: See local working time directive compliance sections.
+      Asia-Pacific: Country-specific definitions apply.
+
+===============================================================================
+SECTION 3: ELIGIBILITY CRITERIA
+===============================================================================
+
+3.1 Eligibility for remote/hybrid work arrangements:
+    - Completion of probationary period (90 days US, varies by jurisdiction)
+    - Good standing performance rating
+    - Role suitability as determined by management
+    - Manager approval required
+
+3.2 Ineligible positions (indicative, not exhaustive):
+    - Manufacturing floor personnel
+    - On-site security staff
+    - [List incomplete - HR to finalize with Operations]
+
+3.3 New eligibility criteria under review:
+    - [PLACEHOLDER: Pending input from Works Council - Germany]
+    - [PLACEHOLDER: Pending union consultation - UK]
+
+===============================================================================
+SECTION 4: WORK ARRANGEMENTS (Excerpts - Full policy TBD)
+===============================================================================
+
+4.1 OPTION A: Full Remote
+    Availability: Limited roles, requires VP approval
+    Requirements: [To be detailed in final version]
+
+4.2 OPTION B: Hybrid (3 days office, 2 days remote)
+    This is the DEFAULT arrangement for eligible employees
+    Core office days: [VARIES BY LOCATION - see regional supplement]
+    - US: Typically Tuesday, Wednesday, Thursday
+    - UK: [Pending - consultation ongoing]
+    - Germany: [Subject to Betriebsrat (works council) agreement]
+    - France: [Subject to CSE consultation and accord d'entreprise]
+
+4.3 OPTION C: Full On-Site
+    Required for ineligible positions
+    May be requested by employees preferring on-site work
+
+[SECTIONS 5-8: PLACEHOLDER - Not yet drafted]
+
+===============================================================================
+SECTION 9: WORKING HOURS AND AVAILABILITY
+===============================================================================
+
+9.1 Core Hours:
+    US Offices: 10:00 AM - 3:00 PM local time
+    UK Office: 10:00 - 15:00 GMT (note: clocks change twice yearly)
+    Germany: [Subject to Arbeitszeitgesetz and works council - typically 10:00-15:00]
+    France: [Subject to 35-hour week rules and RTT - core hours may not apply]
+    Singapore: 10:00 - 16:00 SGT
+    Japan: [Consultation with labor standards inspector pending]
+
+9.2 Right to Disconnect:
+    - France: Statutory right per El Khomri law (Code du travail L.2242-17)
+    - Portugal: Applicable per Labor Code amendments
+    - Other jurisdictions: Company courtesy policy applies (not legally binding)
+
+    [TEXT MISSING - Page 4 of original document not scanned]
+
+===============================================================================
+SECTION 10: EQUIPMENT AND EXPENSES (Incomplete)
+===============================================================================
+
+10.1 Company-provided equipment:
+     - Laptop computer
+     - [Additional items TBD per regional budget approval]
+
+10.2 Home office stipend:
+     US: $500 one-time + $50/month
+     UK: GBP 400 one-time + [monthly amount TBD]
+     Germany: EUR [AMOUNT PENDING - works council input required]
+     France: EUR 550 one-time + subject to URSSAF guidelines
+     Asia-Pacific: [Regional policy to follow]
+
+10.3 Expense reimbursement:
+     [See existing T&E policy - integration pending]
+
+===============================================================================
+SECTION 11: DATA SECURITY AND COMPLIANCE
+===============================================================================
+
+[CRITICAL SECTION - Requires review by:]
+- Chief Information Security Officer
+- Data Protection Officer (EU/UK)
+- Legal (all jurisdictions)
+
+Placeholder text - DO NOT IMPLEMENT until security review complete:
+- VPN required for remote access
+- Company-approved devices only
+- [Additional requirements TBD]
+
+GDPR COMPLIANCE NOTE:
+Monitoring of remote workers must comply with GDPR Article 6 (lawful basis),
+Article 13 (transparency), and local data protection requirements.
+Employee monitoring disclosure required before implementation.
+
+===============================================================================
+APPENDIX A: SUPERSEDED POLICIES
+===============================================================================
+
+This unified policy replaces:
+- US Remote Work Policy v3.2 (2022)
+- UK Flexible Working Policy (2021)
+- Germany Homeoffice Regelung (2023)
+- [France policy - never formalized]
+- [APAC - no prior formal policy existed]
+
+===============================================================================
+APPROVAL STATUS
+===============================================================================
+
+[ ] General Counsel - PENDING REVIEW
+[ ] CHRO - Approved with comments (see attached)
+[ ] CFO - Pending budget confirmation for stipends
+[ ] CEO - Not yet submitted
+[ ] Regional HR Directors - Partial approval (3 of 6)
+[ ] Works Council (Germany) - Consultation in progress
+[ ] CSE (France) - Not yet consulted
+[ ] UK Employee Forum - Consultation scheduled
+
+Target final approval: [DATE TO BE DETERMINED]
+
+===============================================================================
+DOCUMENT CONTROL
+===============================================================================
+
+Document Status: DRAFT - NOT FOR DISTRIBUTION
+Classification: Internal - HR Confidential
+Prepared By: Global HR Policy Team
+Last Updated: 2024-12-01
+Next Review: Upon finalization, then annually

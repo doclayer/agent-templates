@@ -1,0 +1,188 @@
+{
+  "document_type": "ehic",
+  "card_type": "GHIC",
+
+  "card_info": {
+    "issuing_country": "UK",
+    "issuing_country_name": "United Kingdom",
+    "issuing_institution": "NHS Business Services Authority",
+    "institution_code": null,
+    "card_number": "GHIC-UK-2024-1234567890",
+    "issue_date": "2024-01-15",
+    "expiry_date": "2028-12-31"
+  },
+
+  "cardholder_info": {
+    "surname": "O'Connor-Kowalski",
+    "given_names": "Anna Marie",
+    "maiden_name": "Kowalski",
+    "date_of_birth": "1968-11-??",
+    "date_of_birth_note": "Day of birth partially obscured by scratch on card",
+    "personal_id": "NHS 943 721 8042",
+    "card_number_personal": "GHIC-UK-2024-1234567890"
+  },
+
+  "name_history": {
+    "birth_name": "Anna Marie Kowalski",
+    "married_name": "O'Connor-Kowalski (2010)",
+    "note": "NHS records may show either name depending on registration date"
+  },
+
+  "citizenship_info": {
+    "current_citizenship": "British",
+    "naturalized": true,
+    "naturalization_year": 2015,
+    "original_citizenship": "Polish"
+  },
+
+  "institution_details": {
+    "field_3_1": "NHS",
+    "field_3_2": "Not applicable for UK GHIC",
+    "field_3_3": "GHIC-UK-2024-1234567890"
+  },
+
+  "validity": {
+    "valid_from": "2024-01-15",
+    "valid_until": "2028-12-31",
+    "is_expired": false,
+    "days_until_expiry": 1823
+  },
+
+  "coverage_info": {
+    "coverage_type": "State-provided healthcare",
+    "covers_eu_eea": true,
+    "covers_switzerland": true,
+    "covers_uk": false,
+    "treatment_types": [
+      "Medically necessary treatment during temporary stay",
+      "Pre-existing conditions",
+      "Emergency care"
+    ],
+    "limitations": [
+      "NOT valid for private healthcare",
+      "May need to pay upfront and claim reimbursement",
+      "Some EU countries may not accept GHIC at all facilities",
+      "Does not cover repatriation costs"
+    ]
+  },
+
+  "valid_countries": {
+    "eu_countries": [
+      "Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czech Republic",
+      "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary",
+      "Ireland", "Italy", "Latvia", "Lithuania", "Luxembourg", "Malta",
+      "Netherlands", "Poland", "Portugal", "Romania", "Slovakia", "Slovenia",
+      "Spain", "Sweden"
+    ],
+    "eea_efta_countries": ["Norway", "Iceland", "Liechtenstein", "Switzerland"]
+  },
+
+  "country_specific_notes": [
+    {
+      "country": "Spain",
+      "note": "S1 form may be required for longer stays"
+    },
+    {
+      "country": "France",
+      "note": "Must present at CPAM office for reimbursement"
+    },
+    {
+      "country": "Germany",
+      "note": "May need to pay 10% co-payment"
+    },
+    {
+      "country": "Switzerland",
+      "note": "High co-payments apply, travel insurance recommended"
+    }
+  ],
+
+  "issuing_country_details": {
+    "country_code": "UK",
+    "eu_member": false,
+    "eea_member": false,
+    "efta_member": false,
+    "post_brexit": true
+  },
+
+  "card_visual": {
+    "has_eu_flag": false,
+    "has_uk_flag": true,
+    "has_chip": false,
+    "card_color": "Standard GHIC design",
+    "language_on_card": "English",
+    "has_mrz": true,
+    "has_holographic_feature": true
+  },
+
+  "ghic_specific": {
+    "is_ghic": true,
+    "uk_issued": true,
+    "nhs_number": "943 721 8042",
+    "post_brexit_card": true
+  },
+
+  "prior_ehic_info": {
+    "had_prior_ehic": true,
+    "prior_card_number": "80826000000943721804?",
+    "prior_expiry_date": "2021-03-31",
+    "prior_status": "Expired during Brexit transition",
+    "prior_issuing_body": "NHS Business Services Authority",
+    "transition_notes": [
+      "Cardholder applied for GHIC during EHIC-to-GHIC transition",
+      "Some delays in processing during 2021"
+    ],
+    "provisional_replacement_certificate": {
+      "issued": true,
+      "prc_number": "PRC-2021-AUG-12345",
+      "reason": "Emergency travel during transition period"
+    }
+  },
+
+  "family_members": [
+    {
+      "name": "Patrick O'Connor",
+      "relationship": "Spouse",
+      "card_number": "GHIC-UK-2024-9876543210"
+    },
+    {
+      "name": "Maja O'Connor",
+      "relationship": "Dependent",
+      "date_of_birth": "2012",
+      "card_number": "GHIC-UK-2024-1122334455"
+    }
+  ],
+
+  "claims_info": {
+    "claims_address": "NHS Overseas Healthcare Services, NHSBSA, Bridge House, Newcastle upon Tyne, NE1 6SN",
+    "claim_deadline": "12 months from treatment",
+    "processing_time": "8-12 weeks (may be longer for complex claims)",
+    "claim_form_url": "www.nhsbsa.nhs.uk/overseas-healthcare"
+  },
+
+  "contact_info": {
+    "service_helpline": "+44 191 218 1999",
+    "online_portal": "www.ghic.org.uk / www.nhs.uk/using-the-nhs/ghic",
+    "emergency_abroad": "+44 191 218 1999"
+  },
+
+  "issuing_authority_address": {
+    "organization": "NHS Business Services Authority - GHIC Team",
+    "address": "Bridge House, 152 Pilgrim Street, Newcastle upon Tyne, NE1 6SN, United Kingdom"
+  },
+
+  "data_quality_issues": {
+    "partially_obscured_fields": [
+      "Date of birth - day partially obscured by scratch"
+    ],
+    "verification_note": "Verify date with NHS portal"
+  },
+
+  "validation": {
+    "card_format_valid": true,
+    "expiry_date_valid": true,
+    "issuing_country_recognized": true,
+    "all_required_fields_present": false,
+    "date_partially_obscured": true,
+    "travel_insurance_warning": "GHIC does NOT replace travel insurance"
+  }
+}

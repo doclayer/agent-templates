@@ -1,0 +1,336 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Verification of Employment (Form 1005)",
+  "description": "Schema for extracted VOE data from Fannie Mae Form 1005",
+  "type": "object",
+  "required": [
+    "document_type",
+    "applicant",
+    "employer",
+    "employment_details"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1005_voe",
+      "description": "Document type"
+    },
+    "verification_type": {
+      "type": "string",
+      "enum": [
+        "current",
+        "previous"
+      ],
+      "description": "Verification type"
+    },
+    "lender_info": {
+      "type": "object",
+      "properties": {
+        "lender_name": {
+          "type": "string",
+          "description": "Lender name"
+        },
+        "lender_address": {
+          "type": "string",
+          "description": "Lender address"
+        },
+        "loan_number": {
+          "type": "string",
+          "description": "Loan number"
+        }
+      },
+      "description": "Lender info"
+    },
+    "applicant": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "ssn": {
+          "type": "string",
+          "description": "Ssn"
+        },
+        "signature_authorization": {
+          "type": "boolean",
+          "description": "Signature authorization"
+        },
+        "authorization_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Authorization date"
+        }
+      },
+      "description": "Applicant"
+    },
+    "employer": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "fax": {
+          "type": "string",
+          "description": "Fax"
+        },
+        "contact_name": {
+          "type": "string",
+          "description": "Contact name"
+        },
+        "contact_title": {
+          "type": "string",
+          "description": "Contact title"
+        }
+      },
+      "description": "Employer"
+    },
+    "employment_details": {
+      "type": "object",
+      "properties": {
+        "currently_employed": {
+          "type": "boolean",
+          "description": "Currently employed"
+        },
+        "employment_date_start": {
+          "type": "string",
+          "format": "date",
+          "description": "Employment date start"
+        },
+        "employment_date_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Employment date end"
+        },
+        "position_title": {
+          "type": "string",
+          "description": "Position title"
+        },
+        "employment_type": {
+          "type": "string",
+          "enum": [
+            "full_time",
+            "part_time",
+            "seasonal",
+            "contract"
+          ],
+          "description": "Employment type"
+        }
+      },
+      "description": "Employment details"
+    },
+    "current_income": {
+      "type": "object",
+      "properties": {
+        "pay_frequency": {
+          "type": "string",
+          "description": "Pay frequency"
+        },
+        "current_gross_base": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "period": {
+              "type": "string",
+              "description": "Period"
+            }
+          },
+          "description": "Current gross base"
+        },
+        "year_to_date_earnings": {
+          "type": "object",
+          "properties": {
+            "base_earnings": {
+              "type": "string",
+              "description": "Base earnings"
+            },
+            "overtime": {
+              "type": "string",
+              "description": "Overtime"
+            },
+            "commissions": {
+              "type": "string",
+              "description": "Commissions"
+            },
+            "bonus": {
+              "type": "string",
+              "description": "Bonus"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Year to date earnings"
+        },
+        "prior_year_1": {
+          "type": "object",
+          "properties": {
+            "year": {
+              "type": "string",
+              "description": "Year"
+            },
+            "base_earnings": {
+              "type": "string",
+              "description": "Base earnings"
+            },
+            "overtime": {
+              "type": "string",
+              "description": "Overtime"
+            },
+            "commissions": {
+              "type": "string",
+              "description": "Commissions"
+            },
+            "bonus": {
+              "type": "string",
+              "description": "Bonus"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Prior year 1"
+        },
+        "prior_year_2": {
+          "type": "object",
+          "properties": {
+            "year": {
+              "type": "string",
+              "description": "Year"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Prior year 2"
+        }
+      },
+      "description": "Current income"
+    },
+    "probability_continued_employment": {
+      "type": "object",
+      "properties": {
+        "good": {
+          "type": "boolean",
+          "description": "Good"
+        },
+        "undetermined": {
+          "type": "boolean",
+          "description": "Undetermined"
+        },
+        "unlikely": {
+          "type": "boolean",
+          "description": "Unlikely"
+        },
+        "comments": {
+          "type": "string",
+          "description": "Comments"
+        }
+      },
+      "description": "Probability continued employment"
+    },
+    "additional_information": {
+      "type": "object",
+      "properties": {
+        "date_of_next_pay_increase": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of next pay increase"
+        },
+        "amount_of_next_increase": {
+          "type": "string",
+          "description": "Amount of next increase"
+        }
+      },
+      "description": "Additional information"
+    },
+    "employer_certification": {
+      "type": "object",
+      "properties": {
+        "completed_by": {
+          "type": "string",
+          "description": "Completed by"
+        },
+        "title": {
+          "type": "string",
+          "description": "Title"
+        },
+        "signature_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signature date"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "description": "Email"
+        }
+      },
+      "description": "Employer certification"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "employer_signed": {
+          "type": "boolean",
+          "description": "Employer signed"
+        },
+        "dates_verified": {
+          "type": "boolean",
+          "description": "Dates verified"
+        },
+        "income_verified": {
+          "type": "boolean",
+          "description": "Income verified"
+        },
+        "current_employment_confirmed": {
+          "type": "boolean",
+          "description": "Current employment confirmed"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

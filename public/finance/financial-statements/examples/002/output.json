@@ -1,0 +1,83 @@
+{
+  "document_type": "financial_statements",
+  "statement_type": "income_statement",
+  "reporting_standard": "GAAP",
+  "period_end": "2024-09-30",
+  "period_type": "Quarterly",
+  "comparative_periods": true,
+  "entity_info": {
+    "company_name": "Pinnacle Systems Corporation",
+    "reporting_currency": "USD"
+  },
+  "income_statement": {
+    "period_start": "2024-07-01",
+    "period_end": "2024-09-30",
+    "revenue": {
+      "product_revenue": "$425,000,000",
+      "service_revenue": "$175,000,000",
+      "net_revenue": "$600,000,000",
+      "revenue_breakdown": [
+        {"segment": "Product", "amount": "$425,000,000"},
+        {"segment": "Service", "amount": "$175,000,000"}
+      ]
+    },
+    "cost_of_revenue": {
+      "cost_of_products": "$212,500,000",
+      "cost_of_services": "$70,000,000",
+      "total_cost_of_revenue": "$282,500,000"
+    },
+    "gross_profit": "$317,500,000",
+    "operating_expenses": {
+      "research_development": "$72,000,000",
+      "selling_general_admin": "$132,000,000",
+      "depreciation_amortization": "$18,000,000",
+      "total_operating_expenses": "$222,000,000"
+    },
+    "operating_income": "$95,500,000",
+    "other_income_expense": {
+      "interest_income": "$3,500,000",
+      "interest_expense": "($8,500,000)",
+      "other_income": "$1,200,000",
+      "total_other_income_expense": "($3,800,000)"
+    },
+    "income_before_taxes": "$91,700,000",
+    "income_tax_expense": "$22,925,000",
+    "net_income": "$68,775,000",
+    "earnings_per_share": {
+      "basic_eps": "$1.38",
+      "diluted_eps": "$1.35",
+      "weighted_avg_shares_basic": "50,000,000",
+      "weighted_avg_shares_diluted": "51,000,000"
+    }
+  },
+  "prior_period": {
+    "period_end": "2023-09-30",
+    "net_revenue": "$540,000,000",
+    "gross_profit": "$274,700,000",
+    "operating_income": "$76,700,000",
+    "net_income": "$53,325,000",
+    "basic_eps": "$1.10",
+    "diluted_eps": "$1.07"
+  },
+  "year_over_year_change": {
+    "revenue_growth": "11.1%",
+    "gross_profit_growth": "15.6%",
+    "operating_income_growth": "24.5%",
+    "net_income_growth": "29.0%",
+    "eps_growth": "25.5%"
+  },
+  "key_metrics": {
+    "gross_margin": "52.9%",
+    "operating_margin": "15.9%",
+    "net_margin": "11.5%",
+    "effective_tax_rate": "25.0%",
+    "ebitda": "$113,500,000",
+    "ebitda_margin": "18.9%",
+    "free_cash_flow": "$85,200,000"
+  },
+  "validation": {
+    "income_statement_foots": true,
+    "gross_profit_calculation_correct": true,
+    "eps_calculation_verified": true
+  }
+}

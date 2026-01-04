@@ -1,0 +1,15 @@
+References
+
+Anderson, M. J., & Thompson, R. K. (2023). Deep learning approaches for medical image segmentation: A comprehensive review. Journal of Medical Imaging and Analysis, 45(3), 234-267. https://doi.org/10.1016/j.jmia.2023.04.012
+
+Chen, L., Williams, S., & Patel, N. (2022). Transformer architectures for time series forecasting. In Proceedings of the 36th Conference on Neural Information Processing Systems (NeurIPS 2022) (pp. 1456-1469). Curran Associates.
+
+Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep learning. MIT Press.
+
+Harrison, K. M. (2024). Federated learning in healthcare: Privacy-preserving machine learning for clinical applications (Doctoral dissertation). Stanford University.
+
+Johnson, R., et al. (2023). Attention mechanisms in natural language processing. arXiv preprint arXiv:2303.08774.
+
+Martinez, S. A. (2021). Statistical methods for genomic data analysis. In P. Roberts & Q. Zhang (Eds.), Handbook of computational biology (3rd ed., pp. 45-89). Springer.
+
+World Health Organization. (2023, November 15). Global health statistics 2023. Retrieved December 1, 2023, from https://www.who.int/data/global-health-statistics

@@ -1,0 +1,176 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Keyword Cluster Generator",
+  "description": "Keyword Cluster Generator: Group keyword list into topical clusters.",
+  "type": "object",
+  "properties": {
+    "clusters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the keyword cluster"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of keywords in this cluster"
+          },
+          "intent": {
+            "type": "string",
+            "description": "Search intent (commercial, informational, transactional)"
+          },
+          "volume": {
+            "type": "integer",
+            "description": "Combined search volume for the cluster"
+          },
+          "difficulty_avg": {
+            "type": "integer",
+            "description": "Average keyword difficulty score"
+          },
+          "pillar_potential": {
+            "type": "boolean",
+            "description": "Whether this cluster has pillar content potential"
+          },
+          "category_mapping": {
+            "type": "string",
+            "description": "Suggested category mapping for the cluster"
+          }
+        }
+      },
+      "description": "Array of keyword clusters"
+    },
+    "total_keywords": {
+      "type": "integer",
+      "description": "Total number of keywords analyzed"
+    },
+    "total_clusters": {
+      "type": "integer",
+      "description": "Total number of clusters created"
+    },
+    "primary_cluster": {
+      "type": "string",
+      "description": "Name of the primary/highest-volume cluster"
+    },
+    "pillar_opportunities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Suggested pillar content opportunities"
+    },
+    "cannibalization_risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "keyword": {
+            "type": "string",
+            "description": "Keyword at risk of cannibalization"
+          },
+          "clusters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Clusters that may cannibalize each other"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommendation to avoid cannibalization"
+          }
+        }
+      },
+      "description": "Identified keyword cannibalization risks"
+    },
+    "content_recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cluster": {
+            "type": "string",
+            "description": "Cluster name"
+          },
+          "action": {
+            "type": "string",
+            "description": "Recommended action"
+          },
+          "priority": {
+            "type": "string",
+            "description": "Priority level (high, medium, low)"
+          }
+        }
+      },
+      "description": "Content recommendations for clusters"
+    },
+    "source": {
+      "type": "string",
+      "description": "Data source for keyword analysis (e.g., Ahrefs, SEMrush)"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Date of the keyword analysis"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of document (keyword_cluster_analysis)"
+    },
+    "cluster_1_name": {
+      "type": "string",
+      "description": "Legacy: Name of cluster 1"
+    },
+    "cluster_1_keywords": {
+      "type": "string",
+      "description": "Legacy: Keywords in cluster 1"
+    },
+    "cluster_1_intent": {
+      "type": "string",
+      "description": "Legacy: Intent of cluster 1"
+    },
+    "cluster_2_name": {
+      "type": "string",
+      "description": "Legacy: Name of cluster 2"
+    },
+    "cluster_2_keywords": {
+      "type": "string",
+      "description": "Legacy: Keywords in cluster 2"
+    },
+    "cluster_2_intent": {
+      "type": "string",
+      "description": "Legacy: Intent of cluster 2"
+    },
+    "cluster_3_name": {
+      "type": "string",
+      "description": "Legacy: Name of cluster 3"
+    },
+    "cluster_3_keywords": {
+      "type": "string",
+      "description": "Legacy: Keywords in cluster 3"
+    },
+    "cluster_3_intent": {
+      "type": "string",
+      "description": "Legacy: Intent of cluster 3"
+    },
+    "cluster_4_name": {
+      "type": "string",
+      "description": "Legacy: Name of cluster 4"
+    },
+    "cluster_4_keywords": {
+      "type": "string",
+      "description": "Legacy: Keywords in cluster 4"
+    },
+    "cluster_4_intent": {
+      "type": "string",
+      "description": "Legacy: Intent of cluster 4"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

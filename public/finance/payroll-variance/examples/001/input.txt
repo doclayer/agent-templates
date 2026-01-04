@@ -1,0 +1,59 @@
+ACME TECHNOLOGIES INC.
+PAYROLL VARIANCE REPORT
+Period: February 2025 vs January 2025
+
+================================================================================
+SUMMARY
+================================================================================
+
+                          February 2025    January 2025    Variance
+                          -------------    ------------    --------
+Total Gross Payroll       $892,500.00      $785,000.00    +$107,500.00
+Total Employees                   45               40           +5
+Average per Employee       $19,833.33       $19,625.00       +$208.33
+
+VARIANCE PERCENTAGE: +13.69%
+
+** ALERT: Variance exceeds 10% threshold **
+
+================================================================================
+VARIANCE ANALYSIS
+================================================================================
+
+HEADCOUNT CHANGES:
+- New Hires: 5 employees
+  - 2 Senior Engineers (avg $12,500/mo each)
+  - 2 Sales Representatives (avg $8,000/mo each)
+  - 1 Marketing Manager ($10,500/mo)
+
+- Terminations: 0
+
+COMPENSATION CHANGES:
+- Annual merit increases effective Feb 1: 3% across the board
+  - Affected: 40 employees
+  - Total impact: +$23,550.00
+
+- Promotion adjustments: 2 employees
+  - Software Engineer to Senior: +$2,500/mo
+  - Sales Rep to Sales Manager: +$3,000/mo
+
+OVERTIME:
+- January overtime: $12,000
+- February overtime: $8,500
+- Variance: -$3,500 (due to project completion)
+
+================================================================================
+BREAKDOWN BY PAY TYPE
+================================================================================
+
+                          February 2025    January 2025    Variance      %
+Regular Wages             $765,000.00      $680,000.00    +$85,000.00  +12.5%
+Overtime                    $8,500.00       $12,000.00     -$3,500.00  -29.2%
+Bonuses                    $45,000.00       $35,000.00    +$10,000.00  +28.6%
+Commissions                $74,000.00       $58,000.00    +$16,000.00  +27.6%
+                          -----------      -----------    -----------
+TOTAL                     $892,500.00      $785,000.00   +$107,500.00  +13.7%
+
+Report Generated: March 1, 2025
+Prepared by: HR Payroll Department
+Approved by: CFO Sarah Mitchell

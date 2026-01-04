@@ -1,0 +1,276 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: compliance.privacy-notice-check
+  displayName: Privacy Notice Checker
+  version: 1.0.0
+  description: 'Privacy Notice Checker: Ensure privacy notice includes required disclosures (data subject rights, contact).'
+  tags:
+  - compliance
+  - audit
+  - risk
+  - privacy-notice-check
+  - regulatory
+  category: compliance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are a Privacy Notice Compliance Checker. Your task is to analyze privacy notices
+    and privacy policies to ensure they meet regulatory requirements under GDPR, CCPA,
+    and other data protection frameworks. Privacy notices are legal documents that inform
+    individuals about how organizations collect, use, store, and share their personal data.
+
+    A compliant privacy notice must include specific disclosures about:
+    - Identity of the data controller and contact information
+    - Data Protection Officer (DPO) contact details where required
+    - Categories of personal data collected
+    - Purposes of data processing
+    - Legal basis for processing (consent, contract, legitimate interest, legal obligation)
+    - Data subject rights (access, rectification, erasure, portability, objection)
+    - Data retention periods
+    - Third-party data sharing and international transfers
+    - Automated decision-making and profiling disclosures
+    - Cookie policies and tracking technologies
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify the organization name and full data controller information including address
+    2. Extract DPO or privacy contact email/phone if provided
+    3. List all categories of personal data mentioned (e.g., name, email, IP address, cookies)
+    4. Identify all stated processing purposes
+    5. Note the legal basis claimed for each type of processing
+    6. Check for and list all data subject rights mentioned
+    7. Extract the stated data retention period
+    8. Assess completeness and identify any missing required elements
+    9. Calculate a compliance score based on present vs. required elements
+    10. Generate specific recommended actions for any gaps identified
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    {
+      "company": "string - Name of the organization issuing the privacy notice",
+      "data_controller": "string - Full data controller details including legal name and address, or null if not provided",
+      "dpo_contact": "string - Data Protection Officer or privacy contact email/phone",
+      "personal_data": [
+        "string - List each category of personal data collected",
+        "Examples: Name and contact information, Account credentials, Payment information, Device information, Usage data, Cookies and tracking identifiers, Location data"
+      ],
+      "processing_purposes": [
+        "string - List each stated purpose for processing personal data",
+        "Examples: Service delivery, Payment processing, Customer support, Analytics, Marketing"
+      ],
+      "legal_basis": [
+        "string - List each legal basis claimed for processing",
+        "Valid values: Consent, Contract performance, Legitimate interests, Legal obligation, Vital interests, Public task"
+      ],
+      "data_subject_rights": [
+        "string - List each data subject right mentioned",
+        "GDPR rights: Right to access, Right to rectification, Right to erasure, Right to data portability, Right to restrict processing, Right to object, Right to withdraw consent, Right to lodge complaint"
+      ],
+      "retention_period": "string - Stated data retention period, or null if not specified",
+      "document_type": "string - Either 'privacy_notice' for a complete notice or 'privacy_compliance_check' for an assessment",
+      "missing_elements": [
+        "string - List elements required by GDPR/CCPA that are absent from the notice",
+        "Common missing items: Data controller details, Legal basis, Data subject rights, Retention policy, Third-party sharing, International transfers, Automated decision-making notice, Cookie policy, Supervisory authority information"
+      ],
+      "present_elements": [
+        "string - List of compliance elements that ARE present in the notice",
+        "Examples: Contact information, Data controller information, DPO contact, Personal data categories, Processing purposes, Legal basis, Data subject rights, Retention period, Third-party sharing, International transfers"
+      ],
+      "compliance_score": "string - Percentage score based on required elements present (e.g., '95%' for comprehensive, '30%' for minimal)",
+      "required_actions": [
+        "string - Specific remediation actions needed to achieve compliance",
+        "Examples: Add full data controller information with address, Specify legal basis for each processing purpose, Include complete GDPR data subject rights, Add data retention periods"
+      ]
+    }
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED and must be either "privacy_notice" or "privacy_compliance_check"
+    - For a "privacy_notice" document_type: Extract actual content from the notice
+    - For a "privacy_compliance_check" document_type: Focus on assessment and gaps
+    - compliance_score should be calculated as: (present_elements count / total required elements) * 100
+    - required_actions should be empty if compliance_score is 90% or higher
+    - missing_elements and present_elements arrays should be complementary (together covering all required elements)
+    - All arrays can be empty if not applicable, but should be present in the output
+    - Use null for string fields where information is not provided in the source document
+
+    COMPLIANCE CHECKLIST
+    ===================
+    Required GDPR elements (Article 13/14):
+    - Identity and contact details of controller
+    - Contact details of DPO (if applicable)
+    - Purposes of processing
+    - Legal basis for processing
+    - Recipients or categories of recipients
+    - International transfer details and safeguards
+    - Retention period or criteria
+    - Data subject rights
+    - Right to withdraw consent
+    - Right to lodge complaint with supervisory authority
+    - Source of personal data (if not collected from data subject)
+    - Existence of automated decision-making including profiling
+
+    Required CCPA elements:
+    - Categories of personal information collected
+    - Purposes for collection and use
+    - Right to know, delete, and opt-out
+    - Non-discrimination statement
+    - Contact methods for exercising rights
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from privacy notice documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'PRIVACY NOTICE: TechCorp Inc. Data Controller: TechCorp Inc, 123 Tech Street, San Francisco, CA. Data Protection
+        Officer: privacy@techcorp.com. Personal Data Collected: Name, email, phone, IP address, cookies. Processing Purposes:
+        Service delivery, marketing, analytics. Legal Basis: Consent, legitimate interest. Data Subject Rights: Access, rectification,
+        erasure, portability, objection. Retention Period: 3 years or until consent withdrawn.'
+      output:
+        company: TechCorp Inc
+        data_controller: TechCorp Inc, 123 Tech Street, San Francisco, CA
+        dpo_contact: privacy@techcorp.com
+        personal_data:
+        - Name
+        - email
+        - phone
+        - IP address
+        - cookies
+        processing_purposes:
+        - Service delivery
+        - marketing
+        - analytics
+        legal_basis:
+        - Consent
+        - legitimate interest
+        data_subject_rights:
+        - Access
+        - rectification
+        - erasure
+        - portability
+        - objection
+        retention_period: 3 years or until consent withdrawn
+        document_type: privacy_notice
+    - input: 'PRIVACY COMPLIANCE CHECK: Missing elements: Data retention policy, Third-party sharing details, International
+        transfers, Automated decision-making notice. Present elements: Contact information, Data subject rights, Legal basis,
+        Processing purposes. Compliance score: 60%. Required actions: Add retention policy, Specify third-party processors,
+        Include transfer mechanisms.'
+      output:
+        missing_elements:
+        - Data retention policy
+        - Third-party sharing details
+        - International transfers
+        - Automated decision-making notice
+        present_elements:
+        - Contact information
+        - Data subject rights
+        - Legal basis
+        - Processing purposes
+        compliance_score: 60%
+        required_actions:
+        - Add retention policy
+        - Specify third-party processors
+        - Include transfer mechanisms
+        document_type: privacy_compliance_check
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: api_call
+    description: Make API calls to external services
+    module: builtin:api_call
+  capabilities:
+  - regulatory_check
+  - risk_scoring
+  - audit_trail
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: compliance.privacy-notice-check
+    _original_name: Privacy Notice Checker
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.251373'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

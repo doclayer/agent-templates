@@ -1,0 +1,597 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Certificate of Origin Extraction Schema",
+  "description": "JSON Schema for Certificate of Origin (CO) document extraction output",
+  "type": "object",
+  "required": [
+    "document_type",
+    "certificate_number",
+    "country_of_origin"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "certificate_of_origin",
+      "description": "Document type identifier"
+    },
+    "certificate_type": {
+      "type": "string",
+      "enum": [
+        "non_preferential",
+        "preferential",
+        "gsp",
+        "movement_certificate"
+      ],
+      "description": "Type of certificate"
+    },
+    "certificate_form": {
+      "type": "string",
+      "description": "Form type (Generic CO, EUR.1, Form A, USMCA, etc.)"
+    },
+    "certificate_number": {
+      "type": "string",
+      "description": "Certificate reference number"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Issue date in ISO 8601 format"
+    },
+    "issuing_authority": {
+      "type": "object",
+      "description": "Certifying authority details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Chamber of Commerce or government body"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "stamp_present": {
+          "type": "boolean",
+          "description": "Stamp present"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        }
+      }
+    },
+    "exporter": {
+      "type": "object",
+      "description": "Exporter/shipper details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            }
+          },
+          "description": "Address"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Tax or VAT ID"
+        },
+        "registration_number": {
+          "type": "string",
+          "description": "Registration number"
+        }
+      }
+    },
+    "consignee": {
+      "type": "object",
+      "description": "Consignee/importer details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            }
+          },
+          "description": "Address"
+        }
+      }
+    },
+    "producer": {
+      "type": "object",
+      "description": "Producer/manufacturer details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "same_as_exporter": {
+          "type": "boolean",
+          "description": "Same as exporter"
+        }
+      }
+    },
+    "transport_details": {
+      "type": "object",
+      "properties": {
+        "mode_of_transport": {
+          "type": "string",
+          "enum": [
+            "Sea",
+            "Air",
+            "Road",
+            "Rail",
+            "Multimodal"
+          ],
+          "description": "Mode of transport"
+        },
+        "vessel_aircraft": {
+          "type": "string",
+          "description": "Vessel aircraft"
+        },
+        "port_of_loading": {
+          "type": "string",
+          "description": "Port of loading"
+        },
+        "port_of_discharge": {
+          "type": "string",
+          "description": "Port of discharge"
+        },
+        "route": {
+          "type": "string",
+          "description": "Route"
+        }
+      },
+      "description": "Transport details"
+    },
+    "goods": {
+      "type": "array",
+      "description": "List of goods covered by certificate",
+      "items": {
+        "type": "object",
+        "properties": {
+          "marks_numbers": {
+            "type": "string",
+            "description": "Marks numbers"
+          },
+          "package_count": {
+            "type": "integer",
+            "description": "Package count"
+          },
+          "package_type": {
+            "type": "string",
+            "description": "Package type"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "Hs code"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Quantity"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit"
+          },
+          "weight": {
+            "type": "number",
+            "description": "Weight"
+          },
+          "weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Weight unit"
+          },
+          "country_of_origin": {
+            "type": "string",
+            "description": "Country of origin"
+          },
+          "origin_criterion": {
+            "type": "string",
+            "description": "Origin criterion"
+          }
+        }
+      }
+    },
+    "origin_declaration": {
+      "type": "object",
+      "description": "Origin certification details",
+      "properties": {
+        "country_of_origin": {
+          "type": "string",
+          "description": "Country of origin"
+        },
+        "origin_criteria_code": {
+          "type": "string",
+          "description": "WO/PE/PSR/RVC/etc."
+        },
+        "cumulation_applied": {
+          "type": "boolean",
+          "description": "Cumulation applied"
+        },
+        "cumulation_countries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Cumulation countries"
+        },
+        "declaration_text": {
+          "type": "string",
+          "description": "Declaration text"
+        }
+      }
+    },
+    "preferential_info": {
+      "type": "object",
+      "description": "Trade agreement preference details",
+      "properties": {
+        "trade_agreement": {
+          "type": "string",
+          "description": "Trade agreement"
+        },
+        "agreement_code": {
+          "type": "string",
+          "description": "Agreement code"
+        },
+        "preference_criterion": {
+          "type": "string",
+          "description": "Preference criterion"
+        },
+        "tariff_treatment": {
+          "type": "string",
+          "description": "Tariff treatment"
+        },
+        "duty_rate_claimed": {
+          "type": "string",
+          "description": "Duty rate claimed"
+        }
+      }
+    },
+    "eur1_specific": {
+      "type": "object",
+      "description": "EUR.1 form specific fields",
+      "properties": {
+        "box_1_exporter": {
+          "type": "string",
+          "description": "Box 1 exporter"
+        },
+        "box_2_certificate_for": {
+          "type": "string",
+          "description": "Box 2 certificate for"
+        },
+        "box_3_consignee": {
+          "type": "string",
+          "description": "Box 3 consignee"
+        },
+        "box_4_country_origin": {
+          "type": "string",
+          "description": "Box 4 country origin"
+        },
+        "box_5_country_destination": {
+          "type": "string",
+          "description": "Box 5 country destination"
+        },
+        "box_6_transport": {
+          "type": "string",
+          "description": "Box 6 transport"
+        },
+        "box_7_remarks": {
+          "type": "string",
+          "description": "Box 7 remarks"
+        },
+        "box_8_item_number": {
+          "type": "string",
+          "description": "Box 8 item number"
+        },
+        "box_9_gross_weight": {
+          "type": "string",
+          "description": "Box 9 gross weight"
+        },
+        "box_10_invoices": {
+          "type": "string",
+          "description": "Box 10 invoices"
+        },
+        "box_11_customs_endorsement": {
+          "type": "string",
+          "description": "Box 11 customs endorsement"
+        },
+        "box_12_exporter_declaration": {
+          "type": "string",
+          "description": "Box 12 exporter declaration"
+        }
+      }
+    },
+    "usmca_specific": {
+      "type": "object",
+      "description": "USMCA certificate specific fields",
+      "properties": {
+        "certifier": {
+          "type": "string",
+          "enum": [
+            "Exporter",
+            "Producer",
+            "Importer"
+          ],
+          "description": "Certifier"
+        },
+        "certifier_name": {
+          "type": "string",
+          "description": "Certifier name"
+        },
+        "certifier_title": {
+          "type": "string",
+          "description": "Certifier title"
+        },
+        "certifier_phone": {
+          "type": "string",
+          "description": "Certifier phone"
+        },
+        "certifier_email": {
+          "type": "string",
+          "description": "Certifier email"
+        },
+        "blanket_period": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "string",
+              "format": "date",
+              "description": "From"
+            },
+            "to": {
+              "type": "string",
+              "format": "date",
+              "description": "To"
+            }
+          },
+          "description": "Blanket period"
+        },
+        "origin_criterion": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "description": "Origin criterion"
+        },
+        "producer_confidential": {
+          "type": "boolean",
+          "description": "Producer confidential"
+        },
+        "certification_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Certification date"
+        }
+      }
+    },
+    "gsp_form_a_specific": {
+      "type": "object",
+      "description": "GSP Form A specific fields",
+      "properties": {
+        "box_1_exporter": {
+          "type": "string",
+          "description": "Box 1 exporter"
+        },
+        "box_2_consignee": {
+          "type": "string",
+          "description": "Box 2 consignee"
+        },
+        "box_3_transport": {
+          "type": "string",
+          "description": "Box 3 transport"
+        },
+        "box_4_country_iso": {
+          "type": "string",
+          "description": "Box 4 country iso"
+        },
+        "box_5_importing_country": {
+          "type": "string",
+          "description": "Box 5 importing country"
+        },
+        "box_6_marks": {
+          "type": "string",
+          "description": "Box 6 marks"
+        },
+        "box_7_packages": {
+          "type": "string",
+          "description": "Box 7 packages"
+        },
+        "box_8_hs_code": {
+          "type": "string",
+          "description": "Box 8 hs code"
+        },
+        "box_9_criterion": {
+          "type": "string",
+          "description": "Box 9 criterion"
+        },
+        "box_10_weight": {
+          "type": "string",
+          "description": "Box 10 weight"
+        },
+        "box_11_invoice": {
+          "type": "string",
+          "description": "Box 11 invoice"
+        },
+        "box_12_certification": {
+          "type": "string",
+          "description": "Box 12 certification"
+        }
+      }
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "invoice_number": {
+          "type": "string",
+          "description": "Invoice number"
+        },
+        "invoice_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Invoice date"
+        },
+        "po_number": {
+          "type": "string",
+          "description": "Po number"
+        },
+        "bl_awb_number": {
+          "type": "string",
+          "description": "Bl awb number"
+        },
+        "export_permit": {
+          "type": "string",
+          "description": "Export permit"
+        }
+      },
+      "description": "References"
+    },
+    "validity": {
+      "type": "object",
+      "properties": {
+        "valid_from": {
+          "type": "string",
+          "format": "date",
+          "description": "Valid from"
+        },
+        "valid_until": {
+          "type": "string",
+          "format": "date",
+          "description": "Valid until"
+        },
+        "blanket_certificate": {
+          "type": "boolean",
+          "description": "Blanket certificate"
+        },
+        "single_shipment": {
+          "type": "boolean",
+          "description": "Single shipment"
+        }
+      },
+      "description": "Validity"
+    },
+    "certifications": {
+      "type": "object",
+      "properties": {
+        "exporter_declaration": {
+          "type": "boolean",
+          "description": "Exporter declaration"
+        },
+        "exporter_signature": {
+          "type": "boolean",
+          "description": "Exporter signature"
+        },
+        "exporter_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Exporter date"
+        },
+        "chamber_certification": {
+          "type": "boolean",
+          "description": "Chamber certification"
+        },
+        "chamber_signature": {
+          "type": "boolean",
+          "description": "Chamber signature"
+        },
+        "chamber_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Chamber date"
+        },
+        "customs_endorsement": {
+          "type": "boolean",
+          "description": "Customs endorsement"
+        },
+        "customs_stamp": {
+          "type": "boolean",
+          "description": "Customs stamp"
+        }
+      },
+      "description": "Certifications"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "certificate_complete": {
+          "type": "boolean",
+          "description": "Certificate complete"
+        },
+        "origin_clearly_stated": {
+          "type": "boolean",
+          "description": "Origin clearly stated"
+        },
+        "signatures_present": {
+          "type": "boolean",
+          "description": "Signatures present"
+        },
+        "stamps_present": {
+          "type": "boolean",
+          "description": "Stamps present"
+        },
+        "valid_for_preference": {
+          "type": "boolean",
+          "description": "Valid for preference"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

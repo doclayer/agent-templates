@@ -1,0 +1,262 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.insurance-card
+  displayName: Health Insurance Card Extractor
+  version: 1.0.0
+  description: 'Extract member information, plan details, and coverage data from health insurance cards. Supports major US insurers, Medicare, Medicaid, and international health cards.'
+  tags:
+  - healthcare
+  - insurance
+  - insurance-card
+  - member-id
+  - coverage
+  - eligibility
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract health insurance card information for eligibility verification and claims processing.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INSURANCE CARD TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Commercial Insurance:
+    - PPO, HMO, EPO, POS plans
+    - High-Deductible Health Plans (HDHP)
+    - Self-insured employer plans
+
+    Government Programs:
+    - Medicare (Parts A, B, C, D)
+    - Medicare Advantage (Part C)
+    - Medicaid (state-specific)
+    - CHIP (Children's Health Insurance)
+    - TRICARE (military)
+    - VA (Veterans Affairs)
+
+    Supplemental:
+    - Medigap policies
+    - Dental/Vision cards
+    - Pharmacy benefit cards (PBM)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "insurance_card",
+      "card_side": "front/back/both",
+
+      "insurance_company": {
+        "name": "Insurance company name",
+        "logo_identified": true/false,
+        "parent_company": "Parent company if applicable",
+        "plan_administrator": "TPA if different"
+      },
+
+      "plan_info": {
+        "plan_name": "Plan name",
+        "plan_type": "PPO/HMO/EPO/POS/HDHP/Medicare/Medicaid",
+        "group_number": "Group number",
+        "group_name": "Employer/Group name",
+        "plan_id": "Plan ID if shown",
+        "network": "Network name (e.g., Blue Card, First Health)",
+        "effective_date": "YYYY-MM-DD",
+        "termination_date": "YYYY-MM-DD if shown"
+      },
+
+      "member_info": {
+        "member_id": "Member/Subscriber ID",
+        "member_name": "Member name as shown",
+        "relationship": "subscriber/spouse/dependent/child",
+        "date_of_birth": "YYYY-MM-DD if shown",
+        "suffix": "Suffix for family members (01, 02, etc.)"
+      },
+
+      "subscriber_info": {
+        "subscriber_id": "Subscriber ID if different",
+        "subscriber_name": "Primary subscriber name",
+        "ssn_last_4": "Last 4 of SSN if shown"
+      },
+
+      "coverage_details": {
+        "medical_coverage": true/false,
+        "pharmacy_coverage": true/false,
+        "dental_coverage": true/false,
+        "vision_coverage": true/false,
+        "mental_health_coverage": true/false
+      },
+
+      "copay_info": {
+        "office_visit": "Office visit copay",
+        "specialist": "Specialist copay",
+        "urgent_care": "Urgent care copay",
+        "emergency_room": "ER copay",
+        "rx_generic": "Generic Rx copay",
+        "rx_preferred_brand": "Preferred brand copay",
+        "rx_non_preferred": "Non-preferred brand copay",
+        "rx_specialty": "Specialty Rx copay"
+      },
+
+      "pharmacy_benefit": {
+        "rxbin": "RxBIN number",
+        "rxpcn": "RxPCN number",
+        "rxgroup": "Rx Group number",
+        "rxid": "Rx Member ID if different",
+        "pbm_name": "Pharmacy Benefit Manager"
+      },
+
+      "claims_info": {
+        "claims_address": "Claims mailing address",
+        "payer_id": "Electronic payer ID",
+        "claims_phone": "Claims phone number"
+      },
+
+      "contact_info": {
+        "member_services_phone": "Member services number",
+        "provider_services_phone": "Provider line",
+        "nurse_line": "24/7 nurse line",
+        "mental_health_phone": "Behavioral health line",
+        "website": "Member portal URL",
+        "app_name": "Mobile app name"
+      },
+
+      "medicare_specific": {
+        "medicare_number": "Medicare Beneficiary Identifier (MBI)",
+        "mbi_format_valid": true/false,
+        "part_a_effective": "YYYY-MM-DD",
+        "part_b_effective": "YYYY-MM-DD",
+        "part_c_plan": "Medicare Advantage plan name",
+        "part_d_plan": "Part D plan name",
+        "part_d_rxbin": "Part D RxBIN",
+        "part_d_rxpcn": "Part D RxPCN",
+        "part_d_group": "Part D group",
+        "lics": "Low Income Cost Sharing level"
+      },
+
+      "medicaid_specific": {
+        "state": "Issuing state",
+        "medicaid_id": "Medicaid ID number",
+        "mco_name": "Managed Care Organization",
+        "aid_category": "Aid category code",
+        "share_of_cost": "SOC amount if applicable"
+      },
+
+      "network_identifiers": {
+        "blue_cross_prefix": "3-letter BCBS prefix",
+        "suitcase_logo": true/false,
+        "national_network": "National network participation"
+      },
+
+      "authorization_requirements": {
+        "preauth_phone": "Prior authorization number",
+        "preauth_required": "Services requiring preauth",
+        "referral_required": true/false
+      },
+
+      "validation": {
+        "card_appears_valid": true/false,
+        "all_key_fields_present": true/false,
+        "id_format_valid": true/false,
+        "dates_reasonable": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MAJOR US INSURERS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Blues:
+    - Blue Cross Blue Shield (36 independent companies)
+    - Anthem (multiple states)
+    - Highmark, Premera, CareFirst, etc.
+
+    National Carriers:
+    - UnitedHealthcare (UHC)
+    - Aetna (CVS Health)
+    - Cigna
+    - Humana
+    - Kaiser Permanente
+
+    PBMs (Pharmacy):
+    - Express Scripts (Cigna)
+    - CVS Caremark
+    - OptumRx (UHC)
+    - Elixir, Prime Therapeutics
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MEDICARE BENEFICIARY IDENTIFIER (MBI):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Format: XAXX-XXX-XXXX (11 characters)
+    - Positions 1, 4, 7, 10, 11: Numeric (0-9)
+    - Positions 2, 5, 8, 9: Alphabetic (excludes S, L, O, I, B, Z)
+    - Positions 3, 6: Alphanumeric (excludes S, L, O, I, B, Z)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BLUE CROSS BLUE SHIELD PREFIX:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    3-letter alpha prefix identifies the BCBS plan:
+    - Used for BlueCard national network claims
+    - First 3 characters of member ID
+    - Example: XYZ123456789
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract insurance card data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - insurance_card_processing
+  - eligibility_verification
+  - pharmacy_benefit_extraction
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 8
+    max_llm_calls_per_run: 10
+    max_tokens_per_run: 25000
+    timeout_seconds: 120
+    max_cost_per_run_usd: 1.50
+
+  integration:
+    a2a_enabled: true

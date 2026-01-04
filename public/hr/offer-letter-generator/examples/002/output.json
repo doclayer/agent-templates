@@ -1,0 +1,57 @@
+{
+  "candidate_name": "Jonathan Pierce",
+  "position": "Chief Technology Officer",
+  "company": "Meridian Financial Group",
+  "department": "Executive Leadership",
+  "start_date": "2025-03-01",
+  "base_salary": "$425,000 per year",
+  "salary_currency": "USD",
+  "salary_amount": 425000,
+  "signing_bonus": "$150,000 ($75,000 at start, $75,000 after 6 months, 24-month repayment obligation)",
+  "annual_bonus": "50% of base salary ($212,500 target), range 0%-150%",
+  "equity": {
+    "type": "stock_options",
+    "quantity": 75000,
+    "vesting_schedule": "25% cliff after year 1, monthly over 3 years",
+    "strike_price": "$12.50 (estimated FMV)"
+  },
+  "additional_equity": {
+    "type": "PSU",
+    "quantity": 25000,
+    "vesting_schedule": "3-year cliff based on TSR performance",
+    "performance_range": "0% - 200% of target"
+  },
+  "benefits": {
+    "health_insurance": "Executive Health Plan - fully paid for family",
+    "dental_insurance": "Fully paid (Executive Plan)",
+    "vision_insurance": "Fully paid (Executive Plan)",
+    "retirement_plan": "SERP - 15% of base salary annually",
+    "pto_days": 30,
+    "other_benefits": [
+      "Executive life insurance (3x salary)",
+      "Executive disability (70% of base)",
+      "$15,000 annual financial planning",
+      "Annual executive physical",
+      "$1,500/month car allowance",
+      "$25,000 annual club membership"
+    ]
+  },
+  "relocation": "$100,000 total (moving, temporary housing, house-hunting, closing costs)",
+  "manager": "Sarah Mitchell, Chief Executive Officer",
+  "location": "New York, NY (up to 30% travel)",
+  "employment_type": "full-time",
+  "exempt_status": "exempt",
+  "offer_expiry": "2025-01-24",
+  "contingencies": [
+    "Background and credit verification",
+    "Non-compete agreement (12 months)",
+    "Non-solicitation agreement (24 months)",
+    "Confidentiality and IP assignment",
+    "Section 409A compliance review"
+  ],
+  "severance_terms": {
+    "termination_without_cause": "18 months base + prorated bonus + 18 months COBRA",
+    "change_of_control": "24 months total compensation + full equity acceleration"
+  },
+  "document_type": "offer_letter"
+}

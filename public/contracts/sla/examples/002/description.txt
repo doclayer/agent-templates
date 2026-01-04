@@ -1,0 +1,1 @@
+Multi-tier SLA with differentiated service levels based on customer plan, covering response times and resolution targets. Demonstrates performance measurement, reporting cadence, and financial credits for breaches.

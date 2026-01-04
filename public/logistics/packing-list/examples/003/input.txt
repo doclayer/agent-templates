@@ -1,0 +1,288 @@
+PACKING LIST
+WITH VERIFIED GROSS MASS (VGM) DECLARATION
+
+Packing List No: PL-2024-MY-892567
+Date: December 1, 2024
+
+*** MIXED CARGO - DANGEROUS GOODS INCLUDED ***
+*** VGM CERTIFIED ***
+
+SELLER/SHIPPER:
+PENANG INDUSTRIAL SUPPLIES SDN BHD
+Lot 456, Bayan Lepas Free Industrial Zone
+Phase 4, 11900 Penang
+Malaysia
+Contact: Lee Wei Ming
+Tel: +60 4 642 8900
+Email: exports@penang-industrial.my
+EORI: MY892567890123
+
+BUYER/CONSIGNEE:
+SYDNEY MANUFACTURING IMPORTS PTY LTD
+Unit 12, 45 Industrial Drive
+Botany, NSW 2019
+Australia
+Contact: Michael Thompson
+Tel: +61 2 9316 7800
+Email: imports@sydneymfg.com.au
+ABN: 12 345 678 901
+
+REFERENCES:
+Invoice Number: PIS-INV-2024-892567
+Invoice Date: December 1, 2024
+PO Number: SMI-PO-2024-4521
+SO Number: PIS-SO-2024-892567
+B/L Number: OOLU2412789456
+Container Numbers:
+- OOLU7891234 (40HC) - General Cargo
+- OOLU7891235 (20GP) - Dangerous Goods
+
+SHIPPING MARKS:
+┌─────────────────────────────────┐
+│   SMI SYDNEY                    │
+│   PO# SMI-PO-2024-4521          │
+│   MADE IN: [MULTIPLE ORIGINS]   │
+│   C/NO. ___                     │
+│   G.W.: ___ KG                  │
+│   N.W.: ___ KG                  │
+│   VGM CERTIFIED                 │
+└─────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+CONTAINER 1: OOLU7891234 (40HC) - GENERAL CARGO
+═══════════════════════════════════════════════════════════════════════════════
+
+PALLET 1/12 (EUR PALLET)
+Marks: C/NO. 1/12
+Contents:
+- SKU: MYS-PUMP-200: Centrifugal Pumps (Malaysia) - 8 PCS
+- SKU: CHN-MTR-100: Electric Motors (China) - 8 PCS
+Net Weight: 520 KG
+Gross Weight: 585 KG
+Dimensions: 120 x 100 x 95 CM
+Volume: 1.14 CBM
+Country of Origin: MIXED (MY, CN)
+
+PALLET 2/12 (EUR PALLET)
+Marks: C/NO. 2/12
+Contents:
+- SKU: MYS-PUMP-200: Centrifugal Pumps (Malaysia) - 8 PCS
+- SKU: CHN-MTR-100: Electric Motors (China) - 8 PCS
+Net Weight: 520 KG
+Gross Weight: 585 KG
+Dimensions: 120 x 100 x 95 CM
+Volume: 1.14 CBM
+Country of Origin: MIXED (MY, CN)
+
+PALLETS 3-6 (4 STANDARD PALLETS)
+Marks: C/NO. 3/12 through C/NO. 6/12
+Contents per pallet:
+- SKU: THA-VLV-300: Industrial Valves (Thailand) - 50 PCS
+- SKU: IND-FTG-400: Pipe Fittings (India) - 100 PCS
+Net Weight per pallet: 380 KG
+Gross Weight per pallet: 425 KG
+Dimensions per pallet: 120 x 100 x 80 CM
+Volume per pallet: 0.96 CBM
+Total for Pallets 3-6:
+Net Weight: 1,520 KG
+Gross Weight: 1,700 KG
+Total Volume: 3.84 CBM
+Country of Origin: MIXED (TH, IN)
+
+PALLETS 7-10 (4 STANDARD PALLETS)
+Marks: C/NO. 7/12 through C/NO. 10/12
+Contents per pallet:
+- SKU: MYS-BRG-500: Precision Bearings (Malaysia) - 200 PCS
+Net Weight per pallet: 180 KG
+Gross Weight per pallet: 210 KG
+Dimensions per pallet: 120 x 100 x 60 CM
+Volume per pallet: 0.72 CBM
+Total for Pallets 7-10:
+Net Weight: 720 KG
+Gross Weight: 840 KG
+Total Volume: 2.88 CBM
+Country of Origin: MY (Malaysia)
+
+LOOSE CARGO (WOODEN CRATES)
+Marks: C/NO. 11/12, C/NO. 12/12
+Crate 11/12:
+- SKU: JPN-CMP-600: Hydraulic Compressors (Japan) - 2 PCS
+Net Weight: 850 KG
+Gross Weight: 980 KG
+Dimensions: 180 x 120 x 140 CM
+Volume: 3.02 CBM
+Country of Origin: JP (Japan)
+
+Crate 12/12:
+- SKU: JPN-CMP-600: Hydraulic Compressors (Japan) - 2 PCS
+Net Weight: 850 KG
+Gross Weight: 980 KG
+Dimensions: 180 x 120 x 140 CM
+Volume: 3.02 CBM
+Country of Origin: JP (Japan)
+
+CONTAINER 1 SUBTOTALS:
+Total Packages: 12 (10 pallets + 2 crates)
+Net Weight: 4,980 KG
+Gross Weight: 5,670 KG
+Total Volume: 16.18 CBM
+
+═══════════════════════════════════════════════════════════════════════════════
+CONTAINER 2: OOLU7891235 (20GP) - DANGEROUS GOODS
+═══════════════════════════════════════════════════════════════════════════════
+
+*** DANGEROUS GOODS - SEGREGATION REQUIRED ***
+
+PALLET DG-1/4 (METAL PALLET)
+Marks: C/NO. DG-1/4, UN1263, CLASS 3
+Contents:
+- SKU: MYS-PNT-700: Industrial Paints, Flammable (Malaysia)
+  UN1263, Class 3, PG II
+  HS: 3208.90.9000
+  12 x 20L DRUMS
+Net Weight: 240 KG
+Gross Weight: 295 KG
+Dimensions: 120 x 100 x 90 CM
+Volume: 1.08 CBM
+Country of Origin: MY (Malaysia)
+
+PALLET DG-2/4 (METAL PALLET)
+Marks: C/NO. DG-2/4, UN1263, CLASS 3
+Contents:
+- SKU: MYS-PNT-700: Industrial Paints, Flammable (Malaysia)
+  UN1263, Class 3, PG II
+  12 x 20L DRUMS
+Net Weight: 240 KG
+Gross Weight: 295 KG
+Dimensions: 120 x 100 x 90 CM
+Volume: 1.08 CBM
+Country of Origin: MY (Malaysia)
+
+*** SEGREGATION REQUIRED - MINIMUM 3M FROM CLASS 8 ***
+
+PALLET DG-3/4 (METAL PALLET)
+Marks: C/NO. DG-3/4, UN1789, CLASS 8
+Contents:
+- SKU: SGP-ACD-800: Hydrochloric Acid Solution (Singapore)
+  UN1789, Class 8, PG II
+  HS: 2806.10.0000
+  8 x 25L CARBOYS
+Net Weight: 200 KG
+Gross Weight: 265 KG
+Dimensions: 100 x 80 x 100 CM
+Volume: 0.80 CBM
+Country of Origin: SG (Singapore)
+
+PALLET DG-4/4 (METAL PALLET)
+Marks: C/NO. DG-4/4, UN2031, CLASS 8
+Contents:
+- SKU: SGP-NTA-900: Nitric Acid <70% (Singapore)
+  UN2031, Class 8 (5.1), PG II
+  Subsidiary Risk: 5.1 Oxidizer
+  HS: 2808.00.0000
+  6 x 25L CARBOYS
+Net Weight: 165 KG
+Gross Weight: 225 KG
+Dimensions: 100 x 80 x 85 CM
+Volume: 0.68 CBM
+Country of Origin: SG (Singapore)
+
+CONTAINER 2 SUBTOTALS (DG):
+Total Packages: 4 (4 metal pallets)
+Net Weight: 845 KG
+Gross Weight: 1,080 KG
+Total Volume: 3.64 CBM
+Total DG Items: 38 packages
+
+═══════════════════════════════════════════════════════════════════════════════
+ITEM SUMMARY BY COUNTRY OF ORIGIN
+═══════════════════════════════════════════════════════════════════════════════
+
+| Item No     | Description              | Total Qty | Unit | Origin | HS Code      |
+|-------------|--------------------------|-----------|------|--------|--------------|
+| MYS-PUMP-200| Centrifugal Pumps        | 16        | PCS  | MY     | 8413.70.9000 |
+| CHN-MTR-100 | Electric Motors          | 16        | PCS  | CN     | 8501.52.0000 |
+| THA-VLV-300 | Industrial Valves        | 200       | PCS  | TH     | 8481.80.9000 |
+| IND-FTG-400 | Pipe Fittings            | 400       | PCS  | IN     | 7307.99.0000 |
+| MYS-BRG-500 | Precision Bearings       | 800       | PCS  | MY     | 8482.10.0000 |
+| JPN-CMP-600 | Hydraulic Compressors    | 4         | PCS  | JP     | 8414.80.8000 |
+| MYS-PNT-700 | Industrial Paints (DG)   | 24        | DRM  | MY     | 3208.90.9000 |
+| SGP-ACD-800 | Hydrochloric Acid (DG)   | 8         | CBY  | SG     | 2806.10.0000 |
+| SGP-NTA-900 | Nitric Acid (DG)         | 6         | CBY  | SG     | 2808.00.0000 |
+
+ORIGIN BREAKDOWN:
+- Malaysia (MY): Pumps, Bearings, Paints
+- China (CN): Electric Motors
+- Thailand (TH): Industrial Valves
+- India (IN): Pipe Fittings
+- Japan (JP): Hydraulic Compressors
+- Singapore (SG): Acids (DG)
+
+═══════════════════════════════════════════════════════════════════════════════
+VERIFIED GROSS MASS (VGM) DECLARATION - SOLAS CHAPTER VI
+═══════════════════════════════════════════════════════════════════════════════
+
+CONTAINER 1: OOLU7891234 (40HC)
+VGM Method: 1 (Weighing the packed container)
+Container Tare: 3,940 KG
+Cargo Weight: 5,670 KG
+Dunnage/Securing: 120 KG
+Verified Gross Mass: 9,730 KG
+
+Weighing Details:
+Scale ID: WBS-PEN-2024-001
+Scale Certificate: CAL-2024-PEN-7891
+Weighing Date: December 2, 2024
+Weighing Time: 14:30 MYT
+
+CONTAINER 2: OOLU7891235 (20GP)
+VGM Method: 1 (Weighing the packed container)
+Container Tare: 2,230 KG
+Cargo Weight: 1,080 KG
+Dunnage/Securing: 85 KG
+Verified Gross Mass: 3,395 KG
+
+Weighing Details:
+Scale ID: WBS-PEN-2024-002
+Scale Certificate: CAL-2024-PEN-7892
+Weighing Date: December 2, 2024
+Weighing Time: 15:45 MYT
+
+VGM AUTHORIZED SIGNATORY:
+Name: Lee Wei Ming
+Position: Export Manager
+Company: Penang Industrial Supplies Sdn Bhd
+Certification: SOLAS VGM Authorized - Cert# MY-VGM-2024-00567
+Signature: [SIGNED]
+Date: December 2, 2024
+
+═══════════════════════════════════════════════════════════════════════════════
+GRAND TOTALS
+═══════════════════════════════════════════════════════════════════════════════
+
+Total Containers: 2 (1 x 40HC, 1 x 20GP)
+Total Packages: 16 (12 general + 4 DG)
+Total Net Weight: 5,825 KG
+Total Gross Weight: 6,750 KG
+Total Volume: 19.82 CBM
+Total VGM: 13,125 KG
+
+SPECIAL PACKING NOTES:
+- Pallets 1-2: Mixed origin - separate customs declarations may apply
+- DG pallets packed on metal pallets with flame-resistant dunnage
+- Class 3 and Class 8 segregated per IMDG Code requirements
+- All DG packages labeled per UN specifications
+- Compressor crates reinforced for heavy lifting
+
+WEIGHT CERTIFICATE:
+Certified by: Penang Port Authority Weighbridge
+Certificate Number: PPA-WC-2024-892567
+Certification Date: December 2, 2024
+[OFFICIAL STAMP]
+
+Prepared By: Lim Mei Ling
+Position: Export Documentation
+Date: December 1, 2024
+Signature: [SIGNED]
+
+For Penang Industrial Supplies Sdn Bhd

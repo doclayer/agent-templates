@@ -1,0 +1,73 @@
+{
+  "policy_name": "Paid Time Off (PTO) Policy",
+  "section": "Section 7",
+  "policy_number": "HR-2024-007",
+  "effective_date": "2024-01-01",
+  "last_updated": "2023-11-15",
+  "version": "3.2",
+  "purpose": "Establishes guidelines for the accrual, use, and management of paid time off for all eligible employees of Nexus Industries and its subsidiaries.",
+  "scope": "All regular full-time and part-time employees working 20+ hours per week in the United States. Excludes temporary employees, contractors, and interns.",
+  "eligibility": "Regular employees working 20+ hours/week; new employees may use PTO after 90 days",
+  "key_provisions": [
+    "PTO accrual: 15-30 days based on years of service",
+    "Part-time employees receive prorated PTO",
+    "Maximum accrual cap of 1.5x annual allocation",
+    "11 paid holidays in addition to PTO",
+    "Unused PTO carries over (unlimited in California)",
+    "PTO paid out upon voluntary resignation"
+  ],
+  "procedures": [
+    {
+      "step": 1,
+      "action": "Submit PTO request via HR Portal",
+      "responsible_party": "Employee"
+    },
+    {
+      "step": 2,
+      "action": "Review and approve/deny request within 3 business days",
+      "responsible_party": "Manager"
+    },
+    {
+      "step": 3,
+      "action": "Receive notification of approval status",
+      "responsible_party": "Employee"
+    }
+  ],
+  "approval_process": "Submit via HR Portal; manager approval within 3 business days; seniority considered for competing requests",
+  "time_limits": {
+    "notice_required": "2 weeks advance (30 days for 5+ consecutive days)",
+    "processing_time": "3 business days for manager approval",
+    "duration_limits": "No maximum duration specified"
+  },
+  "benefits_details": {
+    "paid_leave_days": 15,
+    "coverage_percentage": "100% of regular pay",
+    "monetary_allowance": null
+  },
+  "accrual_schedule": {
+    "0_2_years": "15 days (120 hours)",
+    "3_5_years": "20 days (160 hours)",
+    "6_10_years": "25 days (200 hours)",
+    "11_plus_years": "30 days (240 hours)"
+  },
+  "compliance_requirements": [
+    "California unlimited carryover law"
+  ],
+  "exceptions": [
+    "California employees: unlimited PTO carryover per state law",
+    "Employees working holidays receive time-and-a-half or comp time"
+  ],
+  "related_policies": [
+    "Sick Leave Policy (HR-2024-008)",
+    "Bereavement Leave Policy (HR-2024-009)",
+    "Family and Medical Leave Policy (HR-2024-010)",
+    "Holiday Schedule (HR-2024-011)"
+  ],
+  "contact_info": {
+    "department": "Human Resources Department",
+    "email": "hr@nexusindustries.com",
+    "phone": "1-800-555-0199"
+  },
+  "geographic_scope": "United States",
+  "document_type": "hr_policy"
+}

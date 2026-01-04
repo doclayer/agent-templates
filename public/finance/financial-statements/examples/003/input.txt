@@ -1,0 +1,207 @@
+MERIDIAN INTERNATIONAL GROUP PLC
+CONSOLIDATED FINANCIAL STATEMENTS
+For the Year Ended 31 December 2024
+(Prepared in accordance with IFRS - Amounts in EUR thousands unless otherwise stated)
+
+================================================================================
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at 31 December 2024
+================================================================================
+
+NOTE: Comparative figures have been restated to reflect:
+- Hyperinflationary accounting for Turkish subsidiary (IAS 29)
+- Change in functional currency of UK subsidiary from GBP to EUR
+- Prior period error correction in inventory valuation
+
+                                                    31 Dec 2024    31 Dec 2023
+                                                                   (Restated)
+                                                    -----------    -----------
+ASSETS
+Non-current assets
+  Property, plant and equipment (Note 8)            EUR 456,780    EUR 398,450
+  Right-of-use assets (IFRS 16)                     EUR  89,450    EUR  95,670
+  Goodwill (Note 9)                                 EUR 234,560    EUR 234,560
+  Other intangible assets                           EUR  78,900    EUR  67,890
+  Investments in associates                         EUR  45,670    EUR  42,340
+  Deferred tax assets                               EUR  23,450    EUR  18,900
+  Other non-current assets                          EUR  12,340    EUR  11,450
+                                                    -----------    -----------
+Total non-current assets                            EUR 941,150    EUR 869,260
+
+Current assets
+  Inventories                                       EUR 234,560    EUR 256,780
+  Trade and other receivables                       EUR 178,900    EUR 165,450
+  Contract assets (IFRS 15)                         EUR  34,560    EUR  28,900
+  Current tax receivable                            EUR   5,670    EUR       -
+  Cash and cash equivalents                         EUR 145,670    EUR 123,450
+  Assets held for sale (IFRS 5)                     EUR  45,000    EUR       -
+                                                    -----------    -----------
+Total current assets                                EUR 644,360    EUR 574,580
+                                                    -----------    -----------
+TOTAL ASSETS                                        EUR1,585,510   EUR1,443,840
+                                                    ===========    ===========
+
+EQUITY AND LIABILITIES
+Equity attributable to owners of the parent
+  Share capital                                     EUR  56,780    EUR  54,560
+  Share premium                                     EUR 234,560    EUR 212,340
+  Merger reserve                                    EUR (45,670)   EUR (45,670)
+  Translation reserve                               EUR (78,900)   EUR (34,560)
+  Hedging reserve                                   EUR  (5,670)   EUR  (2,340)
+  Revaluation reserve                               EUR  23,450    EUR  21,890
+  Retained earnings                                 EUR 456,780    EUR 398,450
+                                                    -----------    -----------
+                                                    EUR 641,330    EUR 604,670
+
+Non-controlling interests                           EUR  45,670    EUR  42,340
+                                                    -----------    -----------
+Total equity                                        EUR 687,000    EUR 647,010
+
+Non-current liabilities
+  Borrowings (Note 14)                              EUR 345,670    EUR 312,450
+  Lease liabilities (IFRS 16)                       EUR  67,890    EUR  72,340
+  Deferred tax liabilities                          EUR  34,560    EUR  28,900
+  Post-employment benefit obligations               EUR  89,450    EUR  78,900
+  Provisions                                        EUR  23,450    EUR  18,670
+  Other non-current liabilities                     EUR  12,340    EUR  10,890
+                                                    -----------    -----------
+Total non-current liabilities                       EUR 573,360    EUR 522,150
+
+Current liabilities
+  Trade and other payables                          EUR 178,900    EUR 156,780
+  Contract liabilities (deferred revenue)           EUR  45,670    EUR  38,900
+  Current tax payable                               EUR       -    EUR   8,450
+  Borrowings - current portion                      EUR  56,780    EUR  34,560
+  Lease liabilities - current                       EUR  23,450    EUR  21,890
+  Provisions                                        EUR  12,340    EUR   9,890
+  Liabilities held for sale (IFRS 5)                EUR   8,010    EUR       -
+                                                    -----------    -----------
+Total current liabilities                           EUR 325,150    EUR 270,470
+                                                    -----------    -----------
+Total liabilities                                   EUR 898,510    EUR 792,620
+                                                    -----------    -----------
+TOTAL EQUITY AND LIABILITIES                        EUR1,585,510   EUR1,439,630
+                                                    ===========    ===========
+
+NOTE: FY2023 Total Equity and Liabilities restated from EUR 1,443,840
+      to EUR 1,439,630 after error correction (EUR 4,210 inventory adjustment)
+
+================================================================================
+CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+For the Year Ended 31 December 2024
+================================================================================
+
+                                                    FY 2024        FY 2023
+                                                                   (Restated)
+                                                    -----------    -----------
+CONTINUING OPERATIONS
+Revenue from contracts with customers (Note 5)      EUR1,234,560   EUR1,089,670
+Cost of sales                                       EUR(789,450)   EUR(698,900)
+                                                    -----------    -----------
+Gross profit                                        EUR 445,110    EUR 390,770
+
+Other operating income                              EUR  12,340    EUR   8,900
+Distribution costs                                  EUR(123,450)   EUR(112,340)
+Administrative expenses                             EUR(156,780)   EUR(145,670)
+Other operating expenses                            EUR (23,450)   EUR (18,900)
+Impairment losses on trade receivables (IFRS 9)     EUR  (4,560)   EUR  (3,450)
+                                                    -----------    -----------
+Operating profit                                    EUR 149,210    EUR 119,310
+
+Finance income                                      EUR   5,670    EUR   4,560
+Finance costs                                       EUR (34,560)   EUR (28,900)
+Share of profit of associates                       EUR   3,340    EUR   2,890
+Hyperinflation monetary gain (IAS 29)               EUR   8,900    EUR   5,670
+                                                    -----------    -----------
+Profit before tax                                   EUR 132,560    EUR 103,530
+
+Income tax expense (Note 11)                        EUR (34,560)   EUR (26,780)
+                                                    -----------    -----------
+Profit from continuing operations                   EUR  98,000    EUR  76,750
+
+DISCONTINUED OPERATIONS
+Loss from discontinued operations (Note 6)          EUR (12,340)   EUR  (8,900)
+                                                    -----------    -----------
+PROFIT FOR THE YEAR                                 EUR  85,660    EUR  67,850
+                                                    ===========    ===========
+
+Profit attributable to:
+  Owners of the parent                              EUR  78,450    EUR  62,340
+  Non-controlling interests                         EUR   7,210    EUR   5,510
+                                                    EUR  85,660    EUR  67,850
+
+Earnings per share (EUR):
+  Basic - continuing operations                     EUR    1.72    EUR    1.38
+  Diluted - continuing operations                   EUR    1.68    EUR    1.34
+  Basic - total                                     EUR    1.38    EUR    1.12
+  Diluted - total                                   EUR    1.35    EUR    1.09
+
+================================================================================
+CONSOLIDATED STATEMENT OF OTHER COMPREHENSIVE INCOME
+For the Year Ended 31 December 2024
+================================================================================
+
+                                                    FY 2024        FY 2023
+                                                    -----------    -----------
+Profit for the year                                 EUR  85,660    EUR  67,850
+
+Other comprehensive income (loss):
+
+Items that will not be reclassified to profit or loss:
+  Remeasurement of post-employment obligations      EUR (12,340)   EUR  (8,900)
+  Revaluation of property                           EUR   1,560    EUR   2,340
+  Income tax on items above                         EUR   2,890    EUR   1,780
+                                                    -----------    -----------
+                                                    EUR  (7,890)   EUR  (4,780)
+
+Items that may be reclassified to profit or loss:
+  Foreign currency translation differences          EUR (56,780)   EUR (23,450)
+  Hyperinflation adjustment (IAS 29)                EUR  12,340    EUR   8,900
+  Cash flow hedges - effective portion              EUR  (4,560)   EUR  (1,890)
+  Cash flow hedges - reclassified to P&L            EUR   1,230    EUR     560
+  Income tax on items above                         EUR   3,450    EUR   2,340
+                                                    -----------    -----------
+                                                    EUR (44,320)   EUR (13,540)
+                                                    -----------    -----------
+Other comprehensive income (loss), net of tax      EUR (52,210)   EUR (18,320)
+                                                    -----------    -----------
+TOTAL COMPREHENSIVE INCOME FOR THE YEAR             EUR  33,450    EUR  49,530
+                                                    ===========    ===========
+
+Total comprehensive income attributable to:
+  Owners of the parent                              EUR  26,240    EUR  44,020
+  Non-controlling interests                         EUR   7,210    EUR   5,510
+                                                    EUR  33,450    EUR  49,530
+
+================================================================================
+NOTES TO FINANCIAL STATEMENTS (Selected)
+================================================================================
+
+Note 2 - Basis of Preparation
+The financial statements are prepared in accordance with International Financial
+Reporting Standards (IFRS) as adopted by the European Union.
+
+The Group has applied IAS 29 'Financial Reporting in Hyperinflationary Economies'
+to its Turkish subsidiary for the first time, as Turkey was determined to be a
+hyperinflationary economy effective January 1, 2024.
+
+Note 3 - Prior Period Restatement
+Comparative figures have been restated to correct an error in inventory valuation
+at the UK subsidiary. The impact was:
+- Decrease in inventories: EUR 4,210
+- Decrease in retained earnings: EUR 4,210
+
+Note 5 - Revenue from Contracts with Customers
+Revenue disaggregation by timing:
+- Point in time recognition: EUR 892,340 (72.3%)
+- Over time recognition: EUR 342,220 (27.7%)
+
+Note 6 - Discontinued Operations
+The Nordic division (Sweden, Norway, Denmark) was classified as held for sale
+in Q3 2024. Disposal is expected to complete in H1 2025.
+
+Note 8 - Property, Plant and Equipment
+Includes EUR 34,560 of assets revalued under the revaluation model (IAS 16).
+Fair value determined by independent valuer using market approach.
+
+================================================================================

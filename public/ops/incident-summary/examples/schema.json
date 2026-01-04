@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Incident Summary",
+  "description": "Incident Summary: Summarise incident timeline and actions from Slack export.",
+  "type": "object",
+  "properties": {
+    "incident_id": {
+      "type": "string",
+      "description": "Incident id"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Severity"
+    },
+    "title": {
+      "type": "string",
+      "description": "Title"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Start time"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "End time"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Duration"
+    },
+    "affected_services": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Affected services"
+    },
+    "root_cause": {
+      "type": "string",
+      "description": "Root cause"
+    },
+    "impact": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "users_affected": {
+              "type": "number"
+            },
+            "revenue_loss": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "error_rate_peak": {
+              "type": "string"
+            },
+            "latency_peak": {
+              "type": "string"
+            }
+          }
+        }
+      ],
+      "description": "Impact"
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "time": {
+                "type": "string"
+              },
+              "event": {
+                "type": "string"
+              },
+              "actor": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      },
+      "description": "Timeline"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      },
+      "description": "Participants"
+    },
+    "actions_taken": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Actions taken"
+    },
+    "resolution": {
+      "type": "string",
+      "description": "Resolution"
+    },
+    "follow_up_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string",
+            "description": "Item"
+          },
+          "priority": {
+            "type": "string",
+            "description": "Priority"
+          },
+          "owner": {
+            "type": "string",
+            "description": "Owner"
+          }
+        }
+      },
+      "description": "Follow up items"
+    },
+    "deployment_correlation": {
+      "type": "object",
+      "properties": {
+        "service": {
+          "type": "string",
+          "description": "Service"
+        },
+        "deployment_time": {
+          "type": "string",
+          "description": "Deployment time"
+        },
+        "change_description": {
+          "type": "string",
+          "description": "Change description"
+        }
+      },
+      "description": "Deployment correlation"
+    },
+    "detection_time": {
+      "type": "string",
+      "description": "Detection time"
+    },
+    "time_to_resolution": {
+      "type": "string",
+      "description": "Time to resolution"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "channel": {
+      "type": "string",
+      "description": "Channel"
+    },
+    "status_updates": {
+      "type": "string",
+      "description": "Status updates"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

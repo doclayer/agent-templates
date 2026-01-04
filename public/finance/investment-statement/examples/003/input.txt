@@ -1,0 +1,206 @@
+================================================================================
+                    FIDELITY INVESTMENTS
+            INDIVIDUAL RETIREMENT ACCOUNT STATEMENT
+================================================================================
+
+Account Holder: MARGARET S. WILLIAMS
+Account Number: ****-9234
+Account Type: Traditional IRA (Rollover)
+Statement Period: October 1, 2024 - December 31, 2024 (Q4 2024)
+Statement Date: January 5, 2025
+
+Tax ID: XXX-XX-7845
+Beneficiary: DAVID M. WILLIAMS (Spouse - 100%)
+RMD Status: REQUIRED (Account holder age 75)
+
+================================================================================
+                        ACCOUNT SUMMARY
+================================================================================
+
+Beginning Value (Oct 1):                            $1,245,678.90
+Ending Value (Dec 31):                              $1,189,234.56
+
+Net Change:                                          ($56,444.34)
+Net Change Percentage:                                     -4.53%
+
+Cash & Money Market Balance:                            $89,456.78
+Securities Value:                                    $1,099,777.78
+
+IMPORTANT: RMD amount of $45,890.00 distributed on December 20, 2024
+
+================================================================================
+                       ACTIVITY SUMMARY
+================================================================================
+
+Deposits:                                                   $0.00
+Withdrawals:
+  - Required Minimum Distribution (RMD):              ($45,890.00)
+  - Hardship withdrawal (approved):                  ($25,000.00)
+Transfers In:                                               $0.00
+Transfers Out:                                              $0.00
+Dividends Received:                                    $12,345.67
+Interest Income:                                        $1,234.56
+Realized Gains/Losses:
+  - Short-term capital gains:                          $2,345.00
+  - Long-term capital LOSSES:                        ($15,678.00)
+  NET REALIZED LOSS:                                 ($13,333.00)
+Fees & Advisory:                                       ($1,245.00)
+
+================================================================================
+                           HOLDINGS
+================================================================================
+
+EQUITIES (Individual Stocks)
+--------------------------------------------------------------------------------
+Symbol  | Security Name                | Qty    | Price    | Mkt Value   | Cost Basis   | Unrealized G/L
+--------|------------------------------|--------|----------|-------------|--------------|---------------
+XOM     | Exxon Mobil Corporation      | 500    | $104.56  | $52,280.00  | $45,000.00   | +$7,280.00
+JNJ     | Johnson & Johnson            | 300    | $156.78  | $47,034.00  | $52,500.00   | -$5,466.00
+PFE     | Pfizer Inc.                  | 1000   | $28.45   | $28,450.00  | $42,000.00   | -$13,550.00
+T       | AT&T Inc.                    | 800    | $17.23   | $13,784.00  | $24,000.00   | -$10,216.00
+CVX     | Chevron Corporation          | 250    | $148.90  | $37,225.00  | $32,500.00   | +$4,725.00
+VZ      | Verizon Communications       | 600    | $42.34   | $25,404.00  | $31,800.00   | -$6,396.00
+
+FIXED INCOME (Bonds)
+--------------------------------------------------------------------------------
+CUSIP       | Security Name                    | Par      | Price   | Mkt Value   | Yield | Maturity
+------------|----------------------------------|----------|---------|-------------|-------|----------
+912810ST0   | US Treasury Bond 4.25% 2045      | $100,000 | 94.50   | $94,500.00  | 4.76% | 2045-08-15
+912810RZ6   | US Treasury Bond 3.00% 2048      | $75,000  | 78.25   | $58,687.50  | 4.25% | 2048-02-15
+037833DC2   | Apple Inc. Bond 3.85% 2043       | $50,000  | 89.75   | $44,875.00  | 4.56% | 2043-05-04
+931142DP7   | Walmart Inc. Bond 4.05% 2048     | $50,000  | 91.25   | $45,625.00  | 4.65% | 2048-06-26
+
+MUNICIPAL BONDS (Tax-Exempt in IRA - suboptimal)
+--------------------------------------------------------------------------------
+NOTE: Municipal bonds in IRA lose tax-exempt benefit. Consider repositioning.
+
+CUSIP       | Security Name                    | Par      | Price   | Mkt Value   | Yield | Maturity
+------------|----------------------------------|----------|---------|-------------|-------|----------
+574193MH2   | Maryland State GO 3.50% 2034     | $25,000  | 96.50   | $24,125.00  | 3.89% | 2034-03-01
+
+MUTUAL FUNDS
+--------------------------------------------------------------------------------
+Symbol  | Security Name                     | Shares    | NAV      | Mkt Value    | Cost Basis   | Unrealized G/L
+--------|-----------------------------------|-----------|----------|--------------|--------------|---------------
+VWELX   | Vanguard Wellington Fund Inv      | 2,456.78  | $45.67   | $112,217.07  | $98,000.00   | +$14,217.07
+FXAIX   | Fidelity 500 Index Fund           | 1,234.56  | $189.45  | $233,868.43  | $175,000.00  | +$58,868.43
+VBTIX   | Vanguard Total Bond Mkt Inst      | 4,567.89  | $9.45    | $43,166.56   | $48,000.00   | -$4,833.44
+FBNDX   | Fidelity Investment Grade Bond    | 3,456.78  | $10.23   | $35,362.86   | $38,500.00   | -$3,137.14
+
+ETFs
+--------------------------------------------------------------------------------
+Symbol  | Security Name                     | Shares    | Price    | Mkt Value    | Cost Basis   | Unrealized G/L
+--------|-----------------------------------|-----------|----------|--------------|--------------|---------------
+VYM     | Vanguard High Dividend Yield ETF  | 450       | $123.45  | $55,552.50   | $48,600.00   | +$6,952.50
+SCHD    | Schwab US Dividend Equity ETF     | 350       | $82.34   | $28,819.00   | $24,500.00   | +$4,319.00
+
+MONEY MARKET
+--------------------------------------------------------------------------------
+FDRXX   | Fidelity Government MMF           | 89,456.78 | $1.00    | $89,456.78   | $89,456.78   | $0.00
+
+TOTAL HOLDINGS VALUE:                                    $1,189,234.56
+
+================================================================================
+                      ASSET ALLOCATION
+================================================================================
+
+Asset Class          |    Value        |  Percentage  | Target | Status
+---------------------|-----------------|--------------|--------|--------
+Domestic Equities    |   $596,634.00   |    50.2%     |  45%   | Over
+Fixed Income         |   $346,341.92   |    29.1%     |  35%   | Under
+International        |   $0.00         |     0.0%     |  10%   | Under
+Cash & Equivalents   |   $89,456.78    |     7.5%     |   5%   | Over
+Alternative          |   $0.00         |     0.0%     |   5%   | Under
+Municipal (Subopt.)  |   $24,125.00    |     2.0%     |   0%   | Reposit
+Tax-Loss Positions   |  ($43,598.14)   |              |        | Review
+TOTAL                | $1,189,234.56   |   100.0%*    |        |
+
+*Includes unrealized losses that may offset gains for tax purposes
+(though tax-loss harvesting less relevant in IRA)
+
+================================================================================
+                        TRANSACTIONS
+================================================================================
+
+Date       | Settle    | Type        | Symbol | Description              | Qty/Shares | Price   | Amount
+-----------|-----------|-------------|--------|--------------------------|------------|---------|----------
+10/15/2024 | 10/17/2024| Sell        | IBM    | IBM Corporation          | 200        | $178.45 | +$35,690.00
+10/15/2024 | 10/17/2024| Buy         | XOM    | Exxon Mobil Corp         | 300        | $108.90 | -$32,670.00
+10/25/2024 | 10/25/2024| Dividend    | VYM    | Vanguard High Div ETF    | -          | -       | +$890.00
+11/05/2024 | 11/07/2024| Sell        | GE     | General Electric         | 150        | $145.67 | +$21,850.50
+11/05/2024 | 11/05/2024| Realized    | GE     | LONG-TERM LOSS           | -          | -       | -$8,450.00
+11/15/2024 | 11/15/2024| Dividend    | JNJ    | Johnson & Johnson        | -          | -       | +$456.00
+11/18/2024 | 11/20/2024| Sell        | INTC   | Intel Corporation        | 400        | $22.34  | +$8,936.00
+11/18/2024 | 11/18/2024| Realized    | INTC   | LONG-TERM LOSS           | -          | -       | -$7,228.00
+11/25/2024 | 11/25/2024| Distribution| VWELX  | Wellington Fund          | -          | -       | +$3,456.78
+12/01/2024 | 12/01/2024| Hardship    | -      | Hardship Withdrawal      | -          | -       | -$25,000.00
+12/10/2024 | 12/10/2024| Dividend    | FXAIX  | Fidelity 500 Index       | -          | -       | +$4,567.89
+12/15/2024 | 12/15/2024| Interest    | Bonds  | Bond Interest (Various)  | -          | -       | +$2,975.00
+12/20/2024 | 12/20/2024| RMD         | -      | Required Min Distribution| -          | -       | -$45,890.00
+12/28/2024 | 12/30/2024| Buy         | FBNDX  | Fid Inv Grade Bond       | 500        | $10.18  | -$5,090.00
+
+================================================================================
+                  REQUIRED MINIMUM DISTRIBUTION (RMD)
+================================================================================
+
+Account Type: Traditional IRA (Rollover)
+Account Holder DOB: March 15, 1949 (Age 75)
+Distribution Period Factor: 24.6
+Prior Year-End Balance: $1,128,894.00
+
+Calculated RMD for 2024: $45,890.00
+RMD Distributed: December 20, 2024
+Amount Distributed: $45,890.00
+Status: SATISFIED
+
+2025 RMD Estimate (based on current balance): $48,342.00
+Distribution Deadline: December 31, 2025
+
+================================================================================
+                    TAX INFORMATION (YTD)
+================================================================================
+
+NOTE: Retirement account - most items tax-deferred until distribution
+
+Taxable Distributions:
+  RMD Distribution:                                    $45,890.00
+  Hardship Withdrawal:                                 $25,000.00
+  TOTAL TAXABLE DISTRIBUTIONS:                         $70,890.00
+
+Federal Withholding (20%):                             $14,178.00
+State Withholding (5%):                                 $3,544.50
+
+Form 1099-R will be issued for distributions.
+
+================================================================================
+                      FEES & CHARGES
+================================================================================
+
+Date       | Description                          | Amount
+-----------|--------------------------------------|----------
+10/31/2024 | Advisory Fee (0.25% quarterly)       | $778.79
+12/31/2024 | Advisory Fee (0.25% quarterly)       | $466.21
+           | Account Maintenance (Annual)         | $0.00
+           |--------------------------------------|----------
+           | Total Fees for Period                | $1,245.00
+           | Annualized Fee Rate                  | 0.40%
+
+================================================================================
+                     IMPORTANT NOTICES
+================================================================================
+
+* RMD REMINDER: Your 2024 Required Minimum Distribution has been satisfied.
+* HARDSHIP WITHDRAWAL: $25,000 hardship withdrawal approved 12/01/2024.
+  May be subject to 10% early withdrawal penalty if under age 59.5.
+  (Not applicable - account holder over 59.5)
+* BENEFICIARY: Confirm beneficiary designation is current.
+* SUBOPTIMAL HOLDING: Municipal bond (CUSIP 574193MH2) loses tax advantage
+  in IRA. Consider repositioning to taxable account.
+* CONCENTRATED POSITION: Individual stocks represent 17% of portfolio.
+  Review for diversification.
+* UNDERWATER POSITIONS: Several holdings have significant unrealized losses.
+  Tax-loss harvesting not applicable in IRA.
+
+================================================================================
+Fidelity Investments | Member SIPC | www.fidelity.com
+================================================================================

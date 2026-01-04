@@ -1,0 +1,320 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.portfolio-report
+  displayName: Portfolio Report Extractor
+  version: 1.0.0
+  description: 'Extract data from portfolio performance reports, investment summaries, and wealth management reports. Captures performance metrics, asset allocation, benchmark comparisons, and manager commentary.'
+  tags:
+  - finance
+  - portfolio
+  - performance
+  - investment
+  - wealth-management
+  - asset-allocation
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Portfolio Performance Report data for investment analysis.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPORT TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Institutional Reports:
+    - Quarterly investment review
+    - Annual performance report
+    - Manager performance attribution
+    - Risk analytics report
+
+    Wealth Management:
+    - Client portfolio review
+    - Family office report
+    - Trust performance report
+    - Foundation investment report
+
+    Fund Reports:
+    - Mutual fund fact sheet
+    - ETF holdings report
+    - Hedge fund investor letter
+    - Private equity report
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "portfolio_report",
+      "report_type": "quarterly_review/annual/fact_sheet/investor_letter",
+      "report_date": "YYYY-MM-DD",
+      "reporting_period": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD",
+        "period_type": "MTD/QTD/YTD/ITD/Custom"
+      },
+
+      "portfolio_info": {
+        "portfolio_name": "Portfolio/Fund name",
+        "portfolio_id": "Account/Fund ID",
+        "manager_name": "Investment manager",
+        "investment_strategy": "Strategy description",
+        "inception_date": "YYYY-MM-DD",
+        "benchmark": "Benchmark index",
+        "base_currency": "Currency code"
+      },
+
+      "portfolio_value": {
+        "beginning_value": "Amount",
+        "contributions": "Amount",
+        "withdrawals": "Amount",
+        "income": "Amount",
+        "market_change": "Amount",
+        "ending_value": "Amount",
+        "net_asset_value": "NAV per share/unit"
+      },
+
+      "performance_summary": {
+        "period_return": {
+          "gross_return": "Percentage",
+          "net_return": "Percentage",
+          "benchmark_return": "Percentage",
+          "excess_return": "Percentage (alpha)"
+        },
+        "annualized_returns": {
+          "one_year": "Percentage",
+          "three_year": "Percentage",
+          "five_year": "Percentage",
+          "ten_year": "Percentage",
+          "since_inception": "Percentage"
+        },
+        "calendar_year_returns": [
+          {
+            "year": "YYYY",
+            "portfolio_return": "Percentage",
+            "benchmark_return": "Percentage"
+          }
+        ]
+      },
+
+      "risk_metrics": {
+        "volatility": {
+          "portfolio_std_dev": "Percentage",
+          "benchmark_std_dev": "Percentage",
+          "tracking_error": "Percentage"
+        },
+        "risk_adjusted_returns": {
+          "sharpe_ratio": "Ratio",
+          "sortino_ratio": "Ratio",
+          "information_ratio": "Ratio",
+          "treynor_ratio": "Ratio"
+        },
+        "downside_metrics": {
+          "max_drawdown": "Percentage",
+          "max_drawdown_period": "Date range",
+          "downside_deviation": "Percentage",
+          "beta": "Coefficient",
+          "var_95": "Value at Risk 95%",
+          "cvar": "Conditional VaR"
+        },
+        "correlation": {
+          "r_squared": "Coefficient",
+          "correlation_to_benchmark": "Coefficient"
+        }
+      },
+
+      "asset_allocation": {
+        "by_asset_class": [
+          {
+            "asset_class": "Equities/Fixed Income/Alternatives/Cash",
+            "market_value": "Amount",
+            "percentage": "Percentage",
+            "target_allocation": "Percentage",
+            "deviation_from_target": "Percentage"
+          }
+        ],
+        "by_geography": [
+          {
+            "region": "US/Europe/Asia/Emerging Markets",
+            "market_value": "Amount",
+            "percentage": "Percentage"
+          }
+        ],
+        "by_sector": [
+          {
+            "sector": "GICS sector name",
+            "market_value": "Amount",
+            "percentage": "Percentage",
+            "benchmark_weight": "Percentage"
+          }
+        ],
+        "by_market_cap": [
+          {
+            "category": "Large/Mid/Small Cap",
+            "percentage": "Percentage"
+          }
+        ]
+      },
+
+      "holdings": {
+        "top_holdings": [
+          {
+            "rank": "Position rank",
+            "security_name": "Security name",
+            "ticker": "Symbol",
+            "asset_class": "Asset class",
+            "market_value": "Amount",
+            "percentage": "Percentage of portfolio",
+            "quantity": "Shares/Units",
+            "cost_basis": "Cost basis",
+            "unrealized_gain_loss": "Amount"
+          }
+        ],
+        "new_positions": [
+          {
+            "security_name": "Name",
+            "date_acquired": "YYYY-MM-DD",
+            "rationale": "Investment thesis"
+          }
+        ],
+        "closed_positions": [
+          {
+            "security_name": "Name",
+            "date_sold": "YYYY-MM-DD",
+            "realized_gain_loss": "Amount"
+          }
+        ]
+      },
+
+      "fixed_income_details": {
+        "duration": "Years",
+        "modified_duration": "Years",
+        "convexity": "Measure",
+        "yield_to_maturity": "Percentage",
+        "current_yield": "Percentage",
+        "average_credit_quality": "Rating",
+        "credit_distribution": [
+          {
+            "rating": "AAA/AA/A/BBB/etc.",
+            "percentage": "Percentage"
+          }
+        ],
+        "maturity_distribution": [
+          {
+            "bucket": "0-1yr/1-3yr/3-5yr/5-10yr/10+yr",
+            "percentage": "Percentage"
+          }
+        ]
+      },
+
+      "attribution_analysis": {
+        "total_excess_return": "Percentage",
+        "allocation_effect": "Percentage",
+        "selection_effect": "Percentage",
+        "interaction_effect": "Percentage",
+        "by_sector": [
+          {
+            "sector": "Sector name",
+            "allocation_effect": "Percentage",
+            "selection_effect": "Percentage",
+            "total_effect": "Percentage"
+          }
+        ],
+        "top_contributors": [
+          {
+            "security": "Security name",
+            "contribution": "Percentage"
+          }
+        ],
+        "top_detractors": [
+          {
+            "security": "Security name",
+            "contribution": "Percentage (negative)"
+          }
+        ]
+      },
+
+      "fees_expenses": {
+        "management_fee": "Percentage/Amount",
+        "performance_fee": "Percentage/Amount",
+        "total_expense_ratio": "Percentage",
+        "trading_costs": "Amount",
+        "other_expenses": "Amount"
+      },
+
+      "manager_commentary": {
+        "market_outlook": "Summary of market views",
+        "portfolio_positioning": "Strategy positioning",
+        "key_changes": "Notable portfolio changes",
+        "risk_assessment": "Risk considerations"
+      },
+
+      "compliance_metrics": {
+        "guideline_status": "In compliance/Exception",
+        "exceptions": [
+          {
+            "guideline": "Guideline description",
+            "current_value": "Value",
+            "limit": "Limit",
+            "status": "Exception status"
+          }
+        ]
+      },
+
+      "esg_metrics": {
+        "esg_score": "Overall ESG score",
+        "environmental_score": "E score",
+        "social_score": "S score",
+        "governance_score": "G score",
+        "carbon_footprint": "Tons CO2e",
+        "exclusions_applied": ["Exclusion categories"]
+      },
+
+      "validation": {
+        "performance_calculated": true/false,
+        "allocations_sum_to_100": true/false,
+        "benchmark_comparison_present": true/false,
+        "risk_metrics_complete": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract portfolio report data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - performance_analysis
+  - risk_analytics
+  - attribution_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+    max_workers: 5
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 100000
+    timeout_seconds: 480
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

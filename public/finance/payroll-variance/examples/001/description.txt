@@ -1,0 +1,1 @@
+Month-to-month payroll variance report showing increase in gross payroll and headcount. Demonstrates extraction of variance calculations, alerts for thresholds exceeded, and variance percentage analysis.

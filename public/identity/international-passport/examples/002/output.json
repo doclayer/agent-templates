@@ -1,0 +1,31 @@
+{
+  "document_type": "passport",
+  "passport_number": "PA7654321",
+  "issuing_country_code": "AUS",
+  "issuing_country_name": "Australia",
+  "surname": "NGUYEN",
+  "given_names": "DAVID MINH",
+  "full_name": "DAVID MINH NGUYEN",
+  "nationality": "AUSTRALIAN",
+  "nationality_code": "AUS",
+  "date_of_birth": "1982-02-03",
+  "sex": "M",
+  "place_of_birth": "SYDNEY",
+  "issue_date": "2020-11-10",
+  "expiry_date": "2030-11-10",
+  "issuing_authority": "APO",
+  "personal_number": "",
+  "mrz_line_1": "P<AUSNGUYEN<<DAVID<MINH<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line_2": "PA76543212AUS8202034M3011102<<<<<<<<<<<<<<06",
+  "mrz_valid": true,
+  "mrz_check_digits": {
+    "passport_number": "2",
+    "date_of_birth": "4",
+    "expiry_date": "2",
+    "personal_number": null,
+    "composite": "6"
+  },
+  "biometric": true,
+  "passport_type": "P",
+  "document_status": "valid"
+}

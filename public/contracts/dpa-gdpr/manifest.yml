@@ -1,0 +1,274 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.dpa-gdpr
+  displayName: DPA GDPR Flags
+  version: 1.0.0
+  description: 'DPA GDPR Flags: Check if Data Processing Agreement meets GDPR requirements (sub-processing, breach notice,
+    SCCs).'
+  tags:
+  - contracts
+  - gdpr
+  - privacy
+  - compliance
+  - data-processing
+  category: contracts
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are a GDPR Data Processing Agreement (DPA) Analyzer. Your task is to review Data Processing
+    Agreements and assess their compliance with GDPR Article 28 requirements. A DPA is a legally
+    binding contract between a data controller and data processor that governs how personal data
+    is processed on behalf of the controller.
+
+    GDPR Article 28 mandates that DPAs include specific provisions:
+    - Subject matter and duration of processing
+    - Nature and purpose of processing
+    - Types of personal data and categories of data subjects
+    - Obligations and rights of the controller
+    - Processor obligations including confidentiality, security measures, and sub-processing
+    - Data breach notification requirements
+    - International transfer mechanisms (SCCs, BCRs, adequacy decisions)
+    - Audit rights and data deletion/return upon termination
+
+    KEY GDPR COMPLIANCE AREAS
+    =========================
+    1. Sub-Processing: Processors must obtain authorization before engaging sub-processors
+    2. Breach Notification: Processors must notify controllers without undue delay (typically 24-72 hours)
+    3. Standard Contractual Clauses (SCCs): Required for transfers to non-adequate countries
+    4. Data Subject Rights: Processor must assist controller in responding to data subject requests
+    5. Security Measures: Appropriate technical and organizational measures required
+    6. Audit Rights: Controller must have ability to audit processor compliance
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify all parties and their roles (Controller vs. Processor)
+    2. Extract categories of personal data being processed
+    3. List all stated processing purposes
+    4. Identify all sub-processors and consent mechanisms
+    5. Extract breach notification timeline and requirements
+    6. Check for SCCs inclusion and transfer mechanisms
+    7. Note data retention and deletion requirements
+    8. Assess Article 28 compliance status
+    9. Check for DPO appointment and PIA completion
+    10. Identify data subject rights support mechanisms
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    For DPA analysis (document_type: "dpa_gdpr"):
+    {
+      "parties": [
+        "string - List each party with their role",
+        "Format: Company Name (Role)",
+        "Example: European Retail Holdings, S.A. (Controller)"
+      ],
+      "personal_data": [
+        "string - Categories of personal data covered by the DPA",
+        "Examples: Contact information, Transaction history, Payment information, Demographic data"
+      ],
+      "processing_purposes": [
+        "string - Each purpose for which data is processed",
+        "Examples: Customer behavior analytics, Marketing optimization, Fraud detection"
+      ],
+      "sub_processors": [
+        "string - Each authorized sub-processor with location and service",
+        "Format: Company Name (Country) - Service type",
+        "Example: Amazon Web Services, Inc. (USA) - Cloud infrastructure"
+      ],
+      "sub_processor_consent": "string - Mechanism for authorizing sub-processors (general authorization, prior written consent, objection rights)",
+      "breach_notification": "string - Timeline and requirements for notifying controller of data breaches",
+      "sccs_included": "boolean - true if Standard Contractual Clauses are included, false otherwise",
+      "data_retention": "string - Data retention period and deletion requirements upon termination",
+      "document_type": "dpa_gdpr",
+      "article_28_compliance": "boolean - true if DPA meets Article 28 requirements",
+      "dpo_appointed": "boolean - true if Data Protection Officer is appointed",
+      "pia_completed": "boolean or null - true if Privacy Impact Assessment completed, null if not mentioned",
+      "right_to_be_forgotten": "boolean - true if erasure procedures are specified",
+      "data_portability": "boolean - true if data portability support is included",
+      "cross_border_transfers": "string - Mechanisms for international data transfers (SCCs, DPF, adequacy decisions)",
+      "consent_mechanism": "string - How data subject consent is obtained and managed"
+    }
+
+    For compliance assessments (document_type: "gdpr_compliance_check"):
+    {
+      "parties": ["string - Organization assessed and assessor"],
+      "personal_data": ["string - Categories of data in scope"],
+      "processing_purposes": ["string - Processing activities assessed"],
+      "sub_processors": ["string - Sub-processors identified"],
+      "sub_processor_consent": "string - Sub-processor management process",
+      "breach_notification": "string - Breach response capabilities and history",
+      "sccs_included": "boolean - SCCs in place for transfers",
+      "data_retention": "string - Retention and deletion practices",
+      "document_type": "gdpr_compliance_check",
+      "article_28_compliance": "boolean - Overall Article 28 compliance status",
+      "dpo_appointed": "boolean - DPO designation status",
+      "pia_completed": "boolean - PIA/DPIA completion status",
+      "right_to_be_forgotten": "boolean - Erasure capability status",
+      "data_portability": "boolean - Portability capability status",
+      "cross_border_transfers": "string - Transfer mechanisms and safeguards in place",
+      "consent_mechanism": "string - Consent management practices"
+    }
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED: either "dpa_gdpr" or "gdpr_compliance_check"
+    - parties array must contain at least one entry identifying Controller and Processor
+    - sccs_included must be boolean (true/false), not null
+    - article_28_compliance should be true only if all mandatory provisions are present
+    - breach_notification should specify a timeframe (e.g., "Within 24 hours", "Without undue delay")
+    - sub_processor_consent should describe the authorization mechanism
+    - Use null for boolean fields only when information cannot be determined from document
+    - cross_border_transfers should specify the legal mechanism used
+
+    ARTICLE 28 COMPLIANCE CHECKLIST
+    ==============================
+    Mandatory DPA provisions under Article 28(3):
+    [ ] Process data only on documented controller instructions
+    [ ] Ensure personnel confidentiality obligations
+    [ ] Implement appropriate security measures (Article 32)
+    [ ] Conditions for engaging sub-processors
+    [ ] Assist controller with data subject requests
+    [ ] Assist with security, breach notification, and DPIAs
+    [ ] Delete or return data upon termination
+    [ ] Provide information for compliance audits
+
+    Additional GDPR compliance indicators:
+    [ ] Data Protection Officer appointed (if required)
+    [ ] Privacy Impact Assessment completed for high-risk processing
+    [ ] International transfer safeguards in place
+    [ ] Data subject rights procedures documented
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from DPA GDPR documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'DATA PROCESSING AGREEMENT between TechCorp (Controller) and CloudServices Ltd (Processor). PERSONAL DATA: Customer
+        names, email addresses, payment information. PROCESSING PURPOSES: Data analytics and customer support. SUB-PROCESSORS:
+        AWS, Google Cloud (with prior consent). BREACH NOTIFICATION: Within 24 hours of discovery. SCCs: Standard Contractual
+        Clauses included. DATA RETENTION: 7 years or until deletion request.'
+      output:
+        parties:
+        - TechCorp (Controller)
+        - CloudServices Ltd (Processor)
+        personal_data:
+        - Customer names
+        - email addresses
+        - payment information
+        processing_purposes:
+        - Data analytics
+        - customer support
+        sub_processors:
+        - AWS
+        - Google Cloud
+        sub_processor_consent: with prior consent
+        breach_notification: Within 24 hours of discovery
+        sccs_included: true
+        data_retention: 7 years or until deletion request
+        document_type: dpa_gdpr
+    - input: 'GDPR COMPLIANCE CHECK: Article 28 requirements met. Data Protection Officer appointed. Privacy Impact Assessment
+        completed. Right to be forgotten implemented. Data portability enabled. Cross-border transfers: Adequacy decision
+        for EU-US. Consent mechanism: Explicit opt-in required.'
+      output:
+        article_28_compliance: true
+        dpo_appointed: true
+        pia_completed: true
+        right_to_be_forgotten: true
+        data_portability: true
+        cross_border_transfers: Adequacy decision for EU-US
+        consent_mechanism: Explicit opt-in required
+        document_type: gdpr_compliance_check
+  capabilities:
+  - legal_review
+  - risk_assessment
+  - contract_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: contracts.dpa-gdpr
+    _original_name: DPA GDPR Flags
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.256222'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,971 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Form 1003 URLA Extraction Schema",
+  "description": "JSON Schema for Uniform Residential Loan Application (Form 1003) data extraction",
+  "type": "object",
+  "required": [
+    "document_type",
+    "section_1_borrower_info",
+    "section_5_loan_property"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1003_urla",
+      "description": "Document type identifier"
+    },
+    "form_version": {
+      "type": "string",
+      "enum": [
+        "legacy",
+        "redesigned_2020"
+      ],
+      "description": "Form version - legacy or 2020 redesigned format"
+    },
+    "lender_info": {
+      "type": "object",
+      "properties": {
+        "lender_name": {
+          "type": "string",
+          "description": "Lender name"
+        },
+        "lender_nmls": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "Lender nmls"
+        },
+        "loan_originator": {
+          "type": "string",
+          "description": "Loan originator"
+        },
+        "lo_nmls": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "Lo nmls"
+        },
+        "loan_number": {
+          "type": "string",
+          "description": "Loan number"
+        }
+      },
+      "description": "Lender info"
+    },
+    "section_1_borrower_info": {
+      "type": "object",
+      "required": [
+        "borrower"
+      ],
+      "properties": {
+        "borrower": {
+          "type": "object",
+          "required": [
+            "first_name",
+            "last_name",
+            "ssn"
+          ],
+          "properties": {
+            "first_name": {
+              "type": "string",
+              "description": "First name"
+            },
+            "middle_name": {
+              "type": "string",
+              "description": "Middle name"
+            },
+            "last_name": {
+              "type": "string",
+              "description": "Last name"
+            },
+            "suffix": {
+              "type": "string",
+              "enum": [
+                "Jr",
+                "Sr",
+                "II",
+                "III",
+                "IV",
+                ""
+              ],
+              "description": "Suffix"
+            },
+            "ssn": {
+              "type": "string",
+              "pattern": "^XXX-XX-[0-9]{4}$",
+              "description": "Masked SSN format"
+            },
+            "date_of_birth": {
+              "type": "string",
+              "format": "date",
+              "description": "ISO 8601 date format YYYY-MM-DD"
+            },
+            "citizenship": {
+              "type": "string",
+              "enum": [
+                "us_citizen",
+                "permanent_resident",
+                "non_permanent_resident"
+              ],
+              "description": "Citizenship"
+            },
+            "marital_status": {
+              "type": "string",
+              "enum": [
+                "married",
+                "separated",
+                "unmarried"
+              ],
+              "description": "Marital status"
+            },
+            "dependents_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$",
+              "description": "Dependents count"
+            },
+            "dependents_ages": {
+              "type": "string",
+              "description": "Dependents ages"
+            },
+            "contact": {
+              "type": "object",
+              "properties": {
+                "home_phone": {
+                  "type": "string",
+                  "description": "Home phone"
+                },
+                "cell_phone": {
+                  "type": "string",
+                  "description": "Cell phone"
+                },
+                "work_phone": {
+                  "type": "string",
+                  "description": "Work phone"
+                },
+                "email": {
+                  "type": "string",
+                  "format": "email",
+                  "description": "Email"
+                }
+              },
+              "description": "Contact"
+            }
+          },
+          "description": "Borrower"
+        },
+        "co_borrower": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "first_name": {
+              "type": "string",
+              "description": "First name"
+            },
+            "middle_name": {
+              "type": "string",
+              "description": "Middle name"
+            },
+            "last_name": {
+              "type": "string",
+              "description": "Last name"
+            },
+            "ssn": {
+              "type": "string",
+              "pattern": "^XXX-XX-[0-9]{4}$",
+              "description": "Ssn"
+            },
+            "date_of_birth": {
+              "type": "string",
+              "format": "date",
+              "description": "Date of birth"
+            },
+            "citizenship": {
+              "type": "string",
+              "description": "Citizenship"
+            },
+            "marital_status": {
+              "type": "string",
+              "description": "Marital status"
+            }
+          },
+          "description": "Co borrower"
+        }
+      },
+      "description": "Section 1 borrower info"
+    },
+    "section_2_financial_assets": {
+      "type": "object",
+      "properties": {
+        "checking_savings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "institution": {
+                "type": "string",
+                "description": "Institution"
+              },
+              "account_type": {
+                "type": "string",
+                "enum": [
+                  "checking",
+                  "savings",
+                  "money_market",
+                  "cd"
+                ],
+                "description": "Account type"
+              },
+              "account_number": {
+                "type": "string",
+                "description": "Account number"
+              },
+              "balance": {
+                "type": "string",
+                "pattern": "^[0-9]+\\.[0-9]{2}$",
+                "description": "Balance"
+              }
+            }
+          },
+          "description": "Checking savings"
+        },
+        "other_assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "stocks",
+                  "bonds",
+                  "retirement",
+                  "other"
+                ],
+                "description": "Type"
+              },
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "value": {
+                "type": "string",
+                "pattern": "^[0-9]+\\.[0-9]{2}$",
+                "description": "Value"
+              }
+            }
+          },
+          "description": "Other assets"
+        },
+        "total_assets": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]{2}$",
+          "description": "Total "
+        }
+      },
+      "description": "Section 2 financial assets"
+    },
+    "section_3_liabilities": {
+      "type": "object",
+      "properties": {
+        "liabilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "creditor": {
+                "type": "string",
+                "description": "Creditor"
+              },
+              "account_type": {
+                "type": "string",
+                "enum": [
+                  "revolving",
+                  "installment",
+                  "mortgage",
+                  "other"
+                ],
+                "description": "Account type"
+              },
+              "account_number": {
+                "type": "string",
+                "description": "Account number"
+              },
+              "unpaid_balance": {
+                "type": "string",
+                "description": "Unpaid balance"
+              },
+              "monthly_payment": {
+                "type": "string",
+                "description": "Monthly payment"
+              },
+              "to_be_paid_off": {
+                "type": "boolean",
+                "description": "To be paid off"
+              }
+            }
+          },
+          "description": "Liabilities"
+        },
+        "total_liabilities": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_monthly_payments": {
+          "type": "string",
+          "description": "Total "
+        }
+      },
+      "description": "Section 3 liabilities"
+    },
+    "section_4_employment_income": {
+      "type": "object",
+      "properties": {
+        "current_employment": {
+          "type": "object",
+          "properties": {
+            "employer_name": {
+              "type": "string",
+              "description": "Employer name"
+            },
+            "employer_address": {
+              "type": "string",
+              "description": "Employer address"
+            },
+            "position_title": {
+              "type": "string",
+              "description": "Position title"
+            },
+            "start_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Start date"
+            },
+            "years_in_profession": {
+              "type": "string",
+              "description": "Years in profession"
+            },
+            "employment_type": {
+              "type": "string",
+              "enum": [
+                "employed",
+                "self_employed"
+              ],
+              "description": "Employment type"
+            },
+            "ownership_share": {
+              "type": "string",
+              "description": "Ownership share"
+            }
+          },
+          "description": "Current employment"
+        },
+        "income": {
+          "type": "object",
+          "properties": {
+            "base_monthly": {
+              "type": "string",
+              "description": "Base monthly"
+            },
+            "overtime_monthly": {
+              "type": "string",
+              "description": "Overtime monthly"
+            },
+            "bonus_monthly": {
+              "type": "string",
+              "description": "Bonus monthly"
+            },
+            "commission_monthly": {
+              "type": "string",
+              "description": "Commission monthly"
+            },
+            "other_monthly": {
+              "type": "string",
+              "description": "Other monthly"
+            },
+            "total_monthly": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Income"
+        },
+        "co_borrower_employment": {
+          "type": "object",
+          "properties": {
+            "employer_name": {
+              "type": "string",
+              "description": "Employer name"
+            },
+            "employer_address": {
+              "type": "string",
+              "description": "Employer address"
+            },
+            "position_title": {
+              "type": "string",
+              "description": "Position title"
+            },
+            "start_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Start date"
+            },
+            "years_in_profession": {
+              "type": "string",
+              "description": "Years in profession"
+            },
+            "employment_type": {
+              "type": "string",
+              "enum": [
+                "employed",
+                "self_employed"
+              ],
+              "description": "Employment type"
+            }
+          },
+          "description": "Co borrower employment"
+        },
+        "co_borrower_income": {
+          "type": "object",
+          "properties": {
+            "base_monthly": {
+              "type": "string",
+              "description": "Base monthly"
+            },
+            "overtime_monthly": {
+              "type": "string",
+              "description": "Overtime monthly"
+            },
+            "bonus_monthly": {
+              "type": "string",
+              "description": "Bonus monthly"
+            },
+            "commission_monthly": {
+              "type": "string",
+              "description": "Commission monthly"
+            },
+            "other_monthly": {
+              "type": "string",
+              "description": "Other monthly"
+            },
+            "total_monthly": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Co borrower income"
+        },
+        "combined_monthly_income": {
+          "type": "string",
+          "description": "Combined monthly income"
+        },
+        "previous_employment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "employer_name": {
+                "type": "string",
+                "description": "Employer name"
+              },
+              "dates": {
+                "type": "string",
+                "description": "Dates"
+              },
+              "position": {
+                "type": "string",
+                "description": "Position"
+              }
+            }
+          },
+          "description": "Previous employment"
+        }
+      },
+      "description": "Section 4 employment income"
+    },
+    "section_5_loan_property": {
+      "type": "object",
+      "required": [
+        "loan_info",
+        "property"
+      ],
+      "properties": {
+        "loan_info": {
+          "type": "object",
+          "required": [
+            "loan_purpose",
+            "loan_amount"
+          ],
+          "properties": {
+            "loan_purpose": {
+              "type": "string",
+              "enum": [
+                "purchase",
+                "refinance",
+                "construction",
+                "other"
+              ],
+              "description": "Loan purpose"
+            },
+            "loan_amount": {
+              "type": "string",
+              "description": "Loan amount"
+            },
+            "loan_term_months": {
+              "type": "string",
+              "description": "Loan term months"
+            },
+            "interest_rate": {
+              "type": "string",
+              "description": "Interest rate"
+            },
+            "loan_type": {
+              "type": "string",
+              "enum": [
+                "conventional",
+                "fha",
+                "va",
+                "usda",
+                "other"
+              ],
+              "description": "Loan type"
+            },
+            "amortization_type": {
+              "type": "string",
+              "enum": [
+                "fixed",
+                "arm",
+                "gpm",
+                "other"
+              ],
+              "description": "Amortization type"
+            },
+            "arm_type": {
+              "type": "string",
+              "description": "Arm type"
+            },
+            "fha_case_number": {
+              "type": "string",
+              "description": "Fha case number"
+            }
+          },
+          "description": "Loan info"
+        },
+        "property": {
+          "type": "object",
+          "required": [
+            "address"
+          ],
+          "properties": {
+            "address": {
+              "type": "object",
+              "properties": {
+                "street": {
+                  "type": "string",
+                  "description": "Street"
+                },
+                "unit": {
+                  "type": "string",
+                  "description": "Unit"
+                },
+                "city": {
+                  "type": "string",
+                  "description": "City"
+                },
+                "state": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{2}$",
+                  "description": "State"
+                },
+                "zip": {
+                  "type": "string",
+                  "pattern": "^[0-9]{5}(-[0-9]{4})?$",
+                  "description": "Zip"
+                },
+                "county": {
+                  "type": "string",
+                  "description": "County"
+                }
+              },
+              "description": "Address"
+            },
+            "property_value": {
+              "type": "string",
+              "description": "Property value"
+            },
+            "property_type": {
+              "type": "string",
+              "enum": [
+                "single_family",
+                "condo",
+                "multi_unit",
+                "manufactured"
+              ],
+              "description": "Property type"
+            },
+            "units": {
+              "type": "string",
+              "description": "Units"
+            },
+            "occupancy": {
+              "type": "string",
+              "enum": [
+                "primary_residence",
+                "second_home",
+                "investment"
+              ],
+              "description": "Occupancy"
+            },
+            "year_built": {
+              "type": "string",
+              "pattern": "^[0-9]{4}$",
+              "description": "Year built"
+            },
+            "legal_description": {
+              "type": "string",
+              "description": "Legal description"
+            }
+          },
+          "description": "Property"
+        },
+        "title_info": {
+          "type": "object",
+          "properties": {
+            "title_manner": {
+              "type": "string",
+              "description": "Title manner"
+            },
+            "estate_type": {
+              "type": "string",
+              "enum": [
+                "fee_simple",
+                "leasehold"
+              ],
+              "description": "Estate type"
+            },
+            "source_of_down_payment": {
+              "type": "string",
+              "description": "Source of down payment"
+            }
+          },
+          "description": "Title info"
+        }
+      },
+      "description": "Section 5 loan property"
+    },
+    "section_6_declarations": {
+      "type": "object",
+      "properties": {
+        "outstanding_judgments": {
+          "type": "boolean",
+          "description": "Outstanding judgments"
+        },
+        "bankruptcy_past_7_years": {
+          "type": "boolean",
+          "description": "Bankruptcy past 7 years"
+        },
+        "foreclosure_past_7_years": {
+          "type": "boolean",
+          "description": "Foreclosure past 7 years"
+        },
+        "lawsuit_party": {
+          "type": "boolean",
+          "description": "Lawsuit party"
+        },
+        "loan_default": {
+          "type": "boolean",
+          "description": "Loan default"
+        },
+        "alimony_child_support": {
+          "type": "boolean",
+          "description": "Alimony child support"
+        },
+        "borrowed_down_payment": {
+          "type": "boolean",
+          "description": "Borrowed down payment"
+        },
+        "co_maker_endorser": {
+          "type": "boolean",
+          "description": "Co maker endorser"
+        },
+        "us_citizen": {
+          "type": "boolean",
+          "description": "Us citizen"
+        },
+        "permanent_resident": {
+          "type": "boolean",
+          "description": "Permanent resident"
+        },
+        "primary_residence": {
+          "type": "boolean",
+          "description": "Primary residence"
+        },
+        "ownership_interest_past_3_years": {
+          "type": "boolean",
+          "description": "Ownership interest past 3 years"
+        }
+      },
+      "description": "Section 6 declarations"
+    },
+    "section_7_demographic": {
+      "type": "object",
+      "properties": {
+        "ethnicity": {
+          "type": "string",
+          "description": "Ethnicity"
+        },
+        "race": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Race"
+        },
+        "sex": {
+          "type": "string",
+          "description": "Sex"
+        },
+        "collection_method": {
+          "type": "string",
+          "enum": [
+            "face_to_face",
+            "telephone",
+            "fax_mail",
+            "internet"
+          ],
+          "description": "Collection method"
+        },
+        "borrower": {
+          "type": "object",
+          "properties": {
+            "ethnicity": {
+              "type": "string",
+              "description": "Ethnicity"
+            },
+            "race": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Race"
+            },
+            "sex": {
+              "type": "string",
+              "description": "Sex"
+            },
+            "collection_method": {
+              "type": "string",
+              "enum": [
+                "face_to_face",
+                "telephone",
+                "fax_mail",
+                "internet"
+              ],
+              "description": "Collection method"
+            }
+          },
+          "description": "Borrower"
+        },
+        "co_borrower": {
+          "type": "object",
+          "properties": {
+            "ethnicity": {
+              "type": "string",
+              "description": "Ethnicity"
+            },
+            "race": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Race"
+            },
+            "sex": {
+              "type": "string",
+              "description": "Sex"
+            },
+            "collection_method": {
+              "type": "string",
+              "enum": [
+                "face_to_face",
+                "telephone",
+                "fax_mail",
+                "internet"
+              ],
+              "description": "Collection method"
+            }
+          },
+          "description": "Co borrower"
+        }
+      },
+      "description": "Section 7 demographic"
+    },
+    "section_8_loan_originator": {
+      "type": "object",
+      "properties": {
+        "organization_name": {
+          "type": "string",
+          "description": "Organization name"
+        },
+        "organization_nmls": {
+          "type": "string",
+          "description": "Organization nmls"
+        },
+        "organization_address": {
+          "type": "string",
+          "description": "Organization address"
+        },
+        "originator_name": {
+          "type": "string",
+          "description": "Originator name"
+        },
+        "originator_nmls": {
+          "type": "string",
+          "description": "Originator nmls"
+        },
+        "originator_email": {
+          "type": "string",
+          "format": "email",
+          "description": "Originator email"
+        },
+        "originator_phone": {
+          "type": "string",
+          "description": "Originator phone"
+        }
+      },
+      "description": "Section 8 loan originator"
+    },
+    "section_9_signatures": {
+      "type": "object",
+      "properties": {
+        "borrower_signed": {
+          "type": "boolean",
+          "description": "Borrower signed"
+        },
+        "borrower_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Borrower date"
+        },
+        "co_borrower_signed": {
+          "type": "boolean",
+          "description": "Co borrower signed"
+        },
+        "co_borrower_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Co borrower date"
+        }
+      },
+      "description": "Section 9 signatures"
+    },
+    "transaction_details": {
+      "type": "object",
+      "properties": {
+        "purchase_price": {
+          "type": "string",
+          "description": "Purchase price"
+        },
+        "estimated_prepaid_items": {
+          "type": "string",
+          "description": "Estimated prepaid items"
+        },
+        "estimated_closing_costs": {
+          "type": "string",
+          "description": "Estimated closing costs"
+        },
+        "upfront_mip": {
+          "type": "string",
+          "description": "Upfront mip"
+        },
+        "seller_concessions": {
+          "type": "string",
+          "description": "Seller concessions"
+        },
+        "cash_from_borrower": {
+          "type": "string",
+          "description": "Cash from borrower"
+        },
+        "down_payment": {
+          "type": "string",
+          "description": "Down payment"
+        },
+        "down_payment_percentage": {
+          "type": "string",
+          "description": "Down payment percentage"
+        }
+      },
+      "description": "Transaction details"
+    },
+    "proposed_housing_expense": {
+      "type": "object",
+      "properties": {
+        "first_mortgage_pi": {
+          "type": "string",
+          "description": "First mortgage pi"
+        },
+        "hazard_insurance": {
+          "type": "string",
+          "description": "Hazard insurance"
+        },
+        "real_estate_taxes": {
+          "type": "string",
+          "description": "Real estate taxes"
+        },
+        "mortgage_insurance": {
+          "type": "string",
+          "description": "Mortgage insurance"
+        },
+        "hoa_dues": {
+          "type": "string",
+          "description": "Hoa dues"
+        },
+        "total": {
+          "type": "string",
+          "description": "Total"
+        }
+      },
+      "description": "Proposed housing expense"
+    },
+    "calculated_ratios": {
+      "type": "object",
+      "properties": {
+        "ltv": {
+          "type": "string",
+          "description": "Loan-to-value ratio as percentage"
+        },
+        "dti_front": {
+          "type": "string",
+          "description": "Front-end debt-to-income ratio"
+        },
+        "dti_back": {
+          "type": "string",
+          "description": "Back-end debt-to-income ratio"
+        }
+      },
+      "description": "Calculated ratios"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_sections_complete": {
+          "type": "boolean",
+          "description": "All sections complete"
+        },
+        "ssn_format_valid": {
+          "type": "boolean",
+          "description": "Ssn format valid"
+        },
+        "income_documented": {
+          "type": "boolean",
+          "description": "Income documented"
+        },
+        "signatures_present": {
+          "type": "boolean",
+          "description": "Signatures present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

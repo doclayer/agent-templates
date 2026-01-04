@@ -1,0 +1,77 @@
+EMPLOYEE EXPENSE REPORT
+
+Employee: Jennifer Martinez
+Employee ID: EMP-2847
+Department: Business Development
+Report Date: January 20, 2025
+
+Trip Purpose: Client meetings and conference attendance - London & Paris
+Travel Dates: January 10-17, 2025
+
+================================================================================
+EXPENSE DETAILS
+================================================================================
+
+AIRFARE
+-------
+United Airlines - SFO to LHR (Round Trip)
+Booking Ref: UA847291
+Amount: $1,847.00 USD
+
+LODGING
+-------
+The Langham London (4 nights)
+Confirmation: LNG-2025-8847
+Amount: GBP 1,280.00 (approx. $1,625.60 USD @ 1.27)
+
+Hotel Le Marais Paris (2 nights)
+Confirmation: HLM-92847
+Amount: EUR 520.00 (approx. $566.80 USD @ 1.09)
+
+GROUND TRANSPORTATION
+---------------------
+Heathrow Express - Airport to City
+Amount: GBP 25.00
+
+London Black Cab (3 trips)
+Amount: GBP 87.50
+
+Eurostar - London to Paris
+Amount: EUR 189.00
+
+Paris Metro/Taxi
+Amount: EUR 65.00
+
+MEALS
+-----
+Client Dinner - The Ivy, London
+Attendees: J. Martinez, Client: Robert Hughes (Acme Ltd)
+Amount: GBP 245.00 (incl. 20% VAT)
+
+Team Lunch - Paris Office
+Amount: EUR 156.00 (incl. 20% TVA)
+
+Per Diem Meals (5 days @ $75/day)
+Amount: $375.00 USD
+
+OTHER
+-----
+Conference Registration - TechSummit London
+Amount: GBP 450.00 (VAT exempt)
+
+================================================================================
+SUMMARY BY CURRENCY
+================================================================================
+
+USD Expenses:    $2,222.00
+GBP Expenses:    GBP 2,087.50 (approx. $2,651.13 USD)
+EUR Expenses:    EUR 930.00 (approx. $1,013.70 USD)
+
+TOTAL (USD Equivalent): $5,886.83
+
+Exchange rates as of January 17, 2025:
+GBP/USD: 1.27
+EUR/USD: 1.09
+
+Approved by: Michael Chen, VP Business Development
+Date: January 22, 2025

@@ -1,0 +1,80 @@
+{
+  "account_name": "Brightside Marketing Agency",
+  "account_id": "ACC-00847",
+  "segment": "SMB",
+  "revenue_at_risk": "$1,850.00",
+  "contract_renewal_date": null,
+  "days_until_renewal": null,
+  "usage_metrics": {
+    "active_users": {
+      "current": 9,
+      "previous": 12,
+      "change_percentage": "-25.0%"
+    },
+    "api_calls": {
+      "current": "N/A",
+      "previous": "N/A",
+      "change_percentage": "N/A"
+    },
+    "feature_adoption": "3/6 features (basic only)",
+    "storage_used": "24% of 50GB allocation"
+  },
+  "nps_score": null,
+  "nps_category": null,
+  "nps_feedback": "Declined to participate in survey",
+  "csat_score": null,
+  "support_metrics": {
+    "open_tickets": 0,
+    "tickets_last_quarter": 3,
+    "escalations": 0,
+    "avg_resolution_time": "N/A"
+  },
+  "engagement_metrics": {
+    "days_since_last_login": 2,
+    "days_since_csm_contact": 44,
+    "executive_sponsor_status": "changed_role"
+  },
+  "billing_status": {
+    "status": "current",
+    "failed_payments": 1,
+    "days_overdue": 0
+  },
+  "health_score": 52,
+  "risk_level": "MEDIUM",
+  "churn_indicators": [
+    "Customer inquired about cancellation process in November",
+    "Primary champion (Marketing Director) on maternity leave",
+    "Active user count declined 25% (12 to 9 users)",
+    "Document upload velocity dropped 75% (180 to 45 documents)",
+    "Limited feature adoption - only using 3 basic features",
+    "Unsubscribed from newsletter communications",
+    "Declined NPS survey participation",
+    "Training completion only 25% (1 of 4 sessions)",
+    "No engagement with product update emails"
+  ],
+  "recommended_actions": [
+    {
+      "action": "Proactive check-in call to understand current needs",
+      "priority": "high",
+      "owner": "CSM"
+    },
+    {
+      "action": "Offer personalized training session on unused features",
+      "priority": "medium",
+      "owner": "CSM"
+    },
+    {
+      "action": "Share marketing agency success stories and use cases",
+      "priority": "medium",
+      "owner": "CSM"
+    },
+    {
+      "action": "Identify interim champion while primary contact on leave",
+      "priority": "high",
+      "owner": "CSM"
+    }
+  ],
+  "csm_assigned": "Unassigned (pooled support)",
+  "document_type": "churn_risk_alert",
+  "alert_generated_at": "2025-01-18T14:30:00Z"
+}

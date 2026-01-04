@@ -1,0 +1,253 @@
+===============================================================================
+                    COMPOUND PRESCRIPTION ORDER
+                 ** CONTAINS CONTROLLED SUBSTANCES **
+===============================================================================
+
+PRESCRIBER INFORMATION:
+-----------------------
+Gregory A. Morrison, MD, DABPM
+Board Certified Pain Management
+Board Certified Anesthesiology
+Southwest Pain & Spine Institute
+2847 Desert Ridge Boulevard, Suite 150
+Phoenix, AZ 85028
+
+Phone: (602) 555-7890
+Fax: (602) 555-7891
+NPI: 1456789012
+State License: MD-AZ-28471
+DEA: FM2847561  [Schedule II-V Prescribing Authority]
+
+Supervising Physician Attestation: This compound contains Schedule II
+controlled substances. I have personally evaluated the patient and
+determined that the prescribed compound is medically necessary.
+
+===============================================================================
+
+PATIENT INFORMATION:
+--------------------
+Name: Margaret E. Sullivan
+Date of Birth: March 15, 1952
+Address: 1247 Ocotillo Lane, Scottsdale, AZ 85255
+Phone: (480) 555-2234
+
+Known Allergies:
+- Morphine (severe nausea/vomiting)
+- NSAIDs (GI bleeding history)
+- Preservatives (contact dermatitis)
+
+Weight: 68 kg
+Height: 165 cm
+
+Medical Conditions:
+- Chronic Regional Pain Syndrome (CRPS) Type I, right lower extremity
+- Diabetic peripheral neuropathy
+- Failed back surgery syndrome
+- Chemotherapy-induced peripheral neuropathy (breast cancer, in remission)
+
+===============================================================================
+
+DATE: January 8, 2025
+
+** COMPOUND PRESCRIPTION - TOPICAL PAIN FORMULATION **
+
+Rx #1 - COMPOUNDED TOPICAL ANALGESIC CREAM
+
+INGREDIENTS:                          QUANTITY/CONCENTRATION
+------------------------------------------------------------------------
+Ketamine HCl                          10% w/w (Schedule III)
+Baclofen                              2% w/w
+Amitriptyline HCl                     4% w/w
+Gabapentin                            6% w/w
+Clonidine HCl                         0.2% w/w
+Lidocaine HCl                         5% w/w
+
+BASE:
+PLO (Pluronic Lecithin Organogel)     q.s. to 120 grams
+Preservative-free formulation per patient allergy
+
+Sig: Apply 1 gram (approximately 1/4 teaspoon) to affected area on right
+     lower leg and foot three to four times daily as needed for pain.
+     Massage gently until absorbed. Wash hands after application unless
+     hands are the treatment area.
+
+     Maximum daily dose: 4 grams
+     Avoid application to broken skin or open wounds.
+     External use only - Do not take by mouth.
+     Keep away from eyes, nose, and mouth.
+
+Dispense: 120 grams (30-day supply)
+Days Supply: 30
+Refills: 2 (Two) - Valid for 6 months from date of issue
+
+------------------------------------------------------------------------
+
+Rx #2 - COMPOUNDED ORAL SOLUTION FOR BREAKTHROUGH PAIN
+
+INGREDIENTS:                          QUANTITY/CONCENTRATION
+------------------------------------------------------------------------
+Oxycodone HCl                         5 mg/mL (Schedule II)
+Hydromorphone HCl                     0.5 mg/mL (Schedule II)
+Dexamethasone                         0.1 mg/mL
+
+VEHICLE:
+Ora-Sweet SF (Sugar-Free)             q.s. to 60 mL
+Preservative-free formulation
+
+Sig: Take 2.5 mL (containing Oxycodone 12.5 mg + Hydromorphone 1.25 mg)
+     by mouth every 6 hours as needed for severe breakthrough pain not
+     controlled by topical therapy.
+
+     Maximum: 4 doses (10 mL total) per 24 hours
+     Do not drive or operate machinery after taking this medication.
+     Do not consume alcohol.
+     Store in refrigerator.
+
+Dispense: 60 mL (24 doses)
+Days Supply: 6-30 (PRN usage expected)
+Refills: 0 (Zero) - Schedule II, no refills permitted
+
+------------------------------------------------------------------------
+
+Rx #3 - COMPOUNDED RECTAL SUPPOSITORY FOR SEVERE EPISODES
+
+INGREDIENTS:                          QUANTITY/CONCENTRATION
+------------------------------------------------------------------------
+Ketamine HCl                          25 mg per suppository (Schedule III)
+Diazepam                              5 mg per suppository (Schedule IV)
+Ondansetron                           4 mg per suppository
+
+BASE:
+Fattibase                             2 grams per suppository
+
+Sig: Insert one (1) suppository rectally every 8 hours as needed for
+     severe pain episodes with muscle spasm when oral route not tolerated.
+
+     Maximum: 3 suppositories per 24 hours
+     May cause drowsiness - do not drive or operate machinery.
+     Store in refrigerator.
+
+Dispense: 12 suppositories
+Days Supply: 4-30 (PRN usage expected)
+Refills: 2 (Two) - Valid for 6 months from date of issue
+
+===============================================================================
+
+CONTROLLED SUBSTANCE SUMMARY:
+-----------------------------
+This prescription order contains the following controlled substances:
+
+Schedule II:
+- Oxycodone HCl (Rx #2)
+- Hydromorphone HCl (Rx #2)
+
+Schedule III:
+- Ketamine HCl (Rx #1, Rx #3)
+
+Schedule IV:
+- Diazepam (Rx #3)
+
+Total Controlled Substance Content (per prescription fill):
+- Oxycodone: 300 mg total (60 mL x 5 mg/mL)
+- Hydromorphone: 30 mg total (60 mL x 0.5 mg/mL)
+- Ketamine: 12,000 mg (Rx #1) + 300 mg (Rx #3) = 12,300 mg total
+- Diazepam: 60 mg total (12 suppositories x 5 mg)
+
+===============================================================================
+
+CLINICAL JUSTIFICATION:
+-----------------------
+This patient has complex, multi-mechanism chronic pain from CRPS, diabetic
+neuropathy, failed back surgery, and chemotherapy-induced neuropathy. She
+cannot tolerate oral NSAIDs or morphine-based opioids. The compounded
+topical formulation provides multi-modal analgesia with reduced systemic
+exposure. The oral solution combines low-dose oxycodone with hydromorphone
+for breakthrough pain in a patient with proven tolerance to these specific
+opioids (documented stable regimen for 18 months). Rectal suppositories
+are prescribed for severe episodes when nausea prevents oral administration.
+
+Diagnosis Codes:
+- G90.59 - Complex regional pain syndrome I, other specified site
+- E11.42 - Type 2 diabetes with diabetic polyneuropathy
+- G89.4 - Chronic pain syndrome
+- G62.0 - Drug-induced polyneuropathy
+- M54.5 - Low back pain
+
+===============================================================================
+
+PRESCRIPTION MONITORING PROGRAM COMPLIANCE:
+-------------------------------------------
+Arizona CSPMP (Controlled Substances Prescription Monitoring Program)
+- Patient profile checked: January 8, 2025
+- Last controlled substance dispensed: December 28, 2024
+- Prescriber registered and compliant
+- No concerning patterns identified
+- Patient enrolled in pain management agreement
+
+===============================================================================
+
+DAW: 1 - Substitution Not Allowed by Prescriber
+     (Specific compounding required per formulation)
+
+===============================================================================
+
+                    [SIGNATURE]
+                    Gregory A. Morrison, MD, DABPM
+                    DEA: FM2847561
+                    Date: 01/08/2025
+
+===============================================================================
+                      FOR COMPOUNDING PHARMACY USE ONLY
+===============================================================================
+
+RECEIVED BY: Precision Compounding Pharmacy
+Address: 8945 North Hayden Road, Suite 200, Scottsdale, AZ 85258
+Phone: (480) 555-4567
+NPI: 1234598765
+AZ Pharmacy License: PHA-0012847
+
+Date Received: January 8, 2025
+Compounding Pharmacist: Dr. Lisa Chen, PharmD, FIACP
+
+VERIFICATION:
+- DEA number verified: Valid
+- CSPMP checked: Consistent with prescriber check
+- Formulation compatibility verified
+- Stability data reviewed (beyond-use date assignment)
+- Patient counseling scheduled
+
+BEYOND-USE DATING:
+- Rx #1 (Topical Cream): 90 days refrigerated, 30 days room temperature
+- Rx #2 (Oral Solution): 14 days refrigerated
+- Rx #3 (Suppositories): 180 days refrigerated
+
+RX NUMBERS ASSIGNED:
+- Rx #1: CMP-2025-00147
+- Rx #2: CMP-2025-00148
+- Rx #3: CMP-2025-00149
+
+COMPOUNDING DOCUMENTATION:
+- Master formulation record on file
+- Compounding log completed
+- Quality control testing performed
+- Potency verification: Within 90-110% of label claim
+
+INSURANCE:
+Plan: OptumRx Specialty Pharmacy Benefits
+BIN: 610494
+PCN: 9999
+Group: RX7847
+Member ID: MSU847291034
+
+Compound Coverage Status:
+- Rx #1: Prior authorization APPROVED (PA# OPT-2025-78421)
+- Rx #2: Prior authorization APPROVED (PA# OPT-2025-78422)
+- Rx #3: Prior authorization APPROVED (PA# OPT-2025-78423)
+
+Patient Copay (Specialty Tier):
+- Rx #1: $125.00
+- Rx #2: $85.00
+- Rx #3: $65.00
+Total Copay: $275.00
+
+===============================================================================

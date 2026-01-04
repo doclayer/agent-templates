@@ -1,0 +1,557 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Laboratory Results Extraction Schema",
+  "description": "Schema for extracted laboratory test results from clinical lab reports",
+  "type": "object",
+  "required": [
+    "document_type",
+    "report_date",
+    "patient_info",
+    "test_panels"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "lab_results",
+      "description": "Document type identifier"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the lab report in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "report_time": {
+      "type": "string",
+      "pattern": "^([01]?[0-9]|2[0-3]):[0-5][0-9]$",
+      "description": "Time of report in HH:MM format"
+    },
+    "report_status": {
+      "type": "string",
+      "enum": [
+        "Final",
+        "Preliminary",
+        "Corrected",
+        "Amended"
+      ],
+      "description": "Status of the lab report"
+    },
+    "laboratory_info": {
+      "type": "object",
+      "description": "Information about the performing laboratory",
+      "properties": {
+        "lab_name": {
+          "type": "string",
+          "description": "Lab name"
+        },
+        "lab_address": {
+          "type": "string",
+          "description": "Lab address"
+        },
+        "clia_number": {
+          "type": "string",
+          "pattern": "^[0-9]{2}D[0-9]{7}$",
+          "description": "CLIA certification number"
+        },
+        "npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "10-digit National Provider Identifier"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "medical_director": {
+          "type": "string",
+          "description": "Medical director"
+        }
+      }
+    },
+    "patient_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "description": "Patient demographic information",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F",
+            "U"
+          ],
+          "description": "Gender"
+        },
+        "mrn": {
+          "type": "string",
+          "description": "Mrn"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "location": {
+          "type": "string",
+          "description": "Location"
+        }
+      }
+    },
+    "ordering_info": {
+      "type": "object",
+      "description": "Information about the ordering provider",
+      "properties": {
+        "ordering_provider": {
+          "type": "string",
+          "description": "Ordering provider"
+        },
+        "ordering_provider_npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "Ordering provider npi"
+        },
+        "ordering_facility": {
+          "type": "string",
+          "description": "Ordering facility"
+        },
+        "order_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Order date"
+        },
+        "order_number": {
+          "type": "string",
+          "description": "Order number"
+        }
+      }
+    },
+    "specimen_info": {
+      "type": "object",
+      "description": "Specimen collection and handling details",
+      "properties": {
+        "specimen_type": {
+          "type": "string",
+          "description": "Specimen type"
+        },
+        "collection_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Collection date"
+        },
+        "collection_time": {
+          "type": "string",
+          "description": "Collection time"
+        },
+        "received_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Received date"
+        },
+        "received_time": {
+          "type": "string",
+          "description": "Received time"
+        },
+        "specimen_source": {
+          "type": "string",
+          "description": "Specimen source"
+        },
+        "fasting": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "Whether patient was fasting"
+        },
+        "specimen_id": {
+          "type": "string",
+          "description": "Specimen id"
+        }
+      }
+    },
+    "test_panels": {
+      "type": "array",
+      "description": "Array of test panels with individual test results",
+      "items": {
+        "type": "object",
+        "required": [
+          "panel_name",
+          "tests"
+        ],
+        "properties": {
+          "panel_name": {
+            "type": "string",
+            "description": "Panel name"
+          },
+          "panel_code": {
+            "type": "string",
+            "description": "Panel code"
+          },
+          "tests": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "test_name",
+                "result"
+              ],
+              "properties": {
+                "test_name": {
+                  "type": "string",
+                  "description": "Test name"
+                },
+                "test_code": {
+                  "type": "string",
+                  "description": "LOINC code if available"
+                },
+                "result": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Result value"
+                },
+                "result_unit": {
+                  "type": "string",
+                  "description": "Result unit"
+                },
+                "reference_range": {
+                  "type": "string",
+                  "description": "Reference range"
+                },
+                "reference_range_low": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Reference range low"
+                },
+                "reference_range_high": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Reference range high"
+                },
+                "flag": {
+                  "type": "string",
+                  "enum": [
+                    "H",
+                    "L",
+                    "HH",
+                    "LL",
+                    "C",
+                    "A",
+                    "Normal",
+                    ""
+                  ],
+                  "description": "Abnormal flag indicator"
+                },
+                "flag_meaning": {
+                  "type": "string",
+                  "description": "Flag meaning"
+                },
+                "result_status": {
+                  "type": "string",
+                  "enum": [
+                    "Final",
+                    "Preliminary",
+                    "Corrected"
+                  ],
+                  "description": "Result status"
+                },
+                "performed_date": {
+                  "type": "string",
+                  "format": "date",
+                  "description": "Performed date"
+                },
+                "method": {
+                  "type": "string",
+                  "description": "Method"
+                },
+                "comment": {
+                  "type": "string",
+                  "description": "Comment"
+                }
+              }
+            },
+            "description": "Tests"
+          }
+        }
+      }
+    },
+    "individual_tests": {
+      "type": "array",
+      "description": "Individual tests not part of a panel",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_name": {
+            "type": "string",
+            "description": "Test name"
+          },
+          "test_code": {
+            "type": "string",
+            "description": "Test code"
+          },
+          "result": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Result"
+          },
+          "result_unit": {
+            "type": "string",
+            "description": "Result unit"
+          },
+          "reference_range": {
+            "type": "string",
+            "description": "Reference range"
+          },
+          "flag": {
+            "type": "string",
+            "description": "Flag"
+          },
+          "interpretation": {
+            "type": "string",
+            "description": "Interpretation"
+          }
+        }
+      }
+    },
+    "microbiology_results": {
+      "type": "object",
+      "description": "Culture and sensitivity results",
+      "properties": {
+        "culture_type": {
+          "type": "string",
+          "description": "Culture type"
+        },
+        "collection_site": {
+          "type": "string",
+          "description": "Collection site"
+        },
+        "gram_stain": {
+          "type": "string",
+          "description": "Gram stain"
+        },
+        "organism_isolated": {
+          "type": "string",
+          "description": "Organism isolated"
+        },
+        "colony_count": {
+          "type": "string",
+          "description": "Colony count"
+        },
+        "sensitivities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "antibiotic": {
+                "type": "string",
+                "description": "Antibiotic"
+              },
+              "mic": {
+                "type": "string",
+                "description": "Mic"
+              },
+              "interpretation": {
+                "type": "string",
+                "enum": [
+                  "S",
+                  "I",
+                  "R"
+                ],
+                "description": "Interpretation"
+              }
+            }
+          },
+          "description": "Sensitivities"
+        },
+        "preliminary_results": {
+          "type": "string",
+          "description": "Preliminary results"
+        },
+        "final_results": {
+          "type": "string",
+          "description": "Final results"
+        }
+      }
+    },
+    "pathology_info": {
+      "type": "object",
+      "properties": {
+        "pathologist": {
+          "type": "string",
+          "description": "Pathologist"
+        },
+        "diagnosis": {
+          "type": "string",
+          "description": "Diagnosis"
+        },
+        "gross_description": {
+          "type": "string",
+          "description": "Gross description"
+        },
+        "microscopic_description": {
+          "type": "string",
+          "description": "Microscopic description"
+        }
+      },
+      "description": "Pathology info"
+    },
+    "critical_values": {
+      "type": "array",
+      "description": "Tests with critical/panic values requiring immediate notification",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_name": {
+            "type": "string",
+            "description": "Test name"
+          },
+          "result": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Result"
+          },
+          "notified_to": {
+            "type": "string",
+            "description": "Notified to"
+          },
+          "notification_time": {
+            "type": "string",
+            "description": "Notification time"
+          },
+          "read_back_confirmed": {
+            "type": "boolean",
+            "description": "Read back confirmed"
+          }
+        }
+      }
+    },
+    "calculated_values": {
+      "type": "object",
+      "description": "Calculated laboratory values",
+      "properties": {
+        "egfr": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Egfr"
+        },
+        "ldl_calculated": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Ldl calculated"
+        },
+        "anion_gap": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Anion gap"
+        },
+        "bun_creatinine_ratio": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Bun creatinine ratio"
+        }
+      }
+    },
+    "interpretation": {
+      "type": "object",
+      "properties": {
+        "overall_interpretation": {
+          "type": "string",
+          "description": "Overall interpretation"
+        },
+        "clinical_comments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Clinical comments"
+        },
+        "follow_up_recommended": {
+          "type": "string",
+          "description": "Follow up recommended"
+        }
+      },
+      "description": "Interpretation"
+    },
+    "previous_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_name": {
+            "type": "string",
+            "description": "Test name"
+          },
+          "previous_result": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Previous result"
+          },
+          "previous_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Previous date"
+          },
+          "trend": {
+            "type": "string",
+            "enum": [
+              "Increasing",
+              "Decreasing",
+              "Stable"
+            ],
+            "description": "Trend"
+          }
+        }
+      },
+      "description": "Previous results"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_results_final": {
+          "type": "boolean",
+          "description": "All results final"
+        },
+        "critical_values_flagged": {
+          "type": "boolean",
+          "description": "Critical values flagged"
+        },
+        "reference_ranges_included": {
+          "type": "boolean",
+          "description": "Reference ranges included"
+        },
+        "patient_info_complete": {
+          "type": "boolean",
+          "description": "Patient info complete"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

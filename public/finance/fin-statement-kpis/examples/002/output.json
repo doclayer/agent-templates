@@ -1,0 +1,19 @@
+{
+  "period": "FY 2024",
+  "revenue": "$1,000,000,000",
+  "cost_of_goods_sold": "$484,725,000",
+  "gross_profit": "$515,275,000",
+  "operating_expenses": "$395,000,000",
+  "depreciation": "$40,000,000",
+  "interest_expense": "$15,000,000",
+  "operating_income": "$120,275,000",
+  "ebitda": "$160,275,000",
+  "net_income": "$84,206,000",
+  "gross_margin": "51.5%",
+  "operating_margin": "12.0%",
+  "ebitda_margin": "16.0%",
+  "net_margin": "8.4%",
+  "revenue_growth": "11.1%",
+  "earnings_per_share_basic": "$1.68",
+  "earnings_per_share_diluted": "$1.65"
+}

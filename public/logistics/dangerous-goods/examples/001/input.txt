@@ -1,0 +1,133 @@
+SHIPPER'S DECLARATION FOR DANGEROUS GOODS
+(IATA Dangerous Goods Regulations)
+
+Air Waybill No: 020-12345678
+Page 1 of 1
+Date: November 8, 2024
+
+SHIPPER
+ChemTech Solutions Inc.
+4500 Industrial Park Drive
+Houston, TX 77015
+United States
+Contact: Michael Torres, Hazmat Coordinator
+24-Hour Emergency Phone: +1 800-555-CHEM (2436)
+Email: hazmat@chemtechsolutions.com
+
+CONSIGNEE
+European Chemical Distributors GmbH
+Industriestrasse 45
+60314 Frankfurt am Main
+Germany
+Contact: Klaus Weber
+Tel: +49 69 7890 4500
+
+TRANSPORT DETAILS
+Air Waybill: 020-12345678
+Booking Reference: LH-CARGO-2024-89012
+Aircraft Type: Boeing 777-F
+Departure Airport: Houston George Bush Intercontinental (IAH)
+Destination Airport: Frankfurt (FRA)
+Cargo Aircraft Only: NO - PASSENGER AND CARGO AIRCRAFT
+
+DANGEROUS GOODS INFORMATION
+
+Item 1:
+UN Number: UN1219
+Proper Shipping Name: ISOPROPANOL (ISOPROPYL ALCOHOL)
+Technical Name: 2-Propanol
+Class/Division: 3
+Subsidiary Risk: None
+Packing Group: II
+Quantity: 200 L (4 x 50L drums)
+Net Quantity per Package: 50 L
+Number of Packages: 4
+Package Type: 1A1 - Steel drums, closed head
+Packing Instruction: PI364
+Authorization: Not required
+
+Labels Required: FLAMMABLE LIQUID (Class 3)
+UN Number Mark: UN1219
+
+Item 2:
+UN Number: UN2796
+Proper Shipping Name: SULPHURIC ACID with not more than 51% acid
+Technical Name: Sulfuric Acid Solution
+Class/Division: 8
+Subsidiary Risk: None
+Packing Group: II
+Quantity: 100 L (4 x 25L jerricans)
+Net Quantity per Package: 25 L
+Number of Packages: 4
+Package Type: 3H1 - Plastic jerricans
+Packing Instruction: PI851
+Authorization: Not required
+
+Labels Required: CORROSIVE (Class 8)
+UN Number Mark: UN2796
+
+Item 3:
+UN Number: UN1950
+Proper Shipping Name: AEROSOLS, non-flammable
+Technical Name: Compressed Gas Aerosol (Nitrogen propellant)
+Class/Division: 2.2
+Subsidiary Risk: None
+Packing Group: N/A (Gases have no PG)
+Quantity: 48 units (4 cartons x 12 cans)
+Net Quantity per Package: 150 ml each (1800 ml per carton)
+Number of Packages: 4
+Package Type: 4G - Fiberboard boxes
+Packing Instruction: PI203
+Authorization: Not required
+
+Labels Required: NON-FLAMMABLE GAS (Class 2.2)
+UN Number Mark: UN1950
+
+PACKAGE DETAILS
+Total Number of Packages: 12
+Package Types: Steel drums (4), Plastic jerricans (4), Fiberboard boxes (4)
+Total Gross Weight: 425 KG
+Total Net Weight of DG: 348 KG
+
+HANDLING INFORMATION
+Special Handling Instructions:
+- Keep upright at all times
+- Store away from direct sunlight
+- Maintain temperature between 15-25°C
+Temperature Control Required: NO
+Cargo Aircraft Only: NO
+Overpack Used: NO
+
+EMERGENCY INFORMATION
+24-Hour Emergency Contact: ChemTech Emergency Response
+Emergency Phone: +1 800-555-CHEM (2436)
+ERG Guide Numbers:
+- UN1219: Guide 129
+- UN2796: Guide 137
+- UN1950: Guide 126
+
+COMPLIANCE INFORMATION
+IATA DGR Edition: 65th Edition (2024)
+Applicable Packing Instructions:
+- PI364 (Flammable Liquids)
+- PI851 (Corrosives)
+- PI203 (Aerosols)
+
+SHIPPER'S CERTIFICATION
+
+This is to certify that the contents of this consignment are fully and accurately described above by the proper shipping name, and are classified, packaged, marked and labelled/placarded, and are in all respects in proper condition for transport according to applicable international and national governmental regulations.
+
+I declare that all of the applicable air transport requirements have been met.
+
+I declare that the contents of this consignment are not restricted by IATA, ICAO or any applicable national government regulations.
+
+Signatory Name: Michael Torres
+Title/Position: Hazmat Coordinator
+Signature: [SIGNED]
+Date: November 8, 2024
+Place: Houston, TX, USA
+
+Packed According To: IATA Dangerous Goods Regulations 65th Edition
+Training Certification: Current (Valid through December 2025)
+
+SHIPPER CERTIFIED: YES

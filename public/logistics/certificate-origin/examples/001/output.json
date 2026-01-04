@@ -1,0 +1,109 @@
+{
+  "document_type": "certificate_of_origin",
+  "certificate_type": "non_preferential",
+  "certificate_form": "Generic CO",
+  "certificate_number": "AMCC-2024-089567",
+  "issue_date": "2024-03-25",
+  "issuing_authority": {
+    "name": "American Chamber of Commerce - International Division",
+    "country": "United States",
+    "address": "1615 H Street NW, Washington, DC 20062, USA",
+    "stamp_present": true,
+    "signature_present": true
+  },
+  "exporter": {
+    "name": "PRECISION TOOLS MANUFACTURING INC.",
+    "address": {
+      "street": "4521 Industrial Boulevard, Suite 200",
+      "city": "Cleveland",
+      "country": "United States of America",
+      "postal_code": "OH 44135"
+    },
+    "tax_id": "34-7891234",
+    "registration_number": null
+  },
+  "consignee": {
+    "name": "WERKZEUG HANDEL GMBH",
+    "address": {
+      "street": "Industriestrasse 45",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "postal_code": "70565"
+    }
+  },
+  "producer": {
+    "name": "PRECISION TOOLS MANUFACTURING INC.",
+    "address": "4521 Industrial Boulevard, Suite 200, Cleveland, OH 44135, USA",
+    "country": "United States of America",
+    "same_as_exporter": true
+  },
+  "transport_details": {
+    "mode_of_transport": "Sea",
+    "vessel_aircraft": "ATLANTIC PIONEER",
+    "port_of_loading": "Port Newark, NJ, USA",
+    "port_of_discharge": "Hamburg, Germany",
+    "route": "Direct"
+  },
+  "goods": [
+    {
+      "marks_numbers": "WERKZEUG HAMBURG PO: WH-2024-0567 C/NO 1-50 MADE IN USA",
+      "package_count": 50,
+      "package_type": "WOODEN CASES",
+      "description": "INDUSTRIAL CUTTING TOOLS - CARBIDE TIPPED DRILL BITS (VARIOUS SIZES), HSS END MILLS, INDEXABLE INSERTS",
+      "hs_code": "8207.30.6000",
+      "quantity": 2500,
+      "unit": "PCS",
+      "weight": 1850,
+      "weight_unit": "KG",
+      "country_of_origin": "United States of America",
+      "origin_criterion": null
+    }
+  ],
+  "origin_declaration": {
+    "country_of_origin": "United States of America",
+    "origin_criteria_code": null,
+    "cumulation_applied": false,
+    "cumulation_countries": [],
+    "declaration_text": "The undersigned hereby declares that the above details and statements are correct; that all the goods were produced in the UNITED STATES OF AMERICA and that they comply with the origin requirements specified for those goods."
+  },
+  "preferential_info": {
+    "trade_agreement": null,
+    "agreement_code": null,
+    "preference_criterion": null,
+    "tariff_treatment": null,
+    "duty_rate_claimed": null
+  },
+  "eur1_specific": null,
+  "usmca_specific": null,
+  "gsp_form_a_specific": null,
+  "references": {
+    "invoice_number": "PTM-2024-1892",
+    "invoice_date": "2024-03-22",
+    "po_number": "WH-2024-0567",
+    "bl_awb_number": null,
+    "export_permit": null
+  },
+  "validity": {
+    "valid_from": "2024-03-25",
+    "valid_until": null,
+    "blanket_certificate": false,
+    "single_shipment": true
+  },
+  "certifications": {
+    "exporter_declaration": true,
+    "exporter_signature": true,
+    "exporter_date": "2024-03-22",
+    "chamber_certification": true,
+    "chamber_signature": true,
+    "chamber_date": "2024-03-25",
+    "customs_endorsement": false,
+    "customs_stamp": false
+  },
+  "validation": {
+    "certificate_complete": true,
+    "origin_clearly_stated": true,
+    "signatures_present": true,
+    "stamps_present": true,
+    "valid_for_preference": false
+  }
+}

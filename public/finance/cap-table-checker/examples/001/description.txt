@@ -1,0 +1,1 @@
+Startup capitalization table showing common stock and Series A preferred shares with founder and employee shareholdings. Demonstrates extraction of share classes, ownership percentages, and fully diluted analysis.

@@ -1,0 +1,100 @@
+===============================================================================
+                    UK GLOBAL HEALTH INSURANCE CARD
+                              (UK GHIC)
+===============================================================================
+
+[UK Government Crown Logo]
+
+-------------------------------------------------------------------------------
+                              CARD DETAILS
+-------------------------------------------------------------------------------
+
+Field 1 - Surname:
+SMITH
+
+Field 2 - Given Names:
+EMMA LOUISE
+
+Field 3 - Date of Birth:
+22/08/1992
+
+Field 4 - Personal Identification Number:
+NHS 943 826 1547
+
+Field 5 - Institution Identification Number:
+UK-NHS-001
+
+Field 6 - Card Identification Number:
+GHIC-8837261547-2024
+
+Field 7 - Expiry Date:
+15/06/2029
+
+Field 8 - Country Code:
+GB
+
+Field 9 - Institution Name:
+NHS Business Services Authority
+
+-------------------------------------------------------------------------------
+                           ISSUING AUTHORITY
+-------------------------------------------------------------------------------
+
+Institution: NHS Business Services Authority
+Address: Bridge House, 152 Pilgrim Street, Newcastle upon Tyne, NE1 6SN
+Website: www.nhsbsa.nhs.uk
+Helpline: +44 191 218 1999
+
+Issue Date: 15/06/2024
+
+-------------------------------------------------------------------------------
+                              CARD DESIGN
+-------------------------------------------------------------------------------
+
+Front Side:
+- Purple/Blue gradient card design
+- UK Government Crown logo
+- "UK Global Health Insurance Card" text
+- Union Jack element
+- Holographic security overlay
+
+Back Side:
+- Cardholder personal data
+- NHS number displayed
+- Machine-readable zone
+- Emergency contact numbers
+
+-------------------------------------------------------------------------------
+                    POST-BREXIT COVERAGE INFORMATION
+-------------------------------------------------------------------------------
+
+UK GHIC Validity:
+This UK Global Health Insurance Card (GHIC) replaced the UK-issued EHIC
+following Brexit. It provides access to medically necessary state-provided
+healthcare during temporary visits to:
+
+- All 27 EU member states
+- Norway, Iceland, Liechtenstein (EEA)
+- Switzerland
+
+Coverage Notes:
+- Same coverage as EU EHIC holders receive
+- Covers necessary medical treatment only
+- Does not cover private treatment
+- Not valid for planned medical treatment abroad
+- Repatriation costs not included
+
+Important: UK nationals should also have appropriate travel insurance
+for comprehensive coverage including repatriation.
+
+For S1 holders or residents abroad, different rules may apply.
+
+-------------------------------------------------------------------------------
+                         EMERGENCY CONTACTS
+-------------------------------------------------------------------------------
+
+Within EU: Call 112 (European emergency number)
+NHS Direct: 111 (from UK)
+NHS Overseas Healthcare Services: +44 191 218 1999
+
+===============================================================================

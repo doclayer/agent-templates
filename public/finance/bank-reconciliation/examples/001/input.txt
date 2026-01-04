@@ -1,0 +1,130 @@
+BANK RECONCILIATION STATEMENT
+=====================================
+
+Company: Westfield Manufacturing Inc.
+Account: Operating Checking Account
+Bank: First National Bank
+Account Number: ****-4521
+Period Ending: November 30, 2024
+
+Prepared by: Sarah Chen, Staff Accountant
+Reviewed by: Michael Torres, Controller
+Preparation Date: December 5, 2024
+
+-------------------------------------------
+BANK STATEMENT SUMMARY
+-------------------------------------------
+
+Statement Date: November 30, 2024
+Beginning Balance (Nov 1): $125,340.67
+Total Deposits: $287,500.00
+Total Withdrawals: $198,765.43
+Ending Balance per Bank: $214,075.24
+
+-------------------------------------------
+GENERAL LEDGER BALANCE
+-------------------------------------------
+
+Cash - Operating Account (GL 1010)
+Balance as of November 30, 2024: $211,892.74
+
+-------------------------------------------
+RECONCILIATION: BANK TO BOOK
+-------------------------------------------
+
+Starting Point: Bank Statement Balance
+Ending Balance per Bank Statement: $214,075.24
+
+ADD: Deposits in Transit
+  11/29/2024 - Customer payment #4521: $8,500.00
+  11/30/2024 - Customer payment #4522: $12,750.00
+  Total Deposits in Transit: $21,250.00
+
+LESS: Outstanding Checks
+  Check #3845 - 11/15/2024 - ABC Supplies: $4,250.00
+  Check #3851 - 11/22/2024 - Johnson Electric: $6,890.00
+  Check #3855 - 11/28/2024 - City Utilities: $1,892.50
+  Check #3856 - 11/29/2024 - Metro Insurance: $8,400.00
+  Total Outstanding Checks: $21,432.50
+
+Bank Errors: None identified
+
+ADJUSTED BANK BALANCE: $213,892.74
+
+-------------------------------------------
+RECONCILIATION: BOOK TO BANK
+-------------------------------------------
+
+Starting Point: Book Balance (GL)
+General Ledger Balance: $211,892.74
+
+ADD:
+  Interest Earned (Nov): $125.00
+  Electronic Collection - Customer ACH: $3,500.00
+  Total Additions: $3,625.00
+
+LESS:
+  Bank Service Charge: $45.00
+  Wire Transfer Fee: $30.00
+  Safe Deposit Box Rental: $50.00
+  Total Bank Charges: $125.00
+
+NSF Checks: None
+
+Electronic Payments: $1,500.00
+  (Auto-debit for equipment lease)
+
+Book Errors: None identified
+
+ADJUSTED BOOK BALANCE: $213,892.74
+
+-------------------------------------------
+RECONCILIATION SUMMARY
+-------------------------------------------
+
+Adjusted Bank Balance: $213,892.74
+Adjusted Book Balance: $213,892.74
+Difference: $0.00
+
+STATUS: RECONCILED
+
+-------------------------------------------
+OUTSTANDING ITEMS AGING
+-------------------------------------------
+
+Current (0-30 days): $21,432.50
+31-60 days: $0.00
+61-90 days: $0.00
+Over 90 days: $0.00
+
+-------------------------------------------
+REQUIRED JOURNAL ENTRIES
+-------------------------------------------
+
+1. Record Interest Income
+   Debit: Cash - Operating (1010): $125.00
+   Credit: Interest Income (4100): $125.00
+
+2. Record Electronic Collection
+   Debit: Cash - Operating (1010): $3,500.00
+   Credit: Accounts Receivable (1200): $3,500.00
+
+3. Record Bank Charges
+   Debit: Bank Service Charges (6100): $125.00
+   Credit: Cash - Operating (1010): $125.00
+
+4. Record Equipment Lease Payment
+   Debit: Equipment Lease Expense (6200): $1,500.00
+   Credit: Cash - Operating (1010): $1,500.00
+
+-------------------------------------------
+APPROVALS
+-------------------------------------------
+
+Prepared by: Sarah Chen
+Date: December 5, 2024
+Signature: [Signed]
+
+Reviewed by: Michael Torres
+Date: December 6, 2024
+Signature: [Signed]

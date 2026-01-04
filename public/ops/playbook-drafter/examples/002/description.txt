@@ -1,0 +1,1 @@
+Infrastructure runbook with step-by-step procedures for common incidents including diagnostics commands and escalation criteria. Demonstrates standardized response templates and decision trees for incident resolution workflows.

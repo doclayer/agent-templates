@@ -1,0 +1,31 @@
+[SPANISH PASSPORT DATA PAGE]
+
+UNION EUROPEA
+ESPANA
+PASAPORTE / PASSPORT / PASSEPORT
+
+Tipo / Type: P
+Codigo / Code: ESP
+No Pasaporte / Passport No: PAA123456
+
+Apellidos / Surname: GARCIA RODRIGUEZ
+Nombre / Given names: CARLOS ALBERTO
+
+Nacionalidad / Nationality: ESPANOLA
+Fecha de nacimiento / Date of birth: 28/11/1987
+Sexo / Sex: M
+Lugar de nacimiento / Place of birth: BARCELONA
+
+Fecha de expedicion / Date of issue: 15/03/2021
+Fecha de caducidad / Date of expiry: 14/03/2031
+Autoridad / Authority: DGP BARCELONA
+
+Estatura / Height: 1.78 M
+Color de ojos / Eye color: MARRON
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+MRZ:
+P<ESPGARCIA<RODRIGUEZ<<CARLOS<ALBERTO<<<<<<<<<
+PAA1234564ESP8711281M3103143<<<<<<<<<<<<<<02

@@ -1,0 +1,233 @@
+{
+  "document_type": "vaccination_record",
+  "record_type": "cdc_card",
+  "document_date": "2023-09-28",
+
+  "patient_info": {
+    "name": "Sarah L Chen",
+    "date_of_birth": "1992-06-28",
+    "patient_id": "CDC-VAX-2021-445566",
+    "gender": null,
+    "address": null
+  },
+
+  "vaccinations": [
+    {
+      "vaccine_type": "COVID-19",
+      "disease_target": ["COVID-19", "SARS-CoV-2"],
+      "vaccine_name": "Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)",
+      "manufacturer": "Pfizer Inc.",
+      "lot_number": "EL9262",
+      "dose_number": 1,
+      "total_doses_in_series": 2,
+      "administration_date": "2021-04-15",
+      "expiration_date": null,
+      "site": "Right Deltoid",
+      "route": "IM",
+      "dose_amount": "0.3",
+      "dose_unit": "mL",
+      "administering_provider": "Dr. James Wilson, MD",
+      "administering_facility": "Memorial Hospital Mass Vaccination Site",
+      "facility_address": "500 Medical Center Drive, San Francisco, CA 94102",
+      "ndc": "59267-1000-1",
+      "cvx_code": "207",
+      "mvx_code": "PFR"
+    },
+    {
+      "vaccine_type": "COVID-19",
+      "disease_target": ["COVID-19", "SARS-CoV-2"],
+      "vaccine_name": "Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)",
+      "manufacturer": "Pfizer Inc.",
+      "lot_number": "ER8732",
+      "dose_number": 2,
+      "total_doses_in_series": 2,
+      "administration_date": "2021-05-06",
+      "expiration_date": null,
+      "site": "Left Deltoid",
+      "route": "IM",
+      "dose_amount": "0.3",
+      "dose_unit": "mL",
+      "administering_provider": "RN Patricia Adams",
+      "administering_facility": "Memorial Hospital Mass Vaccination Site",
+      "facility_address": "500 Medical Center Drive, San Francisco, CA 94102",
+      "ndc": "59267-1000-1",
+      "cvx_code": "207",
+      "mvx_code": "PFR"
+    },
+    {
+      "vaccine_type": "COVID-19",
+      "disease_target": ["COVID-19", "SARS-CoV-2"],
+      "vaccine_name": "Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)",
+      "manufacturer": "Pfizer Inc.",
+      "lot_number": "FF8833",
+      "dose_number": "Booster 1",
+      "total_doses_in_series": null,
+      "administration_date": "2021-11-20",
+      "expiration_date": null,
+      "site": "Right Deltoid",
+      "route": "IM",
+      "dose_amount": "0.3",
+      "dose_unit": "mL",
+      "administering_provider": "Michael Chang, PharmD",
+      "administering_facility": "Walgreens Pharmacy #9876",
+      "facility_address": "2100 Market Street, San Francisco, CA 94114",
+      "ndc": "59267-1000-1",
+      "cvx_code": "207",
+      "mvx_code": "PFR"
+    },
+    {
+      "vaccine_type": "COVID-19",
+      "disease_target": ["COVID-19", "SARS-CoV-2", "Omicron BA.4", "Omicron BA.5"],
+      "vaccine_name": "Pfizer-BioNTech COVID-19 Vaccine, Bivalent (Original and Omicron BA.4/BA.5)",
+      "manufacturer": "Pfizer Inc.",
+      "lot_number": "GJ5678",
+      "dose_number": "Booster 2 (Bivalent)",
+      "total_doses_in_series": null,
+      "administration_date": "2022-10-05",
+      "expiration_date": null,
+      "site": "Left Deltoid",
+      "route": "IM",
+      "dose_amount": "0.3",
+      "dose_unit": "mL",
+      "administering_provider": "Linda Martinez, PharmD",
+      "administering_facility": "CVS Pharmacy #1234",
+      "facility_address": "789 Castro Street, San Francisco, CA 94114",
+      "ndc": "59267-1055-1",
+      "cvx_code": "300",
+      "mvx_code": "PFR"
+    },
+    {
+      "vaccine_type": "COVID-19",
+      "disease_target": ["COVID-19", "SARS-CoV-2", "Omicron XBB.1.5"],
+      "vaccine_name": "Pfizer-BioNTech COVID-19 Vaccine (2023-2024 Formula) (Monovalent XBB.1.5)",
+      "manufacturer": "Pfizer Inc.",
+      "lot_number": "HK9012",
+      "dose_number": "Booster 3 (2023-2024 Updated)",
+      "total_doses_in_series": null,
+      "administration_date": "2023-09-28",
+      "expiration_date": null,
+      "site": "Right Deltoid",
+      "route": "IM",
+      "dose_amount": "0.3",
+      "dose_unit": "mL",
+      "administering_provider": "Robert Kim, RN",
+      "administering_facility": "UCSF Medical Center",
+      "facility_address": "505 Parnassus Ave, San Francisco, CA 94143",
+      "ndc": null,
+      "cvx_code": "308",
+      "mvx_code": "PFR"
+    }
+  ],
+
+  "covid_specific": {
+    "is_covid_vaccine": true,
+    "vaccine_type": "mRNA",
+    "primary_series_complete": true,
+    "booster_received": true,
+    "booster_count": 3,
+    "bivalent_booster": true,
+    "last_dose_date": "2023-09-28"
+  },
+
+  "childhood_immunizations": {
+    "dtap_doses": null,
+    "polio_doses": null,
+    "mmr_doses": null,
+    "hib_doses": null,
+    "hepb_doses": null,
+    "varicella_doses": null,
+    "pcv_doses": null,
+    "rotavirus_doses": null
+  },
+
+  "travel_vaccinations": {
+    "yellow_fever": {
+      "received": false,
+      "date": null,
+      "certificate_number": null,
+      "valid_from": null,
+      "valid_until": null
+    },
+    "typhoid": {
+      "received": false,
+      "date": null,
+      "type": null
+    },
+    "hepatitis_a": {
+      "received": false,
+      "doses": null
+    },
+    "japanese_encephalitis": {
+      "received": false,
+      "doses": null
+    },
+    "rabies": {
+      "received": false,
+      "doses": null,
+      "pre_or_post_exposure": null
+    },
+    "meningococcal": {
+      "received": false,
+      "type": null
+    }
+  },
+
+  "eu_dcc_specific": {
+    "is_eu_dcc": false,
+    "certificate_id": null,
+    "issuing_country": null,
+    "issuing_authority": null,
+    "certificate_valid_from": null,
+    "certificate_valid_until": null,
+    "qr_code_present": false,
+    "digital_signature_valid": null
+  },
+
+  "who_yellow_card": {
+    "is_yellow_card": false,
+    "certificate_number": null,
+    "issuing_country": null,
+    "approved_vaccination_center": null,
+    "official_stamp_present": false,
+    "signature_present": false
+  },
+
+  "smart_health_card": {
+    "is_shc": true,
+    "issuer": "State of California",
+    "issue_date": "2023-09-28",
+    "fhir_bundle_type": "Collection",
+    "verification_url": "https://myvaccinerecord.cdph.ca.gov/verify"
+  },
+
+  "administering_organization": {
+    "name": "UCSF Medical Center",
+    "type": "Hospital",
+    "address": "505 Parnassus Ave, San Francisco, CA 94143",
+    "phone": null,
+    "npi": "5566778899"
+  },
+
+  "next_due": [
+    {
+      "vaccine": "COVID-19 (2024-2025 Formula)",
+      "due_date": "2024-09-01",
+      "notes": "Annual updated COVID-19 vaccine recommended"
+    }
+  ],
+
+  "contraindications_exemptions": {
+    "medical_exemption": false,
+    "religious_exemption": false,
+    "exemption_details": null,
+    "contraindicated_vaccines": []
+  },
+
+  "validation": {
+    "record_appears_authentic": true,
+    "lot_numbers_present": true,
+    "dates_reasonable": true,
+    "provider_info_complete": true,
+    "series_complete": true
+  }
+}

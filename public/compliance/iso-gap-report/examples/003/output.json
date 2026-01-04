@@ -1,0 +1,125 @@
+{
+  "organization": null,
+  "assessment_date": null,
+  "iso_standard_version": "ISO 27001:2013",
+  "assessor_name": null,
+  "assessor_organization": null,
+  "scope": null,
+  "controls_total": null,
+  "controls_implemented": null,
+  "controls_partially_implemented": null,
+  "controls_not_implemented": null,
+  "controls_not_applicable": null,
+  "compliance_score": null,
+  "category_scores": {
+    "organizational": null,
+    "people": null,
+    "physical": null,
+    "technological": null
+  },
+  "missing_controls": [
+    {
+      "control_id": "A.5.23",
+      "control_name": "Information security for use of cloud services",
+      "category": "Organizational",
+      "priority": null,
+      "evidence_required": null,
+      "remediation_effort": null,
+      "status_notes": "Status unclear"
+    },
+    {
+      "control_id": "A.5.30",
+      "control_name": "ICT readiness for business continuity",
+      "category": "Organizational",
+      "priority": null,
+      "evidence_required": null,
+      "remediation_effort": null,
+      "status_notes": "Possibly implemented - unverified"
+    },
+    {
+      "control_id": "A.8.8",
+      "control_name": "Management of technical vulnerabilities",
+      "category": "Technological",
+      "priority": null,
+      "evidence_required": null,
+      "remediation_effort": null,
+      "status_notes": "Not implemented"
+    },
+    {
+      "control_id": "A.8.16",
+      "control_name": "Monitoring activities",
+      "category": "Technological",
+      "priority": null,
+      "evidence_required": null,
+      "remediation_effort": null,
+      "status_notes": "DISPUTED - IT claims implemented, auditor found no SIEM"
+    }
+  ],
+  "implemented_controls": [],
+  "critical_gaps": [],
+  "risk_level": null,
+  "certification_readiness": "NOT_READY",
+  "remediation_timeline": null,
+  "next_review_date": null,
+  "recommendations": [],
+  "document_type": "iso_gap_analysis_draft",
+  "extraction_warnings": [
+    "Document is marked as DRAFT/PRELIMINARY - data may not be final",
+    "Organization name redacted due to NDA",
+    "Assessment date incomplete - only month/year partially available",
+    "Assessor surname illegible due to scan quality",
+    "Scope marked as TBD - under legal review",
+    "Control mapping from ISO 27001:2013 to 2022 not complete",
+    "Total control counts are estimates only with low confidence",
+    "Compliance percentage given as range (65-75%) with low confidence",
+    "Some findings contain non-English text (French) requiring translation",
+    "Control A.8.16 has disputed status between IT and auditor",
+    "Risk level cannot be determined due to incomplete assessment",
+    "Multiple document versions create ambiguity"
+  ],
+  "data_quality_issues": {
+    "document_status": "DRAFT",
+    "confidentiality": "INTERNAL ONLY",
+    "missing_information": [
+      "Organization name (redacted)",
+      "Exact assessment date",
+      "Assessor full name",
+      "Finalized scope",
+      "Exact control counts",
+      "Appendix with location details"
+    ],
+    "disputed_findings": [
+      {
+        "control_id": "A.8.16",
+        "dispute": "IT claims monitoring implemented; auditor found no SIEM",
+        "resolution": "PENDING"
+      }
+    ],
+    "legacy_controls_unmapped": [
+      "A.6.1.2"
+    ],
+    "multilingual_content": true,
+    "outdated_documents_referenced": true,
+    "conflicting_sources": true
+  },
+  "estimates": {
+    "controls_total_range": {
+      "min": 60,
+      "max": 70
+    },
+    "controls_implemented_approx": 45,
+    "controls_partially_implemented_range": {
+      "min": 8,
+      "max": 12
+    },
+    "controls_not_implemented_range": {
+      "min": 5,
+      "max": 10
+    },
+    "compliance_score_range": {
+      "min": 0.65,
+      "max": 0.75
+    },
+    "confidence": "LOW"
+  }
+}

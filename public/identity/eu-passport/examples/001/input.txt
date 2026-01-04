@@ -1,0 +1,28 @@
+[FRENCH PASSPORT DATA PAGE]
+
+REPUBLIQUE FRANCAISE
+EUROPEAN UNION
+PASSEPORT / PASSPORT
+
+Type: P
+Code: F
+No du passeport / Passport No: 22AB45678
+
+Nom / Surname: DUBOIS
+Prenoms / Given names: MARIE CLAIRE
+
+Nationalite / Nationality: FRANCAISE / FRENCH
+Date de naissance / Date of birth: 17/04/1991
+Sexe / Sex: F
+Lieu de naissance / Place of birth: LYON
+
+Date de delivrance / Date of issue: 05/09/2022
+Date d'expiration / Date of expiry: 04/09/2032
+Autorite / Authority: Prefecture du Rhone
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+MRZ:
+P<FRADUBOIS<<MARIE<CLAIRE<<<<<<<<<<<<<<<<<<<<<
+22AB456789FRA9104171F3209044<<<<<<<<<<<<<<06

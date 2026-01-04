@@ -1,0 +1,81 @@
+{
+  "verification_result": "PASS",
+  "confidence_score": 0.96,
+  "risk_level": "LOW",
+  "document_classification": {
+    "document_type": "passport",
+    "issuing_country": "DE",
+    "issuing_country_name": "Germany",
+    "document_subtype": "ordinary",
+    "format_version": "EU standard biometric passport"
+  },
+  "extracted_data": {
+    "document_number": "C1AB2CD34",
+    "full_name": "ANNA KATHARINA WEBER",
+    "surname": "WEBER",
+    "given_names": "ANNA KATHARINA",
+    "date_of_birth": "1989-06-15",
+    "sex": "F",
+    "nationality": "DEUTSCH/GERMAN",
+    "expiry_date": "2034-02-28",
+    "issue_date": "2024-03-01",
+    "place_of_birth": "MUNICH",
+    "address": "",
+    "mrz_data": "P<DEUWEBER<<ANNA<KATHARINA<<<<<<<<<<<<<<<<<<C1AB2CD345DEU8906151F3402286<<<<<<<<<<<<<<02"
+  },
+  "consistency_checks": {
+    "mrz_visual_match": true,
+    "mrz_checksum_valid": true,
+    "dates_logical": true,
+    "name_format_valid": true,
+    "document_number_format": true,
+    "details": [
+      "MRZ name matches visual zone",
+      "All check digits valid",
+      "DOB consistent between zones",
+      "Expiry date consistent between zones",
+      "Document number format valid for Germany"
+    ]
+  },
+  "fraud_indicators": {
+    "tampering_detected": false,
+    "font_inconsistencies": false,
+    "photo_manipulation": false,
+    "security_features_present": true,
+    "unusual_wear_pattern": false,
+    "mrz_alterations": false,
+    "indicators_found": [],
+    "fraud_score": 0.02
+  },
+  "security_features": {
+    "hologram_visible": true,
+    "uv_features": "unknown",
+    "microprinting": "unknown",
+    "biometric_chip_symbol": true,
+    "watermark": "unknown",
+    "security_thread": "unknown",
+    "features_expected": ["hologram", "biometric_chip", "microprinting", "uv_features", "watermark"],
+    "features_verified": ["hologram", "biometric_chip"]
+  },
+  "compliance_assessment": {
+    "kyc_acceptable": true,
+    "document_expired": false,
+    "document_expiring_soon": false,
+    "age_verified": true,
+    "minimum_age_check": {
+      "required_age": 18,
+      "actual_age": 35,
+      "passes": true
+    },
+    "pep_screening_recommended": false,
+    "sanctions_screening_recommended": false,
+    "additional_verification_needed": []
+  },
+  "issues": [],
+  "audit_trail": {
+    "verification_timestamp": "2026-01-02T10:30:00Z",
+    "model_used": "claude-sonnet-4",
+    "extraction_confidence": 0.96,
+    "verification_version": "1.0.0"
+  }
+}

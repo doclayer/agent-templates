@@ -1,0 +1,1 @@
+Purchase closing disclosure showing final loan terms and closing costs for home sale. Demonstrates extraction of loan details, fees, and settlement information for closing verification.

@@ -1,0 +1,1 @@
+Example showing extraction of function/method documentation from source code with parameters, return types, and docstring analysis. Demonstrates parsing of docstring formats (Google, NumPy, Sphinx) for automatic documentation generation.

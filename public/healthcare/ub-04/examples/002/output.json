@@ -1,0 +1,256 @@
+{
+  "document_type": "ub_04",
+
+  "provider_info": {
+    "fl_1_provider_name": "Lakeside Community Hospital",
+    "fl_1_address": {
+      "street": "875 Lakeshore Boulevard",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701"
+    },
+    "fl_2_pay_to_name": "Lakeside Health System",
+    "fl_2_pay_to_address": "P.O. Box 88900, Austin, TX 78765",
+    "fl_3a_pat_control_number": "ER-2024-127789",
+    "fl_3b_med_rec_number": "MRN-221144889",
+    "fl_4_type_of_bill": "0131",
+    "fl_5_fed_tax_id": "74-XXXXXXX",
+    "fl_56_npi": "1456789012",
+    "fl_57_other_provider_id": "TX-OP-0098765"
+  },
+
+  "type_of_bill_breakdown": {
+    "first_digit": "1 - Hospital",
+    "second_digit": "3 - Outpatient",
+    "third_digit": "1 - Admit Through Discharge",
+    "description": "Hospital Outpatient - Admit Through Discharge"
+  },
+
+  "patient_info": {
+    "fl_8a_patient_id": "PT-556677882",
+    "fl_8b_patient_name": "Garcia, Maria Elena",
+    "fl_9_patient_address": {
+      "street": "4521 Riverside Drive, Apt 12",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78704",
+      "country": "USA"
+    },
+    "fl_10_birthdate": "1990-11-08",
+    "fl_11_sex": "F",
+    "fl_12_admission_date": "2024-12-17",
+    "fl_13_admission_hour": "22",
+    "fl_14_admission_type": "1",
+    "fl_15_admission_source": "1",
+    "fl_16_discharge_hour": "03",
+    "fl_17_discharge_status": "01"
+  },
+
+  "condition_codes": {
+    "fl_18_28": []
+  },
+
+  "occurrence_codes": {
+    "fl_31_34": [
+      {
+        "code": "11",
+        "date": "2024-12-17"
+      }
+    ]
+  },
+
+  "occurrence_span_codes": {
+    "fl_35_36": []
+  },
+
+  "value_codes": {
+    "fl_39_41": []
+  },
+
+  "revenue_lines": [
+    {
+      "fl_42_rev_code": "0450",
+      "fl_43_description": "Emergency Room",
+      "fl_44_hcpcs_cpt": "99284",
+      "fl_44_modifiers": ["25"],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$1,875.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0450",
+      "fl_43_description": "Emergency Room-Proc",
+      "fl_44_hcpcs_cpt": "12001",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$425.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0636",
+      "fl_43_description": "Drugs-Detail Code",
+      "fl_44_hcpcs_cpt": "J1100",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$85.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0636",
+      "fl_43_description": "Drugs-Detail Code",
+      "fl_44_hcpcs_cpt": "J3010",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$125.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0270",
+      "fl_43_description": "Med-Sur Supplies",
+      "fl_44_hcpcs_cpt": "A4550",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$67.50",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0272",
+      "fl_43_description": "Sterile Supply",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$145.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0300",
+      "fl_43_description": "Laboratory",
+      "fl_44_hcpcs_cpt": "85025",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$95.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0300",
+      "fl_43_description": "Laboratory",
+      "fl_44_hcpcs_cpt": "80053",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$185.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0320",
+      "fl_43_description": "DX X-Ray",
+      "fl_44_hcpcs_cpt": "73600",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": "2024-12-17",
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$275.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0001",
+      "fl_43_description": "Total Charges",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": null,
+      "fl_47_total_charges": "$3,277.50",
+      "fl_48_non_covered": "$0.00"
+    }
+  ],
+
+  "payer_info": {
+    "primary": {
+      "fl_50_payer_name": "Blue Cross Blue Shield of Texas",
+      "fl_51_health_plan_id": "84129",
+      "fl_52_release_info": "Y",
+      "fl_53_assignment": "Y",
+      "fl_54_prior_payments": "$0.00",
+      "fl_55_est_amount_due": "$2,622.00",
+      "fl_58_insured_name": "Garcia, Maria E",
+      "fl_59_relationship": "01",
+      "fl_60_subscriber_id": "XWT556677882",
+      "fl_61_group_name": "Tech Innovations Inc",
+      "fl_62_insurance_group": "TI-PPO-2024",
+      "fl_63_treatment_auth": null,
+      "fl_64_document_control": null,
+      "fl_65_employer_name": "Tech Innovations Inc"
+    },
+    "secondary": null,
+    "tertiary": null
+  },
+
+  "diagnosis_codes": {
+    "fl_66_icd_version": "0",
+    "principal_diagnosis": {
+      "fl_67_code": "S61.401A",
+      "fl_67a_poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "W26.0XXA",
+        "poa": null
+      }
+    ],
+    "fl_69_admitting_diagnosis": "S61.401A",
+    "fl_70_patient_reason": ["S61.401A"],
+    "fl_71_pps_code": null,
+    "fl_72_external_cause": ["W26.0XXA", "Y93.G3", "Y99.0"]
+  },
+
+  "procedure_codes": {
+    "fl_74_principal_procedure": null,
+    "fl_74_other_procedures": []
+  },
+
+  "attending_provider": {
+    "fl_76_npi": "3344556677",
+    "fl_76_qualifier": null,
+    "fl_76_id": null,
+    "fl_76_name": "Johnson, Rachel A MD"
+  },
+
+  "other_providers": {
+    "operating": null,
+    "other_1": null
+  },
+
+  "remarks": {
+    "fl_80_remarks": "Patient presented to ER with 3cm laceration to right palm sustained while cutting vegetables at work. Wound cleaned, irrigated, and closed with 5 simple sutures. Tetanus updated. Patient discharged with wound care instructions and follow-up with PCP in 10-14 days for suture removal."
+  },
+
+  "totals": {
+    "fl_47_total_charges": "$3,277.50",
+    "fl_48_total_non_covered": "$0.00",
+    "page_of": "1 of 1",
+    "creation_date": "2024-12-18"
+  },
+
+  "calculated_fields": {
+    "total_revenue_lines": 9,
+    "total_covered_charges": "$3,277.50",
+    "length_of_stay": 0
+  },
+
+  "validation": {
+    "tob_valid": true,
+    "required_fields_present": true,
+    "revenue_codes_valid": true,
+    "icd_codes_valid": true,
+    "npi_format_valid": true,
+    "charges_sum_correctly": true,
+    "dates_logical": true,
+    "poa_required_present": true
+  }
+}

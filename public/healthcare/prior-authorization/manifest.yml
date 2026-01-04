@@ -1,0 +1,334 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.prior-authorization
+  displayName: Prior Authorization Document Extractor
+  version: 1.0.0
+  description: 'Extract prior authorization request and determination data from healthcare authorization documents. Captures service details, clinical justification, and approval/denial information.'
+  tags:
+  - healthcare
+  - prior-authorization
+  - preauth
+  - utilization-management
+  - medical-necessity
+  - insurance
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract prior authorization data from healthcare authorization documents.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PRIOR AUTHORIZATION OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Prior Authorization (PA) is required approval before certain:
+    - Medical procedures
+    - Prescription medications
+    - Durable medical equipment (DME)
+    - Specialist visits
+    - Imaging studies
+    - Hospital admissions
+
+    Document Types:
+    - Prior Authorization Request Form
+    - Authorization Determination Letter
+    - Appeal Request
+    - Peer-to-Peer Review Notes
+    - Medical Necessity Documentation
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "prior_authorization",
+      "document_subtype": "request/determination/appeal/peer_review",
+      "document_date": "YYYY-MM-DD",
+
+      "authorization_info": {
+        "authorization_number": "PA reference number",
+        "request_date": "YYYY-MM-DD",
+        "determination_date": "YYYY-MM-DD",
+        "status": "Pending/Approved/Denied/Partial/Modified/Cancelled",
+        "urgency": "Standard/Urgent/Expedited",
+        "turnaround_time": "Number of days for decision"
+      },
+
+      "member_info": {
+        "member_name": "Member/Patient name",
+        "member_id": "Member ID number",
+        "date_of_birth": "YYYY-MM-DD",
+        "group_number": "Group number",
+        "plan_name": "Plan name"
+      },
+
+      "requesting_provider": {
+        "provider_name": "Requesting physician name",
+        "provider_npi": "NPI",
+        "specialty": "Medical specialty",
+        "practice_name": "Practice/Group name",
+        "phone": "Phone number",
+        "fax": "Fax number",
+        "address": "Provider address",
+        "contact_person": "Staff contact name"
+      },
+
+      "servicing_provider": {
+        "provider_name": "Performing provider (if different)",
+        "provider_npi": "NPI",
+        "facility_name": "Facility name",
+        "facility_type": "Hospital/ASC/Office/etc."
+      },
+
+      "service_requested": {
+        "service_type": "Procedure/Medication/DME/Admission/Imaging/Other",
+        "service_description": "Description of service",
+        "cpt_codes": ["CPT/HCPCS codes"],
+        "icd_10_codes": ["Diagnosis codes"],
+        "quantity": "Number of units/visits/days",
+        "frequency": "Frequency if applicable",
+        "duration": "Duration of authorization",
+        "place_of_service": "Where service will be provided",
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD"
+      },
+
+      "medication_request": {
+        "drug_name": "Medication name",
+        "strength": "Strength",
+        "dosage_form": "Dosage form",
+        "quantity": "Quantity requested",
+        "days_supply": "Days supply",
+        "refills": "Number of refills",
+        "tier": "Formulary tier",
+        "step_therapy_required": true/false,
+        "prior_medications_tried": ["List of failed/tried medications"],
+        "specialty_drug": true/false
+      },
+
+      "dme_request": {
+        "equipment_type": "Type of equipment",
+        "hcpcs_codes": ["HCPCS codes"],
+        "quantity": "Quantity",
+        "rental_purchase": "Rental/Purchase",
+        "duration": "Rental duration if applicable",
+        "supplier_name": "DME supplier",
+        "supplier_npi": "Supplier NPI"
+      },
+
+      "clinical_information": {
+        "primary_diagnosis": "Primary diagnosis",
+        "secondary_diagnoses": ["Secondary diagnoses"],
+        "clinical_rationale": "Medical necessity justification",
+        "symptoms": ["Presenting symptoms"],
+        "duration_of_condition": "How long patient has had condition",
+        "prior_treatments": ["Previous treatments attempted"],
+        "treatment_outcomes": "Results of prior treatments",
+        "clinical_notes_attached": true/false,
+        "lab_results_attached": true/false,
+        "imaging_attached": true/false
+      },
+
+      "criteria_references": {
+        "guidelines_used": "Clinical guidelines referenced",
+        "policy_number": "Medical policy number",
+        "criteria_met": true/false,
+        "criteria_details": "Specific criteria requirements"
+      },
+
+      "determination": {
+        "decision": "Approved/Denied/Partial/Modified/Pend",
+        "decision_date": "YYYY-MM-DD",
+        "effective_date": "YYYY-MM-DD",
+        "expiration_date": "YYYY-MM-DD",
+        "approved_quantity": "Quantity approved",
+        "approved_units": "Units approved",
+        "approved_visits": "Visits approved",
+        "approved_days": "Days approved",
+        "approved_cpt_codes": ["Approved procedure codes"],
+        "modifications": "Any modifications to request"
+      },
+
+      "denial_info": {
+        "denial_reason_code": "Denial reason code",
+        "denial_reason": "Detailed denial reason",
+        "clinical_rationale": "Clinical basis for denial",
+        "alternative_recommended": "Alternative treatment suggested",
+        "reviewer_name": "Reviewing physician name",
+        "reviewer_specialty": "Reviewer specialty",
+        "reviewer_npi": "Reviewer NPI"
+      },
+
+      "appeal_rights": {
+        "appeal_available": true/false,
+        "appeal_deadline": "YYYY-MM-DD",
+        "days_to_appeal": "Number of days to file appeal",
+        "appeal_address": "Where to send appeal",
+        "appeal_phone": "Appeals phone number",
+        "appeal_fax": "Appeals fax number",
+        "peer_to_peer_available": true/false,
+        "peer_to_peer_phone": "P2P scheduling number",
+        "external_review_available": true/false
+      },
+
+      "appeal_info": {
+        "appeal_number": "Appeal reference number",
+        "appeal_date": "YYYY-MM-DD",
+        "appeal_level": "First Level/Second Level/External",
+        "appeal_reason": "Reason for appeal",
+        "additional_info_submitted": "New information provided",
+        "appeal_decision": "Upheld/Overturned/Partial",
+        "appeal_decision_date": "YYYY-MM-DD"
+      },
+
+      "peer_to_peer": {
+        "p2p_requested": true/false,
+        "p2p_date": "YYYY-MM-DD",
+        "p2p_time": "HH:MM",
+        "requesting_physician": "Physician who participated",
+        "reviewing_physician": "Medical director/reviewer",
+        "outcome": "Approved/Upheld Denial/Modified"
+      },
+
+      "timeline": {
+        "request_received": "YYYY-MM-DD",
+        "additional_info_requested": "YYYY-MM-DD",
+        "additional_info_received": "YYYY-MM-DD",
+        "determination_made": "YYYY-MM-DD",
+        "member_notified": "YYYY-MM-DD",
+        "provider_notified": "YYYY-MM-DD"
+      },
+
+      "regulatory_info": {
+        "state": "State for regulatory compliance",
+        "turnaround_compliant": true/false,
+        "cms_requirements_met": true/false,
+        "erisa_plan": true/false
+      },
+
+      "attachments": {
+        "clinical_notes": true/false,
+        "lab_results": true/false,
+        "imaging_reports": true/false,
+        "consultation_notes": true/false,
+        "prescription_history": true/false,
+        "letter_of_medical_necessity": true/false
+      },
+
+      "validation": {
+        "all_required_fields_present": true/false,
+        "diagnosis_supports_service": true/false,
+        "provider_in_network": true/false,
+        "timeline_compliant": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TURNAROUND TIME REQUIREMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Standard (Non-Urgent):
+    - Commercial: Typically 15 calendar days
+    - Medicare Advantage: 14 calendar days (standard)
+    - Medicaid: Varies by state (usually 3-14 days)
+
+    Urgent/Expedited:
+    - Commercial: Typically 24-72 hours
+    - Medicare Advantage: 72 hours
+    - Medicaid: 24-72 hours (varies by state)
+
+    Concurrent/Inpatient:
+    - Often 24-48 hours
+    - May be same-day for urgent situations
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON DENIAL REASONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Not medically necessary
+    - Experimental/Investigational
+    - Service not covered under plan
+    - Out-of-network provider (without exception)
+    - Step therapy requirements not met
+    - Quantity limits exceeded
+    - Documentation insufficient
+    - Prior conservative treatment not attempted
+    - Service available at lower cost setting
+    - Duplicate service
+    - Maximum benefit reached
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    APPEAL LEVELS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    First Level Appeal:
+    - Internal review by different reviewer
+    - New clinical information can be submitted
+    - Typically 30-60 days to file
+
+    Second Level Appeal:
+    - Another internal review
+    - May require different specialty reviewer
+    - Typically 30-60 days to file
+
+    External Review (Independent Review Organization - IRO):
+    - Available for clinical denials
+    - Reviewer not affiliated with health plan
+    - Decision is typically binding
+    - Required under ACA for non-grandfathered plans
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract prior authorization data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - prior_authorization_processing
+  - utilization_management
+  - appeal_tracking
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

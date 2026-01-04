@@ -1,0 +1,635 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dangerous Goods Declaration Extraction Schema",
+  "description": "JSON Schema for Dangerous Goods Declaration (DGD) document extraction output supporting IATA DGR, IMDG Code, ADR, and DOT requirements",
+  "type": "object",
+  "required": [
+    "document_type",
+    "dangerous_goods"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "dangerous_goods_declaration",
+      "description": "Document type identifier"
+    },
+    "declaration_type": {
+      "type": "string",
+      "enum": [
+        "air",
+        "sea",
+        "road",
+        "multimodal"
+      ],
+      "description": "Mode of transport"
+    },
+    "form_type": {
+      "type": "string",
+      "description": "Form type (IATA DGD, IMO DG Form, ADR, DOT)"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date in ISO 8601 format"
+    },
+    "shipper": {
+      "type": "object",
+      "description": "Shipper information",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Shipper name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Emergency contact name"
+        },
+        "phone": {
+          "type": "string",
+          "description": "24-hour emergency phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email address"
+        }
+      }
+    },
+    "consignee": {
+      "type": "object",
+      "description": "Consignee information",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Consignee name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        }
+      }
+    },
+    "transport_info": {
+      "type": "object",
+      "description": "Transport information",
+      "properties": {
+        "air_waybill": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "AWB number (air)"
+        },
+        "bill_of_lading": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "B/L number (sea)"
+        },
+        "booking_reference": {
+          "type": "string",
+          "description": "Booking reference"
+        },
+        "aircraft_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Aircraft type"
+        },
+        "vessel_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Vessel name"
+        },
+        "departure_airport_port": {
+          "type": "string",
+          "description": "Departure location"
+        },
+        "destination_airport_port": {
+          "type": "string",
+          "description": "Destination location"
+        },
+        "cargo_only": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Cargo aircraft only"
+        },
+        "passenger_cargo": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Passenger and cargo aircraft"
+        }
+      }
+    },
+    "dangerous_goods": {
+      "type": "array",
+      "description": "Dangerous goods items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item_number": {
+            "type": "string",
+            "description": "Item/Line number"
+          },
+          "un_number": {
+            "type": "string",
+            "pattern": "^UN[0-9]{4}$",
+            "description": "UN number (4 digits)"
+          },
+          "proper_shipping_name": {
+            "type": "string",
+            "description": "UN Proper Shipping Name"
+          },
+          "technical_name": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Technical/Chemical name"
+          },
+          "class_division": {
+            "type": "string",
+            "description": "Class/Division (e.g., 3, 8, 6.1)"
+          },
+          "subsidiary_risks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Subsidiary hazard classes"
+          },
+          "packing_group": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "I",
+              "II",
+              "III",
+              null
+            ],
+            "description": "Packing group"
+          },
+          "quantity": {
+            "type": "string",
+            "description": "Quantity"
+          },
+          "quantity_unit": {
+            "type": "string",
+            "description": "Unit (kg/L/g/mL/units)"
+          },
+          "net_quantity_per_package": {
+            "type": "string",
+            "description": "Net quantity per package"
+          },
+          "number_of_packages": {
+            "type": "integer",
+            "description": "Number of packages"
+          },
+          "package_type": {
+            "type": "string",
+            "description": "UN packaging code"
+          },
+          "packing_instruction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "PI number (air)"
+          },
+          "authorization": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Special permit/approval number"
+          },
+          "radioactive_info": {
+            "type": "object",
+            "description": "Radioactive material information",
+            "properties": {
+              "is_radioactive": {
+                "type": "boolean",
+                "description": "Whether "
+              },
+              "radionuclide": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Radionuclide"
+              },
+              "activity": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Activity"
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "I-WHITE/II-YELLOW/III-YELLOW"
+              },
+              "transport_index": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Transport index"
+              },
+              "criticality_index": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Criticality index"
+              },
+              "physical_form": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Physical form"
+              },
+              "chemical_form": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Chemical form"
+              }
+            }
+          },
+          "limited_quantity": {
+            "type": "boolean",
+            "description": "Limited quantity"
+          },
+          "excepted_quantity": {
+            "type": "boolean",
+            "description": "Excepted quantity"
+          },
+          "marine_pollutant": {
+            "type": "boolean",
+            "description": "Marine pollutant"
+          },
+          "environmentally_hazardous": {
+            "type": "boolean",
+            "description": "Environmentally hazardous"
+          },
+          "ems_number": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "EmS code (sea)"
+          },
+          "stowage_segregation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Stowage code"
+          },
+          "labels_required": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Required labels"
+          },
+          "marks_required": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Required marks"
+          }
+        }
+      }
+    },
+    "package_details": {
+      "type": "object",
+      "description": "Package summary",
+      "properties": {
+        "total_packages": {
+          "type": "integer",
+          "description": "Total number of packages"
+        },
+        "package_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Types of packages used"
+        },
+        "gross_weight": {
+          "type": "number",
+          "description": "Total gross weight"
+        },
+        "gross_weight_unit": {
+          "type": "string",
+          "enum": [
+            "KG",
+            "LBS"
+          ],
+          "description": "Weight unit"
+        },
+        "net_weight": {
+          "type": "number",
+          "description": "Total net weight of DG"
+        },
+        "net_weight_unit": {
+          "type": "string",
+          "enum": [
+            "KG",
+            "LBS"
+          ],
+          "description": "Weight unit"
+        }
+      }
+    },
+    "handling_info": {
+      "type": "object",
+      "description": "Handling information",
+      "properties": {
+        "special_handling": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Special handling instructions"
+        },
+        "temperature_control": {
+          "type": "boolean",
+          "description": "Temperature control"
+        },
+        "temperature_range": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Min-Max temperature"
+        },
+        "orientation_required": {
+          "type": "boolean",
+          "description": "Orientation required"
+        },
+        "cargo_aircraft_only": {
+          "type": "boolean",
+          "description": "Cargo aircraft only"
+        },
+        "state_variations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "State variations"
+        },
+        "overpack_used": {
+          "type": "boolean",
+          "description": "Overpack used"
+        },
+        "all_packed_one_overpack": {
+          "type": "boolean",
+          "description": "All packed one overpack"
+        }
+      }
+    },
+    "emergency_info": {
+      "type": "object",
+      "description": "Emergency information",
+      "properties": {
+        "emergency_contact": {
+          "type": "string",
+          "description": "24-hour contact name"
+        },
+        "emergency_phone": {
+          "type": "string",
+          "description": "24-hour phone number"
+        },
+        "erg_guide_number": {
+          "type": "string",
+          "description": "ERG guide number(s)"
+        },
+        "first_aid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "First aid measures"
+        },
+        "fire_fighting": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Fire fighting measures"
+        },
+        "spill_response": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Spill/Leak procedures"
+        }
+      }
+    },
+    "compliance_info": {
+      "type": "object",
+      "description": "Compliance information",
+      "properties": {
+        "iata_dgr_edition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "IATA DGR year/edition"
+        },
+        "imdg_code_amendment": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "IMDG Code amendment"
+        },
+        "adr_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ADR year"
+        },
+        "dot_revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "49 CFR revision date"
+        },
+        "training_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Training requirements"
+        },
+        "competent_authority_approval": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Approval number"
+        }
+      }
+    },
+    "certifications": {
+      "type": "object",
+      "description": "Shipper certifications",
+      "properties": {
+        "shipper_declaration": {
+          "type": "string",
+          "description": "Declaration text"
+        },
+        "signatory_name": {
+          "type": "string",
+          "description": "Person signing"
+        },
+        "signatory_title": {
+          "type": "string",
+          "description": "Title/Position"
+        },
+        "signature_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signature date"
+        },
+        "signature_place": {
+          "type": "string",
+          "description": "Place of signing"
+        },
+        "packed_according_to": {
+          "type": "string",
+          "description": "Applicable regulations"
+        },
+        "shipper_certified": {
+          "type": "boolean",
+          "description": "Shipper certified"
+        }
+      }
+    },
+    "aircraft_limitations": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Aircraft limitations (air transport)",
+      "properties": {
+        "passenger_aircraft_forbidden": {
+          "type": "boolean"
+        },
+        "cargo_aircraft_only": {
+          "type": "boolean"
+        },
+        "max_net_quantity_passenger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "max_net_quantity_cargo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "sea_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Sea transport specific fields",
+      "properties": {
+        "imdg_class": {
+          "type": "string"
+        },
+        "flashpoint": {
+          "type": "string",
+          "description": "Flash point temperature"
+        },
+        "ems_fire": {
+          "type": "string",
+          "description": "F-A/F-B/etc."
+        },
+        "ems_spill": {
+          "type": "string",
+          "description": "S-A/S-B/etc."
+        },
+        "stowage_category": {
+          "type": "string"
+        },
+        "segregation_group": {
+          "type": "string"
+        },
+        "container_packing_certificate": {
+          "type": "boolean"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation flags",
+      "properties": {
+        "un_numbers_valid": {
+          "type": "boolean",
+          "description": "Un numbers valid"
+        },
+        "proper_shipping_names_correct": {
+          "type": "boolean",
+          "description": "Proper shipping names correct"
+        },
+        "packing_groups_valid": {
+          "type": "boolean",
+          "description": "Packing groups valid"
+        },
+        "quantities_within_limits": {
+          "type": "boolean",
+          "description": "Quantities within limits"
+        },
+        "declaration_complete": {
+          "type": "boolean",
+          "description": "Declaration complete"
+        },
+        "certification_signed": {
+          "type": "boolean",
+          "description": "Certification signed"
+        }
+      }
+    }
+  }
+}

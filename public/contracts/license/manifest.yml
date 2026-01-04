@@ -1,0 +1,350 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.license
+  displayName: License Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from software, IP, and technology license agreements. Captures license grants, restrictions, fees, and intellectual property provisions.'
+  tags:
+  - contracts
+  - license
+  - software
+  - intellectual-property
+  - technology
+  - patent
+  - copyright
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract License Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LICENSE AGREEMENT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    License Types:
+    - Software License: Right to use software
+    - Patent License: Right to practice patented technology
+    - Copyright License: Right to copy/distribute copyrighted works
+    - Trademark License: Right to use trademarks
+    - Technology License: Broader technology transfer
+
+    License Characteristics:
+    - Exclusive vs. Non-exclusive
+    - Perpetual vs. Term-limited
+    - Transferable vs. Non-transferable
+    - Sublicensable vs. Non-sublicensable
+    - Field of use restrictions
+    - Territory restrictions
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "license_agreement",
+      "license_type": "software/patent/copyright/trademark/technology",
+      "effective_date": "YYYY-MM-DD",
+      "agreement_number": "Agreement reference number",
+
+      "parties": {
+        "licensor": {
+          "name": "Licensor name",
+          "type": "corporation/individual/university",
+          "address": "Address",
+          "defined_term": "How referred to (e.g., 'Licensor')"
+        },
+        "licensee": {
+          "name": "Licensee name",
+          "type": "corporation/individual",
+          "address": "Address",
+          "defined_term": "How referred to (e.g., 'Licensee')"
+        }
+      },
+
+      "licensed_property": {
+        "description": "Description of licensed IP/technology",
+        "patents": [
+          {
+            "patent_number": "Patent number",
+            "title": "Patent title",
+            "jurisdiction": "Country",
+            "expiration": "YYYY-MM-DD"
+          }
+        ],
+        "copyrights": [
+          {
+            "work_title": "Work title",
+            "registration_number": "Copyright registration",
+            "type": "Software/Content/Documentation"
+          }
+        ],
+        "trademarks": [
+          {
+            "mark": "Trademark",
+            "registration_number": "Registration number",
+            "classes": ["Trademark classes"]
+          }
+        ],
+        "trade_secrets": "Trade secret description",
+        "know_how": "Know-how description",
+        "software": {
+          "name": "Software name",
+          "version": "Version number",
+          "documentation": "Included documentation"
+        }
+      },
+
+      "license_grant": {
+        "type": "exclusive/non_exclusive/sole",
+        "scope": "Description of license scope",
+        "rights_granted": [
+          "Use",
+          "Copy",
+          "Modify",
+          "Distribute",
+          "Sublicense",
+          "Make derivative works"
+        ],
+        "rights_reserved": ["Rights explicitly reserved by licensor"],
+        "territory": "Geographic territory (Worldwide/Country-specific)",
+        "field_of_use": "Permitted field of use",
+        "industry_restrictions": ["Industries excluded"],
+        "sublicense_rights": {
+          "permitted": true/false,
+          "conditions": "Conditions for sublicensing",
+          "consent_required": true/false
+        }
+      },
+
+      "term_termination": {
+        "perpetual": true/false,
+        "initial_term": "Initial term duration",
+        "term_start": "YYYY-MM-DD",
+        "term_end": "YYYY-MM-DD",
+        "renewal": {
+          "automatic": true/false,
+          "renewal_term": "Renewal period",
+          "notice_to_terminate": "Days notice to prevent renewal"
+        },
+        "termination_for_convenience": {
+          "licensor": "Days notice",
+          "licensee": "Days notice"
+        },
+        "termination_for_cause": {
+          "breach_cure_period": "Days to cure",
+          "immediate_termination": ["Events causing immediate termination"]
+        },
+        "effect_of_termination": {
+          "license_ends": true/false,
+          "wind_down_period": "Days for wind-down",
+          "return_materials": true/false,
+          "survival_provisions": ["Provisions that survive"]
+        }
+      },
+
+      "fees_payment": {
+        "fee_structure": "One-time/Recurring/Royalty/Hybrid",
+        "upfront_fee": "One-time license fee",
+        "annual_fee": "Annual license/maintenance fee",
+        "royalty": {
+          "rate": "Royalty rate percentage",
+          "basis": "Net sales/Gross revenue/Per unit",
+          "minimum_royalty": "Minimum annual royalty",
+          "maximum_royalty": "Royalty cap if any"
+        },
+        "milestone_payments": [
+          {
+            "milestone": "Milestone description",
+            "amount": "Payment amount"
+          }
+        ],
+        "payment_terms": "Net 30/45/60",
+        "currency": "Payment currency",
+        "late_payment_interest": "Interest rate"
+      },
+
+      "reporting_audit": {
+        "royalty_reports": {
+          "frequency": "Quarterly/Annual",
+          "due_date": "Days after period end",
+          "content": "Required report contents"
+        },
+        "audit_rights": {
+          "permitted": true/false,
+          "frequency": "How often audits may occur",
+          "notice_days": "Days advance notice",
+          "cost_responsibility": "Who pays for audit",
+          "underpayment_threshold": "Threshold for licensee paying audit costs"
+        },
+        "records_retention": "Years to retain records"
+      },
+
+      "intellectual_property": {
+        "ownership": {
+          "licensed_ip": "Licensor retains ownership",
+          "improvements": "Ownership of improvements",
+          "joint_inventions": "Handling of joint inventions",
+          "feedback": "Ownership of feedback"
+        },
+        "prosecution_maintenance": {
+          "responsibility": "Who maintains patents",
+          "cost_sharing": "Cost sharing arrangement",
+          "abandonment_notice": "Notice if abandoning"
+        },
+        "enforcement": {
+          "responsibility": "Who enforces against infringers",
+          "cooperation": "Cooperation requirements",
+          "cost_sharing": "Enforcement cost sharing",
+          "recovery_sharing": "How recoveries are shared"
+        }
+      },
+
+      "warranties_representations": {
+        "licensor_warranties": [
+          "Ownership/right to license",
+          "No known infringement",
+          "No encumbrances"
+        ],
+        "licensee_warranties": [
+          "Authority to contract",
+          "Compliance with laws"
+        ],
+        "disclaimers": [
+          "AS IS disclaimer",
+          "No warranty of non-infringement",
+          "No implied warranties"
+        ]
+      },
+
+      "indemnification": {
+        "licensor_indemnifies": {
+          "ip_infringement": true/false,
+          "third_party_claims": true/false,
+          "cap": "Indemnification cap"
+        },
+        "licensee_indemnifies": {
+          "misuse": true/false,
+          "products_liability": true/false,
+          "third_party_claims": true/false
+        },
+        "indemnification_procedure": "Notice and cooperation requirements"
+      },
+
+      "limitation_of_liability": {
+        "liability_cap": "Maximum liability amount",
+        "cap_basis": "License fees paid/Annual fees/etc.",
+        "consequential_damages_excluded": true/false,
+        "exclusions_from_cap": ["Indemnification", "IP infringement", "etc."]
+      },
+
+      "confidentiality": {
+        "mutual": true/false,
+        "confidential_info_defined": "Definition",
+        "obligations": "Use and disclosure restrictions",
+        "term_years": "Duration of obligations"
+      },
+
+      "restrictions": {
+        "use_restrictions": ["Prohibited uses"],
+        "reverse_engineering": "Prohibited/Permitted",
+        "modification": "Prohibited/Permitted with conditions",
+        "competitive_use": "Restrictions on use for competitors",
+        "export_controls": "Export control compliance"
+      },
+
+      "support_maintenance": {
+        "included": true/false,
+        "support_level": "Support level description",
+        "updates_included": true/false,
+        "upgrades_included": true/false,
+        "separate_agreement": "Reference to support agreement"
+      },
+
+      "governing_law": {
+        "jurisdiction": "Governing law",
+        "venue": "Dispute venue",
+        "arbitration": true/false,
+        "arbitration_rules": "AAA/JAMS/ICC"
+      },
+
+      "general_provisions": {
+        "assignment": "Assignment rights",
+        "entire_agreement": true/false,
+        "amendment": "Amendment requirements",
+        "severability": true/false,
+        "notices": "Notice requirements"
+      },
+
+      "signatures": {
+        "licensor_signed": true/false,
+        "licensor_signatory": "Name and title",
+        "licensee_signed": true/false,
+        "licensee_signatory": "Name and title",
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "licensed_property_defined": true/false,
+        "license_grant_clear": true/false,
+        "fees_specified": true/false,
+        "term_specified": true/false,
+        "territory_defined": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract license agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - license_analysis
+  - intellectual_property
+  - technology_licensing
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

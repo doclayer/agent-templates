@@ -1,0 +1,298 @@
+COMMERCIAL SUBLEASE AGREEMENT
+WITH MASTER LEASE SUBORDINATION
+
+This Commercial Sublease Agreement ("Sublease") is entered into as of October 15, 2025, by and among:
+
+PRIME TENANT HOLDINGS LLC, a Delaware limited liability company ("Sublandlord")
+Address: 500 Park Avenue, Suite 3200, New York, NY 10022
+
+and
+
+STARTUP INNOVATIONS INC., a Delaware corporation ("Subtenant")
+Address: 42 Innovation Way, San Francisco, CA 94107
+
+and
+
+ACKNOWLEDGED AND CONSENTED TO BY:
+METROPOLITAN PROPERTY PARTNERS REIT, a Maryland real estate investment trust ("Master Landlord")
+Address: 1 Financial Plaza, Boston, MA 02110
+
+RECITALS
+
+A. Master Landlord and Sublandlord are parties to that certain Master Lease Agreement dated January 1, 2018 (as amended by the First Amendment dated March 15, 2020, the Second Amendment dated July 1, 2022, and the Third Amendment dated February 28, 2024, collectively the "Master Lease"), pursuant to which Master Landlord leased to Sublandlord certain premises located at 500 Park Avenue, New York, NY 10022 (the "Building").
+
+B. Sublandlord desires to sublease a portion of the Premises to Subtenant, and Master Landlord has consented to such sublease subject to the terms hereof.
+
+C. The Master Lease term expires on December 31, 2033, with two (2) five-year renewal options.
+
+D. Sublandlord is currently in default under Section 8.2 of the Master Lease due to unpaid CAM charges in the amount of $127,450 (the "Existing Default"). Master Landlord has agreed to forbear from exercising remedies during the Forbearance Period as defined herein.
+
+AGREEMENT
+
+1. PREMISES
+
+1.1 Subleased Premises. Sublandlord hereby subleases to Subtenant the following portion of the Master Lease Premises:
+
+Suite 3215-3218, Floors 32 (partial)
+Rentable Square Feet: 15,450 RSF
+Usable Square Feet: 13,200 USF
+Load Factor: 17.05%
+
+[NOTE: Floor plan attached as Exhibit A shows demising wall location TBD pending architectural review]
+
+1.2 Common Areas. Subtenant shall have non-exclusive access to:
+- Building lobby and elevators
+- Restrooms on Floor 32
+- Shared conference center on Floor 30 (subject to reservation system and additional fees)
+- Rooftop terrace (shared with other tenants, hours restricted to 7am-10pm)
+
+1.3 Parking. [INTENTIONALLY OMITTED - no parking included; Subtenant may purchase monthly parking passes directly from Building garage operator at prevailing rates]
+
+2. TERM
+
+2.1 Initial Term. The Initial Term shall commence on the later of:
+(a) January 1, 2026; or
+(b) Substantial Completion of Sublandlord's Work as defined in Exhibit B
+
+and shall expire on December 31, 2030 (the "Initial Term Expiration Date").
+
+[NOTE: Initial Term is 5 years, which is 3 years shorter than the remaining Master Lease term]
+
+2.2 Renewal Option. Subtenant shall have one (1) option to renew for two (2) years, expiring December 31, 2032, subject to:
+(a) Written notice at least 12 months prior to Initial Term Expiration
+(b) No uncured default at time of notice and at commencement of renewal term
+(c) Rent for renewal term at 95% of then-prevailing market rate, but not less than the rent for the final year of the Initial Term
+
+2.3 Early Termination. Subtenant may terminate this Sublease effective as of December 31, 2028 by:
+(a) Providing 12 months' prior written notice
+(b) Paying an early termination fee equal to 6 months' Base Rent plus unamortized TI Costs
+
+2.4 Holdover. If Subtenant holds over after expiration, Subtenant shall pay 150% of the then-applicable Base Rent for the first 60 days, and 200% thereafter, and Subtenant shall indemnify Sublandlord for any claims by Master Landlord arising from such holdover.
+
+3. RENT
+
+3.1 Base Rent. Subtenant shall pay Base Rent as follows:
+
+Year 1 (Jan 1 - Dec 31, 2026):    $75.00/RSF = $1,158,750/year = $96,562.50/month
+Year 2 (Jan 1 - Dec 31, 2027):    $77.25/RSF = $1,193,512.50/year = $99,459.38/month
+Year 3 (Jan 1 - Dec 31, 2028):    $79.57/RSF = $1,229,356.50/year = $102,446.38/month
+Year 4 (Jan 1 - Dec 31, 2029):    $81.95/RSF = $1,266,127.50/year = $105,510.63/month
+Year 5 (Jan 1 - Dec 31, 2030):    $84.41/RSF = $1,304,134.50/year = $108,677.88/month
+
+Annual Escalation: 3.0%
+
+3.2 Free Rent. Subtenant shall receive free Base Rent for months 1-3 of the Initial Term (January 1 - March 31, 2026), provided Subtenant is not in default. Free rent does not apply to Additional Rent.
+
+3.3 Additional Rent. Subtenant shall pay its Pro Rata Share (currently estimated at 4.2% of Building) of:
+(a) Operating Expenses in excess of Base Year 2025 amounts
+(b) Real Estate Taxes in excess of Base Year 2025 amounts
+(c) Sublandlord's share of Building CAM charges passed through from Master Lease
+
+Estimated Additional Rent for Year 1: $18.50/RSF = $285,825/year = $23,818.75/month
+
+[NOTE: These are estimates only. Actual amounts may vary significantly. 2025 Base Year operating expenses not yet finalized by Master Landlord]
+
+3.4 CAM Pass-Through Structure. The Master Lease contains the following CAM provisions which flow through to this Sublease:
+- Controllable expenses capped at 5% annual increase
+- Capital expenses amortized over useful life
+- Management fee: 3% of operating expenses
+- [See Section 7.2 of Master Lease - EXCERPTED IN EXHIBIT C]
+
+3.5 Gross-Up. If Building occupancy falls below 95%, Operating Expenses shall be grossed up to reflect 95% occupancy for purposes of calculating Subtenant's share.
+
+4. SECURITY DEPOSIT
+
+4.1 Amount. Upon execution, Subtenant shall deliver to Sublandlord:
+(a) Cash security deposit: $325,687.50 (equal to 3 months' Year 1 Base Rent + estimated Additional Rent)
+(b) Letter of Credit: $500,000 from an approved bank acceptable to Sublandlord
+
+Total Security: $825,687.50
+
+4.2 Letter of Credit Requirements. The LC shall:
+- Be irrevocable and unconditional
+- Name Sublandlord as beneficiary
+- Be drawable upon presentation of sight draft
+- Auto-renew annually
+- Be from a bank with credit rating of A or better
+
+[NOTE: Form of LC attached as Exhibit D - SUBJECT TO SUBLANDLORD'S BANK'S APPROVAL]
+
+4.3 Reduction. If no default has occurred, the cash deposit shall be reduced by 50% after Year 2, and the LC amount shall be reduced to $250,000 after Year 3.
+
+4.4 Master Landlord Security. Subtenant acknowledges that Master Landlord holds a security deposit from Sublandlord under the Master Lease in the amount of $1,250,000, which may be applied to cure any Sublandlord default under the Master Lease.
+
+5. TENANT IMPROVEMENTS
+
+5.1 Sublandlord's Work. Sublandlord shall, at its sole cost, complete the following prior to Commencement Date:
+- Demising walls separating Subleased Premises from remainder of Floor 32
+- Code-compliant HVAC zoning for Subleased Premises
+- Building-standard ceiling grid and lighting
+- Fire/life safety systems to code
+
+Estimated cost: $150,000 - $200,000
+Completion deadline: December 15, 2025
+
+5.2 Subtenant Improvement Allowance. Sublandlord shall provide Subtenant with a Tenant Improvement Allowance of $50.00/RSF ($772,500 total) toward Subtenant's build-out of the Subleased Premises.
+
+Disbursement: Upon completion of Subtenant's Work per approved plans
+Unused Allowance: Shall not be refunded or credited against rent
+
+5.3 Subtenant's Work. Subtenant shall, at its own cost (net of TI Allowance):
+- Interior build-out per plans approved by Sublandlord and Master Landlord
+- All permits and approvals
+- Low-voltage cabling and IT infrastructure
+- Furniture, fixtures, and equipment
+
+[NOTE: Plans must be approved by Master Landlord per Section 10.3 of Master Lease - approval process typically takes 4-6 weeks]
+
+5.4 Removal. Upon expiration or termination, Subtenant shall remove all Subtenant improvements at Subtenant's cost unless Sublandlord elects in writing to require Subtenant to leave improvements in place.
+
+6. USE
+
+6.1 Permitted Use. General office use for technology company operations, including software development, administrative functions, and ancillary uses customary for a technology company headquarters.
+
+6.2 Prohibited Uses.
+- Retail or consumer-facing operations
+- Manufacturing or laboratory uses
+- Any use prohibited under the Master Lease (see Exhibit C)
+- Any use requiring 24/7 HVAC beyond Building standard hours (additional HVAC available at $75/hour)
+
+6.3 Exclusivity. [NONE - Master Lease does not grant any exclusivity rights, and no exclusivity is granted hereunder]
+
+7. MASTER LEASE PROVISIONS
+
+7.1 Incorporation. Except as otherwise provided herein, the terms and conditions of the Master Lease are incorporated herein by reference, with "Landlord" meaning "Sublandlord," "Tenant" meaning "Subtenant," and "Premises" meaning "Subleased Premises."
+
+7.2 Conflicts. In the event of any conflict between this Sublease and the Master Lease:
+(a) As between Sublandlord and Subtenant, this Sublease shall control
+(b) As between Subtenant and Master Landlord, the Master Lease shall control
+(c) Subtenant shall not take any action that would cause Sublandlord to violate the Master Lease
+
+7.3 Subordination. This Sublease is and shall be subordinate to the Master Lease. If the Master Lease terminates for any reason, this Sublease shall simultaneously terminate, and Subtenant shall have no claim against Master Landlord or Sublandlord (except as provided in Section 7.4).
+
+7.4 Recognition. Notwithstanding Section 7.3, Master Landlord agrees that if the Master Lease terminates due to Sublandlord's default (and not due to casualty, condemnation, or Subtenant's acts):
+(a) Master Landlord shall offer Subtenant a direct lease for the Subleased Premises
+(b) Such direct lease shall be on Master Landlord's then-standard form
+(c) Rent under the direct lease shall be at then-prevailing market rates
+(d) Subtenant shall have 30 days from Master Landlord's offer to accept
+
+7.5 Sublandlord Default Under Master Lease. Sublandlord represents that as of the date hereof:
+(a) The Master Lease is in full force and effect
+(b) EXCEPT FOR the Existing Default ($127,450 in unpaid CAM), Sublandlord is not in default under the Master Lease
+(c) Sublandlord shall cure the Existing Default within 60 days of the Effective Date
+(d) Master Landlord has agreed to forbear from exercising remedies for the Existing Default until [DATE TBD - FORBEARANCE AGREEMENT PENDING]
+
+8. INSURANCE
+
+8.1 Subtenant Insurance. Subtenant shall maintain:
+- Commercial General Liability: $2,000,000 per occurrence / $5,000,000 aggregate
+- Property Insurance: Full replacement cost of Subtenant's property
+- Workers' Compensation: Statutory limits
+- Business Interruption: 12 months coverage
+
+8.2 Additional Insureds. Policies shall name as additional insureds:
+- Sublandlord and its managing members
+- Master Landlord
+- Building manager
+- Any mortgagee identified by Master Landlord
+
+8.3 Waiver of Subrogation. All policies shall include waiver of subrogation in favor of the parties listed in Section 8.2.
+
+9. ASSIGNMENT AND SUBLETTING
+
+9.1 Restriction. Subtenant shall not assign this Sublease or further sublet any portion of the Subleased Premises without the prior written consent of both:
+(a) Sublandlord (not to be unreasonably withheld)
+(b) Master Landlord (per terms of Master Lease, which requires consent and may include recapture right)
+
+9.2 Recapture. If Subtenant requests consent to assign or sublet, Sublandlord and/or Master Landlord may elect to recapture the applicable portion of the Subleased Premises in lieu of consenting.
+
+9.3 Excess Rent. If any assignment or subletting is approved, 50% of any Excess Rent (net of transaction costs) shall be paid to Sublandlord.
+
+10. DEFAULT AND REMEDIES
+
+10.1 Subtenant Default. Events of default include:
+(a) Failure to pay rent within 5 days of due date (no grace period for monetary defaults)
+(b) Breach of other obligations not cured within 30 days (or such longer period as reasonably required, not to exceed 60 days, if diligently pursuing cure)
+(c) Bankruptcy or insolvency
+(d) Abandonment
+
+10.2 Remedies. Upon default, Sublandlord may:
+(a) Terminate this Sublease
+(b) Terminate Subtenant's right of possession without terminating this Sublease
+(c) Perform Subtenant's obligations and charge costs to Subtenant
+(d) Pursue any other remedies available at law or equity
+
+10.3 Master Landlord Cure Right. Master Landlord shall have the right, but not the obligation, to cure any Subtenant default directly, in which case Subtenant shall reimburse Master Landlord directly.
+
+11. GOVERNING LAW AND DISPUTES
+
+11.1 Governing Law. This Sublease shall be governed by New York law.
+
+11.2 Jurisdiction. The parties consent to exclusive jurisdiction in the courts of New York County, New York.
+
+11.3 Waiver of Jury Trial. THE PARTIES HEREBY WAIVE TRIAL BY JURY IN ANY ACTION ARISING FROM THIS SUBLEASE.
+
+12. EXISTING CONDITIONS
+
+12.1 As-Is. Subtenant accepts the Subleased Premises in its current "AS-IS, WHERE-IS" condition, subject only to completion of Sublandlord's Work.
+
+12.2 No Representations. Sublandlord has made no representations regarding:
+- Condition of mechanical, electrical, or plumbing systems
+- Presence or absence of hazardous materials
+- Suitability for Subtenant's intended use
+- Compliance with ADA or other accessibility requirements
+
+[NOTE: Phase I Environmental Site Assessment completed in 2017 - copy available upon request. No known environmental issues, but assessment is outdated]
+
+12.3 Building Access. Subtenant acknowledges:
+- Building security protocols require 48-hour advance notice for after-hours access
+- Freight elevator availability is limited and must be scheduled in advance
+- Building systems may be affected by ongoing capital improvement project (elevator modernization, scheduled 2026-2027)
+
+13. SIGNATURES
+
+IN WITNESS WHEREOF, the parties have executed this Sublease as of the date first written above.
+
+SUBLANDLORD:
+PRIME TENANT HOLDINGS LLC
+
+By: ______________________________
+Name: David Chen
+Title: Managing Member
+Date: October 15, 2025
+
+
+SUBTENANT:
+STARTUP INNOVATIONS INC.
+
+By: ______________________________
+Name: [Signature Pending - Board Approval Required]
+Title: Chief Executive Officer
+Date: _______________
+
+
+MASTER LANDLORD CONSENT AND ACKNOWLEDGMENT:
+
+METROPOLITAN PROPERTY PARTNERS REIT hereby consents to the foregoing Sublease, subject to the terms and conditions of the Master Lease and the following additional conditions:
+
+1. This consent is limited to the specific sublease described herein and shall not be deemed consent to any further subletting or assignment.
+
+2. Sublandlord remains primarily liable for all obligations under the Master Lease.
+
+3. Subtenant shall provide evidence of insurance naming Master Landlord as additional insured within 10 days of sublease commencement.
+
+4. [ADDITIONAL CONDITIONS TO BE SPECIFIED]
+
+METROPOLITAN PROPERTY PARTNERS REIT
+
+By: ______________________________
+Name: [Awaiting Signature]
+Title: Senior Vice President, Leasing
+Date: _______________
+
+
+EXHIBITS:
+Exhibit A - Floor Plan [PENDING ARCHITECTURAL REVIEW]
+Exhibit B - Sublandlord's Work [ATTACHED]
+Exhibit C - Master Lease Excerpts [ATTACHED]
+Exhibit D - Form of Letter of Credit [SUBJECT TO BANK APPROVAL]

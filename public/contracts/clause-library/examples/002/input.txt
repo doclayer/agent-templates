@@ -1,0 +1,150 @@
+MASTER PROFESSIONAL SERVICES AGREEMENT
+
+THIS MASTER PROFESSIONAL SERVICES AGREEMENT (the "Agreement") is made and entered into effective as of March 1, 2025 ("Effective Date"), by and between:
+
+Nexus Consulting Group, LLC, a limited liability company organized under the laws of Texas, with offices at 1200 Main Street, Suite 500, Houston, TX 77002 ("Provider")
+
+AND
+
+Meridian Healthcare Systems, Inc., a corporation organized under the laws of Florida, with headquarters at 8500 Medical Center Drive, Miami, FL 33136 ("Client")
+
+(each a "Party" and collectively the "Parties")
+
+ARTICLE I - ENGAGEMENT AND SCOPE
+
+1.1 Engagement. Client hereby engages Provider to perform the professional services described in one or more Statements of Work ("SOW") to be executed by the Parties from time to time.
+
+1.2 Statements of Work. Each SOW shall reference this Agreement and shall set forth: (i) the specific services to be performed; (ii) deliverables, if any; (iii) timeline and milestones; (iv) fees and payment schedule; and (v) any additional terms specific to such engagement.
+
+ARTICLE II - PERFORMANCE OF SERVICES
+
+2.1 Standard of Care. Provider shall perform all Services in a professional and workmanlike manner consistent with industry standards for similar professional services.
+
+2.2 Personnel. Provider shall assign qualified personnel to perform the Services. Client may request removal of any personnel for reasonable cause, and Provider shall promptly provide a suitable replacement.
+
+2.3 Subcontractors. Provider may engage subcontractors to perform portions of the Services, provided that Provider remains responsible for their performance and compliance with this Agreement.
+
+ARTICLE III - COMPENSATION
+
+3.1 Fees. Client shall pay Provider the fees specified in each applicable SOW. Unless otherwise specified, Provider's standard hourly rates are:
+- Senior Consultant: $350/hour
+- Consultant: $275/hour
+- Associate: $200/hour
+
+3.2 Expenses. Client shall reimburse Provider for reasonable, pre-approved out-of-pocket expenses incurred in connection with the Services. Expenses exceeding Five Hundred Dollars ($500) individually require prior written approval.
+
+3.3 Invoicing. Provider shall submit invoices monthly in arrears. Invoices shall include detailed time entries and expense receipts.
+
+3.4 Payment. Payment is due within forty-five (45) days of invoice date. Late payments shall accrue interest at one percent (1%) per month.
+
+3.5 Disputed Amounts. Client may withhold any portion of an invoice that it disputes in good faith, provided Client notifies Provider of the dispute and pays all undisputed amounts within the payment period.
+
+ARTICLE IV - TERM AND TERMINATION
+
+4.1 Term. This Agreement shall commence on the Effective Date and continue until terminated in accordance with this Article IV.
+
+4.2 Termination for Convenience. Either Party may terminate this Agreement or any SOW upon sixty (60) days' prior written notice.
+
+4.3 Termination for Cause. Either Party may terminate this Agreement immediately if the other Party: (a) commits a material breach that remains uncured for fifteen (15) days following written notice; (b) becomes subject to bankruptcy proceedings; or (c) ceases to conduct business in the ordinary course.
+
+4.4 Effect of Termination. Upon termination: (a) Client shall pay for all Services performed through the effective date of termination; (b) each Party shall return or certify destruction of the other's Confidential Information; (c) provisions intended to survive shall remain in effect.
+
+4.5 Transition Services. Upon request, Provider shall provide reasonable transition services for up to thirty (30) days following termination, at Provider's then-current rates.
+
+ARTICLE V - INTELLECTUAL PROPERTY
+
+5.1 Client Materials. Client retains all rights in materials provided to Provider for use in performing Services ("Client Materials").
+
+5.2 Provider Tools. Provider retains all rights in its pre-existing tools, methodologies, templates, and know-how ("Provider Tools"). Provider grants Client a non-exclusive, perpetual license to use any Provider Tools incorporated in Deliverables, solely for Client's internal purposes.
+
+5.3 Work Product. All work product created specifically for Client under a SOW ("Work Product") shall be owned by Client upon full payment. Provider assigns all rights therein to Client.
+
+5.4 No License to Third-Party Materials. If Deliverables incorporate third-party materials, Provider shall identify such materials and Client shall be responsible for obtaining any necessary licenses.
+
+ARTICLE VI - CONFIDENTIALITY
+
+6.1 Definition. "Confidential Information" means non-public information designated as confidential or that reasonably should be understood as confidential, including business plans, customer data, technical information, and financial information.
+
+6.2 Obligations. The receiving Party shall: (a) use Confidential Information only as necessary to perform under this Agreement; (b) protect it using the same degree of care used for its own confidential information, but no less than reasonable care; (c) not disclose to third parties except as necessary to perform Services, and only under binding confidentiality obligations.
+
+6.3 Permitted Disclosures. A Party may disclose Confidential Information if required by law, provided it gives prompt notice (where legally permitted) to allow the disclosing Party to seek protective measures.
+
+6.4 HIPAA Compliance. To the extent Provider has access to Protected Health Information ("PHI") as defined under HIPAA, the Parties shall execute a Business Associate Agreement in accordance with HIPAA requirements.
+
+6.5 Duration. Confidentiality obligations survive termination for three (3) years, except for trade secrets which remain protected indefinitely.
+
+ARTICLE VII - REPRESENTATIONS AND WARRANTIES
+
+7.1 Mutual Representations. Each Party represents and warrants that: (a) it has full authority to enter into this Agreement; (b) execution does not violate any other agreement; (c) it shall comply with all applicable laws.
+
+7.2 Provider Warranties. Provider warrants that: (a) Services shall be performed in a professional manner; (b) Deliverables shall conform to specifications in the applicable SOW for ninety (90) days following delivery; (c) to Provider's knowledge, Deliverables will not infringe third-party intellectual property rights.
+
+7.3 WARRANTY DISCLAIMER. EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, PROVIDER MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+ARTICLE VIII - LIMITATION OF LIABILITY
+
+8.1 EXCLUSION OF DAMAGES. NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING OUT OF THIS AGREEMENT, INCLUDING LOST PROFITS, LOST REVENUE, OR LOSS OF GOODWILL, REGARDLESS OF WHETHER SUCH DAMAGES WERE FORESEEABLE.
+
+8.2 LIABILITY CAP. EXCEPT FOR (I) BREACHES OF CONFIDENTIALITY, (II) INDEMNIFICATION OBLIGATIONS, AND (III) GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, EACH PARTY'S TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF (A) THE FEES PAID UNDER THE APPLICABLE SOW OR (B) ONE HUNDRED THOUSAND DOLLARS ($100,000).
+
+8.3 Essential Purpose. The parties acknowledge that the limitations in this Article reflect a fair allocation of risk and form an essential basis of the bargain.
+
+ARTICLE IX - INDEMNIFICATION
+
+9.1 By Provider. Provider shall indemnify Client against third-party claims arising from: (a) Provider's negligence or willful misconduct; (b) breach of Provider's confidentiality obligations; (c) infringement of intellectual property rights by Deliverables.
+
+9.2 By Client. Client shall indemnify Provider against third-party claims arising from: (a) Client's use of Deliverables in violation of this Agreement; (b) Client Materials infringing third-party rights; (c) Client's negligence or willful misconduct.
+
+9.3 Procedure. The indemnifying Party shall have control of defense and settlement, provided no settlement shall impose obligations on the indemnified Party without consent.
+
+ARTICLE X - INSURANCE
+
+10.1 Required Coverage. Provider shall maintain throughout the term:
+(a) Commercial General Liability: $2,000,000 per occurrence
+(b) Professional Liability (E&O): $5,000,000 per claim
+(c) Workers' Compensation: As required by law
+(d) Cyber Liability: $3,000,000 per occurrence
+
+10.2 Evidence. Upon request, Provider shall furnish certificates of insurance evidencing such coverage.
+
+ARTICLE XI - NON-SOLICITATION
+
+11.1 Mutual Non-Solicitation. During the term and for twelve (12) months thereafter, neither Party shall directly solicit for employment any employee of the other Party who was materially involved in providing or receiving Services, without prior written consent. General advertising shall not constitute solicitation.
+
+ARTICLE XII - GENERAL PROVISIONS
+
+12.1 Independent Contractor. Provider is an independent contractor. Nothing herein creates an employment, partnership, or agency relationship.
+
+12.2 Governing Law. This Agreement shall be governed by the laws of the State of Texas, without regard to conflict of laws principles.
+
+12.3 Dispute Resolution. The Parties shall attempt to resolve disputes through good faith negotiation. If unresolved within thirty (30) days, either Party may initiate binding arbitration under JAMS rules in Houston, Texas. Each Party waives any right to jury trial.
+
+12.4 Force Majeure. Neither Party shall be liable for delays caused by circumstances beyond reasonable control, including natural disasters, acts of government, or pandemics. The affected Party shall provide prompt notice and use reasonable efforts to mitigate.
+
+12.5 Assignment. Neither Party may assign this Agreement without prior written consent, except in connection with a merger or sale of substantially all assets. Any assignment binds successors.
+
+12.6 Notices. All notices shall be in writing and sent to the addresses above by certified mail, overnight courier, or email to designated representatives.
+
+12.7 Entire Agreement. This Agreement, including all SOWs and exhibits, constitutes the entire agreement and supersedes all prior discussions. Amendments require written agreement signed by both Parties.
+
+12.8 Severability. If any provision is held invalid, the remaining provisions continue in effect. The invalid provision shall be modified to achieve the original intent to the extent permitted by law.
+
+12.9 Waiver. Failure to enforce any provision shall not constitute waiver of future enforcement.
+
+12.10 Counterparts. This Agreement may be executed in counterparts, each constituting an original.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+NEXUS CONSULTING GROUP, LLC          MERIDIAN HEALTHCARE SYSTEMS, INC.
+
+By: _______________________________  By: _______________________________
+Name: Robert Williams               Name: Dr. Patricia Martinez
+Title: Managing Partner             Title: Chief Operating Officer
+Date: March 1, 2025                 Date: March 1, 2025
+
+
+EXHIBIT A - STATEMENT OF WORK #001
+
+Project: Healthcare IT System Assessment
+Duration: April 1, 2025 - June 30, 2025
+Estimated Fee: $175,000 (Time and Materials, NTE)

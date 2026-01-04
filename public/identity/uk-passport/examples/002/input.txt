@@ -1,0 +1,33 @@
+[UK PASSPORT DATA PAGE - PRE-BREXIT FORMAT]
+
+EUROPEAN UNION
+UNITED KINGDOM OF GREAT BRITAIN
+AND NORTHERN IRELAND
+
+PASSPORT
+
+Type: P
+Code: GBR
+Passport No: 762193845
+
+Surname: MACKENZIE
+Given names: OLIVER WILLIAM THOMAS
+
+Nationality: BRITISH CITIZEN
+Date of birth: 14 FEB 1985
+Sex: M
+Place of birth: GLASGOW
+
+Date of issue: 22 NOV 2018
+Date of expiry: 22 NOV 2028
+Authority: IPS
+
+[Photo of holder]
+[Biometric chip symbol visible]
+[Burgundy passport cover]
+
+Observations: HOLDER HAS DUAL NATIONALITY
+
+MRZ:
+P<GBRMACKENZIE<<OLIVER<WILLIAM<THOMAS<<<<<<<<<
+7621938456GBR8502141M2811227<<<<<<<<<<<<<<08

@@ -1,0 +1,85 @@
+IN THE COURT OF JUSTICE OF THE EUROPEAN UNION
+(Grand Chamber)
+
+Case C-311/18
+
+Data Protection Commissioner
+v
+Facebook Ireland Limited and Maximillian Schrems
+
+JUDGMENT OF THE COURT (Grand Chamber)
+
+16 July 2020
+
+(Reference for a preliminary ruling - Protection of individuals with regard to the processing of personal data - Charter of Fundamental Rights of the European Union - Articles 7, 8 and 47 - Regulation (EU) 2016/679 - Article 46(1) and Article 46(2)(c) - Transfer of personal data to third countries - Standard contractual clauses - Adequate level of protection - Decision 2010/87/EU - Validity - Article 45 - Adequacy decision - Decision 2016/1250 - EU-US Privacy Shield - Validity - Access to data transferred by intelligence services of the third country - Remedies)
+
+In Case C-311/18,
+
+REQUEST for a preliminary ruling under Article 267 TFEU from the High Court (Ireland), made by decision of 4 May 2018, received at the Court on 9 May 2018, in the proceedings
+
+Data Protection Commissioner
+
+v
+
+Facebook Ireland Limited,
+Maximillian Schrems,
+
+intervening parties:
+
+The United States of America,
+Electronic Privacy Information Center,
+BSA Business Software Alliance Inc.,
+Digitaleurope,
+
+THE COURT (Grand Chamber),
+
+composed of K. Lenaerts, President, R. Silva de Lapuerta, Vice-President, J.-C. Bonichot, A. Arabadjiev, A. Prechal, M. Safjan and S. Rodin, Presidents of Chambers, L. Bay Larsen, T. von Danwitz (Rapporteur), C. Toader, F. Biltgen, K. Juerimae and C. Lycourgos, Judges,
+
+Advocate General: H. Saugmandsgaard Oe,
+
+Registrar: M. Aleksejev, Head of Unit,
+
+having regard to the written procedure and further to the hearing on 9 July 2019,
+
+after hearing the Opinion of the Advocate General at the sitting on 19 December 2019,
+
+gives the following
+
+Judgment
+
+1    This request for a preliminary ruling concerns the interpretation of Articles 3(2), 25, 26, 44, 45, 46(1), 46(2)(c), and 58 of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation) (OJ 2016 L 119, p. 1), read in the light of Articles 7, 8 and 47 of the Charter of Fundamental Rights of the European Union ('the Charter'), and the validity of Commission Decision 2010/87/EU of 5 February 2010 on standard contractual clauses for the transfer of personal data to processors established in third countries under Directive 95/46/EC of the European Parliament and of the Council (OJ 2010 L 39, p. 5), as amended by Commission Implementing Decision (EU) 2016/2297 of 16 December 2016 (OJ 2016 L 344, p. 100) ('the SCC Decision'), and of Commission Implementing Decision (EU) 2016/1250 of 12 July 2016 pursuant to Directive 95/46/EC of the European Parliament and of the Council on the adequacy of the protection provided by the EU-US Privacy Shield (OJ 2016 L 207, p. 1) ('the Privacy Shield Decision').
+
+[... procedural history and background omitted for brevity ...]
+
+FINDINGS OF THE COURT
+
+On the validity of the SCC Decision
+
+178    As regards the question whether Decision 2010/87 is valid, it must be recalled that, where personal data is transferred from a Member State to a third country, Article 46(1) and Article 46(2)(c) of the GDPR provides that a controller or processor may transfer such data only if it has provided appropriate safeguards and on condition that enforceable data subject rights and effective legal remedies for data subjects are available.
+
+179    In particular, Article 46(2)(c) of the GDPR provides that appropriate safeguards may be provided for, without requiring any specific authorisation from a supervisory authority, by standard data protection clauses adopted by the Commission.
+
+[... detailed analysis continues ...]
+
+On the validity of the Privacy Shield Decision
+
+185    As is apparent from recitals 64 to 141 of the Privacy Shield Decision, the basis for that decision was the Commission's finding that the United States ensures an adequate level of protection for personal data transferred from the Union to organisations in the United States under the EU-US Privacy Shield framework.
+
+[... analysis of US surveillance laws and fundamental rights ...]
+
+199    The limitations on the protection of personal data arising from the domestic law of the United States on the access and use by US public authorities of such data transferred from the European Union to the United States, which the Commission assessed in the Privacy Shield Decision, are not circumscribed in a way that satisfies requirements that are essentially equivalent to those required, under EU law, by the second sentence of Article 52(1) of the Charter.
+
+[... further analysis ...]
+
+OPERATIVE PART
+
+THE COURT (Grand Chamber) hereby:
+
+1.    Declares that examination of Commission Decision 2010/87/EU of 5 February 2010 on standard contractual clauses for the transfer of personal data to processors established in third countries under Directive 95/46/EC of the European Parliament and of the Council, as amended by Commission Implementing Decision (EU) 2016/2297 of 16 December 2016, in the light of Articles 7, 8 and 47 of the Charter of Fundamental Rights of the European Union, has disclosed nothing to affect the validity of that decision;
+
+2.    Commission Implementing Decision (EU) 2016/1250 of 12 July 2016 pursuant to Directive 95/46/EC of the European Parliament and of the Council on the adequacy of the protection provided by the EU-US Privacy Shield is invalid.
+
+[Signatures]
+
+K. Lenaerts                R. Silva de Lapuerta
+President                   Vice-President

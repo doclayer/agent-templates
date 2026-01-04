@@ -1,0 +1,1 @@
+Detailed packing list showing carton-by-carton breakdown of mixed goods shipment. Documents part numbers, quantities per carton, total units, gross/net weights, and cross-references to related shipping documents.

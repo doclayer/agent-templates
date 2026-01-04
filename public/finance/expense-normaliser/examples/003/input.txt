@@ -1,0 +1,220 @@
+MULTI-CURRENCY EXPENSE REPORT - INTERNATIONAL CONFERENCE
+==========================================================
+
+Employee: Alexandra Petrov
+Employee ID: EMP-2024-0892
+Department: Business Development - EMEA
+Report Period: November 15-22, 2024
+Report Date: November 28, 2024
+
+Travel Purpose: TechCon Europe 2024 - Berlin, Germany
+               + Client meetings in London, UK
+
+==========================================================
+EXPENSE SUMMARY BY CURRENCY
+==========================================================
+
+Original Currency Expenses:
+- EUR (Euro): EUR 2,847.50
+- GBP (British Pound): GBP 1,234.00
+- USD (US Dollar): $345.00
+
+Exchange Rates Applied (as of Nov 25, 2024):
+- EUR/USD: 1.0892
+- GBP/USD: 1.2645
+
+Total Converted to USD: $5,192.43
+
+==========================================================
+DETAILED EXPENSES
+==========================================================
+
+AIRFARE
+-------
+Date: 2024-11-15
+Description: Round-trip JFK to Berlin (via London)
+Vendor: British Airways
+Receipt #: BA-2024-8876543
+Amount: GBP 892.00
+USD Equivalent: $1,127.69
+Category: Airfare
+Notes: Economy class, booking made 45 days in advance
+
+LODGING - BERLIN
+----------------
+Date: 2024-11-16 to 2024-11-19 (3 nights)
+Description: Hotel accommodation - Berlin Marriott
+Vendor: Marriott Hotels
+Receipt #: MAR-DE-987654
+Amount: EUR 756.00 (EUR 252.00/night)
+VAT: EUR 143.64 (19% German VAT)
+Total: EUR 899.64
+USD Equivalent: $979.74
+Category: Lodging
+GL Code: 6110-Travel-Lodging
+
+LODGING - LONDON
+----------------
+Date: 2024-11-19 to 2024-11-21 (2 nights)
+Description: Hotel accommodation - The Goring
+Vendor: The Goring Hotel
+Receipt #: GOR-UK-2024-5432
+Amount: GBP 245.00 (GBP 122.50/night)
+VAT: GBP 49.00 (20% UK VAT)
+Total: GBP 294.00
+USD Equivalent: $371.76
+Category: Lodging
+GL Code: 6110-Travel-Lodging
+
+CONFERENCE REGISTRATION
+-----------------------
+Date: 2024-11-10 (pre-paid)
+Description: TechCon Europe 2024 - Full Access Pass
+Vendor: TechCon Events GmbH
+Receipt #: TC-2024-EU-00892
+Amount: EUR 1,250.00
+VAT: EUR 237.50 (19% German VAT)
+Total: EUR 1,487.50
+USD Equivalent: $1,620.19
+Category: Conferences
+GL Code: 6400-Professional Development
+
+BUSINESS MEALS
+--------------
+1. Client dinner - London
+   Date: 2024-11-20
+   Vendor: The Ivy
+   Receipt #: IVY-2024-9821
+   Amount: GBP 189.50
+   Tip: GBP 28.43 (15%)
+   Total: GBP 217.93
+   USD Equivalent: $275.56
+   Attendees: A. Petrov, J. Smith (Acme Corp), M. Jones (Acme Corp)
+   Business Purpose: Q1 2025 partnership discussion
+   Category: Client Entertainment
+   GL Code: 6200-Client Entertainment
+
+   NOTE: Receipt damaged - total partially illegible.
+         Amount reconstructed from credit card statement.
+
+2. Team lunch - Berlin
+   Date: 2024-11-17
+   Vendor: Restaurant Fischers Fritz
+   Receipt #: FF-DE-34521
+   Amount: EUR 156.80
+   VAT: EUR 29.79 (19%)
+   Total: EUR 186.59
+   USD Equivalent: $203.25
+   Attendees: A. Petrov + 3 colleagues (internal team)
+   Category: Team Meals
+   GL Code: 6210-Employee Meals
+
+GROUND TRANSPORTATION
+---------------------
+1. Taxi: Berlin Tegel Airport to Hotel
+   Date: 2024-11-16
+   Vendor: Berlin Taxi
+   Receipt #: BT-112233 (handwritten)
+   Amount: EUR 48.50
+   USD Equivalent: $52.83
+   Category: Ground Transportation
+
+2. Uber: London Heathrow to Hotel
+   Date: 2024-11-19
+   Vendor: Uber
+   Receipt #: UBER-2024-UK-8765
+   Amount: GBP 67.50
+   USD Equivalent: $85.35
+   Category: Ground Transportation
+
+3. Train: Berlin-London (Eurostar)
+   Date: 2024-11-19
+   Vendor: Eurostar
+   Receipt #: ES-2024-00892341
+   Amount: EUR 189.00
+   USD Equivalent: $205.86
+   Category: Ground Transportation
+
+4. Subway/Metro passes (Berlin + London)
+   Date: Various
+   Vendor: Multiple
+   Amount: EUR 28.50 + GBP 15.00
+   USD Equivalent: $50.00 (combined)
+   Category: Ground Transportation
+   NOTE: Multiple small receipts - consolidated entry
+
+MISCELLANEOUS
+-------------
+1. Tip - Hotel bellman (Berlin)
+   Date: 2024-11-16
+   Amount: EUR 10.00
+   USD Equivalent: $10.89
+   Category: Miscellaneous
+   NOTE: No receipt - cash tip
+
+2. Business center printing (conference materials)
+   Date: 2024-11-17
+   Vendor: Hotel Marriott Berlin
+   Receipt #: MAR-BC-4521
+   Amount: EUR 45.00
+   USD Equivalent: $49.01
+   Category: Office Supplies
+
+3. Lost luggage emergency supplies
+   Date: 2024-11-16
+   Vendor: Kaufhaus des Westens (KaDeWe)
+   Receipt #: KDW-2024-87654
+   Amount: EUR 124.50
+   USD Equivalent: $135.60
+   Category: Miscellaneous - Emergency Expense
+   NOTE: Luggage delayed 36 hours. Reimbursable per policy.
+
+==========================================================
+CURRENCY RECONCILIATION
+==========================================================
+
+EUR Expenses:
+  Lodging (Berlin):         EUR    899.64
+  Conference:               EUR  1,487.50
+  Meals:                    EUR    186.59
+  Transportation:           EUR    266.00
+  Miscellaneous:            EUR    179.50
+  -----------------------------------------
+  Total EUR:                EUR  3,019.23
+  Converted to USD @ 1.0892: $3,288.55
+
+GBP Expenses:
+  Airfare:                  GBP    892.00
+  Lodging (London):         GBP    294.00
+  Meals:                    GBP    217.93
+  Transportation:           GBP     82.50
+  -----------------------------------------
+  Total GBP:                GBP  1,486.43
+  Converted to USD @ 1.2645: $1,879.39
+
+USD Expenses:
+  Pre-trip supplies:        $      345.00
+  -----------------------------------------
+  Total USD:                $      345.00
+
+GRAND TOTAL (USD):          $    5,512.94
+
+==========================================================
+POLICY COMPLIANCE NOTES
+==========================================================
+
+- Per diem exceeded in London (GBP 122.50 vs GBP 100 limit)
+  Manager approval obtained: M. Thompson, Nov 19, 2024
+- Missing receipt for cash tip (EUR 10.00)
+  Signed declaration attached per expense policy
+- Emergency expense (EUR 124.50) pre-approved by HR
+
+==========================================================
+APPROVALS
+==========================================================
+
+Submitted by: Alexandra Petrov
+Date: November 28, 2024
+
+Manager Approval: Marcus Thompson
+Date: November 29, 2024

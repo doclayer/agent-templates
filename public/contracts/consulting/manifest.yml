@@ -1,0 +1,184 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.consulting
+  displayName: Consulting Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from consulting agreements and independent contractor contracts. Captures scope, fees, deliverables, IP assignment, and contractor status provisions.'
+  tags:
+  - contracts
+  - consulting
+  - contractor
+  - professional-services
+  - independent-contractor
+  - legal
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Consulting/Independent Contractor Agreement terms.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "consulting_agreement",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "company": {
+          "name": "Client/Company name",
+          "address": "Address"
+        },
+        "consultant": {
+          "name": "Consultant/Contractor name",
+          "type": "individual/company",
+          "address": "Address",
+          "entity_type": "Sole proprietor/LLC/Corporation"
+        }
+      },
+
+      "services": {
+        "scope": "Description of services",
+        "deliverables": ["List of deliverables"],
+        "project_name": "Project name if applicable",
+        "acceptance_criteria": "How deliverables are accepted",
+        "change_order_process": "How changes are handled"
+      },
+
+      "term": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD",
+        "project_based": true/false,
+        "termination_notice_days": "Days notice to terminate",
+        "termination_for_cause": "Cause termination provisions"
+      },
+
+      "compensation": {
+        "fee_type": "Fixed/Hourly/Daily/Retainer",
+        "rate": "Rate amount",
+        "project_fee": "Fixed project fee",
+        "retainer": "Monthly retainer",
+        "payment_terms": "Net 30/etc.",
+        "invoicing": "Invoice frequency and requirements",
+        "expenses": {
+          "reimbursable": true/false,
+          "pre_approval": "Threshold requiring approval",
+          "markup": "Any markup on expenses"
+        }
+      },
+
+      "intellectual_property": {
+        "work_for_hire": true/false,
+        "ip_assignment": "Full assignment language",
+        "pre_existing_ip": "Consultant's pre-existing IP handling",
+        "license_back": "License to consultant if any"
+      },
+
+      "independent_contractor": {
+        "relationship_type": "Independent contractor, not employee",
+        "no_benefits": true/false,
+        "own_taxes": true/false,
+        "own_insurance": true/false,
+        "control_over_work": "Consultant controls how work is done"
+      },
+
+      "confidentiality": {
+        "obligations": "Confidentiality requirements",
+        "term": "Duration of obligations",
+        "return_of_materials": "Return/destruction requirements"
+      },
+
+      "non_solicitation": {
+        "present": true/false,
+        "scope": "Employees/Customers",
+        "duration": "Period of restriction"
+      },
+
+      "non_compete": {
+        "present": true/false,
+        "scope": "Geographic/Industry scope",
+        "duration": "Period of restriction"
+      },
+
+      "representations_warranties": {
+        "authority": true/false,
+        "no_conflicts": true/false,
+        "professional_manner": true/false,
+        "compliance_with_laws": true/false
+      },
+
+      "indemnification": {
+        "consultant_indemnifies": "Consultant indemnity scope",
+        "company_indemnifies": "Company indemnity scope"
+      },
+
+      "limitation_of_liability": {
+        "cap": "Liability cap",
+        "consequential_excluded": true/false
+      },
+
+      "insurance": {
+        "required": true/false,
+        "types": ["E&O", "General liability"],
+        "minimum_coverage": "Coverage amounts"
+      },
+
+      "governing_law": "Jurisdiction",
+
+      "signatures": {
+        "company_signed": true/false,
+        "consultant_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "consulting_agreement"
+    - parties.company.name and parties.consultant.name are REQUIRED
+    - services.scope is REQUIRED (description of work to be performed)
+    - compensation.fee_type is REQUIRED: Fixed, Hourly, Daily, or Retainer
+    - term.start_date must be ISO 8601 format (YYYY-MM-DD)
+    - intellectual_property.work_for_hire must be boolean
+    - independent_contractor relationship fields are critical for tax/legal compliance
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract consulting agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - consulting_terms
+  - contractor_classification
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

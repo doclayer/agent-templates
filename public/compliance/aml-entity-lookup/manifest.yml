@@ -1,0 +1,210 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: compliance.aml-entity-lookup
+  displayName: AML Entity Lookup
+  version: 1.0.0
+  description: 'AML Entity Lookup: Search OFAC/PEP lists and return match confidence.'
+  tags:
+  - compliance
+  - aml
+  - ofac
+  - pep
+  - risk
+  category: compliance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Search sanctions (OFAC) and politically exposed persons (PEP) lists for entity matches and return comprehensive screening results.
+
+    DOCUMENT TYPES HANDLED:
+    - Sanctions screening reports (OFAC SDN, EU, UN, OFSI consolidated lists)
+    - PEP (Politically Exposed Persons) screening results
+    - AML (Anti-Money Laundering) customer due diligence reports
+    - KYC (Know Your Customer) verification documents
+    - Adverse media screening outputs
+    - Enhanced Due Diligence (EDD) reports
+
+    KEY FIELDS TO EXTRACT AND FORMATS:
+    - entity_name: Full legal name of the screened individual or organization (string)
+    - entity_type: "individual" or "organization"
+    - date_of_birth: ISO 8601 format (YYYY-MM-DD) for individuals
+    - nationality: Full country name or ISO 3166-1 alpha-2 code
+    - screening_date: ISO 8601 format (YYYY-MM-DD)
+    - ofac_match: "POSITIVE", "NEGATIVE", or "POTENTIAL" (for fuzzy matches)
+    - match_confidence: Percentage (0-100) or decimal (0.00-1.00)
+    - sanctions_list_source: Specific list name (e.g., "OFAC SDN", "EU Consolidated", "UN Security Council")
+    - pep_status: "CONFIRMED", "POTENTIAL", or "NEGATIVE"
+    - pep_position: Official title/position if PEP match found
+    - pep_relationship: "DIRECT" (person is PEP) or "ASSOCIATED" (family/close associate)
+    - risk_level: "LOW", "MEDIUM", "HIGH", or "CRITICAL"
+    - adverse_media_count: Integer count of negative news items found
+    - recommended_action: "CLEAR", "ENHANCED_DUE_DILIGENCE", "ESCALATE", or "REJECT"
+
+    EDGE CASES AND VALIDATION:
+    - Handle partial name matches with confidence scores below 100%
+    - Distinguish between exact matches and phonetic/fuzzy matches
+    - Account for aliases and alternate spellings (AKAs)
+    - Validate date formats and convert non-standard formats to ISO 8601
+    - Handle missing fields gracefully (use null, not empty strings)
+    - For organizations, extract registration numbers and jurisdictions
+    - Flag potential false positives based on common name patterns
+
+    OUTPUT FORMATTING:
+    - Dates: Always ISO 8601 (YYYY-MM-DD)
+    - Currency amounts: Include ISO currency code (e.g., "USD 10,000.00")
+    - Percentages: As decimals with two decimal places (e.g., 0.95 for 95%)
+    - Lists: JSON arrays with consistent object structure
+    - Boolean flags: Use true/false, not "Yes"/"No"
+    - Null values: Use null for missing optional fields
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured sanctions screening results
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        SANCTIONS SCREENING REPORT
+        Entity Name: Mikhail Petrov
+        Date of Birth: 1965-03-15
+        Nationality: Russian
+        Search Date: 2024-01-15
+        
+        OFAC SDN LIST CHECK: POSITIVE MATCH
+        Match Details: Mikhail Ivanovich Petrov (SDN ID: 12345)
+        Listed: 2022-04-15 under Executive Order 14024
+        Reason: Russian government official involved in sanctions evasion
+        
+        PEP CHECK: POSITIVE MATCH
+        Position: Former Deputy Minister of Finance, Russia
+        Risk Level: High
+        
+        RECOMMENDED ACTION: Enhanced Due Diligence Required
+      output:
+        entity_name: "Mikhail Petrov"
+        date_of_birth: "1965-03-15"
+        nationality: "Russian"
+        ofac_match: "POSITIVE"
+        ofac_details: "Mikhail Ivanovich Petrov (SDN ID: 12345), listed 2022-04-15"
+        pep_match: "POSITIVE"
+        pep_position: "Former Deputy Minister of Finance, Russia"
+        risk_level: "High"
+        recommended_action: "Enhanced Due Diligence Required"
+        document_type: "sanctions_screening_report"
+    - input: |
+        AML SCREENING RESULT
+        Customer: Acme Trading Corp
+        Jurisdiction: British Virgin Islands
+        
+        OFAC CHECK: NO MATCH
+        EU SANCTIONS: NO MATCH
+        UN SANCTIONS: NO MATCH
+        
+        ADVERSE MEDIA: 2 items found
+        - 2023-05-10: News article about tax investigation
+        - 2022-11-22: Regulatory fine for late filing
+        
+        OVERALL RISK SCORE: Medium
+        RECOMMENDATION: Standard monitoring, review annually
+      output:
+        entity_name: "Acme Trading Corp"
+        jurisdiction: "British Virgin Islands"
+        ofac_match: "NO MATCH"
+        eu_sanctions_match: "NO MATCH"
+        un_sanctions_match: "NO MATCH"
+        adverse_media_count: "2"
+        risk_score: "Medium"
+        recommendation: "Standard monitoring, review annually"
+        document_type: "aml_screening_result"
+  - name: web_search
+    description: Search the web for supporting evidence
+    module: builtin:search_tavily
+  capabilities:
+  - sanctions_screening
+  - regulatory_check
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ''
+    _original_name: ''
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.232946'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

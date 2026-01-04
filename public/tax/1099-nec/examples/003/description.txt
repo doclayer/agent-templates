@@ -1,0 +1,1 @@
+Edge case: Form 1099-NEC for gig economy worker with income from multiple platforms, state tax nexus issues across multiple states, and direct sales indicator. Tests extraction of multi-state reporting and platform economy scenarios.

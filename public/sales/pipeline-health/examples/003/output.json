@@ -1,0 +1,156 @@
+{
+  "report_period": "Q1 2025",
+  "report_date": "2025-03-15",
+  "scope": {
+    "level": "team",
+    "name": "EMEA Sales Team"
+  },
+  "data_quality_status": "unreliable",
+  "data_quality_issues": [
+    {
+      "issue": "Negative deal values",
+      "count": 3,
+      "impact": "-$255K in pipeline",
+      "severity": "high"
+    },
+    {
+      "issue": "Deals with past close dates still open",
+      "count": 8,
+      "oldest": "July 2024",
+      "severity": "high"
+    },
+    {
+      "issue": "Orphaned opportunities (no owner)",
+      "count": 12,
+      "value": "$2.1M",
+      "severity": "critical"
+    },
+    {
+      "issue": "Duplicate entries",
+      "count": 4,
+      "estimated_inflation": "$800K",
+      "severity": "high"
+    },
+    {
+      "issue": "Unexplained stage regression",
+      "count": 5,
+      "severity": "medium"
+    },
+    {
+      "issue": "Zero-value deals",
+      "count": 7,
+      "severity": "medium"
+    },
+    {
+      "issue": "Stale deals (90+ days no activity)",
+      "count": 45,
+      "severity": "high"
+    },
+    {
+      "issue": "Very stale deals (180+ days no activity)",
+      "count": 23,
+      "severity": "critical"
+    }
+  ],
+  "reported_metrics": {
+    "confidence": "low",
+    "total_pipeline": "$4.8M (unreliable - includes anomalies)",
+    "quota": "$12.0M",
+    "coverage_ratio": "0.4x (critically low)",
+    "coverage_status": "CRITICAL"
+  },
+  "adjusted_estimates": {
+    "confidence": "medium",
+    "estimated_true_pipeline": "$2.5M - $3.5M",
+    "adjustment_factors": [
+      "Removed negative values (+$255K)",
+      "Removed duplicates (-$800K)",
+      "Orphaned deals may not be workable (-$2.1M risk)",
+      "Zero-value deals excluded"
+    ],
+    "estimated_coverage": "0.2x - 0.3x"
+  },
+  "reliable_metrics": {
+    "confidence": "high",
+    "q1_closed_won": {
+      "count": 3,
+      "value": "$380K"
+    },
+    "q1_closed_lost": {
+      "count": 5,
+      "value": "$720K"
+    },
+    "q1_win_rate_by_count": "37.5%",
+    "q1_win_rate_by_value": "34.5%",
+    "new_pipeline_created": {
+      "count": 15,
+      "value": "$1.2M",
+      "vs_previous_quarter": "-40.0%"
+    }
+  },
+  "unreportable_metrics": [
+    {
+      "metric": "True pipeline value",
+      "reason": "Data quality issues make total unreliable"
+    },
+    {
+      "metric": "Accurate stage distribution",
+      "reason": "Stale deals skew stage counts"
+    },
+    {
+      "metric": "Historical win rate trend",
+      "reason": "Incomplete historical data"
+    },
+    {
+      "metric": "Reliable forecast",
+      "reason": "Insufficient clean data"
+    },
+    {
+      "metric": "Rep performance comparison",
+      "reason": "Territory assignments unclear, orphaned deals"
+    }
+  ],
+  "pipeline_by_stage": {
+    "raw_data": [
+      {"stage": "Lead", "value": "$2.1M", "percentage": "44%"},
+      {"stage": "Discovery", "value": "$1.4M", "percentage": "29%"},
+      {"stage": "Proposal", "value": "$0.8M", "percentage": "17%"},
+      {"stage": "Negotiation", "value": "$0.4M", "percentage": "8%"},
+      {"stage": "Contract", "value": "$0.1M", "percentage": "2%"}
+    ],
+    "distribution_note": "Inverted funnel (heavy early stage) may indicate stale deals or insufficient progression",
+    "reliability": "low"
+  },
+  "health_status": "CRITICAL",
+  "health_status_reason": "Coverage ratio 0.4x is critically below 3x target. Data quality issues prevent reliable assessment.",
+  "systematic_issues": [
+    "Poor CRM data entry practices",
+    "No regular pipeline review/cleanup process",
+    "Territory gaps from rep departures",
+    "Cannot reliably forecast",
+    "Historical reports may be inaccurate"
+  ],
+  "recommended_actions": {
+    "critical_before_reporting": [
+      "Immediate pipeline scrub to fix all anomalies",
+      "Reassign 12 orphaned deals to active reps",
+      "Archive/remove deals with no activity >180 days",
+      "Resolve duplicate entries",
+      "Correct negative and zero-value records"
+    ],
+    "after_data_cleanup": [
+      "Re-run all Q1 metrics with clean data",
+      "Implement mandatory CRM hygiene standards",
+      "Establish weekly pipeline review cadence",
+      "Add automated data validation rules in CRM"
+    ]
+  },
+  "report_restrictions": {
+    "shareable": false,
+    "reason": "Data quality too poor for leadership reporting",
+    "required_before_sharing": "Complete data cleanup and re-analysis"
+  },
+  "document_type": "pipeline_health_report",
+  "generated_at": "2025-03-15T00:00:00Z",
+  "extraction_notes": "This report reflects raw CRM data with known quality issues. Metrics should not be used for decision-making until data cleanup is complete."
+}

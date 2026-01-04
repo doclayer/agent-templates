@@ -1,0 +1,353 @@
+{
+  "document_type": "purchase_agreement",
+  "agreement_type": "asset_purchase",
+  "transaction_type": "carve_out_bankruptcy_363_sale",
+  "effective_date": "2025-12-01",
+  "agreement_status": "draft",
+
+  "parties": {
+    "sellers": [
+      {
+        "name": "Diversified Industrial Holdings, Inc.",
+        "type": "corporation",
+        "jurisdiction": "Delaware",
+        "role": "Parent",
+        "address": null,
+        "bankruptcy_status": "Chapter 11 debtor (Case No. 25-12345, D. Del.)",
+        "signed": false,
+        "signature_status": "Pending DIP Lender consent"
+      },
+      {
+        "name": "Precision Manufacturing Division LLC",
+        "type": "llc",
+        "role": "Division (wholly-owned subsidiary)",
+        "signed": false
+      }
+    ],
+    "buyer": {
+      "name": "Strategic Manufacturing Partners LP",
+      "type": "limited_partnership",
+      "jurisdiction": "Delaware",
+      "address": null,
+      "signed": false,
+      "signature_status": "Pending LP approval"
+    }
+  },
+
+  "business_description": "Precision manufacturing business operated by Division, including the design, manufacture, and sale of precision-machined components for the automotive and aerospace industries",
+
+  "facilities": [
+    {
+      "name": "Detroit Facility",
+      "address": "4500 Industrial Boulevard, Detroit, MI 48201",
+      "interest": "Fee simple (subject to Mortgage to be released at Closing)",
+      "environmental_issues": "Chlorinated solvent contamination requiring remediation ($3.5M - $8M estimated)"
+    },
+    {
+      "name": "Mexico Facility",
+      "address": "Parque Industrial Monterrey, Av. Industria 1234, Monterrey, N.L., Mexico 66600",
+      "interest": "Leasehold (expires 2032)",
+      "consent_status": "Landlord consent required"
+    }
+  ],
+
+  "assets_purchased": {
+    "description": "Substantially all assets owned by Division and used in the Business",
+    "included_assets": [
+      "Fee simple interest in Detroit Facility (subject to Mortgage release)",
+      "Leasehold interest in Mexico Facility",
+      "Machinery, equipment, tools, fixtures (book value ~$45M)",
+      "Inventory, raw materials, WIP, finished goods",
+      "Vehicles",
+      "Customer contracts (3 require third-party consent)",
+      "Supplier agreements",
+      "Intellectual property (patents, trademarks, trade secrets)",
+      "Permits and licenses (to extent transferable)",
+      "Goodwill",
+      "Books and records",
+      "Accounts receivable"
+    ],
+    "excluded_assets": [
+      "Cash and cash equivalents",
+      "Intercompany receivables",
+      "Tax refunds for pre-Closing periods",
+      "Corporate name 'Diversified Industrial Holdings' and marks",
+      "Insurance policies (except as provided)",
+      "Rights under this Agreement",
+      "Excluded Contracts",
+      "Muskegon Facility (sold separately)",
+      "Pre-Closing causes of action including Preference Claims"
+    ],
+    "assumed_liabilities": [
+      "Post-Closing obligations under Assumed Contracts",
+      "Trade payables up to $8,500,000 cap",
+      "Accrued vacation/PTO for Transferred Employees (~$1,200,000)",
+      "Warranty obligations (capped at $3,000,000)",
+      "Assumed Environmental Liabilities per Section 6.4"
+    ],
+    "excluded_liabilities": [
+      "Pre-Closing liabilities except as assumed",
+      "Product Liability Claims (Rodriguez v. Division $12M; Smith Class Action ~2,500 plaintiffs; NHTSA Investigation)",
+      "Environmental Liabilities at Detroit Facility (allocation per Section 6.4)",
+      "Disputed Liabilities (union grievances $750K, OEM warranty $4.5M, Mexican tax MXN 15M)",
+      "Liabilities relating to Excluded Assets",
+      "Sellers' transaction expenses",
+      "Seller benefit plan obligations",
+      "Liabilities from Bankruptcy Case"
+    ]
+  },
+
+  "purchase_price": {
+    "total_price": "$83,000,000 (estimated net)",
+    "base_price": "$85,000,000",
+    "allocation": null,
+    "components": {
+      "accounts_receivable": "$12,500,000 (estimated)",
+      "inventory_adjustment": "TBD at Closing",
+      "trade_payables_offset": "($8,500,000)",
+      "disputed_liabilities_escrow": "($6,000,000)"
+    },
+    "earnout": {
+      "applicable": false
+    },
+    "adjustments": {
+      "working_capital": true,
+      "target": "To be agreed",
+      "mechanism": "Dollar-for-dollar variance from Estimated Closing Statement",
+      "methodology": "To be agreed - see Schedule 3.3"
+    }
+  },
+
+  "payment_terms": {
+    "cash_at_closing": "$65,000,000",
+    "seller_financing": {
+      "applicable": true,
+      "instrument": "Seller Note",
+      "amount": "$15,000,000",
+      "interest_rate": "8% per annum, PIK for first 12 months",
+      "term": "36 months from Closing",
+      "subordination": "Subordinated to Buyer's senior financing",
+      "status": "Terms under negotiation with Buyer's lenders"
+    },
+    "escrow": [
+      {
+        "type": "Indemnification Escrow",
+        "amount": "$5,000,000",
+        "term": "24 months"
+      },
+      {
+        "type": "Disputed Liabilities Escrow",
+        "amount": "$6,000,000",
+        "term": "Pending resolution",
+        "release_mechanism": "Buyer objects to limitation of recourse to escrow only"
+      },
+      {
+        "type": "Environmental Escrow",
+        "amount": "$4,000,000",
+        "term": "Pending completion of remediation"
+      }
+    ],
+    "total_escrow": "$15,000,000"
+  },
+
+  "closing": {
+    "closing_date": "Subject to conditions",
+    "outside_date": "2026-03-31",
+    "closing_conditions": {
+      "mutual": [
+        "Bankruptcy Court approval and 363 Sale Order",
+        "HSR waiting period expired or terminated (filed but not cleared)",
+        "No injunction or order preventing Closing"
+      ],
+      "buyer_conditions": [
+        "Sellers' reps true in all material respects",
+        "Material consents obtained (4 of 7 obtained)",
+        "No Material Adverse Change",
+        "CBA assumption resolved",
+        "Financing condition (requested by Buyer, objected by Sellers)"
+      ],
+      "seller_conditions": [
+        "Buyer's reps true",
+        "Buyer ready to pay Purchase Price"
+      ]
+    },
+    "termination_rights": [
+      "Mutual agreement",
+      "Outside Date passes",
+      "Bankruptcy Court denies approval",
+      "Material breach by other party"
+    ],
+    "break_up_fee": "$3,400,000 (4% of Base Price)",
+    "expense_reimbursement": "Up to $1,500,000 if Sellers materially breach"
+  },
+
+  "representations_warranties": {
+    "seller_reps": [
+      "Organization and Authority",
+      "No Conflicts (subject to Bankruptcy Court approval)",
+      "Title to Assets (subject to listed liens and 363 Sale Order)",
+      "Contracts (3 potentially in default; 1 has change of control termination right - waiver not yet received)",
+      "Litigation (12 matters disclosed)",
+      "Environmental (no representation for Detroit Facility due to ongoing investigation)",
+      "Employees and Labor (UAW Local 155, CBA expires 6/30/2027, union opposes transaction)",
+      "Taxes (subject to Mexican Tax Appeal)"
+    ],
+    "buyer_reps": [
+      "Organization and Authority",
+      "Financing (commitment letter for $70M from TBD lender - not yet final)",
+      "No Brokers"
+    ],
+    "survival_period": {
+      "general": "18 months",
+      "fundamental": "6 years",
+      "fraud": "No limit"
+    },
+    "disclosure_schedules": true,
+    "as_is_disclaimer": true
+  },
+
+  "covenants": {
+    "pre_closing": [
+      "Operate Business in ordinary course",
+      "Not sell or encumber Acquired Assets",
+      "Maintain insurance",
+      "Preserve relationships"
+    ],
+    "post_closing": [
+      "Transition Services (up to 12 months - Exhibit A not finalized)",
+      "IP License-Back (18 months for Muskegon Facility)"
+    ],
+    "non_compete": {
+      "present": false,
+      "reason": "Not required due to bankruptcy sale"
+    }
+  },
+
+  "employee_matters": {
+    "transferred_employees": "Approximately 450 (Detroit) + 600 (Mexico)",
+    "employment_terms": "At Buyer's discretion",
+    "cba_assumption": "To be determined - open issue",
+    "union": "UAW Local 155 (opposes transaction)",
+    "cba_expiration": "2027-06-30",
+    "warn_act": "Seller responsible pre-Closing; Buyer responsible post-Closing",
+    "severance": "Non-transferred employee severance is Excluded Liability"
+  },
+
+  "environmental_matters": {
+    "known_contamination": {
+      "location": "Detroit Facility",
+      "type": "Chlorinated solvent contamination",
+      "investigation": "Phase II completed October 2025",
+      "estimated_cost": "$3,500,000 - $8,000,000"
+    },
+    "allocation": {
+      "seller_responsibility": "Pre-existing contamination discovered as of Closing Date",
+      "buyer_responsibility": "Post-Closing contamination; ongoing operational permits"
+    },
+    "open_issue": "Who bears cost if actual remediation exceeds $8,000,000"
+  },
+
+  "disputed_liabilities": {
+    "escrow_amount": "$6,000,000",
+    "items": [
+      {
+        "liability": "Mexican Tax Assessment",
+        "amount": "MXN 15,000,000 (~$750,000)",
+        "status": "On appeal, decision expected Q2 2026"
+      },
+      {
+        "liability": "Union Grievance Claims",
+        "amount": "$750,000 claimed",
+        "status": "To be addressed in CBA assumption negotiations"
+      },
+      {
+        "liability": "OEM Warranty Dispute",
+        "amount": "$4,500,000 claimed",
+        "status": "Binding arbitration, hearing March 2026"
+      }
+    ],
+    "escrow_limitation": "Buyer objects to limitation of recourse to escrow only"
+  },
+
+  "product_liability_claims": [
+    {
+      "matter": "Rodriguez v. Division",
+      "status": "Pending",
+      "claimed_damages": "$12,000,000"
+    },
+    {
+      "matter": "Smith Class Action",
+      "status": "Pending",
+      "potential_class": "2,500 plaintiffs"
+    },
+    {
+      "matter": "NHTSA Investigation No. EA-2025-001",
+      "status": "Unresolved"
+    }
+  ],
+
+  "indemnification": {
+    "seller_indemnifies": [
+      "Breach of reps and warranties",
+      "Excluded Liabilities",
+      "Pre-Closing taxes"
+    ],
+    "buyer_indemnifies": [
+      "Breach of reps and warranties",
+      "Assumed Liabilities",
+      "Post-Closing operation"
+    ],
+    "basket": "$500,000 (tipping)",
+    "cap": "$8,500,000 (10% of Base Price)",
+    "survival": "18 months general; 6 years Fundamental; no limit for fraud",
+    "bankruptcy_limitation": "Due to bankruptcy, Buyer's recourse may be limited to Escrow Funds and allowed claim in Bankruptcy Case"
+  },
+
+  "consents_required": {
+    "obtained": 4,
+    "pending": 3,
+    "pending_list": ["Ford consent", "Mexico Lease landlord", "Tier 1 Supplier X"]
+  },
+
+  "regulatory_approvals": {
+    "bankruptcy_court": "Required - 363 Sale Order",
+    "hsr": "Filed but not yet cleared"
+  },
+
+  "governing_law": {
+    "primary": "Delaware law",
+    "mexico_matters": "Mexican law",
+    "dispute_resolution": "AAA Commercial Arbitration in Wilmington, Delaware"
+  },
+
+  "signatures": {
+    "seller_parent_signed": false,
+    "seller_parent_signatory": "Pending DIP Lender consent, Chief Restructuring Officer",
+    "seller_subsidiary_signed": false,
+    "buyer_signed": false,
+    "buyer_signatory": "Pending LP approval",
+    "date_signed": null
+  },
+
+  "open_issues": [
+    "CBA assumption by Buyer - to be determined",
+    "Financing condition - Buyer requests, Sellers object",
+    "Working capital target and methodology - to be agreed",
+    "Environmental cost allocation if exceeds $8M",
+    "Disputed Liabilities escrow limitation - Buyer objects",
+    "Seller Note terms - negotiating with Buyer's lenders",
+    "Transition Services Agreement - not finalized",
+    "Buyer financing commitment - not yet final"
+  ],
+
+  "validation": {
+    "parties_identified": true,
+    "assets_specified": true,
+    "price_clear": true,
+    "closing_conditions_listed": true,
+    "representations_included": true,
+    "indemnification_addressed": true,
+    "all_parties_signed": false,
+    "document_status": "Draft with multiple open issues and no signatures"
+  }
+}

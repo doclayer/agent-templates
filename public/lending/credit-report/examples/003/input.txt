@@ -1,0 +1,354 @@
+================================================================================
+                    TRI-MERGE CREDIT REPORT
+                  RESIDENTIAL MORTGAGE CREDIT REPORT
+================================================================================
+
+Report Information:
+Report Date: 10/20/2024
+Report Number: RMCR-2024-445566
+Report Type: Tri-Merge Credit Report
+Ordered By: Fresh Start Mortgage Company
+
+================================================================================
+CONSUMER INFORMATION
+================================================================================
+
+Consumer: ROBERT WAYNE PATTERSON
+SSN: XXX-XX-3456
+Date of Birth: 11/08/1975
+
+Current Address:
+4521 Recovery Lane, Apt 8B
+Tampa, FL 33609
+Reported: 06/2022 - Present
+
+Previous Addresses:
+- 1892 Foreclosure Drive, Tampa, FL 33607 (03/2015 - 05/2022)
+  *Property foreclosed 05/2022
+- 789 Stable Street, Orlando, FL 32801 (01/2010 - 02/2015)
+
+Employment History:
+- Tampa General Hospital (Current - 09/2021)
+- Self-Employed Contractor (01/2018 - 08/2021) - Business closed
+- Tampa Bay Electric (06/2010 - 12/2017)
+
+================================================================================
+CREDIT SCORES
+================================================================================
+
+Bureau          Score   Score Type        Key Factors
+-----------     -----   ---------------   ---------------------------------
+Equifax         612     FICO Score 5      1. Serious delinquency/derogatory
+                                          2. Time since derogatory public record
+                                          3. Number of accounts with delinquency
+                                          4. Proportion of balances to limits
+
+Experian        605     FICO Score 2      1. Serious delinquency/derogatory
+                                          2. Time since delinquency too recent
+                                          3. Number of accounts with balances
+                                          4. Too few accounts currently paid
+
+TransUnion      618     FICO Score 4      1. Derogatory public record
+                                          2. Proportion of loan balances to amounts
+                                          3. Too few accounts paid as agreed
+                                          4. Length of time accounts established
+
+Representative Score for Underwriting: 612 (Middle Score)
+
+================================================================================
+CREDIT SUMMARY
+================================================================================
+
+                            Equifax     Experian    TransUnion
+-----------                 --------    --------    ----------
+Total Accounts              22          22          21
+Open Accounts               8           8           8
+Closed Accounts             14          14          13
+Derogatory Accounts         7           7           6
+Total Balance               $42,890     $42,890     $41,890
+Total Monthly Payment       $1,245      $1,245      $1,195
+Total Credit Limit          $18,500     $18,500     $17,500
+Credit Utilization          45%         45%         47%
+Oldest Account              14 years    14 years    14 years
+Average Account Age         5.2 years   5.2 years   5.1 years
+
+================================================================================
+PUBLIC RECORDS
+================================================================================
+
+1. CHAPTER 7 BANKRUPTCY
+   Case Number: 2022-BK-45678
+   Court: US Bankruptcy Court, Middle District of Florida
+   Date Filed: 06/15/2022
+   Date Discharged: 09/28/2022
+   Type: Chapter 7 - Liquidation
+   Liabilities Included: $185,000 (medical debt, credit cards, deficiency)
+   Status: DISCHARGED
+   Reporting: EQ, EX, TU
+
+   Debts Included in Bankruptcy:
+   - Medical Center of Tampa: $78,000 (illness-related medical bills)
+   - Capital One: $12,500
+   - Discover: $8,900
+   - Chase Sapphire: $15,600
+   - Home Depot: $4,200
+   - Deficiency from foreclosure: $65,800
+
+2. FORECLOSURE
+   Property: 1892 Foreclosure Drive, Tampa, FL 33607
+   Lender: Bank of America
+   Foreclosure Date: 05/10/2022
+   Original Loan Amount: $285,000
+   Balance at Foreclosure: $265,800
+   Sale Price: $200,000
+   Deficiency Balance: $65,800 (included in bankruptcy)
+   Status: SATISFIED THROUGH BANKRUPTCY
+   Reporting: EQ, EX, TU
+
+================================================================================
+TRADELINES
+================================================================================
+
+ACCOUNTS IN GOOD STANDING (POST-BANKRUPTCY):
+
+1. CREDIT BUILDER SECURED CARD - FIRST TECH FCU
+   Account #: XXXX-8901
+   Account Type: Secured Revolving
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 11/2022
+   Credit Limit: $500
+   Current Balance: $125
+   Monthly Payment: $25
+   Payment History: 0x30, 0x60, 0x90, 0x120 (24 months perfect)
+   Reporting: EQ, EX, TU
+   Remarks: Secured card, rebuilding credit
+
+2. CAPITAL ONE PLATINUM SECURED
+   Account #: XXXX-2345
+   Account Type: Secured Revolving
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 01/2023
+   Credit Limit: $1,000
+   Current Balance: $280
+   Monthly Payment: $50
+   Payment History: 0x30, 0x60, 0x90, 0x120 (21 months perfect)
+   Reporting: EQ, EX, TU
+   Remarks: Graduated to unsecured 07/2024
+
+3. WELLS FARGO AUTO LOAN
+   Account #: XXXX-6789
+   Account Type: Installment (Auto Loan)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 04/2023
+   Original Amount: $18,000
+   Current Balance: $14,200
+   Monthly Payment: $425
+   Months Remaining: 42
+   Payment History: 0x30, 0x60, 0x90, 0x120 (18 months perfect)
+   Reporting: EQ, EX, TU
+   Remarks: High interest rate (12.9%) due to credit rebuilding
+
+4. DISCOVER IT SECURED
+   Account #: XXXX-3456
+   Account Type: Secured Revolving
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 02/2023
+   Credit Limit: $1,500
+   Current Balance: $420
+   Monthly Payment: $50
+   Payment History: 0x30, 0x60, 0x90, 0x120 (20 months perfect)
+   Reporting: EQ, EX, TU
+   Remarks: Automatic credit line increase 08/2024
+
+5. SELF LENDER - CREDIT BUILDER LOAN
+   Account #: XXXX-7890
+   Account Type: Installment (Credit Builder)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 10/2022
+   Original Amount: $1,500
+   Current Balance: $450
+   Monthly Payment: $65
+   Months Remaining: 7
+   Payment History: 0x30, 0x60, 0x90, 0x120 (24 months perfect)
+   Reporting: EQ, EX, TU
+   Remarks: Credit builder product
+
+================================================================================
+ACCOUNTS INCLUDED IN BANKRUPTCY (Historical):
+================================================================================
+
+6. CAPITAL ONE - QUICKSILVER (INCLUDED IN BK)
+   Account #: XXXX-1111
+   Account Type: Revolving
+   Status: CLOSED - Included in Bankruptcy
+   Date Opened: 03/2016
+   Date Closed: 09/2022
+   Credit Limit: $8,500
+   Balance at BK: $12,500
+   Payment History Prior: 3x30, 2x60, 1x90 (before BK)
+   Reporting: EQ, EX, TU
+   Remarks: INCLUDED IN BANKRUPTCY - DISCHARGED
+
+7. DISCOVER - IT CARD (INCLUDED IN BK)
+   Account #: XXXX-2222
+   Account Type: Revolving
+   Status: CLOSED - Included in Bankruptcy
+   Date Opened: 07/2014
+   Date Closed: 09/2022
+   Credit Limit: $12,000
+   Balance at BK: $8,900
+   Payment History Prior: 2x30, 1x60, 0x90
+   Reporting: EQ, EX, TU
+   Remarks: INCLUDED IN BANKRUPTCY - DISCHARGED
+
+8. CHASE SAPPHIRE (INCLUDED IN BK)
+   Account #: XXXX-3333
+   Account Type: Revolving
+   Status: CLOSED - Included in Bankruptcy
+   Date Opened: 11/2017
+   Date Closed: 09/2022
+   Credit Limit: $15,000
+   Balance at BK: $15,600
+   Payment History Prior: 4x30, 2x60, 1x90
+   Reporting: EQ, EX, TU
+   Remarks: INCLUDED IN BANKRUPTCY - DISCHARGED
+
+9. BANK OF AMERICA MORTGAGE (FORECLOSED)
+   Account #: XXXX-4444
+   Account Type: Mortgage (First Lien)
+   Status: CLOSED - Foreclosure
+   Date Opened: 03/2015
+   Date Closed: 05/2022
+   Original Amount: $285,000
+   Balance at Foreclosure: $265,800
+   Payment History: 12x30, 6x60, 3x90, 2x120+ (before foreclosure)
+   Reporting: EQ, EX, TU
+   Remarks: FORECLOSURE - DEFICIENCY INCLUDED IN BANKRUPTCY
+
+================================================================================
+COLLECTIONS
+================================================================================
+
+1. FLORIDA EMERGENCY PHYSICIANS (MEDICAL - INCLUDED IN BK)
+   Original Creditor: Tampa General Hospital
+   Account #: XXXX-5555
+   Date Opened: 02/2021
+   Original Balance: $45,000.00
+   Current Balance: $0.00
+   Status: CLOSED - Included in Bankruptcy
+   Is Medical: YES
+   Reporting: EQ, EX
+   Remarks: DISCHARGED IN BANKRUPTCY
+
+2. QUEST DIAGNOSTICS (MEDICAL - INCLUDED IN BK)
+   Original Creditor: Quest Diagnostics
+   Account #: XXXX-6666
+   Date Opened: 04/2021
+   Original Balance: $2,800.00
+   Current Balance: $0.00
+   Status: CLOSED - Included in Bankruptcy
+   Is Medical: YES
+   Reporting: EQ, EX, TU
+   Remarks: DISCHARGED IN BANKRUPTCY
+
+3. SPRINT/T-MOBILE (DISPUTED)
+   Original Creditor: T-Mobile
+   Account #: XXXX-7777
+   Date Opened: 08/2024
+   Original Balance: $890.00
+   Current Balance: $890.00
+   Status: DISPUTED BY CONSUMER
+   Is Medical: NO
+   Reporting: EQ, TU
+   Consumer Statement: Account opened fraudulently. Identity theft report
+   filed with FTC (Report #: 2024-ID-567890). Dispute in progress.
+
+================================================================================
+INQUIRIES (Last 24 Months)
+================================================================================
+
+Hard Inquiries:
+Date          Creditor                    Type
+----------    ------------------------    -----------------
+10/15/2024    Fresh Start Mortgage        Mortgage
+10/01/2024    Fresh Start Mortgage        Mortgage (Pre-qual)
+04/10/2023    Wells Fargo Dealer Svcs     Auto
+04/05/2023    CarMax Auto Finance         Auto
+01/15/2023    Capital One                 Credit Card
+11/20/2022    First Tech FCU              Credit Card
+
+Inquiry Count - Last 6 Months: 2
+Inquiry Count - Last 12 Months: 2
+
+================================================================================
+LIABILITIES FOR UNDERWRITING
+================================================================================
+
+Total Revolving Payment:        $125.00
+Total Installment Payment:      $490.00
+Total Mortgage Payment:         $0.00
+Total Monthly Liabilities:      $615.00
+
+Collections to be Paid:         $0.00 (Medical collections discharged)
+Disputed Collection:            $890.00 (Not counted - active dispute with ID theft)
+Judgments to be Paid:           $0.00
+
+================================================================================
+UNDERWRITING FLAGS
+================================================================================
+
+Disputed Accounts: YES
+Disputed Count: 1 (Active identity theft dispute)
+
+MAJOR DEROGATORY EVENTS:
+- Chapter 7 Bankruptcy: 09/2022 (26 months ago)
+- Foreclosure: 05/2022 (29 months ago)
+- Waiting Period Status:
+  * FHA: 2-year waiting period SATISFIED (with extenuating circumstances)
+  * Conventional: 4-year waiting period for foreclosure NOT MET
+  * VA: 2-year waiting period SATISFIED
+
+Authorized User Accounts: 0
+Recent Derogatory: NO (24 months clean since BK discharge)
+Fraud Alert: YES (Due to identity theft dispute)
+Credit Freeze: NO
+Active Military: NO
+Identity Verification: PASSED (with fraud alert notation)
+
+================================================================================
+EXTENUATING CIRCUMSTANCES DOCUMENTATION
+================================================================================
+
+Borrower has provided documentation of extenuating circumstances:
+
+1. MEDICAL EVENT (2020-2021):
+   - Diagnosed with serious illness requiring extended treatment
+   - Unable to work for 8 months
+   - Accumulated $78,000 in medical debt
+
+2. LOSS OF SELF-EMPLOYMENT INCOME (2020-2021):
+   - Construction business failed during pandemic
+   - Lost $45,000 in receivables when clients defaulted
+
+3. RETURN TO STABLE EMPLOYMENT (2021):
+   - Secured full-time position at Tampa General Hospital 09/2021
+   - Current income: $72,000/year
+   - 3+ years stable employment since bankruptcy
+
+4. CREDIT REBUILDING EFFORTS:
+   - Opened secured credit cards within 60 days of BK discharge
+   - Perfect payment history for 24+ months
+   - Graduated from secured to unsecured products
+   - Credit builder loan demonstrates commitment
+
+Letter from treating physician and employer provided.
+FHA case number assigned for review of extenuating circumstances.
+
+================================================================================
+                        END OF CREDIT REPORT
+================================================================================

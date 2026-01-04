@@ -1,0 +1,117 @@
+[US PASSPORT DATA PAGE - LIMITED VALIDITY EMERGENCY PASSPORT]
+
+UNITED STATES OF AMERICA
+PASSPORT
+
+Type: P
+Code: USA
+Passport No: 111222333
+
+Surname: O'BRIEN-NAKAMURA
+Given Names: KENJI PATRICK
+
+Nationality: UNITED STATES
+Date of Birth: 30 NOV 1992
+Sex: M
+Place of Birth: HONOLULU, HAWAII, U.S.A.
+
+Date of Issue: 15 DEC 2025
+Date of Expiration: 15 DEC 2026
+
+Authority: US EMBASSY TOKYO
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+[SPECIAL ANNOTATIONS - PAGE 27]
+
+EMERGENCY LIMITED VALIDITY PASSPORT
+
+This passport is issued with LIMITED VALIDITY for emergency purposes.
+
+Reason: Lost/Stolen passport replacement abroad
+Location of Issue: US Embassy, Tokyo, Japan
+Date of Emergency: 12 DEC 2025
+
+This passport is valid for:
+- Return travel to the United States
+- Direct transit through third countries
+- Duration: ONE YEAR from date of issue
+
+LIMITATIONS:
+- Not valid for regular international travel originating from US
+- Must apply for full-validity passport upon return to US
+- Previous passport (No: 987654321) reported lost/stolen
+
+For full passport: Visit passport.state.gov or passport acceptance facility
+
+[MRZ ZONE]
+
+P<USAOBRIEN<NAKAMURA<<KENJI<PATRICK<<<<<<<<<<<
+1112223334USA9211301M2612158<<<<<<<<<<<<<<06
+
+[MRZ PARSING NOTES]
+
+Name in MRZ: OBRIEN<NAKAMURA<<KENJI<PATRICK
+- Hyphen in surname removed per ICAO standard
+- Apostrophe in O'BRIEN removed
+- Displayed as: OBRIEN-NAKAMURA on visual zone but OBRIEN<NAKAMURA in MRZ
+
+Special character handling:
+- Visual zone: O'BRIEN-NAKAMURA (with apostrophe and hyphen)
+- MRZ: OBRIEN<NAKAMURA (special characters removed/converted)
+
+[HOLDER BACKGROUND - FOR CONTEXT]
+
+Name reflects mixed heritage:
+- O'BRIEN: Irish-American paternal surname
+- NAKAMURA: Japanese maternal surname
+- KENJI: Japanese given name
+- PATRICK: Irish given name
+- Born in Hawaii (significant Japanese-American population)
+
+[DOCUMENT CHARACTERISTICS]
+
+[!] LIMITED VALIDITY - 1 YEAR ONLY
+    Standard US passport validity: 10 years (adults)
+    This passport: 1 year (emergency issue)
+
+[!] ISSUED ABROAD
+    Authority: US Embassy Tokyo
+    Not issued by standard passport agency
+
+[!] EMERGENCY DESIGNATION
+    Visible annotation on page 27
+    Lost/Stolen replacement
+
+[+] BIOMETRIC
+    ePassport with chip
+    Standard security features present
+
+[VALIDATION CONSIDERATIONS]
+
+For verification purposes:
+1. LIMITED VALIDITY is legitimate passport type
+2. Embassy-issued passports are valid US travel documents
+3. One-year validity does not indicate fraud
+4. Check that travel is to/through US as intended
+
+Potential issues:
+- Some countries may question limited validity passport
+- Travel restrictions per annotations should be verified
+- Holder should have full passport for regular travel
+
+System handling:
+- MRZ name differs from visual zone (special characters)
+- Ensure system can match: O'BRIEN-NAKAMURA = OBRIEN<NAKAMURA
+- Check digit validation applies normally
+
+[PREVIOUS PASSPORT LINKAGE]
+
+Lost/Stolen passport number: 987654321
+Status: Reported lost/stolen
+Date reported: 12 DEC 2025
+Database entry: INTERPOL/SLTD and TECS
+
+Note: Previous passport number should trigger alert if encountered.
+This replacement passport is the valid document.

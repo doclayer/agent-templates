@@ -1,0 +1,104 @@
+===============================================================================
+                        UNITEDHEALTHCARE
+                      MEMBER ID CARD
+===============================================================================
+
+                           [UHC LOGO]
+                    Choice Plus POS Plan
+
+-------------------------------------------------------------------------------
+                           FRONT OF CARD
+-------------------------------------------------------------------------------
+
+Member:             MICHAEL R THOMPSON
+ID Number:          U7892456123
+Group Number:       752891
+Employer:           NATIONAL FINANCIAL SERVICES LLC
+
+Plan:               Choice Plus POS
+Effective:          03/15/2023
+
+PCP Required:       YES
+PCP:                Dr. James Wilson
+PCP Phone:          (312) 555-2847
+
+-------------------------------------------------------------------------------
+
+COPAYMENTS:
+  PCP Visit:              $20
+  Specialist Visit:       $40
+  Urgent Care:            $50
+  ER (waived if admitted): $150
+
+RX COPAYS:
+  Tier 1 (Generic):       $15
+  Tier 2 (Preferred):     $40
+  Tier 3 (Non-Preferred): $80
+  Tier 4 (Specialty):     25%
+
+-------------------------------------------------------------------------------
+
+Referral required for specialist visits
+Deductible: $500 Individual / $1,500 Family
+Out-of-Pocket Max: $4,000 Individual / $8,000 Family
+
+===============================================================================
+                           BACK OF CARD
+===============================================================================
+
+PHARMACY BENEFITS (OptumRx)
+---------------------------
+BIN:        610494
+PCN:        9999
+Group:      UHRX
+Member ID:  U7892456123
+
+Mail Order: 90-day supply at 2.5x copay
+Specialty:  OptumRx Specialty Pharmacy 1-855-427-4682
+
+CLAIMS SUBMISSION
+-----------------
+UnitedHealthcare
+P.O. Box 740800
+Atlanta, GA 30374-0800
+
+Electronic Payer ID: 87726
+
+MEMBER SERVICES
+---------------
+Member Services:      1-800-357-0978
+Nurse Hotline:        1-800-846-4678
+Mental Health/SA:     1-800-888-2998
+Pre-Certification:    1-800-366-7304
+Dental (if applicable): 1-800-445-9090
+
+Website: myuhc.com
+App: UnitedHealthcare App
+
+PRIOR AUTHORIZATION REQUIREMENTS:
+- All inpatient admissions (non-emergency)
+- Outpatient procedures and surgeries
+- High-cost imaging (MRI, CT, PET scans)
+- Injectable medications
+- Physical/Occupational therapy beyond 12 visits
+- Mental health/substance abuse treatment
+
+REFERRAL REMINDER: This is a POS plan. You must obtain a referral
+from your PCP before seeing a specialist for coverage at the
+in-network level. Self-referral results in out-of-network benefits.
+
+-------------------------------------------------------------------------------
+
+IMPORTANT: In an emergency, call 911 or go to the nearest hospital.
+You do not need prior authorization for emergency services.
+
+This card does not guarantee coverage. Benefits are subject to
+the terms of your health plan.
+
+Member since: 03/15/2023
+ID Card Issued: 03/01/2023
+
+-------------------------------------------------------------------------------
+UnitedHealthcare Insurance Company
+UnitedHealthcare is a registered trademark.
+===============================================================================

@@ -1,0 +1,268 @@
+TRANSMITTAL SUMMARY
+Fannie Mae Form 1008
+
+================================================================================
+SECTION I - LENDER AND LOAN IDENTIFICATION
+================================================================================
+
+Lender: Heritage Bank and Trust
+Seller/Servicer Number: 55667-88990
+Loan Number: HBT-2024-ARM-00345
+Investor Loan Number: INV-2024-998877
+
+================================================================================
+SECTION II - BORROWER INFORMATION
+================================================================================
+
+Borrower: Kevin James O'Sullivan
+SSN: XXX-XX-6789
+Co-Borrower: Maria Elena O'Sullivan
+Co-Borrower SSN: XXX-XX-1234
+
+================================================================================
+SECTION III - PROPERTY INFORMATION
+================================================================================
+
+Property Address: 8765 Hillcrest Manor Court
+                  McLean, VA 22102
+County: Fairfax
+State: VA
+
+Property Type: [X] Single Family  [ ] Condo  [ ] PUD  [ ] Co-op  [ ] Manufactured
+Number of Units: 1
+Year Built: 1998
+Occupancy: [X] Primary Residence  [ ] Second Home  [ ] Investment
+
+================================================================================
+SECTION IV - LOAN TERMS
+================================================================================
+
+Loan Type: [X] Conventional  [ ] FHA  [ ] VA  [ ] USDA
+Loan Purpose: [X] Purchase  [ ] Cash-Out Refi  [ ] Rate/Term Refi
+Loan Amount: $1,520,000.00
+Interest Rate: 6.250% (Initial Rate)
+Loan Term: 360 months
+Amortization Type: [ ] Fixed Rate  [X] ARM  [ ] Balloon
+
+ARM DETAILS:
+Index: SOFR (30-Day Average)
+Margin: 2.750%
+Initial Rate Period: 7 years (7/6 ARM)
+First Adjustment Date: 12/01/2031
+Adjustment Frequency: Every 6 months after initial period
+Initial Cap: 5.000%
+Periodic Cap: 1.000%
+Lifetime Cap: 5.000%
+Floor Rate: 2.750%
+Maximum Rate: 11.250%
+
+Qualified Rate for DTI: 7.875% (Initial Rate + 2% or Fully Indexed Rate, whichever higher)
+Fully Indexed Rate: 8.125% (Current SOFR 5.375% + 2.750% margin)
+
+Payment Frequency: Monthly
+First Payment Date: 01/01/2025
+Maturity Date: 12/01/2054
+
+================================================================================
+SECTION V - PROPERTY VALUATION
+================================================================================
+
+Sales Price: $1,900,000.00
+Appraised Value: $1,925,000.00
+Lower of Sale/Appraised: $1,900,000.00
+Appraisal Type: Full Interior/Exterior
+Appraisal Date: 10/18/2024
+
+================================================================================
+SECTION VI - LOAN-TO-VALUE RATIOS
+================================================================================
+
+LTV: 80.00%
+CLTV: 80.00%
+HCLTV: 80.00%
+Subordinate Financing: $0.00
+
+================================================================================
+SECTION VII - QUALIFYING RATIOS
+================================================================================
+
+Monthly Housing Expense (at Qualifying Rate 7.875%):
+  First Mortgage P&I:    $10,987.45
+  Other Financing P&I:   $0.00
+  Hazard Insurance:      $425.00
+  Real Estate Taxes:     $1,916.67
+  Mortgage Insurance:    $0.00
+  HOA Dues:              $0.00
+  Flood Insurance:       $0.00
+  Other:                 $0.00
+  TOTAL:                 $13,329.12
+
+Monthly Housing Expense (at Initial Rate 6.250%):
+  First Mortgage P&I:    $9,358.23
+  TOTAL:                 $11,699.90
+
+Total Monthly Income: $28,750.00
+  Borrower Base Income:     $16,500.00 (Government Contractor - IT Director)
+  Borrower Bonus (2yr avg): $3,333.33
+  Co-Borrower Base Income:  $8,916.67 (Nurse Practitioner)
+  Rental Income (Schedule E): $0.00
+
+Total Monthly Debt:
+  Proposed Housing:        $13,329.12
+  Auto Loan (BMW):         $875.00 (24 months remaining)
+  Auto Lease (Lexus):      $625.00 (18 months remaining)
+  Student Loans:           $450.00 (IBR plan - documented)
+  Credit Cards:            $350.00 (minimum payments)
+  Child Support (received): ($1,500.00) - NOT added to income per guidelines
+  TOTAL DEBT:              $15,629.12
+
+Housing Expense Ratio (Front-end DTI): 46.36% (at qualifying rate)
+Total Debt Ratio (Back-end DTI): 54.36% (at qualifying rate)
+
+Housing Expense Ratio (at initial rate): 40.69%
+Total Debt Ratio (at initial rate): 48.69%
+
+COMPENSATING FACTORS FOR HIGH DTI:
+1. Significant liquid reserves (18+ months PITIA)
+2. Strong credit history (780 representative score)
+3. Stable employment (12+ years same employer, borrower; 8 years, co-borrower)
+4. Conservative LTV (80%)
+5. DTI at initial rate under 50%
+6. Declining debt (auto loans/lease expiring within 24 months)
+
+================================================================================
+SECTION VIII - FUNDS REQUIRED TO CLOSE
+================================================================================
+
+Sales Price:                     $1,900,000.00
+Closing Costs:                   $28,500.00
+Prepaid Items:                   $8,750.00
+Discount Points:                 $15,200.00 (1 point for rate buydown)
+Less: Seller Credits:            ($15,000.00)
+TOTAL FUNDS REQUIRED:            $1,937,450.00
+
+Loan Amount:                     $1,520,000.00
+Borrower Funds:                  $417,450.00
+TOTAL:                           $1,937,450.00
+
+SOURCE OF FUNDS:
+Personal Savings:                $285,000.00
+Stock Liquidation:               $95,000.00
+Gift from Parents:               $50,000.00 (documented with gift letter)
+TOTAL:                           $430,000.00
+
+RESERVES AFTER CLOSING:
+Checking/Savings:                $45,000.00
+Retirement (60% accessible):     $312,000.00
+Brokerage:                       $89,000.00
+TOTAL RESERVES:                  $446,000.00
+Months of PITIA:                 33.5 months
+
+================================================================================
+SECTION IX - MORTGAGE INSURANCE
+================================================================================
+
+Mortgage Insurance Required: [ ] Yes  [X] No
+Type: N/A (80% LTV)
+Coverage Percent: N/A
+Monthly Premium: N/A
+Upfront Premium: N/A
+
+================================================================================
+SECTION X - CREDIT INFORMATION
+================================================================================
+
+Borrower Credit Scores:
+  Equifax: 785
+  Experian: 778
+  TransUnion: 782
+Representative Score (Borrower): 782
+
+Co-Borrower Credit Scores:
+  Equifax: 772
+  Experian: 780
+  TransUnion: 776
+Representative Score (Co-Borrower): 776
+
+Qualifying Representative Score: 776 (lower of two)
+Credit Report Date: 10/12/2024
+
+CREDIT NOTES:
+- No derogatory marks
+- No late payments in 24 months
+- Credit utilization: 8%
+- Average account age: 12 years
+
+================================================================================
+SECTION XI - UNDERWRITING
+================================================================================
+
+Underwriting Method: [ ] DU  [ ] LP  [X] Manual
+
+MANUAL UNDERWRITING REQUIRED DUE TO:
+1. Jumbo loan amount exceeds conforming limits
+2. DTI at qualifying rate exceeds 50%
+3. ARM product requires careful analysis of payment shock
+
+MANUAL UNDERWRITING DECISION: APPROVED WITH CONDITIONS
+
+Underwriter Name: Victoria Chang, CU
+Underwriter ID: VC-2234
+Approval Date: 10/28/2024
+
+CONDITIONS:
+1. Verify funds to close 5 business days prior to closing
+2. Final title insurance commitment with no exceptions
+3. Verification of employment dated within 10 days of closing
+4. Gift letter with donor bank statements (last 2 months)
+5. CPA letter confirming bonus income sustainability
+6. Borrower acknowledgment of ARM payment adjustment scenarios
+7. Hazard insurance policy with lender clause
+8. Flood zone determination (property not in flood zone - confirmed)
+
+COMPENSATING FACTORS DOCUMENTED:
+1. Substantial reserves (33+ months PITIA)
+2. Excellent credit (776+ scores, clean history)
+3. Long employment tenure (combined 20+ years)
+4. 80% LTV provides equity cushion
+5. High-income profession with government contract stability
+6. Two income sources reduces reliance on single earner
+7. Declining installment debt over next 24 months
+
+================================================================================
+SECTION XII - SPECIAL FEATURES
+================================================================================
+
+Buydown: [ ] Yes  [X] No
+Escrow Waiver: [ ] Yes  [X] No
+Interest Only: [ ] Yes  [X] No
+Prepayment Penalty: [ ] Yes  [X] No
+
+ARM DISCLOSURE ACKNOWLEDGMENTS:
+[X] Borrower received and signed ARM disclosure
+[X] Borrower provided with worst-case payment scenarios
+[X] Borrower understands rate adjustment mechanism
+
+WORST-CASE SCENARIOS PROVIDED:
+Initial Payment (6.250%): $11,699.90
+Year 8 (First Adjustment, if max increase): $14,287.56
+Maximum Possible Payment (11.250%): $16,892.34
+
+================================================================================
+CERTIFICATION
+================================================================================
+
+I certify that all information provided is true and complete. This loan
+has been manually underwritten in accordance with investor guidelines for
+jumbo ARM products. All compensating factors have been documented in the
+file, and the borrowers have demonstrated ability to manage payment adjustments.
+
+Lender Representative: Victoria Chang
+Title: Senior Underwriter - Jumbo Products
+Date: 10/30/2024
+
+Second Level Review: Thomas Mitchell, VP Underwriting
+Review Date: 10/30/2024
+Decision: CONCUR WITH APPROVAL
+
+================================================================================

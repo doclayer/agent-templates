@@ -1,0 +1,439 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "facility",
+    "interest",
+    "repayment"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "loan_agreement",
+      "description": "Document type"
+    },
+    "loan_type": {
+      "type": "string",
+      "enum": [
+        "term_loan",
+        "revolving_credit",
+        "promissory_note",
+        "bridge_loan"
+      ],
+      "description": "Loan type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "lender",
+        "borrower"
+      ],
+      "properties": {
+        "lender": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "bank",
+                "fund",
+                "individual"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Lender"
+        },
+        "borrower": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "llc",
+                "individual"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Borrower"
+        },
+        "guarantors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name"
+              },
+              "guarantee_type": {
+                "type": "string",
+                "enum": [
+                  "Full",
+                  "Limited"
+                ],
+                "description": "Guarantee type"
+              }
+            }
+          },
+          "description": "Guarantors"
+        }
+      },
+      "description": "Parties"
+    },
+    "facility": {
+      "type": "object",
+      "properties": {
+        "commitment_amount": {
+          "type": "string",
+          "description": "Commitment amount"
+        },
+        "term_loan_amount": {
+          "type": "string",
+          "description": "Term loan amount"
+        },
+        "revolver_amount": {
+          "type": "string",
+          "description": "Revolver amount"
+        },
+        "currency": {
+          "type": "string",
+          "description": "Currency"
+        },
+        "purpose": {
+          "type": "string",
+          "description": "Purpose"
+        }
+      },
+      "description": "Facility"
+    },
+    "interest": {
+      "type": "object",
+      "properties": {
+        "rate_type": {
+          "type": "string",
+          "enum": [
+            "Fixed",
+            "Floating"
+          ],
+          "description": "Rate type"
+        },
+        "base_rate": {
+          "type": "string",
+          "description": "Base rate"
+        },
+        "margin": {
+          "type": "string",
+          "description": "Margin"
+        },
+        "all_in_rate": {
+          "type": "string",
+          "description": "All in rate"
+        },
+        "default_rate": {
+          "type": "string",
+          "description": "Default rate"
+        },
+        "payment_frequency": {
+          "type": "string",
+          "enum": [
+            "Monthly",
+            "Quarterly"
+          ],
+          "description": "Payment frequency"
+        },
+        "day_count": {
+          "type": "string",
+          "description": "Day count"
+        }
+      },
+      "description": "Interest"
+    },
+    "fees": {
+      "type": "object",
+      "properties": {
+        "commitment_fee": {
+          "type": "string",
+          "description": "Commitment fee"
+        },
+        "origination_fee": {
+          "type": "string",
+          "description": "Origination fee"
+        },
+        "exit_fee": {
+          "type": "string",
+          "description": "Exit fee"
+        },
+        "other_fees": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other fees"
+        }
+      },
+      "description": "Fees"
+    },
+    "repayment": {
+      "type": "object",
+      "properties": {
+        "maturity_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Maturity date"
+        },
+        "amortization": {
+          "type": "string",
+          "description": "Amortization"
+        },
+        "principal_payments": {
+          "type": "string",
+          "description": "Principal payments"
+        },
+        "bullet_payment": {
+          "type": "string",
+          "description": "Bullet payment"
+        },
+        "prepayment": {
+          "type": "object",
+          "properties": {
+            "permitted": {
+              "type": "boolean",
+              "description": "Permitted"
+            },
+            "penalty": {
+              "type": "string",
+              "description": "Penalty"
+            },
+            "notice_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Notice days"
+            }
+          },
+          "description": "Prepayment"
+        }
+      },
+      "description": "Repayment"
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "secured": {
+          "type": "boolean",
+          "description": "Secured"
+        },
+        "collateral": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Collateral"
+        },
+        "security_documents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Security documents"
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "First lien",
+            "Second lien"
+          ],
+          "description": "Priority"
+        }
+      },
+      "description": "Security"
+    },
+    "covenants": {
+      "type": "object",
+      "properties": {
+        "affirmative_covenants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Affirmative covenants"
+        },
+        "negative_covenants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Negative covenants"
+        },
+        "financial_covenants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "covenant": {
+                "type": "string",
+                "description": "Covenant"
+              },
+              "requirement": {
+                "type": "string",
+                "description": "Requirement"
+              },
+              "testing_frequency": {
+                "type": "string",
+                "description": "Testing frequency"
+              }
+            }
+          },
+          "description": "Financial covenants"
+        }
+      },
+      "description": "Covenants"
+    },
+    "events_of_default": {
+      "type": "object",
+      "properties": {
+        "payment_default": {
+          "type": "string",
+          "description": "Payment default"
+        },
+        "covenant_default": {
+          "type": "string",
+          "description": "Covenant default"
+        },
+        "cross_default": {
+          "type": "boolean",
+          "description": "Cross default"
+        },
+        "material_adverse_change": {
+          "type": "boolean",
+          "description": "Material adverse change"
+        },
+        "bankruptcy": {
+          "type": "boolean",
+          "description": "Bankruptcy"
+        },
+        "cure_periods": {
+          "type": "string",
+          "description": "Cure periods"
+        }
+      },
+      "description": "Events of default"
+    },
+    "remedies": {
+      "type": "object",
+      "properties": {
+        "acceleration": {
+          "type": "string",
+          "description": "Acceleration"
+        },
+        "foreclosure": {
+          "type": "string",
+          "description": "Foreclosure"
+        },
+        "setoff": {
+          "type": "string",
+          "description": "Setoff"
+        }
+      },
+      "description": "Remedies"
+    },
+    "representations_warranties": {
+      "type": "object",
+      "properties": {
+        "borrower_reps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Borrower reps"
+        },
+        "bring_down": {
+          "type": "string",
+          "description": "Bring down"
+        }
+      },
+      "description": "Representations warranties"
+    },
+    "conditions_precedent": {
+      "type": "object",
+      "properties": {
+        "closing_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Closing conditions"
+        },
+        "draw_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Draw conditions"
+        }
+      },
+      "description": "Conditions precedent"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "lender_signed": {
+          "type": "boolean",
+          "description": "Lender signed"
+        },
+        "borrower_signed": {
+          "type": "boolean",
+          "description": "Borrower signed"
+        },
+        "guarantor_signed": {
+          "type": "boolean",
+          "description": "Guarantor signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

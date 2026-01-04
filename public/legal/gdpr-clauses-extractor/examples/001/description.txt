@@ -1,0 +1,1 @@
+Data Processing Agreement extracting GDPR compliance clauses from a cloud services contract. Demonstrates identification of data controller/processor roles and personal data handling obligations.

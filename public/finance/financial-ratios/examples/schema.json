@@ -1,0 +1,304 @@
+{
+  "type": "object",
+  "required": [
+    "document_type",
+    "analysis_date",
+    "entity_info",
+    "liquidity_ratios",
+    "profitability_ratios",
+    "leverage_ratios",
+    "validation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "financial_ratios",
+      "description": "Document type"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Analysis date"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date",
+      "description": "Period end"
+    },
+    "fiscal_year": {
+      "type": "string",
+      "description": "Fiscal year"
+    },
+    "entity_info": {
+      "type": "object",
+      "properties": {
+        "company_name": {
+          "type": "string",
+          "description": "Company name"
+        },
+        "ticker_symbol": {
+          "type": "string",
+          "description": "Ticker symbol"
+        },
+        "industry": {
+          "type": "string",
+          "description": "Industry"
+        },
+        "sector": {
+          "type": "string",
+          "description": "Sector"
+        },
+        "market_cap": {
+          "type": "string",
+          "description": "Market cap"
+        },
+        "enterprise_value": {
+          "type": "string",
+          "description": "Enterprise value"
+        }
+      },
+      "description": "Entity info"
+    },
+    "liquidity_ratios": {
+      "type": "object",
+      "properties": {
+        "current_ratio": {
+          "type": "object",
+          "description": "Current ratio"
+        },
+        "quick_ratio": {
+          "type": "object",
+          "description": "Quick ratio"
+        },
+        "cash_ratio": {
+          "type": "object",
+          "description": "Cash ratio"
+        },
+        "working_capital": {
+          "type": "object",
+          "description": "Working capital"
+        },
+        "operating_cash_flow_ratio": {
+          "type": "object",
+          "description": "Operating cash flow ratio"
+        }
+      },
+      "description": "Liquidity ratios"
+    },
+    "profitability_ratios": {
+      "type": "object",
+      "properties": {
+        "gross_margin": {
+          "type": "object",
+          "description": "Gross margin"
+        },
+        "operating_margin": {
+          "type": "object",
+          "description": "Operating margin"
+        },
+        "ebitda_margin": {
+          "type": "object",
+          "description": "Ebitda margin"
+        },
+        "net_profit_margin": {
+          "type": "object",
+          "description": "Net profit margin"
+        },
+        "return_on_assets": {
+          "type": "object",
+          "description": "Return on assets"
+        },
+        "return_on_equity": {
+          "type": "object",
+          "description": "Return on equity"
+        },
+        "return_on_invested_capital": {
+          "type": "object",
+          "description": "Return on invested capital"
+        },
+        "return_on_capital_employed": {
+          "type": "object",
+          "description": "Return on capital employed"
+        }
+      },
+      "description": "Profitability ratios"
+    },
+    "leverage_ratios": {
+      "type": "object",
+      "properties": {
+        "debt_to_equity": {
+          "type": "object",
+          "description": "Debt to equity"
+        },
+        "debt_to_assets": {
+          "type": "object",
+          "description": "Debt to assets"
+        },
+        "debt_to_capital": {
+          "type": "object",
+          "description": "Debt to capital"
+        },
+        "net_debt_to_ebitda": {
+          "type": "object",
+          "description": "Net debt to ebitda"
+        },
+        "interest_coverage": {
+          "type": "object",
+          "description": "Interest coverage"
+        },
+        "fixed_charge_coverage": {
+          "type": "object",
+          "description": "Fixed charge coverage"
+        },
+        "equity_multiplier": {
+          "type": "object",
+          "description": "Equity multiplier"
+        },
+        "long_term_debt_to_equity": {
+          "type": "object",
+          "description": "Long term debt to equity"
+        }
+      },
+      "description": "Leverage ratios"
+    },
+    "efficiency_ratios": {
+      "type": "object",
+      "properties": {
+        "asset_turnover": {
+          "type": "object",
+          "description": "Asset turnover"
+        },
+        "fixed_asset_turnover": {
+          "type": "object",
+          "description": "Fixed asset turnover"
+        },
+        "inventory_turnover": {
+          "type": "object",
+          "description": "Inventory turnover"
+        },
+        "receivables_turnover": {
+          "type": "object",
+          "description": "Receivables turnover"
+        },
+        "payables_turnover": {
+          "type": "object",
+          "description": "Payables turnover"
+        },
+        "cash_conversion_cycle": {
+          "type": "object",
+          "description": "Cash conversion cycle"
+        },
+        "working_capital_turnover": {
+          "type": "object",
+          "description": "Working capital turnover"
+        }
+      },
+      "description": "Efficiency ratios"
+    },
+    "valuation_ratios": {
+      "type": "object",
+      "properties": {
+        "price_to_earnings": {
+          "type": "object",
+          "description": "Price to earnings"
+        },
+        "peg_ratio": {
+          "type": "object",
+          "description": "Peg ratio"
+        },
+        "price_to_book": {
+          "type": "object",
+          "description": "Price to book"
+        },
+        "price_to_sales": {
+          "type": "object",
+          "description": "Price to sales"
+        },
+        "price_to_cash_flow": {
+          "type": "object",
+          "description": "Price to cash flow"
+        },
+        "ev_to_ebitda": {
+          "type": "object",
+          "description": "Ev to ebitda"
+        },
+        "ev_to_revenue": {
+          "type": "object",
+          "description": "Ev to revenue"
+        },
+        "ev_to_ebit": {
+          "type": "object",
+          "description": "Ev to ebit"
+        },
+        "dividend_yield": {
+          "type": "object",
+          "description": "Dividend yield"
+        },
+        "earnings_yield": {
+          "type": "object",
+          "description": "Earnings yield"
+        }
+      },
+      "description": "Valuation ratios"
+    },
+    "cash_flow_ratios": {
+      "type": "object",
+      "description": "Cash flow ratios"
+    },
+    "dupont_analysis": {
+      "type": "object",
+      "description": "Dupont analysis"
+    },
+    "per_share_metrics": {
+      "type": "object",
+      "description": "Per share metrics"
+    },
+    "growth_metrics": {
+      "type": "object",
+      "description": "Growth metrics"
+    },
+    "dividend_metrics": {
+      "type": "object",
+      "description": "Dividend metrics"
+    },
+    "trend_analysis": {
+      "type": "object",
+      "description": "Trend analysis"
+    },
+    "peer_comparison": {
+      "type": "object",
+      "description": "Peer comparison"
+    },
+    "quality_indicators": {
+      "type": "object",
+      "description": "Quality indicators"
+    },
+    "calculation_inputs": {
+      "type": "object",
+      "description": "Calculation inputs"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_inputs_present": {
+          "type": "boolean",
+          "description": "All inputs present"
+        },
+        "ratios_calculated_correctly": {
+          "type": "boolean",
+          "description": "Ratios calculated correctly"
+        },
+        "trends_identified": {
+          "type": "boolean",
+          "description": "Trends identified"
+        },
+        "benchmarks_available": {
+          "type": "boolean",
+          "description": "Benchmarks available"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,120 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance
+  displayName: Financial Document Extractors
+  version: 1.0.0
+  description: 'Enhanced financial document extraction templates for financial statements, audit reports, investment documents, and financial analysis. Supports GAAP, IFRS, and regulatory reporting.'
+  tags:
+  - finance
+  - accounting
+  - financial-statements
+  - audit
+  - investment
+  - gaap
+  - ifrs
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gpt-4o
+  extraction_mode: text
+  instructions: |
+    Financial Document Extraction Category
+
+    This category contains specialized extractors for financial documents:
+
+    DOCUMENT TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Financial Statements:
+    - financial-statements: Balance sheets, income statements, cash flows
+    - bank-reconciliation: Bank reconciliation statements
+
+    Audit & Assurance:
+    - audit-report: Audit opinions and reports
+
+    Investment Documents:
+    - investment-statement: Brokerage and investment account statements
+    - portfolio-report: Portfolio performance and holdings reports
+
+    Analysis:
+    - financial-ratios: Financial ratio analysis and metrics
+
+    ACCOUNTING STANDARDS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    US GAAP (Generally Accepted Accounting Principles):
+    - ASC Codification structure
+    - SEC reporting requirements
+    - FASB standards
+
+    IFRS (International Financial Reporting Standards):
+    - IASB standards
+    - International adoption
+    - Key differences from GAAP
+
+    KEY FINANCIAL CONCEPTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Financial Statement Elements:
+    - Assets, Liabilities, Equity (Balance Sheet)
+    - Revenue, Expenses (Income Statement)
+    - Operating, Investing, Financing (Cash Flow)
+
+    Financial Metrics:
+    - Liquidity ratios (Current, Quick)
+    - Profitability ratios (ROE, ROA, Margins)
+    - Leverage ratios (Debt/Equity, Interest Coverage)
+    - Efficiency ratios (Turnover, Days)
+
+  tools:
+  - name: langextract_tool
+    description: Extract financial document data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - accounting_analysis
+  - ratio_calculation
+  - compliance_verification
+
+  models:
+    llm:
+      provider: openai
+      model: gpt-4o
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

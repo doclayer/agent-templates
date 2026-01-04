@@ -1,0 +1,121 @@
+{
+  "document_type": "partnership_agreement",
+  "entity_type": "joint_venture",
+  "effective_date": "2025-02-15",
+  "entity_name": "AutoMate Solutions",
+
+  "partners": [
+    {
+      "name": "Innovatech Systems Corp.",
+      "type": "general",
+      "ownership_percentage": "50%",
+      "capital_contribution": "AutoBot Software license ($5M), 5 R&D FTEs, technical documentation, $2M cash",
+      "voting_percentage": "50%"
+    },
+    {
+      "name": "Globex Manufacturing Ltd.",
+      "type": "general",
+      "ownership_percentage": "50%",
+      "capital_contribution": "Manufacturing facility and equipment ($4M), distribution network, 8 sales FTEs, $3M cash",
+      "voting_percentage": "50%"
+    }
+  ],
+
+  "purpose": {
+    "business_purpose": "Developing automated manufacturing solutions combining robotics software with manufacturing expertise; manufacturing, marketing, and selling worldwide; R&D for next-generation automation",
+    "scope": "Industrial automation and robotics sector"
+  },
+
+  "capital": {
+    "initial_capital": "$14,000,000 (in-kind and cash combined)",
+    "additional_contributions": "Funded proportionately; maximum $5M additional per Partner without unanimous consent",
+    "failure_to_contribute": "Non-defaulting Partner may advance as loan at 10% interest, or defaulting Partner diluted",
+    "capital_accounts": "Credited with contributions and profit share; debited with distributions and loss share",
+    "interest_on_capital": "10% cumulative preferred return in distribution waterfall"
+  },
+
+  "governance": {
+    "management": "Partner-managed",
+    "managing_partner": "Joint Steering Committee (4 members: 2 per Partner)",
+    "voting_requirements": {
+      "ordinary_matters": "Simple majority (3 of 4 Steering Committee votes)",
+      "major_decisions": "Unanimous (all 4 Steering Committee members or both Partners)"
+    },
+    "major_decisions": [
+      "Annual budget exceeding $10,000,000",
+      "Capital expenditures exceeding $1,000,000",
+      "Debt exceeding $500,000",
+      "Hiring/termination of senior executives",
+      "Material contracts exceeding $2,000,000",
+      "Admission of new partners or investors",
+      "Amendment of Agreement",
+      "Expansion into new geographic markets",
+      "Acquisition of other businesses",
+      "Dissolution",
+      "Related party transactions",
+      "IP licensing to third parties"
+    ],
+    "meetings": "At least quarterly Steering Committee meetings; one in-person annually",
+    "deadlock_resolution": "CEO meeting, then mediation, then buyout/dissolution rights; Russian roulette buyout option"
+  },
+
+  "profit_loss": {
+    "allocation": "50/50 between Partners",
+    "distributions": {
+      "timing": "Semi-annually within 60 days of June 30 and December 31",
+      "priority": "1) Return of capital; 2) 10% cumulative preferred return; 3) 50/50",
+      "tax_distributions": true
+    },
+    "draws": "Not permitted except through approved distributions"
+  },
+
+  "transfer_restrictions": {
+    "transfer_prohibited": true,
+    "right_of_first_refusal": true,
+    "tag_along": true,
+    "drag_along": false,
+    "permitted_transfers": [
+      "Transfer to wholly-owned subsidiary (with assumption of obligations)"
+    ]
+  },
+
+  "withdrawal_exit": {
+    "voluntary_withdrawal": "12 months prior written notice; interest purchased at Fair Market Value payable over 2 years",
+    "expulsion": "Material breach uncured after 90 days, insolvency/bankruptcy, or unapproved Change of Control",
+    "buyout": {
+      "trigger_events": ["Death of controlling individual", "Disability", "Retirement", "Voluntary withdrawal", "Expulsion", "Change of Control"],
+      "valuation_method": "Fair Market Value determined by mutually acceptable independent valuation firm",
+      "payment_terms": "30% at closing; 70% over 24 months at SOFR + 3%"
+    },
+    "non_compete_on_exit": true
+  },
+
+  "dissolution": {
+    "dissolution_events": [
+      "Unanimous Partner agreement",
+      "Term expiration without renewal",
+      "Bankruptcy or insolvency of either Partner",
+      "Unresolved deadlock",
+      "Court order or operation of law"
+    ],
+    "winding_up": "Orderly liquidation of assets; payment of debts; distribution per Capital Account balances",
+    "liquidation_priority": "1) Third-party creditors; 2) Partner obligations (non-capital); 3) Return of capital; 4) Surplus split equally"
+  },
+
+  "fiduciary_duties": {
+    "duty_of_loyalty": true,
+    "duty_of_care": true,
+    "competing_activities": "Neither Partner may compete with JV during term without other Partner's consent"
+  },
+
+  "dispute_resolution": {
+    "mediation": true,
+    "arbitration": true,
+    "governing_law": "State of Delaware"
+  },
+
+  "signatures": {
+    "all_partners_signed": true,
+    "date_signed": "2025-02-15"
+  }
+}

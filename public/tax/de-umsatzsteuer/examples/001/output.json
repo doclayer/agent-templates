@@ -1,0 +1,67 @@
+{
+  "document_type": "de_umsatzsteuer",
+  "form_type": "UStVA",
+  "period": {
+    "year": "2024",
+    "period_type": "monthly",
+    "period_number": "1",
+    "start_date": "2024-01-01",
+    "end_date": "2024-01-31"
+  },
+  "business": {
+    "name": "Schneider Digital Solutions GmbH",
+    "address": {
+      "street": "Leopoldstraße 45",
+      "plz": "80802",
+      "city": "München",
+      "country": "Deutschland"
+    },
+    "steuernummer": "143/123/45678",
+    "ust_id": "DE298765432",
+    "finanzamt": "München II"
+  },
+  "umsatzsteuer_voranmeldung": {
+    "kz_81_steuerpflichtige_umsaetze_19": "125000.00",
+    "kz_86_steuerpflichtige_umsaetze_7": "8500.00",
+    "kz_41_innergemeinschaftliche_lieferungen": "25000.00",
+    "kz_49_nicht_steuerbare_ausfuhrlieferungen": "18500.00",
+    "kz_89_innergemeinschaftliche_erwerbe_19": "15000.00",
+    "kz_66_vorsteuer_abziehbar": "9200.00",
+    "kz_61_vorsteuer_einfuhr": "1500.00",
+    "kz_62_vorsteuer_innergemeinschaftlich": "2850.00",
+    "kz_83_verbleibende_umsatzsteuer": "13645.00"
+  },
+  "calculated_tax": {
+    "output_tax_19": "23750.00",
+    "output_tax_7": "595.00",
+    "output_tax_other": "2850.00",
+    "total_output_tax": "27195.00",
+    "input_tax_deductible": "9200.00",
+    "input_tax_import": "1500.00",
+    "total_input_tax": "13550.00",
+    "net_vat_payable": "13645.00"
+  },
+  "reverse_charge": {
+    "kz_46_leistungsempfaenger_steuerschuldner": "",
+    "kz_47_leistungsempfaenger_19": "",
+    "kz_73_leistungsempfaenger_7": ""
+  },
+  "special_cases": {
+    "kleinunternehmer": false,
+    "kleinunternehmer_reference": "",
+    "ist_versteuerung": false,
+    "dauerfristverlaengerung": false,
+    "dauerfristverlaengerung_1_11": ""
+  },
+  "elster_info": {
+    "transfer_ticket": "2024-0210-MUC-78945",
+    "submission_timestamp": "2024-02-10",
+    "telenummer": "74123698745"
+  },
+  "validation": {
+    "ust_id_format_valid": true,
+    "steuernummer_format_valid": true,
+    "calculations_correct": true,
+    "all_required_fields_present": true
+  }
+}

@@ -1,0 +1,1 @@
+Example state immunization registry record with multiple completed vaccine series. Demonstrates extraction of vaccination history including lot numbers, manufacturers, and administration details.

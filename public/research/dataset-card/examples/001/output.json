@@ -1,0 +1,22 @@
+{
+  "dataset_name": "ImageNet-1K Classification Dataset",
+  "motivation": "Large-scale image classification benchmark for computer vision research",
+  "composition": {
+    "classes": 1000,
+    "training_images": "1.2M",
+    "validation_images": "50K",
+    "test_images": "100K"
+  },
+  "source": "Web-crawled images from Flickr and Google Images",
+  "license": "Creative Commons Attribution 4.0",
+  "usage": [
+    "Image classification",
+    "transfer learning",
+    "model evaluation"
+  ],
+  "bias_considerations": [
+    "Geographic bias toward Western countries",
+    "gender bias in person images"
+  ],
+  "document_type": "dataset_card"
+}

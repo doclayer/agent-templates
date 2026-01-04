@@ -1,0 +1,221 @@
+EXCLUSIVE DISTRIBUTION AGREEMENT
+
+This Exclusive Distribution Agreement ("Agreement") is made and entered into as of March 1, 2025 ("Effective Date"), by and between:
+
+PRECISION MEDICAL DEVICES, INC.
+A Delaware corporation
+2500 Innovation Way
+San Jose, CA 95134
+("Supplier")
+
+AND
+
+EUROHEALTH DISTRIBUTION GMBH
+A company organized under the laws of Germany
+Industriestrasse 45
+60489 Frankfurt, Germany
+("Distributor")
+
+RECITALS
+
+WHEREAS, Supplier manufactures and sells certain medical devices and related products; and
+
+WHEREAS, Distributor desires to obtain the exclusive right to distribute Supplier's products within the Territory;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Products" means the medical devices and accessories listed in Exhibit A, as may be amended from time to time by mutual agreement.
+
+1.2 "Territory" means Germany, Austria, and Switzerland (collectively, the "DACH Region").
+
+1.3 "Net Sales" means gross sales of Products less returns, allowances, and applicable taxes.
+
+ARTICLE 2 - APPOINTMENT
+
+2.1 Exclusive Appointment. Supplier hereby appoints Distributor as its exclusive distributor for the sale and distribution of Products within the Territory. During the term of this Agreement, Supplier shall not:
+(a) Appoint any other distributor in the Territory;
+(b) Sell Products directly to customers in the Territory, except as provided in Section 2.3.
+
+2.2 Right to Sell. Distributor shall have the right to market, promote, sell, and distribute the Products throughout the Territory.
+
+2.3 Reserved Accounts. Notwithstanding the foregoing, Supplier reserves the right to sell directly to the accounts listed in Exhibit B ("Reserved Accounts"), provided Supplier pays Distributor a commission of five percent (5%) on such sales.
+
+2.4 No Sublicensing. Distributor may not sublicense or transfer its distribution rights without Supplier's prior written consent.
+
+2.5 Subdistributors. Distributor may appoint subdistributors within the Territory, subject to Supplier's prior written approval, which shall not be unreasonably withheld. All subdistributors must agree to terms no less restrictive than this Agreement.
+
+2.6 Cross-Territory Sales. Distributor shall not actively market or sell Products outside the Territory. However, Distributor may fulfill unsolicited orders from customers outside the Territory ("Passive Sales"), provided Distributor notifies Supplier of such sales.
+
+ARTICLE 3 - PRODUCTS
+
+3.1 Product Description. The Products covered by this Agreement are the diagnostic imaging devices and related accessories manufactured by Supplier, as specifically described in Exhibit A.
+
+3.2 New Products. Supplier shall offer Distributor the right of first refusal to distribute any new products introduced by Supplier that are within the same product category. Distributor shall have thirty (30) days to accept or decline such offer.
+
+3.3 Product Modifications. Supplier reserves the right to modify Products, discontinue Products, or introduce successor products upon sixty (60) days' written notice to Distributor.
+
+ARTICLE 4 - PRICING AND DISCOUNTS
+
+4.1 Pricing. Distributor shall purchase Products at the prices set forth in Exhibit C ("Price List"). Supplier may adjust prices annually, effective January 1, upon ninety (90) days' prior written notice.
+
+4.2 Discount Schedule. Distributor shall receive discounts based on annual purchase volume:
+- Tier 1 (0 - EUR 1,000,000): 35% discount from list price
+- Tier 2 (EUR 1,000,001 - EUR 3,000,000): 40% discount from list price
+- Tier 3 (Above EUR 3,000,000): 45% discount from list price
+
+4.3 Resale Pricing. Distributor has full discretion to set resale prices to customers. Supplier shall not impose any minimum or maximum resale prices.
+
+4.4 Price Protection. In the event of a price decrease, Distributor shall receive a credit for Products in inventory equal to the difference between the old and new prices.
+
+4.5 Most Favored Customer. Supplier warrants that the prices and discounts offered to Distributor are at least as favorable as those offered to any other distributor for comparable volumes.
+
+ARTICLE 5 - PURCHASE REQUIREMENTS
+
+5.1 Minimum Purchase Commitment. Distributor commits to the following minimum annual purchase volumes:
+- Year 1: EUR 1,500,000
+- Year 2: EUR 2,000,000
+- Year 3 and thereafter: EUR 2,500,000
+
+5.2 Failure to Meet Minimum. If Distributor fails to meet the minimum purchase commitment in any year:
+(a) First occurrence: Supplier may convert exclusivity to non-exclusive for the following year;
+(b) Second consecutive occurrence: Supplier may terminate this Agreement upon thirty (30) days' notice.
+
+5.3 Rollover Credit. If Distributor exceeds the minimum in any year, the excess (up to 20%) may be credited toward the following year's minimum.
+
+5.4 Forecasting. Distributor shall provide Supplier with rolling twelve (12) month forecasts, updated quarterly. Forecasts are non-binding but shall be prepared in good faith.
+
+5.5 Annual Targets. In addition to minimum commitments, the parties shall jointly establish annual sales targets. Achievement of targets may entitle Distributor to additional incentives as mutually agreed.
+
+ARTICLE 6 - MARKETING AND PROMOTION
+
+6.1 Marketing Obligations. Distributor agrees to:
+(a) Actively promote and market the Products throughout the Territory;
+(b) Maintain an adequate sales force trained on the Products;
+(c) Participate in trade shows and industry events;
+(d) Maintain appropriate product inventory levels;
+(e) Provide post-sale customer support.
+
+6.2 Marketing Development Funds. Supplier shall contribute to marketing activities as follows:
+(a) Two percent (2%) of Distributor's annual purchases as cooperative marketing funds;
+(b) Additional funds for approved major campaigns, subject to Supplier's budget.
+
+6.3 Trademark Usage. Supplier grants Distributor a non-exclusive license to use Supplier's trademarks and trade names solely in connection with the distribution of Products. All uses must comply with Supplier's brand guidelines.
+
+6.4 Marketing Approval. All marketing materials, advertising, and promotional content must be submitted to Supplier for approval at least fifteen (15) days before use. Supplier shall respond within ten (10) business days; failure to respond constitutes approval.
+
+6.5 Customer List. Distributor shall maintain and provide to Supplier, upon request, a current list of active customers and prospects in the Territory.
+
+ARTICLE 7 - ORDERING AND DELIVERY
+
+7.1 Purchase Orders. Distributor shall submit purchase orders via Supplier's electronic ordering system. Orders shall specify quantities, delivery dates, and shipping addresses.
+
+7.2 Order Acceptance. Supplier shall confirm acceptance of orders within five (5) business days. Supplier may reject orders only for credit issues or product unavailability.
+
+7.3 Delivery Terms. All shipments shall be Ex Works (EXW Incoterms 2020) Supplier's facility in San Jose, California. Risk of loss and title shall transfer to Distributor upon delivery to the carrier.
+
+7.4 Lead Times. Standard lead time for Products is eight (8) weeks from order acceptance. Expedited delivery may be available for an additional charge.
+
+7.5 Returns. Defective Products may be returned within thirty (30) days of delivery for replacement or credit. Non-defective returns are subject to a fifteen percent (15%) restocking fee.
+
+ARTICLE 8 - TERM AND TERMINATION
+
+8.1 Initial Term. This Agreement shall have an initial term of five (5) years from the Effective Date.
+
+8.2 Renewal. This Agreement shall automatically renew for successive two (2) year terms unless either party provides written notice of non-renewal at least one hundred eighty (180) days prior to the end of the then-current term.
+
+8.3 Termination for Convenience. Either party may terminate this Agreement upon twelve (12) months' prior written notice, such notice not to be given during the first two (2) years of the initial term.
+
+8.4 Termination for Cause. Either party may terminate this Agreement immediately upon written notice if the other party:
+(a) Commits a material breach and fails to cure within sixty (60) days of written notice;
+(b) Becomes insolvent, files for bankruptcy, or ceases normal business operations;
+(c) Undergoes a change of control to a competitor of the other party.
+
+8.5 Post-Termination Rights. Upon termination or expiration:
+(a) Distributor may continue to sell existing inventory for up to six (6) months ("Sell-Off Period");
+(b) Supplier shall repurchase, at Distributor's option, unsold inventory at Distributor's cost;
+(c) All marketing materials must be returned or destroyed;
+(d) Distributor's license to use Supplier's trademarks terminates.
+
+ARTICLE 9 - INTELLECTUAL PROPERTY
+
+9.1 Trademark License. Supplier grants Distributor a non-exclusive, non-transferable license to use Supplier's trademarks solely for the purpose of marketing and selling Products in the Territory.
+
+9.2 Ownership. All intellectual property rights in the Products, trademarks, and related materials remain the exclusive property of Supplier.
+
+9.3 Trademark Restrictions. Distributor shall not:
+(a) Alter or modify Supplier's trademarks;
+(b) Use the trademarks in a manner that may damage Supplier's reputation;
+(c) Register any domain names or social media accounts using Supplier's trademarks without consent.
+
+9.4 Infringement. Distributor shall promptly notify Supplier of any suspected infringement of Supplier's intellectual property and shall cooperate in any enforcement actions.
+
+ARTICLE 10 - REPORTING AND AUDIT
+
+10.1 Sales Reports. Distributor shall provide Supplier with monthly sales reports within fifteen (15) days of month-end, including:
+(a) Unit and revenue sales by product;
+(b) Inventory levels;
+(c) Key customer activity;
+(d) Market feedback and competitive intelligence.
+
+10.2 Annual Business Review. The parties shall conduct annual business reviews to assess performance, review market conditions, and plan for the upcoming year.
+
+10.3 Audit Rights. Supplier shall have the right, upon thirty (30) days' notice, to audit Distributor's records related to this Agreement. Audits shall be conducted during normal business hours and no more than once per year, unless discrepancies are found.
+
+ARTICLE 11 - WARRANTIES AND INDEMNITY
+
+11.1 Product Warranty. Supplier warrants that Products shall be free from defects in materials and workmanship for a period of two (2) years from delivery to end customer. Supplier's sole obligation is repair or replacement.
+
+11.2 Warranty Pass-Through. Distributor shall pass through Supplier's warranty to end customers without modification.
+
+11.3 Supplier Indemnity. Supplier shall indemnify Distributor against claims arising from:
+(a) Product defects or product liability;
+(b) Infringement of third-party intellectual property rights;
+(c) Supplier's breach of this Agreement.
+
+11.4 Distributor Indemnity. Distributor shall indemnify Supplier against claims arising from:
+(a) Distributor's negligence or misconduct;
+(b) Distributor's breach of this Agreement;
+(c) Distributor's marketing activities not approved by Supplier.
+
+ARTICLE 12 - LIMITATION OF LIABILITY
+
+12.1 NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS.
+
+12.2 EXCEPT FOR INDEMNIFICATION OBLIGATIONS AND BREACHES OF CONFIDENTIALITY, EACH PARTY'S TOTAL LIABILITY SHALL NOT EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY DISTRIBUTOR DURING THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+ARTICLE 13 - GENERAL PROVISIONS
+
+13.1 Governing Law. This Agreement shall be governed by the laws of the State of New York, without regard to conflict of laws principles.
+
+13.2 Dispute Resolution. Disputes shall be resolved by binding arbitration under ICC Rules in Zurich, Switzerland. The language of arbitration shall be English.
+
+13.3 Force Majeure. Neither party shall be liable for delays or failures due to causes beyond its reasonable control.
+
+13.4 Confidentiality. Each party shall maintain the confidentiality of the other's proprietary information for a period of five (5) years.
+
+13.5 Assignment. Neither party may assign this Agreement without prior written consent, except in connection with a merger or sale of substantially all assets.
+
+13.6 Entire Agreement. This Agreement, including all Exhibits, constitutes the entire agreement between the parties.
+
+13.7 Notices. All notices shall be in writing and sent to the addresses above.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+PRECISION MEDICAL DEVICES, INC.        EUROHEALTH DISTRIBUTION GMBH
+
+By: _____________________________      By: _____________________________
+Name: Dr. James Thompson               Name: Hans Mueller
+Title: Chief Commercial Officer        Title: Geschaftsfuhrer (Managing Director)
+Date: March 1, 2025                    Date: March 1, 2025
+
+
+EXHIBIT A - PRODUCTS
+[List of diagnostic imaging devices and accessories]
+
+EXHIBIT B - RESERVED ACCOUNTS
+[List of hospital groups with direct relationships]
+
+EXHIBIT C - PRICE LIST
+[Current pricing for all Products]

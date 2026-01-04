@@ -1,0 +1,105 @@
+{
+  "document_type": "consulting_agreement",
+  "effective_date": "2025-04-01",
+  "parties": {
+    "company": {
+      "name": "Northstar Fintech Solutions, Inc.",
+      "address": "100 Financial District Plaza, 40th Floor, New York, NY 10005"
+    },
+    "consultant": {
+      "name": "Hans Mueller",
+      "type": "individual",
+      "address": "Rennweg 42, 8001 Zurich, Switzerland",
+      "entity_type": "Sole proprietor (Swiss law)"
+    }
+  },
+  "services": {
+    "scope": "Specialized consulting services including European regulatory landscape analysis, Swiss FINMA licensing strategy, EU PSD2/PSD3 compliance assessment, cross-border payment infrastructure evaluation, regulatory liaison and government relations advisory, and due diligence support for European partnerships",
+    "deliverables": [
+      "Comprehensive regulatory gap analysis report",
+      "FINMA license application strategy document",
+      "Monthly compliance advisory memoranda",
+      "Quarterly regulatory update briefings",
+      "Ad hoc consultation sessions"
+    ],
+    "project_name": "European Regulatory Expansion Initiative (EREI)",
+    "acceptance_criteria": "Company has five (5) business days following receipt to review and accept or provide written notice of deficiencies requiring correction.",
+    "change_order_process": "Changes to scope require written change order signed by both parties, with fee adjustments calculated at the hourly rate."
+  },
+  "term": {
+    "start_date": "2025-04-01",
+    "end_date": "2027-03-31",
+    "project_based": false,
+    "termination_notice_days": 60,
+    "termination_for_cause": "Immediate termination upon written notice if other party materially breaches and fails to cure within 30 days, or becomes insolvent/files for bankruptcy/enters liquidation."
+  },
+  "compensation": {
+    "fee_type": "Hourly",
+    "rate": "CHF 650.00 per hour with monthly cap of CHF 45,000.00 and annual cap of CHF 500,000.00",
+    "project_fee": null,
+    "retainer": null,
+    "payment_terms": "Net 45",
+    "invoicing": "Detailed monthly invoices by the tenth (10th) day of each month, including itemized hours by task category, expense receipts, and running total toward caps. Payments in Swiss Francs (CHF) via wire transfer.",
+    "expenses": {
+      "reimbursable": true,
+      "pre_approval": "Expenses exceeding CHF 2,500 require prior written approval. Business class international travel, four-star hotels up to USD 400/night, per diem CHF 150/day.",
+      "markup": "No markup on expenses; reimbursed at actual cost"
+    }
+  },
+  "intellectual_property": {
+    "work_for_hire": true,
+    "ip_assignment": "To the extent any Work Product does not qualify as work made for hire, Consultant assigns to Company all right, title, and interest worldwide.",
+    "pre_existing_ip": "Consultant's pre-existing methodologies, regulatory frameworks, templates, and analytical tools remain Consultant's property. Non-exclusive, royalty-free, perpetual, worldwide license granted to Company for Pre-Existing IP incorporated into Work Product.",
+    "license_back": "Company grants Consultant a limited license to reference Work Product in anonymized form for portfolio and marketing purposes, subject to prior written approval."
+  },
+  "independent_contractor": {
+    "relationship_type": "Independent contractor, not an employee, partner, agent, or legal representative under U.S., Swiss, or any other jurisdiction's laws",
+    "no_benefits": true,
+    "own_taxes": true,
+    "own_insurance": true,
+    "control_over_work": "Consultant retains full control over the manner, means, and methods of performing Services. Company may specify deliverables and deadlines but shall not direct specific manner of performance. Consultant may provide services to other clients without conflicts."
+  },
+  "confidentiality": {
+    "obligations": "Hold Confidential Information in strict confidence, no disclosure to third parties without consent, use only to perform Services, implement appropriate security measures consistent with Swiss data protection standards.",
+    "term": "Five (5) years following termination, trade secrets protected indefinitely",
+    "return_of_materials": "Upon termination, Consultant shall return or securely destroy all materials containing Confidential Information and provide written certification."
+  },
+  "non_solicitation": {
+    "present": true,
+    "scope": "Employees/contractors with professional contact (18 months); customers/prospects for competitive products or services (12 months)",
+    "duration": "Eighteen (18) months for employees, twelve (12) months for customers following termination"
+  },
+  "non_compete": {
+    "present": true,
+    "scope": "Regulatory advisory services to direct competitors listed on Exhibit A (PaymentPro AG, SwissFintech Holdings Ltd., EuroReg Advisory GmbH, DigitalBank Solutions SE)",
+    "duration": "During the term of the Agreement only - terminates upon termination"
+  },
+  "representations_warranties": {
+    "authority": true,
+    "no_conflicts": true,
+    "professional_manner": true,
+    "compliance_with_laws": true
+  },
+  "indemnification": {
+    "consultant_indemnifies": "Company from claims arising from Consultant's negligence, errors, or omissions; breach of representations or warranties; failure to pay applicable taxes or social contributions; employment-related claims from assertion of employee status.",
+    "company_indemnifies": "Consultant from claims arising from Company's implementation of advice contrary to documented recommendations, and Company's misuse of Work Product."
+  },
+  "limitation_of_liability": {
+    "cap": "Total fees paid or payable during the twelve (12) months preceding the claim, except for indemnification obligations, breaches of confidentiality, and intellectual property infringement",
+    "consequential_excluded": true
+  },
+  "insurance": {
+    "required": true,
+    "types": [
+      "Professional Liability (Errors & Omissions)",
+      "General Liability"
+    ],
+    "minimum_coverage": "CHF 2,000,000 per occurrence for Professional Liability, CHF 1,000,000 per occurrence for General Liability"
+  },
+  "governing_law": "State of New York (arbitration in New York City under ICC Rules)",
+  "signatures": {
+    "company_signed": true,
+    "consultant_signed": true,
+    "date_signed": "2025-04-01"
+  }
+}

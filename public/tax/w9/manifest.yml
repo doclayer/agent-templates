@@ -1,0 +1,277 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.w9
+  displayName: IRS Form W-9 Extractor
+  version: 1.0.0
+  description: 'Extract taxpayer identification information from IRS Form W-9 (Request for Taxpayer Identification Number and Certification). Captures TIN, business classification, and certification details.'
+  tags:
+  - tax
+  - w9
+  - irs
+  - tin
+  - vendor
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form W-9.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM W-9 PURPOSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form W-9 is used to:
+    - Request a taxpayer's TIN (SSN or EIN)
+    - Certify that the TIN is correct
+    - Certify backup withholding status
+    - Certify FATCA exemption if applicable
+
+    Required before issuing 1099 forms to vendors/contractors.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "w9",
+      "form_revision_date": "Rev. Month Year (e.g., Rev. March 2024)",
+
+      "taxpayer_info": {
+        "name": "Name as shown on income tax return (Line 1)",
+        "business_name": "Business name/DBA if different (Line 2)",
+        "tax_classification": {
+          "type": "individual/sole_proprietor/c_corp/s_corp/partnership/trust_estate/llc/other",
+          "llc_tax_classification": "C/S/P if LLC",
+          "other_description": "If other, description"
+        },
+        "exempt_payee_code": "Code 1-13 if applicable",
+        "fatca_exemption_code": "FATCA code if applicable"
+      },
+
+      "address": {
+        "street": "Number, street, apt/suite (Line 5)",
+        "city": "City",
+        "state": "State code",
+        "zip": "ZIP code",
+        "requester_name_address": "Requester info if shown (Line 6)"
+      },
+
+      "account_numbers": "List account number(s) if provided (Line 7)",
+
+      "tin": {
+        "type": "SSN or EIN",
+        "number": "XXX-XX-NNNN or XX-NNNNNNN (masked)",
+        "last_4": "Last 4 digits",
+        "format_valid": true/false
+      },
+
+      "certification": {
+        "signed": true/false,
+        "signature_date": "YYYY-MM-DD",
+        "backup_withholding_exempt": true/false,
+        "certifications": [
+          "TIN is correct",
+          "Not subject to backup withholding",
+          "US citizen or resident alien",
+          "FATCA codes are correct"
+        ]
+      },
+
+      "validation": {
+        "name_present": true/false,
+        "tin_present": true/false,
+        "classification_selected": true/false,
+        "signature_present": true/false,
+        "date_present": true/false,
+        "form_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TAX CLASSIFICATIONS (Line 3):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    □ Individual/sole proprietor or single-member LLC
+    □ C Corporation
+    □ S Corporation
+    □ Partnership
+    □ Trust/estate
+    □ Limited liability company (LLC)
+      - C = C corporation
+      - S = S corporation
+      - P = Partnership
+    □ Other (specify)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EXEMPT PAYEE CODES (Line 4):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1  - Organization exempt under 501(a), IRA, or custodial account under 403(b)(7)
+    2  - United States or any of its agencies or instrumentalities
+    3  - State, DC, US territory, or political subdivision
+    4  - Foreign government or political subdivision
+    5  - Corporation
+    6  - Dealer in securities or commodities
+    7  - Futures commission merchant registered with CFTC
+    8  - Real estate investment trust (REIT)
+    9  - Entity registered under Investment Company Act of 1940
+    10 - Common trust fund
+    11 - Financial institution
+    12 - Middleman known in investment community
+    13 - Trust exempt from tax under section 664 or described in section 4947
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FATCA EXEMPTION CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A - Organization exempt under 501(a) or any IRA
+    B - United States or US agency/instrumentality
+    C - State, DC, US territory, or political subdivision
+    D - Corporation with stock regularly traded on established securities market
+    E - Corporation that is member of same expanded affiliated group
+    F - Dealer in securities, commodities, or derivative financial instruments
+    G - Real estate investment trust
+    H - Regulated investment company or entity registered under Investment Company Act
+    I - Common trust fund
+    J - Bank as defined in section 581
+    K - Broker
+    L - Trust exempt from tax under section 664 or described in section 4947(a)(1)
+    M - Tax-exempt trust under section 403(b) or section 457(g)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TIN FORMATS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    SSN (Social Security Number): XXX-XX-XXXX (9 digits)
+    - For individuals, sole proprietors, single-member LLCs
+
+    EIN (Employer Identification Number): XX-XXXXXXX (9 digits)
+    - For corporations, partnerships, multi-member LLCs, trusts
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION RULES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    □ Name on Line 1 is required
+    □ TIN (SSN or EIN) is required
+    □ At least one tax classification must be selected
+    □ Signature and date are required for valid certification
+    □ If LLC selected, tax classification (C/S/P) must be specified
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from W-9 forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        Form W-9 (Rev. March 2024)
+        Request for Taxpayer Identification Number and Certification
+
+        1 Name: JANE DOE CONSULTING LLC
+
+        2 Business name: JANE DOE CONSULTING
+
+        3 Tax classification:
+        [X] Limited liability company. Enter tax classification (C=C corp, S=S corp, P=Partnership) > C
+
+        5 Address: 789 ENTERPRISE BLVD, SUITE 200
+        City: AUSTIN  State: TX  ZIP: 78701
+
+        Part I - Taxpayer Identification Number (TIN)
+        Employer identification number: 98-7654321
+
+        Part II - Certification
+        Signature: [Signed]
+        Date: 01/15/2024
+      output:
+        document_type: "w9"
+        form_revision_date: "Rev. March 2024"
+        taxpayer_info:
+          name: "JANE DOE CONSULTING LLC"
+          business_name: "JANE DOE CONSULTING"
+          tax_classification:
+            type: "llc"
+            llc_tax_classification: "C"
+            other_description: ""
+          exempt_payee_code: ""
+          fatca_exemption_code: ""
+        address:
+          street: "789 ENTERPRISE BLVD, SUITE 200"
+          city: "AUSTIN"
+          state: "TX"
+          zip: "78701"
+          requester_name_address: ""
+        account_numbers: ""
+        tin:
+          type: "EIN"
+          number: "XX-XXX4321"
+          last_4: "4321"
+          format_valid: true
+        certification:
+          signed: true
+          signature_date: "2024-01-15"
+          backup_withholding_exempt: false
+          certifications:
+            - "TIN is correct"
+            - "Not subject to backup withholding"
+            - "US citizen or resident alien"
+            - "FATCA codes are correct"
+        validation:
+          name_present: true
+          tin_present: true
+          classification_selected: true
+          signature_present: true
+          date_present: true
+          form_complete: true
+
+  capabilities:
+  - tax_extraction
+  - w9_processing
+  - vendor_onboarding
+  - tin_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

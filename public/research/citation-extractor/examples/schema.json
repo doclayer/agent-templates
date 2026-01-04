@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Citation Extractor Output Schema",
+  "description": "Schema for extracted and normalized citation data",
+  "type": "object",
+  "properties": {
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of authors in LastName, FirstInitial format"
+          },
+          "year": {
+            "type": "string",
+            "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
+            "description": "Publication year in ISO 8601 format"
+          },
+          "title": {
+            "type": "string",
+            "description": "Full title of the cited work (no trailing period)"
+          },
+          "journal": {
+            "type": "string",
+            "description": "Journal or periodical name"
+          },
+          "conference": {
+            "type": "string",
+            "description": "Conference name for proceedings"
+          },
+          "book_title": {
+            "type": "string",
+            "description": "Book title for book chapters"
+          },
+          "publisher": {
+            "type": "string",
+            "description": "Publisher name"
+          },
+          "volume": {
+            "type": "string",
+            "description": "Volume number"
+          },
+          "issue": {
+            "type": "string",
+            "description": "Issue number"
+          },
+          "pages": {
+            "type": "string",
+            "description": "Page range (e.g., 123-145)"
+          },
+          "doi": {
+            "type": "string",
+            "description": "Digital Object Identifier (without URL prefix)"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "URL for web resources"
+          },
+          "access_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date accessed for online sources (ISO 8601)"
+          },
+          "arxiv_id": {
+            "type": "string",
+            "description": "ArXiv identifier for preprints"
+          },
+          "isbn": {
+            "type": "string",
+            "description": "ISBN for books"
+          },
+          "edition": {
+            "type": "string",
+            "description": "Edition number for books"
+          },
+          "editors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Editors for edited volumes"
+          },
+          "citation_type": {
+            "type": "string",
+            "enum": [
+              "journal_article",
+              "book",
+              "book_chapter",
+              "conference_paper",
+              "thesis",
+              "web_resource",
+              "preprint",
+              "patent",
+              "technical_report",
+              "dataset",
+              "software"
+            ],
+            "description": "Type of cited work"
+          },
+          "original_format": {
+            "type": "string",
+            "enum": ["APA", "MLA", "Chicago", "IEEE", "Harvard", "Vancouver", "unknown"],
+            "description": "Detected citation format style"
+          }
+        },
+        "required": ["authors", "year", "title", "citation_type"]
+      },
+      "description": "Array of extracted citations"
+    },
+    "total_citations": {
+      "type": "integer",
+      "description": "Total number of citations extracted"
+    },
+    "format_distribution": {
+      "type": "object",
+      "description": "Count of citations by detected format style"
+    }
+  },
+  "required": ["citations", "total_citations"],
+  "additionalProperties": false
+}

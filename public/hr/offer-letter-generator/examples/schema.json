@@ -1,0 +1,210 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Offer Letter Output Schema",
+  "description": "Structured output schema for employment offer letter extraction and generation",
+  "type": "object",
+  "required": [
+    "candidate_name",
+    "position",
+    "start_date",
+    "base_salary",
+    "document_type"
+  ],
+  "properties": {
+    "candidate_name": {
+      "type": "string",
+      "description": "Full legal name of the candidate receiving the offer"
+    },
+    "position": {
+      "type": "string",
+      "description": "Job title being offered"
+    },
+    "company": {
+      "type": "string",
+      "description": "Name of the hiring company or organization"
+    },
+    "department": {
+      "type": "string",
+      "description": "Business unit, team, or department"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Proposed start date in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "base_salary": {
+      "type": "string",
+      "description": "Annual or hourly base compensation with currency"
+    },
+    "salary_currency": {
+      "type": "string",
+      "description": "Currency code (USD, EUR, GBP, etc.)"
+    },
+    "salary_amount": {
+      "type": "number",
+      "description": "Numeric salary amount without currency symbol"
+    },
+    "signing_bonus": {
+      "type": "string",
+      "description": "One-time signing bonus amount and terms"
+    },
+    "annual_bonus": {
+      "type": "string",
+      "description": "Target annual bonus percentage or amount"
+    },
+    "equity": {
+      "type": "object",
+      "description": "Stock options or RSU grant details",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "stock_options",
+            "RSU",
+            "phantom_stock",
+            "other"
+          ],
+          "description": "Type"
+        },
+        "quantity": {
+          "type": "number",
+          "description": "Number of shares or options"
+        },
+        "vesting_schedule": {
+          "type": "string",
+          "description": "Vesting terms (e.g., 4-year with 1-year cliff)"
+        },
+        "strike_price": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Option strike price if applicable"
+        }
+      }
+    },
+    "additional_equity": {
+      "type": "object",
+      "description": "Additional equity grants (e.g., PSUs)",
+      "properties": {
+        "type": {
+          "type": "string",
+          "description": "Type"
+        },
+        "quantity": {
+          "type": "number",
+          "description": "Quantity"
+        },
+        "vesting_schedule": {
+          "type": "string",
+          "description": "Vesting schedule"
+        },
+        "performance_range": {
+          "type": "string",
+          "description": "Performance range"
+        }
+      }
+    },
+    "benefits": {
+      "type": "object",
+      "description": "Benefits package summary",
+      "properties": {
+        "health_insurance": {
+          "type": "string",
+          "description": "Health insurance"
+        },
+        "dental_insurance": {
+          "type": "string",
+          "description": "Dental insurance"
+        },
+        "vision_insurance": {
+          "type": "string",
+          "description": "Vision insurance"
+        },
+        "retirement_plan": {
+          "type": "string",
+          "description": "Retirement plan"
+        },
+        "pto_days": {
+          "type": "number",
+          "description": "Pto days"
+        },
+        "other_benefits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other benefits"
+        }
+      }
+    },
+    "relocation": {
+      "type": "string",
+      "description": "Relocation assistance amount and terms"
+    },
+    "manager": {
+      "type": "string",
+      "description": "Name and title of reporting manager"
+    },
+    "location": {
+      "type": "string",
+      "description": "Work location and remote work policy"
+    },
+    "employment_type": {
+      "type": "string",
+      "enum": [
+        "full-time",
+        "part-time",
+        "contract",
+        "intern",
+        "temporary"
+      ],
+      "description": "Type of employment arrangement"
+    },
+    "exempt_status": {
+      "type": "string",
+      "enum": [
+        "exempt",
+        "non-exempt"
+      ],
+      "description": "FLSA exempt status for US employees"
+    },
+    "offer_expiry": {
+      "type": "string",
+      "format": "date",
+      "description": "Date by which offer must be accepted"
+    },
+    "contingencies": {
+      "type": "array",
+      "description": "List of conditions for employment",
+      "items": {
+        "type": "string"
+      }
+    },
+    "severance_terms": {
+      "type": "object",
+      "description": "Severance package details",
+      "properties": {
+        "termination_without_cause": {
+          "type": "string",
+          "description": "Termination without cause"
+        },
+        "change_of_control": {
+          "type": "string",
+          "description": "Change of control"
+        }
+      }
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "offer_letter",
+        "employment_offer",
+        "promotion_letter",
+        "contractor_agreement"
+      ],
+      "description": "Type of offer document"
+    }
+  },
+  "additionalProperties": false
+}

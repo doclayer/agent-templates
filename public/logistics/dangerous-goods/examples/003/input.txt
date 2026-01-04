@@ -1,0 +1,198 @@
+MULTIMODAL DANGEROUS GOODS FORM
+(IMO/IMDG CODE COMPLIANT)
+
+*** RADIOACTIVE MATERIAL - TYPE B(U) PACKAGE ***
+*** FISSILE - CRITICALITY SAFETY INDEX APPLIES ***
+
+SHIPPER'S DECLARATION FOR DANGEROUS GOODS
+
+Document No: MDGF-2024-NL-892567
+Date: December 5, 2024
+
+SHIPPER (Consignor):
+PETTEN NUCLEAR RESEARCH CENTER (NRG)
+Westerduinweg 3
+1755 LE Petten
+Netherlands
+Contact: Dr. Jan van der Berg, Radiation Protection Officer
+24-Hour Emergency Phone: +31 224 56 4321
+Email: rpo@nrg.eu
+Competent Authority: ANVS (Netherlands)
+
+CONSIGNEE (Receiver):
+BRUCE POWER L.P.
+177 Tie Road, B10
+Tiverton, Ontario N0G 2T0
+Canada
+Contact: Dr. Sarah Mitchell, Health Physics Manager
+Emergency: +1 519 361 2673
+Import Permit: CNSC-IMP-2024-789456
+
+FREIGHT FORWARDER:
+NUCLEAR LOGISTICS INTERNATIONAL B.V.
+Schiphol Cargo, Building 113
+1118 AM Schiphol
+Netherlands
+License: NL-NLI-2024-00123
+
+TRANSPORT DETAILS:
+
+SEA LEG:
+Bill of Lading: HAPAG-2024-ROT-892567
+Vessel: ATLANTIC STAR
+IMO: 9456789
+Voyage: 2024W-45
+Port of Loading: ROTTERDAM, NETHERLANDS
+Port of Discharge: HALIFAX, CANADA
+ETD: December 10, 2024
+ETA: December 22, 2024
+
+ROAD LEG (ORIGIN):
+CMR: CMR-2024-NL-789012
+Vehicle: NL-XY-456
+Route: Petten to Rotterdam Port
+
+ROAD LEG (DESTINATION):
+CMR: CMR-2024-CA-456789
+Vehicle: ON-BRUCE-789
+Route: Halifax to Bruce Power
+
+DANGEROUS GOODS INFORMATION:
+
+ITEM 1:
+UN Number: UN3328
+Proper Shipping Name: RADIOACTIVE MATERIAL, TYPE B(U) PACKAGE, FISSILE
+Technical Name: Cobalt-60 sealed sources for medical/industrial use
+Class/Division: 7
+Subsidiary Risk(s): None
+Packing Group: N/A (Class 7)
+
+Package Details:
+- Package Type: Type B(U) Transport Container
+- Package Identification: NRG-TB-2024-001
+- Certificate of Approval: NL/3065/B(U)F-96T
+- Competent Authority: ANVS (Netherlands) & CNSC (Canada)
+- Bilateral Approval Reference: NL-CA/RA/2024-00456
+
+Radioactive Content:
+- Radionuclide: Cobalt-60 (Co-60)
+- Physical Form: Solid (Sealed sources)
+- Chemical Form: Metallic cobalt
+- Activity: 185 TBq (5,000 Ci) total
+- Activity per Source: 37 TBq (1,000 Ci) x 5 sources
+- Special Form Certificate: NL/306/S-96
+
+Transport Category: II-YELLOW (on individual packages)
+                    III-YELLOW (on overpack)
+
+Transport Index (TI): 8.5
+Criticality Safety Index (CSI): 0 (Not Fissile Class exempt)
+Note: CSI = 0 as sources are non-fissile Co-60
+
+Surface Radiation Level: 0.8 mSv/h (max)
+Radiation Level at 1m: 0.085 mSv/h
+Radiation Level at 2m from vehicle: 0.02 mSv/h
+
+Package Quantity: 1 OVERPACK containing 5 Type B(U) packages
+Net Weight per Package: 450 KG
+Total Net Weight: 2,250 KG
+Gross Weight (Overpack): 3,500 KG
+
+Dimensions: 1 OVERPACK @ 150 x 150 x 200 CM
+
+LABELS REQUIRED:
+- RADIOACTIVE III-YELLOW (on overpack)
+- RADIOACTIVE II-YELLOW (on each inner package)
+- Type B package label
+- UN3328 marking
+- Consignor/Consignee labels
+
+PLACARDS REQUIRED:
+- RADIOACTIVE placard (all sides of CTU)
+- UN3328 placard
+- Transport Index: 8.5
+
+HANDLING INFORMATION:
+- KEEP UPRIGHT AT ALL TIMES
+- DO NOT STACK
+- SEGREGATION FROM UNDEVELOPED PHOTOGRAPHIC FILM
+- EXCLUSIVE USE SHIPMENT
+- MAINTAIN 2M SEPARATION FROM OCCUPIED AREAS
+- REGULAR RADIATION MONITORING REQUIRED
+- STOWAGE: CATEGORY A - ON DECK ONLY
+- SEGREGATION: AWAY FROM LIVING QUARTERS
+
+Temperature: Ambient (no control required)
+Orientation: Upright only
+
+EMERGENCY RESPONSE:
+EmS (Fire): F-A
+EmS (Spillage): S-W (Radioactive)
+ERG Guide Number: 163
+
+Primary Emergency Contact:
+NRG Emergency Response: +31 224 56 4000 (24-hour)
+
+Secondary Emergency Contact:
+NUCLEAR LOGISTICS INTERNATIONAL: +31 20 405 6000 (24-hour)
+
+IAEA Emergency Contact (via national authority):
+ANVS Netherlands: +31 70 348 9030
+CNSC Canada: +1 613 995 0479
+
+COMPLIANCE INFORMATION:
+IMDG Code Amendment: 41-22
+IAEA SSR-6 (Rev. 1): 2018 Edition
+ADR: 2023 (Road segments)
+Canadian TDG: SOR/2001-286
+
+Competent Authority Approvals:
+1. NL/3065/B(U)F-96T - Package design (Netherlands)
+2. CA/3065/B(U)F-96T - Package validation (Canada)
+3. NL-CA/RA/2024-00456 - Bilateral transport approval
+4. NL/306/S-96 - Special form certificate
+
+CONTAINER/VEHICLE PACKING CERTIFICATE:
+This is to certify that the cargo has been properly packed/loaded into the container/vehicle identified below and is suitable for transport according to IMDG Code requirements.
+
+Container/Vehicle: 20' ISO Tank Container (modified for RAM)
+Container Number: NLRI-2024-001 (Nuclear-rated container)
+Seal Numbers: ANVS-2024-89567, NRG-2024-45678
+
+Container Packing Certificate Number: CPC-2024-ROT-892567
+Packing Date: December 8, 2024
+Packing Location: NRG Petten, Netherlands
+
+SHIPPER'S CERTIFICATION:
+
+I hereby declare that the contents of this consignment are fully and accurately described by the proper shipping name and are classified, packaged, marked, labelled and placarded as required by the applicable international and national regulations.
+
+I declare that the package has been prepared in accordance with:
+- IAEA Regulations for the Safe Transport of Radioactive Material (SSR-6)
+- IMDG Code
+- ADR (road transport portions)
+
+I declare that all competent authority approvals are valid and conditions of approval are met.
+
+Signatory Name: Dr. Jan van der Berg
+Title: Radiation Protection Officer
+Company: NRG Petten
+Signature: [SIGNED]
+Date: December 5, 2024
+Place: Petten, Netherlands
+
+Training Certification: IAEA Class 7 Transport, Valid through June 2026
+Professional Qualification: Radiation Protection Officer, License NL-RPO-2024-00123
+
+MULTIMODAL TRANSPORT OPERATOR CERTIFICATION:
+
+We confirm acceptance of this shipment and compliance with all modal regulations.
+
+Nuclear Logistics International B.V.
+Signatory: Erik de Vries
+Title: Operations Director
+Signature: [SIGNED]
+Date: December 5, 2024
+
+License: Authorized RAM Transport Operator
+Certificate: NL-NLI-IAEA-2024-001

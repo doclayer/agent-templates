@@ -1,0 +1,148 @@
+{
+  "document_type": "eu_vat_invoice",
+  "invoice_number": "NL-2024-005678",
+  "invoice_date": "2024-04-15",
+  "supply_date": "2024-04-15",
+  "due_date": "2024-04-29",
+  "currency": "EUR",
+  "supplier": {
+    "name": "CloudServices Nederland B.V.",
+    "address": {
+      "street": "Herengracht 280",
+      "city": "Amsterdam",
+      "postal_code": "1016 BX",
+      "country": "Netherlands",
+      "country_code": "NL"
+    },
+    "vat_number": "NL123456789B01",
+    "vat_country_code": "NL",
+    "company_registration": "12345678",
+    "contact": "billing@cloudservices.nl"
+  },
+  "customer": {
+    "name": "Müller GmbH",
+    "address": {
+      "street": "Königstraße 45",
+      "city": "Stuttgart",
+      "postal_code": "70173",
+      "country": "Germany",
+      "country_code": "DE"
+    },
+    "vat_number": "DE987654321",
+    "vat_country_code": "DE",
+    "is_business": true,
+    "customer_reference": "MU-2024-3456"
+  },
+  "line_items": [
+    {
+      "description": "Cloud Hosting - Premium (Monthly hosting package)",
+      "quantity": "12",
+      "unit": "mnd",
+      "unit_price_net": "450.00",
+      "discount_percent": "10",
+      "discount_amount": "540.00",
+      "net_amount": "4860.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "4860.00",
+      "hs_code": "",
+      "country_of_origin": ""
+    },
+    {
+      "description": "Data Storage - 5TB (Additional storage allocation)",
+      "quantity": "12",
+      "unit": "mnd",
+      "unit_price_net": "150.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "1800.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "1800.00",
+      "hs_code": "",
+      "country_of_origin": ""
+    },
+    {
+      "description": "SSL Certificate - Wildcard (*.example.com)",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price_net": "250.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "500.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "500.00",
+      "hs_code": "",
+      "country_of_origin": ""
+    },
+    {
+      "description": "DDoS Protection Service (Enterprise level protection)",
+      "quantity": "12",
+      "unit": "mnd",
+      "unit_price_net": "200.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "2400.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "2400.00",
+      "hs_code": "",
+      "country_of_origin": ""
+    },
+    {
+      "description": "Setup & Migration Fee (One-time setup charge)",
+      "quantity": "1",
+      "unit": "",
+      "unit_price_net": "1500.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "1500.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "1500.00",
+      "hs_code": "",
+      "country_of_origin": ""
+    }
+  ],
+  "vat_summary": [
+    {
+      "vat_rate": "0",
+      "net_amount": "11060.00",
+      "vat_amount": "0.00"
+    }
+  ],
+  "totals": {
+    "subtotal_net": "11060.00",
+    "total_vat": "0.00",
+    "total_gross": "11060.00",
+    "amount_paid": "",
+    "amount_due": "11060.00"
+  },
+  "special_schemes": {
+    "reverse_charge": true,
+    "reverse_charge_text": "Reverse charge - VAT to be accounted for by the recipient pursuant to Article 44 and 196 of EU VAT Directive 2006/112/EC",
+    "intra_community": true,
+    "intra_community_text": "",
+    "export": false,
+    "export_text": "",
+    "margin_scheme": false,
+    "margin_scheme_type": "",
+    "vat_exempt": true,
+    "exemption_reason": "Article 44 and 196 of EU VAT Directive 2006/112/EC"
+  },
+  "payment": {
+    "terms": "14 days net",
+    "method": "",
+    "bank_name": "ING Bank N.V.",
+    "iban": "NL91 INGB 0001 2345 67",
+    "bic_swift": "INGBNL2A",
+    "reference": "NL-2024-005678"
+  },
+  "validation": {
+    "vat_number_format_valid": true,
+    "vat_calculation_correct": true,
+    "mandatory_fields_present": true,
+    "sequential_number": true
+  }
+}

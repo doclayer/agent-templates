@@ -1,0 +1,33 @@
+{
+  "title": "Scaling Laws for Instruction-Tuned Language Models: A Comprehensive Study",
+  "authors": [
+    "Anonymous Authors"
+  ],
+  "publication_date": "2024-04-15",
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "arxiv_id": "2403.15847",
+  "abstract": "Investigates scaling laws for instruction-tuned LLMs, revealing a capability plateau phenomenon where instruction data yields diminishing returns beyond model-size-dependent thresholds.",
+  "methodology": [
+    "Systematic scaling experiments across 125M to 70B parameters",
+    "Instruction dataset scaling from 1K to 10M examples",
+    "Novel scaling law formulation with interaction terms",
+    "Evaluation on MMLU, BBH, and TruthfulQA benchmarks"
+  ],
+  "results": "Optimal instruction dataset size for 7B model is approximately 500K examples; beyond threshold, held-out benchmark improvement is less than 0.5% absolute",
+  "impact": "Challenges current practices of using excessive instruction data and provides practical guidance for efficient LLM development, potentially reducing training costs",
+  "key_contributions": [
+    "Novel scaling law formulation for instruction-tuned models",
+    "Discovery of capability plateau phenomenon",
+    "Practical recommendations for optimal instruction dataset sizes",
+    "Demonstration that Chinchilla-optimal predictions do not apply to instruction tuning"
+  ],
+  "keywords": [
+    "Scaling Laws",
+    "Instruction Tuning",
+    "Large Language Models",
+    "Efficient Training"
+  ],
+  "research_field": "Natural Language Processing / Machine Learning",
+  "document_type": "preprint"
+}

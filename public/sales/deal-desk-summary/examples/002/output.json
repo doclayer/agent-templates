@@ -1,0 +1,63 @@
+{
+  "customer_name": "NovaTech Startup Solutions",
+  "account_id": "ACC-00294",
+  "opportunity_id": "OPP-2025-0294",
+  "sales_rep": "David Kim",
+  "deal_value": "$84,000.00 (ARR)",
+  "deal_type": "expansion",
+  "contract_term": "24 months",
+  "contract_start_date": "2025-03-31",
+  "contract_end_date": "2027-03-30",
+  "non_standard_terms": [
+    {
+      "term_name": "Discount Percentage",
+      "requested_value": "30.0%",
+      "standard_value": "20.0% maximum",
+      "approval_status": "pending",
+      "approver": "VP Sales",
+      "justification": "Multi-year commitment, reference customer agreement, startup pricing"
+    },
+    {
+      "term_name": "Billing Frequency",
+      "requested_value": "Monthly billing with annual commitment",
+      "standard_value": "Annual prepayment",
+      "approval_status": "pending",
+      "approver": "Finance Director",
+      "justification": "Startup cash flow constraints, Series A stage"
+    },
+    {
+      "term_name": "Price Lock",
+      "requested_value": "36-month price lock",
+      "standard_value": "Annual increases up to 5%",
+      "approval_status": "pending",
+      "approver": "VP Sales",
+      "justification": "Long-term budget planning, competitive pressure from DataFlow Inc"
+    }
+  ],
+  "discount_percentage": "30.0%",
+  "discount_justification": "Multi-year commitment with reference customer agreement (case study + logo rights), competitive displacement",
+  "custom_addendums": [],
+  "pending_approvals": [
+    {
+      "approver_role": "VP Sales",
+      "reason": "Discount above 20% threshold (30% requested)"
+    },
+    {
+      "approver_role": "Finance Director",
+      "reason": "Monthly billing exception"
+    },
+    {
+      "approver_role": "VP Sales",
+      "reason": "36-month price lock commitment"
+    }
+  ],
+  "risk_level": "LOW",
+  "risk_factors": [
+    "Discount 10 percentage points above threshold",
+    "Price lock foregoes potential price increases",
+    "Monthly billing increases administrative overhead"
+  ],
+  "deal_desk_status": "pending",
+  "document_type": "deal_desk_summary",
+  "extracted_at": "2025-01-18T10:15:00Z"
+}

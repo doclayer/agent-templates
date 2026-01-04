@@ -1,0 +1,31 @@
+BLOG TOPIC BRIEF
+
+Title: Building Scalable Microservices with Kubernetes
+Author: Technical Content Team
+Date: 2025-03-15
+
+Target Audience:
+- Backend developers with 2-5 years experience
+- DevOps engineers transitioning to cloud-native
+- Technical architects evaluating container orchestration
+
+Desired Tone: Technical but accessible, with practical examples
+
+Content Requirements:
+- Explain microservices architecture fundamentals
+- Cover Kubernetes basics for newcomers
+- Include deployment strategies (rolling updates, blue-green)
+- Discuss service mesh integration
+- Address common scaling challenges
+
+SEO Focus:
+Primary keyword: kubernetes microservices
+Secondary keywords: container orchestration, service mesh, cloud native architecture
+
+Call-to-Action Goals:
+- Download our Kubernetes deployment checklist
+- Sign up for the advanced Kubernetes webinar
+- Start a free trial of our monitoring platform
+
+Estimated Length: 2500-3000 words
+Publication Target: Q2 2025 Developer Blog Series

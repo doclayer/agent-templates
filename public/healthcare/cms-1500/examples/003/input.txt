@@ -1,0 +1,276 @@
+HEALTH INSURANCE CLAIM FORM
+APPROVED BY NATIONAL UNIFORM CLAIM COMMITTEE (NUCC) 02/12
+
+** CORRECTED CLAIM - ORIGINAL DENIED **
+
+PAYER:
+MEDICARE PART B
+P.O. BOX 660044
+DALLAS, TX 75266-0044
+PAYER ID: 00882
+
+SECONDARY PAYER:
+TRICARE FOR LIFE
+P.O. BOX 7890
+MADISON, WI 53707-7890
+PAYER ID: 99726
+
+================================================================================
+                         PATIENT AND INSURED INFORMATION
+================================================================================
+
+1. MEDICARE  MEDICAID  TRICARE  CHAMPVA  GROUP     FECA    OTHER
+     [X]       [ ]       [X]      [ ]    HEALTH    [ ]      [ ]
+                                         PLAN [ ]
+
+   ** DUAL COVERAGE - TRICARE FOR LIFE SECONDARY TO MEDICARE **
+
+1a. INSURED'S I.D. NUMBER: 1AB2-CD3-EF45 (MBI)
+
+2. PATIENT'S NAME (Last Name, First Name, Middle Initial)
+   HERNANDEZ-RODRIGUEZ, MARIA ELENA
+
+3. PATIENT'S BIRTH DATE           SEX
+   MM  DD  YYYY                   M [ ]  F [X]
+   07  22  1943
+
+4. INSURED'S NAME (Last Name, First Name, Middle Initial)
+   HERNANDEZ-RODRIGUEZ, MARIA ELENA
+
+5. PATIENT'S ADDRESS (No., Street)
+   4521 VETERAN'S MEMORIAL DRIVE, APT 12B
+
+   CITY                          STATE
+   EL PASO                       TX
+
+   ZIP CODE         TELEPHONE (Include Area Code)
+   79901            (915) 555-[ILLEGIBLE]
+
+6. PATIENT RELATIONSHIP TO INSURED
+   Self [X]    Spouse [ ]    Child [ ]    Other [ ]
+
+7. INSURED'S ADDRESS (No., Street)
+   [SAME AS ABOVE]
+
+8. RESERVED FOR NUCC USE
+
+9. OTHER INSURED'S NAME (Last Name, First Name, Middle Initial)
+   N/A - TRICARE FOR LIFE IS SECONDARY
+
+9a. OTHER INSURED'S POLICY OR GROUP NUMBER
+    [USES MEDICARE MBI]
+
+9b. RESERVED FOR NUCC USE
+
+9c. RESERVED FOR NUCC USE
+
+9d. INSURANCE PLAN NAME OR PROGRAM NAME
+    TRICARE FOR LIFE
+
+10. IS PATIENT'S CONDITION RELATED TO:
+
+    a. EMPLOYMENT? (Current or Previous)
+       YES [ ]    NO [X]
+
+    b. AUTO ACCIDENT?                    PLACE (State)
+       YES [ ]    NO [X]                 ____
+
+    c. OTHER ACCIDENT?
+       YES [X]    NO [ ]
+       ** FALL AT HOME **
+
+10d. CLAIM CODES (Designated by NUCC)
+     W18.30XA (Fall from same level, unspecified, initial encounter)
+
+11. INSURED'S POLICY GROUP OR FECA NUMBER
+    N/A
+
+11a. INSURED'S DATE OF BIRTH        SEX
+     MM  DD  YYYY                   M [ ]  F [X]
+     07  22  1943
+
+11b. OTHER CLAIM ID (Designated by NUCC)
+     CORRECTED CLAIM - ORIGINAL ICN: 2024123456789012
+
+11c. INSURANCE PLAN NAME OR PROGRAM NAME
+     MEDICARE PART B
+
+11d. IS THERE ANOTHER HEALTH BENEFIT PLAN?
+     YES [X]    NO [ ]    (TRICARE FOR LIFE)
+
+================================================================================
+                         PHYSICIAN OR SUPPLIER INFORMATION
+================================================================================
+
+12. PATIENT'S OR AUTHORIZED PERSON'S SIGNATURE: SIGNATURE ON FILE
+    DATE: 11/20/2024
+
+13. INSURED'S OR AUTHORIZED PERSON'S SIGNATURE: SIGNATURE ON FILE
+
+14. DATE OF CURRENT ILLNESS, INJURY, or PREGNANCY (LMP):
+    MM  DD  YYYY         QUAL.
+    11  15  2024         431
+
+15. OTHER DATE                    QUAL.
+    MM  DD  YYYY
+    __  __  ____         ___
+
+16. DATES PATIENT UNABLE TO WORK IN CURRENT OCCUPATION
+    FROM  MM  DD  YYYY     TO  MM  DD  YYYY
+          __  __  ____        __  __  ____
+          (PATIENT IS RETIRED)
+
+17. NAME OF REFERRING PROVIDER OR OTHER SOURCE
+    MARTINEZ, CARLOS J MD
+
+17a. [ILLEGIBLE - APPEARS SMUDGED]
+
+17b. NPI: 9988776655
+
+18. HOSPITALIZATION DATES RELATED TO CURRENT SERVICES
+    FROM  MM  DD  YYYY     TO  MM  DD  YYYY
+          11  15  2024        11  18  2024
+          (OBSERVATION STATUS - NOT ADMITTED)
+
+19. ADDITIONAL CLAIM INFORMATION (Designated by NUCC)
+    CORRECTED: ORIGINAL DENIED - INCORRECT DX ORDER
+    PRIOR AUTH: PA-2024-ELP-78901
+
+20. OUTSIDE LAB?                  $ CHARGES
+    YES [X]    NO [ ]             $485.00
+
+21. DIAGNOSIS OR NATURE OF ILLNESS OR INJURY
+    Relate A-L to service line below (24E)
+    ICD Ind. [0]
+
+    A. S72.001A |  B. S72.002A   |  C. W18.30XA  |  D. M81.0
+    E. Z87.39  |  F. E11.65     |  G. I10       |  H. G89.29
+    I. Z79.4   |  J. ________   |  K. ________  |  L. ________
+
+** CORRECTED DX ORDER - A IS NOW PRIMARY (WAS INCORRECTLY B ON ORIGINAL) **
+
+Note: A = Right femoral neck fx; B = Left femoral neck fx (BILATERAL)
+      C = Fall mechanism; D = Osteoporosis; E = Hx falls; F = DM w/ comp
+      G = HTN; H = Chronic pain; I = Long-term insulin
+
+22. RESUBMISSION
+    CODE              ORIGINAL REF. NO.
+    7 (CORRECTED)     2024123456789012
+
+23. PRIOR AUTHORIZATION NUMBER
+    PA-2024-ELP-78901
+
+================================================================================
+                         SERVICE LINE INFORMATION
+================================================================================
+
+** MULTIPLE DATES OF SERVICE - COMPLEX SURGICAL CASE **
+
+24.  A.           B.  C.   D.                         E.      F.        G.
+     DATE(S)      POS EMG  PROCEDURES, SERVICES,      DIAG.   $         DAYS
+     OF SERVICE            OR SUPPLIES                POINTER CHARGES   OR
+     FROM    TO            (Explain Unusual           (A-L)             UNITS
+     MM DD YY MM DD YY     Circumstances)
+                           CPT/HCPCS    MODIFIER
+
+1.   11 15 24 11 15 24  23  Y    99284          25    ABCDG   485.00    1
+
+     H.        I.            J.
+     NPI:           1234567890
+     (ER E/M - HIGH SEVERITY)
+
+2.   11 15 24 11 15 24  23       71046          26    AD      125.00    1
+
+     H.        I.            J.
+     NPI:           1234567890
+     (CHEST X-RAY, 2 VIEW - PROFESSIONAL COMPONENT)
+
+3.   11 15 24 11 15 24  23       73502          26    AB      185.00    1
+
+     H.        I.            J.
+     NPI:           1234567890
+     (HIP X-RAY 2-3 VIEWS RT - PROFESSIONAL)
+
+4.   11 15 24 11 15 24  23       73502       26,50   AB      185.00    1
+
+     H.        I.            J.
+     NPI:           1234567890
+     (HIP X-RAY 2-3 VIEWS LT - BILATERAL MOD)
+
+5.   11 16 24 11 16 24  24       27236       RT,51   AB      8450.00   1
+
+     NPI:           2345678901
+     (ORIF FEMORAL NECK RT - PRIMARY SURGEON)
+
+6.   11 16 24 11 16 24  24       27236       LT,51,59 AB     6760.00   1
+
+     NPI:           2345678901
+     (ORIF FEMORAL NECK LT - REDUCED FEE BILATERAL - DISTINCT)
+
+** LINE 5 & 6 PERFORMED BY DIFFERENT PROVIDER (SURGEON) **
+
+================================================================================
+                         BILLING INFORMATION
+================================================================================
+
+25. FEDERAL TAX I.D. NUMBER          SSN  EIN
+    74-XXXXXXX                       [ ]  [X]
+
+26. PATIENT'S ACCOUNT NO.
+    MRH-2024-BIL-0892
+
+27. ACCEPT ASSIGNMENT?
+    (For govt. claims, see back)
+    YES [X]    NO [ ]
+
+28. TOTAL CHARGE              29. AMOUNT PAID           30. Rsvd for NUCC Use
+    $ 16,190.00                   $ 0.00                    $
+
+31. SIGNATURE OF PHYSICIAN OR SUPPLIER INCLUDING DEGREES OR CREDENTIALS
+
+    SIGNED: [Electronic Signature on File]       DATE: 12/05/2024
+
+================================================================================
+                    SERVICE FACILITY AND BILLING PROVIDER
+================================================================================
+
+32. SERVICE FACILITY LOCATION INFORMATION
+
+    LINES 1-4: EL PASO REGIONAL MEDICAL CENTER - ED
+    2001 HEALTHCARE PARKWAY
+    EL PASO, TX 79902
+
+    a. NPI: 3456789012
+
+    LINES 5-6: EL PASO REGIONAL MEDICAL CENTER - ASC
+    2001 HEALTHCARE PARKWAY, SURGICAL PAVILION
+    EL PASO, TX 79902
+
+    a. NPI: 4567890123
+
+33. BILLING PROVIDER INFO & PH #
+
+    WEST TEXAS ORTHOPEDIC ASSOCIATES, PLLC
+    1500 MEDICAL ARTS DRIVE, SUITE 300
+    EL PASO, TX 79902
+    (915) 555-7400
+
+    a. NPI: 5678901234
+    b. OTHER ID: TX-ORTHO-0025
+
+================================================================================
+NOTES:
+- This is a CORRECTED claim (frequency code 7)
+- Original claim denied for incorrect diagnosis code sequencing
+- Bilateral hip fractures following ground-level fall (osteoporotic)
+- Patient is 81 years old with multiple comorbidities
+- Outside lab charges ($485) for pre-op workup at independent lab
+- Some fields illegible on original document - verified via phone
+- TRICARE FOR LIFE will process as secondary after Medicare adjudication
+
+ATTACHMENTS:
+[X] Op Report
+[X] ER Records
+[X] Prior Auth Letter
+[X] Corrected Claim Explanation
+================================================================================

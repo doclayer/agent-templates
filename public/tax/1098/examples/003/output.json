@@ -1,0 +1,124 @@
+{
+  "document_type": "1098",
+  "tax_year": "2024",
+  "form_variant": "1098",
+  "corrected": true,
+
+  "lender": {
+    "name": "BANK OF AMERICA, N.A.",
+    "address": {
+      "street": "MORTGAGE SERVICING CENTER, P.O. BOX 5170",
+      "city": "SIMI VALLEY",
+      "state": "CA",
+      "zip": "93062-5170"
+    },
+    "tin": "56-XXXX609",
+    "phone": "1-800-669-6607"
+  },
+
+  "borrower": {
+    "name": "CHEN, DAVID L AND CHEN, LISA M",
+    "address": {
+      "street": "2847 PACIFIC HEIGHTS BOULEVARD",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94115"
+    },
+    "tin": "XXX-XX-7823",
+    "account_number": "0089-7456-2341-8901"
+  },
+
+  "mortgage_info": {
+    "box_1_mortgage_interest": "52845.67",
+    "box_2_outstanding_principal": "1250000.00",
+    "box_3_origination_date": "2022-03-15",
+    "box_4_refund_overpaid_interest": "0.00",
+    "box_5_mortgage_insurance_premiums": "4680.00",
+    "box_6_points_paid": "0.00",
+    "box_7_property_address_different": true,
+    "box_8_property_address": "PROPERTY 1: 2847 PACIFIC HEIGHTS BLVD, SAN FRANCISCO, CA 94115 (PRIMARY RESIDENCE); PROPERTY 2: 1456 VINEYARD LANE, NAPA, CA 94558 (SECONDARY RESIDENCE/VACATION HOME)",
+    "box_9_properties_securing_mortgage": "2",
+    "box_10_other": "REAL ESTATE TAXES PAID FROM ESCROW: $28,450.00; HOMEOWNER'S INSURANCE PAID: $8,200.00; REFINANCE FROM PRIOR MORTGAGE DATED 06/20/2019; ORIGINAL ACQUISITION DEBT: $950,000.00; NEW ACQUISITION DEBT: $1,250,000.00; DEBT IN EXCESS OF $750,000 LIMIT: $500,000.00",
+    "box_11_acquisition_date": "2022-03-15"
+  },
+
+  "properties": [
+    {
+      "address": "2847 PACIFIC HEIGHTS BLVD, SAN FRANCISCO, CA 94115",
+      "type": "Single Family Residence",
+      "is_primary_residence": true,
+      "appraised_value": 2150000.00,
+      "property_tax_paid": 18750.00,
+      "insurance_paid": 4800.00
+    },
+    {
+      "address": "1456 VINEYARD LANE, NAPA, CA 94558",
+      "type": "Single Family Residence",
+      "is_primary_residence": false,
+      "is_secondary_home": true,
+      "appraised_value": 1450000.00,
+      "property_tax_paid": 9700.00,
+      "insurance_paid": 3400.00
+    }
+  ],
+
+  "loan_details": {
+    "loan_type": "Jumbo Conventional",
+    "loan_purpose": "Refinance with Cash-Out",
+    "original_loan_amount": 1250000.00,
+    "current_balance": 1218456.78,
+    "interest_rate": "4.25%",
+    "loan_term": "30 Years",
+    "monthly_payment": 6148.56
+  },
+
+  "mortgage_insurance": {
+    "provider": "Arch Mortgage Insurance",
+    "monthly_premium": 390.00,
+    "annual_premium": 4680.00,
+    "cancellation_date_projected": "2027-03"
+  },
+
+  "escrow_info": {
+    "total_property_taxes_paid": 28450.00,
+    "total_insurance_paid": 8200.00,
+    "year_end_balance": 12456.78
+  },
+
+  "deduction_info": {
+    "total_deductible_interest": "31707.40",
+    "total_interest_paid": "52845.67",
+    "acquisition_debt_limit_applies": true,
+    "acquisition_debt_limit": 750000.00,
+    "actual_debt": 1250000.00,
+    "excess_debt": 500000.00,
+    "deductible_ratio": "60%",
+    "home_equity_debt_limit_applies": false,
+    "post_2017_rules_apply": true,
+    "notes": [
+      "Mortgage originated after December 15, 2017 - $750,000 limit applies",
+      "Only 60% of interest deductible ($750,000/$1,250,000)",
+      "Refinance of prior mortgage dated 06/20/2019",
+      "Two properties securing mortgage - primary and secondary residence",
+      "Consult IRS Publication 936 for Home Mortgage Interest Deduction Worksheet"
+    ]
+  },
+
+  "refinance_info": {
+    "is_refinance": true,
+    "prior_mortgage_date": "2019-06-20",
+    "original_acquisition_debt": 950000.00,
+    "new_acquisition_debt": 1250000.00,
+    "cash_out_refinance": true
+  },
+
+  "validation": {
+    "lender_tin_valid": true,
+    "borrower_tin_valid": true,
+    "interest_reported": true,
+    "year_valid": true,
+    "multi_property_documented": true,
+    "acquisition_date_post_2017": true,
+    "debt_limit_calculation_required": true
+  }
+}

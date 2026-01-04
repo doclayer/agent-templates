@@ -1,0 +1,1 @@
+Example demonstrating extraction of individual income tax return data from IRS Form 1040. Captures filing status, income sources (wages, interest, dividends), deductions, and refund/liability calculations.

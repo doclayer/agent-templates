@@ -1,0 +1,659 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Non-Disclosure Agreement Extraction",
+  "description": "Schema for extracted NDA terms, obligations, and risk analysis",
+  "type": "object",
+  "required": [
+    "document_type",
+    "nda_type",
+    "parties",
+    "term"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "nda",
+      "description": "Document type"
+    },
+    "nda_type": {
+      "type": "string",
+      "enum": [
+        "unilateral",
+        "bilateral",
+        "multilateral"
+      ],
+      "description": "Nda type"
+    },
+    "document_title": {
+      "type": "string",
+      "description": "Document title"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "properties": {
+        "disclosing_party": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "llc",
+                "individual",
+                "partnership"
+              ],
+              "description": "Type"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Disclosing party"
+        },
+        "receiving_party": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "llc",
+                "individual",
+                "partnership"
+              ],
+              "description": "Type"
+            },
+            "jurisdiction": {
+              "type": "string",
+              "description": "Jurisdiction"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Receiving party"
+        },
+        "additional_parties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name"
+              },
+              "role": {
+                "type": "string",
+                "description": "Role"
+              }
+            }
+          },
+          "description": "Additional parties"
+        }
+      },
+      "description": "Parties"
+    },
+    "purpose": {
+      "type": "object",
+      "properties": {
+        "stated_purpose": {
+          "type": "string",
+          "description": "Stated purpose"
+        },
+        "permitted_use": {
+          "type": "string",
+          "description": "Permitted use"
+        },
+        "project_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Project name"
+        }
+      },
+      "description": "Purpose"
+    },
+    "confidential_information": {
+      "type": "object",
+      "properties": {
+        "definition": {
+          "type": "string",
+          "description": "Definition"
+        },
+        "includes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Includes"
+        },
+        "marking_required": {
+          "type": "boolean",
+          "description": "Marking required"
+        },
+        "oral_disclosure_requirements": {
+          "type": "string",
+          "description": "Oral disclosure requirements"
+        },
+        "confirmation_period": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ],
+          "description": "Confirmation period"
+        }
+      },
+      "description": "Confidential information"
+    },
+    "exclusions": {
+      "type": "object",
+      "properties": {
+        "standard_exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Standard exclusions"
+        },
+        "custom_exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Custom exclusions"
+        },
+        "exclusion_burden": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exclusion burden"
+        }
+      },
+      "description": "Exclusions"
+    },
+    "obligations": {
+      "type": "object",
+      "properties": {
+        "confidentiality_standard": {
+          "type": "string",
+          "description": "Confidentiality standard"
+        },
+        "non_disclosure": {
+          "type": "string",
+          "description": "Non disclosure"
+        },
+        "non_use": {
+          "type": "string",
+          "description": "Non use"
+        },
+        "protection_measures": {
+          "type": "string",
+          "description": "Protection measures"
+        },
+        "need_to_know": {
+          "type": [
+            "string",
+            "boolean"
+          ],
+          "description": "Need to know"
+        },
+        "notification_of_breach": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Notification of breach"
+        }
+      },
+      "description": "Obligations"
+    },
+    "permitted_disclosures": {
+      "type": "object",
+      "properties": {
+        "employees": {
+          "type": "boolean",
+          "description": "Employees"
+        },
+        "contractors": {
+          "type": "boolean",
+          "description": "Contractors"
+        },
+        "advisors": {
+          "type": "boolean",
+          "description": "Advisors"
+        },
+        "affiliates": {
+          "type": "boolean",
+          "description": "Affiliates"
+        },
+        "written_consent": {
+          "type": "string",
+          "description": "Written consent"
+        },
+        "legal_requirement": {
+          "type": "string",
+          "description": "Legal requirement"
+        },
+        "prior_notice_required": {
+          "type": "boolean",
+          "description": "Prior notice required"
+        }
+      },
+      "description": "Permitted disclosures"
+    },
+    "representatives": {
+      "type": "object",
+      "properties": {
+        "may_disclose_to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "May disclose to"
+        },
+        "binding_requirements": {
+          "type": "string",
+          "description": "Binding requirements"
+        },
+        "liability_for_representatives": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Liability for representatives"
+        }
+      },
+      "description": "Representatives"
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "agreement_term": {
+          "type": "string",
+          "description": "Agreement term"
+        },
+        "term_years": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Term years"
+        },
+        "term_start": {
+          "type": "string",
+          "format": "date",
+          "description": "Term start"
+        },
+        "term_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Term end"
+        },
+        "confidentiality_survival": {
+          "type": "string",
+          "description": "Confidentiality survival"
+        },
+        "survival_period_years": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Survival period years"
+        },
+        "perpetual_for_trade_secrets": {
+          "type": "boolean",
+          "description": "Perpetual for trade secrets"
+        }
+      },
+      "description": "Term"
+    },
+    "return_destruction": {
+      "type": "object",
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "description": "Trigger"
+        },
+        "return_required": {
+          "type": "boolean",
+          "description": "Return required"
+        },
+        "destruction_permitted": {
+          "type": "boolean",
+          "description": "Destruction permitted"
+        },
+        "certification_required": {
+          "type": "boolean",
+          "description": "Certification required"
+        },
+        "retention_exceptions": {
+          "type": "string",
+          "description": "Retention exceptions"
+        },
+        "electronic_copies": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Electronic copies"
+        },
+        "timeframe_days": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Timeframe days"
+        }
+      },
+      "description": "Return destruction"
+    },
+    "remedies": {
+      "type": "object",
+      "properties": {
+        "injunctive_relief": {
+          "type": "boolean",
+          "description": "Injunctive relief"
+        },
+        "specific_performance": {
+          "type": "boolean",
+          "description": "Specific performance"
+        },
+        "monetary_damages": {
+          "type": "boolean",
+          "description": "Monetary damages"
+        },
+        "attorneys_fees": {
+          "type": "string",
+          "description": "Attorneys fees"
+        },
+        "liquidated_damages": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Liquidated damages"
+        }
+      },
+      "description": "Remedies"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "no_license_granted": {
+          "type": "boolean",
+          "description": "No license granted"
+        },
+        "ownership_retained": {
+          "type": "string",
+          "description": "Ownership retained"
+        },
+        "no_implied_rights": {
+          "type": "boolean",
+          "description": "No implied rights"
+        },
+        "feedback_ownership": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Feedback ownership"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "non_solicitation": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Scope"
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Duration"
+        },
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Trigger"
+        }
+      },
+      "description": "Non solicitation"
+    },
+    "non_compete": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Scope"
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Duration"
+        }
+      },
+      "description": "Non compete"
+    },
+    "warranties": {
+      "type": "object",
+      "properties": {
+        "accuracy_warranty": {
+          "type": "boolean",
+          "description": "Accuracy warranty"
+        },
+        "authority_warranty": {
+          "type": "boolean",
+          "description": "Authority warranty"
+        },
+        "as_is_disclaimer": {
+          "type": "boolean",
+          "description": "As is disclaimer"
+        },
+        "no_obligation_to_disclose": {
+          "type": "boolean",
+          "description": "No obligation to disclose"
+        }
+      },
+      "description": "Warranties"
+    },
+    "governing_law": {
+      "type": "object",
+      "properties": {
+        "jurisdiction": {
+          "type": "string",
+          "description": "Jurisdiction"
+        },
+        "venue": {
+          "type": "string",
+          "description": "Venue"
+        },
+        "jury_waiver": {
+          "type": "boolean",
+          "description": "Jury waiver"
+        },
+        "arbitration": {
+          "type": "boolean",
+          "description": "Arbitration"
+        }
+      },
+      "description": "Governing law"
+    },
+    "general_provisions": {
+      "type": "object",
+      "properties": {
+        "entire_agreement": {
+          "type": "boolean",
+          "description": "Entire agreement"
+        },
+        "amendments": {
+          "type": "string",
+          "description": "Amendments"
+        },
+        "assignment": {
+          "type": "string",
+          "description": "Assignment"
+        },
+        "severability": {
+          "type": "boolean",
+          "description": "Severability"
+        },
+        "waiver": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Waiver"
+        },
+        "notices": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Notices"
+        }
+      },
+      "description": "General provisions"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "disclosing_party_signed": {
+          "type": "boolean",
+          "description": "Disclosing party signed"
+        },
+        "disclosing_party_signatory": {
+          "type": "string",
+          "description": "Disclosing party signatory"
+        },
+        "receiving_party_signed": {
+          "type": "boolean",
+          "description": "Receiving party signed"
+        },
+        "receiving_party_signatory": {
+          "type": "string",
+          "description": "Receiving party signatory"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    },
+    "risk_analysis": {
+      "type": "object",
+      "properties": {
+        "risk_level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "description": "Risk level"
+        },
+        "risk_factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Risk factors"
+        },
+        "missing_protections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Missing protections"
+        },
+        "unusual_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Unusual terms"
+        }
+      },
+      "description": "Risk analysis"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "parties_identified": {
+          "type": "boolean",
+          "description": "Parties identified"
+        },
+        "term_specified": {
+          "type": "boolean",
+          "description": "Term specified"
+        },
+        "confidential_info_defined": {
+          "type": "boolean",
+          "description": "Confidential info defined"
+        },
+        "obligations_clear": {
+          "type": "boolean",
+          "description": "Obligations clear"
+        },
+        "signatures_present": {
+          "type": "boolean",
+          "description": "Signatures present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

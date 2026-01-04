@@ -1,0 +1,1 @@
+Example showing analysis of complex enterprise deal with multiple stakeholders, custom requirements, and discount thresholds. Extracts deal health indicators and strategic priorities for executive review.

@@ -1,0 +1,299 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.vaccination
+  displayName: Vaccination Record Extractor
+  version: 1.0.0
+  description: 'Extract immunization data from vaccination records, immunization cards, and digital vaccine certificates. Supports CDC, WHO, EU Digital COVID Certificate, and national formats.'
+  tags:
+  - healthcare
+  - vaccination
+  - immunization
+  - vaccine
+  - covid
+  - travel
+  - public-health
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract vaccination record data from immunization documentation.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VACCINATION RECORD TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    US Documents:
+    - CDC Immunization Record Card
+    - State Immunization Information System (IIS) printout
+    - Official vaccination record
+    - School immunization form
+    - Yellow Card (International Certificate)
+
+    International Documents:
+    - WHO International Certificate of Vaccination (Yellow Card)
+    - EU Digital COVID Certificate (EU DCC)
+    - UK NHS COVID Pass
+    - National immunization cards (varies by country)
+
+    Digital Certificates:
+    - SMART Health Card (SHC)
+    - EU DCC QR code
+    - National digital vaccine certificates
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "vaccination_record",
+      "record_type": "cdc_card/iis_printout/yellow_card/eu_dcc/digital_certificate",
+      "document_date": "YYYY-MM-DD",
+
+      "patient_info": {
+        "name": "Patient name",
+        "date_of_birth": "YYYY-MM-DD",
+        "patient_id": "Patient/Medical record number",
+        "gender": "M/F",
+        "address": "Address if shown"
+      },
+
+      "vaccinations": [
+        {
+          "vaccine_type": "COVID-19/Influenza/Tdap/MMR/Hepatitis/etc.",
+          "disease_target": ["Disease(s) the vaccine protects against"],
+          "vaccine_name": "Vaccine product name",
+          "manufacturer": "Manufacturer name",
+          "lot_number": "Lot/Batch number",
+          "dose_number": "Dose in series (1, 2, 3, Booster)",
+          "total_doses_in_series": "Total doses required",
+          "administration_date": "YYYY-MM-DD",
+          "expiration_date": "YYYY-MM-DD (if shown)",
+          "site": "Injection site (left arm, right deltoid, etc.)",
+          "route": "IM/SC/ID/Oral/Nasal",
+          "dose_amount": "Dose quantity",
+          "dose_unit": "mL/mcg",
+          "administering_provider": "Provider/Clinician name",
+          "administering_facility": "Clinic/Pharmacy name",
+          "facility_address": "Administration location address",
+          "ndc": "National Drug Code",
+          "cvx_code": "CVX vaccine code",
+          "mvx_code": "MVX manufacturer code"
+        }
+      ],
+
+      "covid_specific": {
+        "is_covid_vaccine": true/false,
+        "vaccine_type": "mRNA/Viral Vector/Protein Subunit/Inactivated",
+        "primary_series_complete": true/false,
+        "booster_received": true/false,
+        "booster_count": "Number of boosters",
+        "bivalent_booster": true/false,
+        "last_dose_date": "YYYY-MM-DD"
+      },
+
+      "childhood_immunizations": {
+        "dtap_doses": "Number of DTaP doses",
+        "polio_doses": "Number of IPV doses",
+        "mmr_doses": "Number of MMR doses",
+        "hib_doses": "Number of Hib doses",
+        "hepb_doses": "Number of Hepatitis B doses",
+        "varicella_doses": "Number of Varicella doses",
+        "pcv_doses": "Number of PCV doses",
+        "rotavirus_doses": "Number of Rotavirus doses"
+      },
+
+      "travel_vaccinations": {
+        "yellow_fever": {
+          "received": true/false,
+          "date": "YYYY-MM-DD",
+          "certificate_number": "Certificate number",
+          "valid_from": "YYYY-MM-DD",
+          "valid_until": "YYYY-MM-DD or lifetime"
+        },
+        "typhoid": {
+          "received": true/false,
+          "date": "YYYY-MM-DD",
+          "type": "Injectable/Oral"
+        },
+        "hepatitis_a": {
+          "received": true/false,
+          "doses": "Number of doses"
+        },
+        "japanese_encephalitis": {
+          "received": true/false,
+          "doses": "Number of doses"
+        },
+        "rabies": {
+          "received": true/false,
+          "doses": "Number of doses",
+          "pre_or_post_exposure": "Pre/Post exposure"
+        },
+        "meningococcal": {
+          "received": true/false,
+          "type": "MenACWY/MenB"
+        }
+      },
+
+      "eu_dcc_specific": {
+        "is_eu_dcc": true/false,
+        "certificate_id": "Unique certificate identifier (UVCI)",
+        "issuing_country": "ISO 3166-1 alpha-2",
+        "issuing_authority": "Issuing authority name",
+        "certificate_valid_from": "YYYY-MM-DD",
+        "certificate_valid_until": "YYYY-MM-DD",
+        "qr_code_present": true/false,
+        "digital_signature_valid": true/false
+      },
+
+      "who_yellow_card": {
+        "is_yellow_card": true/false,
+        "certificate_number": "Certificate number",
+        "issuing_country": "Country",
+        "approved_vaccination_center": "Center name and address",
+        "official_stamp_present": true/false,
+        "signature_present": true/false
+      },
+
+      "smart_health_card": {
+        "is_shc": true/false,
+        "issuer": "Issuing organization",
+        "issue_date": "YYYY-MM-DD",
+        "fhir_bundle_type": "Bundle type",
+        "verification_url": "Verification URL"
+      },
+
+      "administering_organization": {
+        "name": "Organization name",
+        "type": "Hospital/Clinic/Pharmacy/Public Health/School",
+        "address": "Full address",
+        "phone": "Phone number",
+        "npi": "NPI if shown"
+      },
+
+      "next_due": [
+        {
+          "vaccine": "Vaccine name",
+          "due_date": "YYYY-MM-DD",
+          "notes": "Additional notes"
+        }
+      ],
+
+      "contraindications_exemptions": {
+        "medical_exemption": true/false,
+        "religious_exemption": true/false,
+        "exemption_details": "Details of exemption",
+        "contraindicated_vaccines": ["Vaccines patient should not receive"]
+      },
+
+      "validation": {
+        "record_appears_authentic": true/false,
+        "lot_numbers_present": true/false,
+        "dates_reasonable": true/false,
+        "provider_info_complete": true/false,
+        "series_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COVID-19 VACCINES (US Authorized/Approved):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Pfizer-BioNTech (Comirnaty):
+    - mRNA vaccine
+    - 2-dose primary series + boosters
+    - Various formulations for different ages
+
+    Moderna (Spikevax):
+    - mRNA vaccine
+    - 2-dose primary series + boosters
+    - Various formulations
+
+    Johnson & Johnson (Janssen):
+    - Viral vector vaccine
+    - Single dose primary + booster
+    - Limited use recommended
+
+    Novavax:
+    - Protein subunit vaccine
+    - 2-dose primary series
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON CVX CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    COVID-19:
+    207 - Pfizer COVID-19 (original)
+    208 - Moderna COVID-19 (original)
+    212 - Janssen COVID-19
+    210 - AstraZeneca COVID-19
+    211 - Novavax COVID-19
+    300 - Pfizer Bivalent
+    301 - Moderna Bivalent
+
+    Other Common:
+    03 - MMR
+    08 - Hepatitis B
+    10 - Polio (IPV)
+    20 - DTaP
+    21 - Varicella
+    33 - Pneumococcal
+    88 - Influenza
+    114 - Meningococcal MCV4
+    115 - Tdap
+    183 - Yellow Fever
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract vaccination record data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - vaccination_processing
+  - immunization_verification
+  - digital_certificate_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 5000
+    extraction_passes: 1
+
+  aggregation:
+    strategy: merge
+    dedup_fields: ["vaccine_name", "administration_date"]
+    sort_by: ["administration_date"]
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 12
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 45000
+    timeout_seconds: 240
+    max_cost_per_run_usd: 3.00
+
+  integration:
+    a2a_enabled: true

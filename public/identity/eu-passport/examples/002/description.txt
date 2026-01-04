@@ -1,0 +1,1 @@
+Spanish passport with physical descriptors like height and eye color. Demonstrates extraction of additional biometric identifiers beyond standard passport fields.

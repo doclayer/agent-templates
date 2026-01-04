@@ -1,0 +1,283 @@
+SLA PERFORMANCE REPORT - DISPUTED
+ATTORNEY-CLIENT PRIVILEGED - PREPARED IN ANTICIPATION OF LITIGATION
+
+Customer: MegaRetail Corporation ("Customer")
+Provider: CloudInfra Solutions Inc. ("Provider")
+Report Period: July 2025 - December 2025 (Six-Month Cumulative)
+Report Prepared: January 3, 2026
+Status: DISPUTED - TERMINATION NOTICE PENDING CURE
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+This report summarizes six months of SLA performance during which Provider has failed to meet contractual uptime commitments. Customer has served Termination for Cause Notice dated December 20, 2025 pursuant to Section 8.2 of the MSA, citing "Chronic Failure" as defined in Exhibit A, Section 12.1.
+
+Provider disputes the calculations herein and has engaged an independent auditor. Cure period expires February 18, 2026.
+
+PARTIES:
+- MegaRetail Corporation (Customer)
+- CloudInfra Solutions Inc. (Provider)
+
+================================================================================
+CUMULATIVE PERFORMANCE SUMMARY
+================================================================================
+
+TARGET UPTIME: 99.9% availability (per SLA Exhibit A, Section 2.1)
+Monthly Allowed Downtime: 43.8 minutes (based on 99.9% target)
+
+MONTH-BY-MONTH PERFORMANCE (DISPUTED):
+
+| Month | Customer-Claimed Uptime | Provider-Claimed Uptime | SLA Target | Variance |
+|-------|------------------------|------------------------|------------|----------|
+| Jul 2025 | 98.7% | 99.2% | 99.9% | -0.7% to -1.2% |
+| Aug 2025 | 99.1% | 99.4% | 99.9% | -0.5% to -0.8% |
+| Sep 2025 | 97.8% | 98.9% | 99.9% | -1.0% to -2.1% |
+| Oct 2025 | 98.2% | 99.1% | 99.9% | -0.8% to -1.7% |
+| Nov 2025 | 96.4% | 98.5% | 99.9% | -1.4% to -3.5% |
+| Dec 2025 | 94.2% | 97.3% | 99.9% | -2.6% to -5.7% |
+
+CUMULATIVE SIX-MONTH AVERAGE:
+- Customer Calculation: 97.4% (2.5% below target)
+- Provider Calculation: 98.7% (1.2% below target)
+- VARIANCE IN CALCULATIONS: 1.3 percentage points
+
+[ROOT CAUSE OF CALCULATION DISCREPANCY: See Section 4 below]
+
+================================================================================
+DOWNTIME ANALYSIS (DISPUTED)
+================================================================================
+
+TOTAL CLAIMED DOWNTIME (Jul-Dec 2025):
+
+Customer Position:
+- Total Downtime Claimed: 187 hours 42 minutes (11,262 minutes)
+- Scheduled Maintenance (Excluded): 48 hours (claimed improperly excluded additional 12 hours)
+- Net Downtime for SLA Calculation: 175 hours 42 minutes (10,542 minutes)
+
+Provider Position:
+- Total Downtime Acknowledged: 89 hours 15 minutes (5,355 minutes)
+- Scheduled Maintenance (Excluded): 60 hours (includes emergency maintenance)
+- Net Downtime for SLA Calculation: 77 hours 15 minutes (4,635 minutes)
+
+VARIANCE IN DOWNTIME CLAIMS: 98 hours 27 minutes (5,907 minutes)
+
+Categories of Disputed Downtime:
+
+1. Partial Degradation Events (42 hours disputed)
+   - Customer: Any response time > 2 seconds constitutes downtime
+   - Provider: Only complete unavailability constitutes downtime per SLA Section 2.3
+
+2. Regional Outages (28 hours disputed)
+   - Customer: East Coast data center outages affected all East Coast customers
+   - Provider: Regional outages are "Partial Unavailability" calculated at 50% per SLA Section 2.4
+
+3. Third-Party Integration Failures (18 hours disputed)
+   - Customer: Provider is responsible for all service delivery regardless of cause
+   - Provider: Third-party failures are excluded per SLA Section 2.5(c)
+
+4. Customer-Caused Incidents (10 hours disputed)
+   - Customer: Provider failed to implement safeguards against customer configuration errors
+   - Provider: Clearly customer-caused per SLA Section 2.5(a)
+
+================================================================================
+INCIDENT SUMMARY
+================================================================================
+
+CRITICAL INCIDENTS IN DECEMBER 2025: 14 (highest monthly total in contract history)
+
+| Incident | Date | Duration | Customer Impact | Response Time | Resolution | Root Cause |
+|----------|------|----------|-----------------|---------------|------------|------------|
+| DEC-001 | Dec 2 | 4h 12m | Complete outage | 12 min | 4h 12m | Database cluster failure |
+| DEC-002 | Dec 4 | 2h 45m | API unavailable | 8 min | 2h 45m | Load balancer misconfiguration |
+| DEC-003 | Dec 5 | 1h 30m | Checkout failure | 15 min | 1h 30m | Payment gateway timeout |
+| DEC-004 | Dec 8 | 6h 22m | Complete outage | 18 min | 6h 22m | Storage array failure |
+| DEC-005 | Dec 10 | 3h 15m | Search unavailable | 22 min | 3h 15m | Elasticsearch cluster crash |
+| DEC-006 | Dec 12 | 2h 8m | Cart functionality | 10 min | 2h 8m | Session management failure |
+| DEC-007 | Dec 14 | 8h 45m | Complete outage | 14 min | 8h 45m | Network core switch failure |
+| DEC-008 | Dec 16 | 1h 55m | Product catalog | 11 min | 1h 55m | CDN cache corruption |
+| DEC-009 | Dec 18 | 4h 30m | Order processing | 9 min | 4h 30m | Message queue backlog |
+| DEC-010 | Dec 19 | 3h 20m | Complete outage | 16 min | 3h 20m | DDoS attack |
+| DEC-011 | Dec 21 | 5h 10m | Inventory sync | 13 min | 5h 10m | Integration failure |
+| DEC-012 | Dec 23 | 7h 15m | Complete outage | 20 min | 7h 15m | Data center power event |
+| DEC-013 | Dec 26 | 2h 40m | Partial degradation | 14 min | 2h 40m | Memory leak |
+| DEC-014 | Dec 28 | 3h 05m | Complete outage | 11 min | 3h 05m | Deployment rollback |
+
+TOTAL DECEMBER CRITICAL INCIDENT DURATION: 56 hours 52 minutes (3,412 minutes)
+
+[NOTE: Incidents DEC-007 and DEC-012 resulted in verified revenue loss by Customer; damages claims pending]
+
+================================================================================
+RESPONSE TIME PERFORMANCE
+================================================================================
+
+CRITICAL ISSUE RESPONSE TIMES (December 2025):
+
+SLA Target: 15 minutes initial response
+Actual Performance:
+- Average Response Time: 13.8 minutes (MET on average)
+- Incidents Exceeding SLA: 3 of 14 (DEC-005: 22 min, DEC-007: 14 min but disputed, DEC-013: 14 min)
+
+[DISPUTED: Customer claims DEC-007 response was 14 minutes but acknowledgment was automated, not from qualified engineer per SLA Section 4.2]
+
+HIGH PRIORITY ISSUE RESPONSE TIMES (December 2025):
+
+SLA Target: 1 hour initial response
+High Priority Incidents: 27
+Incidents Exceeding SLA: 8 (29.6% failure rate)
+
+MEDIUM PRIORITY ISSUE RESPONSE TIMES (December 2025):
+
+SLA Target: 4 hours initial response
+Medium Priority Incidents: 89
+Incidents Exceeding SLA: 12 (13.5% failure rate)
+
+================================================================================
+SERVICE CREDITS CALCULATION (DISPUTED)
+================================================================================
+
+CUSTOMER-CLAIMED SERVICE CREDITS (Cumulative Jul-Dec 2025):
+
+| Month | Credit Tier | Calculation | Amount Claimed |
+|-------|-------------|-------------|----------------|
+| Jul 2025 | 98.0%-99.0% | 25% of $125,000 | $31,250 |
+| Aug 2025 | 99.0%-99.9% | 10% of $125,000 | $12,500 |
+| Sep 2025 | 95.0%-98.0% | 50% of $125,000 | $62,500 |
+| Oct 2025 | 98.0%-99.0% | 25% of $125,000 | $31,250 |
+| Nov 2025 | 95.0%-98.0% | 50% of $125,000 | $62,500 |
+| Dec 2025 | Below 95.0% | 100% of $125,000 | $125,000 |
+
+CUSTOMER TOTAL CLAIMED: $325,000
+
+Additional Customer Claims:
+- Response Time Credits (3 S1 misses @ 10% each): $37,500
+- Resolution Time Credits (estimated): $112,500
+- Prior Period Adjustments (disputed): $372,000
+
+CUSTOMER GRAND TOTAL CLAIMED: $847,000
+
+[NOTE: Customer has additionally claimed consequential damages of approximately $3.4M for lost holiday season sales; not reflected in service credits]
+
+PROVIDER-ACKNOWLEDGED SERVICE CREDITS:
+
+| Month | Credit Tier | Calculation | Amount Acknowledged |
+|-------|-------------|-------------|---------------------|
+| Jul 2025 | 99.0%-99.9% | 10% of $125,000 | $12,500 |
+| Aug 2025 | 99.0%-99.9% | 10% of $125,000 | $12,500 |
+| Sep 2025 | 98.0%-99.0% | 25% of $125,000 | $31,250 |
+| Oct 2025 | 99.0%-99.9% | 10% of $125,000 | $12,500 |
+| Nov 2025 | 98.0%-99.0% | 25% of $125,000 | $31,250 |
+| Dec 2025 | 95.0%-98.0% | 50% of $125,000 | $62,500 |
+
+PROVIDER TOTAL ACKNOWLEDGED: $162,500
+
+SERVICE CREDIT VARIANCE: $684,500
+
+================================================================================
+MEASUREMENT METHODOLOGY DISPUTE
+================================================================================
+
+CUSTOMER MONITORING:
+- Tool: Catchpoint synthetic monitoring + custom APM
+- Measurement Locations: 15 global points of presence
+- Measurement Interval: 60 seconds
+- Success Criteria: HTTP 200 response within 2 seconds
+
+PROVIDER MONITORING:
+- Tool: Internal Datadog monitoring
+- Measurement Locations: Primary and DR data centers
+- Measurement Interval: 5 minutes
+- Success Criteria: Service health check returning "healthy" status
+
+KEY DISPUTES:
+
+1. Measurement Location
+   - Customer: External monitoring reflects actual user experience
+   - Provider: SLA Section 3.2 specifies "Provider's monitoring systems" as authoritative
+
+2. Response Time Threshold
+   - Customer: 2-second response is industry standard for e-commerce
+   - Provider: SLA defines "availability" only; performance is separate metric with no credits
+
+3. Measurement Interval
+   - Customer: 60-second intervals capture brief outages missed by 5-minute polling
+   - Provider: 5-minute intervals are SLA-specified; sub-5-minute outages are excluded
+
+4. Synthetic vs. Real User
+   - Customer: Synthetic monitoring is objective and reproducible
+   - Provider: Synthetic tests do not reflect actual user experience or traffic patterns
+
+PENDING AUDIT:
+Third-party auditor (Deloitte Digital) engaged by mutual agreement
+Audit Period: July-December 2025
+Audit Completion: Expected February 10, 2026
+Audit Scope: Verification of both parties' measurement methodologies and data accuracy
+Audit Cost: Split equally per SLA Section 3.5
+
+================================================================================
+TERMINATION RIGHTS ANALYSIS
+================================================================================
+
+CHRONIC FAILURE THRESHOLD (per SLA Section 12.1):
+Customer may terminate for cause if:
+(a) Availability below 99.5% for 3 consecutive months; OR
+(b) Availability below 99.0% for any single month; OR
+(c) S1 response SLA missed more than 5 times in any quarter
+
+CUSTOMER POSITION:
+- Threshold (a) met: Sep (97.8%), Oct (98.2%), Nov (96.4%), Dec (94.2%) - 4 consecutive months
+- Threshold (b) met: Sep (97.8%), Nov (96.4%), Dec (94.2%) - 3 months below 99.0%
+- Termination Notice validly served December 20, 2025
+
+PROVIDER POSITION:
+- Using Provider calculations, threshold (a) not met: Only Dec (97.3%) below 99.5%
+- Threshold (b) not met: No month below 99.0% using Provider methodology
+- Termination Notice contested; cure period should be tolled pending audit
+
+CURE PERIOD:
+- Per SLA Section 12.3: 60-day cure period from notice
+- Notice Date: December 20, 2025
+- Cure Period Expires: February 18, 2026
+
+PROVIDER CURE PLAN SUBMITTED (December 30, 2025):
+1. Infrastructure redundancy upgrade (complete by Jan 31)
+2. Dedicated support team assignment
+3. Proactive monitoring implementation
+4. Service credit advance of $100,000
+5. Formal RCA report for all December incidents
+6. Monthly executive review meetings
+
+CUSTOMER RESPONSE: Cure plan acknowledged; not accepted as sufficient
+Additional Requirements: Third-party managed services overlay, $500,000 credit advance, performance bond
+
+================================================================================
+ESCALATION AND DISPUTE RESOLUTION
+================================================================================
+
+CURRENT STATUS:
+- Executive Escalation: VP Operations (Provider) and CIO (Customer) in weekly calls
+- Legal Engagement: Both parties have engaged external counsel
+- Mediation: Not yet initiated; required per SLA Section 15.2 before arbitration
+- Audit: In progress with Deloitte Digital
+
+OPEN LEGAL ISSUES:
+1. Validity of Customer's termination notice
+2. Appropriate measurement methodology per contract interpretation
+3. Treatment of partial degradation as "downtime"
+4. Exclusion of DDoS attack (DEC-010) from SLA calculation
+5. Customer's consequential damages claim ($3.4M)
+6. Provider's cure plan sufficiency
+
+NEXT STEPS:
+- Audit completion: February 10, 2026
+- Cure period expiration: February 18, 2026
+- Mediation request deadline: February 25, 2026 (if termination proceeds)
+
+================================================================================
+DOCUMENT TYPE: sla_performance_report (disputed)
+================================================================================
+
+REPORT PREPARED BY: CloudInfra Solutions Inc. - Legal and Compliance Team
+REPORT STATUS: Draft for Legal Review - Contains Provider Position
+
+CUSTOMER COUNTER-REPORT: Submitted separately; attached as Appendix B

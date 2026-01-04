@@ -1,0 +1,75 @@
+{
+  "document_type": "ehic",
+  "card_type": "GHIC",
+
+  "card_info": {
+    "issuing_country": "GB",
+    "issuing_country_name": "United Kingdom",
+    "issuing_institution": "NHS Business Services Authority",
+    "institution_code": "UK-NHS-001",
+    "card_number": "GHIC-8837261547-2024",
+    "issue_date": "2024-06-15",
+    "expiry_date": "2029-06-15"
+  },
+
+  "cardholder_info": {
+    "surname": "Smith",
+    "given_names": "Emma Louise",
+    "date_of_birth": "1992-08-22",
+    "personal_id": "NHS 943 826 1547",
+    "card_number_personal": "GHIC-8837261547-2024"
+  },
+
+  "institution_details": {
+    "field_3_1": "NHS Business Services Authority",
+    "field_3_2": "UK-NHS-001",
+    "field_3_3": "GHIC-8837261547-2024"
+  },
+
+  "validity": {
+    "valid_from": "2024-06-15",
+    "valid_until": "2029-06-15",
+    "is_expired": false,
+    "days_until_expiry": 1260
+  },
+
+  "coverage_info": {
+    "coverage_type": "Comprehensive",
+    "covers_eu_eea": true,
+    "covers_switzerland": true,
+    "covers_uk": false,
+    "treatment_types": [
+      "Necessary medical treatment during temporary stay",
+      "Emergency medical care",
+      "Treatment of chronic conditions during temporary visit"
+    ]
+  },
+
+  "issuing_country_details": {
+    "country_code": "GB",
+    "eu_member": false,
+    "eea_member": false,
+    "efta_member": false
+  },
+
+  "card_visual": {
+    "has_eu_flag": false,
+    "has_chip": false,
+    "card_color": "Purple/Blue gradient with UK Crown",
+    "language_on_card": "English"
+  },
+
+  "ghic_specific": {
+    "is_ghic": true,
+    "uk_issued": true,
+    "nhs_number": "943 826 1547",
+    "post_brexit_card": true
+  },
+
+  "validation": {
+    "card_format_valid": true,
+    "expiry_date_valid": true,
+    "issuing_country_recognized": true,
+    "all_required_fields_present": true
+  }
+}

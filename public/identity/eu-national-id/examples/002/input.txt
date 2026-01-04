@@ -1,0 +1,30 @@
+[POLISH DOWOD OSOBISTY - FRONT]
+
+RZECZPOSPOLITA POLSKA
+REPUBLIC OF POLAND
+DOWOD OSOBISTY / IDENTITY CARD
+
+[EU Flag with PL]
+
+Nazwisko / Surname: KOWALSKI
+Imie (Imiona) / Given names: PIOTR JAN
+Data urodzenia / Date of birth: 18.03.1985
+Plec / Sex: M
+Obywatelstwo / Nationality: POLSKIE / POLISH
+Data waznosci / Expiry date: 02.02.2031
+
+Numer dokumentu / Document number: ABC123456
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+[BACK]
+PESEL: 85031812345
+Organ wydajacy / Issuing authority: PREZYDENT M. ST. WARSZAWY
+Data wydania / Date of issue: 02.02.2021
+Miejsce urodzenia / Place of birth: WARSZAWA
+
+MRZ:
+IDPOL<ABC123456<<<<<<<<<<<<<<<<
+8503181M3102026POL<<<<<<<<<<<4
+KOWALSKI<<PIOTR<JAN<<<<<<<<<<<<<

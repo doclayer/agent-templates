@@ -1,0 +1,108 @@
+NEGOTIABLE HOUSE BILL OF LADING
+
+OCEAN BRIDGE FREIGHT FORWARDING LTD
+Member of WCA World Network
+
+HBL No: OBFF-2024-HK-002341
+Master B/L Ref: COSU6789012345
+
+Shipper:
+TROPICAL HARVEST EXPORTERS PTY LTD
+45 Dockside Drive
+Port Melbourne VIC 3207
+Australia
+ABN: 12 345 678 901
+Contact: Sarah Mitchell
+Tel: +61 3 9555 4321
+Email: shipping@tropicalharvest.com.au
+
+Consignee:
+TO THE ORDER OF
+HSBC BANK (SINGAPORE) LIMITED
+21 Collyer Quay
+HSBC Building
+Singapore 049320
+
+Notify Party:
+ASIA PACIFIC FOOD IMPORTERS PTE LTD
+50 Jurong Gateway Road
+#06-01 JEM
+Singapore 608549
+Contact: David Tan
+Tel: +65 6789 5555
+
+Also Notify:
+COLDSTORE LOGISTICS SINGAPORE
+Tuas South Ave 3
+Singapore 637602
+Tel: +65 6863 1234
+
+Pre-Carriage By: Truck from Melbourne
+Place of Receipt: Melbourne Cold Store
+
+Vessel/Voyage: COSCO SHIPPING ARIES V.058E
+Ocean Vessel Flag: Hong Kong
+Port of Loading: MELBOURNE, AUSTRALIA
+Port of Discharge: SINGAPORE
+Place of Delivery: Singapore Reefer Hub
+Transshipment at: None - Direct service
+
+On Board Date: March 22, 2024
+ETA Singapore: April 05, 2024
+
+Container Details:
+Cont. No.        Type    Seal         Temp      Humidity   VGM(KG)
+CCLU7891234     40RH    ML789456    -18°C      N/A       29,250
+CCLU7891235     40RH    ML789457    -18°C      N/A       28,890
+
+Description of Goods:
+FROZEN AUSTRALIAN BEEF
+- GRASS-FED BEEF CUTS (VARIOUS)
+- BEEF MINCE (LEAN)
+- BEEF SAUSAGES
+
+HS CODE: 0202.30.0000
+
+Marks and Numbers:
+APFI SINGAPORE
+L/C NO: 40LC2024SG1892
+PO: APFI-2024-03-089
+LOT: TH-2024-MEL-892
+KEEP FROZEN -18°C
+PRODUCT OF AUSTRALIA
+
+Total Packages: 1,250 CARTONS (ON 48 PALLETS)
+
+Gross Weight: 22,500 KG
+Net Weight: 21,200 KG
+Measurement: 56.8 CBM
+
+FREIGHT PREPAID AS ARRANGED
+
+Letter of Credit:
+L/C Number: 40LC2024SG1892
+Issuing Bank: HSBC Bank (Singapore) Limited
+L/C Date: March 15, 2024
+
+Incoterms 2020: CIF SINGAPORE
+
+Shipper's Load, Stow and Count
+Said to Contain 1,250 Cartons
+
+THREE (3) ORIGINAL BILLS OF LADING
+
+SHIPPED ON BOARD in apparent good order and condition
+(unless otherwise stated herein) for carriage from Port of Loading
+to Port of Discharge.
+
+CLEAN ON BOARD
+
+Dated at Melbourne, Australia
+March 22, 2024
+
+OCEAN BRIDGE FREIGHT FORWARDING LTD
+As Carrier
+
+_______________________
+Authorized Signatory
+James Wong, Operations Director

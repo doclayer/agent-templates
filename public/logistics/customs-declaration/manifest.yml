@@ -1,0 +1,328 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.customs-declaration
+  displayName: Customs Declaration Extractor
+  version: 1.0.0
+  description: 'Extract data from customs declarations and entry documents. Supports US CBP forms, EU SAD (Single Administrative Document), and other national customs formats.'
+  tags:
+  - logistics
+  - customs
+  - declaration
+  - import
+  - export
+  - cbp
+  - sad
+  - trade-compliance
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Customs Declaration data for import/export compliance.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CUSTOMS DECLARATION OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Customs declarations are required for:
+    - Goods entering a customs territory (import)
+    - Goods leaving a customs territory (export)
+    - Goods in transit through a territory
+
+    Common Forms:
+    - US: CBP Form 7501 (Entry Summary), CBP Form 3461 (Entry/Immediate Delivery)
+    - EU: SAD (Single Administrative Document) - CN22, CN23
+    - UK: C88 (Import Declaration)
+    - China: Customs Declaration Form
+    - International: ATA Carnet (temporary imports)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "customs_declaration",
+      "declaration_type": "import/export/transit",
+      "form_type": "CBP 7501/SAD/CN23/C88/etc.",
+      "declaration_number": "Entry/Declaration number",
+      "declaration_date": "YYYY-MM-DD",
+
+      "customs_office": {
+        "entry_port": "Port of entry code/name",
+        "customs_office_code": "Office code",
+        "district_port": "District/Port",
+        "country": "Customs territory"
+      },
+
+      "importer_exporter": {
+        "name": "Importer/Exporter name",
+        "address": "Full address",
+        "country": "Country",
+        "importer_number": "Importer of Record number",
+        "eori_number": "EORI (EU)",
+        "ein_ssn": "EIN/SSN (US)",
+        "bond_number": "Customs bond number",
+        "bond_type": "Single Entry/Continuous"
+      },
+
+      "consignee": {
+        "name": "Ultimate consignee",
+        "address": "Full address",
+        "id_number": "ID number"
+      },
+
+      "exporter_manufacturer": {
+        "name": "Foreign exporter/manufacturer",
+        "address": "Full address",
+        "country": "Country",
+        "mid": "Manufacturer ID (US)"
+      },
+
+      "broker_agent": {
+        "name": "Customs broker name",
+        "license_number": "Broker license",
+        "address": "Address",
+        "phone": "Phone",
+        "reference": "Broker reference"
+      },
+
+      "transport_info": {
+        "mode_of_transport": "Sea/Air/Road/Rail/Multi-modal",
+        "carrier_code": "SCAC/IATA code",
+        "vessel_aircraft": "Vessel/Aircraft name",
+        "voyage_flight": "Voyage/Flight number",
+        "bill_of_lading": "B/L or AWB number",
+        "master_bill": "Master B/L",
+        "house_bill": "House B/L",
+        "export_date": "YYYY-MM-DD",
+        "import_date": "YYYY-MM-DD",
+        "arrival_date": "YYYY-MM-DD"
+      },
+
+      "countries": {
+        "country_of_origin": "Country where goods originated",
+        "country_of_export": "Country goods shipped from",
+        "country_of_destination": "Final destination country"
+      },
+
+      "line_items": [
+        {
+          "line_number": "Line item number",
+          "description": "Goods description",
+          "hs_code": "HS/HTS code (full tariff line)",
+          "tariff_description": "Tariff description",
+          "country_of_origin": "COO for this item",
+          "quantity_1": "Primary quantity",
+          "uom_1": "Unit of measure 1",
+          "quantity_2": "Secondary quantity",
+          "uom_2": "Unit of measure 2",
+          "gross_weight": "Gross weight",
+          "net_weight": "Net weight",
+          "entered_value": "Customs value",
+          "currency": "Currency code",
+          "duty_rate": "Duty rate (%)",
+          "duty_amount": "Calculated duty",
+          "preference_code": "Trade preference code",
+          "preference_claimed": "FTA/GSP/etc.",
+          "anti_dumping": true/false,
+          "ad_rate": "AD rate",
+          "countervailing": true/false,
+          "cvd_rate": "CVD rate",
+          "quota_category": "Quota category if applicable"
+        }
+      ],
+
+      "value_info": {
+        "transaction_value": "Price actually paid",
+        "currency": "Transaction currency",
+        "exchange_rate": "Exchange rate used",
+        "additions": {
+          "packing_costs": "Packing costs",
+          "selling_commission": "Commission",
+          "assists": "Assists value",
+          "royalties": "Royalties/License fees",
+          "proceeds": "Proceeds of resale"
+        },
+        "deductions": {
+          "freight_after_import": "Post-import freight",
+          "insurance_after_import": "Post-import insurance",
+          "duties_taxes": "Duties paid separately"
+        },
+        "total_customs_value": "Total dutiable value"
+      },
+
+      "duties_taxes": {
+        "total_duty": "Total duty amount",
+        "total_mpf": "Merchandise Processing Fee",
+        "total_hmf": "Harbor Maintenance Fee",
+        "total_taxes": "Total taxes (VAT/GST)",
+        "total_ad_cvd": "Total AD/CVD duties",
+        "total_other_fees": "Other fees",
+        "grand_total": "Total duties and fees"
+      },
+
+      "eu_sad_specific": {
+        "box_1_declaration_type": "Type (IM/EX/CO/EU)",
+        "box_2_consignor": "Exporter/Consignor",
+        "box_8_consignee": "Consignee",
+        "box_14_declarant": "Declarant/Representative",
+        "box_15_country_dispatch": "Country of dispatch",
+        "box_17_country_destination": "Country of destination",
+        "box_20_delivery_terms": "Delivery terms (Incoterms)",
+        "box_22_currency_total": "Invoice currency and total",
+        "box_25_mode_transport": "Mode of transport at border",
+        "box_33_commodity_code": "Commodity code",
+        "box_37_procedure": "Procedure code",
+        "box_44_additional_info": "Additional information",
+        "box_47_duties": "Calculation of duties"
+      },
+
+      "us_cbp_specific": {
+        "entry_type": "01/02/03/06/07/etc.",
+        "entry_type_description": "Entry type description",
+        "entry_number": "Entry number",
+        "entry_filer_code": "Filer code",
+        "entry_summary_date": "YYYY-MM-DD",
+        "surety_code": "Surety code",
+        "missing_documents": "Missing docs indicator",
+        "team_number": "CBP team number",
+        "live_entry_date": "YYYY-MM-DD",
+        "pga_flags": "Partner Government Agency flags",
+        "abi_transmitted": true/false
+      },
+
+      "licenses_permits": {
+        "import_license": "Import license number",
+        "export_license": "Export license number",
+        "license_type": "License type",
+        "fda_registration": "FDA registration",
+        "usda_permit": "USDA permit",
+        "epa_certification": "EPA certification",
+        "fcc_certification": "FCC if applicable",
+        "other_permits": ["Other required permits"]
+      },
+
+      "container_info": [
+        {
+          "container_number": "Container ID",
+          "seal_number": "Seal number",
+          "size_type": "Container size/type"
+        }
+      ],
+
+      "payment_info": {
+        "payment_method": "Statement/Cash/ACH/etc.",
+        "payment_date": "YYYY-MM-DD",
+        "payment_reference": "Payment confirmation",
+        "payer_id": "Payer identification"
+      },
+
+      "declarations_certifications": {
+        "nafta_usmca_certificate": true/false,
+        "certificate_origin": true/false,
+        "origin_declaration_text": "Origin declaration",
+        "signature": "Declarant signature",
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "status": {
+        "declaration_status": "Submitted/Accepted/Released/Held/Liquidated",
+        "release_date": "YYYY-MM-DD",
+        "liquidation_date": "YYYY-MM-DD",
+        "exam_required": true/false,
+        "hold_reason": "Hold reason if applicable"
+      },
+
+      "validation": {
+        "all_fields_complete": true/false,
+        "hs_codes_valid": true/false,
+        "values_consistent": true/false,
+        "duties_calculated": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    US ENTRY TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    01 - Free Entry (immediate delivery)
+    02 - Informal Entry (under $2,500)
+    03 - Consumption Entry (most common)
+    04 - Appraisement Entry
+    06 - Foreign Trade Zone Entry
+    07 - FTZ Consumption Entry
+    11 - Informal Entry (mail)
+    21 - Warehouse Entry
+    22 - Rewarehouse Entry
+    23 - Temporary Importation Bond (TIB)
+    31 - Warehouse Withdrawal
+    32 - Manipulation Warehouse
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU CUSTOMS PROCEDURE CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    40 00 - Release for free circulation (standard import)
+    42 00 - Release for free circulation with VAT exemption
+    51 00 - Inward processing
+    53 00 - Temporary admission
+    61 00 - Re-importation with release for free circulation
+    71 00 - Customs warehousing
+    10 00 - Standard export
+    31 00 - Re-export
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract customs declaration data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - customs_declaration_processing
+  - duty_calculation
+  - trade_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

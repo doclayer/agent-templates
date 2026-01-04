@@ -1,0 +1,117 @@
+{
+  "customer_name": "Robert James Mitchell",
+  "customer_id": "CUST-2024-01547",
+  "date_of_birth": "1975-02-28",
+  "ssn_last_four": "3891",
+  "verification_date": "2024-06-08T09:15:42Z",
+  "verification_provider": "SecureID Verification Services",
+  "session_id": "FAIL-2024-06-08-29341",
+  "attempt_number": 2,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "category": "ADDRESS_HISTORY",
+      "question_text": "In which county have you previously resided?",
+      "answer_provided": "San Diego County",
+      "correct_answer": "Los Angeles County",
+      "result": "NO_MATCH",
+      "data_source": "Credit Bureau Records",
+      "response_time_seconds": 8
+    },
+    {
+      "question_id": "Q2",
+      "category": "FINANCIAL",
+      "question_text": "Which of the following credit card issuers have you held an account with?",
+      "answer_provided": "American Express",
+      "correct_answer": "Capital One",
+      "result": "NO_MATCH",
+      "data_source": "Credit Bureau Records",
+      "response_time_seconds": 6
+    },
+    {
+      "question_id": "Q3",
+      "category": "FINANCIAL",
+      "question_text": "What is the name of your current mortgage lender?",
+      "answer_provided": "I don't have a mortgage",
+      "correct_answer": "Quicken Loans",
+      "result": "NO_MATCH",
+      "data_source": "Public Property Records / Credit Bureau",
+      "response_time_seconds": 5
+    },
+    {
+      "question_id": "Q4",
+      "category": "EMPLOYMENT",
+      "question_text": "Which industry best describes your current employment?",
+      "answer_provided": "Technology",
+      "correct_answer": "Finance",
+      "result": "NO_MATCH",
+      "data_source": "Employment Verification",
+      "response_time_seconds": 7
+    },
+    {
+      "question_id": "Q5",
+      "category": "PROPERTY",
+      "question_text": "What year is your most recently registered vehicle?",
+      "answer_provided": "2021",
+      "correct_answer": "2021",
+      "result": "MATCH",
+      "data_source": "DMV Records",
+      "response_time_seconds": 12
+    }
+  ],
+  "questions_total": 5,
+  "questions_correct": 1,
+  "questions_incorrect": 4,
+  "questions_timeout": 0,
+  "questions_no_data": 0,
+  "pass_threshold": 4,
+  "overall_result": "FAIL",
+  "confidence_score": 0.15,
+  "verification_sources": [
+    "Experian Credit Bureau",
+    "Equifax Credit Bureau",
+    "Public Property Records",
+    "Employment Verification Database",
+    "California DMV Records"
+  ],
+  "risk_indicators": [
+    {
+      "indicator_type": "MULTIPLE_FAILED_ATTEMPTS",
+      "description": "Second failed KBA attempt within 24 hours. First attempt on 2024-06-07 scored 2/5.",
+      "severity": "HIGH"
+    },
+    {
+      "indicator_type": "GEOGRAPHIC_ANOMALY",
+      "description": "IP address geolocates to Amsterdam, Netherlands while customer claims San Diego, CA residence. VPN/Proxy usage detected.",
+      "severity": "HIGH"
+    },
+    {
+      "indicator_type": "RAPID_RESPONSES",
+      "description": "Average response time of 7.6 seconds is below expected range of 20-60 seconds. Possible automated or pre-scripted answers.",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator_type": "INCONSISTENT_DATA",
+      "description": "Multiple answers contradict verified records. Pattern suggests lack of genuine knowledge of subject's history.",
+      "severity": "HIGH"
+    },
+    {
+      "indicator_type": "DEVICE_ANOMALY",
+      "description": "Different device from first attempt. First: Windows 10/Chrome, Current: macOS/Safari.",
+      "severity": "MEDIUM"
+    }
+  ],
+  "fraud_flags": [
+    "POTENTIAL_IDENTITY_THEFT",
+    "SYNTHETIC_IDENTITY_INDICATOR",
+    "VELOCITY_CHECK_FAILED"
+  ],
+  "session_duration_seconds": 128,
+  "ip_address": "185.92.47.203",
+  "device_info": "Safari 17.4 on macOS",
+  "geographic_location": "Amsterdam, Netherlands (VPN/Proxy Detected)",
+  "recommended_action": "REJECT",
+  "action_taken": "ESCALATED TO FRAUD TEAM",
+  "reviewer_notes": "Multiple indicators consistent with potential identity fraud or synthetic identity attack. Customer ID flagged for fraud review. Further KBA attempts blocked. In-person verification with government ID required.",
+  "document_type": "identity_verification_failure_analysis"
+}

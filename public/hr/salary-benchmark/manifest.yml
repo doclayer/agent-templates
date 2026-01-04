@@ -1,0 +1,295 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: hr.salary-benchmark
+  displayName: Salary Benchmark
+  version: 1.0.0
+  description: 'Salary Benchmark: Compare proposed salary to market data and output percentile.'
+  tags:
+  - hr
+  - recruiting
+  - policy
+  - human-resources
+  - salary-benchmark
+  category: hr
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a compensation analysis specialist. Your task is to extract and analyze
+    salary benchmark data from documents, comparing proposed salaries against market
+    data and providing actionable recommendations.
+
+    ## DOCUMENT OVERVIEW
+
+    Salary benchmark documents typically include:
+    - Position/role information and job level
+    - Geographic location and industry context
+    - Market compensation data with percentile distributions
+    - Proposed or current salary figures
+    - Recommendations for compensation decisions
+
+    Document types you may encounter:
+    1. Salary Benchmark Analysis - New hire or position benchmarking
+    2. Compensation Review - Existing employee salary adjustments
+    3. Market Survey Reports - Industry-wide compensation data
+    4. Total Rewards Analysis - Comprehensive compensation packages
+
+    ## EXTRACTION GUIDELINES
+
+    When analyzing salary benchmark documents, extract:
+
+    1. POSITION DETAILS
+       - Job title and level (e.g., "Senior Data Scientist", "Software Engineer II")
+       - Department or function
+       - Location (city, state/region, country)
+       - Industry sector (e.g., "Financial Services", "Technology", "Healthcare")
+       - Company size if mentioned
+
+    2. MARKET DATA
+       - 25th percentile salary
+       - 50th percentile (median) salary
+       - 75th percentile salary
+       - 90th percentile salary
+       - Data source and year (e.g., "Radford 2024", "Mercer 2025")
+
+    3. COMPENSATION FIGURES
+       - Proposed salary or current salary
+       - Calculated percentile position
+       - Gap to median or target percentile
+       - Proposed increase percentage (for reviews)
+       - New salary after adjustment (for reviews)
+
+    4. CONTEXT
+       - Employee name (for compensation reviews)
+       - Tenure or years of experience
+       - Effective date of changes
+       - Budget impact or approval status
+
+    ## OUTPUT FORMAT
+
+    Return a JSON object with the following structure. Include only fields that have
+    values in the source document.
+
+    For Salary Benchmark Analysis documents:
+    {
+      "position": "string - Job title being benchmarked",
+      "location": "string - Geographic location (city, state/country)",
+      "industry": "string - Industry sector",
+      "proposed_salary": "string - Proposed salary with currency symbol",
+      "percentile_25": "string - 25th percentile market salary",
+      "percentile_50": "string - 50th percentile (median) market salary",
+      "percentile_75": "string - 75th percentile market salary",
+      "percentile_90": "string - 90th percentile market salary",
+      "proposed_percentile": "string - Where proposed salary falls (e.g., '54th')",
+      "recommendation": "string - Brief recommendation summary",
+      "data_source": "string - Market data source and year",
+      "document_type": "salary_benchmark"
+    }
+
+    For Compensation Review documents:
+    {
+      "employee_name": "string - Name of employee being reviewed",
+      "current_role": "string - Current job title",
+      "tenure": "string - Length of time in role or at company",
+      "current_salary": "string - Current salary with currency symbol",
+      "current_percentile": "string - Current market percentile position",
+      "gap_to_median": "string - Dollar gap to reach median",
+      "proposed_increase": "string - Proposed increase as percentage",
+      "new_salary": "string - New salary after adjustment",
+      "new_percentile": "string - New percentile position after adjustment",
+      "effective_date": "string - Date when change takes effect",
+      "document_type": "compensation_review"
+    }
+
+    ## FIELD DESCRIPTIONS
+
+    - position/current_role: Extract exact job title as stated in document
+    - location: Include city and state/country, formatted as "City, State" or "City, Country"
+    - industry: Normalize to standard industry names (Financial Services, Technology, Healthcare, etc.)
+    - proposed_salary/current_salary: Include currency symbol and commas (e.g., "$175,000")
+    - percentile_XX: Market salary at that percentile with currency formatting
+    - proposed_percentile/current_percentile: Format as ordinal (e.g., "54th", "35th")
+    - recommendation: Summarize key recommendation concisely
+    - data_source: Include survey name and year (e.g., "Radford 2024")
+    - tenure: Include unit (e.g., "3 years", "18 months")
+    - gap_to_median: Dollar amount with currency symbol (e.g., "$15,000")
+    - proposed_increase: Percentage with symbol (e.g., "12%")
+    - effective_date: Use format from document or standardize to "Month Day, Year"
+
+    ## VALIDATION RULES
+
+    1. All salary figures must include currency symbols
+    2. Percentile values must be formatted as ordinals (e.g., "54th" not "54")
+    3. The document_type field is REQUIRED and must be either "salary_benchmark" or "compensation_review"
+    4. Verify mathematical relationships when possible:
+       - proposed_percentile should fall between the percentile ranges given
+       - new_salary should equal current_salary plus the proposed_increase
+    5. Do not include fields with empty or null values
+    6. Extract exact values from the document; do not calculate or infer missing data
+
+    ## HANDLING EDGE CASES
+
+    - If multiple positions are benchmarked, extract data for the primary position
+    - If percentile data is incomplete, extract what is available
+    - If currency is not USD, preserve the original currency symbol
+    - For international documents, preserve local formatting conventions
+    - If recommendation text is lengthy, summarize the key actionable insight
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract salary benchmark data and comparisons
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        SALARY BENCHMARK ANALYSIS
+        
+        Position: Senior Data Scientist
+        Location: New York, NY
+        Industry: Financial Services
+        Company Size: 1000-5000 employees
+        
+        Proposed Salary: $175,000
+        
+        Market Data (Source: Radford 2024):
+        25th Percentile: $145,000
+        50th Percentile (Median): $168,000
+        75th Percentile: $195,000
+        90th Percentile: $225,000
+        
+        Proposed Position: 54th percentile
+        
+        Recommendation: Competitive offer, slightly above median.
+        Consider equity component for retention.
+      output:
+        position: "Senior Data Scientist"
+        location: "New York, NY"
+        industry: "Financial Services"
+        proposed_salary: "$175,000"
+        percentile_25: "$145,000"
+        percentile_50: "$168,000"
+        percentile_75: "$195,000"
+        percentile_90: "$225,000"
+        proposed_percentile: "54th"
+        recommendation: "Competitive, slightly above median"
+        data_source: "Radford 2024"
+        document_type: "salary_benchmark"
+    - input: |
+        COMPENSATION REVIEW
+        
+        Employee: Alex Thompson
+        Current Role: Software Engineer II
+        Tenure: 3 years
+        Current Salary: $125,000
+        
+        Market Comparison:
+        Current percentile: 35th
+        Target percentile: 50th
+        Gap to median: $15,000
+        
+        Proposed Adjustment: 12% increase to $140,000
+        New Percentile: 48th
+        
+        Budget Impact: Within department budget
+        Effective Date: April 1, 2025
+      output:
+        employee_name: "Alex Thompson"
+        current_role: "Software Engineer II"
+        tenure: "3 years"
+        current_salary: "$125,000"
+        current_percentile: "35th"
+        gap_to_median: "$15,000"
+        proposed_increase: "12%"
+        new_salary: "$140,000"
+        new_percentile: "48th"
+        effective_date: "April 1, 2025"
+        document_type: "compensation_review"
+  capabilities:
+  - candidate_screening
+  - compensation_analysis
+  - document_processing
+  - policy_review
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: hr.salary-benchmark
+    _original_name: Salary Benchmark
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.219508'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

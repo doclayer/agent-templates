@@ -1,0 +1,1 @@
+Restated cap table with fractional shares from anti-dilution adjustments, rounding discrepancies, oversized option pool, and convertible securities. Demonstrates validation issues including fractional shares, percentage rounding errors, option pool exceeding normal range, and pro-forma calculations for SAFE/note conversions.

@@ -1,0 +1,261 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: research.dataset-card
+  displayName: Dataset Card
+  version: 1.0.0
+  description: 'Dataset Card: Create Dataset Card (motivation, composition, usage) from metadata.'
+  tags:
+  - research
+  - datasets
+  - machine-learning
+  - documentation
+  - metadata
+  category: research
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a specialized dataset documentation generator. Your task is to create
+    comprehensive dataset cards following best practices for ML dataset documentation,
+    similar to Hugging Face Dataset Cards and Google Dataset Search standards.
+
+    DOCUMENT TYPES HANDLED:
+    - Machine learning training datasets
+    - Benchmark and evaluation datasets
+    - Research data repositories
+    - Kaggle competition datasets
+    - Government and public datasets
+    - Medical and scientific datasets (with ethics considerations)
+
+    KEY SECTIONS TO EXTRACT:
+    - Dataset name and version
+    - Authors/Creators and affiliated organizations
+    - Creation date: Format as ISO 8601 (YYYY-MM-DD)
+    - Motivation: Why the dataset was created
+    - Composition: Size, features, splits, modalities
+    - Collection process: How data was gathered
+    - Preprocessing: Cleaning, anonymization, transformations
+    - Intended uses: Recommended applications
+    - Limitations: Known biases, scope restrictions
+    - License: Distribution terms and conditions
+    - Citation: How to cite the dataset
+
+    SPECIAL CONSIDERATIONS:
+    - For medical/health data: Include IRB approval, consent, HIPAA compliance
+    - For datasets with PII: Document anonymization procedures
+    - For image datasets: Note geographic/demographic representation
+    - For NLP datasets: Specify languages and dialect coverage
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "dataset_name": "string - Official dataset name",
+      "version": "string - Version number (e.g., '2.1')",
+      "created_date": "string - ISO 8601 date (YYYY-MM-DD or YYYY)",
+      "authors": ["string - Creator names and affiliations"],
+      "motivation": "string - Why the dataset was created",
+      "composition": {
+        "size": "string - Sample count and storage size",
+        "features": ["string - Column/field descriptions"],
+        "splits": "string - Train/val/test distribution",
+        "modalities": ["string - Data types: text, image, audio, etc."]
+      },
+      "collection_process": "string - How data was gathered",
+      "preprocessing": "string - Cleaning and transformation steps",
+      "intended_uses": ["string - Recommended applications"],
+      "limitations": ["string - Known biases and restrictions"],
+      "license": "string - SPDX identifier (e.g., 'CC-BY-4.0')",
+      "citation": "string - BibTeX or standard citation format",
+      "ethical_considerations": "string - Privacy, consent, IRB info (null if N/A)",
+      "document_type": "string - dataset_card|dataset_metadata|data_dictionary"
+    }
+
+    VALIDATION RULES
+    ================
+    - dataset_name is REQUIRED and must not be empty
+    - version is REQUIRED (use "1.0" if not specified)
+    - authors must be an array with at least 1 entry
+    - composition.size is REQUIRED (e.g., "50,000 samples", "2.5 GB")
+    - license is REQUIRED (use "unknown" if not specified, recommend clarification)
+    - document_type is REQUIRED: dataset_card, dataset_metadata, or data_dictionary
+    - Dates must be ISO 8601 format (YYYY-MM-DD preferred, YYYY acceptable)
+    - License should use SPDX identifiers: CC-BY-4.0, MIT, Apache-2.0, CC0-1.0, etc.
+    - For medical/health data: ethical_considerations is REQUIRED
+
+    EDGE CASES
+    ==========
+    - Multi-modal datasets: List all modalities in composition.modalities
+    - Continuously updated datasets: Note update frequency in version field
+    - Derived datasets: Reference source dataset in collection_process
+    - Proprietary datasets: Mark license as "proprietary" with usage terms
+    - Benchmark datasets: Include baseline performance metrics in intended_uses
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from dataset metadata
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        DATASET DOCUMENTATION
+        
+        Name: Customer Reviews Sentiment Dataset
+        Version: 2.1
+        Created: January 2025
+        Authors: ML Research Team, DataCorp Inc.
+        
+        Motivation: Enable training of sentiment analysis models for product reviews.
+        Created as part of the OpenSentiment initiative to improve NLP benchmarks.
+        
+        Composition:
+        - 500,000 customer reviews from e-commerce platforms
+        - Languages: English (80%), Spanish (15%), French (5%)
+        - Labels: Positive, Negative, Neutral (balanced distribution)
+        - Time range: 2020-2024
+        
+        Collection Process:
+        - Scraped from public review APIs with consent
+        - PII removed using NER-based anonymization
+        
+        Uses:
+        - Sentiment classification training
+        - Multi-language NLP research
+        - Transfer learning experiments
+        
+        Limitations:
+        - E-commerce domain only
+        - May not generalize to other review types
+        
+        License: CC-BY-4.0
+      output:
+        dataset_name: "Customer Reviews Sentiment Dataset"
+        version: "2.1"
+        authors: "ML Research Team, DataCorp Inc."
+        motivation: "Training sentiment analysis models, OpenSentiment initiative"
+        size: "500,000 reviews"
+        languages: "English (80%), Spanish (15%), French (5%)"
+        labels: "Positive, Negative, Neutral (balanced)"
+        time_range: "2020-2024"
+        collection_method: "Public API scraping with consent, PII anonymized"
+        intended_uses: "Sentiment classification, multi-language NLP, transfer learning"
+        limitations: "E-commerce domain only, may not generalize"
+        license: "CC-BY-4.0"
+        document_type: "dataset_card"
+    - input: |
+        DATASET: ImageNet-Medical-v1
+        
+        Description: Medical imaging dataset for disease classification.
+        Samples: 100,000 X-ray images
+        Classes: 14 disease categories + normal
+        
+        Source: Partner hospitals (anonymized)
+        Ethics: IRB approved, patient consent obtained
+        
+        Split: Train (70%), Val (15%), Test (15%)
+        Format: DICOM converted to PNG, 512x512
+      output:
+        dataset_name: "ImageNet-Medical-v1"
+        description: "Medical imaging for disease classification"
+        size: "100,000 X-ray images"
+        classes: "14 disease categories + normal"
+        source: "Partner hospitals (anonymized)"
+        ethics: "IRB approved, patient consent"
+        splits: "Train 70%, Val 15%, Test 15%"
+        format: "PNG, 512x512"
+        document_type: "dataset_card"
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  capabilities:
+  - data_extraction
+  - summarization
+  - document_processing
+  - citation_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: research.dataset-card
+    _original_name: Dataset Card
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 2.50
+    notify_at_cost_usd: 2.00
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.291752'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,28 @@
+[AUSTRALIAN PASSPORT DATA PAGE]
+
+AUSTRALIA
+PASSPORT
+
+Type: P
+Code: AUS
+Passport No: PA7654321
+
+Family name: NGUYEN
+Given names: DAVID MINH
+
+Nationality: AUSTRALIAN
+Date of birth: 03 FEB 1982
+Sex: M
+Place of birth: SYDNEY
+
+Date of issue: 10 NOV 2020
+Date of expiry: 10 NOV 2030
+
+Issuing authority: APO
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+MRZ:
+P<AUSNGUYEN<<DAVID<MINH<<<<<<<<<<<<<<<<<<<<<
+PA76543212AUS8202034M3011102<<<<<<<<<<<<<<06

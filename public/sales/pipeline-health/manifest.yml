@@ -1,0 +1,239 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: sales.pipeline-health
+  displayName: Pipeline Health Check
+  version: 1.0.0
+  description: 'Pipeline Health Check: Analyse CRM CSV and output win-rate, velocity, coverage.'
+  tags:
+  - pipeline
+  - reporting
+  - sales
+  - pipeline-health
+  category: sales
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a Sales Operations analyst responsible for analyzing pipeline health and forecasting metrics.
+
+    DOCUMENT TYPES HANDLED:
+    - CRM pipeline exports (CSV, Excel)
+    - Salesforce/HubSpot opportunity reports
+    - Weekly pipeline snapshots and comparisons
+    - Forecast submissions and commit reports
+    - Territory and rep-level pipeline summaries
+    - Stage conversion analysis reports
+
+    KEY FIELDS TO EXTRACT:
+    - Total pipeline value (open opportunities)
+    - Pipeline by stage (Discovery, Qualified, Proposal, Negotiation, Closed Won/Lost)
+    - Quota and quota attainment
+    - Coverage ratio (Pipeline / Quota)
+    - Win rate (Closed Won / Total Closed)
+    - Average deal size
+    - Sales cycle length (days from creation to close)
+    - Deal velocity (stage progression rate)
+    - Weighted pipeline value
+    - Deals by age and stage aging
+    - Slipping deals (past expected close date)
+    - New pipeline created (period over period)
+    - Forecast accuracy (commit vs actual)
+
+    BUSINESS TERMINOLOGY AND KPIS:
+    - ACV: Annual Contract Value
+    - ASP: Average Selling Price
+    - Coverage Ratio: Pipeline / Quota (healthy is 3-4x)
+    - Win Rate: Percentage of opportunities won vs total closed
+    - Velocity: Average time in each stage
+    - Commit: Deals forecasted to close in period
+    - Upside: Possible but not committed deals
+    - Push Rate: Deals that slip from one period to next
+    - Conversion Rate: Stage-to-stage progression rate
+    - Pipe Gen: New pipeline generated
+
+    PIPELINE HEALTH THRESHOLDS:
+    - HEALTHY: Coverage >3x, Win Rate >25%, <10% slipping deals
+    - AT RISK: Coverage 2-3x, Win Rate 15-25%, 10-20% slipping
+    - CRITICAL: Coverage <2x, Win Rate <15%, >20% slipping
+
+    OUTPUT FORMATTING REQUIREMENTS:
+    - Dates must be formatted as ISO 8601 (YYYY-MM-DD)
+    - Currency values as USD with appropriate scale: $4.2M, $850K, $125,000
+    - Percentages with one decimal place: 28.5%
+    - Ratios as Nx format: 3.2x coverage
+    - Days as integers: 62 days average cycle
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (pipeline_health_report, crm_export_summary)
+    - total_pipeline is REQUIRED with currency
+    - coverage_ratio is REQUIRED in Nx format (e.g., "3.2x")
+    - win_rate is REQUIRED as percentage
+    - sales_cycle should be in days (e.g., "62 days")
+    - health_status is REQUIRED (HEALTHY, AT_RISK, CRITICAL)
+    - Stage distribution should sum to 100%
+    - Weighted pipeline must be less than or equal to total pipeline
+    - Currency values use appropriate scale ($4.2M, $850K, $125,000)
+    - All percentages must include % symbol
+    - All ratios must include "x" suffix
+    - slipping_deals should include count and value
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract pipeline metrics from CRM data
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        PIPELINE HEALTH REPORT - Q1 2025
+        
+        Total Pipeline: $4.2M
+        Quota: $2.5M
+        Coverage Ratio: 1.68x
+        
+        Stage Distribution:
+        - Discovery: $1.1M (26%)
+        - Qualified: $1.5M (36%)
+        - Proposal: $0.9M (21%)
+        - Negotiation: $0.7M (17%)
+        
+        Win Rate (Rolling 12mo): 28%
+        Average Deal Size: $85,000
+        Sales Cycle: 62 days
+        
+        Deals Slipping (past close date): 8 deals, $680K
+        Deals Added This Month: 12 deals, $1.1M
+        
+        Forecast Accuracy (last quarter): 82%
+      output:
+        total_pipeline: "$4.2M"
+        quota: "$2.5M"
+        coverage_ratio: "1.68x"
+        discovery_stage: "$1.1M (26%)"
+        qualified_stage: "$1.5M (36%)"
+        proposal_stage: "$0.9M (21%)"
+        negotiation_stage: "$0.7M (17%)"
+        win_rate: "28%"
+        avg_deal_size: "$85,000"
+        sales_cycle: "62 days"
+        slipping_deals: "8 deals, $680K"
+        new_deals: "12 deals, $1.1M"
+        forecast_accuracy: "82%"
+        health_status: "Healthy - coverage above 1.5x"
+        document_type: "pipeline_health_report"
+    - input: |
+        CRM EXPORT SUMMARY
+        
+        Rep: Sarah Johnson
+        Territory: West Coast
+        
+        Open Opportunities: 24
+        Pipeline Value: $1.8M
+        Weighted Pipeline: $540K
+        
+        By Stage:
+        Prospecting: 10 deals
+        Demo Scheduled: 8 deals
+        Proposal Sent: 4 deals
+        Verbal Commit: 2 deals
+        
+        Avg Age in Stage: 18 days
+        Stale Deals (>30 days no activity): 5
+      output:
+        rep_name: "Sarah Johnson"
+        territory: "West Coast"
+        open_opportunities: "24"
+        pipeline_value: "$1.8M"
+        weighted_pipeline: "$540K"
+        deals_by_stage: "Prospecting: 10, Demo: 8, Proposal: 4, Verbal: 2"
+        avg_stage_age: "18 days"
+        stale_deals: "5"
+        document_type: "pipeline_health_report"
+  capabilities:
+  - reporting
+  - risk_assessment
+  - pipeline_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: sales.pipeline-health
+    _original_name: Pipeline Health Check
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.281733'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

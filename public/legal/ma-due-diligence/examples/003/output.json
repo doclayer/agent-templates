@@ -1,0 +1,225 @@
+{
+  "document_type": "joint_venture_agreement",
+  "parties": [
+    "Meridian Technologies Corporation (50% - US)",
+    "Quantum Dynamics Holdings Ltd. (50% - UK)"
+  ],
+  "effective_date": "2024-03-15",
+  "deal_value": "$400,000,000 total JV value ($200M per party contribution)",
+  "change_of_control": {
+    "present": true,
+    "clause_text": "Section 3.4 Non-Affected Party Rights Upon Change of Control. Upon receipt of a CoC Notice, or upon a Change of Control occurring without proper notice, the Non-Affected Party shall have the following rights: (a) Consent Right: The right to consent to or withhold consent from the continuation of this Agreement following the Change of Control. Such consent may be withheld in the Non-Affected Party's sole and absolute discretion...",
+    "triggers": [
+      "Acquisition of more than 35% voting securities by non-Permitted Holder",
+      "Merger/consolidation where existing shareholders retain less than 50%",
+      "Sale of all or substantially all assets",
+      "Board composition change (majority no longer original directors or successors)",
+      "Any transaction resulting in change of ultimate controlling persons"
+    ],
+    "consequence": "Multiple severe consequences including: automatic termination if to Restricted Entity; put/call rights at premium/discount; IP reversion rights; 25% interest forfeiture",
+    "mitigation": "Permitted Holder exceptions; 120-day advance notice; consent process with defined criteria",
+    "consent_standard": "Sole and absolute discretion with specified objective criteria",
+    "risk_level": "critical",
+    "deal_blocker": true
+  },
+  "consent_requirements": [
+    {
+      "type": "change_of_control_consent",
+      "from_party": "Non-Affected JV Partner",
+      "standard": "Sole and absolute discretion with objective criteria",
+      "restrictions": [
+        "Automatic rejection if acquirer is Restricted Entity",
+        "Discretionary rejection if acquirer is direct competitor",
+        "Discretionary rejection if acquirer has export control/sanctions history",
+        "IP protection assurances required"
+      ]
+    },
+    {
+      "type": "transfer_consent",
+      "from_party": "Other JV Partner",
+      "standard": "Sole discretion",
+      "restrictions": [
+        "No transfer of any portion of membership interest without consent",
+        "Applies to sales, pledges, encumbrances, and gifts"
+      ]
+    },
+    {
+      "type": "ip_consent",
+      "from_party": "Both Parties",
+      "standard": "Prior written consent of both parties",
+      "restrictions": [
+        "No sublicensing of Background IP or Foreground IP",
+        "No assignment or transfer without dual consent"
+      ]
+    },
+    {
+      "type": "supermajority_board_consent",
+      "from_party": "Board of Managers (5 of 6 including 2 from each party)",
+      "standard": "Supermajority vote",
+      "restrictions": [
+        "Annual budgets over $25M",
+        "Contracts over $10M",
+        "Asset transactions over $15M",
+        "CEO/CFO appointments"
+      ]
+    },
+    {
+      "type": "cfius_approval",
+      "from_party": "Committee on Foreign Investment in the United States",
+      "standard": "Government regulatory approval",
+      "restrictions": [
+        "Required for JV formation",
+        "Required for any Change of Control of either Party"
+      ]
+    }
+  ],
+  "key_terms": {
+    "exclusivity": {
+      "present": true,
+      "scope": "Quantum semiconductor development, manufacture, and commercialization",
+      "duration": "Term of agreement plus 3 years post-termination for non-compete",
+      "breach_penalty": "$25,000,000 liquidated damages plus 30% discount call option"
+    },
+    "minimum_purchase": {
+      "amount": "N/A",
+      "shortfall_penalty": "N/A"
+    },
+    "term": {
+      "initial_term": "10 years",
+      "renewal": "Automatic 5-year renewals",
+      "notice_for_non_renewal": "24 months"
+    },
+    "termination_fee": {
+      "amount": "$50,000,000 plus present value of 5 years projected distributions plus 25% interest forfeiture",
+      "trigger": "Change of Control to Restricted Entity, CoC without notice, or failure to obtain consent"
+    }
+  },
+  "representations_warranties": [
+    "Full power and authority to enter into agreement",
+    "No conflicting agreements",
+    "Not currently subject to Change of Control transaction",
+    "No pending government export control or sanctions investigations",
+    "Contributed IP does not infringe third party rights",
+    "Quantum: disclosure of foreign subsidies received (EU FSR compliance)"
+  ],
+  "conditions_precedent": [
+    "CFIUS approval for JV formation",
+    "Export control compliance program implementation"
+  ],
+  "mac_clause": {
+    "present": false,
+    "triggers": [],
+    "consequences": []
+  },
+  "non_compete_provisions": [
+    {
+      "duration": "Term plus 3 years post-termination",
+      "scope": "Development, manufacture, commercialization of quantum semiconductor products; employee/customer solicitation",
+      "geographic_area": "Worldwide (implied)",
+      "carve_outs": "Pre-existing activities in Exhibit A; <5% passive investments; Board-approved activities"
+    }
+  ],
+  "risk_flags": [
+    {
+      "type": "change_of_control",
+      "severity": "critical",
+      "description": "35% threshold lower than typical 50%; automatic termination for Restricted Entity CoC; sole discretion consent with 120-day notice requirement"
+    },
+    {
+      "type": "automatic_termination",
+      "severity": "critical",
+      "description": "JV automatically terminates on CoC to Restricted Entity, CoC without proper notice, or failure to obtain consent within 60 days"
+    },
+    {
+      "type": "ip_reversion",
+      "severity": "critical",
+      "description": "Non-Affected Party can terminate all Background IP licenses within 180 days of CoC, potentially destroying JV value"
+    },
+    {
+      "type": "restricted_entity_definition",
+      "severity": "critical",
+      "description": "Broad definition includes China, Russia, sanctioned countries, Entity List companies, and up to 10 designated strategic competitors per party"
+    },
+    {
+      "type": "supermajority_governance",
+      "severity": "high",
+      "description": "Most significant decisions require 5 of 6 board members including 2 from each party, creating deadlock risk"
+    },
+    {
+      "type": "put_call_mechanism",
+      "severity": "high",
+      "description": "Non-Affected Party has put right at FMV + 20% premium or call right at FMV - 10% discount upon CoC"
+    },
+    {
+      "type": "interest_forfeiture",
+      "severity": "high",
+      "description": "Party causing termination event forfeits 25% of membership interest to other party"
+    },
+    {
+      "type": "cfius_requirement",
+      "severity": "high",
+      "description": "CFIUS review required for JV formation and any CoC, creating regulatory uncertainty and timeline risk"
+    },
+    {
+      "type": "deadlock_buyout",
+      "severity": "high",
+      "description": "Unresolved Board deadlock after 60+ days triggers buy-sell procedure that could force exit"
+    },
+    {
+      "type": "non_compete",
+      "severity": "medium",
+      "description": "Three-year post-termination non-compete in quantum semiconductor market limits future strategic options"
+    },
+    {
+      "type": "long_term",
+      "severity": "medium",
+      "description": "10-year initial term with 24-month non-renewal notice creates long-duration commitment"
+    },
+    {
+      "type": "export_controls",
+      "severity": "medium",
+      "description": "Technologies may be subject to EAR and ITAR, requiring compliance infrastructure and limiting transfer options"
+    }
+  ],
+  "deal_blockers": [
+    {
+      "type": "restricted_entity_prohibition",
+      "description": "Automatic JV termination if acquirer of either Party is a Restricted Entity, including broad definition covering China-nexus entities, sanctioned parties, and designated competitors",
+      "financial_impact": "$50M liquidated damages plus forfeiture of 25% interest (up to $50M additional) plus lost JV value",
+      "recommendation": "Obtain legal opinion on Restricted Entity definition applicability to potential acquirers; negotiate narrower definition or white-list specific approved entities"
+    },
+    {
+      "type": "dual_consent_requirement",
+      "description": "Both JV partner consent and CFIUS approval required for any CoC; partner has sole discretion to withhold consent based on competitor status or national security concerns",
+      "financial_impact": "Put right at 20% premium could require $120M+ payout; loss of critical JV revenue and IP access",
+      "recommendation": "Engage JV partner early to negotiate CoC consent pre-signing; begin informal CFIUS engagement; include CoC consent as closing condition"
+    },
+    {
+      "type": "ip_reversion_right",
+      "description": "Non-Affected Party can terminate all Background IP licenses within 180 days of CoC, potentially rendering JV products unmarketable",
+      "financial_impact": "Complete loss of JV product revenue and potential third-party liability for products in market",
+      "recommendation": "Negotiate irrevocable IP licenses or extended wind-down period; include IP continuity in consent negotiations"
+    },
+    {
+      "type": "supermajority_deadlock",
+      "description": "50/50 JV with supermajority governance requirements (5 of 6 votes) and ultimate buy-sell deadlock mechanism",
+      "financial_impact": "Acquirer could be forced into buy-sell procedure without control over timing or exit price",
+      "recommendation": "Negotiate governance modifications as condition to consent; consider acquiring controlling stake through negotiated buyout of other party's interest"
+    }
+  ],
+  "overall_risk_level": "critical",
+  "recommendations": [
+    "Engage both JV partner and CFIUS counsel immediately given dual consent requirements",
+    "Commission detailed Restricted Entity analysis for all potential acquirer structures and investors",
+    "Negotiate pre-signing commitment from JV partner regarding CoC consent standards",
+    "Include CoC consent and CFIUS approval as express closing conditions in acquisition agreement",
+    "Evaluate whether acquirer's investor base or business activities trigger competitor designation",
+    "Negotiate amendment to governance provisions to reduce deadlock risk post-acquisition",
+    "Assess IP reversion impact on JV product portfolio and negotiate wind-down protections",
+    "Include seller indemnification for all damages arising from JV CoC provisions",
+    "Consider purchase price adjustment reflecting put option premium exposure",
+    "Evaluate strategic alternatives including full JV buyout to eliminate partner consent requirement",
+    "Review export control classification of JV technologies and assess acquirer's ITAR/EAR compliance capabilities",
+    "Engage UK government relations counsel regarding Quantum's Permitted Holder provisions"
+  ]
+}

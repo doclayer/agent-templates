@@ -1,0 +1,2 @@
+Invoice #INV-001 from TechCorp Inc. dated January 1, 2025. Services: Software Development. Amount: $5,000.00.
+Due: February 1, 2025. PO: PO-2025-001.

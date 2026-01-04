@@ -1,0 +1,1 @@
+New York driver license with organ donor and veteran designations. Tests extraction of state-specific metadata and special designations from US driver licenses.

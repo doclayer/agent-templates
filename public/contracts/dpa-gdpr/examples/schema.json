@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DPA GDPR Flags",
+  "description": "DPA GDPR Flags: Check if Data Processing Agreement meets GDPR requirements (sub-processing, breach notice, SCCs).",
+  "type": "object",
+  "properties": {
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parties"
+    },
+    "personal_data": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Personal data"
+    },
+    "processing_purposes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Processing purposes"
+    },
+    "sub_processors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Sub processors"
+    },
+    "sub_processor_consent": {
+      "type": "string",
+      "description": "Sub processor consent"
+    },
+    "breach_notification": {
+      "type": "string",
+      "description": "Breach notification"
+    },
+    "sccs_included": {
+      "type": "boolean",
+      "description": "Sccs included"
+    },
+    "data_retention": {
+      "type": "string",
+      "description": "Data retention"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "article_28_compliance": {
+      "type": "boolean",
+      "description": "Article 28 compliance"
+    },
+    "dpo_appointed": {
+      "type": "boolean",
+      "description": "Dpo appointed"
+    },
+    "pia_completed": {
+      "type": "boolean",
+      "description": "Pia completed"
+    },
+    "right_to_be_forgotten": {
+      "type": "boolean",
+      "description": "Right to be forgotten"
+    },
+    "data_portability": {
+      "type": "boolean",
+      "description": "Data portability"
+    },
+    "cross_border_transfers": {
+      "type": "string",
+      "description": "Cross border transfers"
+    },
+    "consent_mechanism": {
+      "type": "string",
+      "description": "Consent mechanism"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

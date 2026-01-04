@@ -1,0 +1,234 @@
+{
+  "document_type": "esis",
+  "version": "2024",
+  "issue_date": "2024-10-25",
+  "borrowers": [
+    {
+      "name": "Andrzej KOWALSKI",
+      "role": "primary_borrower"
+    },
+    {
+      "name": "Marta KOWALSKA",
+      "role": "co_borrower"
+    }
+  ],
+  "is_foreign_currency_loan": true,
+  "currency_mismatch": {
+    "loan_currency": "CHF",
+    "payment_currency": "PLN",
+    "income_currency": "PLN",
+    "exchange_rate_at_issue": "4.70",
+    "currency_warning_provided": true
+  },
+  "lender": {
+    "name": "mBank S.A.",
+    "address": "ul. Prosta 18, 00-850 Warsaw, Poland",
+    "telephone": "+48 22 555 1234",
+    "email": "kredyty@mbank.pl",
+    "regulatory_authority": "Komisja Nadzoru Finansowego (KNF)",
+    "registration_number": "PL-KRS-0000025237"
+  },
+  "credit_intermediary": {
+    "name": "Expander Advisors Sp. z o.o.",
+    "address": "ul. Pulawska 2, 02-566 Warsaw",
+    "registration_number": "RPU-12345",
+    "commission": "1.5% of loan amount",
+    "commission_paid_by": "lender"
+  },
+  "loan_details": {
+    "type": "Foreign Currency Mortgage Loan",
+    "purpose": "Purchase of residential property",
+    "loan_amount_chf": "350000.00",
+    "loan_amount_pln_equivalent": "1645000.00",
+    "loan_term_months": "360",
+    "loan_term_years": "30",
+    "start_date": "2024-12-01",
+    "maturity_date": "2054-12-01",
+    "interest_rate_type": "variable",
+    "current_interest_rate": "2.45",
+    "reference_rate": "SARON 3-month",
+    "current_reference_rate": "1.70",
+    "margin": "0.75",
+    "rate_adjustment_frequency": "quarterly",
+    "repayment_type": "annuity",
+    "monthly_payment_chf": "1371.80",
+    "monthly_payment_pln_equivalent": "6447.46"
+  },
+  "total_amounts": {
+    "total_payable_chf": "493847.00",
+    "total_payable_pln_equivalent": "2321080.00",
+    "note": "PLN equivalent assumes constant exchange rate"
+  },
+  "aprc": {
+    "rate": "3.28",
+    "includes": [
+      "Nominal interest rate: 2.45%",
+      "Arrangement fee: CHF 3,500.00",
+      "Currency conversion spread: 0.5% per transaction",
+      "Valuation fee: PLN 1,200.00",
+      "Land registry fees: PLN 1,800.00",
+      "Notary fees: PLN 4,500.00",
+      "Mortgage tax (PCC): PLN 3,290.00"
+    ],
+    "excludes": [
+      "Property insurance: approx. PLN 250.00/month",
+      "Life insurance: approx. PLN 180.00/month",
+      "Currency conversion costs for each payment"
+    ]
+  },
+  "currency_risk_illustration": {
+    "scenarios": [
+      {
+        "exchange_rate": "4.00",
+        "description": "CHF weak",
+        "monthly_payment_pln": "5487.20",
+        "change_percent": "-14.9"
+      },
+      {
+        "exchange_rate": "4.70",
+        "description": "current",
+        "monthly_payment_pln": "6447.46",
+        "change_percent": "0"
+      },
+      {
+        "exchange_rate": "5.00",
+        "description": "+6.4%",
+        "monthly_payment_pln": "6859.00",
+        "change_percent": "+6.4"
+      },
+      {
+        "exchange_rate": "5.50",
+        "description": "+17.0%",
+        "monthly_payment_pln": "7544.90",
+        "change_percent": "+17.0"
+      },
+      {
+        "exchange_rate": "6.00",
+        "description": "+27.7%",
+        "monthly_payment_pln": "8230.80",
+        "change_percent": "+27.7"
+      },
+      {
+        "exchange_rate": "6.50",
+        "description": "+38.3%",
+        "monthly_payment_pln": "8916.70",
+        "change_percent": "+38.3"
+      }
+    ],
+    "historical_range": {
+      "low": "3.20",
+      "high": "4.85",
+      "period": "10 years"
+    },
+    "historical_event_noted": "January 2015 - CHF appreciated 20% in one day after SNB removed EUR/CHF floor"
+  },
+  "security_and_conditions": {
+    "mortgage_type": "First-ranking mortgage (hipoteka)",
+    "insurance_required": {
+      "property": true,
+      "life": true
+    },
+    "guarantor_required": true
+  },
+  "guarantor": {
+    "name": "Tomasz KOWALSKI",
+    "relationship": "Father of Andrzej KOWALSKI",
+    "address": "ul. Kwiatowa 12, 02-785 Warsaw",
+    "annual_income_pln": "180000.00",
+    "income_sources": "pension and rental income",
+    "existing_debt_pln": "0.00",
+    "real_property_value_pln": "850000.00",
+    "property_encumbered": false,
+    "guarantee_type": "Joint and several liability (porecczenie cywilne)",
+    "guarantee_duration": "Until full repayment",
+    "guarantee_scope": "100% of outstanding principal, interest, and costs",
+    "guarantor_rights": "Subrogation upon payment",
+    "guarantor_warning_provided": true
+  },
+  "stress_tests": {
+    "interest_rate_stress": {
+      "rate_tested": "6.00",
+      "result": "passed"
+    },
+    "currency_stress": {
+      "exchange_rate_tested": "5.50",
+      "result": "passed_with_guarantor"
+    },
+    "combined_stress": {
+      "result": "requires_guarantor"
+    }
+  },
+  "early_repayment": {
+    "allowed": true,
+    "minimum_amount_chf": "5000.00",
+    "currency_conversion_applies": true,
+    "conversion_spread": "0.5",
+    "penalty_first_36_months": "3% of amount repaid",
+    "penalty_after_36_months": "none"
+  },
+  "flexible_features": {
+    "overpayments": {
+      "allowed": true,
+      "penalty_free_after_months": 36
+    },
+    "payment_holidays": {
+      "available_after_months": 24,
+      "maximum_months": 3,
+      "interest_accrues": true
+    },
+    "currency_conversion_option": {
+      "available": true,
+      "available_after_months": 60,
+      "target_currency": "PLN",
+      "new_reference_rate": "PLN WIBOR",
+      "conversion_fee": "0.25% of remaining balance"
+    }
+  },
+  "property": {
+    "address": "ul. Sloneczna 42/15, 02-956 Warsaw, Poland",
+    "type": "Apartment (Lokal mieszkalny)",
+    "size_sqm": "85",
+    "year_built": "2022",
+    "land_register": "WA1M/00456789/1",
+    "market_value_pln": "1950000.00",
+    "market_value_chf_equivalent": "414893.62",
+    "ltv_percent": "84.4"
+  },
+  "borrower_income": {
+    "combined_monthly_income_pln": "32000.00",
+    "borrower_1_income_pln": "18000.00",
+    "borrower_1_sector": "IT sector",
+    "borrower_2_income_pln": "14000.00",
+    "borrower_2_sector": "banking sector",
+    "income_currency": "PLN",
+    "dti_current_rate": "20.15",
+    "dti_stress_scenario": "23.58"
+  },
+  "late_payment_consequences": {
+    "late_fee_pln": "50.00",
+    "default_interest_rate": "12.25",
+    "days_to_acceleration": 90,
+    "guarantor_immediately_liable": true,
+    "enforcement_possible": true
+  },
+  "regulatory_authority": {
+    "name": "Komisja Nadzoru Finansowego (KNF)",
+    "address": "Plac Powstancow Warszawy 1, 00-030 Warsaw, Poland"
+  },
+  "disclosures_signed": {
+    "esis_acknowledgment": true,
+    "currency_risk_disclosure": true,
+    "guarantor_acknowledgment": true
+  },
+  "withdrawal_right": {
+    "period_days": 14,
+    "starts_upon": "signing"
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "currency_risk_disclosed": true,
+    "guarantor_information_complete": true,
+    "stress_tests_documented": true,
+    "aprc_calculated": true
+  }
+}

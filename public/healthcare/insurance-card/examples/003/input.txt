@@ -1,0 +1,151 @@
+===============================================================================
+                         MEDICARE CARD
+                    WITH MULTIPLE COVERAGE LAYERS
+===============================================================================
+
+[Card is worn, some text partially faded]
+
+-------------------------------------------------------------------------------
+                         MEDICARE CARD (RED/WHITE/BLUE)
+-------------------------------------------------------------------------------
+
+MEDICARE                                      HEALTH INSURANCE
+[ILLEGIBLE - water damage on corner]
+
+NAME OF BENEFICIARY:
+THOMPSON, WILLIAM                              [Faded text - middle name unclear]
+                                              [Possibly JAMES or JOHN]
+
+MEDICARE CLAIM NUMBER:
+1XY2-AB3-CD45
+
+IS ENTITLED TO:                        EFFECTIVE DATE:
+HOSPITAL (PART A)                      01-01-2020
+MEDICAL  (PART B)                      01-01-2020
+
+[CMS Logo - partially visible]
+
+-------------------------------------------------------------------------------
+                    MEDICARE ADVANTAGE PLAN (PART C)
+                    ** PRIMARY FOR MEDICAL SERVICES **
+-------------------------------------------------------------------------------
+
+                         [HUMANA LOGO]
+                    HUMANA GOLD PLUS HMO (H-SNP)
+
+Member Name:          THOMPSON, WILLIAM J
+Member ID:           H1234-567-890123
+Group:               DUAL-SNP-2024
+PCP:                 Dr. Maria Santos, MD
+                     [Handwritten note: "Changed to Dr. Lee 09/2024"]
+PCP Phone:           (555) [ILLEGIBLE - worn]
+
+Plan Type:           HMO - Special Needs Plan (Dual Eligible)
+Effective Date:      01/01/2024
+Previous Plan:       [Sticker covering] Was Aetna 2023
+
+-------------------------------------------------------------------------------
+                              FRONT OF CARD
+-------------------------------------------------------------------------------
+
+IN-NETWORK COPAYS:                    [Some text worn/faded]
+  PCP Visit:              $0
+  Specialist:             $0           ** REQUIRES REFERRAL **
+  Urgent Care:            $0
+  Emergency Room:         $0           (waived if admitted)
+  Inpatient Hospital:     $0/day       Days 1-5; $[ILLEGIBLE]/day 6+
+
+PRESCRIPTIONS (Rx):
+  See separate Part D card
+
+TRANSPORTATION:                       [Humana logo]
+  24 one-way trips included
+  Call: 1-800-555-RIDE
+
+-------------------------------------------------------------------------------
+                              BACK OF CARD
+-------------------------------------------------------------------------------
+
+                    ** DUAL ELIGIBLE - SPECIAL NEEDS PLAN **
+        This member has both Medicare and Medicaid coverage
+
+MEDICAID STATE:          FLORIDA
+MEDICAID ID:            123456789012
+MEDICAID MCO:           STAYWELL (WellCare)
+QMB STATUS:             Yes (Qualified Medicare Beneficiary)
+
+COST SHARING:           $0 for most services
+                        Medicaid pays Medicare cost-sharing
+
+-------------------------------------------------------------------------------
+
+PHARMACY BENEFITS (Part D - MAPD)
+---------------------------------
+RxBIN:      [Sticker placed over - partially visible: 0047??]
+RxPCN:      [ILLEGIBLE]
+RxGrp:      HUM[REST ILLEGIBLE]
+RxID:       Same as Member ID
+
+Formulary:  Humana Premier Rx (PDP)
+LIS Level:  100% (Full Low Income Subsidy)
+
+Copays with LIS:
+  Tier 1 (Generic):        $0
+  Tier 2 (Preferred):      $0
+  Tier 3+:                 $0
+  [Handwritten: "No copays due to LIS"]
+
+-------------------------------------------------------------------------------
+
+CLAIMS/CONTACT INFORMATION
+--------------------------
+
+Member Services:         1-800-555-4839
+TTY/TDD:                1-800-555-4840
+Provider Services:      1-800-555-4841
+
+Medicaid Questions:     1-800-555-1234 (FL Medicaid)
+                        StayWell: 1-866-555-5678
+
+Prior Authorization:    1-800-555-4850
+Behavioral Health:      Beacon Health: 1-800-555-9900
+Dental (Bundled):       DentaQuest: 1-800-555-3333
+Vision (Bundled):       EyeMed: 1-800-555-4444
+
+Website:  www.humana.com/medicare
+App:      MyHumana
+
+Claims Address:
+Humana Medicare Claims
+P.O. Box [ILLEGIBLE - water damage]
+Louisville, KY [ZIP ILLEGIBLE]
+
+PAYER ID: 61101
+
+-------------------------------------------------------------------------------
+
+IMPORTANT NOTICES:
+- Must use in-network providers (HMO)
+- PCP referral required for specialists
+- Emergency services covered anywhere
+- Transportation benefit - schedule 48 hrs in advance
+- Meal benefit: 28 meals post-discharge
+
+OUT-OF-AREA COVERAGE:
+Emergency and urgent care only
+Call member services within 24 hours
+
+[Additional handwritten notes on back of card - mostly illegible]
+"New PCP - Dr. Lee"
+"Auth needed for MRI"
+"SNF auth# [scribbled numbers]"
+
+-------------------------------------------------------------------------------
+
+[Small print at bottom - partially worn:]
+Humana Gold Plus HMO is a Health Plan with a Medicare contract and
+a contract with the State [REST ILLEGIBLE - worn text]
+
+H1234_DisclaimerNotice_C
+
+===============================================================================

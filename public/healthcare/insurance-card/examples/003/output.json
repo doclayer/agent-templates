@@ -1,0 +1,185 @@
+{
+  "document_type": "insurance_card",
+  "card_side": "both",
+  "card_condition": "Worn with water damage, some fields illegible",
+
+  "insurance_company": {
+    "name": "Humana",
+    "logo_identified": true,
+    "parent_company": "Humana Inc.",
+    "plan_administrator": null,
+    "medicare_advantage_plan": true
+  },
+
+  "plan_info": {
+    "plan_name": "Humana Gold Plus HMO (H-SNP)",
+    "plan_type": "HMO - Special Needs Plan (Dual Eligible)",
+    "group_number": "DUAL-SNP-2024",
+    "group_name": null,
+    "plan_id": "H1234",
+    "network": "HMO - In-network only",
+    "effective_date": "2024-01-01",
+    "termination_date": null,
+    "previous_plan": "Aetna (2023) - sticker covering details"
+  },
+
+  "member_info": {
+    "member_id": "H1234-567-890123",
+    "member_name": "Thompson, William J",
+    "name_note": "Middle name unclear - possibly James or John (faded)",
+    "relationship": "subscriber",
+    "date_of_birth": null,
+    "suffix": null
+  },
+
+  "subscriber_info": {
+    "subscriber_id": "H1234-567-890123",
+    "subscriber_name": "Thompson, William J",
+    "ssn_last_4": null
+  },
+
+  "medicare_specific": {
+    "medicare_number": "1XY2-AB3-CD45",
+    "mbi_format_valid": true,
+    "part_a_effective": "2020-01-01",
+    "part_b_effective": "2020-01-01",
+    "part_c_plan": "Humana Gold Plus HMO (H-SNP)",
+    "part_d_plan": "Humana Premier Rx (PDP) - included in MAPD",
+    "part_d_rxbin": "0047?? (partially visible - sticker covering)",
+    "part_d_rxpcn": "[ILLEGIBLE]",
+    "part_d_group": "HUM[REST ILLEGIBLE]",
+    "lics": "100% (Full Low Income Subsidy)"
+  },
+
+  "medicaid_specific": {
+    "state": "Florida",
+    "medicaid_id": "123456789012",
+    "mco_name": "StayWell (WellCare)",
+    "aid_category": null,
+    "share_of_cost": null,
+    "qmb_status": true,
+    "qmb_note": "Qualified Medicare Beneficiary - Medicaid pays Medicare cost-sharing"
+  },
+
+  "dual_eligible_info": {
+    "is_dual_eligible": true,
+    "snp_type": "D-SNP (Dual Special Needs Plan)",
+    "full_dual": true,
+    "cost_sharing_responsibility": "Medicaid pays Medicare cost-sharing"
+  },
+
+  "coverage_details": {
+    "medical_coverage": true,
+    "pharmacy_coverage": true,
+    "dental_coverage": true,
+    "dental_provider": "DentaQuest",
+    "vision_coverage": true,
+    "vision_provider": "EyeMed",
+    "mental_health_coverage": true,
+    "mental_health_provider": "Beacon Health",
+    "transportation_benefit": true,
+    "transportation_details": "24 one-way trips included",
+    "meal_benefit": true,
+    "meal_details": "28 meals post-discharge"
+  },
+
+  "copay_info": {
+    "office_visit": "$0",
+    "specialist": "$0",
+    "specialist_note": "Requires referral",
+    "urgent_care": "$0",
+    "emergency_room": "$0 (waived if admitted)",
+    "inpatient_hospital": "$0/day days 1-5; $[ILLEGIBLE]/day 6+",
+    "rx_generic": "$0 (LIS)",
+    "rx_preferred_brand": "$0 (LIS)",
+    "rx_non_preferred": "$0 (LIS)",
+    "rx_specialty": "$0 (LIS)",
+    "lis_note": "No copays due to Low Income Subsidy (LIS)"
+  },
+
+  "pharmacy_benefit": {
+    "rxbin": "0047?? (partially visible)",
+    "rxpcn": "[ILLEGIBLE]",
+    "rxgroup": "HUM[REST ILLEGIBLE]",
+    "rxid": "Same as Member ID - H1234-567-890123",
+    "pbm_name": null,
+    "formulary": "Humana Premier Rx (PDP)",
+    "lis_level": "100%"
+  },
+
+  "primary_care": {
+    "pcp_required": true,
+    "pcp_name": "Dr. Maria Santos, MD",
+    "pcp_name_updated": "Dr. Lee (changed 09/2024 per handwritten note)",
+    "pcp_phone": "(555) [ILLEGIBLE - worn]",
+    "referral_required": true
+  },
+
+  "claims_info": {
+    "claims_address": "Humana Medicare Claims, P.O. Box [ILLEGIBLE], Louisville, KY [ZIP ILLEGIBLE]",
+    "payer_id": "61101",
+    "claims_phone": null
+  },
+
+  "contact_info": {
+    "member_services_phone": "1-800-555-4839",
+    "tty_tdd": "1-800-555-4840",
+    "provider_services_phone": "1-800-555-4841",
+    "nurse_line": null,
+    "mental_health_phone": "1-800-555-9900 (Beacon Health)",
+    "dental_phone": "1-800-555-3333 (DentaQuest)",
+    "vision_phone": "1-800-555-4444 (EyeMed)",
+    "transportation_phone": "1-800-555-RIDE",
+    "medicaid_phone": "1-800-555-1234 (FL Medicaid)",
+    "medicaid_mco_phone": "1-866-555-5678 (StayWell)",
+    "website": "www.humana.com/medicare",
+    "app_name": "MyHumana"
+  },
+
+  "authorization_requirements": {
+    "preauth_phone": "1-800-555-4850",
+    "preauth_required": "Specialist visits, advanced imaging (per handwritten note: 'Auth needed for MRI')",
+    "referral_required": true,
+    "snf_auth_noted": "Auth number noted on card (illegible)"
+  },
+
+  "out_of_area_coverage": {
+    "covered_services": "Emergency and urgent care only",
+    "notification_required": "Call member services within 24 hours"
+  },
+
+  "handwritten_annotations": [
+    "Changed to Dr. Lee 09/2024",
+    "New PCP - Dr. Lee",
+    "Auth needed for MRI",
+    "SNF auth# [scribbled numbers - illegible]"
+  ],
+
+  "illegible_fields": [
+    "Medicare card corner - water damage",
+    "Middle name on Medicare card - faded",
+    "PCP phone number - worn",
+    "RxBIN - sticker partially covering",
+    "RxPCN - illegible",
+    "RxGrp - partially illegible",
+    "Inpatient copay for days 6+ - illegible",
+    "Claims P.O. Box - water damage",
+    "Claims ZIP code - illegible"
+  ],
+
+  "network_identifiers": {
+    "blue_cross_prefix": null,
+    "suitcase_logo": false,
+    "national_network": "HMO - In-network only except emergency"
+  },
+
+  "validation": {
+    "card_appears_valid": true,
+    "all_key_fields_present": false,
+    "id_format_valid": true,
+    "dates_reasonable": true,
+    "has_illegible_fields": true,
+    "has_handwritten_notes": true,
+    "card_condition_issues": true
+  }
+}

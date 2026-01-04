@@ -1,0 +1,160 @@
+IDENTITY VERIFICATION FAILURE ANALYSIS
+=======================================
+
+Verification Provider: SecureID Verification Services
+Report Reference: FAIL-2024-06-08-29341
+Analysis Date: 2024-06-08
+
+CUSTOMER INFORMATION
+--------------------
+Customer Name: Robert James Mitchell
+Customer ID: CUST-2024-01547
+Date of Birth: 1975-02-28
+SSN (Last 4): 3891
+Stated Address: 456 Harbor View Drive, San Diego, CA 92101
+
+VERIFICATION SESSION DETAILS
+----------------------------
+Verification Date/Time: 2024-06-08T09:15:42Z
+Session Duration: 2 minutes 8 seconds (128 seconds)
+Attempt Number: 2 (Second attempt - First attempt failed on 2024-06-07)
+IP Address: 185.92.47.203
+Device: Safari 17.4 on macOS
+Geographic Location: Amsterdam, Netherlands (VPN/Proxy Detected)
+
+VERIFICATION QUESTIONS AND RESULTS
+----------------------------------
+
+Question 1: ADDRESS HISTORY
+Category: Previous Addresses
+Question: "In which county have you previously resided?"
+Options: A) Los Angeles County, B) San Diego County, C) Orange County, D) Riverside County, E) None of the above
+Answer Provided: B) San Diego County
+Expected Answer: A) Los Angeles County
+Result: NO_MATCH
+Data Source: Credit Bureau Records
+Response Time: 8 seconds
+Note: Answer does not match records showing residence in Los Angeles County 2010-2019
+
+Question 2: FINANCIAL
+Category: Credit Accounts
+Question: "Which of the following credit card issuers have you held an account with?"
+Options: A) American Express, B) Discover, C) Capital One, D) Citi, E) None of the above
+Answer Provided: A) American Express
+Expected Answer: C) Capital One
+Result: NO_MATCH
+Data Source: Credit Bureau Records
+Response Time: 6 seconds
+Note: No American Express accounts on file; Capital One account active since 2018
+
+Question 3: FINANCIAL
+Category: Mortgage
+Question: "What is the name of your current mortgage lender?"
+Options: A) Wells Fargo, B) Quicken Loans, C) Chase, D) US Bank, E) I don't have a mortgage
+Answer Provided: E) I don't have a mortgage
+Expected Answer: B) Quicken Loans
+Result: NO_MATCH
+Data Source: Public Property Records / Credit Bureau
+Response Time: 5 seconds
+Note: Active mortgage with Quicken Loans originated 2021
+
+Question 4: EMPLOYMENT
+Category: Job History
+Question: "Which industry best describes your current employment?"
+Options: A) Healthcare, B) Finance, C) Technology, D) Manufacturing, E) Other
+Answer Provided: C) Technology
+Expected Answer: B) Finance
+Result: NO_MATCH
+Data Source: Employment Verification
+Response Time: 7 seconds
+Note: Employment records show financial services industry
+
+Question 5: PROPERTY
+Category: Vehicle
+Question: "What year is your most recently registered vehicle?"
+Options: A) 2018, B) 2019, C) 2020, D) 2021, E) I don't own a vehicle
+Answer Provided: D) 2021
+Expected Answer: D) 2021
+Result: MATCH
+Data Source: DMV Records
+Response Time: 12 seconds
+
+VERIFICATION SUMMARY
+--------------------
+Questions Asked: 5
+Questions Correct: 1
+Questions Incorrect: 4
+Questions Timed Out: 0
+Questions - No Data: 0
+
+Pass Threshold: 4 out of 5 (80%)
+Actual Score: 1 out of 5 (20%)
+
+OVERALL RESULT: FAIL
+Confidence Score: 15%
+
+DATA SOURCES USED
+-----------------
+- Experian Credit Bureau
+- Equifax Credit Bureau
+- Public Property Records
+- Employment Verification Database
+- California DMV Records
+
+RISK ASSESSMENT
+---------------
+Risk Level: HIGH
+
+Risk Indicators Detected:
+1. MULTIPLE_FAILED_ATTEMPTS (Severity: HIGH)
+   - This is the second failed KBA attempt within 24 hours
+   - First attempt: 2024-06-07T16:42:11Z (Score: 2/5)
+
+2. GEOGRAPHIC_ANOMALY (Severity: HIGH)
+   - IP address geolocates to Amsterdam, Netherlands
+   - Customer claims San Diego, CA residence
+   - VPN/Proxy usage detected
+
+3. RAPID_RESPONSES (Severity: MEDIUM)
+   - Average response time: 7.6 seconds
+   - Expected range: 20-60 seconds
+   - Possible use of automated tools or pre-known answers
+
+4. INCONSISTENT_DATA (Severity: HIGH)
+   - Multiple answers contradict verified records
+   - Pattern suggests lack of genuine knowledge of subject's history
+
+5. DEVICE_ANOMALY (Severity: MEDIUM)
+   - Different device from first attempt
+   - First attempt: Windows 10, Chrome
+   - Current attempt: macOS, Safari
+
+Fraud Flags:
+- POTENTIAL_IDENTITY_THEFT
+- SYNTHETIC_IDENTITY_INDICATOR
+- VELOCITY_CHECK_FAILED
+
+RECOMMENDED ACTION: REJECT
+Do not proceed with account opening or transaction.
+Customer should be referred to fraud investigation team.
+
+ADDITIONAL NOTES
+----------------
+This verification session exhibits multiple indicators consistent with
+potential identity fraud or synthetic identity attack:
+
+1. Geographic mismatch between stated location and IP geolocation
+2. Use of VPN/proxy to mask true location
+3. Two consecutive failed attempts with similar poor performance
+4. Unusually rapid response times suggesting scripted or automated attempts
+5. Fundamental factual errors about employment and financial history
+
+ESCALATION RECOMMENDATION:
+- Flag customer ID for fraud review
+- Block further KBA attempts
+- Require in-person verification with government ID
+- Report to fraud consortium if appropriate
+
+Analyzed by: Sarah Thompson, Fraud Analyst
+Review completed: 2024-06-08T10:45:22Z
+Case status: ESCALATED TO FRAUD TEAM

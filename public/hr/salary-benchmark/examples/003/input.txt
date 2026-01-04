@@ -1,0 +1,168 @@
+CONFIDENTIAL - COMPENSATION REVIEW
+International Role Benchmarking Challenge
+
+Employee: Dr. Yuki Nakamura-Johansson
+Current Role: Principal AI Research Scientist
+Department: Advanced AI Research Lab
+Location: Remote (Tokyo, Japan) - reports to Zurich HQ
+Tenure: 18 months (joined via acquisition of Sakura AI Inc.)
+
+===============================================================================
+BENCHMARKING COMPLEXITY FLAGS
+===============================================================================
+
+[!] HYBRID ROLE: 60% Research, 40% Engineering Management
+[!] LOCATION MISMATCH: Remote in Japan, role benchmarked to Switzerland
+[!] ACQUISITION LEGACY: Compensation set during 2023 acquisition integration
+[!] RARE SPECIALIZATION: Multimodal foundation models (limited market data)
+[!] DUAL CURRENCY: Paid in JPY, role valued in CHF
+
+===============================================================================
+CURRENT COMPENSATION
+===============================================================================
+
+Base Salary: JPY 28,500,000 per year
+             (Approximately CHF 180,000 or USD 200,000 at current rates)
+
+Note: Currency fluctuation since hire:
+      - At hire (2023-06): USD 1 = JPY 140
+      - Current (2025-01): USD 1 = JPY 155
+      - Employee's USD-equivalent has decreased ~10% due to JPY weakness
+
+Bonus: 20% target (actual FY24: 24% - exceeded target)
+Stock: 12,000 options from Sakura AI (converted, partially vested)
+       5,000 new RSUs (4-year vest, 1-year cliff)
+
+===============================================================================
+MARKET DATA CHALLENGE
+===============================================================================
+
+Standard Surveys Available:
+- Radford Global Technology (2024): Limited AI research data points
+- Mercer Japan (2024): No "Principal AI Research Scientist" match
+- Willis Towers Watson (2024): Combined scientist/engineer roles only
+
+Data Issues:
+1. "Principal AI Research Scientist" - exact match: 0 data points
+2. "Senior Research Scientist" - partial match: 12 data points (mostly US)
+3. "AI/ML Engineering Director" - role component match: 8 data points
+4. Japan-specific tech compensation: Limited to 3 data points
+
+PROXY BENCHMARKS USED:
+
+Option 1: US Tech Hub Benchmark (San Francisco)
+Position: Principal Research Scientist - AI/ML
+25th Percentile: USD 280,000
+50th Percentile: USD 340,000
+75th Percentile: USD 420,000
+90th Percentile: USD 520,000
+Data Source: Radford 2024, n=45
+
+Option 2: Switzerland Benchmark (Zurich)
+Position: Senior Research Scientist
+25th Percentile: CHF 195,000
+50th Percentile: CHF 235,000
+75th Percentile: CHF 280,000
+90th Percentile: CHF 340,000
+Data Source: Mercer Switzerland 2024, n=18
+
+Option 3: Japan Benchmark (Tokyo)
+Position: Engineering Director (closest available)
+25th Percentile: JPY 22,000,000
+50th Percentile: JPY 28,000,000
+75th Percentile: JPY 35,000,000
+90th Percentile: JPY 45,000,000
+Data Source: Willis Towers Watson Japan 2024, n=3
+
+NOTE: Japan market data is sparse for this role level. Traditional Japanese
+compensation structures differ significantly from Western tech companies.
+
+===============================================================================
+PERCENTILE POSITION ANALYSIS
+===============================================================================
+
+Against US Benchmark (location-adjusted):
+  Current: USD 200,000 = BELOW 25th percentile
+  Note: Location adjustment factor for Tokyo vs SF typically 0.75-0.85
+  Adjusted benchmark 50th: USD 272,000 - USD 289,000
+  Adjusted position: Approximately 30th-35th percentile
+
+Against Switzerland Benchmark (reporting line):
+  Current: CHF 180,000 = 38th percentile (unadjusted)
+  Note: No standard COL adjustment exists for Japan<->Switzerland
+
+Against Japan Benchmark (actual location):
+  Current: JPY 28,500,000 = 51st percentile
+  Note: Comparing research role to engineering director (imperfect proxy)
+
+CONCLUSION: Percentile position varies widely by benchmark choice (30th-51st)
+
+===============================================================================
+COMPLICATING FACTORS
+===============================================================================
+
+1. ACQUISITION INTEGRATION:
+   Employee was top performer at Sakura AI with "above-market" commitment
+   during acquisition. Implicit promise of catch-up adjustment not yet honored.
+
+2. INTERNAL EQUITY CONCERN:
+   - Zurich-based peer (same level): CHF 260,000 + 25% bonus
+   - US-based peer (same level): USD 375,000 + 20% bonus + more equity
+   - Japan-based (Dr. Nakamura-Johansson): USD 200,000 eq. + 20% bonus
+   Gap to peers: 23-47% below depending on comparison
+
+3. FLIGHT RISK ASSESSMENT: HIGH
+   - Competitor offer reportedly received: USD 350,000 + relocation to US
+   - Employee's domain expertise is critical to 3 active research projects
+   - Replacement time estimate: 9-12 months
+
+4. BUDGET CONSTRAINT:
+   Japan entity P&L cannot absorb >15% increase without reforecasting
+   Corporate budget for retention adjustments: Available but requires CEO approval
+
+===============================================================================
+RECOMMENDATION SCENARIOS
+===============================================================================
+
+SCENARIO A: Full Market Adjustment (US benchmark, location-adjusted)
+  New Base: JPY 38,000,000 (USD 245,000 equivalent)
+  Increase: 33%
+  New Percentile: ~50th (US adjusted)
+  Budget Impact: Requires Japan entity reforecast + corporate approval
+
+SCENARIO B: Moderate Adjustment (Split benchmark approach)
+  New Base: JPY 33,000,000 (USD 213,000 equivalent)
+  Increase: 16%
+  New Percentile: ~40th (blended)
+  Additional: One-time retention bonus of JPY 5,000,000
+
+SCENARIO C: Minimal Adjustment (Japan benchmark only)
+  New Base: JPY 30,000,000
+  Increase: 5%
+  New Percentile: 55th (Japan only)
+  Risk: Unlikely to address retention concern
+
+SCENARIO D: Equity-Heavy Adjustment
+  New Base: JPY 30,000,000 (+5%)
+  Additional RSUs: 8,000 shares (premium grant)
+  New Percentile: N/A (cash vs equity mix)
+  Note: Equity value volatile; may not satisfy employee's cash preference
+
+===============================================================================
+DATA QUALITY DISCLAIMER
+===============================================================================
+
+This analysis is limited by:
+- Sparse market data for rare specialization
+- Lack of direct Japan benchmark for research scientist roles
+- Currency volatility affecting year-over-year comparisons
+- Benchmark surveys 6-12 months old in fast-moving AI market
+- No perfect proxy role available across any geography
+
+Recommendation: Commission custom survey for AI research compensation if
+additional hires planned in this domain.
+
+===============================================================================
+Document Classification: Highly Confidential - Compensation Sensitive
+Prepared By: Total Rewards Team
+Date: January 2025

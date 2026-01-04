@@ -1,0 +1,300 @@
+================================================================================
+                    EXPLANATION OF BENEFITS
+                     ** CLAIM DENIED **
+              This is NOT a bill - Action Required
+================================================================================
+
+Aetna Health Plans
+P.O. Box 14079
+Lexington, KY 40512-4079
+
+Customer Service: 1-800-872-3862
+Member Portal: www.aetna.com/member
+
+================================================================================
+                         STATEMENT DATE: December 8, 2024
+================================================================================
+
+MEMBER INFORMATION:
+-------------------
+Member Name: Jennifer M. Rodriguez
+Member ID: W847291036
+Group Number: CORPMED-2024
+Plan Name: PPO Choice POS II - Select Network
+
+Patient Name: Jennifer M. Rodriguez
+Relationship to Subscriber: Self
+
+Mailing Address:
+892 Magnolia Drive
+Austin, TX 78704
+
+================================================================================
+                           CLAIM INFORMATION
+================================================================================
+
+Claim Number: ATX-2024-9928471-D
+Date Received: November 2, 2024
+Date Processed: December 5, 2024
+Claim Status: ** DENIED **
+
+================================================================================
+                         PROVIDER INFORMATION
+================================================================================
+
+Provider: Austin Surgical Specialists, PA
+Address: 4200 Medical Parkway, Suite 400, Austin, TX 78756
+Provider NPI: 1891234567
+Provider Type: Ambulatory Surgery Center
+Network Status: IN-NETWORK
+
+================================================================================
+                         SERVICE DETAILS
+================================================================================
+
+Date of Service: October 28, 2024
+Place of Service: Ambulatory Surgery Center
+Type of Service: Elective Surgical Procedure
+
+Admission Date: October 28, 2024
+Discharge Date: October 28, 2024
+Authorization Reference: PA-DENIED-78421
+
+================================================================================
+                          CLAIM LINE DETAILS
+================================================================================
+
+** IMPORTANT: This claim has been DENIED. See denial reason below. **
+
+Line 1:
+  Service Date: 10/28/2024
+  Procedure: 27447 - Total knee arthroplasty
+  Diagnosis: M17.11 - Primary osteoarthritis, right knee
+  Billed Amount:                    $45,750.00
+  Allowed Amount:                   $0.00
+  Plan Discount (You Save):         $0.00
+  Deductible Applied:               $0.00
+  Copay:                            $0.00
+  Coinsurance:                      $0.00
+  Not Covered:                      $45,750.00
+  Plan Paid:                        $0.00
+  YOUR RESPONSIBILITY:              ** SEE DENIAL **
+
+  Denial Code: 39
+  Denial Reason: PRIOR AUTHORIZATION REQUIRED - NOT OBTAINED
+
+Line 2:
+  Service Date: 10/28/2024
+  Procedure: 00400 - Anesthesia for procedures on knee
+  Billed Amount:                    $4,250.00
+  Allowed Amount:                   $0.00
+  Not Covered:                      $4,250.00
+  Plan Paid:                        $0.00
+  YOUR RESPONSIBILITY:              ** SEE DENIAL **
+
+  Denial Code: 39
+  Denial Reason: Related to denied primary procedure
+
+Line 3:
+  Service Date: 10/28/2024
+  Procedure: 99213 - Pre-operative evaluation
+  Billed Amount:                    $185.00
+  Allowed Amount:                   $145.00
+  Plan Discount (You Save):         $40.00
+  Deductible Applied:               $0.00
+  Copay:                            $35.00
+  Coinsurance:                      $0.00
+  Not Covered:                      $0.00
+  Plan Paid:                        $110.00
+  YOUR RESPONSIBILITY:              $35.00
+
+  Remark: Pre-operative evaluation is covered; surgical procedure denied
+
+Line 4:
+  Service Date: 10/28/2024
+  Procedure: L1843 - Knee orthosis, post-surgical
+  Billed Amount:                    $425.00
+  Allowed Amount:                   $0.00
+  Not Covered:                      $425.00
+  Plan Paid:                        $0.00
+  YOUR RESPONSIBILITY:              ** SEE DENIAL **
+
+  Denial Code: 97
+  Denial Reason: Related to denied primary procedure
+
+================================================================================
+                            TOTALS SUMMARY
+================================================================================
+
+                          BILLED      ALLOWED    YOU SAVE    PLAN PAID   YOU OWE
+--------------------------------------------------------------------------------
+Total:                    $50,610.00  $145.00    $40.00      $110.00     $35.00*
+
+* Additional patient responsibility of $50,425.00 is subject to appeal outcome.
+  DO NOT PAY the denied amounts until appeal is resolved.
+
+================================================================================
+                       DENIAL EXPLANATION
+================================================================================
+
+YOUR CLAIM WAS DENIED FOR THE FOLLOWING REASON:
+
+Denial Code: 39 - Services denied at the time of pre-certification/authorization
+
+Detailed Explanation:
+The total knee arthroplasty (CPT 27447) and related services were denied because
+the required prior authorization was not obtained before the procedure was
+performed. According to your plan documents, total joint replacement procedures
+require pre-service review and authorization.
+
+Our records indicate:
+- Prior authorization request received: October 20, 2024
+- Authorization decision: DENIED on October 24, 2024
+- Reason for denial: Medical necessity criteria not met
+  * Conservative treatment duration: 8 weeks documented
+  * Plan requirement: Minimum 12 weeks conservative treatment
+  * Physical therapy sessions completed: 6
+  * Plan requirement: Minimum 12 physical therapy sessions
+  * Required imaging: X-ray only
+  * Plan requirement: MRI within 60 days of surgery
+
+Surgery was performed on October 28, 2024, despite authorization denial.
+
+================================================================================
+                    ** APPEAL IN PROGRESS **
+================================================================================
+
+APPEAL STATUS: FIRST LEVEL INTERNAL APPEAL
+
+Appeal Reference Number: APL-2024-TX-847291-01
+Appeal Filed By: Austin Surgical Specialists, PA (on behalf of member)
+Appeal Receipt Date: November 15, 2024
+Appeal Type: Medical Necessity - Expedited
+Expected Decision Date: December 20, 2024
+
+APPEAL DOCUMENTATION RECEIVED:
+- Letter of medical necessity from Dr. Marcus Chen, MD (Orthopedic Surgery)
+- Updated MRI dated November 1, 2024 (post-procedure)
+- Operative report documenting Grade IV cartilage loss
+- Pain management records (18 months)
+- Documentation of failed conservative treatments:
+  * NSAIDs - ineffective/GI side effects
+  * Corticosteroid injections x 3
+  * Hyaluronic acid injections x 2
+  * Physical therapy - 24 sessions over 14 months (new documentation)
+
+APPEAL ARGUMENTS:
+1. Conservative treatment actually spanned 14 months, not 8 weeks
+2. Original authorization request contained incomplete documentation
+3. Surgery was urgent due to progressive cartilage loss
+4. Delay would have resulted in more extensive surgery required
+
+================================================================================
+                    YOUR BENEFIT SUMMARY (Year-to-Date)
+================================================================================
+
+DEDUCTIBLE STATUS:
+  Individual Deductible:           $2,500.00
+  Amount Met Year-to-Date:         $2,500.00
+  Remaining:                       $0.00 (Met)
+
+  Family Deductible:               $5,000.00
+  Amount Met Year-to-Date:         $3,847.50
+  Remaining:                       $1,152.50
+
+OUT-OF-POCKET MAXIMUM:
+  Individual Maximum:              $8,500.00
+  Amount Met Year-to-Date:         $4,215.00
+  Remaining:                       $4,285.00
+
+  Family Maximum:                  $17,000.00
+  Amount Met Year-to-Date:         $6,892.00
+  Remaining:                       $10,108.00
+
+Note: Denied amounts do not count toward deductible or out-of-pocket maximum
+unless the appeal is successful.
+
+================================================================================
+                           PAYMENT INFORMATION
+================================================================================
+
+Payment Date: December 6, 2024
+Payment Method: EFT (Electronic Funds Transfer)
+Paid To: Austin Surgical Specialists, PA
+Amount Paid: $110.00 (pre-operative evaluation only)
+
+================================================================================
+                           IMPORTANT MESSAGES
+================================================================================
+
+MSG-D01: ** ACTION REQUIRED ** Your claim has been denied. You have the right
+         to appeal this decision. An appeal has already been filed on your
+         behalf by your provider.
+
+MSG-D02: DO NOT PAY the provider for denied services until the appeal process
+         is complete. You are protected from balance billing during the
+         appeals process.
+
+MSG-D03: If the appeal is unsuccessful, you may be responsible for the denied
+         amounts. We recommend discussing payment arrangements with your
+         provider pending appeal outcome.
+
+MSG-D04: You have the right to submit additional information to support your
+         appeal. Any supporting documentation must be received by
+         December 15, 2024.
+
+MSG-D05: Texas law protects you from surprise billing for in-network providers.
+         Contact the Texas Department of Insurance at 1-800-252-3439 if you
+         believe you are being improperly billed.
+
+================================================================================
+                           YOUR APPEAL RIGHTS
+================================================================================
+
+FIRST LEVEL APPEAL (INTERNAL):
+Status: IN PROGRESS
+Reference: APL-2024-TX-847291-01
+Filed: November 15, 2024
+Decision Expected: December 20, 2024
+
+SECOND LEVEL APPEAL (INTERNAL):
+Available if first level is denied
+Deadline: 60 days from first level decision
+Submit to: Aetna Appeals Department
+           P.O. Box 14079
+           Lexington, KY 40512-4079
+Phone: 1-800-756-7039
+Fax: 1-859-455-8650
+
+EXTERNAL REVIEW:
+If internal appeals are exhausted, you have the right to an independent
+external review.
+- Texas Department of Insurance manages external reviews
+- Deadline: 4 months after final internal appeal decision
+- Phone: 1-800-252-3439
+- Website: www.tdi.texas.gov/consumer/irohmo.html
+
+URGENT/EXPEDITED APPEALS:
+If your situation is urgent (as determined by your treating physician),
+you may request an expedited review.
+- Expedited internal review: 72 hours
+- Expedited external review: 72 hours
+Phone for urgent appeals: 1-800-756-7039 (press 3)
+
+================================================================================
+                    COORDINATION OF BENEFITS
+================================================================================
+
+COB Status: Not Applicable
+This plan is: Primary
+Other Insurance on File: None
+
+================================================================================
+              Questions? Contact Member Services
+                      1-800-872-3862
+                 Monday - Friday, 8am - 8pm CT
+                Saturday, 9am - 5pm CT
+
+              For Appeals Status: 1-800-756-7039
+              Online Appeal Tracking: www.aetna.com/appeals
+================================================================================

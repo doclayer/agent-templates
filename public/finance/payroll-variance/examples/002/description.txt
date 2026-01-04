@@ -1,0 +1,1 @@
+Detailed departmental payroll variance with bonus accruals and benefit cost changes. Shows extraction of pay component variances, headcount movements, and cost driver identification for budget variance analysis.

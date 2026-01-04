@@ -1,0 +1,81 @@
+{
+  "document_type": "distribution_agreement",
+  "agreement_type": "distributor",
+  "effective_date": "2025-05-01",
+  "parties": {
+    "supplier": {
+      "name": "Global Renewables Technology, Inc.",
+      "address": "800 Clean Energy Boulevard, San Diego, CA 92121"
+    },
+    "distributor": {
+      "name": "Asia-Pacific Energy Partners Pte. Ltd.",
+      "address": "80 Robinson Road, #15-02, Singapore 068898"
+    }
+  },
+  "products": {
+    "product_description": "Solar panels (SolarMax Series 250W-600W), battery storage systems (PowerStore 5kWh-500kWh), inverters (GridConnect 3kW-100kW), mounting systems, and monitoring software licenses",
+    "product_list": "Schedule A",
+    "new_products": "Supplier provides 30 days advance notice of new products. Distributor has right of first negotiation (not refusal). 90 days notice for modifications/discontinuations with 180-day return window for discontinued inventory."
+  },
+  "territory_exclusivity": {
+    "territory": "Multi-territory: Primary (Singapore, Malaysia, Thailand, Vietnam, Indonesia, Philippines), Secondary (Cambodia, Laos, Myanmar, Brunei), Emerging (Bangladesh, Sri Lanka, Nepal - conditional on performance)",
+    "exclusivity": "Non-exclusive",
+    "customer_restrictions": "Limited to solar installation companies, electrical contractors/integrators, commercial/industrial end-users, government/institutional buyers. No residential retail sales except through approved installation partners.",
+    "reserved_accounts": "Global Accounts listed in Schedule B (multinational corporations), government-to-government contracts, international development bank-funded projects, and projects exceeding USD 10,000,000 where Supplier is directly engaged",
+    "cross_territory_sales": "Active sales outside Territory prohibited. Passive sales permitted with 5-day notification; may require 5% referral fee to territorial distributor. Sub-Distributors restricted to designated sub-territories."
+  },
+  "appointment_rights": {
+    "right_to_sell": "Right to import, market, promote, sell, and distribute Products throughout Primary and Secondary Territories",
+    "right_to_sublicense": true,
+    "subdistributors": "Expressly authorized: max 3 Sub-Distributors per Primary Territory country, max 2 per Secondary Territory country. Agreements submitted to Supplier within 15 business days. Must meet Schedule C qualification criteria. Terms no less restrictive than main Agreement. Distributor fully liable for Sub-Distributor acts/omissions. Supplier may reject for reasonable cause."
+  },
+  "pricing_discounts": {
+    "pricing": "FOB San Diego (Incoterms 2020) per Schedule D. All prices in USD. Currency risk borne by Distributor.",
+    "discount_schedule": "Tier 1 ($0-$5M): 25%; Tier 2 ($5M-$15M): 30%; Tier 3 ($15M-$30M): 35%; Tier 4 (>$30M): 38% plus 2% quarterly rebate. Sub-Distributors receive max 18% discount, Distributor must maintain 12% minimum margin.",
+    "resale_pricing": "Discretion to set resale prices, provided prices do not damage brand positioning or undercut Supplier's direct channel by more than 10%",
+    "price_protection": "Price decrease: credit for inventory purchased within 60 days prior. Price increase: 90 days notice, orders before effective date at old prices."
+  },
+  "purchase_requirements": {
+    "minimum_purchase": "Year 1: USD 8,000,000; Year 2: USD 12,000,000; Year 3: USD 18,000,000; Years 4-5: USD 22,000,000 annually. Allocation: 70% Primary Territories, 20% Secondary Territories minimum.",
+    "purchase_targets": "Stretch targets at 115%+ of minimum entitle Distributor to 2% year-end rebate, priority allocation during constraints, and first consideration for Emerging Territory exclusivity.",
+    "failure_to_meet": "10-25% shortfall: discount tier reduced by one level. 25-50% shortfall: additional distributors permitted, discount reduced by two levels. >50% shortfall: Supplier may terminate with 60 days notice.",
+    "forecasting": "Rolling 18-month forecasts updated monthly. Three-month forecasts are 80% binding commitments."
+  },
+  "marketing_promotion": {
+    "marketing_obligations": "Active promotion at trade shows, dedicated sales teams (min 5 certified specialists per Primary Territory), demonstration facilities in 3+ Primary Territories, joint campaigns with installation partners, minimum 3% of Net Sales marketing expenditure matched 50% by Supplier (up to USD 500,000/year)",
+    "marketing_funds": "Base MDF: 2% of annual purchases. Matching funds: 50% of approved expenditures up to MDF balance. Additional USD 100,000 annually for digital marketing.",
+    "trademark_usage": "Non-exclusive, non-transferable license per Brand Guidelines (Schedule E). Sub-Distributors included in license.",
+    "approval_requirements": "Tier 1 (product descriptions): pre-approved templates. Tier 2 (advertising): 10-day approval, no response = approved. Tier 3 (press releases, campaigns >$50K): explicit written approval required. Sub-Distributor materials approved through Distributor."
+  },
+  "ordering_delivery": {
+    "order_process": "Via B2B portal or EDI. Confirmation/rejection within 3 business days. Partial acceptance permitted with consent.",
+    "delivery_terms": "Standard: FOB San Diego (Incoterms 2020). Alternative: CIF to major Primary Territory ports at additional cost. Stock products: 6-week lead time. Custom: 10 weeks. Expedited: 15% premium for up to 50% reduction.",
+    "returns": "Defective: 60 days for replacement/credit. Order errors (Supplier fault): full credit. Buyer's remorse: 30 days with 20% restocking fee, unopened/original packaging required."
+  },
+  "term_termination": {
+    "initial_term": "Five (5) years ending April 30, 2030",
+    "renewal": "Automatic renewal for successive three (3) year terms unless 270 days notice of non-renewal",
+    "termination_for_convenience": "Initial term: not permitted in Years 1-2; from Year 3 onwards with 12 months notice. Renewal terms: 9 months notice.",
+    "termination_for_cause": "Immediate termination for: material breach uncured in 45 days (15 days for payment), insolvency/bankruptcy, change of control to competitor (>50%), bribery/corruption violations",
+    "post_termination": "120-day sell-off period for existing inventory. Supplier may repurchase unsold inventory at invoice cost less 10%. Return marketing materials within 60 days. All Sub-Distributor appointments terminate automatically; Supplier may offer direct agreements to qualifying Sub-Distributors."
+  },
+  "intellectual_property": {
+    "trademark_license": "Limited, non-exclusive, non-transferable license to Distributor and approved Sub-Distributors for distribution of Products in Territory",
+    "restrictions": "No alteration/combination of marks, no registration of marks/domains without consent, no use damaging reputation, no IP applications for Products or derivatives",
+    "ownership": "All IP rights in Products, trademarks, patents, trade secrets, and proprietary technology remain exclusive property of Supplier"
+  },
+  "reporting_audit": {
+    "reporting": "Monthly reports within 15 days: units, revenue, inventory, Sub-Distributor sales, customer segmentation. Quarterly: market analysis, competitive intelligence, customer feedback. Annual: comprehensive Territory review. System integration with Supplier portal within 6 months.",
+    "audit_rights": "30 days notice, during business hours, once per year per entity. If discrepancy exceeds 3%, Distributor bears audit costs plus 1.5% monthly interest on underpayments."
+  },
+  "warranties_indemnity": {
+    "product_warranty": "Solar Panels: 25-year performance warranty (90% at Year 10, 80% at Year 25). Inverters: 10 years. Battery Storage: 10 years with 70% capacity guarantee. Mounting Systems: 15-year structural warranty. Pass-through to Sub-Distributors and end customers without modification.",
+    "indemnification": "Supplier indemnifies for: product defects/liability, IP infringement, Supplier breach. Distributor indemnifies for: negligence/misconduct by Distributor or Sub-Distributors, breach of Agreement, unapproved marketing, claims from Sub-Distributor activities."
+  },
+  "governing_law": "Laws of Singapore (arbitration in Singapore under SIAC Rules, three arbitrators, English language)",
+  "signatures": {
+    "supplier_signed": true,
+    "distributor_signed": true,
+    "date_signed": "2025-05-01"
+  }
+}

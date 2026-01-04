@@ -1,0 +1,84 @@
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+
+To the Board of Directors and Stockholders of
+Cascade Retail Holdings, Inc.
+
+Qualified Opinion on the Financial Statements
+
+We have audited the accompanying consolidated balance sheets of Cascade Retail Holdings, Inc. and subsidiaries (the "Company") as of December 31, 2024 and 2023, the related consolidated statements of operations, comprehensive loss, stockholders' deficit, and cash flows for each of the two years in the period ended December 31, 2024, and the related notes (collectively referred to as the "financial statements").
+
+In our opinion, except for the effects of the matter described in the Basis for Qualified Opinion section, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for each of the two years in the period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America.
+
+Basis for Qualified Opinion
+
+As discussed in Note 15 to the financial statements, the Company has not recorded a liability for certain environmental remediation obligations related to legacy manufacturing sites acquired in the 2019 Apex Industries merger. Generally accepted accounting principles require that such obligations be recorded when the liability is both probable and reasonably estimable. Management has determined that the environmental liability is probable but has not recorded the estimated liability of $47.2 million, stating that the amount cannot be reasonably estimated despite third-party environmental assessments indicating a range of $38 million to $56 million. In our opinion, the criteria for recognition have been met. Had the Company properly recorded this liability, accrued liabilities would have increased by $47.2 million, accumulated deficit would have increased by $47.2 million, and loss from operations would have increased by $47.2 million for the year ended December 31, 2024.
+
+Emphasis of Matter - Going Concern
+
+The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered recurring losses from operations, has a net capital deficiency, and has significant doubt about its ability to continue as a going concern. Management's plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to this matter.
+
+Going Concern Considerations:
+
+The Company has incurred the following financial challenges:
+- Net losses of $127.4 million in 2024 and $89.2 million in 2023
+- Negative working capital of $234.8 million as of December 31, 2024
+- Accumulated deficit of $512.6 million
+- Breach of debt covenants on the senior secured credit facility
+- Negative cash flows from operations of $45.7 million in 2024
+
+Management's plans to address these conditions include:
+1. Negotiating an amendment to the senior secured credit facility with existing lenders
+2. Pursuing a potential sale-leaseback of owned real estate properties
+3. Implementing a store closure program affecting 85 underperforming locations
+4. Reducing corporate overhead through workforce reduction of approximately 15%
+5. Exploring strategic alternatives including potential sale of non-core business units
+
+The Company's ability to continue as a going concern is dependent upon successfully executing these plans within the next twelve months.
+
+Basis for Opinion
+
+These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) ("PCAOB") and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud.
+
+Critical Audit Matters
+
+The critical audit matters communicated below are matters arising from the current-period audit of the financial statements that were communicated or required to be communicated to the audit committee and that (1) relate to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments.
+
+Inventory Valuation and Lower of Cost or Net Realizable Value
+
+Description of the Matter:
+As described in Notes 2 and 7 to the financial statements, the Company's merchandise inventory totaled $312.5 million as of December 31, 2024. Given the Company's financial challenges and planned store closures, significant judgment is required to estimate the net realizable value of inventory, including markdowns required for slow-moving and seasonal merchandise. The Company recorded inventory write-downs of $28.3 million in 2024.
+
+How We Addressed the Matter in Our Audit:
+We obtained an understanding and tested the operating effectiveness of controls over the Company's inventory valuation process. We evaluated the methodology used to estimate net realizable value, tested the accuracy of aging reports, and assessed historical markdown experience. We performed independent analysis of sell-through rates and compared estimated markdowns to subsequent actual selling prices for a sample of items.
+
+Goodwill and Long-Lived Asset Impairment
+
+Description of the Matter:
+As described in Notes 8 and 9, the Company has recorded impairment charges of $67.8 million related to goodwill and $23.4 million related to long-lived assets at underperforming store locations. Given the significant judgment involved in determining fair value estimates, particularly in light of the going concern uncertainty, this was a critical audit matter.
+
+How We Addressed the Matter in Our Audit:
+We evaluated management's impairment analyses, including the reasonableness of projected cash flows, discount rates, and market comparables. We engaged valuation specialists to independently assess key assumptions. We also evaluated the consistency of impairment indicators with the going concern assessment.
+
+Report on Internal Control over Financial Reporting
+
+We have also audited, in accordance with the standards of the PCAOB, the Company's internal control over financial reporting as of December 31, 2024, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission.
+
+Adverse Opinion on Internal Control over Financial Reporting
+
+In our opinion, because of the effect of the material weakness described below on the achievement of the objectives of the control criteria, the Company has not maintained effective internal control over financial reporting as of December 31, 2024.
+
+A material weakness is a deficiency, or a combination of deficiencies, in internal control over financial reporting, such that there is a reasonable possibility that a material misstatement of the company's annual or interim financial statements will not be prevented or detected on a timely basis. The following material weakness has been identified:
+
+The Company did not maintain effective controls over the completeness and accuracy of environmental liability estimates, including management review controls over third-party environmental assessments and the application of accounting guidance for contingent liabilities. This material weakness resulted in a misstatement of accrued liabilities and accumulated deficit.
+
+/s/ Morrison & Whitfield LLP
+
+Morrison & Whitfield LLP
+Chicago, Illinois
+March 15, 2025
+
+We have served as the Company's auditor since 2021.
+
+PCAOB Firm ID: 2341

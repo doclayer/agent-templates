@@ -1,0 +1,15 @@
+SERVICE: User Authentication
+
+Stack: Node.js, MongoDB, Redis
+Criticality: P0 - Business Critical
+
+Health Endpoints:
+- /health (basic)
+- /health/deep (with dependencies)
+
+Alerts:
+- auth_login_failures > 100/min
+- auth_latency_p99 > 2s
+- auth_db_connections < 10
+
+Runbooks Location: wiki.company.com/auth-runbooks

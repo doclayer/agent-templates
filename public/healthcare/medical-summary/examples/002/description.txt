@@ -1,0 +1,1 @@
+Example comprehensive medical summary from specialty consultation. Demonstrates extraction of complex clinical notes with treatment plans, medication lists, and physician recommendations.

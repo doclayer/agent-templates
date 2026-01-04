@@ -1,0 +1,23 @@
+{
+  "document_type": "uk_passport",
+  "passport_number": "762193845",
+  "surname": "MACKENZIE",
+  "given_names": "OLIVER WILLIAM THOMAS",
+  "full_name": "OLIVER WILLIAM THOMAS MACKENZIE",
+  "nationality": "BRITISH CITIZEN",
+  "nationality_code": "GBR",
+  "date_of_birth": "1985-02-14",
+  "sex": "M",
+  "place_of_birth": "GLASGOW",
+  "issue_date": "2018-11-22",
+  "expiry_date": "2028-11-22",
+  "issuing_authority": "IPS",
+  "mrz_line_1": "P<GBRMACKENZIE<<OLIVER<WILLIAM<THOMAS<<<<<<<<<",
+  "mrz_line_2": "7621938456GBR8502141M2811227<<<<<<<<<<<<<<08",
+  "mrz_valid": true,
+  "biometric": true,
+  "passport_type": "P",
+  "observations": "HOLDER HAS DUAL NATIONALITY",
+  "document_format": "pre_brexit",
+  "document_status": "valid"
+}

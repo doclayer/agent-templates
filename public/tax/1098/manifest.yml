@@ -1,0 +1,294 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.1098
+  displayName: IRS Form 1098 Extractor
+  version: 1.0.0
+  description: 'Extract mortgage interest information from IRS Form 1098 (Mortgage Interest Statement). Captures deductible mortgage interest, points, and property tax payments.'
+  tags:
+  - tax
+  - '1098'
+  - irs
+  - mortgage
+  - interest
+  - real-estate
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form 1098 (Mortgage Interest Statement).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1098 PURPOSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form 1098 reports mortgage interest of $600 or more paid to lenders.
+    Used by taxpayers to claim the mortgage interest deduction on Schedule A.
+
+    Related forms:
+    - 1098-E: Student Loan Interest
+    - 1098-T: Tuition Statement
+    - 1098-C: Contributions of Motor Vehicles, Boats, and Airplanes
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1098",
+      "tax_year": "YYYY",
+      "form_variant": "1098/1098-E/1098-T/1098-C",
+      "corrected": true/false,
+
+      "lender": {
+        "name": "Lender/recipient name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XX-XXXXXXX (masked)",
+        "phone": "Phone number if shown"
+      },
+
+      "borrower": {
+        "name": "Borrower/payer name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XXX-XX-NNNN (masked)",
+        "account_number": "Loan/account number"
+      },
+
+      "mortgage_info": {
+        "box_1_mortgage_interest": "Mortgage interest received",
+        "box_2_outstanding_principal": "Outstanding mortgage principal",
+        "box_3_origination_date": "Mortgage origination date",
+        "box_4_refund_overpaid_interest": "Refund of overpaid interest",
+        "box_5_mortgage_insurance_premiums": "Mortgage insurance premiums",
+        "box_6_points_paid": "Points paid on purchase of principal residence",
+        "box_7_property_address_different": "Property address different from borrower address",
+        "box_8_property_address": "Address or description of property",
+        "box_9_properties_securing_mortgage": "Number of properties securing mortgage",
+        "box_10_other": "Other information",
+        "box_11_acquisition_date": "Acquisition date if after 2017"
+      },
+
+      "property": {
+        "address": "Property address if different",
+        "is_primary_residence": true/false,
+        "number_of_units": "Number of units if multi-family"
+      },
+
+      "deduction_info": {
+        "total_deductible_interest": "Total potentially deductible",
+        "acquisition_debt_limit_applies": true/false,
+        "home_equity_debt_limit_applies": true/false,
+        "notes": ["Any relevant notes about deductibility"]
+      },
+
+      "validation": {
+        "lender_tin_valid": true/false,
+        "borrower_tin_valid": true/false,
+        "interest_reported": true/false,
+        "year_valid": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BOX DESCRIPTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 - Mortgage interest received:
+    - Interest paid on mortgage debt
+    - Deductible on Schedule A (if itemizing)
+
+    Box 2 - Outstanding mortgage principal:
+    - Principal balance as of January 1 or loan origination date
+    - Used to determine if debt limits apply
+
+    Box 3 - Mortgage origination date:
+    - Date mortgage was originated
+    - Important for determining applicable debt limits
+
+    Box 4 - Refund of overpaid interest:
+    - Refund of interest paid in prior year
+    - May need to reduce current year deduction
+
+    Box 5 - Mortgage insurance premiums:
+    - PMI, MIP, or guarantee fees
+    - May be deductible (subject to income limits)
+
+    Box 6 - Points paid on purchase:
+    - Points paid to acquire principal residence
+    - Generally deductible in year paid
+
+    Box 7 - Property address checkbox:
+    - Checked if property address differs from mailing address
+
+    Box 8 - Property address:
+    - Address or description if Box 7 is checked
+
+    Box 9 - Number of properties:
+    - If mortgage secured by multiple properties
+
+    Box 10 - Other:
+    - Real estate taxes, insurance, etc. paid from escrow
+
+    Box 11 - Acquisition date:
+    - Required for mortgages originated after 12/15/2017
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MORTGAGE INTEREST DEDUCTION LIMITS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Mortgages originated after December 15, 2017:
+    - Acquisition debt limit: $750,000 ($375,000 if MFS)
+    - Home equity debt: NOT deductible unless used for home improvement
+
+    Mortgages originated before December 15, 2017:
+    - Acquisition debt limit: $1,000,000 ($500,000 if MFS)
+    - Home equity debt limit: $100,000 ($50,000 if MFS)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPORTING THRESHOLD:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - $600 or more in mortgage interest received
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1098 mortgage statements
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        Form 1098                                  2024
+        Mortgage Interest Statement               Copy B
+
+        RECIPIENT'S/LENDER'S name:
+        WELLS FARGO HOME MORTGAGE
+        PO BOX 10335
+        DES MOINES, IA 50306
+
+        RECIPIENT'S TIN: 94-1347393
+
+        PAYER'S/BORROWER'S TIN: 123-45-6789
+        PAYER'S/BORROWER'S name: JENNIFER L MARTINEZ
+        789 HOMEOWNER LANE
+        DENVER, CO 80202
+
+        Account number: 1234567890
+
+        1 Mortgage interest received: $18,456.78
+        2 Outstanding mortgage principal: $425,000.00
+        3 Mortgage origination date: 06/15/2020
+        5 Mortgage insurance premiums: $1,200.00
+        7 [X] Address of property different
+        8 Property address: 789 HOMEOWNER LANE, DENVER, CO 80202
+        10 Other: Property taxes paid: $4,200.00
+      output:
+        document_type: "1098"
+        tax_year: "2024"
+        form_variant: "1098"
+        corrected: false
+        lender:
+          name: "WELLS FARGO HOME MORTGAGE"
+          address:
+            street: "PO BOX 10335"
+            city: "DES MOINES"
+            state: "IA"
+            zip: "50306"
+          tin: "XX-XXX7393"
+          phone: ""
+        borrower:
+          name: "JENNIFER L MARTINEZ"
+          address:
+            street: "789 HOMEOWNER LANE"
+            city: "DENVER"
+            state: "CO"
+            zip: "80202"
+          tin: "XXX-XX-6789"
+          account_number: "1234567890"
+        mortgage_info:
+          box_1_mortgage_interest: "18456.78"
+          box_2_outstanding_principal: "425000.00"
+          box_3_origination_date: "2020-06-15"
+          box_4_refund_overpaid_interest: ""
+          box_5_mortgage_insurance_premiums: "1200.00"
+          box_6_points_paid: ""
+          box_7_property_address_different: true
+          box_8_property_address: "789 HOMEOWNER LANE, DENVER, CO 80202"
+          box_9_properties_securing_mortgage: ""
+          box_10_other: "Property taxes paid: $4,200.00"
+          box_11_acquisition_date: ""
+        property:
+          address: "789 HOMEOWNER LANE, DENVER, CO 80202"
+          is_primary_residence: true
+          number_of_units: ""
+        deduction_info:
+          total_deductible_interest: "18456.78"
+          acquisition_debt_limit_applies: false
+          home_equity_debt_limit_applies: false
+          notes:
+            - "Mortgage under $750,000 limit"
+            - "Originated after 12/15/2017 rules apply"
+        validation:
+          lender_tin_valid: true
+          borrower_tin_valid: true
+          interest_reported: true
+          year_valid: true
+
+  capabilities:
+  - tax_extraction
+  - 1098_processing
+  - mortgage_interest_reporting
+  - real_estate_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

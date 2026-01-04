@@ -1,0 +1,191 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.bank-reconciliation
+  displayName: Bank Reconciliation Extractor
+  version: 1.0.0
+  description: 'Extract data from bank reconciliation statements. Captures book balance, bank balance, outstanding items, and reconciling differences.'
+  tags:
+  - finance
+  - bank-reconciliation
+  - accounting
+  - treasury
+  - cash-management
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Bank Reconciliation data for cash management and audit.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "bank_reconciliation",
+      "reconciliation_date": "YYYY-MM-DD",
+      "prepared_by": "Preparer name",
+      "reviewed_by": "Reviewer name",
+
+      "account_info": {
+        "company_name": "Company name",
+        "bank_name": "Bank name",
+        "account_number": "XXXX-NNNN (masked)",
+        "account_type": "Checking/Savings/Money Market",
+        "currency": "Currency code"
+      },
+
+      "bank_statement": {
+        "statement_date": "YYYY-MM-DD",
+        "beginning_balance": "Amount",
+        "total_deposits": "Amount",
+        "total_withdrawals": "Amount",
+        "ending_balance": "Amount"
+      },
+
+      "book_balance": {
+        "general_ledger_balance": "Amount",
+        "as_of_date": "YYYY-MM-DD"
+      },
+
+      "reconciliation": {
+        "starting_point": "Bank balance/Book balance",
+
+        "adjustments_to_bank": {
+          "deposits_in_transit": {
+            "total": "Amount",
+            "items": [
+              {
+                "date": "YYYY-MM-DD",
+                "description": "Description",
+                "amount": "Amount"
+              }
+            ]
+          },
+          "outstanding_checks": {
+            "total": "Amount",
+            "items": [
+              {
+                "check_number": "Check #",
+                "date": "YYYY-MM-DD",
+                "payee": "Payee name",
+                "amount": "Amount"
+              }
+            ]
+          },
+          "bank_errors": {
+            "total": "Amount",
+            "items": ["Bank error descriptions"]
+          },
+          "adjusted_bank_balance": "Amount"
+        },
+
+        "adjustments_to_books": {
+          "bank_charges": {
+            "total": "Amount",
+            "items": [
+              {
+                "date": "YYYY-MM-DD",
+                "description": "Service charge/Wire fee/etc.",
+                "amount": "Amount"
+              }
+            ]
+          },
+          "interest_earned": "Amount",
+          "nsf_checks": {
+            "total": "Amount",
+            "items": [
+              {
+                "date": "YYYY-MM-DD",
+                "from": "Maker name",
+                "amount": "Amount"
+              }
+            ]
+          },
+          "electronic_collections": "Amount",
+          "electronic_payments": "Amount",
+          "book_errors": {
+            "total": "Amount",
+            "items": ["Book error descriptions"]
+          },
+          "adjusted_book_balance": "Amount"
+        }
+      },
+
+      "reconciled_balance": {
+        "adjusted_bank_balance": "Amount",
+        "adjusted_book_balance": "Amount",
+        "difference": "Amount (should be zero)",
+        "reconciled": true/false
+      },
+
+      "outstanding_items_aging": {
+        "current_0_30_days": "Amount",
+        "aged_31_60_days": "Amount",
+        "aged_61_90_days": "Amount",
+        "aged_over_90_days": "Amount"
+      },
+
+      "required_journal_entries": [
+        {
+          "description": "Entry description",
+          "debit_account": "Account name",
+          "debit_amount": "Amount",
+          "credit_account": "Account name",
+          "credit_amount": "Amount"
+        }
+      ],
+
+      "approvals": {
+        "prepared_date": "YYYY-MM-DD",
+        "prepared_signature": true/false,
+        "reviewed_date": "YYYY-MM-DD",
+        "reviewed_signature": true/false
+      },
+
+      "validation": {
+        "balances_reconcile": true/false,
+        "outstanding_items_listed": true/false,
+        "adjustments_documented": true/false,
+        "approvals_present": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract bank reconciliation data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - bank_reconciliation
+  - cash_management
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

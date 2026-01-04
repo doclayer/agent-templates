@@ -1,0 +1,438 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Transmittal Summary (Form 1008)",
+  "description": "Schema for extracted loan summary data from Fannie Mae Form 1008",
+  "type": "object",
+  "required": [
+    "document_type",
+    "borrower_info",
+    "property_info",
+    "loan_terms"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1008_transmittal",
+      "description": "Document type"
+    },
+    "lender_info": {
+      "type": "object",
+      "properties": {
+        "lender_name": {
+          "type": "string",
+          "description": "Lender name"
+        },
+        "seller_number": {
+          "type": "string",
+          "description": "Seller number"
+        },
+        "loan_number": {
+          "type": "string",
+          "description": "Loan number"
+        },
+        "investor_loan_number": {
+          "type": "string",
+          "description": "Investor loan number"
+        }
+      },
+      "description": "Lender info"
+    },
+    "borrower_info": {
+      "type": "object",
+      "required": [
+        "borrower_name"
+      ],
+      "properties": {
+        "borrower_name": {
+          "type": "string",
+          "description": "Borrower name"
+        },
+        "co_borrower_name": {
+          "type": "string",
+          "description": "Co borrower name"
+        },
+        "borrower_ssn": {
+          "type": "string",
+          "description": "Borrower ssn"
+        },
+        "co_borrower_ssn": {
+          "type": "string",
+          "description": "Co borrower ssn"
+        }
+      },
+      "description": "Borrower info"
+    },
+    "property_info": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "county": {
+              "type": "string",
+              "description": "County"
+            }
+          },
+          "description": "Address"
+        },
+        "property_type": {
+          "type": "string",
+          "description": "Property type"
+        },
+        "occupancy": {
+          "type": "string",
+          "description": "Occupancy"
+        },
+        "number_of_units": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Number of units"
+        },
+        "year_built": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Year built"
+        }
+      },
+      "description": "Property info"
+    },
+    "loan_terms": {
+      "type": "object",
+      "properties": {
+        "loan_type": {
+          "type": "string",
+          "description": "Loan type"
+        },
+        "loan_purpose": {
+          "type": "string",
+          "description": "Loan purpose"
+        },
+        "loan_amount": {
+          "type": "string",
+          "description": "Loan amount"
+        },
+        "interest_rate": {
+          "type": "string",
+          "description": "Interest rate"
+        },
+        "loan_term_months": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Loan term months"
+        },
+        "amortization_type": {
+          "type": "string",
+          "description": "Amortization type"
+        },
+        "first_payment_date": {
+          "type": "string",
+          "format": "date",
+          "description": "First payment date"
+        },
+        "maturity_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Maturity date"
+        }
+      },
+      "description": "Loan terms"
+    },
+    "property_valuation": {
+      "type": "object",
+      "properties": {
+        "sales_price": {
+          "type": "string",
+          "description": "Sales price"
+        },
+        "appraised_value": {
+          "type": "string",
+          "description": "Appraised value"
+        },
+        "lower_of_sale_appraised": {
+          "type": "string",
+          "description": "Lower of sale appraised"
+        },
+        "appraisal_type": {
+          "type": "string",
+          "description": "Appraisal type"
+        },
+        "appraisal_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Appraisal date"
+        }
+      },
+      "description": "Property valuation"
+    },
+    "loan_to_value": {
+      "type": "object",
+      "properties": {
+        "ltv": {
+          "type": "string",
+          "description": "Ltv"
+        },
+        "cltv": {
+          "type": "string",
+          "description": "Cltv"
+        },
+        "hcltv": {
+          "type": "string",
+          "description": "Hcltv"
+        },
+        "subordinate_financing": {
+          "type": "string",
+          "description": "Subordinate financing"
+        }
+      },
+      "description": "Loan to value"
+    },
+    "qualifying_ratios": {
+      "type": "object",
+      "properties": {
+        "housing_expense_ratio": {
+          "type": "string",
+          "description": "Housing expense ratio"
+        },
+        "total_debt_ratio": {
+          "type": "string",
+          "description": "Total "
+        },
+        "monthly_housing_expense": {
+          "type": "object",
+          "properties": {
+            "first_mortgage_pi": {
+              "type": "string",
+              "description": "First mortgage pi"
+            },
+            "other_financing_pi": {
+              "type": "string",
+              "description": "Other financing pi"
+            },
+            "hazard_insurance": {
+              "type": "string",
+              "description": "Hazard insurance"
+            },
+            "real_estate_taxes": {
+              "type": "string",
+              "description": "Real estate taxes"
+            },
+            "mortgage_insurance": {
+              "type": "string",
+              "description": "Mortgage insurance"
+            },
+            "hoa_dues": {
+              "type": "string",
+              "description": "Hoa dues"
+            },
+            "other": {
+              "type": "string",
+              "description": "Other"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Monthly housing expense"
+        },
+        "total_monthly_income": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_monthly_debt": {
+          "type": "string",
+          "description": "Total "
+        }
+      },
+      "description": "Qualifying ratios"
+    },
+    "funds_required": {
+      "type": "object",
+      "properties": {
+        "sales_price": {
+          "type": "string",
+          "description": "Sales price"
+        },
+        "sales_price_or_payoffs": {
+          "type": "string",
+          "description": "Sales price or payoffs"
+        },
+        "closing_costs": {
+          "type": "string",
+          "description": "Closing costs"
+        },
+        "prepaid_items": {
+          "type": "string",
+          "description": "Prepaid items"
+        },
+        "discount_points": {
+          "type": "string",
+          "description": "Discount points"
+        },
+        "seller_credits": {
+          "type": "string",
+          "description": "Seller credits"
+        },
+        "other_credits": {
+          "type": "string",
+          "description": "Other credits"
+        },
+        "total_funds_required": {
+          "type": "string",
+          "description": "Total "
+        },
+        "borrower_funds": {
+          "type": "string",
+          "description": "Borrower funds"
+        }
+      },
+      "description": "Funds required"
+    },
+    "mortgage_insurance": {
+      "type": "object",
+      "properties": {
+        "required": {
+          "type": "boolean",
+          "description": "Required"
+        }
+      },
+      "description": "Mortgage insurance"
+    },
+    "credit_info": {
+      "type": "object",
+      "properties": {
+        "credit_score_borrower": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Credit score borrower"
+        },
+        "credit_score_co_borrower": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Credit score co borrower"
+        },
+        "representative_score": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Representative score"
+        },
+        "credit_report_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Credit report date"
+        }
+      },
+      "description": "Credit info"
+    },
+    "underwriting": {
+      "type": "object",
+      "properties": {
+        "underwriting_method": {
+          "type": "string",
+          "description": "Underwriting method"
+        },
+        "du_lp_findings": {
+          "type": "string",
+          "description": "Du lp findings"
+        },
+        "finding_case_id": {
+          "type": "string",
+          "description": "Finding case id"
+        },
+        "underwriter_name": {
+          "type": "string",
+          "description": "Underwriter name"
+        },
+        "underwriter_id": {
+          "type": "string",
+          "description": "Underwriter id"
+        },
+        "approval_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Approval date"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Conditions"
+        }
+      },
+      "description": "Underwriting"
+    },
+    "special_features": {
+      "type": "object",
+      "properties": {
+        "buydown": {
+          "type": "boolean",
+          "description": "Buydown"
+        },
+        "escrow_waiver": {
+          "type": "boolean",
+          "description": "Escrow waiver"
+        },
+        "interest_only": {
+          "type": "boolean",
+          "description": "Interest only"
+        },
+        "prepayment_penalty": {
+          "type": "boolean",
+          "description": "Prepayment penalty"
+        }
+      },
+      "description": "Special features"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "ratios_within_guidelines": {
+          "type": "boolean",
+          "description": "Ratios within guidelines"
+        },
+        "ltv_within_guidelines": {
+          "type": "boolean",
+          "description": "Ltv within guidelines"
+        },
+        "credit_score_eligible": {
+          "type": "boolean",
+          "description": "Credit score eligible"
+        },
+        "documentation_complete": {
+          "type": "boolean",
+          "description": "Documentation complete"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

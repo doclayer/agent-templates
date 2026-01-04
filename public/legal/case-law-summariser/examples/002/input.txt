@@ -1,0 +1,76 @@
+UNITED STATES COURT OF APPEALS
+FOR THE NINTH CIRCUIT
+
+No. 24-15892
+
+DATASTREAM ANALYTICS, INC.,
+    Plaintiff-Appellant,
+
+v.
+
+NEXUS FINANCIAL SERVICES, INC.,
+    Defendant-Appellee.
+
+Appeal from the United States District Court
+for the Central District of California
+D.C. No. 2:22-cv-08934-SVW-PLA
+Stephen V. Wilson, District Judge, Presiding
+
+Argued and Submitted: September 15, 2024
+Filed: November 22, 2024
+
+Before: NGUYEN and BUMATAY, Circuit Judges, and BLOCK,* District Judge.
+
+OPINION
+
+NGUYEN, Circuit Judge:
+
+DataStream Analytics, Inc. ("DataStream") appeals the district court's grant of summary judgment in favor of Nexus Financial Services, Inc. ("Nexus") on DataStream's claims for misappropriation of trade secrets under both the Defend Trade Secrets Act ("DTSA"), 18 U.S.C. 1836 et seq., and the California Uniform Trade Secrets Act ("CUTSA"), Cal. Civ. Code 3426 et seq. We have jurisdiction under 28 U.S.C. 1291. We reverse and remand.
+
+I. FACTUAL BACKGROUND
+
+DataStream developed a proprietary machine learning algorithm (the "Algorithm") for detecting fraudulent financial transactions. In 2019, DataStream entered into negotiations with Nexus regarding a potential licensing arrangement. During these negotiations, DataStream disclosed certain technical specifications of the Algorithm under a mutual non-disclosure agreement ("NDA").
+
+The negotiations ultimately failed. In 2021, Nexus launched its own fraud detection product, "FraudShield," which DataStream alleges incorporates key elements of the Algorithm. DataStream brought suit asserting trade secret misappropriation.
+
+The district court granted summary judgment to Nexus, concluding that DataStream failed to establish that the Algorithm qualified as a trade secret because DataStream did not take reasonable measures to maintain its secrecy.
+
+II. STANDARD OF REVIEW
+
+We review de novo a district court's grant of summary judgment. Husain v. Olympic Airways, 316 F.3d 829, 835 (9th Cir. 2002). Summary judgment is appropriate only where "there is no genuine dispute as to any material fact and the movant is entitled to judgment as a matter of law." Fed. R. Civ. P. 56(a).
+
+III. DISCUSSION
+
+A. Trade Secret Status
+
+Under both the DTSA and CUTSA, a trade secret must derive independent economic value from not being generally known and must be the subject of reasonable efforts to maintain its secrecy. 18 U.S.C. 1839(3); Cal. Civ. Code 3426.1(d).
+
+The district court erred in concluding that DataStream failed to take reasonable measures to protect the Algorithm's secrecy. The undisputed evidence shows that DataStream: (1) required all employees with access to sign confidentiality agreements; (2) implemented role-based access controls limiting access to the Algorithm's source code; (3) conducted the Nexus negotiations under an NDA; and (4) marked all technical documents as "Confidential" or "Trade Secret."
+
+We have consistently held that "reasonable efforts" does not require perfection. See MAI Sys. Corp. v. Peak Computer, Inc., 991 F.2d 511, 521 (9th Cir. 1993). The question is whether the trade secret owner took steps "reasonable under the circumstances." Penalty Kick Mgmt. Ltd. v. Coca Cola Co., 318 F.3d 1284, 1292 (11th Cir. 2003) (applying similar standard under Georgia law).
+
+Nexus argues that DataStream's use of a shared development server without end-to-end encryption demonstrates inadequate security. However, viewing the evidence in the light most favorable to DataStream, a reasonable jury could conclude that DataStream's multi-layered approach to confidentiality—combining physical access controls, contractual protections, and document classification—constituted reasonable efforts under the circumstances. See Rockwell Graphic Sys., Inc. v. DEV Indus., Inc., 925 F.2d 174, 179 (7th Cir. 1991) (Posner, J.) ("[P]erfect security is not required.").
+
+B. Misappropriation
+
+Having concluded that genuine issues of material fact exist regarding whether the Algorithm qualifies as a trade secret, we must also determine whether such issues exist regarding misappropriation.
+
+Nexus had access to DataStream's technical specifications during the 2019 negotiations. DataStream has presented expert testimony that FraudShield's core detection methodology bears substantial similarity to the Algorithm, including the use of identical weighting factors in three of five key parameters. This evidence, combined with the temporal proximity between the failed negotiations and Nexus's product launch, creates a triable issue as to whether Nexus acquired the trade secret through improper means or breach of the NDA. See Cytodyn, Inc. v. Amerimmune Pharms., Inc., 160 Cal. App. 4th 288, 297 (2008) (circumstantial evidence of misappropriation sufficient to survive summary judgment).
+
+IV. CONCLUSION
+
+The district court erred in granting summary judgment to Nexus. Genuine disputes of material fact exist regarding both whether the Algorithm constitutes a protectable trade secret and whether Nexus misappropriated that trade secret. We REVERSE the judgment of the district court and REMAND for further proceedings consistent with this opinion.
+
+REVERSED AND REMANDED.
+
+BUMATAY, Circuit Judge, dissenting:
+
+I respectfully dissent. While my colleagues correctly state the legal standards governing trade secret protection, I believe they have misapplied those standards to the facts of this case.
+
+The record demonstrates that DataStream stored the Algorithm's source code on a shared development server accessible to over forty employees across multiple departments, including personnel with no legitimate need to access it. While DataStream implemented some confidentiality measures, the company's own IT security audit, conducted six months before the Nexus negotiations, identified the shared server configuration as a "significant security vulnerability." DataStream took no remedial action.
+
+Under these circumstances, I cannot agree that DataStream took "reasonable measures" to protect its alleged trade secret. See DVD Copy Control Ass'n, Inc. v. Bunner, 116 Cal. App. 4th 241, 251 (2004) (reasonable measures require more than "minimal precautions"). A company that ignores its own security audit's warnings has not acted reasonably.
+
+I would affirm the district court's grant of summary judgment.
+
+* The Honorable Frederic Block, United States District Judge for the Eastern District of New York, sitting by designation.

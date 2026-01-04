@@ -1,0 +1,344 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.lab-results
+  displayName: Laboratory Results Extractor
+  version: 1.0.0
+  description: 'Extract clinical laboratory test results including chemistry panels, CBC, metabolic panels, urinalysis, and specialty tests. Captures values, reference ranges, and abnormal flags.'
+  tags:
+  - healthcare
+  - laboratory
+  - lab-results
+  - clinical
+  - diagnostics
+  - pathology
+  - hipaa
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract laboratory test results from clinical lab reports.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LABORATORY REPORT TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Chemistry/Metabolic:
+    - Comprehensive Metabolic Panel (CMP)
+    - Basic Metabolic Panel (BMP)
+    - Liver Function Tests (LFTs)
+    - Lipid Panel
+    - Thyroid Panel
+    - Hemoglobin A1c
+
+    Hematology:
+    - Complete Blood Count (CBC)
+    - CBC with Differential
+    - Coagulation studies (PT/INR, PTT)
+    - Blood typing
+
+    Urinalysis:
+    - Routine urinalysis
+    - Urine culture
+    - Drug screening
+
+    Microbiology:
+    - Cultures (blood, urine, wound, etc.)
+    - Sensitivity testing
+    - Rapid tests (Strep, Flu, COVID)
+
+    Specialty:
+    - Tumor markers
+    - Cardiac markers (Troponin, BNP)
+    - Autoimmune panels
+    - Genetic testing
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "lab_results",
+      "report_date": "YYYY-MM-DD",
+      "report_time": "HH:MM",
+      "report_status": "Final/Preliminary/Corrected/Amended",
+
+      "laboratory_info": {
+        "lab_name": "Laboratory name",
+        "lab_address": "Address",
+        "clia_number": "CLIA certification number",
+        "npi": "Laboratory NPI",
+        "phone": "Phone number",
+        "medical_director": "Lab director name"
+      },
+
+      "patient_info": {
+        "name": "Patient name",
+        "date_of_birth": "YYYY-MM-DD",
+        "gender": "M/F",
+        "mrn": "Medical record number",
+        "account_number": "Account/Visit number",
+        "location": "Patient location if inpatient"
+      },
+
+      "ordering_info": {
+        "ordering_provider": "Ordering physician name",
+        "ordering_provider_npi": "NPI",
+        "ordering_facility": "Facility name",
+        "order_date": "YYYY-MM-DD",
+        "order_number": "Order/Requisition number"
+      },
+
+      "specimen_info": {
+        "specimen_type": "Blood/Urine/Swab/CSF/etc.",
+        "collection_date": "YYYY-MM-DD",
+        "collection_time": "HH:MM",
+        "received_date": "YYYY-MM-DD",
+        "received_time": "HH:MM",
+        "specimen_source": "Venous/Arterial/Fingerstick/etc.",
+        "fasting": true/false/unknown,
+        "specimen_id": "Specimen accession number"
+      },
+
+      "test_panels": [
+        {
+          "panel_name": "Panel name (e.g., Comprehensive Metabolic Panel)",
+          "panel_code": "Panel LOINC or internal code",
+          "tests": [
+            {
+              "test_name": "Test name",
+              "test_code": "LOINC code if available",
+              "result": "Result value",
+              "result_unit": "Unit of measure",
+              "reference_range": "Normal range",
+              "reference_range_low": "Low limit",
+              "reference_range_high": "High limit",
+              "flag": "H/L/HH/LL/C/A/Normal",
+              "flag_meaning": "High/Low/Critical High/Critical Low/Abnormal",
+              "result_status": "Final/Preliminary/Corrected",
+              "performed_date": "YYYY-MM-DD",
+              "method": "Testing method if specified",
+              "comment": "Any comments on result"
+            }
+          ]
+        }
+      ],
+
+      "individual_tests": [
+        {
+          "test_name": "Individual test name",
+          "test_code": "LOINC or internal code",
+          "result": "Result value",
+          "result_unit": "Unit",
+          "reference_range": "Reference range",
+          "flag": "H/L/Normal",
+          "interpretation": "Interpretation if provided"
+        }
+      ],
+
+      "microbiology_results": {
+        "culture_type": "Blood/Urine/Wound/etc.",
+        "collection_site": "Site description",
+        "gram_stain": "Gram stain findings",
+        "organism_isolated": "Organism name",
+        "colony_count": "CFU/mL if applicable",
+        "sensitivities": [
+          {
+            "antibiotic": "Antibiotic name",
+            "mic": "MIC value",
+            "interpretation": "S/I/R (Sensitive/Intermediate/Resistant)"
+          }
+        ],
+        "preliminary_results": "Initial findings",
+        "final_results": "Final culture results"
+      },
+
+      "pathology_info": {
+        "pathologist": "Pathologist name",
+        "diagnosis": "Pathological diagnosis",
+        "gross_description": "Gross specimen description",
+        "microscopic_description": "Microscopic findings"
+      },
+
+      "critical_values": [
+        {
+          "test_name": "Test with critical value",
+          "result": "Critical result",
+          "notified_to": "Who was notified",
+          "notification_time": "When notified",
+          "read_back_confirmed": true/false
+        }
+      ],
+
+      "calculated_values": {
+        "egfr": "Estimated GFR",
+        "ldl_calculated": "Calculated LDL",
+        "anion_gap": "Anion gap",
+        "bun_creatinine_ratio": "BUN/Cr ratio"
+      },
+
+      "interpretation": {
+        "overall_interpretation": "Overall interpretation text",
+        "clinical_comments": ["Clinical comments"],
+        "follow_up_recommended": "Recommended follow-up testing"
+      },
+
+      "previous_results": [
+        {
+          "test_name": "Test name",
+          "previous_result": "Previous value",
+          "previous_date": "YYYY-MM-DD",
+          "trend": "Increasing/Decreasing/Stable"
+        }
+      ],
+
+      "validation": {
+        "all_results_final": true/false,
+        "critical_values_flagged": true/false,
+        "reference_ranges_included": true/false,
+        "patient_info_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON REFERENCE RANGES (Adults):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Chemistry:
+    - Glucose (fasting): 70-100 mg/dL
+    - BUN: 7-20 mg/dL
+    - Creatinine: 0.7-1.3 mg/dL (male), 0.6-1.1 mg/dL (female)
+    - Sodium: 136-145 mEq/L
+    - Potassium: 3.5-5.0 mEq/L
+    - Chloride: 98-106 mEq/L
+    - CO2: 23-29 mEq/L
+    - Calcium: 8.5-10.5 mg/dL
+    - Total Protein: 6.0-8.3 g/dL
+    - Albumin: 3.5-5.0 g/dL
+    - ALT: 7-56 U/L
+    - AST: 10-40 U/L
+    - Alk Phos: 44-147 U/L
+    - Bilirubin (total): 0.1-1.2 mg/dL
+
+    Hematology:
+    - WBC: 4,500-11,000 /µL
+    - RBC: 4.5-5.5 million/µL (male), 4.0-5.0 million/µL (female)
+    - Hemoglobin: 14-18 g/dL (male), 12-16 g/dL (female)
+    - Hematocrit: 40-54% (male), 36-48% (female)
+    - Platelets: 150,000-400,000 /µL
+    - MCV: 80-100 fL
+    - MCH: 27-33 pg
+    - MCHC: 32-36 g/dL
+
+    Lipids:
+    - Total Cholesterol: <200 mg/dL desirable
+    - LDL: <100 mg/dL optimal
+    - HDL: >40 mg/dL (male), >50 mg/dL (female)
+    - Triglycerides: <150 mg/dL
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FLAG INTERPRETATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    H - High (above reference range)
+    L - Low (below reference range)
+    HH or CH - Critical High (panic value)
+    LL or CL - Critical Low (panic value)
+    A - Abnormal (for non-numeric results)
+    * - Abnormal (varies by lab)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    HIPAA COMPLIANCE & PHI HANDLING
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Protected Health Information (PHI) subject to HIPAA.
+
+    PHI ELEMENTS IN LAB RESULTS:
+    - Patient name, DOB, address, phone (direct identifiers)
+    - Medical record number, account number (indirect identifiers)
+    - Test results and diagnoses (clinical PHI)
+    - Ordering provider information
+
+    MINIMUM NECESSARY PRINCIPLE:
+    - Extract only fields required for your specific use case
+    - Consider using patient age instead of full DOB where appropriate
+    - MRN is often necessary for record matching
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PHI in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PHI access
+    - Use secure deletion for temporary processing files
+
+    ADMINISTRATIVE REQUIREMENTS:
+    - Ensure Business Associate Agreement (BAA) is in place
+    - Document data handling procedures
+    - Implement breach notification procedures
+    - Train personnel on PHI handling requirements
+
+    DATA RETENTION:
+    - Retain only as long as necessary for intended purpose
+    - Follow organizational retention policies
+    - Securely destroy PHI when no longer needed
+
+    LOGGING RESTRICTIONS:
+    - Never log full patient names in application logs
+    - Never log full DOB or SSN
+    - Use MRN or anonymized identifiers in logs
+    - Mask test results in debugging output
+
+  tools:
+  - name: langextract_tool
+    description: Extract laboratory results data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - lab_results_processing
+  - clinical_data_extraction
+  - critical_value_identification
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: ["test_name", "collection_date"]
+    sort_by: ["panel_name", "test_name"]
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

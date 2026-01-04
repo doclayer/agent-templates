@@ -1,0 +1,89 @@
+================================================================================
+                      PACIFIC COAST CREDIT UNION
+                       SAVINGS ACCOUNT STATEMENT
+================================================================================
+
+Credit Union Information:
+Pacific Coast Credit Union
+Member Services: 1-888-555-9876
+Routing Number: 322271627
+Branch: Downtown Los Angeles
+
+Account Holder:
+MARIA ELENA GONZALEZ
+2456 Wilshire Boulevard, Apt 8C
+Los Angeles, CA 90057
+
+================================================================================
+ACCOUNT SUMMARY
+================================================================================
+
+Account Number: XXXX-XXXX-8934
+Account Type: High-Yield Savings
+Statement Period: August 1, 2024 - August 31, 2024
+
+Beginning Balance (08/01/2024):        $45,234.00
+Total Deposits:                        $32,500.00
+Total Withdrawals:                     $5,000.00
+Dividends Earned:                      $18.75
+Ending Balance (08/31/2024):           $72,752.75
+
+Average Daily Balance:                 $58,125.50
+Lowest Balance (08/01/2024):           $45,234.00
+
+================================================================================
+DEPOSITS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+08/05/2024  ACH TRANSFER FROM CHASE CHECKING XXX4521     $5,000.00
+08/12/2024  MOBILE CHECK DEPOSIT                          $2,500.00
+08/15/2024  WIRE TRANSFER - GONZALEZ FAMILY TRUST        $15,000.00
+08/20/2024  ACH TRANSFER FROM CHASE CHECKING XXX4521     $5,000.00
+08/28/2024  MOBILE CHECK DEPOSIT - TAX REFUND            $5,000.00
+
+TOTAL DEPOSITS:                                           $32,500.00
+
+================================================================================
+WITHDRAWALS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+08/22/2024  ACH TRANSFER TO CHECKING XXXX4521            $5,000.00
+
+TOTAL WITHDRAWALS:                                        $5,000.00
+
+================================================================================
+LARGE DEPOSIT ANALYSIS
+================================================================================
+
+The following deposits may require source documentation for lending purposes:
+
+Date        Amount       Description                    Potential Source
+----------  -----------  ---------------------------   ------------------
+08/15/2024  $15,000.00   WIRE - GONZALEZ FAMILY TRUST  Gift/Family Trust
+08/28/2024  $5,000.00    TAX REFUND                    IRS Tax Refund
+
+Total Large Deposits: $20,000.00
+
+================================================================================
+DIVIDEND INFORMATION
+================================================================================
+
+Annual Percentage Yield (APY): 4.25%
+Dividends Paid This Period: $18.75
+Year-to-Date Dividends: $156.42
+
+================================================================================
+ACCOUNT NOTICES
+================================================================================
+
+- This account is federally insured by NCUA up to $250,000
+- No withdrawal limits apply to this account type
+- Interest is compounded daily and credited monthly
+
+================================================================================
+                        END OF STATEMENT
+================================================================================

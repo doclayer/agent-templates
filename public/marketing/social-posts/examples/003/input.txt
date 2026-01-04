@@ -1,0 +1,36 @@
+INTERNAL MEMO - NOT FOR PUBLICATION
+
+CONFIDENTIAL - Draft for Review
+
+Subject: Product delays and team restructuring
+From: CEO Office
+Date: March 2025
+
+Team,
+
+As you know, we've faced significant challenges this quarter. I wanted to provide an update on several matters:
+
+1. PRODUCT DELAYS
+The v3.0 release originally scheduled for Q1 will be pushed to Q3. Engineering encountered unexpected technical debt that requires addressing before launch.
+
+2. TEAM CHANGES
+We will be reducing headcount by approximately 15% across departments. Affected employees will be notified individually by their managers.
+
+3. CUSTOMER IMPACT
+Some enterprise customers have expressed frustration with the delays. We've offered extended contracts and discounts to retain key accounts.
+
+4. FINANCIAL OUTLOOK
+Q1 revenue is expected to miss projections by 20%. We are implementing cost-cutting measures.
+
+---
+Marketing team note: Leadership wants us to create social posts around "company updates" but this memo has sensitive info. What can we actually share externally?
+
+Constraints:
+- Cannot mention layoffs
+- Cannot mention specific revenue numbers
+- Cannot admit product delays publicly
+- CEO quote: "We remain committed to innovation"
+
+Approved for external use:
+- General "commitment to customers" messaging
+- "Exciting updates coming later this year"

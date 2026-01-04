@@ -1,0 +1,98 @@
+{
+  "document_type": "mutual_nda",
+  "parties": [
+    "ACME Pharmaceuticals, Inc.",
+    "BioTech Innovations Ltd.",
+    "Research Partners AG"
+  ],
+  "party_types": [
+    "Mutual - Disclosing and Receiving",
+    "Mutual - Disclosing and Receiving",
+    "Mutual - Disclosing and Receiving"
+  ],
+  "effective_date": "2024-03-01",
+  "confidential_info": [
+    "Research data and clinical trial results",
+    "Drug formulations and manufacturing processes",
+    "Patent applications and intellectual property strategies",
+    "Financial terms and business valuations",
+    "Regulatory submissions and correspondence"
+  ],
+  "marking_requirement": false,
+  "marking_details": "Information need not be marked to be considered confidential",
+  "exclusions": [],
+  "permitted_disclosures": [
+    "Directors, officers, employees, and professional advisors on need-to-know basis",
+    "As required by law or legal process",
+    "Regulatory authorities for drug development activities"
+  ],
+  "term": "7 years",
+  "survival_period": "Indefinite for trade secrets, 10 years for other information",
+  "return_obligation": "Return or destroy all tangible embodiments upon termination or request",
+  "non_compete_provision": {
+    "present": true,
+    "duration": "2 years post-termination",
+    "scope": "Business directly competing with joint venture activities"
+  },
+  "anti_assignment": true,
+  "remedies": [
+    "Specific performance",
+    "Injunctive relief without proving actual damages"
+  ],
+  "governing_law": "England and Wales",
+  "dispute_resolution": "ICC Arbitration in London",
+  "compliance_status": {
+    "overall": "needs_review",
+    "term_compliant": false,
+    "survival_compliant": true,
+    "exclusions_compliant": false,
+    "return_obligation_compliant": true,
+    "remedies_compliant": true,
+    "definition_compliant": true
+  },
+  "risk_assessment": "high",
+  "findings": [
+    {
+      "category": "critical",
+      "severity": "high",
+      "description": "Non-compete provision embedded in NDA - requires separate negotiation",
+      "clause_reference": "Section 7",
+      "recommendation": "Remove non-compete or negotiate as separate agreement"
+    },
+    {
+      "category": "warning",
+      "severity": "medium",
+      "description": "Term exceeds playbook maximum of 5 years (7 years specified)",
+      "clause_reference": "Section 3",
+      "recommendation": "Negotiate reduction to 5 years or justify extension for trade secrets"
+    },
+    {
+      "category": "warning",
+      "severity": "medium",
+      "description": "No standard exclusions defined (public information, prior knowledge, etc.)",
+      "clause_reference": "Section 1",
+      "recommendation": "Add standard exclusions to Section 1"
+    },
+    {
+      "category": "positive",
+      "description": "Strong survival provisions appropriate for pharmaceutical trade secrets",
+      "clause_reference": "Section 4"
+    },
+    {
+      "category": "positive",
+      "description": "Clear return/destruction obligation",
+      "clause_reference": "Section 5"
+    },
+    {
+      "category": "info",
+      "description": "Multi-party agreement with mutual disclosure - ensure all parties bound equally",
+      "clause_reference": "Throughout"
+    }
+  ],
+  "recommendations": [
+    "Remove or separately negotiate the non-compete provision in Section 7",
+    "Add standard exclusions for publicly available information, prior knowledge, and independent development",
+    "Consider reducing term from 7 years to 5 years unless trade secrets justify longer period",
+    "Clarify marking requirements to avoid disputes about what constitutes confidential information"
+  ]
+}

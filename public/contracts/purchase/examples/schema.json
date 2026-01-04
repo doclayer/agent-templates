@@ -1,0 +1,387 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "purchase_price"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "purchase_agreement",
+      "description": "Document type"
+    },
+    "agreement_type": {
+      "type": "string",
+      "enum": [
+        "asset_purchase",
+        "stock_purchase",
+        "real_property",
+        "goods"
+      ],
+      "description": "Agreement type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "seller",
+        "buyer"
+      ],
+      "properties": {
+        "seller": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "llc",
+                "individual"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Seller"
+        },
+        "buyer": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "llc",
+                "individual"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Buyer"
+        }
+      },
+      "description": "Parties"
+    },
+    "assets_purchased": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Description"
+        },
+        "included_assets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Included assets"
+        },
+        "excluded_assets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Excluded assets"
+        },
+        "assumed_liabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Assumed liabilities"
+        },
+        "excluded_liabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Excluded liabilities"
+        }
+      },
+      "description": "Assets purchased"
+    },
+    "purchase_price": {
+      "type": "object",
+      "properties": {
+        "total_price": {
+          "type": "string",
+          "description": "Total "
+        },
+        "allocation": {
+          "type": "string",
+          "description": "Allocation"
+        },
+        "earnout": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean",
+              "description": "Applicable"
+            },
+            "structure": {
+              "type": "string",
+              "description": "Structure"
+            },
+            "maximum": {
+              "type": "string",
+              "description": "Maximum"
+            },
+            "period": {
+              "type": "string",
+              "description": "Period"
+            }
+          },
+          "description": "Earnout"
+        },
+        "adjustments": {
+          "type": "object",
+          "properties": {
+            "working_capital": {
+              "type": "boolean",
+              "description": "Working capital"
+            },
+            "target": {
+              "type": "string",
+              "description": "Target"
+            },
+            "mechanism": {
+              "type": "string",
+              "description": "Mechanism"
+            }
+          },
+          "description": "Adjustments"
+        }
+      },
+      "description": "Purchase price"
+    },
+    "payment_terms": {
+      "type": "object",
+      "properties": {
+        "cash_at_closing": {
+          "type": "string",
+          "description": "Cash at closing"
+        },
+        "seller_financing": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean",
+              "description": "Applicable"
+            },
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "interest_rate": {
+              "type": "string",
+              "description": "Interest rate"
+            },
+            "term": {
+              "type": "string",
+              "description": "Term"
+            }
+          },
+          "description": "Seller financing"
+        },
+        "escrow": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "term": {
+              "type": "string",
+              "description": "Term"
+            },
+            "release_conditions": {
+              "type": "string",
+              "description": "Release conditions"
+            }
+          },
+          "description": "Escrow"
+        }
+      },
+      "description": "Payment terms"
+    },
+    "closing": {
+      "type": "object",
+      "properties": {
+        "closing_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Closing date"
+        },
+        "closing_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Closing conditions"
+        },
+        "buyer_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Buyer conditions"
+        },
+        "seller_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Seller conditions"
+        },
+        "termination_rights": {
+          "type": "string",
+          "description": "Termination rights"
+        }
+      },
+      "description": "Closing"
+    },
+    "representations_warranties": {
+      "type": "object",
+      "properties": {
+        "seller_reps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Seller reps"
+        },
+        "buyer_reps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Buyer reps"
+        },
+        "survival_period": {
+          "type": "string",
+          "description": "Survival period"
+        },
+        "disclosure_schedules": {
+          "type": "boolean",
+          "description": "Disclosure schedules"
+        }
+      },
+      "description": "Representations warranties"
+    },
+    "covenants": {
+      "type": "object",
+      "properties": {
+        "pre_closing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Pre closing"
+        },
+        "post_closing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Post closing"
+        },
+        "non_compete": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "scope": {
+              "type": "string",
+              "description": "Scope"
+            },
+            "duration": {
+              "type": "string",
+              "description": "Duration"
+            }
+          },
+          "description": "Non compete"
+        }
+      },
+      "description": "Covenants"
+    },
+    "indemnification": {
+      "type": "object",
+      "properties": {
+        "seller_indemnifies": {
+          "type": "string",
+          "description": "Seller indemnifies"
+        },
+        "buyer_indemnifies": {
+          "type": "string",
+          "description": "Buyer indemnifies"
+        },
+        "basket": {
+          "type": "string",
+          "description": "Basket"
+        },
+        "cap": {
+          "type": "string",
+          "description": "Cap"
+        },
+        "survival": {
+          "type": "string",
+          "description": "Survival"
+        }
+      },
+      "description": "Indemnification"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "seller_signed": {
+          "type": "boolean",
+          "description": "Seller signed"
+        },
+        "buyer_signed": {
+          "type": "boolean",
+          "description": "Buyer signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

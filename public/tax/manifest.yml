@@ -1,0 +1,88 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.tax
+  displayName: Tax Document Analysis
+  version: 1.0.0
+  description: 'Base tax document extraction: Extract tax information, filing details, and financial data from tax forms and returns.'
+  tags:
+  - tax
+  - finance
+  - compliance
+  - irs
+  - document-processing
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gpt-4o
+  extraction_mode: text
+  instructions: |
+    Extract tax document information in a structured format. For each field:
+    - document_type: Type of tax document (w2, 1099, 1040, vat_invoice, etc.)
+    - tax_year: Tax year the document applies to
+    - taxpayer_name: Name of the taxpayer/recipient
+    - taxpayer_id: Tax identification number (SSN, EIN, VAT number, etc.)
+    - payer_name: Name of the payer/employer if applicable
+    - payer_id: Payer's tax identification number
+    - total_income: Total income or amount reported
+    - tax_withheld: Total tax withheld if applicable
+    - currency: Currency of amounts (USD, EUR, GBP, etc.)
+
+    Always extract actual values from the document. Use empty string "" if a field is not found.
+    For monetary amounts, extract as decimal numbers without currency symbols.
+    Mask sensitive data appropriately (last 4 digits of SSN visible).
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from tax documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        Form W-2 Wage and Tax Statement 2024
+        Employee's SSN: XXX-XX-1234
+        Employer's EIN: 12-3456789
+        Employee: John Smith
+        Employer: Acme Corporation
+        Wages: $75,000.00
+        Federal Tax Withheld: $12,500.00
+      output:
+        document_type: "w2"
+        tax_year: "2024"
+        taxpayer_name: "John Smith"
+        taxpayer_id: "XXX-XX-1234"
+        payer_name: "Acme Corporation"
+        payer_id: "12-3456789"
+        total_income: "75000.00"
+        tax_withheld: "12500.00"
+        currency: "USD"
+  capabilities:
+  - tax_extraction
+  - financial_analysis
+  - compliance_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2000
+  chunking:
+    enabled: false
+    strategy: none
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+  integration:
+    a2a_enabled: true

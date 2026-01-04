@@ -1,0 +1,291 @@
+AGREEMENT AND PLAN OF MERGER
+
+This Agreement and Plan of Merger ("Agreement") is entered into as of March 1, 2025 ("Effective Date"), by and among:
+
+ACQUIRER:
+ZENITH TECHNOLOGIES INC., a Delaware corporation ("Acquirer" or "Parent")
+Principal Address: 1500 Technology Center Drive, Santa Clara, CA 95054
+Contact: General Counsel
+
+MERGER SUBSIDIARY:
+ZENITH ACQUISITION SUB LLC, a Delaware limited liability company and wholly-owned subsidiary of Acquirer ("Merger Sub")
+Principal Address: 1500 Technology Center Drive, Santa Clara, CA 95054
+
+TARGET:
+INNOVATE SOFTWARE SOLUTIONS INC., a Delaware corporation ("Target" or the "Company")
+Principal Address: 2800 Sand Hill Road, Menlo Park, CA 94025
+Contact: General Counsel
+
+RECITALS
+
+WHEREAS, the Boards of Directors of Acquirer, Merger Sub, and Target have each determined that it is advisable and in the best interests of their respective companies and stockholders to consummate the merger of Merger Sub with and into Target, with Target surviving as a wholly-owned subsidiary of Acquirer, upon the terms and conditions set forth herein;
+
+WHEREAS, the parties intend that the Merger qualify as a "reorganization" within the meaning of Section 368(a) of the Internal Revenue Code;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agree as follows:
+
+ARTICLE I - THE MERGER
+
+1.1 The Merger. Upon the terms and conditions set forth in this Agreement, at the Effective Time, Merger Sub shall be merged with and into Target (the "Merger"), with Target continuing as the surviving corporation (the "Surviving Corporation").
+
+1.2 Transaction Structure. The Merger shall be structured as a reverse triangular merger.
+
+1.3 Effective Time. The Merger shall become effective upon the filing of the Certificate of Merger with the Secretary of State of Delaware (the "Effective Time").
+
+1.4 Effects of the Merger. At the Effective Time:
+(a) Target shall continue as the Surviving Corporation and a wholly-owned subsidiary of Acquirer;
+(b) The separate existence of Merger Sub shall cease;
+(c) The certificate of incorporation of Target shall be the certificate of incorporation of the Surviving Corporation;
+(d) The bylaws of Target shall be the bylaws of the Surviving Corporation.
+
+ARTICLE II - CONSIDERATION
+
+2.1 Total Consideration. The aggregate consideration for the Merger shall be:
+- Cash Consideration: $450,000,000 (Four Hundred Fifty Million Dollars)
+- Stock Consideration: 15,000,000 shares of Acquirer Common Stock
+- Total Implied Value: $750,000,000 (based on Acquirer stock price of $20.00/share)
+
+2.2 Per Share Consideration. At the Effective Time, each share of Target Common Stock issued and outstanding (other than Excluded Shares) shall be converted into the right to receive:
+(a) $22.50 in cash (the "Cash Consideration"); and
+(b) 0.75 shares of Acquirer Common Stock (the "Stock Consideration")
+(collectively, the "Merger Consideration")
+
+2.3 Consideration Type. The Merger Consideration is MIXED (cash and stock).
+
+2.4 Exchange Ratio.
+(a) The Stock Consideration is based on a FIXED exchange ratio of 0.75 shares of Acquirer Common Stock for each share of Target Common Stock.
+(b) Collar: None. The exchange ratio is fixed regardless of fluctuations in Acquirer's stock price.
+
+2.5 Earnout.
+(a) Applicable: YES
+(b) Structure: Former Target stockholders shall be entitled to receive additional consideration if the Company achieves certain revenue milestones during the 24-month period following the Closing:
+    - Revenue Milestone 1: If Company revenue exceeds $100 million in Year 1, an additional $25,000,000 in Acquirer stock
+    - Revenue Milestone 2: If Company revenue exceeds $150 million in Year 2, an additional $50,000,000 in Acquirer stock
+(c) Maximum Earnout: $75,000,000
+(d) Earnout Period: 24 months from Closing
+
+2.6 Purchase Price Adjustments.
+(a) Working Capital Adjustment: YES
+    - Target Working Capital: $15,000,000
+    - Adjustment: Dollar-for-dollar adjustment for difference between actual working capital at Closing and Target Working Capital
+(b) Net Debt Adjustment: YES
+    - Purchase price reduced by indebtedness in excess of $5,000,000
+(c) Calculation: Working capital and net debt calculated per methodology in Schedule 2.6
+
+ARTICLE III - TREATMENT OF SECURITIES
+
+3.1 Common Stock. Each share of Target Common Stock shall be converted into the Merger Consideration as set forth in Section 2.2.
+
+3.2 Preferred Stock. Each share of Target Series A Preferred Stock shall first be converted to Common Stock at the applicable conversion ratio, then converted into the Merger Consideration.
+
+3.3 Stock Options. Each outstanding option to purchase Target Common Stock shall be assumed by Acquirer and converted into an option to purchase Acquirer Common Stock, with appropriate adjustments to exercise price and number of shares based on the Exchange Ratio.
+
+3.4 Restricted Stock Units. Each outstanding RSU shall be assumed by Acquirer and converted into an RSU representing shares of Acquirer Common Stock based on the Exchange Ratio, subject to the same vesting schedule.
+
+3.5 Warrants. Each outstanding warrant to purchase Target Common Stock shall be assumed by Acquirer and converted into a warrant to purchase Acquirer Common Stock on equivalent terms.
+
+3.6 Excluded Shares. The following shares shall not be entitled to Merger Consideration:
+(a) Treasury shares;
+(b) Shares held by Acquirer or any subsidiary;
+(c) Shares held by stockholders who validly exercise appraisal rights under Delaware law.
+
+ARTICLE IV - REPRESENTATIONS AND WARRANTIES OF TARGET
+
+4.1 Target Representations. Target represents and warrants to Acquirer that:
+
+(a) Organization. Target is duly organized, validly existing, and in good standing under Delaware law.
+
+(b) Capitalization. Target's authorized capital consists of 50,000,000 shares of Common Stock and 10,000,000 shares of Preferred Stock. As of the date hereof, 20,000,000 shares of Common Stock are issued and outstanding.
+
+(c) Authority. Target has authority to execute this Agreement and consummate the Merger.
+
+(d) No Conflicts. This Agreement does not conflict with Target's certificate of incorporation, bylaws, or any material agreement.
+
+(e) Financial Statements. Target's audited financial statements fairly present its financial condition.
+
+(f) Absence of Changes. Since December 31, 2024, there has been no Material Adverse Effect.
+
+(g) Litigation. There is no pending litigation that would have a Material Adverse Effect.
+
+(h) Intellectual Property. Target owns or has rights to all intellectual property necessary for its business.
+
+(i) Compliance with Laws. Target is in compliance with all applicable laws.
+
+(j) Tax Matters. Target has filed all required tax returns and paid all taxes due.
+
+(k) Employee Benefits. All employee benefit plans comply with applicable law.
+
+(l) Environmental. Target is in compliance with environmental laws.
+
+(m) Material Contracts. All material contracts are valid and in full force.
+
+4.2 Disclosure Schedules. Target has delivered Disclosure Schedules setting forth exceptions to the representations and warranties.
+
+4.3 Survival. The representations and warranties shall survive the Closing for 18 months, except fundamental representations (organization, capitalization, authority) which survive for 36 months.
+
+ARTICLE V - REPRESENTATIONS AND WARRANTIES OF ACQUIRER
+
+5.1 Acquirer Representations. Acquirer represents and warrants that:
+
+(a) Organization. Acquirer is duly organized and in good standing under Delaware law.
+
+(b) Authority. Acquirer has authority to execute this Agreement and consummate the Merger.
+
+(c) No Conflicts. This Agreement does not conflict with Acquirer's organizational documents or material agreements.
+
+(d) Financing. Acquirer has sufficient funds and committed financing to pay the Cash Consideration.
+
+(e) SEC Filings. Acquirer's SEC filings are accurate and complete in all material respects.
+
+(f) Acquirer Stock. The Acquirer Common Stock to be issued will be validly issued and freely tradeable.
+
+ARTICLE VI - COVENANTS
+
+6.1 Conduct of Business. From the date hereof until the Closing, Target shall conduct its business in the ordinary course consistent with past practice and shall:
+(a) Maintain its corporate existence;
+(b) Preserve relationships with customers, suppliers, and employees;
+(c) Not make any material capital expenditures exceeding $500,000;
+(d) Not hire or terminate senior executives without Acquirer consent;
+(e) Not amend its organizational documents;
+(f) Not issue any securities or declare dividends;
+(g) Not incur indebtedness exceeding $1,000,000;
+(h) Not acquire any business or assets exceeding $500,000.
+
+6.2 No-Shop Provision.
+(a) Target shall not, directly or indirectly, solicit, initiate, or encourage any Acquisition Proposal.
+(b) Target shall immediately cease any ongoing discussions regarding alternative transactions.
+(c) Fiduciary Out: Notwithstanding the foregoing, Target's Board may engage with unsolicited Superior Proposals if the Board determines in good faith, after consultation with outside counsel, that failure to do so would be inconsistent with its fiduciary duties.
+
+6.3 Go-Shop Provision. NOT APPLICABLE. This Agreement contains a no-shop provision.
+
+6.4 Employee Matters. For a period of 12 months following the Closing, Acquirer shall:
+(a) Provide Company employees with compensation and benefits substantially comparable to similarly situated Acquirer employees;
+(b) Credit Company employees with service time for purposes of eligibility and vesting.
+
+6.5 Access to Information. Target shall provide Acquirer reasonable access to its properties, books, and records for due diligence purposes.
+
+ARTICLE VII - CONDITIONS TO CLOSING
+
+7.1 Mutual Conditions. The obligations of each party to consummate the Merger are subject to:
+(a) No Injunction. No court order or injunction prohibiting the Merger;
+(b) HSR Clearance. Expiration or termination of the HSR waiting period;
+(c) Stockholder Approval. Approval by Target stockholders.
+
+7.2 Conditions to Acquirer's Obligations. Acquirer's obligations are subject to:
+(a) Target's representations being true and correct in all material respects at Closing;
+(b) Target having performed its covenants in all material respects;
+(c) Receipt of officer's certificate confirming (a) and (b);
+(d) No Material Adverse Effect having occurred.
+
+7.3 Conditions to Target's Obligations. Target's obligations are subject to:
+(a) Acquirer's representations being true and correct at Closing;
+(b) Acquirer having performed its covenants;
+(c) Receipt of officer's certificate;
+(d) Acquirer stock having been approved for listing on NASDAQ.
+
+7.4 Regulatory Approvals.
+(a) HSR Act: YES - Filing required; $2.4 billion threshold exceeded
+(b) Other Antitrust: None required
+(c) CFIUS: NO - No foreign investment concerns
+(d) Industry-Specific: None required
+
+7.5 Stockholder Approval.
+(a) Target Stockholder Approval: YES - Majority of outstanding shares
+(b) Acquirer Stockholder Approval: NO - Not required
+(c) Threshold: Majority of outstanding Target shares entitled to vote
+
+7.6 Financing Condition. NO - Acquirer has committed financing; no financing condition.
+
+7.7 Material Adverse Change Out. YES - Acquirer may terminate if Material Adverse Effect occurs.
+
+ARTICLE VIII - TERMINATION
+
+8.1 Termination Rights. This Agreement may be terminated:
+(a) By mutual written consent;
+(b) By either party if the Closing has not occurred by September 1, 2025 (the "Outside Date");
+(c) By either party if any Governmental Authority issues a final, non-appealable order prohibiting the Merger;
+(d) By Acquirer if Target materially breaches and fails to cure within 30 days;
+(e) By Target if Acquirer materially breaches and fails to cure within 30 days;
+(f) By Acquirer if Target's Board changes its recommendation or enters into an alternative transaction;
+(g) By Target to accept a Superior Proposal (subject to payment of termination fee).
+
+8.2 Termination Fees.
+(a) Target Break-Up Fee: $30,000,000 (4% of equity value)
+    - Payable if Target terminates to accept Superior Proposal
+    - Payable if Acquirer terminates due to Target Board recommendation change
+    - Payable if Target terminates and enters into alternative transaction within 12 months
+
+(b) Acquirer Reverse Break-Up Fee: $45,000,000 (6% of equity value)
+    - Payable if Acquirer fails to obtain required financing
+    - Payable if Acquirer willfully breaches this Agreement
+    - Payable if Acquirer fails to close when all conditions are satisfied
+
+8.3 Expense Reimbursement. If this Agreement is terminated by Acquirer due to Target's breach, Target shall reimburse Acquirer's expenses up to $5,000,000.
+
+8.4 Specific Performance. YES - Each party is entitled to specific performance to enforce the terms of this Agreement.
+
+ARTICLE IX - CLOSING
+
+9.1 Closing Date. The Closing shall occur on the third business day after all conditions to Closing have been satisfied or waived, or such other date as the parties may agree.
+
+9.2 Outside Date. If the Closing has not occurred by September 1, 2025, either party may terminate this Agreement (subject to extension as provided herein).
+
+9.3 Extension Rights. The Outside Date may be extended by either party for up to 90 days if the only unsatisfied condition is regulatory approval.
+
+ARTICLE X - INDEMNIFICATION
+
+10.1 Survival Period. Representations and warranties survive for 18 months from Closing, except fundamental representations (36 months) and tax matters (statute of limitations plus 60 days).
+
+10.2 Indemnification Cap. Target stockholders' indemnification liability shall not exceed $37,500,000 (5% of equity value), except for fraud or fundamental representations.
+
+10.3 Basket/Deductible. Indemnification claims shall be subject to:
+(a) Per-claim threshold: $100,000
+(b) Aggregate deductible: $3,750,000 (0.5% of equity value)
+Claims exceeding the deductible shall be paid from the first dollar.
+
+10.4 Escrow.
+(a) Amount: $37,500,000 (5% of equity value) to be held in escrow
+(b) Term: 18 months from Closing
+(c) Release: On 18-month anniversary, less reserved amounts for pending claims
+
+10.5 R&W Insurance. Acquirer shall obtain a representation and warranty insurance policy with coverage of at least $50,000,000.
+
+ARTICLE XI - GENERAL PROVISIONS
+
+11.1 Governing Law. This Agreement shall be governed by the laws of the State of Delaware.
+
+11.2 Dispute Resolution. Any dispute shall be resolved by LITIGATION in the Court of Chancery of the State of Delaware.
+
+11.3 Amendment. This Agreement may be amended only by written instrument signed by all parties.
+
+11.4 Assignment. This Agreement may not be assigned without the other parties' consent.
+
+11.5 Entire Agreement. This Agreement constitutes the entire agreement among the parties.
+
+11.6 Confidentiality. The terms of this Agreement and all information exchanged shall remain confidential until public announcement.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+ACQUIRER:
+ZENITH TECHNOLOGIES INC.
+
+By: _________________________________
+Name: David Chen
+Title: Chief Executive Officer
+Date: March 1, 2025
+
+MERGER SUB:
+ZENITH ACQUISITION SUB LLC
+
+By: _________________________________
+Name: Jennifer Walsh
+Title: President
+Date: March 1, 2025
+
+TARGET:
+INNOVATE SOFTWARE SOLUTIONS INC.
+
+By: _________________________________
+Name: Michael Rodriguez
+Title: Chief Executive Officer
+Date: March 1, 2025

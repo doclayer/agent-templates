@@ -1,0 +1,54 @@
+Form W-2 Wage and Tax Statement                              2024
+                                                            Copy B
+                                                            To Be Filed With
+                                                            Employee's FEDERAL
+                                                            Tax Return
+
+a  Employee's social security number: 123-45-6789
+
+b  Employer identification number (EIN): 36-1234567
+
+c  Employer's name, address, and ZIP code:
+   MIDWEST MANUFACTURING CORP
+   1500 INDUSTRIAL PARKWAY
+   CHICAGO, IL 60601
+
+d  Control number: W2-2024-00458
+
+e  Employee's first name and initial: JAMES R
+   Last name: MARTINEZ
+   Suff.:
+
+f  Employee's address and ZIP code:
+   2847 LINCOLN AVENUE, APT 12
+   CHICAGO, IL 60614
+
+1  Wages, tips, other compensation ............... $78,500.00
+2  Federal income tax withheld ................... $12,450.00
+3  Social security wages ......................... $78,500.00
+4  Social security tax withheld .................. $4,867.00
+5  Medicare wages and tips ....................... $78,500.00
+6  Medicare tax withheld ......................... $1,138.25
+7  Social security tips ..........................
+8  Allocated tips ................................
+9
+10 Dependent care benefits .......................
+11 Nonqualified plans ............................
+
+12a Code: D     Amount: $8,500.00
+12b Code: DD    Amount: $12,840.00
+12c Code:       Amount:
+12d Code:       Amount:
+
+13 [X] Retirement plan    [ ] Statutory employee    [ ] Third-party sick pay
+
+14 Other:
+   UNION DUES                                        $624.00
+
+15 State    Employer's state ID no.    16 State wages    17 State income tax
+   IL       36-1234567                 $78,500.00        $3,728.75
+
+18 Local wages, tips, etc.    19 Local income tax    20 Locality name
+   $78,500.00                 $785.00                CHICAGO
+
+Form W-2                       www.irs.gov/FormW2        Department of the Treasury - IRS

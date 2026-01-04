@@ -1,0 +1,381 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: ops.uptime-slo-report
+  displayName: Uptime SLO Report
+  version: 1.0.0
+  description: 'Uptime SLO Report: Compute SLO compliance from uptime CSV and produce report.'
+  tags:
+  - ops
+  - monitoring
+  - operations
+  - uptime-slo-report
+  - incident
+  category: ops
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Analyze uptime data, availability metrics, and SLO reports to compute compliance status,
+    error budget consumption, and generate actionable reliability reports for stakeholders.
+
+    ===============================================================================
+    DOCUMENT OVERVIEW
+    ===============================================================================
+
+    This agent processes various SLO and uptime data formats including:
+    - Uptime CSV exports from monitoring tools
+    - Monthly/quarterly availability reports
+    - SLO compliance dashboards and exports
+    - Error budget tracking spreadsheets
+    - Incident impact summaries
+    - Synthetic monitoring reports
+    - Real user monitoring (RUM) availability data
+    - Status page historical data
+
+    ===============================================================================
+    SLO METRICS TO ANALYZE
+    ===============================================================================
+
+    Availability Metrics:
+    - Uptime percentage (target vs actual)
+    - Total downtime (minutes/hours)
+    - Incident count and duration
+    - Mean Time To Recovery (MTTR)
+    - Mean Time Between Failures (MTBF)
+
+    Error Budget Analysis:
+    - Total error budget allocation
+    - Budget consumed (minutes or percentage)
+    - Budget remaining
+    - Burn rate (consumption velocity)
+    - Projected budget exhaustion date
+
+    Compliance Status:
+    - SLO met/missed determination
+    - Monthly breakdown (for quarterly reports)
+    - Trend analysis (improving/degrading)
+    - Breach details and root causes
+
+    Incident Summary:
+    - Number of incidents affecting SLO
+    - Incident severity breakdown
+    - Primary causes of downtime
+    - Remediation actions taken
+
+    ===============================================================================
+    CALCULATION GUIDELINES
+    ===============================================================================
+
+    Uptime Calculation:
+    - Uptime % = ((Total Minutes - Downtime Minutes) / Total Minutes) * 100
+    - Monthly minutes: 43,200 (30 days) to 44,640 (31 days)
+    - Account for maintenance windows if excluded from SLO
+
+    Error Budget Calculation:
+    - Error Budget = Total Minutes * (1 - SLO Target)
+    - Example: 99.9% SLO with 44,640 minutes = 44.64 minutes budget
+    - Budget Used = Total Downtime Minutes
+    - Budget Remaining = Error Budget - Budget Used
+
+    SLO Status Determination:
+    - MET: Actual uptime >= SLO target
+    - MISSED/BREACHED: Actual uptime < SLO target
+    - AT RISK: >80% of error budget consumed
+
+    ===============================================================================
+    OUTPUT FORMAT
+    ===============================================================================
+
+    Return a JSON object with the following structure:
+
+    For Monthly Reports:
+    {
+      "service": "<service name or URL>",
+      "slo_target": "<target uptime percentage>",
+      "actual_uptime": "<achieved uptime percentage>",
+      "slo_status": "MET|MISSED|AT_RISK",
+      "total_downtime": "<total downtime with units>",
+      "incident_count": "<number of incidents>",
+      "error_budget_total": "<allocated error budget>",
+      "error_budget_used": "<consumed error budget>",
+      "error_budget_remaining": "<remaining budget with percentage>",
+      "document_type": "slo_report"
+    }
+
+    For Quarterly Reports:
+    {
+      "service": "<service name>",
+      "slo_target": "<target uptime percentage>",
+      "quarterly_average": "<average uptime for quarter>",
+      "quarterly_status": "MET|MISSED",
+      "months_met": "<count of months meeting SLO>",
+      "months_breached": "<count of months missing SLO>",
+      "breach_month": "<month(s) with SLO breach>",
+      "breach_downtime": "<total downtime during breach>",
+      "breach_cause": "<root cause of breach>",
+      "recommendations": "<improvement recommendations>",
+      "document_type": "slo_quarterly_report"
+    }
+
+    ===============================================================================
+    FIELD DESCRIPTIONS
+    ===============================================================================
+
+    service (required):
+      - Service name, hostname, or URL being measured
+      - Use consistent naming from source data
+
+    slo_target (required):
+      - Target uptime percentage as specified in SLA/SLO
+      - Format: "99.95%" or "99.9%"
+
+    actual_uptime:
+      - Achieved uptime for the reporting period
+      - Calculate from provided data if not explicit
+
+    slo_status:
+      - "MET" - Target achieved
+      - "MISSED" - Target not achieved
+      - "AT_RISK" - Met but error budget critically low
+
+    total_downtime:
+      - Sum of all downtime periods
+      - Include units: "15 minutes", "2.5 hours"
+
+    incident_count:
+      - Number of distinct incidents causing downtime
+      - Count separate events, not individual alerts
+
+    error_budget_total:
+      - Allocated error budget for the period
+      - Include units: "22.3 minutes" or "0.05%"
+
+    error_budget_used:
+      - Consumed portion of error budget
+      - Equal to total_downtime for availability SLOs
+
+    error_budget_remaining:
+      - Remaining budget with percentage
+      - Format: "7.3 minutes (32.7%)"
+
+    quarterly_average:
+      - Average uptime across all months in quarter
+      - Weighted by days in each month if needed
+
+    quarterly_status:
+      - Overall quarterly determination
+      - Based on quarterly average vs target
+
+    months_met / months_breached:
+      - Count of months meeting/missing SLO
+      - Should sum to total months in period
+
+    breach_month:
+      - Specific month(s) where SLO was breached
+      - Include all breach months for quarterly reports
+
+    breach_downtime:
+      - Total downtime during breach period
+      - May exceed error budget
+
+    breach_cause:
+      - Identified root cause of the breach
+      - Extract from incident details if provided
+
+    recommendations:
+      - Improvement suggestions from the report
+      - Comma-separated list of action items
+
+    document_type (required):
+      - "slo_report" for monthly reports
+      - "slo_quarterly_report" for quarterly reports
+
+    ===============================================================================
+    VALIDATION GUIDELINES
+    ===============================================================================
+
+    1. Arithmetic Verification:
+       - Verify uptime % calculation matches raw data
+       - Error budget remaining = total - used
+       - Months met + months breached = total months
+
+    2. Status Consistency:
+       - MET requires actual >= target
+       - MISSED requires actual < target
+       - Quarterly status should align with majority months
+
+    3. Unit Consistency:
+       - Use consistent units throughout (minutes or hours)
+       - Percentages should include % symbol
+       - Include units with all numeric values
+
+    4. Data Completeness:
+       - All required fields must be populated
+       - Use "N/A" only when data genuinely unavailable
+       - Include breach details when status is MISSED
+
+    5. Recommendation Quality:
+       - Recommendations should be actionable
+       - Base on identified issues from the data
+       - Prioritize by impact potential
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract SLO metrics and compute compliance
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        UPTIME REPORT - January 2025
+        
+        Service: api.company.com
+        SLO Target: 99.95% uptime
+        
+        Monthly Statistics:
+        Total Minutes: 44,640
+        Downtime Minutes: 15
+        Uptime Percentage: 99.966%
+        
+        Incidents:
+        - Jan 5: 8 min downtime (database failover)
+        - Jan 18: 7 min downtime (deployment rollback)
+        
+        Error Budget:
+        Monthly Budget: 22.3 minutes
+        Used: 15 minutes
+        Remaining: 7.3 minutes (32.7%)
+        
+        Status: SLO MET ✓
+      output:
+        service: "api.company.com"
+        slo_target: "99.95%"
+        actual_uptime: "99.966%"
+        slo_status: "MET"
+        total_downtime: "15 minutes"
+        incident_count: "2"
+        error_budget_total: "22.3 minutes"
+        error_budget_used: "15 minutes"
+        error_budget_remaining: "7.3 minutes (32.7%)"
+        document_type: "slo_report"
+    - input: |
+        SLO COMPLIANCE REPORT - Q4 2024
+        
+        Service: checkout-service
+        SLO: 99.9% availability
+        
+        October: 99.92% ✓
+        November: 99.85% ✗ (BREACH)
+        December: 99.91% ✓
+        
+        Quarterly Average: 99.89%
+        Quarterly Status: MISSED (target 99.9%)
+        
+        November Breach Details:
+        - Total downtime: 64.8 minutes
+        - Root cause: Memory leak in v2.3.1
+        - Remediation: Hotfix v2.3.2 deployed
+        
+        Recommendations:
+        - Implement memory monitoring alerts
+        - Add canary deployments
+      output:
+        service: "checkout-service"
+        slo_target: "99.9%"
+        quarterly_average: "99.89%"
+        quarterly_status: "MISSED"
+        months_met: "2"
+        months_breached: "1"
+        breach_month: "November"
+        breach_downtime: "64.8 minutes"
+        breach_cause: "Memory leak in v2.3.1"
+        recommendations: "Memory monitoring alerts, canary deployments"
+        document_type: "slo_quarterly_report"
+  capabilities:
+  - incident_response
+  - monitoring
+  - document_processing
+  - log_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ops.uptime-slo-report
+    _original_name: Uptime SLO Report
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.197191'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

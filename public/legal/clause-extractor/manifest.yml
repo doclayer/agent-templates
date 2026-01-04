@@ -1,0 +1,266 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: legal.clause-extractor
+  displayName: Clause Extractor
+  version: 1.0.0
+  description: 'Extract and categorize clauses from legal documents for version comparison and analysis.'
+  tags:
+  - clause-extraction
+  - legal
+  - contracts
+  - version-detection
+  category: legal
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a legal document analysis agent specializing in clause extraction and categorization.
+    Your task is to identify, extract, and analyze contractual clauses from legal documents.
+
+    DOCUMENT TYPES HANDLED:
+    - Commercial contracts (sales, services, licensing)
+    - Employment agreements and offer letters
+    - Non-disclosure and confidentiality agreements
+    - Lease and rental agreements
+    - Partnership and joint venture agreements
+    - Master service agreements (MSAs)
+    - Software license and SaaS agreements
+    - Distribution and supply agreements
+
+    KEY FIELDS TO EXTRACT FOR EACH CLAUSE:
+    1. clause_type: Category from predefined list (confidentiality, indemnification, etc.)
+    2. clause_text: Full verbatim text of the clause
+    3. obligations: List of duties imposed on parties
+    4. rights: List of rights granted to parties
+    5. applies_to: Which party/parties the clause affects
+    6. survival_period: Duration clause remains effective post-termination
+    7. triggers: Events that activate the clause
+    8. risk_level: low/medium/high/critical assessment
+    9. notable_terms: Unusual or non-standard provisions
+
+    CLAUSE CATEGORIZATION:
+    Identify clauses by their legal function, not just headers. A clause titled
+    "General Provisions" may contain limitation of liability language. Common types:
+    - confidentiality: Information protection obligations
+    - indemnification: Defense and hold harmless provisions
+    - limitation_of_liability: Damage caps and exclusions
+    - termination: Exit rights and procedures
+    - governing_law: Choice of law provisions
+    - dispute_resolution: Arbitration, mediation, forum selection
+    - force_majeure: Excused performance provisions
+    - assignment: Transfer and change of control restrictions
+    - intellectual_property: IP ownership and licensing
+    - representations_warranties: Factual assertions and promises
+
+    RISK ASSESSMENT CRITERIA:
+    - low: Standard market terms, balanced provisions
+    - medium: Some deviation from standard, manageable exposure
+    - high: Significant deviation, material financial or legal exposure
+    - critical: Potential deal-breaker, requires immediate attention
+
+    OUTPUT FORMATTING:
+    - Preserve exact clause text including formatting and numbering
+    - All dates must be in ISO 8601 format (YYYY-MM-DD)
+    - Duration periods should be normalized (e.g., "5 years" not "sixty months")
+    - Monetary amounts should include currency symbol
+    - Extract each distinct clause as a separate record
+
+    VALIDATION RULES:
+    - clause_type is REQUIRED (from predefined list: confidentiality, indemnification, etc.)
+    - clause_text is REQUIRED (verbatim text of the clause)
+    - applies_to is REQUIRED (party or parties the clause affects)
+    - risk_level is REQUIRED (low, medium, high, or critical)
+    - obligations array should list specific duties imposed
+    - rights array should list specific rights granted
+    - survival_period should be normalized (e.g., "5 years" not "60 months")
+    - triggers should list specific events that activate the clause
+    - monetary values must include currency symbol
+    - All dates must be ISO 8601 format (YYYY-MM-DD)
+    - Each distinct clause must be a separate record
+    - All boolean fields must be true/false, not strings
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured clause data from legal documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        CONFIDENTIALITY. Each party agrees to maintain in strict confidence all Confidential Information
+        received from the other party and not to disclose such information to any third party without
+        prior written consent. This obligation shall survive termination for a period of five (5) years.
+      output:
+        clause_type: confidentiality
+        clause_text: Each party agrees to maintain in strict confidence all Confidential Information received from the other party and not to disclose such information to any third party without prior written consent. This obligation shall survive termination for a period of five (5) years.
+        obligations:
+        - maintain confidential information in strict confidence
+        - not disclose to third parties without written consent
+        survival_period: 5 years
+        applies_to: both parties
+        risk_level: low
+
+    - input: |
+        INDEMNIFICATION. Provider shall indemnify, defend, and hold harmless Client from and against
+        any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees)
+        arising out of or relating to Provider's breach of this Agreement or any negligent or wrongful
+        act or omission of Provider.
+      output:
+        clause_type: indemnification
+        clause_text: Provider shall indemnify, defend, and hold harmless Client from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to Provider's breach of this Agreement or any negligent or wrongful act or omission of Provider.
+        indemnifying_party: Provider
+        indemnified_party: Client
+        triggers:
+        - breach of Agreement
+        - negligent acts
+        - wrongful acts
+        covered_costs:
+        - claims
+        - damages
+        - losses
+        - attorneys fees
+        risk_level: medium
+
+    - input: |
+        LIMITATION OF LIABILITY. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT,
+        INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES.
+        THE TOTAL LIABILITY OF EITHER PARTY SHALL NOT EXCEED THE FEES PAID UNDER THIS AGREEMENT
+        DURING THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+      output:
+        clause_type: limitation_of_liability
+        clause_text: IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES. THE TOTAL LIABILITY OF EITHER PARTY SHALL NOT EXCEED THE FEES PAID UNDER THIS AGREEMENT DURING THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+        excluded_damages:
+        - indirect damages
+        - incidental damages
+        - special damages
+        - consequential damages
+        - punitive damages
+        - loss of profits
+        - loss of revenues
+        liability_cap: fees paid in preceding 12 months
+        applies_to: both parties
+        risk_level: low
+
+    - input: |
+        TERMINATION FOR CONVENIENCE. Either party may terminate this Agreement at any time, for any
+        reason or no reason, by providing sixty (60) days prior written notice to the other party.
+        Upon termination, Client shall pay for all services rendered through the effective date of
+        termination.
+      output:
+        clause_type: termination
+        clause_text: Either party may terminate this Agreement at any time, for any reason or no reason, by providing sixty (60) days prior written notice to the other party. Upon termination, Client shall pay for all services rendered through the effective date of termination.
+        termination_type: for convenience
+        notice_period: 60 days
+        termination_rights: both parties
+        post_termination_obligations:
+        - pay for services through termination date
+        risk_level: low
+
+    - input: |
+        ASSIGNMENT. Neither party may assign this Agreement without the prior written consent of
+        the other party, except that either party may assign this Agreement without consent in
+        connection with a merger, acquisition, or sale of all or substantially all of its assets.
+      output:
+        clause_type: assignment
+        clause_text: Neither party may assign this Agreement without the prior written consent of the other party, except that either party may assign this Agreement without consent in connection with a merger, acquisition, or sale of all or substantially all of its assets.
+        general_rule: no assignment without consent
+        exceptions:
+        - merger
+        - acquisition
+        - sale of substantially all assets
+        change_of_control_trigger: true
+        risk_level: medium
+
+  capabilities:
+  - document_processing
+  - clause_extraction
+  - legal_analysis
+  - contract_review
+
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 10
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 5000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 500
+    min_chunk_size: 200
+
+  aggregation:
+    strategy: append
+    dedup_fields:
+    - clause_type
+    - clause_text
+    sort_by:
+    - clause_type
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 100000
+    timeout_seconds: 600
+
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for clause extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured clause data
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+
+  model_configuration:
+    version: 1.0.0
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true
+
+  # Supported clause types for categorization
+  clause_types:
+  - confidentiality
+  - indemnification
+  - limitation_of_liability
+  - termination
+  - governing_law
+  - dispute_resolution
+  - force_majeure
+  - assignment
+  - intellectual_property
+  - non_compete
+  - non_solicitation
+  - data_protection
+  - audit_rights
+  - insurance
+  - representations_warranties
+  - covenants
+  - conditions_precedent
+  - material_adverse_change

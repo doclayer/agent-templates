@@ -1,0 +1,126 @@
+{
+  "company": null,
+  "data_controller": null,
+  "dpo_contact": null,
+  "personal_data": [
+    "Name",
+    "Email",
+    "Payment data (unconfirmed)",
+    "Browser cookies (pending technical input)",
+    "IP address",
+    "Third-party SDK data (unknown scope)"
+  ],
+  "processing_purposes": [
+    "Service provision",
+    "Marketing activities (unspecified)",
+    "Analytics (provider not specified)"
+  ],
+  "legal_basis": [],
+  "data_subject_rights": [
+    "Right to access",
+    "Right to rectification"
+  ],
+  "retention_period": null,
+  "document_type": "privacy_compliance_check",
+  "missing_elements": [
+    "Data controller details",
+    "DPO contact information",
+    "Specific legal basis for processing",
+    "Complete data subject rights",
+    "Specific retention periods",
+    "Third-party sharing list",
+    "International transfer mechanisms",
+    "Cookie policy details",
+    "Automated decision-making disclosure",
+    "Supervisory authority information",
+    "Contact method for exercising rights",
+    "Effective date",
+    "Version control mechanism"
+  ],
+  "present_elements": [
+    "Partial personal data categories",
+    "Partial processing purposes",
+    "Partial data subject rights (truncated)"
+  ],
+  "compliance_score": "15%",
+  "required_actions": [
+    "Add complete data controller information with legal name and address",
+    "Appoint and disclose DPO contact (if required based on processing activities)",
+    "Specify legal basis for each processing purpose with balancing test for legitimate interests",
+    "Complete list of all data subject rights with exercise mechanism",
+    "Define specific retention periods for each data category",
+    "Finalize and disclose list of third-party processors",
+    "Implement Standard Contractual Clauses for international transfers",
+    "Complete cookie audit and implement consent mechanism",
+    "Confirm and document automated decision-making processes",
+    "Add effective date and version control",
+    "Resolve inconsistent contact information (info@ vs privacy@)",
+    "Remove all placeholder text and internal notes",
+    "Obtain native speaker review for German and French translations",
+    "Obtain legal department sign-off",
+    "Replace vague language with specific disclosures"
+  ],
+  "extraction_warnings": [
+    "Document marked as DRAFT - not ready for publication",
+    "Effective date missing",
+    "Data controller section contains placeholder text",
+    "DPO not appointed - legal review needed to confirm if required",
+    "Personal data list incomplete per document annotation",
+    "Third-party SDK data collection scope unknown",
+    "Processing purposes contain vague language flagged by legal",
+    "Legal basis section flagged for complete rewrite",
+    "Data subject rights section truncated - possible scan error",
+    "Some rights text illegible due to poor scan quality",
+    "Inconsistent contact information between sections",
+    "Retention period too vague to extract (as long as necessary)",
+    "International transfer destinations unconfirmed",
+    "Transfer safeguards not yet implemented",
+    "Cookie policy section contains placeholder text",
+    "Automated decision-making section intentionally blank",
+    "Multiple internal notes present - should be removed",
+    "Legal sign-off pending",
+    "Technical review pending",
+    "Target completion date missed (Q2 2024)"
+  ],
+  "document_metadata": {
+    "status": "DRAFT",
+    "version": "1.0-DRAFT",
+    "effective_date": null,
+    "last_updated": null,
+    "languages": ["German", "English", "French"],
+    "legal_signoff": false,
+    "technical_signoff": false,
+    "marketing_signoff": false
+  },
+  "language_issues": {
+    "primary_language": "Mixed",
+    "translation_complete": false,
+    "native_review_needed": ["German", "French"],
+    "multilingual_sections": [
+      "Section 1: German/English",
+      "Section 2: German/English",
+      "Section 3: French/German/English",
+      "Section 5: German/English"
+    ]
+  },
+  "internal_notes_detected": [
+    "Multiple compliance gaps identified",
+    "Document not ready for publication",
+    "Need native speaker review for German/French sections",
+    "12 known issues documented"
+  ],
+  "scan_quality_issues": [
+    "Page break - content may be missing",
+    "Text cut off in rights section",
+    "Illegible text due to poor scan quality",
+    "Smudged text in data subject rights"
+  ],
+  "vague_language_flags": [
+    "Other data as needed",
+    "Maybe payment data",
+    "Other purposes as required",
+    "As long as necessary",
+    "Our partners",
+    "may", "possibly", "TBD"
+  ]
+}

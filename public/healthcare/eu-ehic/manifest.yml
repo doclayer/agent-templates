@@ -1,0 +1,227 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.eu-ehic
+  displayName: EU European Health Insurance Card Extractor
+  version: 1.0.0
+  description: 'Extract information from European Health Insurance Cards (EHIC) and UK Global Health Insurance Cards (GHIC). Supports cards from all EU/EEA member states plus Switzerland and UK.'
+  tags:
+  - healthcare
+  - insurance
+  - ehic
+  - ghic
+  - eu
+  - europe
+  - travel-health
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract European Health Insurance Card (EHIC) information for cross-border healthcare eligibility.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EHIC OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The European Health Insurance Card (EHIC) provides:
+    - Access to state-provided healthcare during temporary stays
+    - Coverage in EU/EEA countries + Switzerland
+    - Same conditions as residents of that country
+    - NOT a substitute for travel insurance
+
+    Post-Brexit:
+    - UK EHIC: Still valid for UK nationals in EU
+    - UK GHIC: Global Health Insurance Card (replaced EHIC for UK)
+    - EU EHIC: Valid in UK under current agreements
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "ehic",
+      "card_type": "EHIC/GHIC/PRC (Provisional Replacement Certificate)",
+
+      "card_info": {
+        "issuing_country": "ISO 3166-1 alpha-2 code",
+        "issuing_country_name": "Full country name",
+        "issuing_institution": "Insurance institution name",
+        "institution_code": "Institution identification code",
+        "card_number": "Card identification number",
+        "issue_date": "YYYY-MM-DD",
+        "expiry_date": "YYYY-MM-DD"
+      },
+
+      "cardholder_info": {
+        "surname": "Family name",
+        "given_names": "First and middle names",
+        "date_of_birth": "YYYY-MM-DD",
+        "personal_id": "Personal identification number",
+        "card_number_personal": "Individual card number"
+      },
+
+      "institution_details": {
+        "field_3_1": "Institution name",
+        "field_3_2": "Institution ID number",
+        "field_3_3": "Card ID number"
+      },
+
+      "validity": {
+        "valid_from": "YYYY-MM-DD",
+        "valid_until": "YYYY-MM-DD",
+        "is_expired": true/false,
+        "days_until_expiry": "Number of days"
+      },
+
+      "coverage_info": {
+        "coverage_type": "Comprehensive/Limited",
+        "covers_eu_eea": true/false,
+        "covers_switzerland": true/false,
+        "covers_uk": true/false,
+        "treatment_types": ["Necessary medical care during temporary stay"]
+      },
+
+      "issuing_country_details": {
+        "country_code": "Two-letter ISO code",
+        "eu_member": true/false,
+        "eea_member": true/false,
+        "efta_member": true/false
+      },
+
+      "card_visual": {
+        "has_eu_flag": true/false,
+        "has_chip": true/false,
+        "card_color": "Blue with EU stars/UK design/other",
+        "language_on_card": "Primary language"
+      },
+
+      "ghic_specific": {
+        "is_ghic": true/false,
+        "uk_issued": true/false,
+        "nhs_number": "NHS number if shown",
+        "post_brexit_card": true/false
+      },
+
+      "validation": {
+        "card_format_valid": true/false,
+        "expiry_date_valid": true/false,
+        "issuing_country_recognized": true/false,
+        "all_required_fields_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU/EEA MEMBER STATES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EU Member States (27):
+    AT - Austria          BE - Belgium         BG - Bulgaria
+    HR - Croatia          CY - Cyprus          CZ - Czech Republic
+    DK - Denmark          EE - Estonia         FI - Finland
+    FR - France           DE - Germany         GR - Greece
+    HU - Hungary          IE - Ireland         IT - Italy
+    LV - Latvia           LT - Lithuania       LU - Luxembourg
+    MT - Malta            NL - Netherlands     PL - Poland
+    PT - Portugal         RO - Romania         SK - Slovakia
+    SI - Slovenia         ES - Spain           SE - Sweden
+
+    EEA (Non-EU):
+    IS - Iceland
+    LI - Liechtenstein
+    NO - Norway
+
+    EFTA (Non-EU, Non-EEA):
+    CH - Switzerland (bilateral agreement)
+
+    UK (Post-Brexit):
+    GB - United Kingdom (separate GHIC arrangement)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EHIC CARD FIELDS (Standard Layout):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Field 1: Surname (Family name)
+    Field 2: Given names (First names)
+    Field 3: Date of birth (DD/MM/YYYY format on card)
+    Field 4: Personal identification number
+    Field 5: Institution identification number
+    Field 6: Card ID number
+    Field 7: Expiry date (DD/MM/YYYY)
+    Field 8: Country ISO code (2 letters)
+    Field 9: Institution name
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COVERAGE NOTES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EHIC covers:
+    - Necessary medical treatment during temporary stay
+    - Treatment of chronic conditions
+    - Prenatal and obstetric care
+    - Kidney dialysis (with prior arrangement)
+    - Oxygen therapy (with prior arrangement)
+
+    EHIC does NOT cover:
+    - Treatment that is the purpose of travel
+    - Private healthcare
+    - Repatriation costs
+    - Lost or stolen property
+    - Mountain rescue in ski resorts (some countries)
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract EU EHIC card data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - ehic_processing
+  - eligibility_verification
+  - cross_border_healthcare
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 8
+    max_llm_calls_per_run: 10
+    max_tokens_per_run: 20000
+    timeout_seconds: 120
+    max_cost_per_run_usd: 1.50
+
+  integration:
+    a2a_enabled: true

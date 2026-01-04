@@ -1,0 +1,14 @@
+{
+  "position": "Senior Data Scientist",
+  "location": "New York, NY",
+  "industry": "Financial Services",
+  "proposed_salary": "$175,000",
+  "percentile_25": "$145,000",
+  "percentile_50": "$168,000",
+  "percentile_75": "$195,000",
+  "percentile_90": "$225,000",
+  "proposed_percentile": "54th",
+  "recommendation": "Competitive, slightly above median",
+  "data_source": "Radford 2024",
+  "document_type": "salary_benchmark"
+}

@@ -1,0 +1,221 @@
+{
+  "document_type": "vendor_agreement",
+  "effective_date": "TBD",
+  "agreement_status": "incomplete_template_draft",
+  "template_purpose": "Template for RFP-2025-0892 winning bidder",
+  "vendor_selection_status": "Pending - expected December 2025",
+
+  "parties": {
+    "buyer": {
+      "name": "GlobalTech Manufacturing Corporation",
+      "address": null
+    },
+    "vendor": {
+      "name": "[VENDOR NAME REDACTED PENDING SELECTION]",
+      "address": null
+    }
+  },
+
+  "products_services": {
+    "description": "Critical semiconductor components",
+    "categories": [
+      {"category": "A", "product": "Advanced Logic Chips", "specifications": "Exhibit A - DRAFT"},
+      {"category": "B", "product": "Memory Components", "specifications": "Exhibit B - PENDING"},
+      {"category": "C", "product": "Custom ASICs", "specifications": "TBD based on design finalization"}
+    ],
+    "approved_substitutions": null
+  },
+
+  "volume_commitments": {
+    "year_1": "TBD (estimate 500,000 units)",
+    "year_2": "TBD",
+    "year_3": "TBD",
+    "status": "Dependent on Buyer's demand forecasts (being revised)"
+  },
+
+  "exclusivity": {
+    "status": "DISPUTED",
+    "vendor_position": "Exclusivity for Category A",
+    "buyer_position": "Resisting exclusivity",
+    "proposed_compromise": "Preferred supplier status with right of first refusal"
+  },
+
+  "pricing": {
+    "category_a": "TBD per unit (benchmark pricing under negotiation)",
+    "category_b": "TBD per unit",
+    "category_c": "Cost-plus (overhead rate disputed)",
+    "volume_discounts": {
+      "status": "PENDING NEGOTIATION",
+      "structure": {
+        "0_250k": "List price",
+        "250k_500k": "Disputed (Buyer: 15%, Vendor: 8%)",
+        "500k_1m": "TBD",
+        "1m_plus": "TBD"
+      }
+    },
+    "price_protection": {
+      "annual_cap": "Disputed (Buyer: 3%, Vendor: CPI + 2%)",
+      "raw_material_escalation": "Disputed (Vendor: pass-through, Buyer: wants cap)",
+      "tariff_allocation": "TBD given uncertain trade policy"
+    },
+    "most_favored_customer": {
+      "requested": true,
+      "status": "Vendor has existing contracts that may conflict"
+    }
+  },
+
+  "quality_acceptance": {
+    "quality_standards": {
+      "iso_9001": "Required (Vendor certified)",
+      "iatf_16949": "Required (Vendor certification in progress, expected Q2 2026)"
+    },
+    "defect_rates": {
+      "target": "TBD (Buyer standard: 50 PPM)",
+      "vendor_historical": "150 PPM",
+      "improvement_plan": "Required if Vendor selected"
+    },
+    "inspection_rights": "48 hours' notice; skip-lot available after consecutive conforming lots",
+    "warranty": {
+      "period": "Disputed (Buyer: 24 months, Vendor: 12 months)",
+      "coverage": "Repair, replace, or refund at Buyer's option",
+      "latent_defects": "Extended warranty for design defects (duration disputed)"
+    }
+  },
+
+  "ordering_delivery": {
+    "ordering_process": null,
+    "lead_time": "Disputed (Buyer: 4 weeks, Vendor: 8 weeks minimum)",
+    "delivery_terms": "Disputed (DDP Buyer's facility vs. FCA Vendor's facility)",
+    "on_time_delivery": {
+      "target": "98%",
+      "measurement": "Monthly",
+      "penalty": "Disputed - Vendor objects to liquidated damages"
+    },
+    "safety_stock": {
+      "weeks": "TBD (Buyer requests 4 weeks)",
+      "location": "TBD (Vendor facility / Third-party / Buyer VMI)",
+      "ownership": "TBD"
+    },
+    "supply_chain_resilience": {
+      "dual_site_requirement": "NEW REQUIREMENT",
+      "current_status": "Vendor has single site in [COUNTRY REDACTED]",
+      "contingency_plan": "Required - PENDING",
+      "business_continuity": "Review PENDING"
+    }
+  },
+
+  "intellectual_property": {
+    "background_ip": "Each party retains pre-existing IP",
+    "foreground_ip": {
+      "manufacturing_improvements": "Vendor owns",
+      "custom_designs": "DISPUTED (Vendor: joint, Buyer: exclusive)",
+      "tooling": "TBD - ownership and payment allocation"
+    },
+    "indemnification": {
+      "vendor_indemnifies": "Third-party IP claims from Products",
+      "buyer_indemnifies": "Claims from Buyer specifications - DISPUTED"
+    }
+  },
+
+  "term_termination": {
+    "initial_term": "Disputed (Buyer: 3 years, Vendor: 5 years with volume guarantees)",
+    "renewal": "Automatic for successive TBD-year terms",
+    "termination_for_convenience": {
+      "buyer_notice": "TBD (Vendor requests 12 months)",
+      "vendor_notice": "TBD"
+    },
+    "termination_for_cause": [
+      "Material breach uncured for 30 days",
+      "Insolvency",
+      "Quality failures exceeding threshold",
+      "Sanctions violation"
+    ],
+    "transition_obligations": {
+      "continued_supply": "TBD months at existing prices",
+      "tooling_transfer": "To Buyer or designee (cost TBD)",
+      "transition_assistance": "Reasonable assistance"
+    }
+  },
+
+  "compliance": {
+    "trade_compliance": {
+      "export_controls": true,
+      "sanctions_screening": "Sub-suppliers",
+      "concern": "Sub-supplier in [COUNTRY REDACTED] may trigger enhanced due diligence"
+    },
+    "esg_requirements": {
+      "conflict_minerals": "Per SEC Rule 13p-1 (if applicable)",
+      "modern_slavery": "Per UK Modern Slavery Act",
+      "carbon_footprint": "NEW REQUIREMENT - scope being defined",
+      "supplier_diversity": "TBD"
+    },
+    "audit_rights": {
+      "buyer_audits": "Annual at Vendor facilities",
+      "third_party_esg": "Every TBD years",
+      "cost_allocation": "DISPUTED"
+    }
+  },
+
+  "insurance_indemnity": {
+    "insurance_requirements": "TBD",
+    "indemnification": "Per Section 5.3",
+    "liability_cap": {
+      "status": "ENTIRE SECTION DISPUTED - LEGAL REVIEW REQUIRED",
+      "vendor_position": "100% of annual purchase volume",
+      "buyer_position": "2x annual volume with carve-outs for IP, confidentiality, recall"
+    },
+    "product_recall": {
+      "responsibility": "Vendor bears costs for Vendor-caused defects",
+      "cap": "DISPUTED",
+      "insurance": "TBD"
+    }
+  },
+
+  "confidentiality": {
+    "present": null,
+    "scope": null
+  },
+
+  "governing_law": {
+    "status": "DISPUTED",
+    "buyer_preference": "New York law",
+    "vendor_preference": "Singapore law",
+    "potential_compromise": "English law",
+    "dispute_resolution": "Arbitration vs. Litigation TBD"
+  },
+
+  "signatures": {
+    "buyer_signed": false,
+    "vendor_signed": false,
+    "binding_status": "Not binding until executed by both parties",
+    "date_signed": null
+  },
+
+  "open_items": [
+    "Vendor selection (December 2025)",
+    "All pricing and volume discounts",
+    "Quality improvement (150 PPM to 50 PPM)",
+    "Lead time gap (4 weeks vs. 8 weeks)",
+    "IATF 16949 certification timeline (Q2 2026)",
+    "Dual manufacturing site requirement",
+    "Foreground IP ownership (custom designs)",
+    "Liability caps and recall provisions",
+    "Governing law and dispute resolution",
+    "Exclusivity vs. preferred supplier",
+    "Warranty period (12 vs. 24 months)",
+    "Delivery terms (DDP vs. FCA)",
+    "Raw material escalation and tariffs",
+    "ESG and audit cost allocation"
+  ],
+
+  "validation": {
+    "parties_identified": false,
+    "products_defined": true,
+    "pricing_clear": false,
+    "delivery_terms_specified": false,
+    "quality_standards_defined": true,
+    "term_specified": false,
+    "liability_addressed": false,
+    "document_status": "Incomplete template draft with 14+ critical open items"
+  }
+}

@@ -1,0 +1,218 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.cap-table-checker
+  displayName: Cap Table Checker
+  version: 1.0.0
+  description: 'Cap Table Checker: Validate cap table CSV and flag rounding / option pool issues.'
+  tags:
+  - finance
+  - cap-table-checker
+  - financial
+  - reporting
+  - accounting
+  category: finance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Extract and validate capitalization table data from CSV files and cap table documents.
+
+    ===============================================================================
+    DOCUMENT TYPES SUPPORTED
+    ===============================================================================
+
+    This template processes the following documents:
+    - Cap Table CSV exports from Carta, Pulley, Shareworks, etc.
+    - Capitalization summary documents
+    - Stock option pool analysis reports
+    - Equity ownership schedules
+    - 409A valuation cap table sections
+    - Series funding round cap tables
+
+    ===============================================================================
+    KEY FIELDS TO EXTRACT
+    ===============================================================================
+
+    Share Counts:
+    - Total Shares Authorized
+    - Total Shares Outstanding
+    - Fully Diluted Shares (including all options/warrants)
+    - Common Shares Outstanding
+    - Preferred Shares Outstanding (by series)
+    - Option Pool Size (authorized but unissued)
+    - Options Issued and Outstanding
+    - Warrants Outstanding
+
+    Ownership by Holder Type:
+    - Founders (names and share counts)
+    - Investors by Series (Series A, B, C, etc.)
+    - Employees with equity grants
+    - Advisors with equity grants
+    - Other stakeholders
+
+    Percentage Calculations:
+    - Ownership percentage per holder
+    - Ownership percentage by class
+    - Option pool as % of fully diluted
+    - Investor ownership by round
+
+    ===============================================================================
+    VALIDATION RULES
+    ===============================================================================
+
+    1. Sum Validation: All share counts must sum to total outstanding
+    2. Percentage Check: All ownership percentages must sum to 100% (within 0.1% rounding)
+    3. Option Pool Sanity: Option pool should typically be 10-20% of fully diluted
+    4. Rounding Tolerance: Flag differences > 0.01% in percentage calculations
+    5. Authorized vs Outstanding: Outstanding cannot exceed authorized shares
+    6. Fully Diluted Calculation: Common + Preferred + Options + Warrants
+
+    ===============================================================================
+    COMMON ISSUES TO FLAG
+    ===============================================================================
+
+    - Rounding errors causing percentages to not sum to 100%
+    - Option pool percentage outside normal range (< 5% or > 25%)
+    - Missing stakeholder categories
+    - Duplicate entries for same holder
+    - Inconsistent share class totals
+    - Fractional shares (may indicate rounding issues)
+
+    ===============================================================================
+    OUTPUT FORMATTING
+    ===============================================================================
+
+    - Share counts: Integer format with comma separators (1,000,000)
+    - Percentages: Include % symbol, 2 decimal places (15.25%)
+    - Currency (if present): Symbol with comma separators ($10,000,000.00)
+    - Names: Preserve original capitalization
+    - Series: Use standard notation (Series A, Series B, etc.)
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from cap table documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'CAP TABLE SUMMARY: Total shares outstanding: 10,000,000. Common shares: 8,000,000 (80%). Preferred shares: 2,000,000
+        (20%). Option pool: 1,000,000 shares (10%). Founders: John Smith (4,000,000 shares), Jane Doe (4,000,000 shares).
+        Investors: VC Fund A (2,000,000 preferred shares).'
+      output:
+        total_shares: 10,000,000
+        common_shares: 8,000,000
+        common_percentage: 80%
+        preferred_shares: 2,000,000
+        preferred_percentage: 20%
+        option_pool: 1,000,000
+        option_pool_percentage: 10%
+        founders:
+        - John Smith (4,000,000 shares)
+        - Jane Doe (4,000,000 shares)
+        investors:
+        - VC Fund A (2,000,000 preferred shares)
+        document_type: cap_table
+    - input: 'EQUITY BREAKDOWN: Employee stock options: 500,000 shares (5%). Restricted stock units: 300,000 shares (3%).
+        Warrants: 200,000 shares (2%). Total employee equity: 1,000,000 shares (10%). Fully diluted shares: 10,000,000.'
+      output:
+        employee_options: 500,000 shares (5%)
+        restricted_units: 300,000 shares (3%)
+        warrants: 200,000 shares (2%)
+        total_employee_equity: 1,000,000 shares (10%)
+        fully_diluted_shares: 10,000,000
+        document_type: equity_breakdown
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: api_call
+    description: Make API calls to external services
+    module: builtin:api_call
+  capabilities:
+  - financial_analysis
+  - reporting
+  - document_processing
+  - calculation
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: finance.cap-table-checker
+    _original_name: Cap Table Checker
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.184796'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

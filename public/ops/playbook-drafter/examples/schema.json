@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Playbook Drafter",
+  "description": "Playbook Drafter: Draft incident response playbook skeleton for given service.",
+  "type": "object",
+  "properties": {
+    "service_name": {
+      "type": "string",
+      "description": "Service name"
+    },
+    "owner_team": {
+      "type": "string",
+      "description": "Owner team"
+    },
+    "oncall_rotation": {
+      "type": "string",
+      "description": "Oncall rotation"
+    },
+    "dependencies": {
+      "type": "string",
+      "description": "Dependencies"
+    },
+    "primary_slo": {
+      "type": "string",
+      "description": "Primary slo"
+    },
+    "common_issues": {
+      "type": "string",
+      "description": "Common issues"
+    },
+    "restart_command": {
+      "type": "string",
+      "description": "Restart command"
+    },
+    "failover_procedure": {
+      "type": "string",
+      "description": "Failover procedure"
+    },
+    "escalation_contact": {
+      "type": "string",
+      "description": "Escalation contact"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "tech_stack": {
+      "type": "string",
+      "description": "Tech stack"
+    },
+    "criticality": {
+      "type": "string",
+      "description": "Criticality"
+    },
+    "health_check": {
+      "type": "string",
+      "description": "Health check"
+    },
+    "key_alerts": {
+      "type": "string",
+      "description": "Key alerts"
+    },
+    "runbooks_url": {
+      "type": "string",
+      "description": "Runbooks url"
+    }
+  },
+  "required": [
+    "document_type",
+    "service_name"
+  ]
+}

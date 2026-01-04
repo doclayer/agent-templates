@@ -1,0 +1,187 @@
+CERTIFICAT DE RESIDENCE FISCALE
+CERTIFICATE OF TAX RESIDENCE
+BESCHEINIGUNG DER ANSASSIGKEIT
+
+REPUBLIQUE FRANCAISE
+MINISTERE DE L'ECONOMIE, DES FINANCES
+ET DE LA SOUVERAINETE INDUSTRIELLE ET NUMERIQUE
+
+DIRECTION GENERALE DES FINANCES PUBLIQUES
+Service des Impots des Entreprises de Paris 16eme Ouest
+
+Numero de certificat: CERFA-DGFiP-2024-FR-789456123
+Date de delivrance: 15 Novembre 2024
+
+================================================================================
+                    ATTESTATION DE RESIDENCE FISCALE
+              POUR L'APPLICATION D'UNE CONVENTION FISCALE
+================================================================================
+
+Il est certifie que:
+
+BENEFICIAIRE / TAXPAYER / STEUERPFLICHTIGER:
+
+Denomination sociale: GROUPE INVESTMENT PARTNERS SAS
+Forme juridique: Societe par Actions Simplifiee (SAS)
+
+Siege social:
+18 Avenue Montaigne
+75008 Paris
+FRANCE
+
+Numero SIREN: 123 456 789
+Numero SIRET (siege): 123 456 789 00015
+Numero TVA intracommunautaire: FR 12 123456789
+
+EST RESIDENT FISCAL EN FRANCE / IS A TAX RESIDENT OF FRANCE
+
+pour l'exercice fiscal / for the tax year: 2024
+(1er janvier 2024 au 31 decembre 2024)
+
+au sens de:
+- L'article 4 bis du Code general des impots
+- L'article 4 de la Convention fiscale applicable
+
+================================================================================
+                         OBJET DE L'ATTESTATION
+================================================================================
+
+Cette attestation est delivree aux fins de l'application de la Convention
+fiscale conclue entre:
+
+    LA REPUBLIQUE FRANCAISE
+              et
+    LES EMIRATS ARABES UNIS
+
+Convention signee le 19 juillet 1989, modifiee par avenant du 6 decembre 1993
+Entree en vigueur: 1er mai 1990
+
+================================================================================
+                      TYPES DE REVENUS CONCERNES
+================================================================================
+
+Cette attestation couvre les revenus suivants en provenance des Emirats
+Arabes Unis:
+
+[X] Article 10 - Dividendes
+    Taux conventionnel applicable: 0%
+    (Participation >= 10% du capital)
+
+[X] Article 11 - Interets
+    Taux conventionnel applicable: 0%
+
+[X] Article 12 - Redevances
+    Taux conventionnel applicable: 0%
+
+[ ] Article 13 - Gains en capital
+
+[X] Article 7 - Benefices des entreprises
+    (Sans etablissement stable aux EAU)
+
+Montant estime des revenus pour 2024: EUR 12,500,000
+
+================================================================================
+                    DECLARATIONS SUPPLEMENTAIRES
+================================================================================
+
+Le beneficiaire ci-dessus:
+
+1. Est constitue en France et y a son siege de direction effective
+2. Est assujetti a l'impot sur les societes en France (taux normal)
+3. N'est pas un fonds de placement collectif ni une entite transparente
+4. Est le beneficiaire effectif des revenus (beneficial owner)
+5. N'a pas d'etablissement stable aux Emirats Arabes Unis
+
+Structure du groupe:
+- Societe mere ultime: Groupe Investment Partners SAS (France)
+- Filiale aux EAU: GIP Middle East FZ-LLC (DIFC)
+- Relation: Detient 100% du capital de la filiale
+
+Revenus concernes:
+- Dividendes de GIP Middle East FZ-LLC: EUR 8,000,000
+- Redevances de licence de marque: EUR 3,500,000
+- Interets sur prets intra-groupe: EUR 1,000,000
+
+================================================================================
+                    INFORMATIONS COMPLEMENTAIRES
+================================================================================
+
+Regime fiscal applicable:
+- Regime de droit commun de l'impot sur les societes
+- Taux: 25%
+- Exercice comptable: Annee civile
+- Dernier bilan depose: 31 decembre 2023
+
+Le beneficiaire est eligible aux avantages conventionnels au titre de:
+- Article 28 (Limitation des avantages) de la Convention
+- Clause du beneficiaire effectif (Article 10, 11, 12)
+
+Numero de controle DGFiP: 2024-IFU-FR-789456
+
+================================================================================
+                         PERIODE DE VALIDITE
+================================================================================
+
+Cette attestation est valable pour les revenus percus:
+Du: 1er janvier 2024
+Au: 31 decembre 2024
+
+Pour les annees fiscales suivantes, une nouvelle attestation sera necessaire.
+
+================================================================================
+                    LEGALISATION / AUTHENTIFICATION
+================================================================================
+
+[ ] Apostille (Convention de La Haye du 5 octobre 1961)
+    Numero: APO-2024-FR-456789
+    Date: 18 Novembre 2024
+    Autorite: Procureur de la Republique pres le Tribunal judiciaire de Paris
+
+[X] Certification conforme
+    Cette attestation est delivree sous forme dematerialisee avec cachet
+    electronique qualifie eIDAS.
+
+Signature electronique qualifiee: DGFIP-SIE-PARIS16-2024-789456
+
+================================================================================
+                          AUTORITE EMETTRICE
+================================================================================
+
+Direction Generale des Finances Publiques
+Service des Impots des Entreprises Paris 16eme Ouest
+5 Rue Fresnel
+75016 Paris
+FRANCE
+
+Telephone: +33 1 40 22 XX XX
+Courriel: sie.paris16ouest@dgfip.finances.gouv.fr
+
+Responsable du service: [Signe electroniquement]
+Mme Isabelle MARTIN
+Inspectrice Principale des Finances Publiques
+
+Cachet du service:
+[CACHET ELECTRONIQUE DGFIP - REPUBLIQUE FRANCAISE]
+
+================================================================================
+                       MENTIONS LEGALES
+================================================================================
+
+Cette attestation est delivree en application de:
+- Article 4 bis du Code general des impots
+- Article 46 ter de l'annexe III au Code general des impots
+- Instruction administrative BOI-INT-CVB-ARE-10-20
+
+Le faux et l'usage de faux sont punis par les articles 441-1 et suivants
+du Code penal.
+
+Pour verification de l'authenticite de ce document:
+https://www.impots.gouv.fr/verification
+Code de verification: VERIF-2024-FR-789456123-XXXX
+
+================================================================================
+
+Document genere le 15/11/2024 a 14:32:15 (heure de Paris)
+Empreinte numerique SHA-256: 8a7f...3c2e
+
+Form CERFA 5000               Direction Generale des Finances Publiques

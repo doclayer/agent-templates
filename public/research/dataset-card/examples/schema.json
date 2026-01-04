@@ -1,0 +1,236 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dataset Card Output Schema",
+  "description": "Schema for dataset documentation card output",
+  "type": "object",
+  "properties": {
+    "dataset_name": {
+      "type": "string",
+      "description": "Name of the dataset"
+    },
+    "version": {
+      "type": "string",
+      "description": "Dataset version identifier"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Creators or maintainers of the dataset"
+    },
+    "organization": {
+      "type": "string",
+      "description": "Affiliated organization or institution"
+    },
+    "creation_date": {
+      "type": "string",
+      "format": "date",
+      "description": "When the dataset was created (ISO 8601)"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date",
+      "description": "Last modification date (ISO 8601)"
+    },
+    "motivation": {
+      "type": "string",
+      "description": "Purpose and motivation for creating the dataset"
+    },
+    "size": {
+      "type": "string",
+      "description": "Total size of the dataset"
+    },
+    "time_period": {
+      "type": "string",
+      "description": "Time period covered by the dataset"
+    },
+    "language": {
+      "type": "string",
+      "description": "Primary language of the dataset"
+    },
+    "domain": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Domain or subject area of the dataset"
+    },
+    "composition": {
+      "type": "object",
+      "properties": {
+        "size": {
+          "type": "string",
+          "description": "Total size (samples or storage)"
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Feature names or columns"
+        },
+        "modalities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Data types (text, image, audio, tabular)"
+        },
+        "splits": {
+          "type": "object",
+          "description": "Train/validation/test split information"
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Class labels or target categories"
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Languages covered (for NLP datasets)"
+        },
+        "classes": {
+          "type": "number",
+          "description": "Number of classes in classification datasets"
+        },
+        "training_images": {
+          "type": "string",
+          "description": "Number of training images"
+        },
+        "validation_images": {
+          "type": "string",
+          "description": "Number of validation images"
+        },
+        "test_images": {
+          "type": "string",
+          "description": "Number of test images"
+        }
+      },
+      "description": "Dataset composition details"
+    },
+    "collection_process": {
+      "type": "string",
+      "description": "How the data was collected"
+    },
+    "preprocessing": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Preprocessing and cleaning steps applied"
+    },
+    "annotation": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "description": "How annotations were created"
+        },
+        "annotators": {
+          "type": "string",
+          "description": "Who performed annotation"
+        },
+        "agreement": {
+          "type": "string",
+          "description": "Inter-annotator agreement metrics"
+        }
+      },
+      "description": "Annotation details"
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of annotation types in the dataset"
+    },
+    "quality": {
+      "type": "string",
+      "description": "Quality metrics or assessment of the dataset"
+    },
+    "source": {
+      "type": "string",
+      "description": "Data source information"
+    },
+    "intended_uses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommended applications"
+    },
+    "usage": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Intended uses for the dataset"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Known limitations and scope restrictions"
+    },
+    "bias_considerations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Known biases in the dataset"
+    },
+    "ethics": {
+      "type": "object",
+      "properties": {
+        "irb_approval": {
+          "type": "boolean",
+          "description": "Whether IRB approved (for human subjects)"
+        },
+        "consent": {
+          "type": "string",
+          "description": "Consent process for data subjects"
+        },
+        "pii_handling": {
+          "type": "string",
+          "description": "How PII was handled/anonymized"
+        }
+      },
+      "description": "Ethical considerations"
+    },
+    "license": {
+      "type": "string",
+      "description": "License identifier (e.g., CC-BY-4.0, MIT)"
+    },
+    "citation": {
+      "type": "string",
+      "description": "Recommended citation format"
+    },
+    "download_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to download the dataset"
+    },
+    "documentation_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to full documentation"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": ["dataset_card", "dataset_metadata", "data_dictionary"],
+      "description": "Type of documentation"
+    }
+  },
+  "required": [
+    "dataset_name",
+    "document_type"
+  ],
+  "additionalProperties": false
+}

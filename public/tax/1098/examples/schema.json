@@ -1,0 +1,243 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form 1098 Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form 1098 (Mortgage Interest Statement) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "lender",
+    "borrower",
+    "mortgage_info"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1098",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_variant": {
+      "type": "string",
+      "enum": [
+        "1098",
+        "1098-E",
+        "1098-T",
+        "1098-C"
+      ],
+      "description": "Form variant"
+    },
+    "corrected": {
+      "type": "boolean",
+      "description": "Whether this is a corrected form"
+    },
+    "lender": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Tin"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      },
+      "description": "Lender"
+    },
+    "borrower": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Tin"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        }
+      },
+      "description": "Borrower"
+    },
+    "mortgage_info": {
+      "type": "object",
+      "properties": {
+        "box_1_mortgage_interest": {
+          "type": "string",
+          "description": "Box 1 mortgage interest"
+        },
+        "box_2_outstanding_principal": {
+          "type": "string",
+          "description": "Box 2 outstanding principal"
+        },
+        "box_3_origination_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Box 3 origination date"
+        },
+        "box_4_refund_overpaid_interest": {
+          "type": "string",
+          "description": "Box 4 refund overpaid interest"
+        },
+        "box_5_mortgage_insurance_premiums": {
+          "type": "string",
+          "description": "Box 5 mortgage insurance premiums"
+        },
+        "box_6_points_paid": {
+          "type": "string",
+          "description": "Box 6 points paid"
+        },
+        "box_7_property_address_different": {
+          "type": "boolean",
+          "description": "Box 7 property address different"
+        },
+        "box_8_property_address": {
+          "type": "string",
+          "description": "Box 8 property address"
+        },
+        "box_9_properties_securing_mortgage": {
+          "type": "string",
+          "description": "Box 9 properties securing mortgage"
+        },
+        "box_10_other": {
+          "type": "string",
+          "description": "Box 10 other"
+        },
+        "box_11_acquisition_date": {
+          "type": "string",
+          "description": "Box 11 acquisition date"
+        }
+      },
+      "description": "Mortgage info"
+    },
+    "property": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "is_primary_residence": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "number_of_units": {
+          "type": "string",
+          "description": "Number of units"
+        }
+      },
+      "description": "Property"
+    },
+    "deduction_info": {
+      "type": "object",
+      "properties": {
+        "total_deductible_interest": {
+          "type": "string",
+          "description": "Total "
+        },
+        "acquisition_debt_limit_applies": {
+          "type": "boolean",
+          "description": "Acquisition debt limit applies"
+        },
+        "home_equity_debt_limit_applies": {
+          "type": "boolean",
+          "description": "Home equity debt limit applies"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Notes"
+        }
+      },
+      "description": "Deduction info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "lender_tin_valid": {
+          "type": "boolean",
+          "description": "Lender tin valid"
+        },
+        "borrower_tin_valid": {
+          "type": "boolean",
+          "description": "Borrower tin valid"
+        },
+        "interest_reported": {
+          "type": "boolean",
+          "description": "Interest reported"
+        },
+        "year_valid": {
+          "type": "boolean",
+          "description": "Year valid"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

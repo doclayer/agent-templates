@@ -1,0 +1,1 @@
+Quarterly investment performance report for balanced growth portfolio. Demonstrates extraction of benchmark comparison, asset allocation, performance metrics, and manager commentary on portfolio activity.

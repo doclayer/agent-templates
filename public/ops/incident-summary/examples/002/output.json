@@ -1,0 +1,135 @@
+{
+  "incident_id": "INC-20250320-001",
+  "severity": "P2/High",
+  "title": "API Gateway Latency Degradation - Search Service Deployment",
+  "start_time": "2025-03-20T09:15:33Z",
+  "end_time": "2025-03-20T09:42:15Z",
+  "duration": "26m 42s",
+  "affected_services": [
+    "api-gateway-prod",
+    "search-service",
+    "product-search",
+    "checkout"
+  ],
+  "root_cause": "New search ranking algorithm deployed at 09:05 was too compute-intensive, causing search-service P99 latency to spike from 200ms to 2.8s",
+  "impact": {
+    "users_affected": 5000,
+    "revenue_loss": "Potential impact on checkout completions during incident window",
+    "description": "Degraded performance on search and checkout pages. Support queue increased 40%. 342 support tickets filed. 3 enterprise customers escalated directly.",
+    "latency_peak": "3.4s P99 (normal: ~180ms)"
+  },
+  "timeline": [
+    {
+      "time": "2025-03-20T09:05:00Z",
+      "event": "search-service deployment with new ranking algorithm",
+      "actor": "alex.kumar"
+    },
+    {
+      "time": "2025-03-20T09:10:00Z",
+      "event": "Latency degradation began (identified retroactively)",
+      "actor": "system"
+    },
+    {
+      "time": "2025-03-20T09:15:33Z",
+      "event": "Alert triggered - API Gateway P99 latency exceeded 2s threshold (3.4s)",
+      "actor": "datadog-alerts"
+    },
+    {
+      "time": "2025-03-20T09:18:30Z",
+      "event": "Incident Commander role assigned",
+      "actor": "james.park"
+    },
+    {
+      "time": "2025-03-20T09:23:44Z",
+      "event": "search-service identified as source of latency (P99: 2.8s)",
+      "actor": "james.park"
+    },
+    {
+      "time": "2025-03-20T09:25:12Z",
+      "event": "Recent deployment correlation identified",
+      "actor": "alex.kumar"
+    },
+    {
+      "time": "2025-03-20T09:29:00Z",
+      "event": "Decision made to rollback search-service",
+      "actor": "james.park"
+    },
+    {
+      "time": "2025-03-20T09:31:22Z",
+      "event": "Rollback initiated",
+      "actor": "alex.kumar"
+    },
+    {
+      "time": "2025-03-20T09:36:48Z",
+      "event": "Rollback completed - previous version deployed",
+      "actor": "alex.kumar"
+    },
+    {
+      "time": "2025-03-20T09:38:20Z",
+      "event": "Latency improving - P99 down to 800ms",
+      "actor": "james.park"
+    },
+    {
+      "time": "2025-03-20T09:42:15Z",
+      "event": "Alert resolved - Latency normalized to 180ms",
+      "actor": "datadog-alerts"
+    }
+  ],
+  "participants": [
+    {
+      "name": "james.park",
+      "role": "Incident Commander"
+    },
+    {
+      "name": "sarah.chen",
+      "role": "Customer Impact Coordinator"
+    },
+    {
+      "name": "alex.kumar",
+      "role": "Search Team Responder"
+    },
+    {
+      "name": "datadog-alerts",
+      "role": "Alerting System"
+    }
+  ],
+  "actions_taken": [
+    "Investigated api-gateway infrastructure (CPU, memory normal)",
+    "Traced latency to downstream search-service",
+    "Correlated timing with recent search-service deployment",
+    "Identified new ranking algorithm as cause",
+    "Executed rollback to previous search-service version",
+    "Monitored latency recovery"
+  ],
+  "resolution": "Rolled back search-service to previous version, removing compute-intensive ranking algorithm",
+  "follow_up_items": [
+    {
+      "item": "Performance test new search ranking algorithm before redeployment",
+      "priority": "high",
+      "owner": "Search Team"
+    },
+    {
+      "item": "Implement latency-based canary deployment for search-service",
+      "priority": "high",
+      "owner": "Platform Team"
+    },
+    {
+      "item": "Create runbook for search-service performance issues",
+      "priority": "medium",
+      "owner": "Search Team"
+    },
+    {
+      "item": "Review deployment schedule to avoid peak hours",
+      "priority": "medium",
+      "owner": "Engineering Leadership"
+    }
+  ],
+  "deployment_correlation": {
+    "service": "search-service",
+    "deployment_time": "2025-03-20T09:05:00Z",
+    "change_description": "New search ranking algorithm for improved relevance"
+  },
+  "detection_time": "5 minutes (from latency start to alert)",
+  "time_to_resolution": "26m 42s",
+  "document_type": "incident_report"
+}

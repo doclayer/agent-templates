@@ -1,0 +1,244 @@
+═══════════════════════════════════════════════════════════════════════════════
+                        DISCHARGE SUMMARY
+                     POST-SURGICAL PATIENT
+═══════════════════════════════════════════════════════════════════════════════
+
+ST. LUKE'S MEDICAL CENTER
+1200 Surgery Way
+Phoenix, AZ 85001
+Phone: (602) 555-5000
+
+Department: General Surgery
+Document Status: FINAL
+
+═══════════════════════════════════════════════════════════════════════════════
+                        PATIENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Patient Name: WILSON, THOMAS JAMES
+Date of Birth: 08/30/1985
+Age: 38 years
+Gender: Male
+MRN: MRN-334455
+Account Number: SURG-2024-7890
+
+═══════════════════════════════════════════════════════════════════════════════
+                        ENCOUNTER INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Admission Date: January 20, 2024 at 02:15
+Discharge Date: January 22, 2024 at 14:00
+Length of Stay: 2 days
+Admission Type: Emergency
+Admission Source: Emergency Department
+Discharge Disposition: Home (01)
+
+═══════════════════════════════════════════════════════════════════════════════
+                          CARE TEAM
+═══════════════════════════════════════════════════════════════════════════════
+
+Attending Physician: Dr. Michelle Chen, MD, FACS
+                     General Surgery
+                     NPI: 5566778899
+
+Surgeon: Dr. Michelle Chen, MD, FACS
+
+Consulting Physicians:
+  - Dr. Andrew Park, MD - Anesthesiology
+    Reason: Perioperative anesthesia management
+  - Dr. Lisa Nguyen, PharmD - Clinical Pharmacy
+    Reason: Pain management optimization
+
+Primary Care Physician: Dr. James Miller, MD
+                        Southwest Primary Care
+                        Phone: (602) 555-6000
+
+═══════════════════════════════════════════════════════════════════════════════
+                     CHIEF COMPLAINT
+═══════════════════════════════════════════════════════════════════════════════
+
+Right lower quadrant abdominal pain x 12 hours, worsening
+
+═══════════════════════════════════════════════════════════════════════════════
+                   HISTORY OF PRESENT ILLNESS
+═══════════════════════════════════════════════════════════════════════════════
+
+Mr. Wilson is a 38-year-old male with no significant past medical history
+who presented to the ED with a 12-hour history of progressively worsening
+right lower quadrant abdominal pain. Pain initially began periumbilically
+and migrated to the RLQ. Associated symptoms include anorexia, nausea with
+one episode of vomiting, and low-grade fever (100.8F at home). No diarrhea
+or urinary symptoms.
+
+Physical exam revealed RLQ tenderness with positive McBurney's point,
+guarding, and positive Rovsing's sign. WBC was elevated at 14,500.
+CT abdomen/pelvis with contrast confirmed acute uncomplicated appendicitis
+with 9mm appendiceal diameter and periappendiceal fat stranding.
+
+═══════════════════════════════════════════════════════════════════════════════
+                    PAST MEDICAL HISTORY
+═══════════════════════════════════════════════════════════════════════════════
+
+1. None significant
+
+═══════════════════════════════════════════════════════════════════════════════
+                    PAST SURGICAL HISTORY
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Wisdom teeth extraction - 2008
+2. Right knee arthroscopy for meniscal tear - 2015
+
+═══════════════════════════════════════════════════════════════════════════════
+                         ALLERGIES
+═══════════════════════════════════════════════════════════════════════════════
+
+NO KNOWN DRUG ALLERGIES (NKDA) - VERIFIED
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ADMISSION DIAGNOSES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Acute appendicitis without perforation (K35.80) - Principal - POA: Y
+
+═══════════════════════════════════════════════════════════════════════════════
+                    DISCHARGE DIAGNOSES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Acute appendicitis without perforation, status post laparoscopic
+   appendectomy (K35.80) - Principal
+2. Postoperative pain, controlled (G89.18) - Secondary
+
+═══════════════════════════════════════════════════════════════════════════════
+                    PROCEDURES PERFORMED
+═══════════════════════════════════════════════════════════════════════════════
+
+Procedure: Laparoscopic Appendectomy
+CPT Code: 44970
+ICD-10-PCS: 0DTJ4ZZ
+Date: January 20, 2024
+Time: 04:30 - 05:45
+Surgeon: Dr. Michelle Chen, MD, FACS
+Assistant: Dr. Kevin O'Brien, MD (Surgical Resident PGY-3)
+Anesthesia: General endotracheal anesthesia
+Anesthesiologist: Dr. Andrew Park, MD
+
+Operative Findings:
+- Inflamed, non-perforated appendix
+- No evidence of perforation or abscess
+- Minimal periappendiceal fluid
+- Normal-appearing terminal ileum and cecum
+
+Estimated Blood Loss: 10 mL
+Specimens: Appendix sent to pathology
+Complications: None
+Disposition: To PACU in stable condition
+
+═══════════════════════════════════════════════════════════════════════════════
+                      HOSPITAL COURSE
+═══════════════════════════════════════════════════════════════════════════════
+
+Mr. Wilson underwent uncomplicated laparoscopic appendectomy approximately
+2 hours after admission. He was monitored in the PACU for 2 hours post-
+operatively and then transferred to the surgical floor.
+
+Post-operative course was uncomplicated:
+- POD#0: NPO, IV fluids, PCA morphine for pain control. Ambulated same evening.
+- POD#1: Diet advanced to clear liquids then regular diet as tolerated.
+         Transitioned to oral pain medication. Passed flatus.
+         Voided without difficulty.
+- POD#2: Tolerating regular diet, pain well controlled on oral medications,
+         ambulatory without assistance, afebrile, bowel function returning.
+
+Incision sites clean, dry, intact with Steri-Strips in place. No signs of
+infection. Pathology returned: Acute appendicitis confirmed, no malignancy.
+
+Patient met all discharge criteria and was discharged home in stable
+condition with appropriate follow-up arranged.
+
+═══════════════════════════════════════════════════════════════════════════════
+                    DISCHARGE MEDICATIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+NEW MEDICATIONS:
+1. Oxycodone/Acetaminophen 5/325mg (Percocet)
+   Sig: Take 1-2 tablets by mouth every 4-6 hours as needed for moderate pain
+   Dispense: #20 tablets
+   Instructions: Do not drive while taking. Do not exceed 4g acetaminophen/day.
+   Duration: 5-7 days maximum
+
+2. Ibuprofen 600mg
+   Sig: Take 1 tablet by mouth every 6 hours as needed for mild pain
+   Instructions: Take with food. Alternate with oxycodone as needed.
+
+3. Docusate Sodium 100mg
+   Sig: Take 1 capsule by mouth twice daily
+   Instructions: Take while on opioid pain medication to prevent constipation
+
+4. Ondansetron 4mg ODT
+   Sig: Take 1 tablet dissolved on tongue every 8 hours as needed for nausea
+   Dispense: #6 tablets
+
+═══════════════════════════════════════════════════════════════════════════════
+                   DISCHARGE INSTRUCTIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+ACTIVITY:
+- No heavy lifting (>10 lbs) for 2 weeks
+- No strenuous exercise for 2 weeks
+- May shower 48 hours after surgery - pat incisions dry
+- No baths, swimming, or hot tubs for 2 weeks
+- May return to desk work in 3-5 days as tolerated
+- May resume driving when off narcotic pain medication
+
+DIET:
+- Regular diet as tolerated
+- Increase fiber and fluids to prevent constipation
+- Avoid heavy or greasy foods for first few days
+
+WOUND CARE:
+- Keep Steri-Strips in place - they will fall off naturally in 7-10 days
+- Keep incisions clean and dry
+- No ointments or creams on incisions
+- May cover with bandage if clothing irritates
+
+SYMPTOMS TO WATCH FOR:
+- Fever greater than 101.5F
+- Increasing redness, swelling, or drainage from incision sites
+- Worsening abdominal pain not controlled by medication
+- Persistent nausea or vomiting
+- Inability to tolerate liquids
+- No bowel movement for more than 3 days
+
+WHEN TO SEEK EMERGENCY CARE:
+Return to ER immediately for: high fever, severe abdominal pain, significant
+wound drainage or opening, persistent vomiting, or signs of infection.
+
+═══════════════════════════════════════════════════════════════════════════════
+                   FOLLOW-UP APPOINTMENTS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. General Surgery - Dr. Michelle Chen
+   Scheduled: January 29, 2024 at 10:00 AM
+   Location: St. Luke's Surgical Associates, Suite 300
+   Phone: (602) 555-5100
+   Reason: Post-operative wound check, review pathology
+
+═══════════════════════════════════════════════════════════════════════════════
+                     ADDITIONAL INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+CODE STATUS: Full Code
+DISCHARGE CONDITION: Stable/Good
+
+PATHOLOGY RESULT (Final):
+Appendix, appendectomy: Acute appendicitis with transmural inflammation.
+No evidence of perforation, abscess formation, or malignancy.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Electronically signed by:
+Dr. Michelle Chen, MD, FACS
+General Surgery
+January 22, 2024 13:30
+
+═══════════════════════════════════════════════════════════════════════════════

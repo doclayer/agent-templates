@@ -1,0 +1,63 @@
+UMSATZSTEUER-VORANMELDUNG
+Finanzamt München II
+
+Steuerpflichtiger: Schneider Digital Solutions GmbH
+Straße: Leopoldstraße 45
+PLZ/Ort: 80802 München
+Bundesland: Bayern
+
+Steuernummer: 143/123/45678
+USt-IdNr.: DE298765432
+Finanzamt: München II
+
+Voranmeldungszeitraum: Januar 2024
+
+STEUERPFLICHTIGE UMSÄTZE:
+
+Kz. 81 - Lieferungen und sonstige Leistungen zum Steuersatz von 19%
+Bemessungsgrundlage: 125.000,00 EUR
+Steuer: 23.750,00 EUR
+
+Kz. 86 - Lieferungen und sonstige Leistungen zum Steuersatz von 7%
+Bemessungsgrundlage: 8.500,00 EUR
+Steuer: 595,00 EUR
+
+STEUERFREIE UMSÄTZE MIT VORSTEUERABZUG:
+
+Kz. 41 - Innergemeinschaftliche Lieferungen (§ 4 Nr. 1 Buchst. b UStG)
+an Abnehmer mit USt-IdNr.
+25.000,00 EUR
+
+Kz. 49 - Ausfuhrlieferungen und Lohnveredelung
+18.500,00 EUR
+
+INNERGEMEINSCHAFTLICHE ERWERBE:
+
+Kz. 89 - Steuerpflichtige innergemeinschaftliche Erwerbe zum Steuersatz von 19%
+Bemessungsgrundlage: 15.000,00 EUR
+Steuer: 2.850,00 EUR
+
+ABZIEHBARE VORSTEUERBETRÄGE:
+
+Kz. 66 - Vorsteuerbeträge aus Rechnungen von anderen Unternehmern
+9.200,00 EUR
+
+Kz. 62 - Entrichtete Einfuhrumsatzsteuer
+1.500,00 EUR
+
+Kz. 67 - Vorsteuerbeträge aus innergemeinschaftlichem Erwerb
+2.850,00 EUR
+
+BERECHNUNG:
+
+Umsatzsteuer gesamt (Kz. 81 + Kz. 86 + Kz. 89): 27.195,00 EUR
+Vorsteuer gesamt (Kz. 66 + Kz. 62 + Kz. 67): 13.550,00 EUR
+
+Kz. 83 - Verbleibende Umsatzsteuer-Vorauszahlung: 13.645,00 EUR
+
+Übermittelt via ELSTER am 10.02.2024
+Transfer-Ticket: 2024-0210-MUC-78945
+Telenummer: 74123698745
+
+Unterschrift Steuerpflichtiger
+München, 09.02.2024

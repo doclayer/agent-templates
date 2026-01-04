@@ -1,0 +1,1 @@
+Example hospital discharge summary from inpatient admission for pneumonia with multiple complications. Demonstrates extraction of comprehensive discharge documentation with diagnoses, procedures, and care team information.

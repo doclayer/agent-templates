@@ -1,0 +1,736 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Prior Authorization Document Extraction Schema",
+  "description": "Schema for extracted prior authorization request and determination data from healthcare authorization documents",
+  "type": "object",
+  "required": [
+    "document_type",
+    "authorization_info",
+    "member_info",
+    "service_requested"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "prior_authorization",
+      "description": "Document type identifier"
+    },
+    "document_subtype": {
+      "type": "string",
+      "enum": [
+        "request",
+        "determination",
+        "appeal",
+        "peer_review"
+      ],
+      "description": "Subtype of prior authorization document"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date in ISO 8601 format"
+    },
+    "authorization_info": {
+      "type": "object",
+      "required": [
+        "authorization_number",
+        "status"
+      ],
+      "properties": {
+        "authorization_number": {
+          "type": "string",
+          "description": "PA reference number"
+        },
+        "request_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Request date"
+        },
+        "determination_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Determination date"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Pending",
+            "Approved",
+            "Denied",
+            "Partial",
+            "Modified",
+            "Cancelled"
+          ],
+          "description": "Status"
+        },
+        "urgency": {
+          "type": "string",
+          "enum": [
+            "Standard",
+            "Urgent",
+            "Expedited"
+          ],
+          "description": "Urgency"
+        },
+        "turnaround_time": {
+          "type": "string",
+          "description": "Number of days for decision"
+        }
+      },
+      "description": "Authorization info"
+    },
+    "member_info": {
+      "type": "object",
+      "required": [
+        "member_name",
+        "member_id"
+      ],
+      "properties": {
+        "member_name": {
+          "type": "string",
+          "description": "Member name"
+        },
+        "member_id": {
+          "type": "string",
+          "description": "Member id"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "group_number": {
+          "type": "string",
+          "description": "Group number"
+        },
+        "plan_name": {
+          "type": "string",
+          "description": "Plan name"
+        }
+      },
+      "description": "Member info"
+    },
+    "requesting_provider": {
+      "type": "object",
+      "properties": {
+        "provider_name": {
+          "type": "string",
+          "description": "Provider name"
+        },
+        "provider_npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "Provider npi"
+        },
+        "specialty": {
+          "type": "string",
+          "description": "Specialty"
+        },
+        "practice_name": {
+          "type": "string",
+          "description": "Practice name"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "fax": {
+          "type": "string",
+          "description": "Fax"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "contact_person": {
+          "type": "string",
+          "description": "Contact person"
+        }
+      },
+      "description": "Requesting provider"
+    },
+    "servicing_provider": {
+      "type": "object",
+      "properties": {
+        "provider_name": {
+          "type": "string",
+          "description": "Provider name"
+        },
+        "provider_npi": {
+          "type": "string",
+          "description": "Provider npi"
+        },
+        "facility_name": {
+          "type": "string",
+          "description": "Facility name"
+        },
+        "facility_type": {
+          "type": "string",
+          "description": "Facility type"
+        }
+      },
+      "description": "Servicing provider"
+    },
+    "service_requested": {
+      "type": "object",
+      "required": [
+        "service_type",
+        "service_description"
+      ],
+      "properties": {
+        "service_type": {
+          "type": "string",
+          "enum": [
+            "Procedure",
+            "Medication",
+            "DME",
+            "Admission",
+            "Imaging",
+            "Other"
+          ],
+          "description": "Service type"
+        },
+        "service_description": {
+          "type": "string",
+          "description": "Service description"
+        },
+        "cpt_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Cpt codes"
+        },
+        "icd_10_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Icd 10 codes"
+        },
+        "quantity": {
+          "type": "string",
+          "description": "Quantity"
+        },
+        "frequency": {
+          "type": "string",
+          "description": "Frequency"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        },
+        "place_of_service": {
+          "type": "string",
+          "description": "Place of service"
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        }
+      },
+      "description": "Service requested"
+    },
+    "medication_request": {
+      "type": "object",
+      "properties": {
+        "drug_name": {
+          "type": "string",
+          "description": "Drug name"
+        },
+        "strength": {
+          "type": "string",
+          "description": "Strength"
+        },
+        "dosage_form": {
+          "type": "string",
+          "description": "Dosage form"
+        },
+        "quantity": {
+          "type": "string",
+          "description": "Quantity"
+        },
+        "days_supply": {
+          "type": "string",
+          "description": "Days supply"
+        },
+        "refills": {
+          "type": "string",
+          "description": "Refills"
+        },
+        "tier": {
+          "type": "string",
+          "description": "Tier"
+        },
+        "step_therapy_required": {
+          "type": "boolean",
+          "description": "Step therapy required"
+        },
+        "prior_medications_tried": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Prior medications tried"
+        },
+        "specialty_drug": {
+          "type": "boolean",
+          "description": "Specialty drug"
+        }
+      },
+      "description": "Medication request"
+    },
+    "dme_request": {
+      "type": "object",
+      "properties": {
+        "equipment_type": {
+          "type": "string",
+          "description": "Equipment type"
+        },
+        "hcpcs_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Hcpcs codes"
+        },
+        "quantity": {
+          "type": "string",
+          "description": "Quantity"
+        },
+        "rental_purchase": {
+          "type": "string",
+          "enum": [
+            "Rental",
+            "Purchase"
+          ],
+          "description": "Rental purchase"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        },
+        "supplier_name": {
+          "type": "string",
+          "description": "Supplier name"
+        },
+        "supplier_npi": {
+          "type": "string",
+          "description": "Supplier npi"
+        }
+      },
+      "description": "Dme request"
+    },
+    "clinical_information": {
+      "type": "object",
+      "properties": {
+        "primary_diagnosis": {
+          "type": "string",
+          "description": "Primary diagnosis"
+        },
+        "secondary_diagnoses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Secondary diagnoses"
+        },
+        "clinical_rationale": {
+          "type": "string",
+          "description": "Clinical rationale"
+        },
+        "symptoms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Symptoms"
+        },
+        "duration_of_condition": {
+          "type": "string",
+          "description": "Duration of condition"
+        },
+        "prior_treatments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Prior treatments"
+        },
+        "treatment_outcomes": {
+          "type": "string",
+          "description": "Treatment outcomes"
+        },
+        "clinical_notes_attached": {
+          "type": "boolean",
+          "description": "Clinical notes attached"
+        },
+        "lab_results_attached": {
+          "type": "boolean",
+          "description": "Lab results attached"
+        },
+        "imaging_attached": {
+          "type": "boolean",
+          "description": "Imaging attached"
+        }
+      },
+      "description": "Clinical information"
+    },
+    "criteria_references": {
+      "type": "object",
+      "properties": {
+        "guidelines_used": {
+          "type": "string",
+          "description": "Guidelines used"
+        },
+        "policy_number": {
+          "type": "string",
+          "description": "Policy number"
+        },
+        "criteria_met": {
+          "type": "boolean",
+          "description": "Criteria met"
+        },
+        "criteria_details": {
+          "type": "string",
+          "description": "Criteria details"
+        }
+      },
+      "description": "Criteria references"
+    },
+    "determination": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "Approved",
+            "Denied",
+            "Partial",
+            "Modified",
+            "Pend"
+          ],
+          "description": "Decision"
+        },
+        "decision_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Decision date"
+        },
+        "effective_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Effective date"
+        },
+        "expiration_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Expiration date"
+        },
+        "approved_quantity": {
+          "type": "string",
+          "description": "Approved quantity"
+        },
+        "approved_units": {
+          "type": "string",
+          "description": "Approved units"
+        },
+        "approved_visits": {
+          "type": "string",
+          "description": "Approved visits"
+        },
+        "approved_days": {
+          "type": "string",
+          "description": "Approved days"
+        },
+        "approved_cpt_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Approved cpt codes"
+        },
+        "modifications": {
+          "type": "string",
+          "description": "Modifications"
+        }
+      },
+      "description": "Determination"
+    },
+    "denial_info": {
+      "type": "object",
+      "properties": {
+        "denial_reason_code": {
+          "type": "string",
+          "description": "Denial reason code"
+        },
+        "denial_reason": {
+          "type": "string",
+          "description": "Denial reason"
+        },
+        "clinical_rationale": {
+          "type": "string",
+          "description": "Clinical rationale"
+        },
+        "alternative_recommended": {
+          "type": "string",
+          "description": "Alternative recommended"
+        },
+        "reviewer_name": {
+          "type": "string",
+          "description": "Reviewer name"
+        },
+        "reviewer_specialty": {
+          "type": "string",
+          "description": "Reviewer specialty"
+        },
+        "reviewer_npi": {
+          "type": "string",
+          "description": "Reviewer npi"
+        }
+      },
+      "description": "Denial info"
+    },
+    "appeal_rights": {
+      "type": "object",
+      "properties": {
+        "appeal_available": {
+          "type": "boolean",
+          "description": "Appeal available"
+        },
+        "appeal_deadline": {
+          "type": "string",
+          "format": "date",
+          "description": "Appeal deadline"
+        },
+        "days_to_appeal": {
+          "type": "string",
+          "description": "Days to appeal"
+        },
+        "appeal_address": {
+          "type": "string",
+          "description": "Appeal address"
+        },
+        "appeal_phone": {
+          "type": "string",
+          "description": "Appeal phone"
+        },
+        "appeal_fax": {
+          "type": "string",
+          "description": "Appeal fax"
+        },
+        "peer_to_peer_available": {
+          "type": "boolean",
+          "description": "Peer to peer available"
+        },
+        "peer_to_peer_phone": {
+          "type": "string",
+          "description": "Peer to peer phone"
+        },
+        "external_review_available": {
+          "type": "boolean",
+          "description": "External review available"
+        }
+      },
+      "description": "Appeal rights"
+    },
+    "appeal_info": {
+      "type": "object",
+      "properties": {
+        "appeal_number": {
+          "type": "string",
+          "description": "Appeal number"
+        },
+        "appeal_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Appeal date"
+        },
+        "appeal_level": {
+          "type": "string",
+          "enum": [
+            "First Level",
+            "Second Level",
+            "External"
+          ],
+          "description": "Appeal level"
+        },
+        "appeal_reason": {
+          "type": "string",
+          "description": "Appeal reason"
+        },
+        "additional_info_submitted": {
+          "type": "string",
+          "description": "Additional info submitted"
+        },
+        "appeal_decision": {
+          "type": "string",
+          "enum": [
+            "Upheld",
+            "Overturned",
+            "Partial"
+          ],
+          "description": "Appeal decision"
+        },
+        "appeal_decision_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Appeal decision date"
+        }
+      },
+      "description": "Appeal info"
+    },
+    "peer_to_peer": {
+      "type": "object",
+      "properties": {
+        "p2p_requested": {
+          "type": "boolean",
+          "description": "P2p requested"
+        },
+        "p2p_date": {
+          "type": "string",
+          "format": "date",
+          "description": "P2p date"
+        },
+        "p2p_time": {
+          "type": "string",
+          "description": "P2p time"
+        },
+        "requesting_physician": {
+          "type": "string",
+          "description": "Requesting physician"
+        },
+        "reviewing_physician": {
+          "type": "string",
+          "description": "Reviewing physician"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "Approved",
+            "Upheld Denial",
+            "Modified"
+          ],
+          "description": "Outcome"
+        }
+      },
+      "description": "Peer to peer"
+    },
+    "timeline": {
+      "type": "object",
+      "properties": {
+        "request_received": {
+          "type": "string",
+          "format": "date",
+          "description": "Request received"
+        },
+        "additional_info_requested": {
+          "type": "string",
+          "format": "date",
+          "description": "Additional info requested"
+        },
+        "additional_info_received": {
+          "type": "string",
+          "format": "date",
+          "description": "Additional info received"
+        },
+        "determination_made": {
+          "type": "string",
+          "format": "date",
+          "description": "Determination made"
+        },
+        "member_notified": {
+          "type": "string",
+          "format": "date",
+          "description": "Member notified"
+        },
+        "provider_notified": {
+          "type": "string",
+          "format": "date",
+          "description": "Provider notified"
+        }
+      },
+      "description": "Timeline"
+    },
+    "regulatory_info": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "type": "string",
+          "description": "State"
+        },
+        "turnaround_compliant": {
+          "type": "boolean",
+          "description": "Turnaround compliant"
+        },
+        "cms_requirements_met": {
+          "type": "boolean",
+          "description": "Cms requirements met"
+        },
+        "erisa_plan": {
+          "type": "boolean",
+          "description": "Erisa plan"
+        }
+      },
+      "description": "Regulatory info"
+    },
+    "attachments": {
+      "type": "object",
+      "properties": {
+        "clinical_notes": {
+          "type": "boolean",
+          "description": "Clinical notes"
+        },
+        "lab_results": {
+          "type": "boolean",
+          "description": "Lab results"
+        },
+        "imaging_reports": {
+          "type": "boolean",
+          "description": "Imaging reports"
+        },
+        "consultation_notes": {
+          "type": "boolean",
+          "description": "Consultation notes"
+        },
+        "prescription_history": {
+          "type": "boolean",
+          "description": "Prescription history"
+        },
+        "letter_of_medical_necessity": {
+          "type": "boolean",
+          "description": "Letter of medical necessity"
+        }
+      },
+      "description": "Attachments"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields present"
+        },
+        "diagnosis_supports_service": {
+          "type": "boolean",
+          "description": "Diagnosis supports service"
+        },
+        "provider_in_network": {
+          "type": "boolean",
+          "description": "Provider in network"
+        },
+        "timeline_compliant": {
+          "type": "boolean",
+          "description": "Timeline compliant"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

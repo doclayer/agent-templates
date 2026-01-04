@@ -1,0 +1,1 @@
+Edge case: Amended tax return (Form 1040-X) with complex adjustments including foreign tax credit carryback, net operating loss, and cryptocurrency gains requiring Schedule D. Tests extraction of amended return fields, prior year adjustments, and multiple attached schedules.

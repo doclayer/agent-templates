@@ -1,0 +1,283 @@
+LOCK-UP AGREEMENT
+(SPAC Business Combination with Earnout Provisions)
+
+This Lock-Up Agreement (the "Agreement") is made and entered into as of August 15, 2025, in connection with the Business Combination (as defined below), by and among:
+
+GREENTECH ACQUISITION CORP.
+A Delaware corporation (the "SPAC")
+600 Madison Avenue, 22nd Floor
+New York, NY 10022
+
+AND
+
+SOLARFLOW ENERGY, INC.
+A Delaware corporation (the "Target")
+1800 Clean Technology Way
+Boulder, CO 80301
+
+AND
+
+THE UNDERSIGNED STOCKHOLDER
+(the "Holder")
+
+RECITALS
+
+WHEREAS, the SPAC and Target have entered into a Business Combination Agreement dated May 1, 2025 (the "BCA"), pursuant to which Target will merge with a wholly-owned subsidiary of the SPAC, with Target surviving as a wholly-owned subsidiary of the SPAC, and the SPAC will change its name to "SolarFlow Holdings, Inc." (the combined company, "New SolarFlow");
+
+WHEREAS, as a condition to consummation of the transactions contemplated by the BCA, certain stockholders of Target are required to enter into this Lock-Up Agreement;
+
+WHEREAS, Holder is a significant stockholder of Target who will receive shares of New SolarFlow Common Stock in the Business Combination, and may also receive Earnout Shares subject to the achievement of certain milestones;
+
+NOW, THEREFORE, in consideration of the foregoing and the mutual covenants herein, the parties agree as follows:
+
+1. DEFINITIONS
+
+1.1 "Business Combination" means the merger of Merger Sub with and into Target pursuant to the BCA, with Target surviving as a wholly-owned subsidiary of New SolarFlow.
+
+1.2 "Closing" means the consummation of the Business Combination.
+
+1.3 "Closing Date" means the date on which the Closing occurs, currently anticipated to be on or about October 15, 2025.
+
+1.4 "Common Stock" means the Class A common stock of New SolarFlow, par value $0.0001 per share.
+
+1.5 "Earnout Shares" means additional shares of Common Stock that may be issued to Target stockholders if certain milestones are achieved, as described in Section 4.
+
+1.6 "Founder Shares" means shares of Class B common stock of the SPAC held by the SPAC Sponsor, which will convert to Common Stock at Closing.
+
+1.7 "Lock-Up Period" means the applicable restriction period as set forth in Section 3.
+
+1.8 "Lock-Up Securities" means:
+(a) All shares of Common Stock received by Holder in the Business Combination in exchange for Target shares;
+(b) All Earnout Shares, when and if issued;
+(c) All shares of Common Stock received upon exercise of options or warrants, or settlement of RSUs, that were originally Target equity awards assumed by New SolarFlow;
+(d) All shares of Common Stock otherwise acquired by Holder during the Lock-Up Period.
+
+1.9 "SPAC Sponsor" means GreenTech Partners, LLC.
+
+1.10 "VWAP" means the volume-weighted average trading price of Common Stock on NASDAQ.
+
+2. HOLDER INFORMATION
+
+2.1 Identity. Holder is Sarah Chen, Co-Founder and Chief Technology Officer of Target.
+
+2.2 Lock-Up Securities.
+(a) Shares Received at Closing: 4,500,000 shares of Common Stock (representing conversion of Target shares held pre-Business Combination)
+(b) Options Assumed: 750,000 shares underlying stock options (vested and unvested)
+(c) Maximum Earnout Shares: Up to 1,125,000 additional Earnout Shares (pro rata portion of total 15,000,000 Earnout Share pool)
+(d) Total Maximum Lock-Up Securities: 6,375,000 shares
+
+2.3 Percentage of Outstanding. Approximately 6.2% of the estimated post-Closing shares outstanding (excluding Earnout Shares).
+
+2.4 Holder Capacity. Co-Founder, Chief Technology Officer, and Director of Target (continuing as CTO and Director of New SolarFlow).
+
+3. LOCK-UP RESTRICTIONS
+
+3.1 Base Lock-Up Period. For a period of twelve (12) months following the Closing Date (the "Base Lock-Up Period"), Holder agrees not to, directly or indirectly:
+
+(a) Offer, pledge, sell, contract to sell, sell any option or contract to purchase, purchase any option or contract to sell, grant any option, right, or warrant to purchase, or otherwise transfer or dispose of any Lock-Up Securities;
+
+(b) Enter into any swap, hedge, or other arrangement that transfers to another, in whole or in part, any of the economic consequences of ownership of Lock-Up Securities;
+
+(c) Make any demand for, or exercise any right with respect to, the registration of any Lock-Up Securities, except as expressly permitted under the Registration Rights Agreement;
+
+(d) Publicly disclose the intention to do any of the foregoing;
+
+whether any such transaction is to be settled by delivery of Common Stock or other securities, in cash, or otherwise.
+
+3.2 Extended Lock-Up for Earnout Shares. Notwithstanding Section 3.1, Earnout Shares shall be subject to an additional lock-up period of six (6) months following their issuance (the "Earnout Lock-Up Period"). For clarity:
+(a) Tranche 1 Earnout Shares (if issued on Month 12): locked until Month 18
+(b) Tranche 2 Earnout Shares (if issued on Month 18): locked until Month 24
+(c) Tranche 3 Earnout Shares (if issued on Month 24): locked until Month 30
+
+3.3 Tiered Release of Base Shares. Notwithstanding Section 3.1, the Lock-Up Securities (excluding Earnout Shares) shall be released from lock-up restrictions as follows:
+
+(a) Month 6: Twenty-five percent (25%) of Closing Shares (1,125,000 shares) released
+(b) Month 9: Additional twenty-five percent (25%) released (cumulative 50%)
+(c) Month 12: Remaining fifty percent (50%) released
+
+Provided, however, that no shares shall be released under this Section 3.3 unless the VWAP of Common Stock equals or exceeds $12.50 per share (125% of the Closing Reference Price) for any 20 trading days within any 30-trading-day period prior to the release date.
+
+3.4 Closing Reference Price. The "Closing Reference Price" shall be $10.00 per share, representing the redemption price per public share in the SPAC.
+
+4. EARNOUT PROVISIONS
+
+4.1 Earnout Structure. Holder may receive Earnout Shares if New SolarFlow achieves the following milestones within thirty-six (36) months following the Closing:
+
+(a) Tranche 1: If the VWAP equals or exceeds $15.00 per share for any 20 trading days within any 30-trading-day period, Holder shall receive one-third (1/3) of maximum Earnout Shares (375,000 shares).
+
+(b) Tranche 2: If the VWAP equals or exceeds $17.50 per share for any 20 trading days within any 30-trading-day period, Holder shall receive an additional one-third (1/3) of maximum Earnout Shares (375,000 shares).
+
+(c) Tranche 3: If the VWAP equals or exceeds $20.00 per share for any 20 trading days within any 30-trading-day period, Holder shall receive the final one-third (1/3) of maximum Earnout Shares (375,000 shares).
+
+4.2 Alternative Revenue Milestone. If stock price milestones are not achieved, Earnout Shares may alternatively be earned based on New SolarFlow revenue:
+
+(a) If Annual Revenue (as defined in the BCA) for any fiscal year ending within the Earnout Period exceeds $500 million, all Earnout Share tranches shall be deemed achieved.
+
+4.3 Change of Control Acceleration. If a Change of Control occurs during the Earnout Period:
+(a) All unearned Earnout Shares shall be deemed earned immediately prior to such Change of Control if the per-share consideration equals or exceeds the lowest unachieved stock price milestone;
+(b) If per-share consideration is less than the lowest unachieved milestone, Earnout Shares shall be canceled and Holder shall receive no further earnout consideration.
+
+4.4 Issuance of Earnout Shares. Earnout Shares shall be issued within ten (10) business days following achievement of each milestone, registered or exempt from registration.
+
+4.5 Lock-Up of Earnout Shares. All Earnout Shares shall be subject to the Earnout Lock-Up Period as set forth in Section 3.2, commencing upon issuance.
+
+5. PERMITTED TRANSFERS
+
+5.1 Notwithstanding the lock-up restrictions, Holder may transfer Lock-Up Securities:
+
+(a) Gifts. As a bona fide gift to immediate family members or to a trust for their benefit, provided the transferee agrees in writing to be bound by this Agreement;
+
+(b) Estate Planning. To any trust, family limited partnership, or other entity for estate planning purposes, provided the transferee agrees to be bound;
+
+(c) Charitable Donations. To a 501(c)(3) charitable organization, up to a maximum of 50,000 shares during the Base Lock-Up Period;
+
+(d) Tax Obligations. Transfers to New SolarFlow or sales on the open market solely to satisfy tax withholding obligations arising from the vesting of equity awards, exercise of options, or the Business Combination, subject to prior notification to New SolarFlow;
+
+(e) Qualified Domestic Orders. Pursuant to a qualified domestic relations order or divorce settlement;
+
+(f) Death. By will or intestacy upon death of Holder;
+
+(g) 10b5-1 Plans. Pursuant to a trading plan established in compliance with Rule 10b5-1 under the Securities Exchange Act of 1934, provided:
+    (i) The plan is established at least 30 days after the Closing Date;
+    (ii) The plan is approved by New SolarFlow's General Counsel;
+    (iii) No sales occur during the first six (6) months following Closing;
+    (iv) Sales are phased and do not exceed 100,000 shares per calendar month;
+
+(h) SPAC Redemption Alternative. If Holder held SPAC public shares prior to the Business Combination that were not redeemed, sales of an equivalent number of Lock-Up Securities are permitted after the six (6) month anniversary of Closing;
+
+(i) Board-Approved Transactions. Transactions specifically approved by the Board of Directors of New SolarFlow, including sales to strategic investors or in connection with Company-sponsored liquidity programs.
+
+5.2 Transferee Requirements. For transfers under Sections 5.1(a), (b), and (e):
+(a) Transferee must execute a joinder agreement substantially in the form of Exhibit A;
+(b) No Section 16 filing shall be required or voluntarily made during the Lock-Up Period, except as permitted by applicable law.
+
+6. ADDITIONAL PERMITTED TRANSACTIONS
+
+6.1 Option Exercises. Holder may exercise stock options granted under Target's equity incentive plans (as assumed by New SolarFlow), provided shares received remain subject to lock-up restrictions.
+
+6.2 Cashless Exercise. Holder may conduct cashless exercises of options whereby shares are delivered to New SolarFlow to cover the exercise price and tax withholding.
+
+6.3 RSU Settlement. Restricted stock units may vest and settle, with delivered shares remaining subject to lock-up.
+
+6.4 Participation in Tender Offer. Holder may tender Lock-Up Securities in a tender offer approved by the Board, provided that if the tender offer is not consummated, the lock-up restrictions continue.
+
+7. EARLY RELEASE CONDITIONS
+
+7.1 Performance-Based Release. Notwithstanding the tiered release in Section 3.3, the following accelerated releases shall apply:
+
+(a) Full Release: All Lock-Up Securities (excluding Earnout Shares pending issuance) shall be released if the VWAP equals or exceeds $20.00 per share for any 30 consecutive trading days following the six (6) month anniversary of Closing.
+
+(b) Partial Release: An additional 25% of remaining locked shares shall be released if New SolarFlow enters into a partnership, licensing agreement, or commercial contract with a cumulative announced value exceeding $100 million.
+
+7.2 Discretionary Release. New SolarFlow, in consultation with the SPAC Sponsor, may release any or all Lock-Up Securities at any time in their sole discretion, provided that:
+(a) Any release applicable to officers or directors shall be announced via press release at least three (3) business days in advance;
+(b) Releases shall apply pro rata to all stockholders subject to similar lock-up agreements.
+
+8. EXTENSION OF LOCK-UP
+
+8.1 Earnings Release Extension. The Lock-Up Period shall be automatically extended for an additional fifteen (15) days if:
+(a) New SolarFlow issues an earnings release or announces material news during the last fifteen (15) days of any lock-up period; or
+(b) Prior to expiration, New SolarFlow announces it will release earnings within the subsequent fifteen (15) day period.
+
+8.2 Violation Extension. If Holder violates any provision of this Agreement:
+(a) The Lock-Up Period shall be extended by one hundred eighty (180) days from the date of violation;
+(b) Holder shall disgorge to New SolarFlow all profits from the violating transaction;
+(c) Holder shall be liable for any decline in stock price attributable to the violation.
+
+9. REGISTRATION RIGHTS
+
+9.1 Registration Rights Agreement. Holder is a party to the Registration Rights Agreement dated as of the Closing Date among New SolarFlow, the SPAC Sponsor, and certain other stockholders, which provides for:
+(a) Shelf registration of resale of Lock-Up Securities;
+(b) Piggyback registration rights;
+(c) Demand registration rights (subject to lock-up restrictions).
+
+9.2 No Demand During Lock-Up. Holder agrees not to exercise demand registration rights during the Lock-Up Period except as part of a coordinated offering approved by New SolarFlow.
+
+10. PENALTIES FOR VIOLATION
+
+10.1 Automatic Extension. Violation results in automatic 180-day extension per Section 8.2.
+
+10.2 Disgorgement. All profits from unauthorized transfers shall be disgorged to New SolarFlow.
+
+10.3 Forfeiture of Earnout. If Holder materially violates this Agreement:
+(a) Holder's right to receive any unearned Earnout Shares shall be automatically forfeited;
+(b) New SolarFlow may, in its discretion, seek return of any Earnout Shares previously issued.
+
+10.4 Injunctive Relief. Holder acknowledges that monetary damages may be inadequate remedy and agrees that New SolarFlow and SPAC Sponsor are entitled to specific performance, injunctive relief, and other equitable remedies without proving actual damages.
+
+10.5 Attorneys' Fees. Holder shall reimburse New SolarFlow for reasonable attorneys' fees incurred in enforcing this Agreement.
+
+11. REPRESENTATIONS AND WARRANTIES
+
+11.1 Holder represents and warrants that:
+
+(a) Authority. Holder has full power and authority to enter into this Agreement and perform obligations hereunder;
+
+(b) No Conflicts. This Agreement does not conflict with any other agreement to which Holder is a party;
+
+(c) Accurate Information. The share information in Section 2 is complete and accurate;
+
+(d) No Hedging. Holder has not entered into any existing hedging, swap, or similar arrangements with respect to Lock-Up Securities;
+
+(e) No Voting Agreements. Holder has not entered into any voting arrangements except as disclosed to New SolarFlow;
+
+(f) Continued Employment. Holder intends to continue as Chief Technology Officer of New SolarFlow following the Closing.
+
+12. SPAC SPONSOR LOCK-UP
+
+12.1 SPAC Sponsor Parallel Lock-Up. For the avoidance of doubt, the SPAC Sponsor has separately agreed to a lock-up of its Founder Shares and private placement warrants for a period of twelve (12) months following Closing, subject to early release if the Common Stock VWAP exceeds $12.00 per share for 20 trading days within any 30-trading-day period commencing 150 days after Closing.
+
+12.2 Parity. If the SPAC Sponsor receives any release of its lock-up restrictions prior to Holder's release, Holder shall receive a corresponding pro rata release.
+
+13. GENERAL PROVISIONS
+
+13.1 Binding Effect. This Agreement binds and inures to the benefit of the parties and their successors and assigns.
+
+13.2 Governing Law. This Agreement is governed by Delaware law.
+
+13.3 Jurisdiction. Exclusive jurisdiction in Delaware Court of Chancery or, if unavailable, federal courts in Delaware.
+
+13.4 Amendments. Amendments require written consent of all parties. New SolarFlow may amend to add Holder-favorable terms without consent.
+
+13.5 Termination. This Agreement terminates upon the earlier of:
+(a) Expiration of all lock-up periods (including Earnout Lock-Up);
+(b) Termination of the BCA prior to Closing;
+(c) Dissolution or liquidation of New SolarFlow.
+
+13.6 Counterparts. May be executed in counterparts and by electronic signature.
+
+13.7 Assignment. Holder may not assign without New SolarFlow consent.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+GREENTECH ACQUISITION CORP.
+
+By: ___________________________
+Name: James Morrison
+Title: Chief Executive Officer
+Date: August 15, 2025
+
+SOLARFLOW ENERGY, INC.
+
+By: ___________________________
+Name: Michael Torres
+Title: Chief Executive Officer
+Date: August 15, 2025
+
+HOLDER
+
+___________________________
+Sarah Chen
+Date: August 15, 2025
+
+ACKNOWLEDGED:
+GREENTECH PARTNERS, LLC (SPAC Sponsor)
+
+By: ___________________________
+Name: Robert Williams
+Title: Managing Member
+Date: August 15, 2025
+
+
+EXHIBIT A - FORM OF JOINDER AGREEMENT
+[Form for transferees to agree to lock-up terms]

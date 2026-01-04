@@ -1,0 +1,117 @@
+EUROPEAN UNION
+MOVEMENT CERTIFICATE
+
+EUR.1 No. DE/2024/EUR1/789456
+
+1. Exporter (Name, full address, country):
+SCHMIDT PRECISION COMPONENTS GMBH
+Industriepark Sued 125
+D-74076 Heilbronn
+Germany
+EORI: DE789012345678901
+
+2. Certificate used in preferential trade between:
+EUROPEAN UNION and SWITZERLAND
+(Under EU-Switzerland Free Trade Agreement)
+
+3. Consignee (Name, full address, country):
+SWISS WATCH MECHANISMS SA
+Rue de l'Industrie 45
+CH-2502 Biel/Bienne
+Switzerland
+
+4. Country, group of countries or territory in which the products are considered as originating:
+EUROPEAN UNION (Germany)
+CUMULATION APPLIED: YES
+Cumulation with materials from: Turkey, Morocco
+
+5. Country, group of countries or territory of destination:
+SWITZERLAND
+
+6. Transport details (Optional):
+Road transport: Truck registration D-HN 4567
+CMR Consignment Note: CMR-2024-892567
+Departure: December 2, 2024
+
+7. Remarks:
+PARTIAL SHIPMENT 2 OF 4 UNDER BLANKET CERTIFICATE
+Master Certificate: DE/2024/EUR1/789400
+Blanket Period: 01.10.2024 - 30.09.2025
+Previous Shipments: EUR1/789401 (Shipment 1)
+
+PAN-EURO-MEDITERRANEAN CUMULATION APPLIED
+- Turkish steel components (HS 7318): 15% of ex-works value
+- Moroccan brass fittings (HS 7419): 8% of ex-works value
+- German manufacturing and assembly: 77% of ex-works value
+
+DIAGONAL CUMULATION UNDER PEM CONVENTION
+
+8. Item number; Marks and numbers; Number and kind of packages; Description of goods:
+
+Marks: SWISS WATCH BIEL
+       PO# SWM-2024-4521
+       PKG 1-45
+
+45 WOODEN CASES containing:
+
+(a) PRECISION WATCH COMPONENTS
+    - Escapement Mechanisms, Steel
+    - HS Code: 9114.90.0000
+    - 2,500 pieces
+    - Country of Origin: EU (Germany)
+
+(b) GEAR TRAINS, BRASS AND STEEL
+    - HS Code: 9114.30.0000
+    - 1,800 sets
+    - Country of Origin: EU (Germany)
+    - Contains Turkish steel (HS 7318)
+
+(c) BALANCE WHEELS WITH HAIRSPRINGS
+    - HS Code: 9114.40.0000
+    - 1,500 pieces
+    - Country of Origin: EU (Germany)
+    - Contains Moroccan brass (HS 7419)
+
+ORIGIN CRITERION: PSR (Product Specific Rule)
+Tariff Shift: CTH achieved from Chapters 73, 74 to Chapter 91
+Regional Value Content: 77% (threshold: 50%)
+
+9. Gross mass (kg) or other measure (liters, m3, etc.):
+Gross Weight: 1,250 KG
+Net Weight: 1,085 KG
+
+10. Invoices (Optional):
+Commercial Invoice: SPC-INV-2024-4892
+Invoice Date: November 28, 2024
+Invoice Value: EUR 485,000.00
+
+11. CUSTOMS ENDORSEMENT
+Declaration certified
+Export document: MRN 24DE98765432109876
+Office of issue: Hauptzollamt Heilbronn
+Date: 02.12.2024
+Stamp: [GERMAN CUSTOMS STAMP]
+
+Signature: [SIGNED]
+
+12. DECLARATION BY THE EXPORTER
+I, the undersigned, declare that the goods described above meet the conditions required for the issue of this certificate.
+
+Place and date: Heilbronn, 28 November 2024
+
+_________________________________
+Thomas Weber
+Export Compliance Manager
+Schmidt Precision Components GmbH
+
+Origin Information:
+The goods described above were manufactured in Germany using the following inputs:
+- German-manufactured precision tools and machinery
+- Turkish-origin steel (supplier: Izmir Steel Works, Turkey)
+- Moroccan-origin brass components (supplier: Casablanca Metals, Morocco)
+- EU-origin electronic components
+
+All non-EU inputs have undergone sufficient working or processing in accordance with the list rules for HS Chapter 91 products.
+
+Training Certification: AEO-C DE 123456 78901234
+Valid Origin Self-Certification: Reg. (EU) 2015/2447

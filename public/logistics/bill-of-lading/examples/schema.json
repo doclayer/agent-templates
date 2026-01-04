@@ -1,0 +1,572 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bill of Lading Extraction Schema",
+  "description": "JSON Schema for Ocean Bill of Lading (B/L) document extraction output",
+  "type": "object",
+  "required": [
+    "document_type",
+    "bl_number"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "bill_of_lading",
+      "description": "Document type identifier"
+    },
+    "bl_type": {
+      "type": "string",
+      "enum": [
+        "master",
+        "house"
+      ],
+      "description": "Type of B/L - Master (carrier-issued) or House (forwarder-issued)"
+    },
+    "bl_number": {
+      "type": "string",
+      "description": "Bill of Lading number"
+    },
+    "booking_number": {
+      "type": "string",
+      "description": "Booking reference number"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "B/L issue date in ISO 8601 format"
+    },
+    "carrier_info": {
+      "type": "object",
+      "description": "Shipping line/carrier information",
+      "properties": {
+        "carrier_name": {
+          "type": "string",
+          "description": "Shipping line name"
+        },
+        "carrier_code": {
+          "type": "string",
+          "description": "SCAC code"
+        },
+        "vessel_name": {
+          "type": "string",
+          "description": "Vessel name"
+        },
+        "voyage_number": {
+          "type": "string",
+          "description": "Voyage number"
+        },
+        "flag_state": {
+          "type": "string",
+          "description": "Vessel flag country"
+        },
+        "imo_number": {
+          "type": "string",
+          "description": "IMO vessel number"
+        }
+      }
+    },
+    "shipper": {
+      "type": "object",
+      "description": "Shipper/exporter details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email"
+        }
+      }
+    },
+    "consignee": {
+      "type": "object",
+      "description": "Consignee/importer details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "to_order": {
+          "type": "boolean",
+          "description": "Whether B/L is to order"
+        },
+        "to_order_of": {
+          "type": "string",
+          "description": "To order of (party name)"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      }
+    },
+    "notify_party": {
+      "type": "object",
+      "description": "Party to be notified upon arrival",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      }
+    },
+    "routing": {
+      "type": "object",
+      "description": "Voyage routing information",
+      "properties": {
+        "port_of_loading": {
+          "type": "string",
+          "description": "Port of loading"
+        },
+        "port_of_loading_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{5}$",
+          "description": "UN/LOCODE"
+        },
+        "port_of_discharge": {
+          "type": "string",
+          "description": "Port of discharge"
+        },
+        "port_of_discharge_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{5}$",
+          "description": "Port of discharge code"
+        },
+        "place_of_receipt": {
+          "type": "string",
+          "description": "Place of receipt"
+        },
+        "place_of_delivery": {
+          "type": "string",
+          "description": "Place of delivery"
+        },
+        "transshipment_port": {
+          "type": "string",
+          "description": "Transshipment port"
+        },
+        "on_board_date": {
+          "type": "string",
+          "format": "date",
+          "description": "On board date"
+        },
+        "estimated_arrival": {
+          "type": "string",
+          "format": "date",
+          "description": "Estimated arrival"
+        }
+      }
+    },
+    "containers": {
+      "type": "array",
+      "description": "Container details",
+      "items": {
+        "type": "object",
+        "properties": {
+          "container_number": {
+            "type": "string",
+            "pattern": "^[A-Z]{4}[0-9]{7}$",
+            "description": "Container number"
+          },
+          "container_type": {
+            "type": "string",
+            "description": "20GP/40GP/40HC/20RF/etc."
+          },
+          "container_size": {
+            "type": "string",
+            "description": "20/40/45 feet"
+          },
+          "container_status": {
+            "type": "string",
+            "enum": [
+              "FCL",
+              "LCL"
+            ],
+            "description": "Container status"
+          },
+          "seal_number": {
+            "type": "string",
+            "description": "Seal number"
+          },
+          "tare_weight": {
+            "type": "number",
+            "description": "Tare weight"
+          },
+          "tare_weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Tare weight unit"
+          },
+          "vgm": {
+            "type": "number",
+            "description": "Verified Gross Mass"
+          },
+          "vgm_method": {
+            "type": "string",
+            "enum": [
+              "Method 1",
+              "Method 2"
+            ],
+            "description": "Vgm method"
+          },
+          "temperature": {
+            "type": "string",
+            "description": "Temperature setting for reefer"
+          },
+          "humidity": {
+            "type": "string",
+            "description": "Humidity"
+          }
+        }
+      }
+    },
+    "cargo_details": {
+      "type": "array",
+      "description": "Cargo line items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "marks_numbers": {
+            "type": "string",
+            "description": "Marks numbers"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "Hs code"
+          },
+          "package_count": {
+            "type": "integer",
+            "description": "Package count"
+          },
+          "package_type": {
+            "type": "string",
+            "description": "Package type"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Gross weight"
+          },
+          "gross_weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Gross weight unit"
+          },
+          "net_weight": {
+            "type": "number",
+            "description": "Net weight"
+          },
+          "net_weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Net weight unit"
+          },
+          "volume": {
+            "type": "number",
+            "description": "Volume"
+          },
+          "volume_unit": {
+            "type": "string",
+            "enum": [
+              "CBM",
+              "CFT"
+            ],
+            "description": "Volume unit"
+          }
+        }
+      }
+    },
+    "cargo_totals": {
+      "type": "object",
+      "properties": {
+        "total_packages": {
+          "type": "integer",
+          "description": "Total "
+        },
+        "total_gross_weight": {
+          "type": "number",
+          "description": "Total "
+        },
+        "total_gross_weight_unit": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_volume": {
+          "type": "number",
+          "description": "Total "
+        },
+        "total_volume_unit": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_containers": {
+          "type": "integer",
+          "description": "Total "
+        }
+      },
+      "description": "Cargo totals"
+    },
+    "freight_charges": {
+      "type": "object",
+      "properties": {
+        "freight_terms": {
+          "type": "string",
+          "enum": [
+            "Prepaid",
+            "Collect"
+          ],
+          "description": "Freight terms"
+        },
+        "freight_payable_at": {
+          "type": "string",
+          "description": "Freight payable at"
+        },
+        "freight_amount": {
+          "type": "number",
+          "description": "Freight amount"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency"
+        },
+        "incoterms": {
+          "type": "string",
+          "description": "FOB/CIF/CFR/etc."
+        },
+        "incoterms_place": {
+          "type": "string",
+          "description": "Incoterms place"
+        }
+      },
+      "description": "Freight charges"
+    },
+    "bl_terms": {
+      "type": "object",
+      "properties": {
+        "shipped_on_board": {
+          "type": "boolean",
+          "description": "Shipped on board"
+        },
+        "clean_bl": {
+          "type": "boolean",
+          "description": "Clean bl"
+        },
+        "clauses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Clauses"
+        },
+        "number_of_originals": {
+          "type": "integer",
+          "description": "Number of originals"
+        },
+        "negotiable": {
+          "type": "boolean",
+          "description": "Negotiable"
+        },
+        "liner_terms": {
+          "type": "string",
+          "description": "Liner terms"
+        }
+      },
+      "description": "Bl terms"
+    },
+    "documentary_credit": {
+      "type": "object",
+      "properties": {
+        "lc_number": {
+          "type": "string",
+          "description": "Lc number"
+        },
+        "lc_issuing_bank": {
+          "type": "string",
+          "description": "Lc issuing bank"
+        },
+        "lc_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Lc date"
+        }
+      },
+      "description": "Documentary credit"
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "shipper_reference": {
+          "type": "string",
+          "description": "Shipper reference"
+        },
+        "forwarder_reference": {
+          "type": "string",
+          "description": "Forwarder reference"
+        },
+        "po_number": {
+          "type": "string",
+          "description": "Po number"
+        },
+        "export_reference": {
+          "type": "string",
+          "description": "Export reference"
+        }
+      },
+      "description": "References"
+    },
+    "agent_info": {
+      "type": "object",
+      "properties": {
+        "agent_name": {
+          "type": "string",
+          "description": "Agent name"
+        },
+        "agent_address": {
+          "type": "string",
+          "description": "Agent address"
+        }
+      },
+      "description": "Agent info"
+    },
+    "issue_info": {
+      "type": "object",
+      "properties": {
+        "place_of_issue": {
+          "type": "string",
+          "description": "Place of issue"
+        },
+        "date_of_issue": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of issue"
+        },
+        "signatory": {
+          "type": "string",
+          "description": "Signatory"
+        }
+      },
+      "description": "Issue info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "bl_number_present": {
+          "type": "boolean",
+          "description": "Bl number present"
+        },
+        "parties_complete": {
+          "type": "boolean",
+          "description": "Parties complete"
+        },
+        "container_numbers_valid": {
+          "type": "boolean",
+          "description": "Container numbers valid"
+        },
+        "weights_provided": {
+          "type": "boolean",
+          "description": "Weights provided"
+        },
+        "on_board_notation": {
+          "type": "boolean",
+          "description": "On board notation"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

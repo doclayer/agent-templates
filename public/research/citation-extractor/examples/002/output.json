@@ -1,0 +1,71 @@
+{
+  "citations": [
+    {
+      "authors": ["Nakamura, K.", "Yoshida, T."],
+      "year": "2023",
+      "title": "Efficient GPU implementations of graph neural networks",
+      "journal": "IEEE Transactions on Parallel and Distributed Systems",
+      "volume": "34",
+      "issue": "8",
+      "pages": "2145-2158",
+      "doi": "10.1109/TPDS.2023.3287654",
+      "citation_type": "journal_article",
+      "original_format": "IEEE"
+    },
+    {
+      "authors": ["OpenAI"],
+      "year": "2023",
+      "title": "GPT-4 technical report",
+      "arxiv_id": "2303.08774",
+      "url": "https://arxiv.org/abs/2303.08774",
+      "citation_type": "technical_report",
+      "original_format": "IEEE"
+    },
+    {
+      "authors": ["Brown, M."],
+      "year": "2022",
+      "title": "Machine Learning for Beginners",
+      "edition": "2nd",
+      "publisher": "Academic Press",
+      "pages": "100-250",
+      "citation_type": "book",
+      "original_format": "IEEE"
+    },
+    {
+      "authors": ["Unknown"],
+      "year": "2024",
+      "title": "Neural networks in 2024",
+      "journal": "Some Journal",
+      "citation_type": "journal_article",
+      "original_format": "unknown"
+    },
+    {
+      "authors": ["Garcia, L."],
+      "year": "2024",
+      "title": "Quantum computing applications in drug discovery",
+      "conference": "International Conference on Quantum Computing",
+      "citation_type": "conference_paper",
+      "original_format": "IEEE"
+    },
+    {
+      "authors": ["Kim, S.", "Lee, J."],
+      "year": "2023",
+      "title": "Natural Language Processing with Python",
+      "url": "https://github.com/nlp-team/nlp-python",
+      "citation_type": "software",
+      "original_format": "IEEE"
+    },
+    {
+      "authors": ["European Patent Office"],
+      "year": "2023",
+      "title": "Method for real-time anomaly detection in IoT networks",
+      "citation_type": "patent",
+      "original_format": "IEEE"
+    }
+  ],
+  "total_citations": 7,
+  "format_distribution": {
+    "IEEE": 6,
+    "unknown": 1
+  }
+}

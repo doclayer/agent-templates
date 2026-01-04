@@ -1,0 +1,63 @@
+{
+  "document_type": "uk_vat_return",
+  "return_period": {
+    "start_date": "2024-10-01",
+    "end_date": "2024-12-31",
+    "period_key": "24A4"
+  },
+  "submission": {
+    "submitted_date": "2025-01-31",
+    "received_date": "2025-01-31",
+    "submission_id": "HMRC-VAT-2025-789456123",
+    "mtd_compliant": true
+  },
+  "business": {
+    "name": "TECHBRIDGE SOLUTIONS LTD",
+    "vat_registration_number": "GB 987 6543 21",
+    "address": {
+      "street": "Unit 5, Innovation Park",
+      "city": "Manchester",
+      "postcode": "M1 2AB",
+      "country": "United Kingdom"
+    },
+    "accounting_basis": "accrual",
+    "vat_scheme": "standard"
+  },
+  "vat_return_boxes": {
+    "box_1_vat_due_sales": "52450.00",
+    "box_2_vat_due_acquisitions": "1250.00",
+    "box_3_total_vat_due": "53700.00",
+    "box_4_vat_reclaimed": "18650.00",
+    "box_5_net_vat": "35050.00",
+    "box_6_total_sales": "262250.00",
+    "box_7_total_purchases": "93250.00",
+    "box_8_total_ec_supplies": "28500.00",
+    "box_9_total_ec_acquisitions": "6250.00"
+  },
+  "payment_status": {
+    "amount_due": "35050.00",
+    "amount_repayable": "",
+    "due_date": "2025-03-07",
+    "payment_status": "unpaid",
+    "payment_method": "Direct Debit"
+  },
+  "adjustments": [],
+  "ec_transactions": {
+    "has_ec_sales": true,
+    "has_ec_acquisitions": true,
+    "ec_sales_list_required": true,
+    "intrastat_required": false
+  },
+  "flat_rate_scheme": {
+    "applicable": false,
+    "percentage": "",
+    "limited_cost_trader": false,
+    "first_year_discount": false
+  },
+  "validation": {
+    "box_3_equals_box1_plus_box2": true,
+    "box_5_equals_box3_minus_box4": true,
+    "vrn_format_valid": true,
+    "all_boxes_completed": true
+  }
+}

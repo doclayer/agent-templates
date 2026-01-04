@@ -1,0 +1,206 @@
+{
+  "citations": [
+    {
+      "citation_number": 1,
+      "authors": ["Smith, J.", "Johnson, R."],
+      "year": "2023",
+      "title": "Machine learning applications in medical diagnosis: A comprehensive review",
+      "journal": "Journal of Artificial Intelligence in Medicine",
+      "volume": "15",
+      "issue": "3",
+      "pages": "234-267",
+      "citation_type": "journal_article",
+      "original_format": "APA",
+      "quality_issues": ["OCR errors corrected: 'Sm1th' -> 'Smith', '2O23' -> '2023', 'medica1' -> 'medical', 'l5' -> '15'"],
+      "confidence": "medium"
+    },
+    {
+      "citation_number": 2,
+      "authors": null,
+      "year": null,
+      "title": "...neural networks for image classification",
+      "journal": null,
+      "conference": "Conference on Computer Vision (partial name)",
+      "citation_type": "conference_paper",
+      "extraction_status": "incomplete",
+      "quality_issues": ["Page cut off in scan - author, year, and full title missing"],
+      "confidence": "low"
+    },
+    {
+      "citation_number": 3,
+      "authors": ["Unknown"],
+      "year": null,
+      "title": "Untitled working paper",
+      "url": "http://example.com/broken-link-404",
+      "citation_type": "web_resource",
+      "extraction_status": "incomplete",
+      "quality_issues": ["No author identified", "No date", "No title", "URL appears to be broken/placeholder"],
+      "confidence": "low"
+    },
+    {
+      "citation_number": 4,
+      "authors": ["Brown"],
+      "year": "2022",
+      "title": null,
+      "citation_type": "secondary_citation",
+      "primary_source": "Williams, 2024",
+      "extraction_status": "secondary_source_only",
+      "quality_issues": ["Secondary citation - original source not directly cited", "'et al.' indicates multiple authors not listed"],
+      "confidence": "low",
+      "recommendation": "Locate and cite primary source directly"
+    },
+    {
+      "citation_number": 5,
+      "authors": ["Li, Ming", "Wang, Xiao"],
+      "authors_original": ["李明", "王晓"],
+      "year": "2023",
+      "title": "Research on AI applications in medical diagnosis",
+      "title_original": "人工智能在医疗诊断中的应用研究",
+      "journal": "Chinese Medical Journal",
+      "journal_original": "中国医学杂志",
+      "volume": "45",
+      "issue": "2",
+      "pages": "112-128",
+      "citation_type": "journal_article",
+      "language": "Chinese",
+      "original_format": "Chinese academic",
+      "confidence": "high"
+    },
+    {
+      "citation_number": 6,
+      "authors": ["Müller, K-F.", "O'Brien-Smith, J.", "González-García, M."],
+      "year": "2024",
+      "title": "Special characters and hyphenated names: A title with n and u",
+      "journal": "Journal of International Research",
+      "volume": "12",
+      "pages": "45-67",
+      "citation_type": "journal_article",
+      "quality_issues": ["Encoding corruption in original - special characters partially reconstructed", "Journal name contained corrupted encoding"],
+      "confidence": "medium"
+    },
+    {
+      "citation_number": 7,
+      "authors": ["Chen, S."],
+      "year": "2024",
+      "title": "AI Ethics Panel",
+      "event": "Tech Summit 2024",
+      "location": "San Francisco",
+      "citation_type": "conference_presentation",
+      "extraction_status": "unpublished",
+      "quality_issues": ["No written proceedings available", "Oral presentation only"],
+      "confidence": "medium",
+      "note": "May not be verifiable - no written record"
+    },
+    {
+      "citation_number": 8,
+      "authors": ["Brown, M."],
+      "year": "2025",
+      "title": null,
+      "date": "2025-03-15",
+      "citation_type": "personal_communication",
+      "extraction_status": "non_retrievable",
+      "quality_issues": ["Personal communications typically not included in reference lists as they are not retrievable"],
+      "confidence": "high",
+      "recommendation": "Consider removing or converting to acknowledgment"
+    },
+    {
+      "citation_number": 9,
+      "authors": null,
+      "year": null,
+      "title": null,
+      "arxiv_id": "2401.12345",
+      "url": "https://arxiv.org/abs/2401.12345",
+      "access_date": "2025-01",
+      "citation_type": "preprint",
+      "extraction_status": "incomplete",
+      "quality_issues": ["URL only - no author, title, or year extracted", "Requires lookup to complete"],
+      "confidence": "low",
+      "recommendation": "Retrieve full metadata from arXiv"
+    },
+    {
+      "citation_number": 10,
+      "authors": null,
+      "year": null,
+      "title": null,
+      "citation_type": "cross_reference",
+      "extraction_status": "not_extractable",
+      "quality_issues": ["Internal document reference, not a bibliographic citation"],
+      "confidence": "n/a"
+    },
+    {
+      "citation_number": 11,
+      "authors": ["[REDACTED]"],
+      "year": "2024",
+      "title": "Classified research on [REDACTED]",
+      "publisher": "[Organization name withheld]",
+      "pages": "1-50",
+      "citation_type": "technical_report",
+      "extraction_status": "redacted",
+      "quality_issues": ["Content intentionally redacted - cannot be verified or retrieved"],
+      "confidence": "n/a"
+    },
+    {
+      "citation_number": 12,
+      "citation_type": "ibid_reference",
+      "extraction_status": "requires_context",
+      "refers_to": "Previous citation (citation 11)",
+      "page": "45",
+      "quality_issues": ["Latin abbreviation - requires context from document to resolve"],
+      "confidence": "n/a"
+    },
+    {
+      "citation_number": 13,
+      "citation_type": "op_cit_reference",
+      "extraction_status": "requires_context",
+      "refers_to": "Johnson (2023), chapter 4",
+      "quality_issues": ["Latin abbreviation reference - Johnson (2023) not fully cited elsewhere in this excerpt"],
+      "confidence": "low"
+    },
+    {
+      "citation_number": 14,
+      "authors": null,
+      "year": "2025",
+      "title": null,
+      "journal": "Nature",
+      "citation_type": "forthcoming",
+      "extraction_status": "not_yet_published",
+      "quality_issues": ["Forthcoming publication - cannot be verified until published", "No author or title provided"],
+      "confidence": "low",
+      "recommendation": "Update citation when published"
+    }
+  ],
+  "total_citations": 14,
+  "extraction_summary": {
+    "fully_extracted": 3,
+    "partially_extracted": 5,
+    "not_extractable": 6
+  },
+  "format_distribution": {
+    "APA": 2,
+    "Chinese_academic": 1,
+    "informal_or_incomplete": 11
+  },
+  "quality_issues_detected": [
+    "OCR errors requiring correction",
+    "Incomplete citations from scan truncation",
+    "Secondary citations (citing sources not directly read)",
+    "Non-Latin character handling",
+    "Encoding corruption",
+    "Unpublished/oral sources",
+    "Personal communications",
+    "URL-only citations without metadata",
+    "Cross-references (ibid, op. cit.)",
+    "Redacted content",
+    "Forthcoming publications"
+  ],
+  "recommendations": [
+    "Re-scan original document with higher quality settings",
+    "Locate primary sources for secondary citations",
+    "Retrieve full metadata for URL-only citations",
+    "Remove or relocate personal communications",
+    "Update forthcoming citations when published",
+    "Resolve ibid/op. cit. references using full document context"
+  ],
+  "document_type": "citation_extraction",
+  "data_quality_score": "poor"
+}

@@ -1,0 +1,144 @@
+INTERNAL SECURITY CONTROL ASSESSMENT
+=====================================
+Assessment Type: ISO 27001:2022 Readiness Review (Pre-Certification)
+
+Company: NovaTech Solutions GmbH
+Location: Munich, Germany
+Assessment Period: Q1 2024
+Assessment Date: 2024-03-28
+Internal Assessor: Michael Weber, Information Security Manager
+
+ASSESSMENT SCOPE
+----------------
+Cloud-based SaaS platform and supporting infrastructure including:
+- AWS EU (Frankfurt) region infrastructure
+- Development and operations teams (45 employees)
+- Customer data processing activities
+
+Note: Physical office security (A.7 controls) assessed as Not Applicable
+due to fully remote workforce model. Documented justification provided
+in Statement of Applicability v2.1.
+
+SUMMARY RESULTS
+---------------
+Applicable Controls: 79 (14 controls N/A)
+Fully Implemented: 76
+Partially Implemented: 2
+Not Implemented: 1
+Compliance Score: 97.5%
+
+Overall Assessment: READY FOR CERTIFICATION
+Risk Level: LOW
+
+CONTROLS NOT APPLICABLE (Justified)
+-----------------------------------
+The following A.7 Physical Controls are documented as Not Applicable:
+- A.7.1 Physical security perimeters (no physical premises)
+- A.7.2 Physical entry (no physical premises)
+- A.7.3 Securing offices, rooms and facilities (no physical premises)
+- A.7.4 Physical security monitoring (no physical premises)
+- A.7.5 Protecting against physical and environmental threats (cloud hosted)
+- A.7.6 Working in secure areas (fully remote workforce)
+- A.7.7 Clear desk and clear screen (addressed via endpoint controls)
+- A.7.8 Equipment siting and protection (cloud hosted)
+- A.7.9 Security of assets off-premises (covered by A.8.1)
+- A.7.10 Storage media (cloud-only storage)
+- A.7.11 Supporting utilities (cloud provider responsibility)
+- A.7.12 Cabling security (cloud provider responsibility)
+- A.7.13 Equipment maintenance (cloud provider responsibility)
+- A.7.14 Secure disposal or re-use of equipment (virtual infrastructure only)
+
+CATEGORY COMPLIANCE SCORES
+--------------------------
+A.5 Organizational Controls: 97% (36/37 implemented)
+A.6 People Controls: 100% (8/8 implemented)
+A.7 Physical Controls: N/A (0/14 applicable)
+A.8 Technological Controls: 97% (33/34 implemented)
+
+MINOR GAPS IDENTIFIED
+---------------------
+
+1. A.5.27 - Learning from information security incidents
+   Status: Partially Implemented (85%)
+   Finding: Incident post-mortem process exists but lessons learned are not
+   systematically tracked in a central repository.
+   Evidence Gap: Central lessons learned database
+   Remediation: Create incident knowledge base in Confluence
+   Effort: LOW
+   Target Date: 2024-04-15
+
+2. A.8.28 - Secure coding
+   Status: Partially Implemented (90%)
+   Finding: Secure coding guidelines documented and training completed.
+   Gap: SAST tool integration pending for legacy repository.
+   Evidence Gap: SAST scan results for legacy codebase
+   Remediation: Complete SonarQube integration
+   Effort: LOW
+   Target Date: 2024-04-30
+
+3. A.5.24 - Information security incident management planning
+   Status: Not Implemented
+   Finding: Incident response procedures exist but formal incident
+   management plan document not finalized.
+   Evidence Required: Approved incident management plan document
+   Remediation: Finalize and obtain management approval
+   Effort: LOW
+   Target Date: 2024-04-10
+   Note: Draft plan 95% complete, awaiting final review
+
+FULLY IMPLEMENTED CONTROLS (Key Evidence)
+-----------------------------------------
+
+A.5.1 - Policies for information security
+Evidence: Information Security Policy v3.2, approved 2024-01-15
+Review Cycle: Annual
+
+A.5.7 - Threat intelligence
+Evidence: Subscription to threat feeds (Recorded Future, AlienVault OTX)
+Integration with SIEM documented
+
+A.5.23 - Information security for use of cloud services
+Evidence: AWS Security assessment, shared responsibility matrix,
+Cloud Security Policy v2.0
+
+A.6.3 - Information security awareness, education and training
+Evidence: Annual security training completed (100% completion rate)
+Phishing simulation results, specialized training for developers
+
+A.8.8 - Management of technical vulnerabilities
+Evidence: Qualys vulnerability scanning (weekly), patch management
+procedure, SLA compliance reports
+
+A.8.12 - Data leakage prevention
+Evidence: AWS Macie deployment, endpoint DLP via CrowdStrike,
+email DLP via Microsoft 365
+
+A.8.16 - Monitoring activities
+Evidence: AWS CloudWatch, CrowdStrike Falcon, Splunk SIEM deployment
+24/7 monitoring via managed SOC
+
+A.8.25 - Secure development life cycle
+Evidence: SDLC Policy v2.1, security gates in CI/CD pipeline,
+threat modeling templates, security champions program
+
+OBSERVATIONS (Not Findings)
+---------------------------
+1. Consider expanding threat intelligence to include industry-specific feeds
+2. Document succession planning for key security roles
+3. Evaluate automation opportunities for access review process
+
+CERTIFICATION RECOMMENDATION
+-----------------------------
+Based on this assessment, NovaTech Solutions GmbH is recommended to
+proceed with Stage 1 certification audit. The three minor gaps identified
+can be resolved within 30 days and should not impact certification.
+
+Estimated certification timeline:
+- Stage 1 Audit: May 2024
+- Gap remediation: April 2024
+- Stage 2 Audit: June 2024
+- Certification: July 2024
+
+Assessment completed by: Michael Weber
+Reviewed by: Dr. Anna Schmidt, CISO
+Date: 2024-03-28

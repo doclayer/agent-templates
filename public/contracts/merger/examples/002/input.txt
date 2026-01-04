@@ -1,0 +1,290 @@
+STOCK PURCHASE AGREEMENT
+
+This Stock Purchase Agreement ("Agreement") is entered into as of April 15, 2025 ("Effective Date"), by and among:
+
+BUYER:
+ATLANTIC HEALTHCARE GROUP INC., a Delaware corporation ("Buyer")
+Principal Address: 200 Liberty Street, New York, NY 10281
+
+SELLERS:
+The stockholders of MedTech Diagnostics Inc. listed on Schedule A hereto (collectively, "Sellers")
+
+SELLER REPRESENTATIVE:
+DR. PATRICIA GONZALEZ, an individual, acting as Sellers' Representative
+
+TARGET COMPANY:
+MEDTECH DIAGNOSTICS INC., a California corporation (the "Company")
+Principal Address: 1200 Medical Center Drive, San Diego, CA 92121
+
+RECITALS
+
+WHEREAS, Sellers own 100% of the issued and outstanding capital stock of the Company;
+
+WHEREAS, Buyer desires to purchase, and Sellers desire to sell, all of the issued and outstanding shares of capital stock of the Company;
+
+NOW, THEREFORE, the parties agree as follows:
+
+ARTICLE I - PURCHASE AND SALE
+
+1.1 Purchase and Sale. Subject to the terms hereof, Sellers agree to sell to Buyer, and Buyer agrees to purchase from Sellers, all of the issued and outstanding shares of Company capital stock (the "Shares").
+
+1.2 Transaction Type. This is a STOCK ACQUISITION.
+
+ARTICLE II - CONSIDERATION
+
+2.1 Purchase Price. The aggregate purchase price for the Shares shall be $85,000,000 (Eighty-Five Million Dollars) (the "Purchase Price").
+
+2.2 Consideration Type. The Purchase Price shall be paid entirely in CASH.
+
+2.3 Payment at Closing.
+(a) At Closing, Buyer shall pay:
+    - $70,000,000 by wire transfer to Sellers (pro rata based on Share ownership)
+    - $8,500,000 to the Escrow Agent (Indemnification Escrow)
+    - $6,500,000 to the Escrow Agent (Working Capital Escrow)
+
+2.4 Purchase Price Adjustments.
+(a) Working Capital Adjustment:
+    - Target Net Working Capital: $8,000,000
+    - If Closing Net Working Capital exceeds Target by more than $250,000, Buyer pays the excess
+    - If Closing Net Working Capital is less than Target by more than $250,000, the deficiency is paid from Working Capital Escrow
+
+(b) Net Debt Adjustment:
+    - All Company indebtedness must be paid at Closing
+    - Purchase Price reduced dollar-for-dollar for unpaid indebtedness
+
+(c) Transaction Expenses:
+    - Company transaction expenses shall be deducted from Sellers' proceeds
+
+2.5 Earnout. NOT APPLICABLE.
+
+2.6 Allocation. The Purchase Price shall be allocated among the Sellers according to their respective Share ownership as set forth in Schedule A.
+
+ARTICLE III - TREATMENT OF SECURITIES
+
+3.1 Common Stock. At Closing, each share of Company Common Stock shall be cancelled and converted into the right to receive a pro rata portion of the Purchase Price.
+
+3.2 Preferred Stock. No preferred stock is outstanding.
+
+3.3 Options. All outstanding Company stock options shall be:
+(a) Cancelled in exchange for cash equal to the excess of per-share Purchase Price over exercise price; or
+(b) If exercise price exceeds per-share Purchase Price, cancelled without payment.
+
+3.4 Warrants. Not applicable - no warrants outstanding.
+
+3.5 Restricted Stock. Not applicable - no restricted stock outstanding.
+
+ARTICLE IV - REPRESENTATIONS AND WARRANTIES OF SELLERS
+
+4.1 Each Seller, severally and not jointly, represents:
+(a) Such Seller owns the Shares set forth opposite its name free of liens;
+(b) Such Seller has authority to execute this Agreement;
+(c) No consent is required for such Seller to consummate the transactions.
+
+4.2 Sellers jointly represent regarding the Company:
+
+(a) Organization. The Company is duly organized under California law.
+
+(b) Capitalization. The Company's authorized capital stock consists of 10,000,000 shares of Common Stock, of which 5,000,000 shares are issued and outstanding.
+
+(c) Authority. This Agreement has been duly authorized.
+
+(d) Financial Statements. The Company's audited financial statements for fiscal years 2022, 2023, and 2024 fairly present the Company's financial position.
+
+(e) Absence of Undisclosed Liabilities. The Company has no material undisclosed liabilities.
+
+(f) Absence of Changes. Since December 31, 2024, the Company has operated in the ordinary course and there has been no Material Adverse Effect.
+
+(g) Litigation. There is no pending or threatened litigation against the Company that would have a Material Adverse Effect.
+
+(h) Compliance. The Company complies with all applicable laws, including FDA regulations.
+
+(i) Intellectual Property. Schedule 4.2(i) lists all material intellectual property. The Company owns or has valid licenses to all IP necessary for its business.
+
+(j) Contracts. All material contracts are listed on Schedule 4.2(j) and are in full force.
+
+(k) Employees. Schedule 4.2(k) lists all employees earning more than $150,000 annually.
+
+(l) Benefits. All employee benefit plans comply with ERISA and applicable law.
+
+(m) Taxes. The Company has filed all tax returns and paid all taxes due.
+
+(n) Environmental. The Company is in compliance with environmental laws.
+
+(o) Insurance. The Company maintains adequate insurance coverage.
+
+(p) FDA Compliance. All Company products have required FDA clearances or approvals.
+
+(q) No Brokers. No broker is entitled to a fee except as disclosed.
+
+4.3 Disclosure Schedules. Sellers have delivered Disclosure Schedules qualifying the foregoing representations.
+
+4.4 Survival. Representations survive for 24 months, except:
+- Fundamental representations: 5 years
+- Tax representations: Statute of limitations plus 90 days
+- Environmental: 4 years
+
+ARTICLE V - REPRESENTATIONS AND WARRANTIES OF BUYER
+
+5.1 Buyer Representations.
+(a) Buyer is duly organized under Delaware law;
+(b) Buyer has authority to execute this Agreement;
+(c) Buyer has sufficient funds to pay the Purchase Price;
+(d) No governmental approvals are required other than HSR.
+
+ARTICLE VI - COVENANTS
+
+6.1 Pre-Closing Covenants.
+(a) Sellers shall cause the Company to operate in the ordinary course;
+(b) Sellers shall provide Buyer access to the Company's facilities and records;
+(c) Sellers shall notify Buyer of any Material Adverse Effect;
+(d) The Company shall not issue securities, declare dividends, or incur material debt.
+
+6.2 No-Shop.
+(a) Present: YES
+(b) Sellers shall not solicit or encourage any competing acquisition proposal.
+(c) No Fiduciary Out. This is a 100% stockholder sale; no fiduciary out applies.
+
+6.3 Post-Closing Covenants.
+(a) Non-Competition: Key Sellers (those receiving more than $1,000,000) shall not compete with the Company for 3 years following Closing.
+(b) Non-Solicitation: Key Sellers shall not solicit Company employees for 2 years.
+(c) Cooperation: Sellers shall cooperate in any post-Closing litigation or tax matters.
+
+6.4 Employee Matters.
+(a) Buyer intends to offer employment to all Company employees at substantially similar terms;
+(b) No specific commitments regarding benefits or severance.
+
+ARTICLE VII - CONDITIONS TO CLOSING
+
+7.1 Mutual Conditions.
+(a) No legal prohibition on the transactions;
+(b) HSR waiting period expired or terminated.
+
+7.2 Buyer's Conditions.
+(a) Sellers' representations true at Closing;
+(b) Sellers performed all covenants;
+(c) No Material Adverse Effect;
+(d) Key employees signed employment agreements;
+(e) Third-party consents obtained;
+(f) Payoff letters for Company indebtedness.
+
+7.3 Sellers' Conditions.
+(a) Buyer's representations true at Closing;
+(b) Buyer performed all covenants;
+(c) Buyer ready to pay Purchase Price.
+
+7.4 Regulatory Approvals.
+(a) HSR: YES - Required due to transaction size
+(b) CFIUS: NO
+(c) Industry-Specific: None required (FDA transfer of device clearances is automatic)
+
+7.5 Stockholder Approval.
+(a) Not applicable - 100% of stockholders are parties to this Agreement
+
+7.6 Financing Condition. NO - Buyer has funds on hand.
+
+7.7 MAC Out. YES - Buyer may terminate if Material Adverse Effect occurs.
+
+ARTICLE VIII - INDEMNIFICATION
+
+8.1 Sellers' Indemnification. Sellers shall indemnify Buyer against:
+(a) Breaches of representations and warranties;
+(b) Breaches of covenants;
+(c) Pre-Closing tax liabilities;
+(d) Disclosed litigation matters listed on Schedule 8.1.
+
+8.2 Buyer's Indemnification. Buyer shall indemnify Sellers against:
+(a) Breaches of Buyer's representations;
+(b) Post-Closing Company liabilities.
+
+8.3 Limitations.
+(a) Deductible: $425,000 (0.5% of Purchase Price); first-dollar recovery after deductible
+(b) Cap: $8,500,000 (10% of Purchase Price), except no cap for fraud or fundamental reps
+(c) Per-Claim Threshold: $50,000 minimum per claim to count toward deductible
+
+8.4 Escrow.
+(a) Indemnification Escrow: $8,500,000
+(b) Term: 24 months from Closing
+(c) Release: 50% released at 12 months; remainder at 24 months (less pending claims)
+
+8.5 Exclusive Remedy. Indemnification is the exclusive post-Closing remedy, except for fraud.
+
+8.6 R&W Insurance. NO - Buyer is not obtaining representation and warranty insurance.
+
+ARTICLE IX - TERMINATION
+
+9.1 Termination Rights.
+(a) Mutual written consent;
+(b) By either party if Closing has not occurred by July 15, 2025 (Outside Date);
+(c) By either party if HSR clearance is denied;
+(d) By Buyer if Sellers materially breach;
+(e) By Sellers if Buyer materially breaches.
+
+9.2 Termination Fees.
+(a) No termination fee or break-up fee.
+(b) If Buyer fails to close when all conditions are satisfied, Sellers may pursue specific performance or monetary damages.
+
+9.3 Expense Reimbursement. Each party bears its own expenses, except Company transaction expenses are deducted from Seller proceeds.
+
+9.4 Specific Performance. YES - available for both parties.
+
+ARTICLE X - CLOSING
+
+10.1 Closing Date. The Closing shall occur on the fifth business day following satisfaction of all conditions, or such other date as agreed.
+
+10.2 Outside Date. July 15, 2025.
+
+10.3 Extension. The Outside Date may be extended by 60 days if the only unsatisfied condition is HSR clearance.
+
+ARTICLE XI - SELLERS' REPRESENTATIVE
+
+11.1 Appointment. Sellers appoint Dr. Patricia Gonzalez as Sellers' Representative to act on their behalf in all matters arising under this Agreement.
+
+11.2 Authority. Sellers' Representative has authority to:
+(a) Give and receive notices;
+(b) Agree to amendments;
+(c) Make claims and receive payments under the Escrow;
+(d) Resolve disputes;
+(e) Engage advisors on behalf of Sellers.
+
+11.3 Binding Effect. Actions by Sellers' Representative shall bind all Sellers.
+
+ARTICLE XII - GENERAL PROVISIONS
+
+12.1 Governing Law. This Agreement shall be governed by Delaware law.
+
+12.2 Dispute Resolution. Disputes shall be resolved by ARBITRATION under JAMS rules in New York, New York.
+
+12.3 Amendment. This Agreement may be amended only by written agreement of Buyer and Sellers' Representative.
+
+12.4 Assignment. Buyer may assign to a subsidiary; Sellers may not assign.
+
+12.5 Entire Agreement. This Agreement constitutes the entire agreement.
+
+12.6 Notices. All notices shall be in writing to the addresses above.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first above written.
+
+BUYER:
+ATLANTIC HEALTHCARE GROUP INC.
+
+By: _________________________________
+Name: Robert Harrison
+Title: Chief Executive Officer
+Date: April 15, 2025
+
+SELLERS:
+[Signature pages of all Sellers attached]
+
+SELLERS' REPRESENTATIVE:
+
+_________________________________
+Dr. Patricia Gonzalez
+Date: April 15, 2025
+
+COMPANY (for acknowledgment purposes only):
+MEDTECH DIAGNOSTICS INC.
+
+By: _________________________________
+Name: Dr. Patricia Gonzalez
+Title: Chief Executive Officer
+Date: April 15, 2025

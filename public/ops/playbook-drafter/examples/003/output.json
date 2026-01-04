@@ -1,0 +1,116 @@
+{
+  "service_name": "legacy-billing-system (billing-monolith-v1)",
+  "owner_team": "Unknown - original owner departed",
+  "owner_status": "orphaned",
+  "current_contact": "New team lead (inherited 2 months ago)",
+  "oncall_rotation": null,
+  "oncall_status": "Unknown - may be deprecated",
+  "dependencies": {
+    "confirmed": [],
+    "unverified": [
+      "customer-db-prod (database)",
+      "Legacy ERP system (possibly SAP)",
+      "Stripe (for newer features)"
+    ],
+    "infrastructure": [
+      "Oracle Database (connection string unknown)",
+      "RabbitMQ or ActiveMQ (unconfirmed)",
+      "Bare metal servers or possibly migrated to cloud"
+    ]
+  },
+  "primary_slo": null,
+  "slo_note": "No SLO defined - considered critical for billing operations",
+  "common_issues": [
+    "Crashes on 1st of month (suspected: billing batch jobs)",
+    "Hangs requiring restart (target component unclear)",
+    "Friday deployments discouraged (reason undocumented)"
+  ],
+  "restart_command": null,
+  "restart_command_note": "Not documented - requires discovery",
+  "failover_procedure": null,
+  "failover_note": "No failover process documented - single point of failure",
+  "escalation_contact": null,
+  "escalation_note": "Previous contacts (Tom Wilson, original developer, DBA) no longer available. Sarah in Finance may understand output data.",
+  "tech_stack": {
+    "confirmed": [
+      "Java (version 8 or 11 - unverified)"
+    ],
+    "suspected": [
+      "Oracle Database",
+      "RabbitMQ or ActiveMQ"
+    ]
+  },
+  "criticality": "Critical (untiered) - billing system",
+  "health_check": null,
+  "health_check_candidates": [
+    "/health",
+    "/ping",
+    "/status"
+  ],
+  "port_candidates": [8080, 8443, 9000],
+  "key_alerts": null,
+  "key_alerts_note": "Not instrumented for modern monitoring. JMX metrics may exist on unknown port.",
+  "runbooks_url": null,
+  "runbooks_note": "No runbooks exist. Previous wiki is offline.",
+  "documentation_age": "Last updated 2019-04-15 (6+ years old)",
+  "documentation_quality": "critical",
+  "knowledge_gaps": [
+    "Database connection string",
+    "Exact Java version",
+    "Message queue type and configuration",
+    "Server location (datacenter vs cloud)",
+    "Health check endpoint and port",
+    "Restart and recovery procedures",
+    "Backup location and restore process",
+    "JMX monitoring port",
+    "Complete dependency map",
+    "On-call rotation assignment"
+  ],
+  "risks": [
+    {
+      "risk": "Single point of failure with no failover",
+      "severity": "critical"
+    },
+    {
+      "risk": "No active owner or institutional knowledge",
+      "severity": "critical"
+    },
+    {
+      "risk": "Java version may be end-of-life",
+      "severity": "high"
+    },
+    {
+      "risk": "Oracle license status unclear",
+      "severity": "high"
+    },
+    {
+      "risk": "No monitoring or alerting",
+      "severity": "high"
+    },
+    {
+      "risk": "No tests or CI/CD pipeline",
+      "severity": "medium"
+    },
+    {
+      "risk": "Backup integrity unverified",
+      "severity": "high"
+    }
+  ],
+  "immediate_actions_required": [
+    "Assign official owner and on-call rotation",
+    "Discover and document server location and access",
+    "Identify and test health check endpoint",
+    "Document restart procedure through controlled testing",
+    "Locate and verify backup integrity",
+    "Add basic monitoring and alerting",
+    "Map actual dependencies through network analysis"
+  ],
+  "document_type": "playbook_draft",
+  "playbook_status": "incomplete",
+  "extraction_warnings": [
+    "Source documentation severely outdated (2019)",
+    "Most information is unverified tribal knowledge",
+    "Critical operational details missing",
+    "This playbook should not be relied upon for incident response without validation"
+  ]
+}

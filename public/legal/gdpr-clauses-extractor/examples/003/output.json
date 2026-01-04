@@ -1,0 +1,167 @@
+{
+  "gdpr_clauses": [
+    {
+      "clause_type": "data_processing_agreement",
+      "clause_text": "3.1 Instructions. The Licensor shall process Personal Data only in accordance with the Licensee's documented instructions. The Licensee's instructions as of the date of this Addendum are set forth in Schedule A.",
+      "gdpr_articles": ["Article 28(3)(a)"],
+      "adequacy_rating": "adequate",
+      "missing_elements": [
+        "No explicit provision for Processor to inform Controller if instructions infringe GDPR",
+        "Instructions referenced in external Schedule A, not included in main document"
+      ]
+    },
+    {
+      "clause_type": "confidentiality",
+      "clause_text": "3.2 Confidentiality. The Licensor shall ensure that all personnel processing Personal Data are subject to confidentiality obligations.",
+      "gdpr_articles": ["Article 28(3)(b)"],
+      "adequacy_rating": "partial",
+      "missing_elements": [
+        "Does not specify whether confidentiality is contractual or statutory",
+        "No explicit reference to authorized personnel only"
+      ]
+    },
+    {
+      "clause_type": "security_measures",
+      "clause_text": "3.3 Security. The Licensor shall implement appropriate technical and organizational security measures, including: (a) Access controls and authentication (b) Encryption of data in transit (SSL/TLS) (c) Regular security assessments (d) Note: Legacy mainframe systems utilize proprietary security protocols established in 1992 that do not support modern encryption standards. A migration plan is under development.",
+      "gdpr_articles": ["Article 28(3)(c)", "Article 32"],
+      "adequacy_rating": "inadequate",
+      "missing_elements": [
+        "Legacy systems do not meet modern encryption standards",
+        "No encryption at rest mentioned",
+        "No pseudonymization mentioned",
+        "Migration plan timeline not specified in this clause",
+        "No ability to restore availability mentioned",
+        "No regular testing of security measures mentioned"
+      ]
+    },
+    {
+      "clause_type": "sub_processing",
+      "clause_text": "3.4 Sub-processing. The Licensor currently uses the following sub-processors: (a) MainframeOps Inc. (USA) - legacy system maintenance (b) CloudStore Ltd. (Ireland) - backup services (c) DataCenter GmbH (Germany) - disaster recovery. The Licensee hereby provides general authorization for sub-processing. The Licensor shall notify the Licensee of any new sub-processors at least 30 days prior to engagement.",
+      "gdpr_articles": ["Article 28(2)", "Article 28(4)"],
+      "adequacy_rating": "partial",
+      "missing_elements": [
+        "No explicit right for Controller to object to new sub-processors",
+        "No requirement for sub-processor contracts to include same data protection obligations"
+      ]
+    },
+    {
+      "clause_type": "data_subject_rights",
+      "clause_text": "3.5 Assistance with Data Subject Rights. Upon request, the Licensor shall assist the Licensee in responding to data subject requests, including: (a) Access requests (b) Rectification requests (c) Deletion requests (subject to Section 3.6)",
+      "gdpr_articles": ["Article 28(3)(e)", "Articles 15-17"],
+      "adequacy_rating": "partial",
+      "missing_elements": [
+        "Right to data portability (Article 20) not mentioned",
+        "Right to restriction of processing (Article 18) not mentioned",
+        "Right to object (Article 21) not mentioned",
+        "Right regarding automated decision-making (Article 22) not mentioned",
+        "Deletion capabilities limited by legacy system constraints"
+      ]
+    },
+    {
+      "clause_type": "data_deletion",
+      "clause_text": "3.6 Limitations on Deletion. The parties acknowledge that: (a) Legacy mainframe records may not support granular deletion due to architectural limitations (b) Certain records are subject to mandatory retention under French banking regulations (10-year minimum) (c) Backup tapes from 1995-2010 are stored at an offsite facility and are not readily accessible for deletion (d) The Licensor commits to implementing deletion capabilities for new data by Q2 2018",
+      "gdpr_articles": ["Article 17", "Article 28(3)(g)"],
+      "adequacy_rating": "inadequate",
+      "missing_elements": [
+        "No clear deletion capability for legacy data",
+        "Backup tapes inaccessible for deletion - significant compliance gap",
+        "Timeline for Q2 2018 has passed - status unknown",
+        "No alternative measures for data that cannot be deleted (e.g., anonymization)"
+      ]
+    },
+    {
+      "clause_type": "breach_notification",
+      "clause_text": "3.7 Data Breach Notification. The Licensor shall notify the Licensee of any Personal Data breach: (a) Prior to 25 May 2018: within 72 hours of discovery (b) From 25 May 2018: without undue delay after becoming aware, in accordance with Article 33 of the GDPR",
+      "gdpr_articles": ["Article 28(3)(f)", "Article 33"],
+      "adequacy_rating": "adequate",
+      "missing_elements": [
+        "No specification of content required in breach notification",
+        "No commitment to assist with supervisory authority notification"
+      ]
+    },
+    {
+      "clause_type": "data_deletion",
+      "clause_text": "3.8 Return or Destruction. Upon termination of the Main Agreement: (a) The Licensor shall return or destroy Personal Data at the Licensee's election (b) Exception: Legacy backup tapes require specialized destruction procedures; destruction timeline to be agreed separately (c) Records subject to regulatory retention shall be maintained as required by law",
+      "gdpr_articles": ["Article 28(3)(g)"],
+      "adequacy_rating": "partial",
+      "missing_elements": [
+        "Legacy backup tape destruction timeline undefined",
+        "No certification of destruction requirement"
+      ]
+    },
+    {
+      "clause_type": "international_transfers",
+      "clause_text": "4.1 Current Transfer Mechanisms. Personal Data is currently transferred to the United States under: (a) EU-US Privacy Shield certification (Licensor is certified) (b) Standard Contractual Clauses (Controller to Processor) - Decision 2010/87/EU",
+      "gdpr_articles": ["Chapter V (Articles 44-49)"],
+      "adequacy_rating": "inadequate",
+      "missing_elements": [
+        "Privacy Shield was invalidated by Schrems II (July 2020)",
+        "SCCs referenced are pre-GDPR version (Decision 2010/87/EU)",
+        "No Transfer Impact Assessment mentioned",
+        "No supplementary measures for US transfers"
+      ]
+    },
+    {
+      "clause_type": "audit_rights",
+      "clause_text": "5.1 Audit Rights. The Licensee may audit the Licensor's data protection practices upon 30 days' written notice, subject to confidentiality obligations.",
+      "gdpr_articles": ["Article 28(3)(h)"],
+      "adequacy_rating": "adequate",
+      "missing_elements": [
+        "No right to conduct inspections explicitly mentioned",
+        "No provision for audits by mandated third-party auditors"
+      ]
+    }
+  ],
+  "parties": [
+    "Legacy Systems Incorporated",
+    "Eurobank Holdings SA"
+  ],
+  "data_controller": "Eurobank Holdings SA",
+  "data_processor": "Legacy Systems Incorporated",
+  "effective_date": "2017-11-01",
+  "data_types": [
+    "Customer account information (names, addresses, account numbers)",
+    "Financial transaction data",
+    "Customer correspondence and complaint records",
+    "Employee access logs and authentication data",
+    "Legacy mainframe records dating from 1985-2005 (not fully catalogued)"
+  ],
+  "data_subjects": [
+    "Retail and corporate banking customers",
+    "Employees accessing the Licensed Software",
+    "Historical records of former customers"
+  ],
+  "processing_purposes": [
+    "Providing software maintenance and support services",
+    "System monitoring and security",
+    "Regulatory reporting under French and EU financial regulations",
+    "Data migration from legacy systems"
+  ],
+  "lawful_basis": [
+    "Not explicitly stated in document"
+  ],
+  "international_transfers": {
+    "present": true,
+    "destinations": [
+      "United States (Legacy Systems Incorporated)",
+      "United States (MainframeOps Inc.)"
+    ],
+    "safeguards": [
+      "EU-US Privacy Shield (INVALID since July 2020 - Schrems II)",
+      "Standard Contractual Clauses (Decision 2010/87/EU - outdated version)"
+    ]
+  },
+  "overall_compliance_level": "partially_compliant",
+  "recommendations": [
+    "URGENT: Update transfer mechanisms - Privacy Shield is invalid since Schrems II judgment (July 2020). Implement new SCCs (Decision 2021/914) with Transfer Impact Assessment",
+    "Address legacy system security gaps - 1992 security protocols do not meet GDPR Article 32 requirements",
+    "Develop comprehensive deletion capability or anonymization procedures for legacy data and backup tapes",
+    "Update data subject rights provisions to include all GDPR rights (portability, restriction, objection, automated decision-making)",
+    "Add explicit lawful basis for processing under Article 6",
+    "Expand breach notification clause to specify required content per Article 33(3)",
+    "Review and update compliance timeline - original 2020 deadline has passed",
+    "Require sub-processors to implement equivalent data protection obligations per Article 28(4)",
+    "Add DPIA assistance provisions per Article 28(3)(f)",
+    "Consider whether uncatalogued legacy records from 1985-2005 should be mapped, anonymized, or deleted"
+  ]
+}

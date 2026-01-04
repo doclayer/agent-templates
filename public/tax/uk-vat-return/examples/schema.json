@@ -1,0 +1,296 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UK VAT Return Extraction Schema",
+  "description": "JSON Schema for extracted UK VAT Return (VAT100) data for HMRC MTD compliance",
+  "type": "object",
+  "required": [
+    "document_type",
+    "return_period",
+    "business",
+    "vat_return_boxes"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "uk_vat_return",
+      "description": "Document type identifier"
+    },
+    "return_period": {
+      "type": "object",
+      "required": [
+        "start_date",
+        "end_date"
+      ],
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period end date"
+        },
+        "period_key": {
+          "type": "string",
+          "description": "HMRC period key if shown"
+        }
+      },
+      "description": "Return period"
+    },
+    "submission": {
+      "type": "object",
+      "properties": {
+        "submitted_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Submission date"
+        },
+        "received_date": {
+          "type": "string",
+          "format": "date",
+          "description": "HMRC received date"
+        },
+        "submission_id": {
+          "type": "string",
+          "description": "HMRC submission reference"
+        },
+        "mtd_compliant": {
+          "type": "boolean",
+          "description": "MTD compliance status"
+        }
+      },
+      "description": "Submission"
+    },
+    "business": {
+      "type": "object",
+      "required": [
+        "name",
+        "vat_registration_number"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Business name"
+        },
+        "vat_registration_number": {
+          "type": "string",
+          "description": "GB + 9 digits or 12 digits"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "postcode": {
+              "type": "string",
+              "description": "Postcode"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        },
+        "accounting_basis": {
+          "type": "string",
+          "enum": [
+            "cash",
+            "accrual"
+          ],
+          "description": "Accounting basis"
+        },
+        "vat_scheme": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "flat_rate",
+            "annual",
+            "cash"
+          ],
+          "description": "VAT scheme"
+        }
+      },
+      "description": "Business"
+    },
+    "vat_return_boxes": {
+      "type": "object",
+      "properties": {
+        "box_1_vat_due_sales": {
+          "type": "string",
+          "description": "VAT due on sales and other outputs"
+        },
+        "box_2_vat_due_acquisitions": {
+          "type": "string",
+          "description": "VAT due on acquisitions from other EC Member States"
+        },
+        "box_3_total_vat_due": {
+          "type": "string",
+          "description": "Total VAT due (Box 1 + Box 2)"
+        },
+        "box_4_vat_reclaimed": {
+          "type": "string",
+          "description": "VAT reclaimed on purchases and other inputs"
+        },
+        "box_5_net_vat": {
+          "type": "string",
+          "description": "Net VAT to pay or reclaim (Box 3 - Box 4)"
+        },
+        "box_6_total_sales": {
+          "type": "string",
+          "description": "Total value of sales excluding VAT"
+        },
+        "box_7_total_purchases": {
+          "type": "string",
+          "description": "Total value of purchases excluding VAT"
+        },
+        "box_8_total_ec_supplies": {
+          "type": "string",
+          "description": "Total value of supplies to EC Member States"
+        },
+        "box_9_total_ec_acquisitions": {
+          "type": "string",
+          "description": "Total value of acquisitions from EC Member States"
+        }
+      },
+      "description": "Vat return boxes"
+    },
+    "payment_status": {
+      "type": "object",
+      "properties": {
+        "amount_due": {
+          "type": "string",
+          "description": "Amount to pay HMRC"
+        },
+        "amount_repayable": {
+          "type": "string",
+          "description": "Amount to be repaid by HMRC"
+        },
+        "due_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Payment due date"
+        },
+        "payment_status": {
+          "type": "string",
+          "enum": [
+            "paid",
+            "unpaid",
+            "overdue",
+            "pending"
+          ],
+          "description": "Payment status"
+        },
+        "payment_method": {
+          "type": "string",
+          "description": "Direct Debit/BACS/Card/etc."
+        }
+      },
+      "description": "Payment status"
+    },
+    "adjustments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "bad_debt_relief",
+              "error_correction",
+              "other"
+            ],
+            "description": "Type of adjustment"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of adjustment"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Adjustment amount"
+          },
+          "period_affected": {
+            "type": "string",
+            "description": "Original period if correction"
+          }
+        }
+      },
+      "description": "Adjustments"
+    },
+    "ec_transactions": {
+      "type": "object",
+      "properties": {
+        "has_ec_sales": {
+          "type": "boolean",
+          "description": "Whether has "
+        },
+        "has_ec_acquisitions": {
+          "type": "boolean",
+          "description": "Whether has "
+        },
+        "ec_sales_list_required": {
+          "type": "boolean",
+          "description": "Ec sales list required"
+        },
+        "intrastat_required": {
+          "type": "boolean",
+          "description": "Intrastat required"
+        }
+      },
+      "description": "Ec transactions"
+    },
+    "flat_rate_scheme": {
+      "type": "object",
+      "properties": {
+        "applicable": {
+          "type": "boolean",
+          "description": "Whether flat rate scheme applies"
+        },
+        "percentage": {
+          "type": "string",
+          "description": "Flat rate percentage"
+        },
+        "limited_cost_trader": {
+          "type": "boolean",
+          "description": "Whether limited cost trader"
+        },
+        "first_year_discount": {
+          "type": "boolean",
+          "description": "Whether first year discount applies"
+        }
+      },
+      "description": "Flat rate scheme"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "box_3_equals_box1_plus_box2": {
+          "type": "boolean",
+          "description": "Box 3 equals box1 plus box2"
+        },
+        "box_5_equals_box3_minus_box4": {
+          "type": "boolean",
+          "description": "Box 5 equals box3 minus box4"
+        },
+        "vrn_format_valid": {
+          "type": "boolean",
+          "description": "Vrn format valid"
+        },
+        "all_boxes_completed": {
+          "type": "boolean",
+          "description": "All boxes completed"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

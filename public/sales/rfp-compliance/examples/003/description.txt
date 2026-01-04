@@ -1,0 +1,1 @@
+Edge case: Government RFP with security clearance requirements including TOP SECRET/SCI, FedRAMP High authorization, Zero Trust architecture, and federal compliance mandates (NIST 800-53, TIC 3.0, Section 508). Demonstrates gap analysis for vendor with partial compliance and pending security clearance upgrades affecting proposal viability.

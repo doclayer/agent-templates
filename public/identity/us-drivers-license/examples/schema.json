@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "US Driver's License Extraction Schema",
+  "description": "JSON Schema for extracted data from US state-issued driver's licenses",
+  "type": "object",
+  "required": [
+    "document_type",
+    "license_number",
+    "state",
+    "full_name",
+    "date_of_birth",
+    "sex",
+    "expiry_date"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "us_drivers_license",
+      "description": "Document type identifier"
+    },
+    "license_number": {
+      "type": "string",
+      "description": "State-issued license number (format varies by state)"
+    },
+    "state": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "2-letter state code"
+    },
+    "state_full": {
+      "type": "string",
+      "description": "Full state name"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Complete name as printed"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Family name / Surname"
+    },
+    "first_name": {
+      "type": "string",
+      "description": "First name"
+    },
+    "middle_name": {
+      "type": "string",
+      "description": "Middle name if present"
+    },
+    "suffix": {
+      "type": "string",
+      "description": "Jr, Sr, III, etc. if present"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of birth in ISO 8601 format"
+    },
+    "sex": {
+      "type": "string",
+      "enum": [
+        "M",
+        "F"
+      ],
+      "description": "Sex as shown on license"
+    },
+    "height": {
+      "type": "string",
+      "description": "Height (e.g., 5-10 or 5'10\")"
+    },
+    "weight": {
+      "type": "string",
+      "description": "Weight in lbs if shown"
+    },
+    "eye_color": {
+      "type": "string",
+      "enum": [
+        "BLU",
+        "BRN",
+        "GRN",
+        "HAZ",
+        "GRY",
+        "BLK",
+        "PNK",
+        "DIC",
+        "UNK"
+      ],
+      "description": "Eye color code"
+    },
+    "hair_color": {
+      "type": "string",
+      "description": "Hair color if shown"
+    },
+    "address": {
+      "type": "object",
+      "properties": {
+        "street": {
+          "type": "string",
+          "description": "Street address"
+        },
+        "city": {
+          "type": "string",
+          "description": "City"
+        },
+        "state": {
+          "type": "string",
+          "description": "State"
+        },
+        "zip": {
+          "type": "string",
+          "description": "ZIP code"
+        }
+      },
+      "required": [
+        "street",
+        "city",
+        "state",
+        "zip"
+      ],
+      "description": "Address"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of issue in ISO 8601 format"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of expiration in ISO 8601 format"
+    },
+    "license_class": {
+      "type": "string",
+      "description": "Class of license (D, C, B, A, M, etc.)"
+    },
+    "restrictions": {
+      "type": "string",
+      "description": "Any driving restrictions"
+    },
+    "endorsements": {
+      "type": "string",
+      "description": "Special endorsements"
+    },
+    "real_id_compliant": {
+      "type": "boolean",
+      "description": "Whether REAL ID compliant (star marker)"
+    },
+    "organ_donor": {
+      "type": "boolean",
+      "description": "Organ donor designation if visible"
+    },
+    "veteran": {
+      "type": "boolean",
+      "description": "Veteran designation if visible"
+    },
+    "document_discriminator": {
+      "type": "string",
+      "description": "DD number if visible"
+    },
+    "document_status": {
+      "type": "string",
+      "enum": [
+        "valid",
+        "expired",
+        "expiring_soon"
+      ],
+      "description": "Current validity status"
+    }
+  },
+  "additionalProperties": false
+}

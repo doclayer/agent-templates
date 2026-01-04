@@ -1,0 +1,111 @@
+{
+  "service": "api.company.com",
+  "slo_target": "99.95%",
+  "period": "Q1 2025",
+  "total_minutes_in_period": 129600,
+  "slo_status": "disputed",
+  "slo_status_reason": "Multiple monitoring sources report conflicting data - no authoritative measurement available",
+  "uptime_by_source": [
+    {
+      "source": "Datadog (Primary)",
+      "reported_uptime": "99.968%",
+      "downtime_minutes": 42,
+      "status_per_source": "MET",
+      "notes": "Maintenance window excluded from calculation"
+    },
+    {
+      "source": "Synthetic Monitoring",
+      "reported_uptime": "99.880%",
+      "downtime_minutes": 156,
+      "status_per_source": "MISSED",
+      "notes": "Maintenance window not excluded, regional probes captured extended outages"
+    },
+    {
+      "source": "Real User Monitoring (RUM)",
+      "reported_uptime": "99.72%",
+      "downtime_minutes": null,
+      "status_per_source": "MISSED",
+      "notes": "Includes client-side failures, may not reflect server availability"
+    },
+    {
+      "source": "StatusCake (Third-Party)",
+      "reported_uptime": "99.91%",
+      "downtime_minutes": 52,
+      "status_per_source": "MISSED",
+      "notes": "4 discrete downtime events recorded"
+    }
+  ],
+  "measurement_discrepancies": [
+    {
+      "date": "2025-01-15",
+      "incident": "Maintenance window (45 min)",
+      "discrepancy": "Excluded by Datadog, included by Synthetic monitoring",
+      "impact_on_slo": "45 minutes difference"
+    },
+    {
+      "date": "2025-02-08",
+      "incident": "Network partition affecting US-East region",
+      "discrepancy": "Datadog: 12 min, Synthetic: 38 min",
+      "impact_on_slo": "26 minutes difference - regional probe placement affected detection"
+    },
+    {
+      "date": "2025-03-22",
+      "incident": "Intermittent 504 errors",
+      "discrepancy": "Datadog: 8 min, Synthetic: 62 min, RUM: 2 hours for 15% of users",
+      "impact_on_slo": "Different sampling rates captured different failure volumes"
+    }
+  ],
+  "disputed_incidents": [
+    {
+      "date": "2025-02-03",
+      "description": "Third-party CDN issue",
+      "question": "Should external dependency failures count against internal SLO?"
+    },
+    {
+      "date": "2025-03-01 to 2025-03-05",
+      "description": "Gradual performance degradation",
+      "question": "Is degraded performance without complete unavailability considered downtime?"
+    }
+  ],
+  "error_budget_scenarios": {
+    "target_budget_minutes": 64.8,
+    "if_using_datadog": {
+      "budget_used": 42,
+      "budget_remaining": 22.8,
+      "budget_remaining_percent": "35.2%",
+      "status": "within_budget"
+    },
+    "if_using_synthetic": {
+      "budget_used": 156,
+      "budget_remaining": -91.2,
+      "budget_remaining_percent": "-140.7%",
+      "status": "budget_exhausted"
+    },
+    "if_using_statuscake": {
+      "budget_used": 52,
+      "budget_remaining": 12.8,
+      "budget_remaining_percent": "19.8%",
+      "status": "within_budget_but_at_risk"
+    }
+  },
+  "customer_impact": {
+    "support_tickets_mentioning_downtime": 23,
+    "escalations_to_csm": 8,
+    "credit_requests": 2
+  },
+  "recommendations": [
+    "Establish single authoritative source for SLO measurement",
+    "Define clear policy for maintenance window exclusions across all systems",
+    "Standardize synthetic probe placement to avoid regional blind spots",
+    "Create documented criteria for what constitutes 'downtime' vs 'degradation'",
+    "Decide policy for third-party/external dependency failures",
+    "Consider SLI (indicator) vs SLO (objective) separation"
+  ],
+  "data_quality": {
+    "status": "unreliable",
+    "reason": "Conflicting measurements from multiple sources with different methodologies"
+  },
+  "official_status": "undetermined",
+  "document_type": "slo_report",
+  "extraction_warning": "No definitive SLO compliance determination possible due to measurement methodology conflicts"
+}

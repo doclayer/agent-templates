@@ -1,0 +1,255 @@
+{
+  "document_type": "saas_agreement",
+  "document_title": "Enterprise SaaS Subscription Agreement - Draft v3.2",
+  "customer_type": "federal_government",
+  "effective_date": "TBD",
+  "order_form_number": "BPA Call No. TBD",
+  "agreement_status": "draft_pending_conditions",
+
+  "parties": {
+    "provider": {
+      "name": "CloudSecure Enterprise Solutions, Inc.",
+      "address": "2500 Technology Drive, Austin, TX 78701",
+      "defined_term": "Provider"
+    },
+    "customer": {
+      "name": "[REDACTED] Federal Agency",
+      "address": "[REDACTED], Washington, DC",
+      "defined_term": "Customer",
+      "customer_type": "Federal Government Agency"
+    }
+  },
+
+  "procurement_vehicle": {
+    "gsa_schedule": "GS-35F-XXXX",
+    "bpa": "BPA Call No. TBD",
+    "authority": "GSA Schedule Contract"
+  },
+
+  "services": {
+    "service_description": "CloudSecure Enterprise Platform",
+    "service_name": "CloudSecure Enterprise Platform",
+    "features_included": [
+      "Core Platform: Identity management, access control, security monitoring"
+    ],
+    "modules_licensed": "To be specified in Order Form",
+    "api_access": null,
+    "integrations": null,
+    "mobile_access": null,
+    "offline_access": null,
+    "fedramp_requirement": "FedRAMP High Authorization Level"
+  },
+
+  "subscription": {
+    "subscription_term": {
+      "initial_term": "3 years (Base Period + 2 Option Years)",
+      "term_start": "TBD",
+      "term_end": "TBD",
+      "auto_renewal": false,
+      "renewal_term": null,
+      "cancellation_notice_days": 30
+    },
+    "option_years": {
+      "available": true,
+      "count": 2,
+      "exercise": "At Customer's sole discretion",
+      "funding_contingency": "Subject to appropriations"
+    },
+    "current_order": "Base Period only",
+    "user_licenses": null,
+    "usage_limits": null,
+    "overage_charges": null
+  },
+
+  "pricing_payment": {
+    "fee_structure": "Annual subscription with option years",
+    "subscription_fee": {
+      "base_period_year_1": "$2,450,000",
+      "option_year_1": "$2,523,500",
+      "option_year_2": "$2,599,205",
+      "escalation_cap": "3% per GSA terms"
+    },
+    "implementation_fees": null,
+    "professional_services": null,
+    "price_increases": {
+      "permitted": true,
+      "cap": "3%",
+      "notice_days": null
+    },
+    "payment_terms": "Net 30 from receipt of proper invoice",
+    "late_payment": {
+      "interest_rate": "Per 31 U.S.C. 3902 (Government Prompt Payment Act)",
+      "suspension_right": false
+    },
+    "anti_deficiency_act": "Agreement subject to availability of appropriated funds per 31 U.S.C. 1341"
+  },
+
+  "service_levels": {
+    "uptime_sla": {
+      "target": "99.95%",
+      "measurement_period": "Monthly",
+      "exclusions": ["Scheduled maintenance"],
+      "negotiation_note": "Customer requesting 99.99% - under negotiation"
+    },
+    "service_credits": null,
+    "support": null,
+    "maintenance_windows": null
+  },
+
+  "data_terms": {
+    "customer_data": {
+      "ownership": "All Customer Data remains sole property of Customer",
+      "license_to_provider": null,
+      "no_data_mining": null,
+      "aggregated_data": null
+    },
+    "data_location": {
+      "regions": "Continental United States (CONUS) only",
+      "customer_choice": false,
+      "data_residency": "All data stored within U.S., no transfer outside U.S. without authorization"
+    },
+    "data_classification": {
+      "cui_handling": "Per 32 CFR Part 2002",
+      "classified_data": "Some data may be up to SECRET - SCIF availability TBD",
+      "clearance_requirements": "Active SECRET clearance required for classified data access"
+    },
+    "data_portability": {
+      "export_format": null,
+      "export_frequency": null,
+      "export_assistance": null,
+      "post_termination_access": "30 days for return, 60 days for certified destruction"
+    },
+    "data_deletion": {
+      "upon_termination": "Return within 30 days, destroy within 60 days",
+      "deletion_certificate": true,
+      "extended_retention": "Up to 90 days upon Customer request"
+    }
+  },
+
+  "security_compliance": {
+    "fedramp": {
+      "required_level": "High",
+      "current_authorization": "Moderate (ATO April 2024)",
+      "high_authorization_status": "In progress - expected Q1 2026",
+      "blocking_condition": "Customer cannot execute until FedRAMP High ATO granted"
+    },
+    "continuous_monitoring": {
+      "vulnerability_scans": "Monthly",
+      "penetration_testing": "Annual third-party",
+      "conmon_reports": "Within 15 days of completion"
+    },
+    "security_incident": {
+      "notification_hours": "1 hour (Customer requesting 30 minutes)",
+      "full_report": "24 hours",
+      "exception_requested": true
+    },
+    "personnel_clearances": {
+      "citizenship": "U.S. citizenship required",
+      "investigation_level": "Tier 2/MBI minimum",
+      "secret_clearance": "Required for classified data",
+      "status": "23 of 28 cleared; 5 in progress"
+    },
+    "certifications": ["FedRAMP Moderate (current)", "FedRAMP High (pending)"]
+  },
+
+  "federal_clauses": {
+    "far_clauses": [
+      "FAR 52.204-21: Basic Safeguarding",
+      "FAR 52.212-4: Commercial Products Terms",
+      "FAR 52.227-14: Rights in Data - General"
+    ],
+    "dfars_clauses": [
+      "DFARS 252.204-7012: Safeguarding Covered Defense Information (if applicable)"
+    ],
+    "organizational_conflict_of_interest": "Disclosure pending OGC review",
+    "whistleblower_rights": "Per 41 U.S.C. 4712",
+    "section_508": {
+      "compliance_required": true,
+      "wcag_level": "2.1 Level AA",
+      "current_status": "Partial compliance per VPAT",
+      "remediation_required": true
+    },
+    "privacy_act": "Compliance required if operating system of records",
+    "records_retention": "6 years following final payment or termination"
+  },
+
+  "limitation_of_liability": {
+    "cap": "Greater of 12 months fees or $5,000,000",
+    "cap_basis": "Aggregate liability",
+    "consequential_damages": null,
+    "uncapped_items": [
+      "Willful misconduct or gross negligence",
+      "Unauthorized disclosure of Customer Data",
+      "Violation of applicable law",
+      "Indemnification obligations"
+    ],
+    "data_breach_liability": "Customer requires unlimited - under negotiation with insurance carrier"
+  },
+
+  "termination": {
+    "termination_for_convenience": {
+      "permitted": true,
+      "party": "Customer",
+      "notice_days": 30
+    },
+    "termination_for_breach": {
+      "cure_period_days": 30,
+      "notice_required": true
+    },
+    "termination_for_non_appropriation": {
+      "permitted": true,
+      "liability": "None to Customer"
+    },
+    "effect_of_termination": {
+      "service_cessation": null,
+      "data_retrieval_period": "30 days",
+      "transition_assistance": "Up to 6 months at then-current hourly rates"
+    }
+  },
+
+  "audit_rights": {
+    "permitted": true,
+    "auditors": ["Customer", "GSA", "Comptroller General", "Designees"],
+    "scope": "All records related to Agreement"
+  },
+
+  "order_of_precedence": [
+    "GSA Schedule Contract",
+    "BPA Terms",
+    "This Agreement",
+    "Order Form",
+    "Provider's standard terms (to extent not inconsistent)"
+  ],
+
+  "signatures": {
+    "provider_signed": false,
+    "customer_signed": false,
+    "contracting_officer": "TBD",
+    "warrant_authority": "Unlimited",
+    "execution_status": "Pending - conditions not yet satisfied",
+    "date_signed": null
+  },
+
+  "open_items": [
+    {"item": "FedRAMP High ATO", "status": "In Progress", "owner": "Provider", "due": "Q1 2026", "blocking": true},
+    {"item": "SLA 99.99% negotiation", "status": "Open", "owner": "Both", "due": "TBD"},
+    {"item": "Personnel clearances (5)", "status": "In Progress", "owner": "Provider", "due": "60 days"},
+    {"item": "OCI disclosure review", "status": "Pending", "owner": "Agency OGC", "due": "30 days"},
+    {"item": "Data breach liability", "status": "Negotiating", "owner": "Both", "due": "TBD"},
+    {"item": "VPAT remediation plan", "status": "Required", "owner": "Provider", "due": "45 days"},
+    {"item": "30-min incident notification", "status": "Exception requested", "owner": "Provider", "due": "14 days"},
+    {"item": "SCIF availability for classified", "status": "TBD", "owner": "Provider", "due": "TBD"},
+    {"item": "Option Year funding", "status": "Subject to appropriations", "owner": "Customer", "due": "Annual"}
+  ],
+
+  "validation": {
+    "services_defined": true,
+    "pricing_clear": true,
+    "data_handling_addressed": true,
+    "sla_specified": true,
+    "termination_rights_clear": true,
+    "fedramp_status": "Pending High authorization",
+    "execution_blocked": true,
+    "document_status": "Draft v3.2 - cannot execute until FedRAMP High ATO granted"
+  }
+}

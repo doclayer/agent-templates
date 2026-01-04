@@ -1,0 +1,214 @@
+PROMISSORY NOTE
+
+$250,000.00                                          Date: February 10, 2025
+                                                     San Francisco, California
+
+FOR VALUE RECEIVED, the undersigned, COASTAL VENTURES LLC, a California limited liability company ("Borrower"), promises to pay to the order of MARIA SANTOS, an individual ("Lender"), at such place as the holder hereof may from time to time designate, the principal sum of TWO HUNDRED FIFTY THOUSAND DOLLARS ($250,000.00), together with interest thereon as provided below.
+
+BORROWER INFORMATION:
+Coastal Ventures LLC
+4200 Ocean Boulevard, Suite 350
+San Francisco, CA 94121
+Tax ID: 84-9876543
+Contact: Kevin Park, Managing Member
+Email: kpark@coastalventures.com
+
+LENDER INFORMATION:
+Maria Santos
+1875 Pacific Heights Drive
+San Francisco, CA 94115
+Email: msantos@email.com
+
+1. PRINCIPAL AND INTEREST
+
+1.1 Principal Amount. The principal amount of this Note is Two Hundred Fifty Thousand Dollars ($250,000.00).
+
+1.2 Interest Rate. The unpaid principal balance shall bear interest at a FIXED rate of Seven Percent (7.00%) per annum.
+
+1.3 Interest Calculation. Interest shall be calculated on the basis of a 365-day year and actual days elapsed.
+
+1.4 Default Interest. Upon the occurrence of an Event of Default, all outstanding amounts shall bear interest at Twelve Percent (12.00%) per annum until paid in full.
+
+2. PAYMENTS
+
+2.1 Payment Schedule. Borrower shall make monthly payments of principal and interest as follows:
+
+Forty-Eight (48) equal monthly installments of $5,984.08, with the first payment due on March 10, 2025 and subsequent payments due on the 10th day of each month thereafter.
+
+2.2 Maturity Date. The entire unpaid principal balance, together with all accrued and unpaid interest, shall be due and payable on February 10, 2029 (the "Maturity Date").
+
+2.3 Payment Method. All payments shall be made by:
+- Electronic funds transfer to Lender's designated bank account, or
+- Certified check delivered to Lender's address above
+
+2.4 Application of Payments. Payments shall be applied first to accrued interest, then to principal, unless Lender otherwise directs.
+
+2.5 Late Payments. If any payment is not received within ten (10) days after its due date, Borrower shall pay a late fee equal to Five Percent (5%) of the overdue amount, but not less than $50.00.
+
+3. PREPAYMENT
+
+3.1 Right to Prepay. Borrower may prepay all or any portion of the outstanding principal at any time without penalty or premium.
+
+3.2 Prepayment Notice. No advance notice is required for voluntary prepayment.
+
+3.3 Application. Prepayments shall be applied to principal and shall reduce the monthly payment amount or, at Borrower's election, accelerate the Maturity Date.
+
+4. USE OF PROCEEDS
+
+4.1 Purpose. The proceeds of this loan shall be used solely for:
+- Business expansion and working capital for Coastal Ventures LLC
+- Inventory purchases
+- Equipment acquisition
+
+4.2 Prohibited Uses. Loan proceeds shall not be used for personal expenses, speculative investments, or any unlawful purpose.
+
+5. SECURITY
+
+5.1 Unsecured. This Note is UNSECURED and represents a general obligation of Borrower.
+
+5.2 Personal Guaranty. As additional credit support, KEVIN PARK, individually, shall execute and deliver a personal guaranty of Borrower's obligations under this Note, limited to the principal amount plus accrued interest.
+
+6. REPRESENTATIONS AND WARRANTIES
+
+6.1 Borrower represents and warrants that:
+
+(a) Organization. Borrower is a limited liability company duly organized and in good standing under the laws of California.
+
+(b) Authority. The execution and delivery of this Note has been duly authorized by all necessary company action.
+
+(c) No Conflicts. This Note does not violate any law, agreement, or organizational document binding on Borrower.
+
+(d) Financial Condition. Borrower is solvent and has the financial ability to repay this Note.
+
+(e) No Litigation. There is no pending or threatened litigation that would materially affect Borrower's ability to perform.
+
+(f) Information. All information provided to Lender in connection with this Note is true and accurate.
+
+7. COVENANTS
+
+7.1 Affirmative Covenants. Borrower shall:
+
+(a) Provide annual financial statements (balance sheet and income statement) within 90 days of fiscal year end;
+
+(b) Maintain the business operations of Coastal Ventures LLC in good standing;
+
+(c) Pay all taxes and governmental charges when due;
+
+(d) Maintain adequate insurance on business assets;
+
+(e) Promptly notify Lender of any material adverse change in financial condition.
+
+7.2 Negative Covenants. Without Lender's prior written consent, Borrower shall not:
+
+(a) Incur additional indebtedness exceeding $50,000;
+
+(b) Sell or dispose of substantially all assets;
+
+(c) Merge with or be acquired by another entity;
+
+(d) Make distributions to members if such distribution would impair Borrower's ability to make payments under this Note.
+
+8. EVENTS OF DEFAULT
+
+8.1 Events of Default. The following shall constitute Events of Default:
+
+(a) Payment Default. Failure to make any payment within fifteen (15) days of when due.
+
+(b) Covenant Breach. Breach of any covenant that remains uncured for thirty (30) days after written notice.
+
+(c) Representation Default. Any representation proves materially false when made.
+
+(d) Insolvency. Borrower or Guarantor:
+    - Files voluntary petition for bankruptcy;
+    - Has involuntary bankruptcy petition filed and not dismissed within 60 days;
+    - Makes assignment for benefit of creditors;
+    - Becomes insolvent.
+
+(e) Judgment. Entry of judgment against Borrower exceeding $25,000 that remains unsatisfied for 30 days.
+
+(f) Material Adverse Change. A material adverse change in Borrower's financial condition or business operations.
+
+(g) Dissolution. Commencement of proceedings to dissolve Borrower.
+
+8.2 Cross-Default. Default under any other agreement involving indebtedness exceeding $25,000 shall constitute an Event of Default under this Note.
+
+9. REMEDIES
+
+9.1 Acceleration. Upon an Event of Default, Lender may, at its option and without further notice or demand, declare all amounts immediately due and payable.
+
+9.2 Collection Costs. Borrower shall pay all costs of collection, including reasonable attorney's fees and court costs, incurred by Lender in enforcing this Note.
+
+9.3 Remedies Cumulative. All remedies are cumulative and not exclusive.
+
+10. GUARANTY
+
+10.1 Personal Guaranty. Kevin Park, as Managing Member of Borrower, personally guarantees payment of all amounts due under this Note.
+
+10.2 Guaranty Terms.
+- Guaranty is unconditional and continuing
+- Limited to principal plus accrued interest (maximum $287,500)
+- Guarantor waives notice of default and acceleration
+- Guarantor consents to extensions and modifications
+
+11. GENERAL PROVISIONS
+
+11.1 Governing Law. This Note shall be governed by the laws of the State of California.
+
+11.2 Venue. Any legal action shall be brought in the state or federal courts located in San Francisco County, California.
+
+11.3 Waiver. Borrower waives presentment, demand for payment, protest, and notice of dishonor.
+
+11.4 Amendment. This Note may be amended only by written agreement signed by Borrower and Lender.
+
+11.5 Successors. This Note shall bind Borrower and its successors and shall inure to the benefit of Lender and its successors and assigns.
+
+11.6 Severability. If any provision is unenforceable, the remaining provisions shall remain in effect.
+
+11.7 Time is of the Essence. Time is of the essence with respect to all obligations under this Note.
+
+11.8 Notices. All notices shall be in writing and sent by email (with confirmation) or certified mail to the addresses above.
+
+11.9 Entire Agreement. This Note, together with the Guaranty, constitutes the entire agreement between the parties.
+
+IN WITNESS WHEREOF, Borrower has executed this Promissory Note as of the date first written above.
+
+BORROWER:
+COASTAL VENTURES LLC
+
+By: _________________________________
+Name: Kevin Park
+Title: Managing Member
+Date: February 10, 2025
+
+GUARANTOR:
+
+_________________________________
+Kevin Park, Individually
+Date: February 10, 2025
+
+ACKNOWLEDGED BY LENDER:
+
+_________________________________
+Maria Santos
+Date: February 10, 2025
+
+---
+
+PAYMENT SCHEDULE ATTACHMENT
+
+Loan Amount: $250,000.00
+Interest Rate: 7.00% Fixed
+Term: 48 months
+Monthly Payment: $5,984.08
+
+Payment   Due Date      Principal    Interest    Balance
+1         03/10/2025    $4,525.41    $1,458.67   $245,474.59
+2         04/10/2025    $4,551.82    $1,432.26   $240,922.77
+3         05/10/2025    $4,578.37    $1,405.71   $236,344.40
+...
+47        01/10/2029    $5,915.76    $68.32      $5,949.32
+48        02/10/2029    $5,949.32    $34.76      $0.00
+
+Total Principal: $250,000.00
+Total Interest: $37,235.84
+Total Payments: $287,235.84

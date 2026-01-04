@@ -1,0 +1,325 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.international-passport
+  displayName: International Passport Extractor
+  version: 1.0.0
+  description: 'Universal passport extraction for 190+ countries following ICAO 9303 standard. Extracts MRZ data, biographical information, and document validity from any compliant passport.'
+  tags:
+  - identity
+  - passport
+  - kyc
+  - international
+  - mrz
+  - icao
+  - travel
+  - compliance
+  - global
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this passport following ICAO 9303 international standard.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    ICAO 9303 PASSPORT STANDARD
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    All machine-readable passports worldwide follow ICAO Document 9303:
+    - TD3 format (passport booklet)
+    - 2-line MRZ at bottom of data page
+    - Standardized field positions
+    - Check digit validation
+
+    This template handles passports from ALL 193 UN member states.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "passport",
+      "passport_number": "Passport number from MRZ",
+      "issuing_country_code": "3-letter ISO country code",
+      "issuing_country_name": "Full country name in English",
+      "surname": "Family name / Surname",
+      "given_names": "Given names / First names",
+      "full_name": "Complete name",
+      "nationality": "Nationality as printed",
+      "nationality_code": "3-letter nationality code from MRZ",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F or X or < (unspecified)",
+      "place_of_birth": "City/Country of birth if shown",
+      "issue_date": "YYYY-MM-DD format (if visible)",
+      "expiry_date": "YYYY-MM-DD format",
+      "issuing_authority": "Authority if shown",
+      "personal_number": "National ID if in MRZ optional data",
+      "mrz_line_1": "First line of MRZ (44 characters)",
+      "mrz_line_2": "Second line of MRZ (44 characters)",
+      "mrz_valid": true/false (all check digits valid),
+      "mrz_check_digits": {
+        "passport_number": "single digit",
+        "date_of_birth": "single digit",
+        "expiry_date": "single digit",
+        "personal_number": "single digit or null",
+        "composite": "single digit"
+      },
+      "biometric": true/false (chip symbol present),
+      "passport_type": "P/PO/PD/PS (ordinary/official/diplomatic/service)",
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ STRUCTURE (TD3 FORMAT - ALL PASSPORTS):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Line 1 (44 characters):
+    ┌─────────────────────────────────────────────────────────────────┐
+    │ P<USASMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<<                  │
+    └─────────────────────────────────────────────────────────────────┘
+    Position 1-2:   Document type (P, PO, PD, PS followed by < or country variant)
+    Position 3-5:   Issuing state (3-letter ICAO code)
+    Position 6-44:  Name: SURNAME<<GIVEN<NAMES<<<<... (< = filler)
+
+    Line 2 (44 characters):
+    ┌─────────────────────────────────────────────────────────────────┐
+    │ 1234567890USA8503151M3001190<<<<<<<<<<<<<<06                   │
+    └─────────────────────────────────────────────────────────────────┘
+    Position 1-9:   Passport number
+    Position 10:    Check digit for passport number
+    Position 11-13: Nationality (3-letter code)
+    Position 14-19: Date of birth (YYMMDD)
+    Position 20:    Check digit for DOB
+    Position 21:    Sex (M/F/X/<)
+    Position 22-27: Expiry date (YYMMDD)
+    Position 28:    Check digit for expiry
+    Position 29-42: Optional data (personal number, etc.)
+    Position 43:    Check digit for optional data (or <)
+    Position 44:    Composite check digit
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CHECK DIGIT CALCULATION (Mod 10):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Weights: 7, 3, 1, 7, 3, 1, ... (repeating)
+    Characters: 0-9 = 0-9, A-Z = 10-35, < = 0
+
+    Sum = Σ(character_value × weight)
+    Check digit = Sum mod 10
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON COUNTRY CODES (ISO 3166-1 alpha-3):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Americas:           USA, CAN, MEX, BRA, ARG, COL, PER, CHL
+    Europe:             GBR, DEU, FRA, ITA, ESP, NLD, BEL, POL, UKR, RUS
+    Asia:               CHN, JPN, KOR, IND, THA, VNM, IDN, MYS, SGP, PHL
+    Middle East:        SAU, ARE, ISR, TUR, IRN, IRQ, EGY, JOR
+    Africa:             ZAF, NGA, KEN, ETH, EGY, MAR, TUN, GHA
+    Oceania:            AUS, NZL, FJI, PNG
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PASSPORT TYPE CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    P   - Ordinary passport
+    PO  - Official passport
+    PD  - Diplomatic passport
+    PS  - Service passport
+    PA  - Alien's passport (some countries)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    HANDLING SPECIAL CHARACTERS IN NAMES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    MRZ only allows A-Z, 0-9, and <
+    Special character mappings:
+    - Ü, Ä, Ö → UE, AE, OE (German convention) or U, A, O
+    - É, È, Ê → E
+    - Ñ → N
+    - Ø → OE or O
+    - Æ → AE
+
+    Extract the PRINTED name (with accents) separately from MRZ name.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE HANDLING:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    MRZ dates are YYMMDD format:
+    - For birth dates: 00-99 interpreted based on context
+      - If YY would make person > 100 years old, assume 2000s
+      - Otherwise, use 1900s
+    - For expiry dates:
+      - 00-50 → 2000-2050
+      - 51-99 → typically issued pre-2000 (rare today)
+
+    Convert all dates to YYYY-MM-DD format.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) from 190+
+    countries, subject to varying international data protection regulations.
+
+    PII ELEMENTS IN INTERNATIONAL PASSPORTS:
+    - Full name, date of birth, place of birth, nationality
+    - Passport number (unique travel document identifier)
+    - Personal/national ID numbers (in optional MRZ data)
+    - Biometric indicators (ePassport chip data)
+    - MRZ data (machine-readable personal data)
+
+    INTERNATIONAL DATA PROTECTION COMPLIANCE:
+    - GDPR (EU/EEA): Lawful basis, data minimization, storage limitation
+    - CCPA/CPRA (California): Consumer rights, disclosure requirements
+    - LGPD (Brazil): Consent and legitimate interest frameworks
+    - PIPEDA (Canada): Consent and accountability principles
+    - POPIA (South Africa): Processing limitations and security
+    - PDPA (Singapore, Thailand): Consent and notification requirements
+
+    CROSS-BORDER DATA TRANSFERS:
+    - Identify applicable transfer mechanisms (SCCs, BCRs, adequacy)
+    - Document data flows across jurisdictions
+    - Consider data localization requirements
+    - Implement appropriate safeguards for international transfers
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+    - Consider regional data residency requirements
+
+    KYC/AML CONSIDERATIONS:
+    - FATF recommendations apply globally
+    - Local AML regulations vary by jurisdiction
+    - Document authenticity verification requirements
+    - Sanctions screening and PEP checking integration
+
+    LOGGING RESTRICTIONS:
+    - Never log full passport numbers in production
+    - Never log full names, DOB, or nationality together
+    - Use anonymized reference IDs for troubleshooting
+    - Mask MRZ data in all non-production environments
+
+    DATA RETENTION:
+    - Follow most restrictive applicable regulation
+    - Define clear retention schedules per jurisdiction
+    - Implement automated deletion mechanisms
+    - Securely destroy PII when no longer needed
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from international passports
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [CANADIAN PASSPORT DATA PAGE]
+        CANADA
+        PASSPORT / PASSEPORT
+
+        Surname/Nom: TREMBLAY
+        Given names/Prénoms: MARIE CLAIRE
+
+        Nationality/Nationalité: CANADIAN/CANADIENNE
+        Date of birth/Date de naissance: 22 JUN 1990
+        Sex/Sexe: F
+        Place of birth/Lieu de naissance: MONTREAL
+
+        Date of issue/Date de délivrance: 15 MAR 2021
+        Date of expiry/Date d'expiration: 15 MAR 2031
+
+        Passport No./No de passeport: GA123456
+
+        [Biometric chip symbol]
+
+        MRZ:
+        P<CANTREMBLAY<<MARIE<CLAIRE<<<<<<<<<<<<<<<<<<
+        GA1234560CAN9006221F3103156<<<<<<<<<<<<<<04
+      output:
+        document_type: "passport"
+        passport_number: "GA123456"
+        issuing_country_code: "CAN"
+        issuing_country_name: "Canada"
+        surname: "TREMBLAY"
+        given_names: "MARIE CLAIRE"
+        full_name: "MARIE CLAIRE TREMBLAY"
+        nationality: "CANADIAN/CANADIENNE"
+        nationality_code: "CAN"
+        date_of_birth: "1990-06-22"
+        sex: "F"
+        place_of_birth: "MONTREAL"
+        issue_date: "2021-03-15"
+        expiry_date: "2031-03-15"
+        issuing_authority: ""
+        personal_number: ""
+        mrz_line_1: "P<CANTREMBLAY<<MARIE<CLAIRE<<<<<<<<<<<<<<<<<<<<"
+        mrz_line_2: "GA1234560CAN9006221F3103156<<<<<<<<<<<<<<04"
+        mrz_valid: true
+        mrz_check_digits:
+          passport_number: "0"
+          date_of_birth: "1"
+          expiry_date: "6"
+          personal_number: null
+          composite: "4"
+        biometric: true
+        passport_type: "P"
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - mrz_parsing
+  - passport_verification
+  - kyc_processing
+  - travel_document_analysis
+  - international_document_support
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [passport_number, issuing_country_code]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

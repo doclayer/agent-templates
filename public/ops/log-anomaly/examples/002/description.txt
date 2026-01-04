@@ -1,0 +1,1 @@
+System logs revealing memory leak anomaly with gradual resource consumption increase leading to service degradation. Shows correlation between application metrics and infrastructure warnings indicating performance bottleneck source.

@@ -1,0 +1,1 @@
+Single receipt from office supply store with itemized expenses. Demonstrates extraction of line items, tax calculations, and GL coding for corporate expense categorization and allocation to cost centers.

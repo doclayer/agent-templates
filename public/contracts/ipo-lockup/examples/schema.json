@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IPO Lock-Up Extractor",
+  "description": "IPO Lock-Up Extractor: Identify lock-up period and exceptions in IPO underwriting agreement.",
+  "type": "object",
+  "properties": {
+    "company": {
+      "type": "string",
+      "description": "Company"
+    },
+    "ipo_date": {
+      "type": "string",
+      "description": "Ipo date"
+    },
+    "lockup_period": {
+      "type": "string",
+      "description": "Lockup period"
+    },
+    "restricted_parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Restricted parties"
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Exceptions"
+    },
+    "penalties": {
+      "type": "string",
+      "description": "Penalties"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "shareholder": {
+      "type": "string",
+      "description": "Shareholder"
+    },
+    "shares_locked": {
+      "type": "string",
+      "description": "Shares locked"
+    },
+    "lockup_expiration": {
+      "type": "string",
+      "description": "Lockup expiration"
+    },
+    "early_release_conditions": {
+      "type": "string",
+      "description": "Early release conditions"
+    },
+    "transfer_restrictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Transfer restrictions"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

@@ -1,0 +1,328 @@
+AMENDED AND RESTATED LIMITED LIABILITY COMPANY AGREEMENT
+OF
+HORIZON VENTURES HOLDING COMPANY, LLC
+(A Delaware Series LLC)
+
+This Amended and Restated Limited Liability Company Agreement (this "Agreement") is entered into as of August 15, 2025, by and among the Members listed on Schedule A attached hereto.
+
+RECITALS
+
+WHEREAS, Horizon Ventures Holding Company, LLC (the "Company") was formed as a Delaware limited liability company on March 1, 2020;
+
+WHEREAS, the Company is organized as a Delaware Series LLC pursuant to Section 18-215 of the Delaware Limited Liability Company Act;
+
+WHEREAS, the Members desire to amend and restate the original Limited Liability Company Agreement dated March 1, 2020, as amended by the First Amendment dated September 15, 2021 and the Second Amendment dated December 1, 2023, in their entirety;
+
+WHEREAS, the Company currently operates three segregated Series, each with separate assets, liabilities, and economic interests;
+
+WHEREAS, the Members have agreed to admit new Members and establish an additional Series pursuant to this Agreement;
+
+WHEREAS, certain disputes have arisen among the Members regarding capital contributions and distributions, which disputes are being resolved contemporaneously with the execution of this Agreement pursuant to the Settlement Agreement dated August 15, 2025;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the Members agree as follows:
+
+ARTICLE I: FORMATION AND PURPOSE
+
+1.1 Name. The name of the Company is Horizon Ventures Holding Company, LLC.
+
+1.2 Series Structure. The Company shall operate as a Delaware Series LLC with the following Series, each of which shall be a separate "series" under Section 18-215:
+
+(a) Series A - Real Estate Holdings
+(b) Series B - Technology Investments
+(c) Series C - Healthcare Ventures
+(d) Series D - Infrastructure Fund (newly established)
+
+Each Series shall have separate assets and liabilities, and the debts, liabilities, obligations, and expenses of one Series shall not be enforceable against the assets of any other Series or the Company generally.
+
+1.3 Purpose. The purpose of the Company and each Series is to engage in any lawful business activity, including:
+- Series A: Acquisition, development, and management of commercial real estate
+- Series B: Investment in and development of technology companies
+- Series C: Investment in healthcare and life sciences companies
+- Series D: Investment in infrastructure projects and assets
+
+ARTICLE II: MEMBERS AND INTERESTS
+
+2.1 Initial Members. The initial Members and their interests in each Series as of the Effective Date are:
+
+SERIES A - REAL ESTATE HOLDINGS (Total: $50,000,000 capital; 1,000 Units)
+Member                          Units    %      Capital Account
+Pacific Growth Partners LLC      400    40%     $20,000,000
+Atlas Family Office              300    30%     $15,000,000
+Westbrook Capital Inc.          200    20%     $10,000,000
+[ESCROW - Disputed Interest]    100    10%     $5,000,000
+
+SERIES B - TECHNOLOGY INVESTMENTS (Total: $30,000,000 capital; 3,000 Units)
+Member                          Units    %      Capital Account
+Pacific Growth Partners LLC      900    30%     $9,000,000
+Vertex Technology Fund LP      1,200    40%     $12,000,000
+Individual Investor Group        600    20%     $6,000,000
+[Reserved for ESOP]             300    10%     Reserved
+
+SERIES C - HEALTHCARE VENTURES (Total: $25,000,000 capital; 250 Units)
+Member                          Units    %      Capital Account
+Atlas Family Office             100    40%     $10,000,000
+BioMed Capital Partners          75    30%     $7,500,000
+Dr. Sarah Chen (Manager)         50    20%     $5,000,000
+[Unvested Profits Interest]      25    10%     $0 (Profits Interest only)
+
+SERIES D - INFRASTRUCTURE FUND (New Series - $0 funded, $75,000,000 committed)
+Member                          Units    %      Capital Commitment
+Pacific Growth Partners LLC       --    30%     $22,500,000
+Global Infrastructure LP          --    35%     $26,250,000
+Pension Fund Investor             --    25%     $18,750,000
+[Manager Co-Invest]               --    10%     $7,500,000
+
+[NOTE: Series D capital calls to be made per investment schedule. First capital call expected Q4 2025.]
+
+2.2 Classes of Interests. Each Series may have the following classes of interests:
+
+(a) Capital Interests: Participating in profits, losses, and distributions based on Capital Contributions.
+
+(b) Profits Interests: Participating only in profits and appreciation above a specified threshold ("Hurdle"), with no right to return of capital.
+
+(c) Preferred Interests: Entitled to a preferred return before common distributions.
+
+2.3 Admission of New Members. New Members may be admitted with the consent of:
+(a) For Series A and B: Majority in Interest of the existing Members of such Series
+(b) For Series C: Two-thirds (2/3) in Interest
+(c) For Series D: Managing Member consent (subject to investor suitability requirements)
+
+2.4 Escrowed Interest. The 100 Units of Series A currently held in escrow (the "Disputed Interest") are subject to resolution of the pending dispute between Pacific Growth Partners LLC and Westbrook Capital Inc. regarding the 2023 capital call. Pursuant to the Settlement Agreement:
+(a) If arbitration favors Pacific Growth: Disputed Interest transferred to Pacific Growth
+(b) If arbitration favors Westbrook: Disputed Interest transferred to Westbrook
+(c) Arbitration hearing scheduled for November 2025
+
+2.5 Profits Interest Vesting. The Profits Interest held by Dr. Sarah Chen in Series C shall vest as follows:
+- 25% upon grant (vested)
+- 25% on first anniversary (vested)
+- 25% on second anniversary (to vest August 2026)
+- 25% on third anniversary (to vest August 2027)
+- Accelerated vesting upon Change of Control or Qualifying Exit
+
+ARTICLE III: CAPITAL CONTRIBUTIONS
+
+3.1 Initial Contributions. Each Member has made or committed to make the initial Capital Contributions set forth in Section 2.1.
+
+3.2 Additional Contributions.
+
+(a) Series A and B: No additional Capital Contributions shall be required without the Member's consent.
+
+(b) Series C: The Managing Member may call additional capital up to 150% of initial commitments to fund follow-on investments. Members failing to fund shall be subject to dilutive penalties per Section 3.4.
+
+(c) Series D: Capital Contributions shall be made pursuant to capital calls issued by the Managing Member with at least 15 business days' notice. [Note: Pension Fund Investor requires 30 days' notice per side letter]
+
+3.3 Failure to Fund.
+
+(a) Default Consequences: If a Member fails to fund a required Capital Contribution within the applicable notice period:
+    (i) Forfeiture of 50% of such Member's unreturned capital
+    (ii) Conversion of remaining interest to non-voting
+    (iii) Waiver of right to future distributions until other Members receive return of capital plus 15% IRR
+
+(b) Cure Period: Members shall have 30 days to cure a funding default, subject to default interest of 18% per annum.
+
+[NOTE: Penalty provisions may not be enforceable against Pension Fund Investor per ERISA limitations - legal review pending]
+
+3.4 Dilutive Adjustments. Failure to participate in capital calls shall result in dilution calculated pursuant to the formula in Exhibit A. [EXHIBIT A ATTACHED]
+
+3.5 Capital Accounts. Capital Accounts shall be maintained for each Member in each Series in accordance with Treasury Regulations Section 1.704-1(b)(2)(iv).
+
+ARTICLE IV: ALLOCATIONS AND DISTRIBUTIONS
+
+4.1 Allocation of Profits and Losses.
+
+(a) Net Profits shall be allocated to Members in proportion to their Percentage Interests, subject to:
+    (i) The Preferred Return allocations in Section 4.2
+    (ii) The Carried Interest allocations in Section 4.3
+    (iii) Regulatory allocations required to comply with Section 704(b) of the Code
+
+(b) Net Losses shall be allocated to Members in proportion to their Percentage Interests, provided that no Member shall be allocated losses in excess of such Member's Capital Account.
+
+4.2 Preferred Return.
+
+(a) Series A: 8% cumulative preferred return to all Members before any other distributions
+(b) Series B: 6% non-cumulative preferred return
+(c) Series C: 10% cumulative preferred return to BioMed Capital Partners only (negotiated incentive)
+(d) Series D: 8% cumulative preferred return, compounded quarterly
+
+4.3 Carried Interest (Promote).
+
+(a) Series A: 20% carried interest to Pacific Growth Partners LLC after return of capital plus preferred return to all Members
+
+(b) Series B: 25% carried interest to Vertex Technology Fund LP, subject to:
+    (i) High-water mark
+    (ii) Clawback provision
+    [NOTE: Clawback mechanics disputed - see Section 4.5]
+
+(c) Series C: 20% carried interest to Dr. Sarah Chen (through Profits Interest)
+
+(d) Series D: 20% carried interest split 60/40 between Managing Member and co-invest participants
+
+4.4 Distribution Waterfall. Distributions from each Series shall be made in the following order:
+
+Tier 1: Return of Capital Contributions
+Tier 2: Preferred Return (cumulative, if applicable)
+Tier 3: Catch-up to Carried Interest holder (if applicable)
+Tier 4: 80/20 (or as applicable) split between Members and Carried Interest holder
+
+[NOTE: Series-by-Series waterfalls may differ - see individual Series Supplements]
+
+4.5 Clawback Obligation. Carried Interest recipients shall be subject to clawback if, at final liquidation of the applicable Series, such recipients have received more than their share of cumulative profits.
+
+[DISPUTED: Vertex Technology Fund LP contends clawback should be calculated on a deal-by-deal basis, not Series-wide. Pending resolution.]
+
+4.6 Tax Distributions. The Company shall make quarterly tax distributions to each Member equal to such Member's estimated tax liability attributable to the Company's income, calculated at the highest marginal rate for individuals or corporations as applicable.
+
+4.7 Timing of Distributions. Distributions shall be made:
+(a) Within 45 days after end of each fiscal quarter (for available cash)
+(b) Within 90 days after a Liquidity Event
+(c) Upon liquidation, in accordance with Article VIII
+
+ARTICLE V: MANAGEMENT
+
+5.1 Managing Member. The Company shall be managed by its Managing Member:
+
+Pacific Growth Partners LLC
+
+5.2 Series Managers. Each Series shall have a designated Series Manager responsible for day-to-day operations:
+
+Series A: Pacific Growth Partners LLC
+Series B: Vertex Technology Fund LP
+Series C: Dr. Sarah Chen
+Series D: Pacific Growth Partners LLC (or designee)
+
+5.3 Management Authority. The Managing Member and each Series Manager shall have authority to:
+(a) Make investments within the Series' stated purpose
+(b) Enter into contracts on behalf of the applicable Series
+(c) Hire and terminate employees and consultants
+(d) Make distributions per this Agreement
+
+5.4 Major Decisions. The following require approval of Members holding at least 66.67% of the Units in the affected Series:
+(a) Sale of all or substantially all assets of a Series
+(b) Merger or consolidation
+(c) Amendment of this Agreement materially affecting such Series
+(d) Admission of new Members representing more than 25% of the Series
+(e) Dissolution of a Series
+
+5.5 Deadlock. If the Members are unable to reach agreement on a Major Decision:
+(a) The matter shall be submitted to mediation
+(b) If mediation fails, either buy-sell provisions of Section 6.5 or arbitration
+(c) Managing Member has tie-breaking authority for operational (non-Major) decisions
+
+5.6 Compensation.
+
+(a) Management Fee:
+    - Series A: 1.5% of committed capital per annum
+    - Series B: 2.0% of committed capital during investment period; 1.5% thereafter
+    - Series C: 2.0% of invested capital
+    - Series D: 1.75% of committed capital during investment period; 1.25% on invested capital thereafter
+
+(b) Transaction Fees: 1% of transaction value for acquisitions and dispositions, credited 50% against management fees
+
+[NOTE: Pension Fund Investor side letter provides for reduced fees - 1.25% management fee, full transaction fee credit]
+
+ARTICLE VI: TRANSFERS
+
+6.1 Restrictions on Transfer. No Member may Transfer any Units without:
+(a) Prior written consent of the Managing Member (which may be withheld in its sole discretion)
+(b) Compliance with applicable securities laws
+(c) Right of First Refusal per Section 6.2
+(d) Tag-Along Rights per Section 6.3 (if applicable)
+(e) Drag-Along Rights per Section 6.4 (if applicable)
+
+6.2 Right of First Refusal. Upon receipt of a bona fide offer, the selling Member shall first offer the Units to:
+(a) Other Members of the same Series pro rata, for 30 days
+(b) If not fully subscribed, to the Company for 15 additional days
+
+6.3 Tag-Along Rights. If Pacific Growth Partners LLC proposes to transfer more than 50% of its Units in any Series, other Members may participate pro rata on the same terms and conditions.
+
+6.4 Drag-Along Rights. If Members holding at least 75% of the Units in a Series approve a sale of the Series, they may require all other Members to participate on the same terms.
+
+6.5 Buy-Sell Provisions. In the event of a deadlock or material dispute:
+(a) Either deadlocked party may initiate buy-sell by delivering a Trigger Notice specifying a price per Unit
+(b) The receiving party has 60 days to elect to buy or sell at the stated price
+(c) Failure to elect is deemed an election to sell
+(d) Closing within 90 days of election
+
+ARTICLE VII: DISSOLUTION
+
+7.1 Events of Dissolution. The Company shall dissolve upon:
+(a) Written consent of Members holding at least 75% of all Units
+(b) Entry of judicial decree of dissolution
+(c) Any event making it unlawful to continue business
+
+7.2 Series Dissolution. An individual Series may be dissolved upon:
+(a) Written consent of Members holding at least 66.67% of such Series' Units
+(b) Disposition of all assets of such Series
+(c) [The dissolution of one Series shall not affect other Series]
+
+7.3 Winding Up. Upon dissolution:
+(a) The Managing Member (or a liquidator if Managing Member is unavailable) shall wind up affairs
+(b) Assets shall be distributed per Section 7.4
+
+7.4 Liquidation Distributions. Upon liquidation, proceeds shall be distributed:
+(a) First, to creditors (including Members who are creditors)
+(b) Second, to fund reserves for contingent liabilities
+(c) Third, to Members per the distribution waterfall in Section 4.4
+(d) The Managing Member shall have discretion to make in-kind distributions
+
+ARTICLE VIII: MISCELLANEOUS
+
+8.1 Governing Law. This Agreement shall be governed by Delaware law.
+
+8.2 Dispute Resolution. Disputes shall be resolved by binding arbitration in Wilmington, Delaware under AAA Commercial Arbitration Rules. [Except for Pension Fund Investor, which requires New York arbitration per side letter]
+
+8.3 Confidentiality. Each Member shall maintain confidentiality of Company information for 5 years following the later of termination of such Member's interest or dissolution of the Company.
+
+8.4 Fiduciary Duties. The Managing Member and Series Managers shall owe fiduciary duties to the Members of their respective Series. [NOTE: Certain fiduciary duties are modified per Section 8.5]
+
+8.5 Modification of Fiduciary Duties. To the fullest extent permitted by Delaware law:
+(a) The Managing Member's duty of care is limited to refraining from grossly negligent or willful misconduct
+(b) The Managing Member may engage in competing activities without liability
+(c) Transactions with affiliates are permitted if on arm's length terms
+
+8.6 Side Letters. The Company has entered into side letters with certain Members, which are incorporated by reference:
+- Pacific Growth Partners LLC: Co-investment rights in all Series
+- Pension Fund Investor: ERISA protections, modified default remedies, fee reductions
+- [Other side letters subject to confidentiality - not disclosed]
+
+8.7 Entire Agreement. This Agreement, together with all Schedules, Exhibits, and Side Letters, constitutes the entire agreement.
+
+8.8 Amendment. This Agreement may be amended only with the consent of Members holding at least 66.67% of all Units, provided that no amendment shall:
+(a) Increase a Member's capital commitment without consent
+(b) Adversely affect a Member's economic rights without consent
+(c) Modify the distribution waterfall without consent of affected parties
+
+IN WITNESS WHEREOF, the Members have executed this Agreement as of the date first written above.
+
+[SIGNATURE PAGES FOLLOW - PARTIALLY EXECUTED]
+
+PACIFIC GROWTH PARTNERS LLC
+By: _____________________________
+Name: Robert Chen
+Title: Managing Partner
+[SIGNED]
+
+ATLAS FAMILY OFFICE
+By: _____________________________
+Name: [Signature Pending - Family Council review]
+Title: Authorized Representative
+
+WESTBROOK CAPITAL INC.
+By: _____________________________
+Name: Jennifer Westbrook
+Title: CEO
+[SIGNED - Subject to Settlement Agreement]
+
+VERTEX TECHNOLOGY FUND LP
+By: _____________________________
+Name: [Signature Pending - Clawback dispute]
+Title: General Partner
+
+[Additional signature pages for remaining Members...]
+
+SCHEDULES AND EXHIBITS:
+Schedule A - Member Information and Notices [ATTACHED]
+Schedule B - Investment Guidelines by Series [ATTACHED]
+Exhibit A - Dilution Formula [ATTACHED]
+Exhibit B - Form of Capital Call Notice [ATTACHED]
+Exhibit C - Valuation Methodology [TO BE AGREED]

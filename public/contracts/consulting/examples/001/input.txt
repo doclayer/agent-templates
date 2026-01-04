@@ -1,0 +1,187 @@
+CONSULTING AGREEMENT
+
+This Consulting Agreement ("Agreement") is made and entered into as of February 1, 2025 ("Effective Date"), by and between:
+
+Innovative Solutions Inc.
+A Delaware corporation
+500 Technology Boulevard, Suite 300
+Austin, TX 78701
+("Company")
+
+AND
+
+Sarah Mitchell
+d/b/a Mitchell Strategic Consulting
+4521 Oak Street
+Denver, CO 80205
+("Consultant")
+
+RECITALS
+
+WHEREAS, Company desires to engage Consultant to provide certain strategic consulting services; and
+
+WHEREAS, Consultant has the skills, experience, and expertise to provide such services;
+
+NOW, THEREFORE, in consideration of the mutual promises contained herein, the parties agree as follows:
+
+1. SERVICES
+
+1.1 Scope of Services. Consultant agrees to provide Company with strategic business consulting services, including but not limited to:
+(a) Market analysis and competitive positioning
+(b) Go-to-market strategy development
+(c) Business development planning
+(d) Executive coaching and leadership development
+
+1.2 Deliverables. Consultant shall provide the following deliverables:
+(a) Monthly strategic assessment reports
+(b) Quarterly market analysis presentations
+(c) Annual strategic roadmap document
+(d) Weekly status updates via email
+
+1.3 Project Name. Market Expansion Initiative 2025
+
+1.4 Acceptance. Company shall have ten (10) business days following receipt of any deliverable to review and either accept or provide written notice of deficiencies. If no response is received within such period, the deliverable shall be deemed accepted.
+
+1.5 Change Orders. Any changes to the scope of Services shall be documented in a written change order signed by both parties, specifying the nature of the change and any adjustment to fees or timeline.
+
+2. TERM AND TERMINATION
+
+2.1 Term. This Agreement shall commence on the Effective Date and continue for a period of twelve (12) months, ending on January 31, 2026, unless earlier terminated as provided herein.
+
+2.2 Termination for Convenience. Either party may terminate this Agreement upon thirty (30) days' prior written notice to the other party.
+
+2.3 Termination for Cause. Either party may terminate this Agreement immediately upon written notice if the other party:
+(a) Materially breaches any provision of this Agreement and fails to cure such breach within fifteen (15) days after receiving written notice thereof;
+(b) Becomes insolvent or files for bankruptcy protection.
+
+2.4 Effect of Termination. Upon termination, Company shall pay Consultant for all Services performed and expenses incurred through the effective date of termination.
+
+3. COMPENSATION
+
+3.1 Consulting Fee. Company shall pay Consultant a monthly retainer of Fifteen Thousand Dollars ($15,000.00) for the Services, payable on the first business day of each month.
+
+3.2 Hourly Rate for Additional Work. Work beyond the scope of the retainer shall be compensated at a rate of Two Hundred Fifty Dollars ($250.00) per hour, subject to prior written approval by Company.
+
+3.3 Payment Terms. All invoices are due and payable within thirty (30) days of receipt (Net 30).
+
+3.4 Invoicing. Consultant shall submit detailed monthly invoices by the fifth (5th) business day of each month for the prior month's services, including hourly breakdown for any work performed beyond the retainer scope.
+
+3.5 Expenses. Company shall reimburse Consultant for reasonable, pre-approved business expenses incurred in connection with the Services. Expenses exceeding Two Hundred Fifty Dollars ($250.00) require prior written approval. All expense claims must be accompanied by original receipts.
+
+3.6 Expense Markup. No markup shall be applied to reimbursable expenses.
+
+4. INTELLECTUAL PROPERTY
+
+4.1 Work for Hire. All deliverables, reports, analyses, and other work product created by Consultant specifically for Company under this Agreement ("Work Product") shall be considered "work made for hire" and shall be the sole and exclusive property of Company.
+
+4.2 Assignment. To the extent any Work Product does not qualify as work made for hire, Consultant hereby irrevocably assigns to Company all right, title, and interest in and to such Work Product, including all intellectual property rights therein.
+
+4.3 Pre-Existing Materials. Consultant's pre-existing methodologies, templates, frameworks, and know-how ("Pre-Existing IP") remain the property of Consultant. Consultant grants Company a non-exclusive, royalty-free, perpetual license to use any Pre-Existing IP incorporated into the Work Product for Company's internal business purposes.
+
+4.4 No License Back. Company does not grant Consultant any license to use the Work Product after termination of this Agreement.
+
+5. INDEPENDENT CONTRACTOR STATUS
+
+5.1 Relationship. The parties agree that Consultant is an independent contractor and not an employee, partner, or agent of Company. This Agreement does not create an employment relationship, partnership, or joint venture.
+
+5.2 No Benefits. Consultant acknowledges and agrees that Consultant is not entitled to any employee benefits from Company, including but not limited to health insurance, retirement benefits, paid vacation, or sick leave.
+
+5.3 Taxes. Consultant is solely responsible for all federal, state, and local taxes arising from compensation received under this Agreement. Consultant acknowledges that Company will issue an IRS Form 1099-NEC for payments exceeding $600 annually.
+
+5.4 Insurance. Consultant shall maintain, at Consultant's own expense, appropriate business insurance, including professional liability (errors and omissions) insurance with minimum coverage of One Million Dollars ($1,000,000.00).
+
+5.5 Control. Consultant retains full control over the manner and means of performing the Services, including work schedule and location, subject to meeting agreed-upon deadlines and deliverables.
+
+6. CONFIDENTIALITY
+
+6.1 Confidential Information. "Confidential Information" means all non-public information disclosed by Company to Consultant, including but not limited to business plans, financial data, customer information, product roadmaps, marketing strategies, and technical information.
+
+6.2 Obligations. Consultant agrees to:
+(a) Hold all Confidential Information in strict confidence;
+(b) Not disclose Confidential Information to any third party without Company's prior written consent;
+(c) Use Confidential Information solely for the purpose of performing Services under this Agreement;
+(d) Take reasonable precautions to prevent unauthorized disclosure.
+
+6.3 Term of Confidentiality. The obligations of confidentiality shall survive termination of this Agreement for a period of three (3) years.
+
+6.4 Return of Materials. Upon termination of this Agreement, Consultant shall promptly return or destroy all documents and materials containing Confidential Information and certify such return or destruction in writing.
+
+7. NON-SOLICITATION
+
+7.1 Non-Solicitation of Employees. During the term of this Agreement and for a period of twelve (12) months following termination, Consultant shall not, directly or indirectly, solicit, recruit, or hire any employee of Company with whom Consultant had material contact during the engagement.
+
+7.2 Non-Solicitation of Customers. During the term and for twelve (12) months thereafter, Consultant shall not solicit business from any customer or prospective customer of Company for services that are competitive with those provided by Company, where Consultant gained knowledge of such customer through the engagement.
+
+8. NON-COMPETE
+
+8.1 Non-Competition Covenant. During the term of this Agreement, Consultant shall not provide consulting services to any direct competitor of Company in the enterprise software market without Company's prior written consent. This restriction shall not apply following termination of this Agreement.
+
+8.2 Scope. For purposes of this Section, "direct competitor" means companies listed on Exhibit A attached hereto.
+
+8.3 Duration. This non-compete applies only during the term of the Agreement and does not extend beyond termination.
+
+9. REPRESENTATIONS AND WARRANTIES
+
+9.1 Authority. Consultant represents and warrants that Consultant has full power and authority to enter into this Agreement and perform the obligations hereunder.
+
+9.2 No Conflicts. Consultant represents that performance of Services will not violate any agreement or obligation to any third party.
+
+9.3 Professional Manner. Consultant warrants that all Services shall be performed in a professional and workmanlike manner consistent with industry standards.
+
+9.4 Compliance with Laws. Consultant agrees to comply with all applicable federal, state, and local laws and regulations in the performance of Services.
+
+10. INDEMNIFICATION
+
+10.1 By Consultant. Consultant shall indemnify, defend, and hold harmless Company from and against any claims, damages, losses, and expenses (including reasonable attorneys' fees) arising from:
+(a) Consultant's negligence or willful misconduct;
+(b) Breach of Consultant's representations or warranties;
+(c) Any claim that Work Product infringes third-party intellectual property rights.
+
+10.2 By Company. Company shall indemnify, defend, and hold harmless Consultant from and against any claims, damages, losses, and expenses arising from Company's use of the Work Product in a manner not authorized by this Agreement.
+
+11. LIMITATION OF LIABILITY
+
+11.1 Cap. EXCEPT FOR INDEMNIFICATION OBLIGATIONS AND BREACHES OF CONFIDENTIALITY, NEITHER PARTY'S TOTAL LIABILITY UNDER THIS AGREEMENT SHALL EXCEED THE TOTAL FEES PAID OR PAYABLE TO CONSULTANT DURING THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+11.2 Exclusion of Consequential Damages. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS OR LOST DATA, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+12. INSURANCE
+
+12.1 Required Coverage. Consultant shall maintain the following insurance coverage throughout the term of this Agreement:
+(a) Professional Liability (Errors & Omissions): $1,000,000 per occurrence
+(b) General Liability: $1,000,000 per occurrence
+
+12.2 Certificates. Upon request, Consultant shall provide Company with certificates of insurance evidencing the required coverage.
+
+13. GENERAL PROVISIONS
+
+13.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Texas, without regard to its conflict of laws provisions.
+
+13.2 Dispute Resolution. Any dispute arising out of this Agreement shall be resolved through binding arbitration in Austin, Texas, in accordance with the rules of the American Arbitration Association.
+
+13.3 Entire Agreement. This Agreement constitutes the entire agreement between the parties and supersedes all prior negotiations and understandings.
+
+13.4 Amendment. This Agreement may not be modified except by a written instrument signed by both parties.
+
+13.5 Waiver. No waiver of any term or condition shall be deemed a continuing waiver.
+
+13.6 Severability. If any provision is held unenforceable, the remaining provisions shall continue in full force.
+
+13.7 Notices. All notices shall be in writing and sent to the addresses above.
+
+13.8 Assignment. Neither party may assign this Agreement without the prior written consent of the other party.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+INNOVATIVE SOLUTIONS INC.               CONSULTANT
+
+By: ____________________________        By: ____________________________
+Name: David Chen                        Name: Sarah Mitchell
+Title: Chief Executive Officer          Title: Principal Consultant
+Date: February 1, 2025                  Date: February 1, 2025
+
+
+EXHIBIT A - DIRECT COMPETITORS
+1. TechGiant Corporation
+2. Enterprise Systems Ltd.
+3. CloudFirst Solutions Inc.

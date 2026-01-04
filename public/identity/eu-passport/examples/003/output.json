@@ -1,0 +1,89 @@
+{
+  "document_type": "eu_passport",
+  "passport_number": "012345678",
+  "issuing_country": "HR",
+  "issuing_country_name": "Croatia",
+  "issuing_country_native": "Republika Hrvatska",
+  "surname": "HORVAT",
+  "given_names": "IVAN",
+  "full_name": "IVAN HORVAT",
+  "nationality": "HRVATSKO / CROATIAN",
+  "nationality_code": "HRV",
+  "date_of_birth": "1995-03-05",
+  "sex": "M",
+  "place_of_birth": "SPLIT",
+  "issue_date": "2023-12-20",
+  "expiry_date": "2033-12-20",
+  "issuing_authority": "MUP RH",
+  "issuing_authority_full": "Ministry of Interior of Republic of Croatia",
+  "personal_number": "",
+  "height": "",
+  "eye_color": "",
+  "mrz_line_1": "P<HRVHORVAT<<IVAN<<<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line_2": "0123456789HRV9503051M3312206<<<<<<<<<<<<<<04",
+  "mrz_valid": true,
+  "mrz_check_digits": {
+    "passport_number": "9",
+    "date_of_birth": "1",
+    "expiry_date": "6",
+    "composite": "04"
+  },
+  "biometric": true,
+  "schengen_area": true,
+  "schengen_membership": {
+    "member": true,
+    "join_date": "2023-01-01",
+    "note": "Croatia joined Schengen on 01.01.2023"
+  },
+  "eu_membership": {
+    "member": true,
+    "join_date": "2013-07-01"
+  },
+  "eurozone_member": {
+    "member": true,
+    "join_date": "2023-01-01"
+  },
+  "document_status": "valid",
+  "travel_privileges": {
+    "schengen_zone": "Unrestricted (member state)",
+    "usa": "ESTA/Visa Waiver eligible (joined VWP 2021)",
+    "uk": "Visa-free for short stays (post-Brexit)",
+    "worldwide": "Valid for international travel"
+  },
+  "legacy_system_consideration": {
+    "warning": true,
+    "note": "Some systems may not recognize HRV as Schengen member (recent accession)"
+  },
+  "historical_context": {
+    "former_country": "Yugoslavia (before 1991)",
+    "independence_date": "1991-06-25",
+    "holder_birth_context": "Born after Croatian independence - no historical place of birth issue"
+  },
+  "dual_citizenship_note": "Croatia permits dual citizenship - holder may possess additional nationality not shown",
+  "name_transliteration": {
+    "special_characters_possible": ["C", "C", "D", "S", "Z"],
+    "this_name_affected": false,
+    "mrz_matches_visual": true
+  },
+  "document_integrity": {
+    "appears_genuine": true,
+    "security_features_present": true,
+    "mrz_validates": true,
+    "biometric_symbol_present": true,
+    "format_consistent_with_issue_date": true
+  },
+  "extraction_confidence": 0.96,
+  "special_considerations": [
+    "Recent Schengen member (January 2023)",
+    "Croatia adopted Euro simultaneously with Schengen",
+    "Legacy systems may require update for HRV recognition",
+    "Visa Waiver Program eligible for USA travel"
+  ],
+  "pii_handling_notes": [
+    "Contains passport number (unique identifier)",
+    "Contains date and place of birth",
+    "Subject to EU GDPR",
+    "Croatian data protection law applies",
+    "Biometric data in chip (not extracted)"
+  ]
+}

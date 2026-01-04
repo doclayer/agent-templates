@@ -1,0 +1,309 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.w2
+  displayName: IRS Form W-2 Extractor
+  version: 1.0.0
+  description: 'Extract wage and tax information from IRS Form W-2 (Wage and Tax Statement). Captures all boxes including wages, tips, federal/state/local taxes withheld, and benefits.'
+  tags:
+  - tax
+  - w2
+  - irs
+  - wages
+  - payroll
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form W-2 (Wage and Tax Statement).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM W-2 STRUCTURE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form W-2 is issued by employers to report employee wages and tax withholdings.
+    It contains standardized boxes with specific tax information.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "w2",
+      "tax_year": "YYYY",
+      "form_variant": "W-2/W-2C (corrected)/W-2G (gambling)",
+
+      "employee": {
+        "ssn": "XXX-XX-NNNN (masked, last 4 visible)",
+        "ssn_last_4": "Last 4 digits only",
+        "first_name": "First name",
+        "middle_initial": "M.I.",
+        "last_name": "Last name",
+        "suffix": "Jr, Sr, etc.",
+        "full_name": "Complete name as printed",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        }
+      },
+
+      "employer": {
+        "ein": "XX-XXXXXXX",
+        "name": "Employer legal name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "control_number": "Control number if present (Box d)"
+      },
+
+      "wages_and_compensation": {
+        "box_1_wages_tips": "Wages, tips, other compensation",
+        "box_2_federal_tax": "Federal income tax withheld",
+        "box_3_ss_wages": "Social security wages",
+        "box_4_ss_tax": "Social security tax withheld",
+        "box_5_medicare_wages": "Medicare wages and tips",
+        "box_6_medicare_tax": "Medicare tax withheld",
+        "box_7_ss_tips": "Social security tips",
+        "box_8_allocated_tips": "Allocated tips",
+        "box_10_dependent_care": "Dependent care benefits",
+        "box_11_nonqualified_plans": "Nonqualified plans"
+      },
+
+      "box_12_codes": [
+        {
+          "code": "Letter code (A-HH)",
+          "description": "Code description",
+          "amount": "Dollar amount"
+        }
+      ],
+
+      "box_13_checkboxes": {
+        "statutory_employee": true/false,
+        "retirement_plan": true/false,
+        "third_party_sick_pay": true/false
+      },
+
+      "box_14_other": [
+        {
+          "description": "Description",
+          "amount": "Amount"
+        }
+      ],
+
+      "state_local_info": [
+        {
+          "state": "State code",
+          "state_id": "Employer state ID",
+          "state_wages": "Box 16 - State wages",
+          "state_tax": "Box 17 - State tax withheld",
+          "local_wages": "Box 18 - Local wages",
+          "local_tax": "Box 19 - Local tax withheld",
+          "locality_name": "Box 20 - Locality name"
+        }
+      ],
+
+      "verification": {
+        "all_boxes_extracted": true/false,
+        "amounts_valid": true/false,
+        "ssn_format_valid": true/false,
+        "ein_format_valid": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BOX 12 CODES REFERENCE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A  - Uncollected SS/RRTA tax on tips
+    B  - Uncollected Medicare tax on tips
+    C  - Taxable cost of group-term life insurance over $50,000
+    D  - Elective deferrals to 401(k)
+    E  - Elective deferrals to 403(b)
+    F  - Elective deferrals to 408(k)(6) SEP
+    G  - Elective deferrals to 457(b)
+    H  - Elective deferrals to 501(c)(18)(D)
+    J  - Nontaxable sick pay
+    K  - 20% excise tax on excess golden parachute
+    L  - Substantiated employee business expense reimbursements
+    M  - Uncollected SS/RRTA tax on group-term life insurance
+    N  - Uncollected Medicare tax on group-term life insurance
+    P  - Excludable moving expense reimbursements
+    Q  - Nontaxable combat pay
+    R  - Employer contributions to Archer MSA
+    S  - Employee salary reduction contributions to 408(p) SIMPLE
+    T  - Adoption benefits
+    V  - Income from exercise of nonstatutory stock options
+    W  - Employer contributions to HSA
+    Y  - Deferrals under 409A nonqualified deferred compensation
+    Z  - Income under 409A nonqualified deferred compensation
+    AA - Designated Roth contributions under 401(k)
+    BB - Designated Roth contributions under 403(b)
+    DD - Cost of employer-sponsored health coverage
+    EE - Designated Roth contributions under 457(b)
+    FF - Permitted benefits under qualified small employer HRA
+    GG - Income from qualified equity grants under 83(i)
+    HH - Aggregate deferrals under 83(i)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION RULES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    □ SSN format: XXX-XX-XXXX (9 digits)
+    □ EIN format: XX-XXXXXXX (9 digits)
+    □ Box 3 (SS wages) ≤ SS wage base for tax year ($160,200 for 2023, $168,600 for 2024)
+    □ Box 4 (SS tax) = Box 3 × 6.2% (approximately)
+    □ Box 6 (Medicare tax) = Box 5 × 1.45% + Additional Medicare Tax if applicable
+    □ State codes are valid 2-letter abbreviations
+    □ All monetary amounts are non-negative
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from W-2 forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        Form W-2 Wage and Tax Statement 2024
+
+        a Employee's SSN: 123-45-6789
+        b Employer ID (EIN): 12-3456789
+        c Employer's name: ACME CORPORATION
+           123 BUSINESS PARKWAY
+           NEW YORK, NY 10001
+
+        d Control number: W2-2024-001234
+
+        e Employee's name: JOHN A SMITH
+        f Employee's address: 456 MAIN STREET
+                              BROOKLYN, NY 11201
+
+        1 Wages, tips, other: $85,000.00
+        2 Federal tax withheld: $14,500.00
+        3 Social security wages: $85,000.00
+        4 Social security tax: $5,270.00
+        5 Medicare wages: $85,000.00
+        6 Medicare tax: $1,232.50
+
+        12a Code D: $6,500.00
+        12b Code DD: $8,400.00
+
+        13 [X] Retirement plan
+
+        15 NY  12-3456789  16 $85,000.00  17 $5,200.00
+      output:
+        document_type: "w2"
+        tax_year: "2024"
+        form_variant: "W-2"
+        employee:
+          ssn: "XXX-XX-6789"
+          ssn_last_4: "6789"
+          first_name: "JOHN"
+          middle_initial: "A"
+          last_name: "SMITH"
+          suffix: ""
+          full_name: "JOHN A SMITH"
+          address:
+            street: "456 MAIN STREET"
+            city: "BROOKLYN"
+            state: "NY"
+            zip: "11201"
+        employer:
+          ein: "12-3456789"
+          name: "ACME CORPORATION"
+          address:
+            street: "123 BUSINESS PARKWAY"
+            city: "NEW YORK"
+            state: "NY"
+            zip: "10001"
+          control_number: "W2-2024-001234"
+        wages_and_compensation:
+          box_1_wages_tips: "85000.00"
+          box_2_federal_tax: "14500.00"
+          box_3_ss_wages: "85000.00"
+          box_4_ss_tax: "5270.00"
+          box_5_medicare_wages: "85000.00"
+          box_6_medicare_tax: "1232.50"
+          box_7_ss_tips: ""
+          box_8_allocated_tips: ""
+          box_10_dependent_care: ""
+          box_11_nonqualified_plans: ""
+        box_12_codes:
+          - code: "D"
+            description: "Elective deferrals to 401(k)"
+            amount: "6500.00"
+          - code: "DD"
+            description: "Cost of employer-sponsored health coverage"
+            amount: "8400.00"
+        box_13_checkboxes:
+          statutory_employee: false
+          retirement_plan: true
+          third_party_sick_pay: false
+        box_14_other: []
+        state_local_info:
+          - state: "NY"
+            state_id: "12-3456789"
+            state_wages: "85000.00"
+            state_tax: "5200.00"
+            local_wages: ""
+            local_tax: ""
+            locality_name: ""
+        verification:
+          all_boxes_extracted: true
+          amounts_valid: true
+          ssn_format_valid: true
+          ein_format_valid: true
+
+  capabilities:
+  - tax_extraction
+  - w2_processing
+  - payroll_analysis
+  - compliance_reporting
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  integration:
+    a2a_enabled: true

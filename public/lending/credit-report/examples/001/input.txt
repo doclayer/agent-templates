@@ -1,0 +1,227 @@
+================================================================================
+                    TRI-MERGE CREDIT REPORT
+                  RESIDENTIAL MORTGAGE CREDIT REPORT
+================================================================================
+
+Report Information:
+Report Date: 10/15/2024
+Report Number: RMCR-2024-987654
+Report Type: Tri-Merge Credit Report
+Ordered By: First National Mortgage
+
+================================================================================
+CONSUMER INFORMATION
+================================================================================
+
+Consumer: ANTHONY JAMES MARTINEZ
+SSN: XXX-XX-4567
+Date of Birth: 03/15/1985
+
+Current Address:
+1847 Oak Valley Drive
+Denver, CO 80220
+Reported: 03/2019 - Present
+
+Previous Addresses:
+- 456 Maple Street, Aurora, CO 80012 (01/2016 - 02/2019)
+- 789 Pine Avenue, Boulder, CO 80301 (06/2012 - 12/2015)
+
+Employment History:
+- Colorado Tech Industries (Current - 06/2018)
+- Boulder Software Inc. (01/2015 - 05/2018)
+
+================================================================================
+CREDIT SCORES
+================================================================================
+
+Bureau          Score   Score Type        Key Factors
+-----------     -----   ---------------   ---------------------------------
+Equifax         752     FICO Score 5      1. Length of credit history
+                                          2. Amounts owed on accounts
+                                          3. New credit applications
+                                          4. Types of credit in use
+
+Experian        748     FICO Score 2      1. Amounts owed on accounts
+                                          2. Length of credit history
+                                          3. New credit applications
+                                          4. Credit mix
+
+TransUnion      755     FICO Score 4      1. Amounts owed on accounts
+                                          2. Length of credit history
+                                          3. Recent credit activity
+                                          4. Available credit
+
+Representative Score for Underwriting: 752 (Middle Score)
+
+================================================================================
+CREDIT SUMMARY
+================================================================================
+
+                            Equifax     Experian    TransUnion
+-----------                 --------    --------    ----------
+Total Accounts              18          18          17
+Open Accounts               8           8           8
+Closed Accounts             10          10          9
+Derogatory Accounts         0           0           0
+Total Balance               $287,450    $287,450    $287,450
+Total Monthly Payment       $3,125      $3,125      $3,125
+Total Credit Limit          $85,000     $85,000     $82,500
+Credit Utilization          12%         12%         13%
+Oldest Account              15 years    15 years    15 years
+Average Account Age         6.5 years   6.5 years   6.3 years
+
+================================================================================
+TRADELINES
+================================================================================
+
+1. CHASE BANK - VISA SIGNATURE
+   Account #: XXXX-4521
+   Account Type: Revolving (Credit Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 08/2016
+   Credit Limit: $25,000
+   Current Balance: $3,450
+   Monthly Payment: $125
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+2. BANK OF AMERICA - PLATINUM VISA
+   Account #: XXXX-8901
+   Account Type: Revolving (Credit Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 03/2019
+   Credit Limit: $15,000
+   Current Balance: $1,200
+   Monthly Payment: $50
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+3. WELLS FARGO HOME MORTGAGE
+   Account #: XXXX-3456
+   Account Type: Mortgage (First Mortgage)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 04/2019
+   Original Amount: $320,000
+   Current Balance: $275,000
+   Monthly Payment: $2,150
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+4. TOYOTA FINANCIAL SERVICES
+   Account #: XXXX-7890
+   Account Type: Installment (Auto Loan)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 02/2022
+   Original Amount: $35,000
+   Current Balance: $18,000
+   Monthly Payment: $625
+   Months Remaining: 30
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+5. DISCOVER CARD
+   Account #: XXXX-2345
+   Account Type: Revolving (Credit Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 11/2012
+   Credit Limit: $18,000
+   Current Balance: $2,800
+   Monthly Payment: $100
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+6. NAVIENT - STUDENT LOAN
+   Account #: XXXX-6789
+   Account Type: Installment (Student Loan)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 09/2009
+   Original Amount: $45,000
+   Current Balance: $12,000
+   Monthly Payment: $175
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+================================================================================
+MORTGAGE TRADELINES
+================================================================================
+
+WELLS FARGO HOME MORTGAGE
+Original Lender: Wells Fargo Bank
+Account Type: First Mortgage - Conventional
+Property Address: 1847 Oak Valley Drive, Denver, CO 80220
+Original Loan Amount: $320,000.00
+Current Balance: $275,000.00
+Monthly Payment: $2,150.00
+Payment Status: Current
+Date Opened: 04/2019
+Interest Rate: 4.25%
+
+================================================================================
+PUBLIC RECORDS
+================================================================================
+
+Bankruptcies: NONE
+Foreclosures: NONE
+Tax Liens: NONE
+Judgments: NONE
+
+================================================================================
+COLLECTIONS
+================================================================================
+
+No collection accounts found.
+
+================================================================================
+INQUIRIES (Last 24 Months)
+================================================================================
+
+Hard Inquiries:
+Date          Creditor                    Type
+----------    ------------------------    -----------------
+10/01/2024    First National Mortgage     Mortgage
+09/15/2024    Bank of America             Credit Card
+03/22/2024    Capital One                 Credit Card
+
+Inquiry Count - Last 6 Months: 2
+Inquiry Count - Last 12 Months: 3
+
+================================================================================
+LIABILITIES FOR UNDERWRITING
+================================================================================
+
+Total Revolving Payment:        $275.00
+Total Installment Payment:      $800.00
+Total Mortgage Payment:         $2,150.00
+Total Monthly Liabilities:      $3,225.00
+
+Collections to be Paid:         $0.00
+Judgments to be Paid:           $0.00
+
+================================================================================
+UNDERWRITING FLAGS
+================================================================================
+
+Disputed Accounts: NO
+Disputed Count: 0
+Authorized User Accounts: 1 (Capital One - AU with spouse)
+Recent Derogatory: NO
+Fraud Alert: NO
+Credit Freeze: NO
+Active Military: NO
+Identity Verification: PASSED
+
+================================================================================
+                        END OF CREDIT REPORT
+================================================================================

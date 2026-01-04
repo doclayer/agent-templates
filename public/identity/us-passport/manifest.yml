@@ -1,0 +1,259 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.us-passport
+  displayName: US Passport Extractor
+  version: 1.0.0
+  description: 'Extract personal and travel data from United States passports including MRZ (Machine Readable Zone) data, biographical information, and document validity details.'
+  tags:
+  - identity
+  - passport
+  - kyc
+  - us
+  - mrz
+  - travel
+  - compliance
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this United States Passport.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT STRUCTURE - US PASSPORT
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The US Passport contains:
+    - Data Page (visual zone): Photo, printed biographical information
+    - Machine Readable Zone (MRZ): Two lines at bottom of data page
+    - Passport Book Number: On page 1 (different from passport number)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "us_passport",
+      "passport_number": "9-digit alphanumeric passport number",
+      "book_number": "Passport book number if visible (page 1)",
+      "surname": "Family name / Last name",
+      "given_names": "First and middle names",
+      "full_name": "Complete name as printed",
+      "nationality": "UNITED STATES",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F",
+      "place_of_birth": "City and State/Country",
+      "issue_date": "YYYY-MM-DD format",
+      "expiry_date": "YYYY-MM-DD format",
+      "issuing_authority": "United States Department of State",
+      "mrz_line_1": "First line of MRZ (44 characters)",
+      "mrz_line_2": "Second line of MRZ (44 characters)",
+      "mrz_valid": true/false (check digits valid),
+      "endorsements": "Any endorsements or annotations",
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ STRUCTURE (US PASSPORT - TD3 FORMAT):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Line 1 (44 chars): P<USASURNAME<<GIVEN<NAMES<<<<<<<<<<<<<<<<<<
+    - Position 1-2: Document type (P<)
+    - Position 3-5: Issuing country (USA)
+    - Position 6-44: Name (SURNAME<<GIVEN<NAMES, padded with <)
+
+    Line 2 (44 chars): PASSPORT#<CHKNATIONALITY8503151M3001190<<<<<<CHECK
+    - Position 1-9: Passport number
+    - Position 10: Check digit for passport number
+    - Position 11-13: Nationality (USA)
+    - Position 14-19: Date of birth (YYMMDD)
+    - Position 20: Check digit for DOB
+    - Position 21: Sex (M/F)
+    - Position 22-27: Expiry date (YYMMDD)
+    - Position 28: Check digit for expiry
+    - Position 29-42: Optional data
+    - Position 43: Check digit for optional data
+    - Position 44: Overall check digit
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE NORMALIZATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Convert all dates to YYYY-MM-DD format:
+    - "15 MAR 1985" → "1985-03-15"
+    - "03/15/1985" → "1985-03-15"
+    - MRZ "850315" → "1985-03-15"
+
+    For expiry years in MRZ (YY format):
+    - 00-30 → 2000-2030
+    - 31-99 → 1931-1999
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT STATUS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - "valid": Expiry date is more than 6 months from today
+    - "expiring_soon": Expiry date is within 6 months
+    - "expired": Expiry date has passed
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION CHECKS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    □ Passport number is 9 alphanumeric characters
+    □ MRZ check digits validate correctly
+    □ Name in MRZ matches printed name
+    □ DOB in MRZ matches printed DOB
+    □ All dates are in valid format
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    US federal privacy laws, CCPA, and international travel data regulations.
+
+    PII ELEMENTS IN US PASSPORTS:
+    - Full name, date of birth, place of birth
+    - Passport number (unique federal identifier)
+    - Passport book number (additional identifier)
+    - Nationality and citizenship status
+    - Biometric data indicators (ePassport chip)
+    - MRZ data (machine-readable personal data)
+    - Endorsements (may contain sensitive travel restrictions)
+
+    US PRIVACY LAW CONSIDERATIONS:
+    - Privacy Act of 1974: Federal records protection
+    - CCPA/CPRA (California): Consumer rights if applicable
+    - Travel data: Subject to CBP and TSA regulations
+    - REAL ID Act: Federal identity verification standards
+    - Bank Secrecy Act: AML/KYC requirements for financial services
+
+    TRAVEL DATA REGULATIONS:
+    - APIS (Advance Passenger Information System): Carrier requirements
+    - CBP data collection and retention rules
+    - Visa Waiver Program (ESTA) considerations
+    - International data sharing agreements (PNR, PCSC)
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+    - Consider FedRAMP requirements for federal use cases
+
+    KYC/AML COMPLIANCE:
+    - CIP (Customer Identification Program) requirements
+    - OFAC sanctions screening integration
+    - SAR filing when suspicious documents identified
+    - Maintain audit trail for regulatory examination
+
+    LOGGING RESTRICTIONS:
+    - Never log full passport numbers in production
+    - Never log full names with DOB or place of birth
+    - Use anonymized transaction IDs in logs
+    - Mask MRZ data in all debugging output
+
+    DATA RETENTION:
+    - KYC/AML: Retain per BSA requirements (5 years typically)
+    - Travel industry: Align with APIS/PNR retention rules
+    - General verification: Minimize retention period
+    - Implement automated purging after retention period
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from US passport documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [US PASSPORT DATA PAGE IMAGE]
+        UNITED STATES OF AMERICA
+        PASSPORT
+        Surname: SMITH
+        Given Names: JOHN WILLIAM
+        Nationality: UNITED STATES
+        Date of Birth: 15 MAR 1985
+        Sex: M
+        Place of Birth: NEW YORK, U.S.A.
+        Date of Issue: 20 JAN 2020
+        Date of Expiration: 19 JAN 2030
+        Passport No: 123456789
+
+        MRZ:
+        P<USASMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<<
+        1234567890USA8503151M3001190<<<<<<<<<<<<<<06
+      output:
+        document_type: "us_passport"
+        passport_number: "123456789"
+        book_number: ""
+        surname: "SMITH"
+        given_names: "JOHN WILLIAM"
+        full_name: "JOHN WILLIAM SMITH"
+        nationality: "UNITED STATES"
+        date_of_birth: "1985-03-15"
+        sex: "M"
+        place_of_birth: "NEW YORK, U.S.A."
+        issue_date: "2020-01-20"
+        expiry_date: "2030-01-19"
+        issuing_authority: "United States Department of State"
+        mrz_line_1: "P<USASMITH<<JOHN<WILLIAM<<<<<<<<<<<<<<<<<<<<<"
+        mrz_line_2: "1234567890USA8503151M3001190<<<<<<<<<<<<<<06"
+        mrz_valid: true
+        endorsements: ""
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - mrz_parsing
+  - passport_verification
+  - kyc_processing
+  - travel_document_analysis
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [passport_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

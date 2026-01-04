@@ -1,0 +1,1 @@
+Clean OFAC/PEP screening result for Polish individual with no adverse findings. Demonstrates successful negative screening scenario with low risk score, complete documentation from GlobalWatch Compliance Services.

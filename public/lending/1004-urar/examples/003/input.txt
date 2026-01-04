@@ -1,0 +1,334 @@
+UNIFORM RESIDENTIAL APPRAISAL REPORT
+Fannie Mae Form 1004
+
+===============================================================================
+FILE INFORMATION
+===============================================================================
+
+File No.: 2024-APR-03789
+Lender/Client File No.: ACME-2024-INV-00567
+Property Address: 1245 Coastal Highway
+City: Long Beach  State: CA  Zip Code: 90802
+County: Los Angeles
+Legal Description: Lots 7 and 8, Block 12, Belmont Shore Subdivision
+Assessor's Parcel No.: 7245-012-034
+Tax Year: 2023  R.E. Taxes: $18,450.00
+Neighborhood Name: Belmont Shore
+Map Reference: 7245  Census Tract: 5765.02
+
+===============================================================================
+BORROWER/CLIENT INFORMATION
+===============================================================================
+
+Borrower: Pacific Coast Investment Group LLC
+Owner of Public Record: Estate of Margaret A. Sullivan (Deceased)
+Lender/Client: Capital Investment Mortgage Corp.
+Address: 3500 Wilshire Boulevard, Suite 800, Los Angeles, CA 90010
+
+===============================================================================
+ASSIGNMENT INFORMATION
+===============================================================================
+
+Property Rights Appraised: [X] Fee Simple  [ ] Leasehold  [ ] Other
+Assignment Type: [X] Purchase Transaction  [ ] Refinance Transaction  [ ] Other
+
+Is the subject property currently offered for sale or has it been offered
+for sale in the twelve months prior to the effective date of this appraisal?
+[X] Yes  [ ] No
+Listing Price: $1,850,000 (Listed 04/2024, reduced from $1,975,000)
+Data Source: MLS, Estate Sale Records
+
+Contract Price: $1,750,000  Date of Contract: 09/15/2024
+Is the property seller the owner of public record? [ ] Yes  [X] No
+Seller: John Sullivan and Mary Sullivan-Rodriguez (Estate Executors)
+Seller Concessions: $25,000 (Roof credit for deferred maintenance)
+
+Prior Sale History (3 years):
+No arms-length sale - Property held in same family ownership since 1972
+
+===============================================================================
+NEIGHBORHOOD DESCRIPTION
+===============================================================================
+
+Location: [X] Urban  [ ] Suburban  [ ] Rural
+Built-Up: [X] Over 75%  [ ] 25-75%  [ ] Under 25%
+Growth: [ ] Rapid  [X] Stable  [ ] Slow
+Property Values: [X] Increasing  [ ] Stable  [ ] Declining
+Demand/Supply: [X] Shortage  [ ] In Balance  [ ] Over Supply
+Marketing Time: [X] Under 3 Mths  [ ] 3-6 Mths  [ ] Over 6 Mths
+
+One-Unit Housing Trends:
+                    Low         High        Predominant
+Price:              $850,000    $2,500,000  $1,200,000 - $1,800,000
+Age:                50 yrs      95 yrs      60 - 75 yrs
+
+Present Land Use:
+One-Unit: 35%  2-4 Unit: 40%  Multi-Family: 10%  Commercial: 12%  Other: 3%
+
+Neighborhood Boundaries: North: Ocean Boulevard; South: 2nd Street;
+East: Termino Avenue; West: Livingston Drive
+
+Neighborhood Description: Belmont Shore is a highly desirable coastal
+neighborhood with a mix of single-family homes and 2-4 unit properties.
+Properties are in high demand due to beach proximity and walkability.
+This is an investor-heavy market with strong rental demand. Many older
+properties require significant updates. Rent control applies to buildings
+built before 02/01/1995. Subject property IS subject to LA rent control.
+
+===============================================================================
+SITE DESCRIPTION
+===============================================================================
+
+Dimensions: 60 x 150 (Irregular - Corner Lot)
+Area: 9,000 Sq. Ft. (0.21 Acres)
+Shape: Irregular (L-shaped)
+View: [ ] Residential  [X] Water (Partial Ocean View from Unit 2)  [ ] Park
+Specific Zoning Classification: R-2 (Two-Family Residential)
+Zoning Description: Two-family residential, duplex allowed
+Zoning Compliance: [X] Legal  [ ] Legal Nonconforming  [ ] Illegal
+
+Highest and Best Use:
+[X] Present Use  [ ] Other
+
+Utilities:
+Public - Electricity: [X]  Gas: [X]  Water: [X]  Sanitary Sewer: [X]
+
+Off-site Improvements:
+Street: [X] Public  [ ] Private
+Surface: [X] Concrete  [ ] Asphalt  [ ] Gravel
+Alley: [X] Public - Paved
+
+FEMA Special Flood Hazard Area: [X] Yes  [ ] No
+FEMA Flood Zone: AE (Coastal Flood Zone)
+FEMA Map No.: 06037C1970F  FEMA Map Date: 09/26/2018
+Flood Insurance Required: YES - Estimated Annual Premium: $3,200
+
+===============================================================================
+IMPROVEMENTS DESCRIPTION
+===============================================================================
+
+General Description:
+Units: 2 (Duplex)  Stories: 2  Type: [X] Det.  [ ] Att.  [ ] S-Det./End Unit
+Design (Style): California Craftsman Bungalow (Duplex Conversion)
+Existing: [X]  Proposed: [ ]  Under Construction: [ ]
+Year Built: 1928  Effective Age: 35 years (Partial renovation 2010)
+
+Foundation:
+[ ] Full Basement  [ ] Partial Basement  [X] Raised Foundation/Crawl Space  [ ] Slab
+[X] Concrete Perimeter
+Foundation Comments: Minor settling observed on south side. Structural
+engineer report provided - repairs estimated at $15,000 (not completed)
+
+Exterior Description:
+Foundation Walls: Concrete Perimeter with Wood Framing
+Exterior Walls: Original Wood Shingle (needs repair/paint)
+Roof Surface: Composition Shingle (15 years old - near end of life)
+Gutters & Downspouts: Partial - needs replacement
+Window Type: Mix of Original Wood and Vinyl Replacement
+Storm Sash/Insulated: Partial
+
+Interior Description (Unit 1 - Lower):
+Floors: Original Hardwood (needs refinishing)/Dated Tile
+Walls: Plaster (some cracks)
+Trim/Finish: Original Wood
+Bath Floor: Ceramic Tile
+Bath Wainscot: None
+Kitchen: Dated (original 1970s cabinets)
+
+Interior Description (Unit 2 - Upper):
+Floors: Carpet over Hardwood/Vinyl
+Walls: Drywall (newer)
+Trim/Finish: Painted Wood
+Bath Floor: Vinyl (dated)
+Kitchen: Updated 2015
+
+Heating/Cooling:
+Fuel: Natural Gas
+Type: Wall Furnace (Unit 1), Forced Air (Unit 2)
+Central Air Conditioning: [ ] Yes  [X] No
+Note: No central HVAC - typical for area
+
+Amenities:
+Fireplace(s) #: 2 (1 per unit - decorative only)
+Patio/Deck: Small rear patios for each unit
+Pool: [ ] Yes  [X] No
+Fence: Wood (needs repair)
+
+Car Storage:
+[X] Garage  [ ] Carport  [ ] None
+Type: [ ] Attached  [X] Detached  [ ] Built-In
+Cars: 4 (Detached two-car garage converted to 4 tandem spaces)
+Note: Non-conforming garage conversion - permits not verified
+
+===============================================================================
+ROOM COUNT / GROSS LIVING AREA
+===============================================================================
+
+                        Rooms   Bedrooms   Baths
+UNIT 1 (Lower):           5         2        1.0
+UNIT 2 (Upper):           5         2        1.0
+TOTAL Above Grade:       10         4        2.0
+
+Gross Living Area (Above Grade - Both Units): 2,480 Sq. Ft.
+  - Unit 1: 1,180 Sq. Ft.
+  - Unit 2: 1,300 Sq. Ft.
+Source: Appraiser Measurement
+
+Below Grade/Crawl Space: Not Habitable
+
+===============================================================================
+RENTAL ANALYSIS (INCOME APPROACH - 2-4 UNIT PROPERTY)
+===============================================================================
+
+Current Rents (Subject to LA Rent Control):
+Unit 1 (Lower): $1,850/month (Long-term tenant since 2015)
+Unit 2 (Upper): $2,450/month (Tenant since 2021)
+Garage Space (2 spots rented): $200/month
+
+Total Gross Monthly Income: $4,500
+Annual Gross Income: $54,000
+
+Market Rent Analysis:
+Unit 1 Market Rent (if vacant): $2,800/month
+Unit 2 Market Rent (if vacant): $3,200/month
+Potential Gross Monthly: $6,000
+Potential Gross Annual: $72,000
+
+Vacancy & Collection Loss: 5% = $3,600
+Effective Gross Income: $68,400
+
+Operating Expenses (Estimated):
+  Property Taxes: $18,450
+  Insurance: $4,200
+  Flood Insurance: $3,200
+  Repairs/Maintenance: $6,000
+  Utilities (Owner Paid): $1,800
+  Management (8%): $5,472
+  Reserves: $3,600
+Total Expenses: $42,722
+
+Net Operating Income (NOI): $25,678
+Capitalization Rate (Market): 4.5%
+Value by Income Approach: $570,622
+
+Note: Below-market rents due to rent control significantly impact income value
+
+===============================================================================
+SALES COMPARISON APPROACH
+===============================================================================
+
+                        SUBJECT         COMPARABLE 1       COMPARABLE 2       COMPARABLE 3
+Address                 1245 Coastal    978 Bay Shore      1567 Granada       890 Prospect
+                        Highway         Drive              Avenue             Place
+Proximity to Subject    N/A             0.4 miles          0.6 miles          0.3 miles
+Sale Price              $1,750,000      $1,625,000         $1,875,000         $1,580,000
+Data Source             Contract        MLS #24-567890     MLS #24-567891     MLS #24-567892
+Verification Source                     Closed Sale        Closed Sale        Closed Sale
+VALUE ADJUSTMENTS       Description     Description  +/- $ Description  +/- $ Description  +/- $
+Sale or Financing       Cash/Conv       Conv         0     Conv         0     Cash        +25,000
+Concessions            $25,000 Roof    None       -25,000  $10,000    -10,000 None        +25,000
+Date of Sale/Time       09/15/2024      07/20/2024 +15,000  08/05/2024 +10,000 05/15/2024 +30,000
+Location               Coastal Hwy     Similar      0     Interior Loc+35,000 Similar      0
+Leasehold/Fee Simple   Fee Simple      Fee Simple   0     Fee Simple   0     Fee Simple   0
+Site                   9,000 SF Crnr   7,500 SF   +35,000  8,200 SF   +20,000 6,800 SF   +50,000
+View                   Partial Ocean   No View    +75,000  No View    +75,000 Partial Ocn  0
+Design (Style)         Craftsman       Craftsman    0     Spanish      0     Craftsman    0
+Quality of Const.      Average         Average      0     Good       -25,000 Average      0
+Actual Age             96 years        88 years   -10,000  75 years   -25,000 92 years    -5,000
+Condition              Fair            Good       -50,000  Good       -50,000 Average    -25,000
+(Deferred Maint.)
+Units/GLA              2/2,480 SF      2/2,350 SF +13,000  2/2,680 SF -20,000 2/2,200 SF +28,000
+Basement & Finished    Crawl           Crawl        0     Part Bsmt  -15,000 Crawl        0
+Functional Utility     Average         Average      0     Average      0     Average      0
+Heating/Cooling        Wall/FA/None    FA/FA/None +5,000   Central   -20,000 Wall/Wall  +10,000
+Garage/Carport         4-Tandem        2-Car Gar  +10,000  2-Car Gar  +10,000 2-Car Gar  +10,000
+Rental Status          Rent Control    Rent Ctrl    0     Market Rnt -50,000 Rent Ctrl    0
+Flood Zone             AE Required     X Zone     -25,000  AE Required  0     X Zone     -25,000
+
+Net Adjustment (Total)                            +43,000             -65,000            +123,000
+Gross Adjustment (Total)                         +263,000            +365,000            +233,000
+Net Adj. %                                         2.6%               -3.5%               7.8%
+Gross Adj. %                                      16.2%               19.5%              14.7%
+Adjusted Sale Price                              $1,668,000          $1,810,000         $1,703,000
+of Comparables
+
+===============================================================================
+RECONCILIATION
+===============================================================================
+
+Indicated Value by Sales Comparison Approach: $1,725,000
+
+Indicated Value by Cost Approach: $1,650,000
+  (Land Value: $1,200,000 + Depreciated Improvements: $450,000)
+
+Indicated Value by Income Approach: $570,622
+  (Significant discount due to below-market rent-controlled rents)
+
+FINAL RECONCILIATION:
+The Sales Comparison Approach is given greatest weight as it best reflects
+market behavior for 2-4 unit properties in this coastal location. The Income
+Approach indicates significantly lower value due to rent-controlled tenants
+at below-market rates - a buyer purchasing for investment would factor this
+into their offer. The contract price of $1,750,000 is at the higher end of
+the indicated range but is supported given the partial ocean view from Unit 2,
+corner lot premium, and potential for future rent increases upon turnover.
+
+SIGNIFICANT CONDITION ISSUES NOTED:
+1. Roof replacement needed within 1-2 years (Est. $35,000)
+2. Foundation settling requires monitoring/repair (Est. $15,000)
+3. Exterior paint and siding repair needed (Est. $20,000)
+4. Unit 1 kitchen/bath dated - functional obsolescence
+5. Property in FEMA AE flood zone - flood insurance required
+
+This appraisal is made [X] "as is" with acknowledgment of deferred maintenance
+[ ] subject to completion per plans
+[ ] subject to the following repairs or alterations
+
+Based on a complete visual inspection of the interior and exterior areas of
+the subject property, defined scope of work, statement of assumptions and
+limiting conditions, and appraiser's certification, my opinion of the
+market value, as defined, of the real property that is the subject of this
+report is:
+
+OPINION OF MARKET VALUE: $1,725,000
+
+As of: 10/25/2024 (Effective Date)
+
+===============================================================================
+APPRAISER CERTIFICATION
+===============================================================================
+
+Appraiser: David Kim, MAI, AI-GRS
+Company: Pacific Appraisal Associates
+Address: 4500 Atlantic Avenue, Suite 200, Long Beach, CA 90807
+Phone: (562) 555-9800
+Email: d.kim@pacificappraisal.com
+
+State Certification #: AG045123
+State: CA
+Expiration Date: 03/31/2026
+
+Signature: David Kim
+Date of Signature: 10/28/2024
+
+Did appraiser inspect interior of subject property? [X] Yes  [ ] No
+Date of Inspection: 10/25/2024
+
+SUPERVISORY APPRAISER (if applicable): N/A
+
+===============================================================================
+ADDITIONAL COMMENTS:
+===============================================================================
+
+1. This is an estate sale with executors selling on behalf of deceased owner.
+2. Property has been in same family ownership since 1972 - limited comparable
+   sales history for subject property.
+3. Rent control significantly impacts investment value - current rents are
+   approximately 30-35% below market rates.
+4. Buyer is an LLC purchasing for investment - aware of rent control status.
+5. Deferred maintenance items should be addressed within 12-24 months to
+   prevent further deterioration.
+6. Flood insurance is mandatory - annual premium approximately $3,200.
+7. Garage conversion to 4 tandem spaces may not be fully permitted.
+
+===============================================================================

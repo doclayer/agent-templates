@@ -1,0 +1,65 @@
+{
+  "document_type": "1099-misc",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "GOLDEN STATE MUSIC PUBLISHING",
+    "address": {
+      "street": "1888 SUNSET BOULEVARD",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90028"
+    },
+    "tin": "XX-XXX6789",
+    "phone": "(310) 555-4567"
+  },
+  "recipient": {
+    "name": "CREATIVE ARTISTS PRODUCTIONS LLC",
+    "address": {
+      "street": "555 BROADWAY, FLOOR 12",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10012"
+    },
+    "tin": "XX-XXX5432",
+    "tin_type": "EIN",
+    "account_number": "ROYALTY-2024-0892"
+  },
+  "income_amounts": {
+    "box_1_rents": "0.00",
+    "box_2_royalties": "47523.89",
+    "box_3_other_income": "5000.00",
+    "box_4_federal_tax_withheld": "5252.39",
+    "box_5_fishing_boat_proceeds": "0.00",
+    "box_6_medical_payments": "0.00",
+    "box_7_payer_direct_sales": "",
+    "box_8_substitute_payments": "0.00",
+    "box_9_crop_insurance": "0.00",
+    "box_10_gross_proceeds_attorney": "15750.00",
+    "box_11_fish_resale": "0.00",
+    "box_12_section_409a_deferrals": "0.00",
+    "box_13_fatca_filing": true,
+    "box_14_excess_golden_parachute": "0.00",
+    "box_15_nonqualified_deferred_comp": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "CA",
+      "state_id": "95-3456789",
+      "state_income": "52523.89"
+    },
+    {
+      "state": "NY",
+      "state_id": "95-3456789",
+      "state_income": "52523.89"
+    }
+  ],
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "amounts_present": true,
+    "year_valid": true
+  }
+}

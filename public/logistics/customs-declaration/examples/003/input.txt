@@ -1,0 +1,225 @@
+EUROPEAN UNION
+SINGLE ADMINISTRATIVE DOCUMENT (SAD)
+CUSTOMS DECLARATION
+
+Declaration Number: DE/2024/IP/892567-001
+Declaration Date: November 20, 2024
+Declaration Type: IM (Import) - Inward Processing
+
+Box 1 - Declaration Type: IM/A
+       Additional Declaration Type: Y (Supplementary declaration)
+
+Box 2 - Consignor/Exporter:
+NINGBO ALUMINUM PRODUCTS CO., LTD
+No. 168 Beilun Development Zone
+Ningbo, Zhejiang 315800
+People's Republic of China
+Country Code: CN
+
+Box 8 - Consignee/Importer:
+BAYERN AUTOMOTIVE COMPONENTS GMBH
+Industriestrasse 45-47
+D-85748 Garching bei Muenchen
+Germany
+EORI: DE789012345678901
+VAT: DE123456789
+
+Box 14 - Declarant/Representative:
+DEUTSCHE ZOLLAGENTEN GMBH
+Flughafen Muenchen, Cargo City Sued
+D-85356 Muenchen-Flughafen
+Germany
+EORI: DE567890123456789
+Representative Status: 2 (Direct representation)
+Customs Broker License: DE-ZA-2024-00456
+
+Box 15 - Country of Dispatch: CN (China)
+Box 15a - Country of Dispatch Code: CN
+
+Box 17 - Country of Destination: DE (Germany)
+Box 17a - Country of Destination Code: DE
+
+Box 18 - Identity of Means of Transport at Departure:
+Vessel: COSCO SHIPPING ARIES
+IMO: 9783456
+
+Box 19 - Container: 1 (Yes)
+Container Numbers:
+COSU7891234 (40HC)
+COSU7891235 (40HC)
+
+Box 20 - Delivery Terms: CIF HAMBURG
+
+Box 21 - Identity of Active Means of Transport:
+Nationality: PA (Panama)
+
+Box 22 - Invoice Currency and Total Amount:
+Currency: USD
+Total Declared Value: USD 485,000.00
+
+Box 23 - Exchange Rate: 1 USD = 0.9234 EUR
+
+Box 24 - Nature of Transaction: 11 (Outright purchase/sale)
+
+Box 25 - Mode of Transport at Border: 1 (Sea transport)
+
+Box 26 - Mode of Transport Inland: 3 (Road transport)
+
+Box 29 - Office of Entry: DE004800 (Hamburg)
+
+Box 30 - Location of Goods: DE004800-HHLA-CTA
+Container Terminal Altenwerder, Hamburg
+
+Box 31 - Packages and Description of Goods:
+
+ITEM 1:
+Marks: BAYERN AUTO / GARCHING / PO-2024-892
+Package Count: 1,200 CARTONS
+Description: ALUMINUM ALLOY AUTOMOTIVE WHEEL RIMS
+             UNFINISHED, REQUIRING MACHINING AND COATING
+             FOR PASSENGER VEHICLES
+             ALLOY: A356.0 (AlSi7Mg)
+HS Code: 8708.70.5010
+
+ITEM 2:
+Marks: BAYERN AUTO / GARCHING / PO-2024-892
+Package Count: 800 CARTONS
+Description: ALUMINUM ALLOY SUSPENSION COMPONENTS
+             UNFINISHED CASTINGS
+             CONTROL ARMS AND KNUCKLES
+HS Code: 8708.80.9910
+
+ITEM 3:
+Marks: BAYERN AUTO / GARCHING / PO-2024-892
+Package Count: 500 CARTONS
+Description: ALUMINUM ALLOY ENGINE BRACKETS
+             UNFINISHED CASTINGS
+HS Code: 8708.99.9790
+
+Box 33 - Commodity Code:
+Item 1: 8708.70.50.10.90
+Item 2: 8708.80.99.10.90
+Item 3: 8708.99.97.90.90
+
+Box 34 - Country of Origin:
+All Items: CN (China)
+
+Box 35 - Gross Mass (kg): 42,500 KG
+
+Box 36 - Preference Code: 100 (No preference claimed)
+
+Box 37 - Procedure:
+Requested Procedure: 51 (Inward Processing)
+Previous Procedure: 00 (No previous procedure)
+Full Code: 5100
+
+Box 38 - Net Mass (kg):
+Item 1: 18,500 KG
+Item 2: 12,800 KG
+Item 3: 8,200 KG
+Total: 39,500 KG
+
+Box 39 - Quota: Yes - Critical raw materials quota applies
+
+Box 40 - Summary Declaration/Previous Document:
+MRN: 24DE98765432100001 (Entry Summary Declaration)
+T1 Transit: 24DE12345678900001
+
+Box 41 - Supplementary Units:
+Item 1: 4,800 pieces
+Item 2: 3,200 pieces
+Item 3: 2,000 pieces
+
+Box 42 - Item Price:
+Item 1: USD 285,000.00
+Item 2: USD 128,000.00
+Item 3: USD 72,000.00
+
+Box 44 - Additional Information / Documents Produced:
+- N380: Commercial Invoice BAC-INV-2024-892567
+- N270: Packing List BAC-PL-2024-892567
+- N714: Inward Processing Authorization: DE/IP/2024/000892
+        Valid: 01.01.2024 - 31.12.2025
+        Discharge Period: 12 months
+- C019: Certificate of Origin (Non-preferential)
+- Y929: Anti-Dumping Duty exemption claim under IP regime
+- C651: Customs valuation declaration D.V.1
+- N990: TDU authorization for quota goods
+
+*** ANTI-DUMPING DUTY INFORMATION ***
+Commission Regulation (EU) 2024/1234
+Aluminum products from China
+ADD Rate (if applicable outside IP): 30.4%
+ADD Amount (suspended under IP): EUR 0.00
+
+*** QUOTA INFORMATION ***
+Quota Order Number: 09.8765
+Tariff Quota for aluminum products
+Quota Status: ALLOCATED
+Allocation Reference: QA-2024-DE-892567
+
+Box 46 - Statistical Value (EUR):
+Item 1: EUR 263,169.00
+Item 2: EUR 118,195.20
+Item 3: EUR 66,484.80
+Total: EUR 447,849.00
+
+Box 47 - Calculation of Taxes:
+
+ITEM 1 - HS 8708.70.5010:
+Type  | Base        | Rate   | Amount
+A00   | 263,169.00  | 4.5%   | 11,842.61 (Customs duty - SUSPENDED)
+B00   | 263,169.00  | 19.0%  | 50,002.11 (VAT - SUSPENDED)
+Anti-Dumping: SUSPENDED under Inward Processing
+TOTAL ITEM 1 (SUSPENDED): EUR 61,844.72
+
+ITEM 2 - HS 8708.80.9910:
+Type  | Base        | Rate   | Amount
+A00   | 118,195.20  | 3.0%   | 3,545.86 (Customs duty - SUSPENDED)
+B00   | 118,195.20  | 19.0%  | 22,457.09 (VAT - SUSPENDED)
+TOTAL ITEM 2 (SUSPENDED): EUR 26,002.95
+
+ITEM 3 - HS 8708.99.9790:
+Type  | Base        | Rate   | Amount
+A00   | 66,484.80   | 3.5%   | 2,326.97 (Customs duty - SUSPENDED)
+B00   | 66,484.80   | 19.0%  | 12,632.11 (VAT - SUSPENDED)
+TOTAL ITEM 3 (SUSPENDED): EUR 14,959.08
+
+GRAND TOTAL DUTIES (SUSPENDED): EUR 102,806.75
+GUARANTEE AMOUNT REQUIRED: EUR 102,806.75
+
+Box 48 - Deferred Payment:
+Authorization: DE/DPA/2024/000123
+Account: DE89370400440532013000
+
+Box 49 - Identification of Warehouse:
+Inward Processing Premises: DE/IP/WH/892567
+Bayern Automotive Components GmbH
+Production Facility - Garching
+
+Box 50 - Principal:
+BAYERN AUTOMOTIVE COMPONENTS GMBH
+EORI: DE789012345678901
+
+Box 54 - Place and Date / Signature:
+Place: Hamburg
+Date: 20 November 2024
+Signatory: Klaus Schmidt, Customs Manager
+Signature: [SIGNED]
+
+CUSTOMS OFFICE USE:
+
+Release Status: RELEASED FOR INWARD PROCESSING
+Release Date: 20 November 2024
+Release Time: 14:35 CET
+Examination: Documentary check only
+Control Decision: Green channel
+Duty Status: SUSPENDED (IP Regime)
+
+Supervisor: M. Weber
+Stamp: [HAUPTZOLLAMT HAMBURG-HAFEN]
+
+Notes:
+- Discharge declaration required within 12 months
+- Re-export or release to free circulation with duty payment
+- Quota allocation valid for this declaration only

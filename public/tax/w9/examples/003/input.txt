@@ -1,0 +1,245 @@
+Form W-9                                                    (Rev. October 2024)
+Request for Taxpayer Identification Number and Certification
+Department of the Treasury
+Internal Revenue Service
+
+================================================================================
+                    SUBSTITUTE FORM W-9
+              (Meets IRS Requirements per Reg. 31.3406(h)-3)
+================================================================================
+
+Submitted electronically via secure portal
+Timestamp: 2024-12-15T14:32:45Z
+IP Address: 198.51.XXX.XXX
+Submission ID: SUB-2024-W9-789456123
+
+1  Name (as shown on your income tax return). Name is required on this line;
+   do not leave this line blank.
+
+   PACIFIC RIM HOLDINGS TRUST
+   (A DELAWARE STATUTORY TRUST)
+
+2  Business name/disregarded entity name, if different from above
+
+   PACIFIC RIM CAPITAL PARTNERS
+   DBA: PRCP FUND I
+
+3  Check appropriate box for federal tax classification of the person whose
+   name is entered on line 1. Check only one of the following seven boxes.
+
+   [ ] Individual/sole proprietor or single-member LLC
+
+   [ ] C Corporation    [ ] S Corporation    [ ] Partnership
+
+   [X] Trust/estate
+
+   [ ] Limited liability company. Enter the tax classification (C=C corporation,
+       S=S corporation, P=Partnership) > ____
+
+   [ ] Other (see instructions) >
+
+   Additional classification information:
+   - Delaware Statutory Trust (DST) formed under 12 Del. C. Chapter 38
+   - Treated as grantor trust for federal income tax purposes
+   - Multiple grantors (more than one grantor)
+   - Trust agreement dated: March 15, 2024
+   - Trust EIN obtained: April 2, 2024
+
+4  Exemptions (codes apply only to certain entities, not individuals;
+   see instructions on page 3):
+
+   Exempt payee code (if any): 13
+   (Trust exempt from tax under section 664 or described in section 4947)
+
+   Exemption from FATCA reporting code (if any): L
+   (Trust exempt from tax under section 664 or described in section 4947(a)(1))
+
+   Note: This trust qualifies as a Qualified Intermediary (QI) under
+   Rev. Proc. 2022-43 and has a QI Agreement with the IRS.
+   QI-EIN: 98-0123456
+
+5  Address (number, street, and apt. or suite no.)
+
+   c/o PACIFIC RIM FUND ADMINISTRATORS LLC
+   (DELAWARE STATUTORY TRUST SERVICER)
+   500 NORTH BRAND BOULEVARD, SUITE 2000
+
+   City, state, and ZIP code
+   GLENDALE, CA 91203-2349
+
+6  Requester's name and address (optional)
+
+   FIDELITY INSTITUTIONAL ASSET MANAGEMENT
+   TRUST COMPANY
+   245 SUMMER STREET
+   BOSTON, MA 02210
+
+   Requester's Reference: FIAM-TRU-2024-456789
+
+7  List account number(s) here (optional)
+
+   CUSTODY ACCOUNT: PCT-2024-78901234
+   BROKERAGE ACCOUNT: PRCP-567890123
+   INTEREST ACCOUNT: INT-2024-345678
+
+================================================================================
+                    Part I    Taxpayer Identification Number (TIN)
+================================================================================
+
+Enter your TIN in the appropriate box.
+
+Social security number:  __ __-__ __-__ __ __ __
+
+-OR-
+
+Employer identification number: 88-4567890
+
+TIN Matching Program:
+- IRS TIN Match performed: 2024-12-15
+- Match result: SUCCESSFUL
+- Reference: TIN-MATCH-2024-789456
+
+================================================================================
+                    Part II   Certification
+================================================================================
+
+Under penalties of perjury, I certify that:
+
+1. The number shown on this form is my correct taxpayer identification number
+   (or I am waiting for a number to be issued to me); and
+
+2. I am not subject to backup withholding because: (a) I am exempt from backup
+   withholding, or (b) I have not been notified by the Internal Revenue Service
+   (IRS) that I am subject to backup withholding as a result of a failure to
+   report all interest or dividends, or (c) the IRS has notified me that I am
+   no longer subject to backup withholding; and
+
+3. I am a U.S. citizen or other U.S. person (defined below); and
+
+4. The FATCA code(s) entered on this form (if any) indicating that I am exempt
+   from FATCA reporting is correct.
+
+ADDITIONAL CERTIFICATIONS FOR QUALIFIED INTERMEDIARY:
+
+5. Pacific Rim Holdings Trust is a Qualified Intermediary within the meaning
+   of Treasury Regulation 1.1441-1(e)(5) and has entered into a QI Agreement
+   with the IRS (QI-EIN: 98-0123456).
+
+6. The Trust is compliant with Chapter 4 (FATCA) requirements and maintains
+   appropriate documentation of its account holders.
+
+7. The Trust certifies that it is not a "conduit" or "flow-through" entity
+   being used primarily to avoid U.S. tax.
+
+Certification instructions. You must cross out item 2 above if you have been
+notified by the IRS that you are currently subject to backup withholding.
+See What is backup withholding, earlier.
+
+================================================================================
+                    SIGNATURE
+================================================================================
+
+Electronic Signature Certification:
+By typing my name below, I acknowledge that this electronic signature has
+the same legal effect as a handwritten signature.
+
+Signature: /s/ JONATHAN R. MORRISON
+Name (print): JONATHAN R. MORRISON
+Title: TRUSTEE, PACIFIC RIM HOLDINGS TRUST
+
+Date: 12/15/2024
+
+Co-Trustee Acknowledgment (where required by trust agreement):
+Signature: /s/ MARGARET L. CHEN
+Name (print): MARGARET L. CHEN
+Title: CO-TRUSTEE, PACIFIC RIM HOLDINGS TRUST
+
+Date: 12/15/2024
+
+================================================================================
+                    TRUST DOCUMENTATION SUMMARY
+================================================================================
+
+Trust Agreement Reference: PRHT-2024-001
+Date of Trust: March 15, 2024
+State of Formation: Delaware
+Governing Law: Delaware Statutory Trust Act (12 Del. C. Ch. 38)
+
+Trustees:
+1. Jonathan R. Morrison (Individual Trustee)
+   Citizenship: U.S. Citizen
+
+2. Margaret L. Chen (Individual Trustee)
+   Citizenship: U.S. Citizen
+
+3. Pacific Rim Trust Services Inc. (Corporate Trustee)
+   State of Incorporation: Delaware
+   EIN: 84-1234567
+
+Beneficiaries:
+- Multiple accredited investors (Schedule A attached)
+- All beneficiaries are U.S. persons
+- Beneficial ownership registry maintained per BOI requirements
+
+Trust Property:
+- Real estate holdings (DST properties)
+- Securities portfolio
+- Cash equivalents
+
+Tax Treatment:
+- Grantor trust for federal income tax purposes
+- Income, deductions, and credits flow through to grantors
+- Trust files Form 1041 with grantor trust statement
+- Each grantor reports their share on individual returns
+
+================================================================================
+                    BENEFICIAL OWNERSHIP INFORMATION
+================================================================================
+
+Pursuant to the Corporate Transparency Act and FinCEN requirements:
+
+Beneficial Owner Information Report: Filed
+FinCEN ID (if applicable): 456-789-0123
+
+Reporting Company:
+Pacific Rim Holdings Trust is required to file BOI reports as a
+"reporting company" under 31 CFR 1010.380.
+
+Control Persons:
+1. Jonathan R. Morrison - Trustee (substantial control)
+2. Margaret L. Chen - Trustee (substantial control)
+
+25% Beneficial Owners:
+See Schedule A (withheld for privacy - available upon request)
+
+================================================================================
+                    FOREIGN ACCOUNT CONSIDERATIONS
+================================================================================
+
+This trust:
+[X] Does NOT maintain foreign financial accounts
+[X] Is NOT a foreign trust
+[X] Has NO foreign grantors or beneficiaries
+[ ] Has filed FBAR for the reporting period
+[ ] Requires Form 3520/3520-A filing
+
+If any of the above change, an updated W-9 will be provided promptly.
+
+================================================================================
+
+For questions regarding this W-9:
+Trust Administrator: trust.admin@pacificrimholdings.com
+Tax Matters Partner: tax@pacificrimholdings.com
+Phone: (818) 555-7890
+
+================================================================================
+                    INTERNAL USE ONLY
+================================================================================
+
+Received by: Fidelity Institutional Asset Management Trust Company
+Date received: 12/15/2024
+Verified by: [M. Williams]
+Account setup completed: 12/16/2024
+Annual review date: 12/15/2025
+
+Form W-9 (Rev. October 2024)        Department of the Treasury - Internal Revenue Service

@@ -1,0 +1,63 @@
+SLACK EXPORT - #incident-response-20250312
+Exported: 2025-03-12
+
+[2025-03-12 14:32:15 UTC] @pagerduty-bot
+ALERT: Payment API Error Rate > 5% (current: 12.3%)
+Severity: Critical
+Triggered by: prometheus-alerts
+
+[2025-03-12 14:33:01 UTC] @maria.santos
+Acknowledging. I'll take IC role. Looking at dashboards now.
+
+[2025-03-12 14:34:22 UTC] @maria.santos
+Seeing elevated 5xx errors on payment-api. Error rate climbing. Now at 15%.
+Looks like database connection errors in the logs.
+
+[2025-03-12 14:35:45 UTC] @chen.wei
+I'm from the database team, joining to help. What do you need?
+
+[2025-03-12 14:36:12 UTC] @maria.santos
+@chen.wei Can you check connection pool status on payments-db-prod?
+Seeing "connection refused" in payment-api logs.
+
+[2025-03-12 14:38:33 UTC] @chen.wei
+Connection pool exhausted. 0/100 connections available. Something is holding all connections.
+Checking active queries now.
+
+[2025-03-12 14:40:15 UTC] @chen.wei
+Found it. There's a long-running analytics query from the BI tool that started at 14:25. It's blocking and creating a connection leak.
+
+[2025-03-12 14:41:02 UTC] @maria.santos
+@chen.wei Can we kill that query? Customer impact is significant.
+
+[2025-03-12 14:41:45 UTC] @chen.wei
+Killing it now. Will also need to restart the connection pool.
+
+[2025-03-12 14:42:30 UTC] @chen.wei
+Query terminated. Restarting pgbouncer.
+
+[2025-03-12 14:44:18 UTC] @chen.wei
+pgbouncer restarted. Connections recovering.
+
+[2025-03-12 14:46:55 UTC] @maria.santos
+Error rate dropping. Down to 3%. APIs recovering.
+
+[2025-03-12 14:52:00 UTC] @pagerduty-bot
+RESOLVED: Payment API Error Rate normalized (current: 0.4%)
+
+[2025-03-12 14:53:12 UTC] @maria.santos
+Incident resolved. Total duration approximately 20 minutes.
+
+Customer Impact Summary:
+- Estimated 2,500 failed payment attempts
+- Support team received ~150 customer tickets
+- Error affected all payment methods (credit card, PayPal, bank transfer)
+
+[2025-03-12 14:55:00 UTC] @maria.santos
+Follow-up items:
+1. Add connection pool monitoring alert
+2. Implement query timeout for BI tool connections
+3. Schedule post-incident review for tomorrow
+4. Update runbook for database connection issues
+
+Closing the incident. Post-mortem doc will be created by EOD.

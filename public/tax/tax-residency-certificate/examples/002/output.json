@@ -1,0 +1,75 @@
+{
+  "document_type": "tax_residency_certificate",
+  "certificate_type": "individual",
+  "certificate_details": {
+    "certificate_number": "IRAS-TRC-2024-SG-098765",
+    "issue_date": "2024-02-05",
+    "valid_from": "2023-01-01",
+    "valid_to": "2023-12-31",
+    "tax_year": "Year of Assessment 2024 (Basis Year 2023)",
+    "purpose": "Treaty claim"
+  },
+  "issuing_authority": {
+    "country": "Singapore",
+    "country_code": "SG",
+    "authority_name": "Inland Revenue Authority of Singapore",
+    "authority_address": "55 Newton Road, Revenue House, Singapore 307987",
+    "contact": "+65 6351 2044",
+    "signatory_name": "",
+    "signatory_title": "For Comptroller of Income Tax"
+  },
+  "taxpayer_individual": {
+    "full_name": "TAN WEI MING",
+    "date_of_birth": "1985-03-15",
+    "place_of_birth": "",
+    "nationality": "Singaporean",
+    "passport_number": "S8512345A",
+    "tax_id": "S8512345A",
+    "tax_id_type": "NRIC",
+    "address": {
+      "street": "Block 123 Toa Payoh Lorong 1 #08-456",
+      "city": "Singapore",
+      "state_province": "",
+      "postal_code": "310123",
+      "country": "Singapore"
+    }
+  },
+  "taxpayer_entity": {},
+  "residency_status": {
+    "is_resident": true,
+    "residency_basis": "183-day rule",
+    "residency_start_date": "",
+    "residency_articles": "Section 2(1) of the Income Tax Act (Cap. 134)"
+  },
+  "treaty_information": {
+    "treaty_country": "United States of America",
+    "treaty_reference": "Agreement between the Government of the Republic of Singapore and the Government of the United States of America for the Avoidance of Double Taxation",
+    "treaty_articles": "",
+    "income_types_covered": ["interest", "dividends"],
+    "reduced_rate_claimed": ""
+  },
+  "certification_text": {
+    "full_text": "Is a TAX RESIDENT of Singapore for the Year of Assessment 2024 (Basis Year 2023: 1 January 2023 to 31 December 2023). Is liable to tax in Singapore by reason of his domicile, residence, place of management or any other criterion of a similar nature.",
+    "key_statements": [
+      "Tax resident of Singapore for YA 2024",
+      "Liable to tax in Singapore by reason of domicile and residence",
+      "Satisfies 183-day physical presence test",
+      "For claiming treaty benefits with United States"
+    ]
+  },
+  "authentication": {
+    "signature_present": true,
+    "official_stamp_present": true,
+    "apostille": false,
+    "apostille_details": "",
+    "notarization": false,
+    "embassy_attestation": false
+  },
+  "validation": {
+    "certificate_valid": true,
+    "within_validity_period": true,
+    "all_required_fields_present": true,
+    "tax_id_format_valid": true,
+    "notes": []
+  }
+}

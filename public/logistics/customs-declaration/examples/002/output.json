@@ -1,0 +1,217 @@
+{
+  "document_type": "customs_declaration",
+  "declaration_type": "import",
+  "form_type": "SAD",
+  "declaration_number": "DE/2024/DEHAM/0892451",
+  "declaration_date": "2024-10-05",
+
+  "customs_office": {
+    "entry_port": "Hamburg Port, Terminal Altenwerder",
+    "customs_office_code": "DE004300",
+    "district_port": "Hamburg-Hafen",
+    "country": "Germany"
+  },
+
+  "importer_exporter": {
+    "name": "MODESTYLE FASHION GMBH",
+    "address": "Spaldingstrasse 210, 20097 Hamburg, Germany",
+    "country": "Germany",
+    "importer_number": null,
+    "eori_number": "DE987654321000",
+    "ein_ssn": null,
+    "bond_number": null,
+    "bond_type": null
+  },
+
+  "consignee": {
+    "name": "MODESTYLE FASHION GMBH",
+    "address": "Spaldingstrasse 210, 20097 Hamburg, Germany",
+    "id_number": "DE298765432"
+  },
+
+  "exporter_manufacturer": {
+    "name": "SUNRISE TEXTILES PVT LTD",
+    "address": "Plot 45, MIDC Industrial Area, Bhiwandi, Maharashtra 421302",
+    "country": "India",
+    "mid": null
+  },
+
+  "broker_agent": {
+    "name": "HAMBURG PORT CUSTOMS AGENCY GMBH",
+    "license_number": null,
+    "address": "Am Sandtorkai 50, 20457 Hamburg, Germany",
+    "phone": "+49 40 3789 5500",
+    "reference": null
+  },
+
+  "transport_info": {
+    "mode_of_transport": "Sea",
+    "carrier_code": "MAEU",
+    "vessel_aircraft": "MAERSK COPENHAGEN",
+    "voyage_flight": null,
+    "bill_of_lading": "MAEU245678901",
+    "master_bill": "MAEU245678901",
+    "house_bill": null,
+    "export_date": null,
+    "import_date": "2024-10-05",
+    "arrival_date": "2024-10-05"
+  },
+
+  "countries": {
+    "country_of_origin": "India",
+    "country_of_export": "India",
+    "country_of_destination": "Germany"
+  },
+
+  "line_items": [
+    {
+      "line_number": "1",
+      "description": "LADIES GARMENTS - COTTON (Dresses, Blouses, Skirts)",
+      "hs_code": "6204.42.0000",
+      "tariff_description": "Women's or girls' dresses of cotton",
+      "country_of_origin": "IN",
+      "quantity_1": 1850,
+      "uom_1": "CARTONS",
+      "quantity_2": null,
+      "uom_2": null,
+      "gross_weight": 8250,
+      "net_weight": 7450,
+      "entered_value": 285000.00,
+      "currency": "EUR",
+      "duty_rate": "12.0%",
+      "duty_amount": 34200.00,
+      "preference_code": null,
+      "preference_claimed": "GSP",
+      "anti_dumping": false,
+      "ad_rate": null,
+      "countervailing": false,
+      "cvd_rate": null,
+      "quota_category": null
+    },
+    {
+      "line_number": "2",
+      "description": "Women's or girls' blouses of cotton",
+      "hs_code": "6206.30.0000",
+      "tariff_description": "Women's or girls' blouses of cotton",
+      "country_of_origin": "IN",
+      "quantity_1": null,
+      "uom_1": null,
+      "quantity_2": null,
+      "uom_2": null,
+      "gross_weight": 3150,
+      "net_weight": 2850,
+      "entered_value": 165000.00,
+      "currency": "EUR",
+      "duty_rate": "12.0%",
+      "duty_amount": 19800.00,
+      "preference_code": null,
+      "preference_claimed": "GSP",
+      "anti_dumping": false,
+      "ad_rate": null,
+      "countervailing": false,
+      "cvd_rate": null,
+      "quota_category": null
+    }
+  ],
+
+  "value_info": {
+    "transaction_value": 485750.00,
+    "currency": "USD",
+    "exchange_rate": null,
+    "additions": {
+      "packing_costs": null,
+      "selling_commission": null,
+      "assists": null,
+      "royalties": null,
+      "proceeds": null
+    },
+    "deductions": {
+      "freight_after_import": null,
+      "insurance_after_import": null,
+      "duties_taxes": null
+    },
+    "total_customs_value": 450000.00
+  },
+
+  "duties_taxes": {
+    "total_duty": 54000.00,
+    "total_mpf": null,
+    "total_hmf": null,
+    "total_taxes": 95760.00,
+    "total_ad_cvd": 0.00,
+    "total_other_fees": 0.00,
+    "grand_total": 149760.00
+  },
+
+  "eu_sad_specific": {
+    "box_1_declaration_type": "IM",
+    "box_2_consignor": "SUNRISE TEXTILES PVT LTD, Plot 45, MIDC Industrial Area, Bhiwandi, Maharashtra 421302, India",
+    "box_8_consignee": "MODESTYLE FASHION GMBH, Spaldingstrasse 210, 20097 Hamburg, Germany",
+    "box_14_declarant": "HAMBURG PORT CUSTOMS AGENCY GMBH - Direct Representation",
+    "box_15_country_dispatch": "India (IN)",
+    "box_17_country_destination": "Germany (DE)",
+    "box_20_delivery_terms": "CIF HAMBURG",
+    "box_22_currency_total": "USD 485,750.00",
+    "box_25_mode_transport": "1 - Sea transport",
+    "box_33_commodity_code": "6204.42.0000, 6206.30.0000",
+    "box_37_procedure": "4000",
+    "box_44_additional_info": "Commercial Invoice: MS-INV-2024-08921, Packing List: MS-PL-2024-08921, Bill of Lading: MAEU245678901, Certificate of Origin: GSP Form A No. 567892, REACH Declaration: Compliant",
+    "box_47_duties": "Total Duty EUR 54,000.00 + VAT EUR 95,760.00 = EUR 149,760.00"
+  },
+
+  "us_cbp_specific": null,
+
+  "licenses_permits": {
+    "import_license": null,
+    "export_license": null,
+    "license_type": null,
+    "fda_registration": null,
+    "usda_permit": null,
+    "epa_certification": null,
+    "fcc_certification": null,
+    "other_permits": ["REACH Declaration"]
+  },
+
+  "container_info": [
+    {
+      "container_number": "MRKU8745632",
+      "seal_number": "IND2024-5567",
+      "size_type": null
+    },
+    {
+      "container_number": "MRKU8745633",
+      "seal_number": "IND2024-5568",
+      "size_type": null
+    }
+  ],
+
+  "payment_info": {
+    "payment_method": "Deferred Payment",
+    "payment_date": null,
+    "payment_reference": "GTD-2024-DEHAM-789",
+    "payer_id": "DE89370400440532013000"
+  },
+
+  "declarations_certifications": {
+    "nafta_usmca_certificate": false,
+    "certificate_origin": true,
+    "origin_declaration_text": "GSP Form A No. 567892",
+    "signature": "Maria Schmidt, Licensed Customs Agent",
+    "date_signed": "2024-10-05"
+  },
+
+  "status": {
+    "declaration_status": "Accepted",
+    "release_date": "2024-10-06",
+    "liquidation_date": null,
+    "exam_required": false,
+    "hold_reason": null
+  },
+
+  "validation": {
+    "all_fields_complete": true,
+    "hs_codes_valid": true,
+    "values_consistent": true,
+    "duties_calculated": true
+  }
+}

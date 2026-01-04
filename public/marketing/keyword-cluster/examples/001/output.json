@@ -1,0 +1,120 @@
+{
+  "clusters": [
+    {
+      "name": "Project Management Software - Core",
+      "keywords": [
+        "project management software",
+        "best project management tools 2025",
+        "project management app",
+        "free project management software",
+        "project management for small business",
+        "enterprise project management software",
+        "project management software comparison",
+        "project management software pricing"
+      ],
+      "intent": "commercial",
+      "volume": 145000,
+      "difficulty_avg": 72,
+      "pillar_potential": true
+    },
+    {
+      "name": "Agile and Scrum Methodology",
+      "keywords": [
+        "agile project management",
+        "scrum project management tool",
+        "kanban board software",
+        "what is agile methodology",
+        "scrum vs kanban",
+        "project management methodology"
+      ],
+      "intent": "informational",
+      "volume": 68000,
+      "difficulty_avg": 58,
+      "pillar_potential": true
+    },
+    {
+      "name": "Competitor Comparisons",
+      "keywords": [
+        "asana vs monday",
+        "trello alternatives",
+        "jira for small teams",
+        "clickup review"
+      ],
+      "intent": "commercial",
+      "volume": 52000,
+      "difficulty_avg": 65,
+      "pillar_potential": false
+    },
+    {
+      "name": "Project Planning Tools",
+      "keywords": [
+        "project timeline software",
+        "gantt chart maker",
+        "project scheduling tool",
+        "project tracking dashboard",
+        "task management app"
+      ],
+      "intent": "transactional",
+      "volume": 41000,
+      "difficulty_avg": 55,
+      "pillar_potential": false
+    },
+    {
+      "name": "Project Management Education",
+      "keywords": [
+        "how to manage projects effectively",
+        "project management best practices",
+        "project management certification",
+        "pmp certification requirements",
+        "project management courses online"
+      ],
+      "intent": "informational",
+      "volume": 38000,
+      "difficulty_avg": 45,
+      "pillar_potential": true
+    },
+    {
+      "name": "Career and Salary",
+      "keywords": [
+        "project manager salary",
+        "how to become a project manager",
+        "project management ROI"
+      ],
+      "intent": "informational",
+      "volume": 29000,
+      "difficulty_avg": 42,
+      "pillar_potential": false
+    },
+    {
+      "name": "Team and Resource Management",
+      "keywords": [
+        "resource management software",
+        "team collaboration tools",
+        "workflow automation tools",
+        "project portfolio management"
+      ],
+      "intent": "commercial",
+      "volume": 35000,
+      "difficulty_avg": 61,
+      "pillar_potential": false
+    }
+  ],
+  "total_keywords": 35,
+  "total_clusters": 7,
+  "primary_cluster": "Project Management Software - Core",
+  "pillar_opportunities": [
+    "Ultimate Guide to Project Management Software in 2025",
+    "Agile vs Waterfall: Complete Methodology Comparison",
+    "Project Management Career Path: Certifications and Skills"
+  ],
+  "cannibalization_risks": [
+    {
+      "keyword": "project management methodology",
+      "clusters": ["Agile and Scrum Methodology", "Project Management Education"],
+      "recommendation": "Consolidate under educational content with methodology focus"
+    }
+  ],
+  "source": "Ahrefs",
+  "analysis_date": "2025-02-15T00:00:00Z",
+  "document_type": "keyword_cluster_analysis"
+}

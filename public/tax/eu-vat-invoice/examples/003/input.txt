@@ -1,0 +1,157 @@
+CREDIT NOTE / GUTSCHRIFT / NOTE DE CREDIT
+No: CN-2024-ES-00234
+Original Invoice Reference: INV-2024-ES-01567
+
+Date: 28 November 2024
+Original Invoice Date: 15 September 2024
+
+SUPPLIER / LIEFERANT / FOURNISSEUR:
+Tecnologia Avanzada S.L.
+Calle de Serrano 45, Planta 8
+28001 Madrid
+Espana
+
+NIF-IVA / VAT: ES-B12345678
+Registro Mercantil de Madrid: Tomo 12345, Folio 67, Hoja M-123456
+EORI: ESXXXXXXX123456789
+
+CUSTOMER / KUNDE / CLIENT:
+Nordic Solutions AB
+Storgatan 15
+SE-111 29 Stockholm
+Sweden
+
+VAT: SE556677889901
+Org.nr: 556677-8899
+Customer Reference: PO-2024-NS-4567
+
+CREDIT NOTE DETAILS / GUTSCHRIFTDETAILS:
+================================================================================
+
+This credit note is issued to partially reverse Invoice INV-2024-ES-01567
+due to:
+1. Goods returned (defective units)
+2. Retroactive discount applied per framework agreement
+3. Price adjustment for currency fluctuation clause
+
+ORIGINAL INVOICE SUMMARY:
+-------------------------
+Original Invoice Total (excl. VAT): EUR 156,750.00
+VAT 0% (Intra-community): EUR 0.00
+Original Invoice Total (incl. VAT): EUR 156,750.00
+
+CREDIT ADJUSTMENTS:
+================================================================================
+Pos  Description                          Qty    Unit     Prix/Unit    Amount
+================================================================================
+
+1    Industrial Control Units Model X500   -15   units    EUR 2,500.00  EUR -37,500.00
+     (Returned - manufacturing defect)
+     Original delivery: 15 Sep 2024
+     Return authorization: RMA-2024-789
+     HS Code: 8537.10.99
+     Country of Origin: Spain
+
+2    Software License Package Premium       -3   lic      EUR 8,500.00  EUR -25,500.00
+     (Downgrade to Standard per customer request)
+     License period: 12 months
+     Original activation: 20 Sep 2024
+     Service code: 8523.49.45
+
+3    Retroactive Volume Discount (5%)       1    adj      EUR -4,687.50 EUR -4,687.50
+     (Per Framework Agreement FA-2023-NS-001
+      Annual volume threshold exceeded)
+     Applies to remaining goods from
+     original invoice
+
+4    Currency Adjustment (EUR/SEK clause)   1    adj      EUR -2,450.00 EUR -2,450.00
+     (Per contract Section 8.3)
+     Reference rate at invoice: 11.45
+     Rate at adjustment date: 11.68
+     Difference applied to hardware only
+
+================================================================================
+SUBTOTAL CREDIT (excl. VAT):                              EUR -70,137.50
+================================================================================
+
+VAT SUMMARY / MEHRWERTSTEUER / TVA:
+================================================================================
+Tax Base            Rate        VAT Amount      Reason/Reference
+================================================================================
+EUR -70,137.50      0%          EUR 0.00        Intra-community supply
+                                                (Reversed credit)
+                                                Article 138 VAT Directive
+                                                2006/112/EC
+================================================================================
+
+TOTALS / SUMMEN / TOTAUX:
+================================================================================
+Subtotal Credit (excl. VAT):                              EUR -70,137.50
+Total VAT:                                                EUR 0.00
+TOTAL CREDIT (incl. VAT):                                 EUR -70,137.50
+================================================================================
+
+Net Amount Due to Customer:                               EUR 70,137.50
+
+REVERSE CHARGE NOTICE:
+This credit note relates to an intra-community supply. The reverse
+charge mechanism applies. The customer (Nordic Solutions AB) is
+responsible for accounting for Swedish VAT on the original supply.
+This credit reduces the taxable base for reverse charge purposes.
+
+Referencia: Articulo 138 de la Directiva 2006/112/CE
+Reference: Article 138 of VAT Directive 2006/112/EC
+Hinweis: Artikel 138 der Mehrwertsteuersystemrichtlinie 2006/112/EG
+
+VIES VALIDATION:
+Supplier VAT (ES-B12345678): VALID as of 28 Nov 2024
+Customer VAT (SE556677889901): VALID as of 28 Nov 2024
+
+TRANSPORT/DELIVERY REFERENCE (Original):
+CMR Consignment Note: CMR-2024-ES-SE-4567
+Incoterms: DAP Stockholm
+Proof of dispatch: Yes (signed CMR available)
+
+SETTLEMENT INSTRUCTIONS:
+================================================================================
+This credit will be offset against outstanding invoice INV-2024-ES-02345.
+Remaining credit balance: EUR 23,456.78 to be paid via bank transfer.
+
+SEPA Payment Details:
+IBAN: ES91 2100 0418 4502 0005 1332
+BIC: CAIXESBBXXX
+Bank: CaixaBank S.A.
+Payment Reference: CN-2024-ES-00234-NS
+
+Payment Due: 28 December 2024 (30 days from credit note date)
+================================================================================
+
+FRAMEWORK AGREEMENT REFERENCE:
+Agreement: FA-2023-NS-001
+Valid: 01 January 2023 - 31 December 2025
+Volume tier achieved: Tier 3 (>EUR 500,000 annual)
+Discount applicable: 5% retroactive on all 2024 purchases
+
+WARRANTY INFORMATION:
+Returned goods (Item 1) are covered under manufacturer's warranty.
+Replacement units shipped under separate invoice INV-2024-ES-02456.
+
+AUTHORIZED SIGNATURES:
+================================================================================
+For Tecnologia Avanzada S.L.:          For Nordic Solutions AB:
+
+[Signed] Maria Garcia Fernandez        [Acknowledged] Erik Lindqvist
+Director Comercial                      Procurement Manager
+Date: 28 November 2024                  Date: 02 December 2024
+================================================================================
+
+This credit note complies with:
+- Spanish VAT Law (Ley 37/1992)
+- EU VAT Directive 2006/112/EC
+- Swedish VAT Act (Mervardesskattlag 1994:200)
+
+For queries:
+facturacion@tecnologia-avanzada.es
++34 91 555 1234
+
+Credit Note CN-2024-ES-00234          www.tecnologia-avanzada.es

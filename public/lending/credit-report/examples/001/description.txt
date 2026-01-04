@@ -1,0 +1,1 @@
+Tri-merge credit report showing consumer credit history and employment record. Demonstrates extraction of credit score data, trade lines, and credit profile for underwriting assessment.

@@ -1,0 +1,338 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.1004-urar
+  displayName: Uniform Residential Appraisal Report (Form 1004)
+  version: 1.0.0
+  description: 'Extract property appraisal data from Fannie Mae Form 1004 (URAR). Captures property details, comparable sales, adjustments, and final value opinion.'
+  tags:
+  - lending
+  - mortgage
+  - '1004'
+  - urar
+  - appraisal
+  - property-valuation
+  - fannie-mae
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract all information from Uniform Residential Appraisal Report (Form 1004/URAR).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1004 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The Uniform Residential Appraisal Report (URAR) is the standard appraisal form
+    for single-family residential properties (1-4 units).
+
+    Key sections:
+    - Subject property identification
+    - Neighborhood analysis
+    - Site description
+    - Improvements description
+    - Sales comparison approach
+    - Reconciliation and final value
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1004_urar",
+      "appraisal_info": {
+        "file_number": "Lender file/case number",
+        "appraiser_file_number": "Appraiser's file number",
+        "effective_date": "YYYY-MM-DD",
+        "report_date": "YYYY-MM-DD"
+      },
+
+      "subject_property": {
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "county": "County"
+        },
+        "legal_description": "Legal description",
+        "assessor_parcel": "APN/Tax ID",
+        "tax_year": "Tax year",
+        "real_estate_taxes": "Annual taxes",
+        "neighborhood_name": "Neighborhood",
+        "map_reference": "Map reference",
+        "census_tract": "Census tract"
+      },
+
+      "borrower_lender": {
+        "borrower": "Borrower name",
+        "owner_of_public_record": "Current owner",
+        "lender_client": "Lender/Client name",
+        "lender_address": "Lender address"
+      },
+
+      "assignment_info": {
+        "property_rights_appraised": "fee_simple/leasehold/other",
+        "assignment_type": "purchase/refinance/other",
+        "is_subject_to": "Subject to completion/repairs",
+        "contract_price": "Sales price if purchase",
+        "contract_date": "Contract date",
+        "seller_concessions": "Seller concessions amount"
+      },
+
+      "neighborhood": {
+        "location": "urban/suburban/rural",
+        "built_up": "over_75/25_75/under_25",
+        "growth": "rapid/stable/slow",
+        "property_values": "increasing/stable/declining",
+        "demand_supply": "shortage/in_balance/over_supply",
+        "marketing_time": "under_3_months/3_6_months/over_6_months",
+        "one_unit_housing_trends": {
+          "price_low": "Low price",
+          "price_high": "High price",
+          "price_predominant": "Predominant price",
+          "age_low": "Low age",
+          "age_high": "High age",
+          "age_predominant": "Predominant age"
+        },
+        "present_land_use": {
+          "one_unit": "Percentage",
+          "two_four_unit": "Percentage",
+          "multi_family": "Percentage",
+          "commercial": "Percentage",
+          "other": "Percentage"
+        },
+        "neighborhood_boundaries": "Description of boundaries",
+        "neighborhood_description": "Narrative description"
+      },
+
+      "site": {
+        "dimensions": "Lot dimensions",
+        "area_sq_ft": "Lot area in sq ft",
+        "area_acres": "Lot area in acres",
+        "shape": "rectangular/irregular/other",
+        "view": "View description",
+        "zoning": "Zoning classification",
+        "zoning_description": "Zoning description",
+        "zoning_compliance": "legal/legal_nonconforming/illegal",
+        "highest_best_use": "present_use/other",
+        "utilities": {
+          "electricity": "public/other",
+          "gas": "public/none/other",
+          "water": "public/private/other",
+          "sewer": "public/private/septic"
+        },
+        "off_site_improvements": {
+          "street": "public/private",
+          "surface": "asphalt/concrete/gravel",
+          "alley": "public/private/none"
+        },
+        "fema_flood": {
+          "zone": "Flood zone",
+          "panel_number": "Map panel number",
+          "map_date": "Map effective date"
+        }
+      },
+
+      "improvements": {
+        "general": {
+          "units": "Number of units",
+          "stories": "Number of stories",
+          "type": "detached/attached/semi_detached",
+          "design_style": "Architectural style",
+          "existing_proposed": "existing/proposed/under_construction",
+          "age_years": "Actual age",
+          "effective_age": "Effective age"
+        },
+        "foundation": {
+          "type": "full_basement/crawl_space/slab/other",
+          "basement_sqft": "Basement sq ft",
+          "basement_finished": "Finished sq ft",
+          "basement_ceiling": "Ceiling type",
+          "sump_pump": true/false,
+          "dampness": true/false,
+          "settlement": true/false,
+          "infestation": true/false
+        },
+        "exterior": {
+          "walls": "Material type",
+          "roof_surface": "Roof material",
+          "gutters": "Gutter type",
+          "windows": "Window type",
+          "screens": true/false,
+          "storm_sash": true/false,
+          "manufactured_house": true/false
+        },
+        "interior": {
+          "floors": "Floor materials",
+          "walls": "Wall materials",
+          "trim_finish": "Trim type",
+          "bath_floor": "Bath floor material",
+          "bath_wainscot": "Wainscot material"
+        },
+        "heating_cooling": {
+          "fuel": "gas/electric/oil/other",
+          "type": "forced_air/hot_water/radiant/other",
+          "central_ac": true/false
+        },
+        "amenities": {
+          "fireplace_count": "Number of fireplaces",
+          "patio_deck": "Patio/deck description",
+          "pool": true/false,
+          "fence": "Fence description",
+          "other": "Other amenities"
+        },
+        "car_storage": {
+          "type": "garage/carport/none",
+          "count": "Number of spaces",
+          "attached_detached": "attached/detached/built_in"
+        },
+        "room_count": {
+          "above_grade": {
+            "total_rooms": "Total rooms",
+            "bedrooms": "Bedrooms",
+            "bathrooms": "Full baths",
+            "half_baths": "Half baths",
+            "gross_living_area": "GLA sq ft"
+          },
+          "below_grade": {
+            "total_rooms": "Basement rooms",
+            "bedrooms": "Basement bedrooms",
+            "bathrooms": "Basement baths",
+            "finished_sqft": "Finished sq ft"
+          }
+        }
+      },
+
+      "sales_comparison": {
+        "comparable_1": {
+          "address": "Address",
+          "proximity": "Distance from subject",
+          "sale_price": "Sale price",
+          "price_per_sqft": "Price per sq ft",
+          "data_source": "MLS/public records",
+          "verification_source": "Verification",
+          "sale_date": "YYYY-MM-DD",
+          "adjustments": {
+            "sale_concessions": "Adjustment amount",
+            "financing_concessions": "Adjustment",
+            "date_of_sale": "Adjustment",
+            "location": "Adjustment",
+            "site": "Adjustment",
+            "view": "Adjustment",
+            "design_style": "Adjustment",
+            "quality": "Adjustment",
+            "age": "Adjustment",
+            "condition": "Adjustment",
+            "above_grade_room_count": "Adjustment",
+            "gross_living_area": "Adjustment",
+            "basement_finished": "Adjustment",
+            "functional_utility": "Adjustment",
+            "heating_cooling": "Adjustment",
+            "garage_carport": "Adjustment",
+            "porch_patio_deck": "Adjustment",
+            "net_adjustment": "Total net",
+            "gross_adjustment": "Total gross"
+          },
+          "adjusted_sale_price": "Adjusted price"
+        },
+        "comparable_2": {},
+        "comparable_3": {}
+      },
+
+      "reconciliation": {
+        "indicated_value_sales_comparison": "Sales comparison value",
+        "indicated_value_cost_approach": "Cost approach value",
+        "indicated_value_income_approach": "Income approach value",
+        "final_opinion_of_value": "Final appraised value",
+        "reconciliation_comments": "Appraiser comments"
+      },
+
+      "appraiser": {
+        "name": "Appraiser name",
+        "company": "Company name",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email",
+        "state_license": "License number",
+        "state": "State",
+        "expiration": "License expiration",
+        "signature_date": "YYYY-MM-DD",
+        "supervisory_appraiser": "Supervisor name if trainee"
+      },
+
+      "validation": {
+        "all_sections_complete": true/false,
+        "comps_within_guidelines": true/false,
+        "adjustments_supported": true/false,
+        "value_conclusion_supported": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    ADJUSTMENT GUIDELINES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Fannie Mae guidelines for adjustments:
+    - Net adjustments: Typically ≤ 15% of comparable sale price
+    - Gross adjustments: Typically ≤ 25% of comparable sale price
+    - Single line item: Typically ≤ 10%
+    - Larger adjustments require explanation
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1004 URAR appraisals
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - appraisal_processing
+  - property_valuation
+  - comparable_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+    overlap_chars: 300
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

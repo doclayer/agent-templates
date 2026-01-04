@@ -1,0 +1,317 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.de-umsatzsteuer
+  displayName: German Umsatzsteuer (VAT) Extractor
+  version: 1.0.0
+  description: 'Extract German VAT (Umsatzsteuer) information from UStVA declarations, invoices, and tax documents. Supports monthly/quarterly returns and annual declarations for Finanzamt compliance.'
+  tags:
+  - tax
+  - vat
+  - umsatzsteuer
+  - germany
+  - de
+  - finanzamt
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract German Umsatzsteuer (VAT) information from tax declarations and invoices.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    GERMAN VAT (UMSATZSTEUER) OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    German VAT is administered by local Finanzämter and reported via ELSTER.
+
+    Tax rates:
+    - 19% standard rate (Regelsteuersatz)
+    - 7% reduced rate (ermäßigter Steuersatz) - food, books, public transport
+    - 0% for exports and intra-EU supplies
+
+    Filing periods:
+    - Monthly: Businesses with prior year VAT liability > €7,500
+    - Quarterly: Businesses with liability €1,000 - €7,500
+    - Annual only: Liability < €1,000
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "de_umsatzsteuer",
+      "form_type": "UStVA/UStE/Invoice",
+      "period": {
+        "year": "YYYY",
+        "period_type": "monthly/quarterly/annual",
+        "period_number": "Month (1-12) or Quarter (1-4)",
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD"
+      },
+
+      "business": {
+        "name": "Company name",
+        "address": {
+          "street": "Straße und Hausnummer",
+          "plz": "Postleitzahl (5 digits)",
+          "city": "Stadt",
+          "country": "Deutschland"
+        },
+        "steuernummer": "Steuernummer (format varies by Bundesland)",
+        "ust_id": "USt-IdNr. (DE + 9 digits)",
+        "finanzamt": "Zuständiges Finanzamt"
+      },
+
+      "umsatzsteuer_voranmeldung": {
+        "kz_81_steuerpflichtige_umsaetze_19": "Steuerpflichtige Umsätze 19%",
+        "kz_86_steuerpflichtige_umsaetze_7": "Steuerpflichtige Umsätze 7%",
+        "kz_35_steuerpflichtige_umsaetze_andere": "Andere Steuersätze",
+        "kz_77_steuerfreie_umsaetze_inland": "Steuerfreie Umsätze Inland",
+        "kz_41_innergemeinschaftliche_lieferungen": "Innergemeinschaftliche Lieferungen",
+        "kz_44_innergemeinschaftlicher_dreiecksgeschaeft": "Dreiecksgeschäfte",
+        "kz_49_nicht_steuerbare_ausfuhrlieferungen": "Ausfuhrlieferungen",
+        "kz_43_lieferungen_neuer_fahrzeuge": "Lieferungen neuer Fahrzeuge",
+        "kz_89_innergemeinschaftliche_erwerbe_19": "Innergemeinschaftliche Erwerbe 19%",
+        "kz_93_innergemeinschaftliche_erwerbe_7": "Innergemeinschaftliche Erwerbe 7%",
+        "kz_91_innergemeinschaftliche_erwerbe_neue_fahrzeuge": "Erwerbe neuer Fahrzeuge",
+        "kz_66_vorsteuer_abziehbar": "Vorsteuer aus Rechnungen",
+        "kz_61_vorsteuer_einfuhr": "Einfuhrumsatzsteuer",
+        "kz_62_vorsteuer_innergemeinschaftlich": "Vorsteuer innergemeinschaftlicher Erwerb",
+        "kz_63_vorsteuer_13b": "Vorsteuer § 13b UStG",
+        "kz_64_vorsteuer_berichtigung": "Vorsteuerberichtigung",
+        "kz_65_vorsteuer_gesamt": "Vorsteuer gesamt",
+        "kz_66_umsatzsteuer_vorauszahlung": "Umsatzsteuer-Vorauszahlung",
+        "kz_83_verbleibende_umsatzsteuer": "Verbleibende Umsatzsteuer"
+      },
+
+      "calculated_tax": {
+        "output_tax_19": "Umsatzsteuer 19%",
+        "output_tax_7": "Umsatzsteuer 7%",
+        "output_tax_other": "Sonstige Umsatzsteuer",
+        "total_output_tax": "Gesamte Umsatzsteuer",
+        "input_tax_deductible": "Abziehbare Vorsteuer",
+        "input_tax_import": "Einfuhrumsatzsteuer",
+        "total_input_tax": "Gesamte Vorsteuer",
+        "net_vat_payable": "Zahllast/Erstattung"
+      },
+
+      "reverse_charge": {
+        "kz_46_leistungsempfaenger_steuerschuldner": "§ 13b - Leistungsempfänger als Steuerschuldner",
+        "kz_47_leistungsempfaenger_19": "Steuerpflichtige Umsätze § 13b 19%",
+        "kz_73_leistungsempfaenger_7": "Steuerpflichtige Umsätze § 13b 7%"
+      },
+
+      "special_cases": {
+        "kleinunternehmer": true/false,
+        "kleinunternehmer_reference": "§ 19 UStG if applicable",
+        "ist_versteuerung": true/false,
+        "dauerfristverlaengerung": true/false,
+        "dauerfristverlaengerung_1_11": "1/11 Sondervorauszahlung"
+      },
+
+      "elster_info": {
+        "transfer_ticket": "ELSTER transfer ticket",
+        "submission_timestamp": "Übermittlungszeitpunkt",
+        "telenummer": "Telenummer"
+      },
+
+      "validation": {
+        "ust_id_format_valid": true/false,
+        "steuernummer_format_valid": true/false,
+        "calculations_correct": true/false,
+        "all_required_fields_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    STEUERNUMMER FORMATS BY BUNDESLAND:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Format varies by federal state (Bundesland):
+    - Bayern: 123/456/78901
+    - Berlin: 12/345/67890
+    - Brandenburg: 123/456/78901
+    - Hamburg: 12/345/67890
+    - Nordrhein-Westfalen: 123/4567/8901
+
+    ELSTER uses unified 13-digit format: FFBBBUUUUUPPPP
+    - FF = Finanzamt number
+    - BBB = Bezirk
+    - UUUUUP = Personal number
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UST-ID FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    DE + 9 digits (e.g., DE123456789)
+    - Required for EU intra-community trade
+    - Different from Steuernummer
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    KENNZAHLEN (KZ) - KEY FIELD CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Sales/Output:
+    - KZ 81: Taxable sales at 19%
+    - KZ 86: Taxable sales at 7%
+    - KZ 35: Taxable sales at other rates
+    - KZ 41: Intra-community supplies (tax-free)
+    - KZ 49: Exports (tax-free)
+
+    Purchases/Input:
+    - KZ 66: Input VAT from invoices
+    - KZ 61: Import VAT
+    - KZ 62: Input VAT from intra-community acquisitions
+
+    Reverse Charge (§ 13b):
+    - KZ 46: Services where recipient is liable
+    - KZ 47: Amount at 19%
+    - KZ 73: Amount at 7%
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    KLEINUNTERNEHMER (SMALL BUSINESS EXEMPTION):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    § 19 UStG exemption if:
+    - Prior year revenue ≤ €22,000
+    - Current year expected revenue ≤ €50,000
+
+    Effects:
+    - No VAT charged on invoices
+    - No VAT return filing required
+    - Cannot deduct input VAT
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from German Umsatzsteuer documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        UMSATZSTEUER-VORANMELDUNG
+
+        Steuerpflichtiger: Müller IT Solutions GmbH
+        Straße: Berliner Straße 123
+        PLZ/Ort: 10115 Berlin
+
+        Steuernummer: 27/123/45678
+        USt-IdNr.: DE123456789
+        Finanzamt: Berlin Mitte
+
+        Voranmeldungszeitraum: März 2024
+
+        STEUERPFLICHTIGE UMSÄTZE:
+        Kz. 81 - Lieferungen und sonstige Leistungen zum Steuersatz von 19%
+        Bemessungsgrundlage: 85.000,00 €
+        Steuer: 16.150,00 €
+
+        Kz. 86 - Lieferungen und sonstige Leistungen zum Steuersatz von 7%
+        Bemessungsgrundlage: 5.000,00 €
+        Steuer: 350,00 €
+
+        STEUERFREIE UMSÄTZE:
+        Kz. 41 - Innergemeinschaftliche Lieferungen (§ 4 Nr. 1 Buchst. b UStG)
+        12.000,00 €
+
+        ABZIEHBARE VORSTEUERBETRÄGE:
+        Kz. 66 - Vorsteuerbeträge aus Rechnungen
+        4.500,00 €
+
+        VERBLEIBENDE UMSATZSTEUER:
+        Kz. 83 - Verbleibende Umsatzsteuer-Vorauszahlung
+        12.000,00 €
+
+        Übermittelt via ELSTER am 10.04.2024
+        Transfer-Ticket: 2024-0412-XXXXX
+      output:
+        document_type: "de_umsatzsteuer"
+        form_type: "UStVA"
+        period:
+          year: "2024"
+          period_type: "monthly"
+          period_number: "3"
+          start_date: "2024-03-01"
+          end_date: "2024-03-31"
+        business:
+          name: "Müller IT Solutions GmbH"
+          address:
+            street: "Berliner Straße 123"
+            plz: "10115"
+            city: "Berlin"
+            country: "Deutschland"
+          steuernummer: "27/123/45678"
+          ust_id: "DE123456789"
+          finanzamt: "Berlin Mitte"
+        umsatzsteuer_voranmeldung:
+          kz_81_steuerpflichtige_umsaetze_19: "85000.00"
+          kz_86_steuerpflichtige_umsaetze_7: "5000.00"
+          kz_41_innergemeinschaftliche_lieferungen: "12000.00"
+          kz_66_vorsteuer_abziehbar: "4500.00"
+          kz_83_verbleibende_umsatzsteuer: "12000.00"
+        calculated_tax:
+          output_tax_19: "16150.00"
+          output_tax_7: "350.00"
+          total_output_tax: "16500.00"
+          total_input_tax: "4500.00"
+          net_vat_payable: "12000.00"
+        special_cases:
+          kleinunternehmer: false
+          ist_versteuerung: false
+          dauerfristverlaengerung: false
+        elster_info:
+          transfer_ticket: "2024-0412-XXXXX"
+          submission_timestamp: "2024-04-10"
+        validation:
+          ust_id_format_valid: true
+          steuernummer_format_valid: true
+          calculations_correct: true
+          all_required_fields_present: true
+
+  capabilities:
+  - tax_extraction
+  - umsatzsteuer_processing
+  - german_tax_compliance
+  - elster_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  integration:
+    a2a_enabled: true

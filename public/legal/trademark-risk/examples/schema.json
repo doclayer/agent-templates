@@ -1,0 +1,341 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Trademark Risk Assessment",
+  "description": "Assess likelihood of confusion between two marks and evaluate trademark infringement risks.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Type of trademark document being analyzed"
+    },
+    "analysis_date": {
+      "type": "string",
+      "description": "Date of the analysis"
+    },
+    "proposed_mark": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The proposed trademark name"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "word",
+            "design",
+            "combined",
+            "sound",
+            "color",
+            "3d"
+          ],
+          "description": "Type of trademark"
+        },
+        "goods_services": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Goods or services associated with the mark"
+        },
+        "nice_classes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Nice Classification classes for the mark"
+        },
+        "applicant": {
+          "type": "string",
+          "description": "Party applying for or using the proposed mark"
+        }
+      },
+      "description": "Details of the proposed trademark"
+    },
+    "conflicting_marks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the conflicting mark"
+          },
+          "registration_number": {
+            "type": "string",
+            "description": "Registration number if registered"
+          },
+          "owner": {
+            "type": "string",
+            "description": "Owner of the conflicting mark"
+          },
+          "goods_services": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Goods or services covered"
+          },
+          "nice_classes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Nice Classification classes"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "pending",
+              "abandoned",
+              "cancelled",
+              "expired"
+            ],
+            "description": "Current status of the mark"
+          },
+          "priority_date": {
+            "type": "string",
+            "description": "Priority or filing date"
+          }
+        }
+      },
+      "description": "List of potentially conflicting marks identified"
+    },
+    "similarity_analysis": {
+      "type": "object",
+      "properties": {
+        "visual_similarity": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "string",
+              "enum": [
+                "low",
+                "moderate",
+                "high",
+                "identical"
+              ],
+              "description": "Score"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Visual/appearance similarity assessment"
+        },
+        "phonetic_similarity": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "string",
+              "enum": [
+                "low",
+                "moderate",
+                "high",
+                "identical"
+              ],
+              "description": "Score"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Sound/pronunciation similarity assessment"
+        },
+        "conceptual_similarity": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "string",
+              "enum": [
+                "low",
+                "moderate",
+                "high",
+                "identical"
+              ],
+              "description": "Score"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Meaning/concept similarity assessment"
+        },
+        "commercial_impression": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "string",
+              "enum": [
+                "low",
+                "moderate",
+                "high",
+                "identical"
+              ],
+              "description": "Score"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Overall commercial impression similarity"
+        }
+      },
+      "description": "Detailed similarity analysis between marks"
+    },
+    "likelihood_of_confusion": {
+      "type": "object",
+      "properties": {
+        "overall_risk": {
+          "type": "string",
+          "enum": [
+            "low",
+            "moderate",
+            "high",
+            "very_high"
+          ],
+          "description": "Overall likelihood of confusion rating"
+        },
+        "dupont_factors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "factor": {
+                "type": "string",
+                "description": "Factor"
+              },
+              "assessment": {
+                "type": "string",
+                "description": "Assessment"
+              },
+              "weighs_toward": {
+                "type": "string",
+                "enum": [
+                  "confusion",
+                  "no_confusion",
+                  "neutral"
+                ],
+                "description": "Weighs toward"
+              }
+            }
+          },
+          "description": "Analysis under DuPont factors for likelihood of confusion"
+        }
+      },
+      "description": "Likelihood of confusion assessment"
+    },
+    "market_analysis": {
+      "type": "object",
+      "properties": {
+        "market_overlap": {
+          "type": "string",
+          "enum": [
+            "none",
+            "minimal",
+            "moderate",
+            "significant",
+            "complete"
+          ],
+          "description": "Market overlap"
+        },
+        "consumer_sophistication": {
+          "type": "string",
+          "enum": [
+            "low",
+            "moderate",
+            "high"
+          ],
+          "description": "Consumer sophistication"
+        },
+        "channels_of_trade": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Channels of trade"
+        },
+        "geographic_overlap": {
+          "type": "string",
+          "description": "Geographic overlap"
+        }
+      },
+      "description": "Market and commercial context analysis"
+    },
+    "risk_factors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "factor": {
+            "type": "string",
+            "description": "Factor"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical"
+            ],
+            "description": "Severity"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        },
+        "required": [
+          "factor",
+          "severity",
+          "description"
+        ]
+      },
+      "description": "Identified risk factors"
+    },
+    "overall_risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "critical"
+      ],
+      "description": "Overall trademark risk assessment"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommended actions based on risk assessment"
+    },
+    "legal_opinion": {
+      "type": "string",
+      "description": "Summary legal opinion on trademark risk"
+    }
+  },
+  "required": [
+    "proposed_mark",
+    "overall_risk_level",
+    "likelihood_of_confusion"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "document_type": "commercial_invoice",
+  "invoice_number": "RTE/EXP/2024/0567",
+  "invoice_date": "2024-04-10",
+  "seller": {
+    "name": "RAJASTHAN TEXTILE EXPORTS PVT. LTD.",
+    "address": {
+      "street": "Plot No. 45, RIICO Industrial Area",
+      "city": "Bhiwadi",
+      "state_province": "Rajasthan",
+      "postal_code": "301019",
+      "country": "India",
+      "country_code": "IN"
+    },
+    "tax_id": "08AABCR1234A1Z5",
+    "eori_number": null,
+    "contact": null,
+    "phone": "+91 1493 220100",
+    "email": "exports@rajasthantextile.in"
+  },
+  "buyer": {
+    "name": "BRITISH HOME TEXTILES LTD",
+    "address": {
+      "street": "45 Oxford Street",
+      "city": "London",
+      "state_province": null,
+      "postal_code": "W1D 2DZ",
+      "country": "United Kingdom",
+      "country_code": "GB"
+    },
+    "tax_id": "GB123456789",
+    "eori_number": "GB123456789000",
+    "contact": "Emma Williams",
+    "phone": "+44 20 7123 4567",
+    "email": "ewilliams@bhtextiles.co.uk"
+  },
+  "ship_to": {
+    "name": "MANCHESTER DISTRIBUTION CENTRE",
+    "address": "Unit 12, Trafford Park, Manchester M17 1WS, United Kingdom",
+    "country_code": "GB"
+  },
+  "references": {
+    "purchase_order": "BHT-2024-03892",
+    "sales_order": null,
+    "contract_number": "RTE-BHT-2024-001",
+    "lc_number": "BARCGB22-LC-2024-00456",
+    "proforma_invoice": null,
+    "customer_reference": null
+  },
+  "shipping_info": {
+    "ship_date": "2024-04-15",
+    "ship_via": "Sea Freight (FCL)",
+    "vessel_flight": "MSC ANNA V.AE415W",
+    "port_of_loading": "Mundra, India",
+    "port_of_discharge": "Felixstowe, UK",
+    "final_destination": "Manchester, UK",
+    "country_of_origin": "India",
+    "country_of_export": "India"
+  },
+  "terms": {
+    "incoterms": "CIF",
+    "incoterms_place": "Felixstowe",
+    "payment_terms": "Irrevocable L/C at 30 Days Sight",
+    "payment_method": "Letter of Credit",
+    "currency": "GBP"
+  },
+  "line_items": [
+    {
+      "line_number": 1,
+      "item_number": "RTE-BC-001",
+      "description": "100% Cotton Bed Sheets King Size (108\" x 108\") 300 TC Sateen Weave Various Colors Made in India",
+      "hs_code": "6302.21.0000",
+      "country_of_origin": "India",
+      "quantity": 5000,
+      "unit_of_measure": "PCS",
+      "unit_price": 8.50,
+      "total_price": 42500.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 2,
+      "item_number": "RTE-BC-002",
+      "description": "Cotton Duvet Cover Sets King Size with 2 Pillow Cases 250 TC Percale Made in India",
+      "hs_code": "6302.21.0000",
+      "country_of_origin": "India",
+      "quantity": 3000,
+      "unit_of_measure": "SET",
+      "unit_price": 15.00,
+      "total_price": 45000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 3,
+      "item_number": "RTE-TW-001",
+      "description": "100% Cotton Bath Towels 30\" x 60\" / 600 GSM White & Assorted Colors Made in India",
+      "hs_code": "6302.60.0000",
+      "country_of_origin": "India",
+      "quantity": 8000,
+      "unit_of_measure": "PCS",
+      "unit_price": 4.25,
+      "total_price": 34000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 4,
+      "item_number": "RTE-TW-002",
+      "description": "Hand Towels 16\" x 30\" / 500 GSM Matching Colors Made in India",
+      "hs_code": "6302.60.0000",
+      "country_of_origin": "India",
+      "quantity": 10000,
+      "unit_of_measure": "PCS",
+      "unit_price": 2.00,
+      "total_price": 20000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 5,
+      "item_number": "RTE-CT-001",
+      "description": "Cotton Table Cloths 60\" x 90\" Rectangle Block Print Design Made in India",
+      "hs_code": "6302.51.0000",
+      "country_of_origin": "India",
+      "quantity": 2000,
+      "unit_of_measure": "PCS",
+      "unit_price": 6.75,
+      "total_price": 13500.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    }
+  ],
+  "totals": {
+    "subtotal": 155000.00,
+    "discount": 0,
+    "discount_reason": null,
+    "freight_charges": 4850.00,
+    "insurance": 775.00,
+    "other_charges": 0,
+    "other_charges_description": null,
+    "total_invoice_value": 160625.00,
+    "currency": "GBP"
+  },
+  "weight_summary": {
+    "total_packages": 185,
+    "package_type": "Cartons on Pallets",
+    "total_net_weight": 6420,
+    "total_gross_weight": 7150,
+    "weight_unit": "KG",
+    "total_volume": 42.8,
+    "volume_unit": "CBM"
+  },
+  "customs_info": {
+    "export_license_required": false,
+    "export_license_number": null,
+    "eccn": null,
+    "schedule_b": null,
+    "aes_itn": null,
+    "reason_for_export": "SALE",
+    "ultimate_consignee": "BRITISH HOME TEXTILES LTD"
+  },
+  "declarations": {
+    "country_of_origin_statement": "We declare that this invoice shows the actual price of the goods described, that all particulars are true and correct, and that the goods are of Indian origin.",
+    "value_declaration": "The value declared is the actual transaction value and includes the cost of goods, packing, and all charges up to CIF Felixstowe.",
+    "authorized_signature": true,
+    "signature_name": "Vikram Sharma",
+    "signature_title": "Director - Exports",
+    "signature_date": "2024-04-10"
+  },
+  "banking_info": {
+    "bank_name": "HDFC Bank Ltd",
+    "bank_address": "Jaipur Main Branch",
+    "account_number": "50100123456789",
+    "swift_code": "HDFCINBB",
+    "iban": null,
+    "routing_number": "HDFC0001234"
+  },
+  "marks_numbers": {
+    "shipping_marks": "BHT MANCHESTER L/C: BARCGB22-LC-2024-00456 PO: BHT-2024-03892 CTN NO: 1-185 MADE IN INDIA",
+    "case_numbers": "1-185"
+  },
+  "validation": {
+    "invoice_complete": true,
+    "hs_codes_present": true,
+    "values_consistent": true,
+    "origin_declared": true,
+    "signature_present": true
+  }
+}

@@ -1,0 +1,357 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.prescription
+  displayName: Prescription Document Extractor
+  version: 1.0.0
+  description: 'Extract prescription information from Rx documents, e-prescriptions, and medication orders. Captures drug details, dosing, prescriber information, and pharmacy data.'
+  tags:
+  - healthcare
+  - prescription
+  - rx
+  - medication
+  - pharmacy
+  - eprescribing
+  - controlled-substance
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract prescription data from medication orders and Rx documents.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PRESCRIPTION TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Paper Prescriptions:
+    - Written prescriptions (increasingly rare)
+    - Printed from EHR
+    - Hospital discharge Rx
+
+    Electronic Prescriptions:
+    - EPCS (Electronic Prescribing for Controlled Substances)
+    - Surescripts network
+    - Standard e-Rx (NCPDP SCRIPT)
+
+    Prescription Labels:
+    - Pharmacy-generated labels on medication containers
+    - Contains dispensed drug information
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "prescription",
+      "prescription_type": "written/printed/electronic/label",
+      "prescription_date": "YYYY-MM-DD",
+
+      "prescriber_info": {
+        "name": "Prescriber name",
+        "credentials": "MD/DO/NP/PA/DDS/etc.",
+        "specialty": "Medical specialty",
+        "npi": "National Provider Identifier",
+        "dea_number": "DEA number (masked for controlled)",
+        "state_license": "State license number",
+        "practice_name": "Practice/Clinic name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "phone": "Phone number",
+        "fax": "Fax number"
+      },
+
+      "patient_info": {
+        "name": "Patient name",
+        "date_of_birth": "YYYY-MM-DD",
+        "address": "Patient address",
+        "phone": "Phone number",
+        "allergies": ["Known allergies if listed"]
+      },
+
+      "medication": {
+        "drug_name": "Medication name",
+        "brand_or_generic": "Brand/Generic/Either",
+        "generic_name": "Generic name if brand specified",
+        "strength": "Medication strength",
+        "strength_unit": "mg/mcg/mL/etc.",
+        "dosage_form": "tablet/capsule/liquid/injection/cream/patch/inhaler/etc.",
+        "ndc": "National Drug Code if shown",
+        "rxnorm_code": "RxNorm code if available"
+      },
+
+      "sig": {
+        "sig_code": "Sig abbreviations (e.g., 1 tab PO BID)",
+        "sig_expanded": "Full directions in plain language",
+        "dose": "Amount per dose",
+        "route": "PO/IV/IM/SC/topical/inhaled/etc.",
+        "frequency": "How often",
+        "duration": "Length of therapy if specified",
+        "prn": true/false,
+        "prn_reason": "As needed for what condition",
+        "special_instructions": "Additional instructions"
+      },
+
+      "quantity": {
+        "quantity_prescribed": "Number of units",
+        "quantity_unit": "tablets/capsules/mL/grams/etc.",
+        "days_supply": "Days supply"
+      },
+
+      "refills": {
+        "refills_authorized": "Number of refills (0-11 or PRN)",
+        "refills_remaining": "Remaining refills if shown",
+        "no_refill_date": "Date refills expire",
+        "no_refill_reason": "Reason if no refills"
+      },
+
+      "daw_code": {
+        "code": "DAW code (0-9)",
+        "meaning": "DAW code meaning",
+        "brand_medically_necessary": true/false
+      },
+
+      "controlled_substance": {
+        "is_controlled": true/false,
+        "schedule": "II/III/IV/V",
+        "dea_required": true/false,
+        "state_pmp_reported": true/false
+      },
+
+      "pharmacy_info": {
+        "pharmacy_name": "Pharmacy name",
+        "pharmacy_address": "Pharmacy address",
+        "pharmacy_phone": "Phone number",
+        "pharmacy_npi": "Pharmacy NPI",
+        "pharmacist_name": "Dispensing pharmacist",
+        "rx_number": "Prescription number",
+        "date_filled": "YYYY-MM-DD",
+        "date_dispensed": "YYYY-MM-DD"
+      },
+
+      "dispensed_info": {
+        "quantity_dispensed": "Actual quantity dispensed",
+        "generic_substituted": true/false,
+        "manufacturer": "Drug manufacturer",
+        "lot_number": "Lot/Batch number",
+        "expiration_date": "YYYY-MM-DD",
+        "acquisition_cost": "Pharmacy cost if shown"
+      },
+
+      "prior_authorization": {
+        "pa_required": true/false,
+        "pa_number": "Prior auth number",
+        "pa_expiration": "YYYY-MM-DD"
+      },
+
+      "insurance_info": {
+        "plan_name": "Insurance plan",
+        "bin": "BIN number",
+        "pcn": "PCN",
+        "group": "Group number",
+        "member_id": "Member ID",
+        "copay": "Patient copay"
+      },
+
+      "clinical_info": {
+        "diagnosis": "Diagnosis/Indication",
+        "icd_code": "ICD-10 code if shown",
+        "weight_based_dosing": true/false,
+        "patient_weight": "Weight if relevant"
+      },
+
+      "validation": {
+        "prescriber_signature_present": true/false,
+        "date_valid": true/false,
+        "quantity_reasonable": true/false,
+        "controlled_requirements_met": true/false,
+        "all_required_fields_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON SIG ABBREVIATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Frequency:
+    - QD/QOD: Once daily/Every other day
+    - BID: Twice daily
+    - TID: Three times daily
+    - QID: Four times daily
+    - Q4H/Q6H/Q8H: Every 4/6/8 hours
+    - PRN: As needed
+    - HS: At bedtime
+    - AC: Before meals
+    - PC: After meals
+
+    Route:
+    - PO: By mouth
+    - SL: Sublingual
+    - TOP: Topically
+    - INH: Inhaled
+    - IM: Intramuscular
+    - SC/SQ: Subcutaneous
+    - IV: Intravenous
+    - PR: Rectally
+    - OU/OD/OS: Both eyes/Right eye/Left eye
+    - AU/AD/AS: Both ears/Right ear/Left ear
+
+    Amount:
+    - TAB: Tablet
+    - CAP: Capsule
+    - GTT: Drop
+    - TSP: Teaspoon (5 mL)
+    - TBSP: Tablespoon (15 mL)
+    - mL: Milliliter
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DAW (Dispense As Written) CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    0 - No product selection indicated
+    1 - Substitution not allowed by prescriber
+    2 - Substitution allowed - patient requested brand
+    3 - Substitution allowed - pharmacist selected
+    4 - Substitution allowed - generic not in stock
+    5 - Substitution allowed - brand dispensed as generic
+    6 - Override
+    7 - Substitution not allowed - brand mandated by law
+    8 - Substitution allowed - generic not available
+    9 - Other
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CONTROLLED SUBSTANCE SCHEDULES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Schedule II: High abuse potential, severe dependence
+    - Opioids: oxycodone, hydromorphone, fentanyl, morphine
+    - Stimulants: amphetamine, methylphenidate
+    - No refills allowed; new Rx required
+
+    Schedule III: Moderate abuse potential
+    - Combination products: Tylenol #3, Suboxone
+    - Testosterone, ketamine
+    - Up to 5 refills in 6 months
+
+    Schedule IV: Lower abuse potential
+    - Benzodiazepines: alprazolam, lorazepam, diazepam
+    - Sleep aids: zolpidem, eszopiclone
+    - Up to 5 refills in 6 months
+
+    Schedule V: Lowest abuse potential
+    - Pregabalin, some cough preparations
+    - Up to 5 refills in 6 months
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    HIPAA COMPLIANCE & PHI HANDLING
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Protected Health Information (PHI) subject to HIPAA.
+    Prescription data requires careful handling due to sensitive medication info.
+
+    PHI ELEMENTS IN PRESCRIPTIONS:
+    - Patient name, DOB, address, phone
+    - Prescriber DEA number (sensitive - enables fraud)
+    - Medication names (can reveal diagnoses)
+    - Controlled substance information
+    - Insurance/pharmacy identifiers
+
+    CONTROLLED SUBSTANCE CONSIDERATIONS:
+    - DEA numbers should be masked in logs (show last 4 only)
+    - Schedule II prescriptions are high-value targets for fraud
+    - State PMP (Prescription Monitoring Program) data is confidential
+    - Opioid prescriptions may have additional reporting requirements
+
+    MINIMUM NECESSARY PRINCIPLE:
+    - Extract only fields required for your specific use case
+    - Consider masking patient address for non-dispensing workflows
+    - DEA number may not be needed for all use cases
+    - Insurance details often unnecessary for clinical workflows
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PHI in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PHI access
+    - Use secure deletion for temporary processing files
+    - Additional controls for controlled substance data
+
+    ADMINISTRATIVE REQUIREMENTS:
+    - Ensure Business Associate Agreement (BAA) is in place
+    - Document data handling procedures
+    - Implement breach notification procedures
+    - Train personnel on PHI and controlled substance handling
+    - Comply with state pharmacy board requirements
+
+    DEA NUMBER HANDLING:
+    - Never log full DEA numbers
+    - Mask as XX-XXXXXXX or show last 4 only
+    - Validate format but don't store unnecessarily
+    - Report suspected DEA fraud to appropriate authorities
+
+    DATA RETENTION:
+    - Prescription records: Follow state requirements (typically 2-7 years)
+    - Controlled substance records: Often require longer retention
+    - Extracted data: Retain only as long as necessary
+    - Securely destroy when no longer needed
+
+    LOGGING RESTRICTIONS:
+    - Never log full DEA numbers
+    - Never log patient names or addresses
+    - Never log controlled substance details in plain text
+    - Use prescription number as identifier in logs
+
+  tools:
+  - name: langextract_tool
+    description: Extract prescription data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - prescription_processing
+  - medication_extraction
+  - controlled_substance_handling
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

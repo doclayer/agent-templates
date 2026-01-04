@@ -1,0 +1,703 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UB-04 Institutional Claim Extraction Schema",
+  "description": "Schema for extracted institutional/hospital claim data from UB-04 (CMS-1450) forms",
+  "type": "object",
+  "required": [
+    "document_type",
+    "provider_info",
+    "patient_info",
+    "revenue_lines",
+    "diagnosis_codes"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "ub_04",
+      "description": "Document type identifier"
+    },
+    "provider_info": {
+      "type": "object",
+      "required": [
+        "fl_1_provider_name",
+        "fl_4_type_of_bill",
+        "fl_56_npi"
+      ],
+      "properties": {
+        "fl_1_provider_name": {
+          "type": "string",
+          "description": "Facility name (FL 1)"
+        },
+        "fl_1_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Fl 1 address"
+        },
+        "fl_2_pay_to_name": {
+          "type": "string",
+          "description": "Fl 2 pay to name"
+        },
+        "fl_2_pay_to_address": {
+          "type": "string",
+          "description": "Fl 2 pay to address"
+        },
+        "fl_3a_pat_control_number": {
+          "type": "string",
+          "description": "Patient control number"
+        },
+        "fl_3b_med_rec_number": {
+          "type": "string",
+          "description": "Medical record number"
+        },
+        "fl_4_type_of_bill": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$",
+          "description": "4-digit type of bill code"
+        },
+        "fl_5_fed_tax_id": {
+          "type": "string",
+          "description": "Federal tax ID (XX-XXXXXXX format, masked)"
+        },
+        "fl_56_npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "Facility NPI (10 digits)"
+        },
+        "fl_57_other_provider_id": {
+          "type": "string",
+          "description": "Fl 57 other provider id"
+        }
+      },
+      "description": "Provider info"
+    },
+    "type_of_bill_breakdown": {
+      "type": "object",
+      "properties": {
+        "first_digit": {
+          "type": "string",
+          "description": "Type of facility"
+        },
+        "second_digit": {
+          "type": "string",
+          "description": "Bill classification"
+        },
+        "third_digit": {
+          "type": "string",
+          "description": "Frequency"
+        },
+        "description": {
+          "type": "string",
+          "description": "Description"
+        }
+      },
+      "description": "Type of bill breakdown"
+    },
+    "patient_info": {
+      "type": "object",
+      "required": [
+        "fl_8b_patient_name",
+        "fl_10_birthdate"
+      ],
+      "properties": {
+        "fl_8a_patient_id": {
+          "type": "string",
+          "description": "Fl 8a patient id"
+        },
+        "fl_8b_patient_name": {
+          "type": "string",
+          "description": "Patient name (last, first, middle)"
+        },
+        "fl_9_patient_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Fl 9 patient address"
+        },
+        "fl_10_birthdate": {
+          "type": "string",
+          "format": "date",
+          "description": "Fl 10 birthdate"
+        },
+        "fl_11_sex": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F",
+            "U"
+          ],
+          "description": "Fl 11 sex"
+        },
+        "fl_12_admission_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Fl 12 admission date"
+        },
+        "fl_13_admission_hour": {
+          "type": "string",
+          "pattern": "^[0-2][0-9]$",
+          "description": "Fl 13 admission hour"
+        },
+        "fl_14_admission_type": {
+          "type": "string",
+          "description": "Admission type code"
+        },
+        "fl_15_admission_source": {
+          "type": "string",
+          "description": "Point of origin code"
+        },
+        "fl_16_discharge_hour": {
+          "type": "string",
+          "description": "Fl 16 discharge hour"
+        },
+        "fl_17_discharge_status": {
+          "type": "string",
+          "description": "Patient status code"
+        }
+      },
+      "description": "Patient info"
+    },
+    "condition_codes": {
+      "type": "object",
+      "properties": {
+        "fl_18_28": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Up to 11 condition codes"
+        }
+      },
+      "description": "Condition codes"
+    },
+    "occurrence_codes": {
+      "type": "object",
+      "properties": {
+        "fl_31_34": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code"
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "Date"
+              }
+            }
+          },
+          "description": "Fl 31 34"
+        }
+      },
+      "description": "Occurrence codes"
+    },
+    "occurrence_span_codes": {
+      "type": "object",
+      "properties": {
+        "fl_35_36": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code"
+              },
+              "from_date": {
+                "type": "string",
+                "format": "date",
+                "description": "From date"
+              },
+              "through_date": {
+                "type": "string",
+                "format": "date",
+                "description": "Through date"
+              }
+            }
+          },
+          "description": "Fl 35 36"
+        }
+      },
+      "description": "Occurrence span codes"
+    },
+    "value_codes": {
+      "type": "object",
+      "properties": {
+        "fl_39_41": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              }
+            }
+          },
+          "description": "Fl 39 41"
+        }
+      },
+      "description": "Value codes"
+    },
+    "revenue_lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fl_42_rev_code",
+          "fl_47_total_charges"
+        ],
+        "properties": {
+          "fl_42_rev_code": {
+            "type": "string",
+            "pattern": "^[0-9]{4}$",
+            "description": "4-digit revenue code"
+          },
+          "fl_43_description": {
+            "type": "string",
+            "description": "Fl 43 description"
+          },
+          "fl_44_hcpcs_cpt": {
+            "type": "string",
+            "description": "Fl 44 hcpcs cpt"
+          },
+          "fl_44_modifiers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Fl 44 modifiers"
+          },
+          "fl_45_service_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Fl 45 service date"
+          },
+          "fl_46_units": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Fl 46 units"
+          },
+          "fl_47_total_charges": {
+            "type": "string",
+            "description": "Fl 47 total charges"
+          },
+          "fl_48_non_covered": {
+            "type": "string",
+            "description": "Fl 48 non covered"
+          }
+        }
+      },
+      "description": "Revenue lines"
+    },
+    "payer_info": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "object",
+          "properties": {
+            "fl_50_payer_name": {
+              "type": "string",
+              "description": "Fl 50 payer name"
+            },
+            "fl_51_health_plan_id": {
+              "type": "string",
+              "description": "Fl 51 health plan id"
+            },
+            "fl_52_release_info": {
+              "type": "string",
+              "description": "Fl 52 release info"
+            },
+            "fl_53_assignment": {
+              "type": "string",
+              "description": "Fl 53 assignment"
+            },
+            "fl_54_prior_payments": {
+              "type": "string",
+              "description": "Fl 54 prior payments"
+            },
+            "fl_55_est_amount_due": {
+              "type": "string",
+              "description": "Fl 55 est amount due"
+            },
+            "fl_58_insured_name": {
+              "type": "string",
+              "description": "Fl 58 insured name"
+            },
+            "fl_59_relationship": {
+              "type": "string",
+              "description": "Fl 59 relationship"
+            },
+            "fl_60_subscriber_id": {
+              "type": "string",
+              "description": "Fl 60 subscriber id"
+            },
+            "fl_61_group_name": {
+              "type": "string",
+              "description": "Fl 61 group name"
+            },
+            "fl_62_insurance_group": {
+              "type": "string",
+              "description": "Fl 62 insurance group"
+            },
+            "fl_63_treatment_auth": {
+              "type": "string",
+              "description": "Fl 63 treatment auth"
+            },
+            "fl_64_document_control": {
+              "type": "string",
+              "description": "Fl 64 document control"
+            },
+            "fl_65_employer_name": {
+              "type": "string",
+              "description": "Fl 65 employer name"
+            }
+          },
+          "description": "Primary"
+        },
+        "secondary": {
+          "type": "object",
+          "properties": {
+            "fl_50_payer_name": {
+              "type": "string",
+              "description": "Fl 50 payer name"
+            },
+            "fl_51_health_plan_id": {
+              "type": "string",
+              "description": "Fl 51 health plan id"
+            },
+            "fl_58_insured_name": {
+              "type": "string",
+              "description": "Fl 58 insured name"
+            },
+            "fl_60_subscriber_id": {
+              "type": "string",
+              "description": "Fl 60 subscriber id"
+            }
+          },
+          "description": "Secondary"
+        },
+        "tertiary": {
+          "type": "object",
+          "properties": {
+            "fl_50_payer_name": {
+              "type": "string",
+              "description": "Fl 50 payer name"
+            },
+            "fl_51_health_plan_id": {
+              "type": "string",
+              "description": "Fl 51 health plan id"
+            }
+          },
+          "description": "Tertiary"
+        }
+      },
+      "description": "Payer info"
+    },
+    "diagnosis_codes": {
+      "type": "object",
+      "required": [
+        "fl_66_icd_version",
+        "principal_diagnosis"
+      ],
+      "properties": {
+        "fl_66_icd_version": {
+          "type": "string",
+          "enum": [
+            "0",
+            "9"
+          ],
+          "description": "0 for ICD-10, 9 for ICD-9"
+        },
+        "principal_diagnosis": {
+          "type": "object",
+          "properties": {
+            "fl_67_code": {
+              "type": "string",
+              "description": "Fl 67 code"
+            },
+            "fl_67a_poa": {
+              "type": "string",
+              "description": "Fl 67a poa"
+            }
+          },
+          "description": "Principal diagnosis"
+        },
+        "other_diagnoses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code"
+              },
+              "poa": {
+                "type": "string",
+                "description": "Poa"
+              }
+            }
+          },
+          "description": "Other diagnoses"
+        },
+        "fl_69_admitting_diagnosis": {
+          "type": "string",
+          "description": "Fl 69 admitting diagnosis"
+        },
+        "fl_70_patient_reason": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Fl 70 patient reason"
+        },
+        "fl_71_pps_code": {
+          "type": "string",
+          "description": "DRG code"
+        },
+        "fl_72_external_cause": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Fl 72 external cause"
+        }
+      },
+      "description": "Diagnosis codes"
+    },
+    "procedure_codes": {
+      "type": "object",
+      "properties": {
+        "fl_74_principal_procedure": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Code"
+            },
+            "date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date"
+            }
+          },
+          "description": "Fl 74 principal procedure"
+        },
+        "fl_74_other_procedures": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code"
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "Date"
+              }
+            }
+          },
+          "description": "Fl 74 other procedures"
+        }
+      },
+      "description": "Procedure codes"
+    },
+    "attending_provider": {
+      "type": "object",
+      "properties": {
+        "fl_76_npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "Fl 76 npi"
+        },
+        "fl_76_qualifier": {
+          "type": "string",
+          "description": "Fl 76 qualifier"
+        },
+        "fl_76_id": {
+          "type": "string",
+          "description": "Fl 76 id"
+        },
+        "fl_76_name": {
+          "type": "string",
+          "description": "Attending physician name (last, first)"
+        }
+      },
+      "description": "Attending provider"
+    },
+    "other_providers": {
+      "type": "object",
+      "properties": {
+        "operating": {
+          "type": "object",
+          "properties": {
+            "fl_77_npi": {
+              "type": "string",
+              "description": "Fl 77 npi"
+            },
+            "fl_77_name": {
+              "type": "string",
+              "description": "Fl 77 name"
+            }
+          },
+          "description": "Operating"
+        },
+        "other_1": {
+          "type": "object",
+          "properties": {
+            "fl_78_79_npi": {
+              "type": "string",
+              "description": "Fl 78 79 npi"
+            },
+            "fl_78_79_qualifier": {
+              "type": "string",
+              "description": "Fl 78 79 qualifier"
+            },
+            "fl_78_79_name": {
+              "type": "string",
+              "description": "Fl 78 79 name"
+            }
+          },
+          "description": "Other 1"
+        }
+      },
+      "description": "Other providers"
+    },
+    "remarks": {
+      "type": "object",
+      "properties": {
+        "fl_80_remarks": {
+          "type": "string",
+          "description": "Fl 80 remarks"
+        }
+      },
+      "description": "Remarks"
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "fl_47_total_charges": {
+          "type": "string",
+          "description": "Fl 47 total charges"
+        },
+        "fl_48_total_non_covered": {
+          "type": "string",
+          "description": "Fl 48 total non covered"
+        },
+        "page_of": {
+          "type": "string",
+          "description": "Page of"
+        },
+        "creation_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Creation date"
+        }
+      },
+      "description": "Totals"
+    },
+    "calculated_fields": {
+      "type": "object",
+      "properties": {
+        "total_revenue_lines": {
+          "type": "integer",
+          "description": "Total "
+        },
+        "total_covered_charges": {
+          "type": "string",
+          "description": "Total "
+        },
+        "length_of_stay": {
+          "type": "integer",
+          "description": "Days between admission and discharge"
+        }
+      },
+      "description": "Calculated fields"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "tob_valid": {
+          "type": "boolean",
+          "description": "Tob valid"
+        },
+        "required_fields_present": {
+          "type": "boolean",
+          "description": "Required fields present"
+        },
+        "revenue_codes_valid": {
+          "type": "boolean",
+          "description": "Revenue codes valid"
+        },
+        "icd_codes_valid": {
+          "type": "boolean",
+          "description": "Icd codes valid"
+        },
+        "npi_format_valid": {
+          "type": "boolean",
+          "description": "Npi format valid"
+        },
+        "charges_sum_correctly": {
+          "type": "boolean",
+          "description": "Charges sum correctly"
+        },
+        "dates_logical": {
+          "type": "boolean",
+          "description": "Dates logical"
+        },
+        "poa_required_present": {
+          "type": "boolean",
+          "description": "Poa required present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

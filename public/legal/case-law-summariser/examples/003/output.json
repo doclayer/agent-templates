@@ -1,0 +1,23 @@
+{
+  "case_name": "Data Protection Commissioner v. Facebook Ireland Limited and Maximillian Schrems",
+  "court": "Court of Justice of the European Union (Grand Chamber)",
+  "case_number": "C-311/18",
+  "date_decided": "2020-07-16",
+  "holding": "The Court invalidated the EU-US Privacy Shield Decision (2016/1250) finding that US surveillance laws do not provide adequate protection for EU personal data, while upholding the validity of Standard Contractual Clauses (SCC Decision 2010/87) for international data transfers.",
+  "outcome": "Privacy Shield Decision invalidated; SCC Decision upheld",
+  "reasoning": "The Court found that US domestic law on access and use of transferred personal data by US public authorities does not satisfy requirements essentially equivalent to those required under EU law by Article 52(1) of the Charter. The limitations on data protection arising from US surveillance programs (Section 702 FISA, EO 12333) are not circumscribed in a manner consistent with proportionality and necessity requirements under EU fundamental rights. However, Standard Contractual Clauses remain valid as they include mechanisms requiring exporters to verify third country legal protections and suspend transfers where adequate protection cannot be ensured.",
+  "citations": [
+    "Regulation (EU) 2016/679 (GDPR), Articles 3(2), 25, 26, 44, 45, 46(1), 46(2)(c), 58",
+    "Charter of Fundamental Rights of the European Union, Articles 7, 8, 47, 52(1)",
+    "Commission Decision 2010/87/EU",
+    "Commission Implementing Decision (EU) 2016/2297",
+    "Commission Implementing Decision (EU) 2016/1250 (Privacy Shield Decision)",
+    "Directive 95/46/EC",
+    "Article 267 TFEU"
+  ],
+  "legal_issue": "Whether the EU-US Privacy Shield adequacy decision and Standard Contractual Clauses decision are valid under EU data protection law and fundamental rights, particularly regarding US surveillance practices and access to EU personal data by US intelligence services",
+  "procedural_posture": "Reference for preliminary ruling under Article 267 TFEU from the High Court of Ireland",
+  "facts_summary": "Maximillian Schrems challenged Facebook Ireland's transfer of his personal data to the United States, arguing that US surveillance laws do not provide adequate protection for EU personal data. The Irish Data Protection Commissioner sought a preliminary ruling from the CJEU on the validity of the Privacy Shield adequacy decision and Standard Contractual Clauses as mechanisms for international data transfers.",
+  "concurrence_summary": "The Advocate General H. Saugmandsgaard Oe delivered an opinion on 19 December 2019 supporting the invalidity of the Privacy Shield Decision",
+  "document_type": "supreme_court_opinion"
+}

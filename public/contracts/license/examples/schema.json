@@ -1,0 +1,854 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "licensed_property",
+    "license_grant"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "license_agreement",
+      "description": "Document type"
+    },
+    "license_type": {
+      "type": "string",
+      "enum": [
+        "software",
+        "patent",
+        "copyright",
+        "trademark",
+        "technology"
+      ],
+      "description": "License type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "agreement_number": {
+      "type": "string",
+      "description": "Agreement number"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "licensor",
+        "licensee"
+      ],
+      "properties": {
+        "licensor": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "individual",
+                "university"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Licensor"
+        },
+        "licensee": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "corporation",
+                "individual"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Licensee"
+        }
+      },
+      "description": "Parties"
+    },
+    "licensed_property": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Description"
+        },
+        "patents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "patent_number": {
+                "type": "string",
+                "description": "Patent number"
+              },
+              "title": {
+                "type": "string",
+                "description": "Title"
+              },
+              "jurisdiction": {
+                "type": "string",
+                "description": "Jurisdiction"
+              },
+              "expiration": {
+                "type": "string",
+                "format": "date",
+                "description": "Expiration"
+              }
+            }
+          },
+          "description": "Patents"
+        },
+        "copyrights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "work_title": {
+                "type": "string",
+                "description": "Work title"
+              },
+              "registration_number": {
+                "type": "string",
+                "description": "Registration number"
+              },
+              "type": {
+                "type": "string",
+                "description": "Type"
+              }
+            }
+          },
+          "description": "Copyrights"
+        },
+        "trademarks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mark": {
+                "type": "string",
+                "description": "Mark"
+              },
+              "registration_number": {
+                "type": "string",
+                "description": "Registration number"
+              },
+              "classes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Classes"
+              }
+            }
+          },
+          "description": "Trademarks"
+        },
+        "trade_secrets": {
+          "type": "string",
+          "description": "Trade secrets"
+        },
+        "know_how": {
+          "type": "string",
+          "description": "Know how"
+        },
+        "software": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "version": {
+              "type": "string",
+              "description": "Version"
+            },
+            "documentation": {
+              "type": "string",
+              "description": "Documentation"
+            }
+          },
+          "description": "Software"
+        }
+      },
+      "description": "Licensed property"
+    },
+    "license_grant": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "exclusive",
+            "non_exclusive",
+            "sole"
+          ],
+          "description": "Type"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        },
+        "rights_granted": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Rights granted"
+        },
+        "rights_reserved": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Rights reserved"
+        },
+        "territory": {
+          "type": "string",
+          "description": "Territory"
+        },
+        "field_of_use": {
+          "type": "string",
+          "description": "Field of use"
+        },
+        "industry_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Industry restrictions"
+        },
+        "sublicense_rights": {
+          "type": "object",
+          "properties": {
+            "permitted": {
+              "type": "boolean",
+              "description": "Permitted"
+            },
+            "conditions": {
+              "type": "string",
+              "description": "Conditions"
+            },
+            "consent_required": {
+              "type": "boolean",
+              "description": "Consent required"
+            }
+          },
+          "description": "Sublicense rights"
+        }
+      },
+      "description": "License grant"
+    },
+    "term_termination": {
+      "type": "object",
+      "properties": {
+        "perpetual": {
+          "type": "boolean",
+          "description": "Perpetual"
+        },
+        "initial_term": {
+          "type": "string",
+          "description": "Initial term"
+        },
+        "term_start": {
+          "type": "string",
+          "format": "date",
+          "description": "Term start"
+        },
+        "term_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Term end"
+        },
+        "renewal": {
+          "type": "object",
+          "properties": {
+            "automatic": {
+              "type": "boolean",
+              "description": "Automatic"
+            },
+            "renewal_term": {
+              "type": "string",
+              "description": "Renewal term"
+            },
+            "notice_to_terminate": {
+              "type": "string",
+              "description": "Notice to terminate"
+            }
+          },
+          "description": "Renewal"
+        },
+        "termination_for_convenience": {
+          "type": "object",
+          "properties": {
+            "licensor": {
+              "type": "string",
+              "description": "Licensor"
+            },
+            "licensee": {
+              "type": "string",
+              "description": "Licensee"
+            }
+          },
+          "description": "Termination for convenience"
+        },
+        "termination_for_cause": {
+          "type": "object",
+          "properties": {
+            "breach_cure_period": {
+              "type": "string",
+              "description": "Breach cure period"
+            },
+            "immediate_termination": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Immediate termination"
+            }
+          },
+          "description": "Termination for cause"
+        },
+        "effect_of_termination": {
+          "type": "object",
+          "properties": {
+            "license_ends": {
+              "type": "boolean",
+              "description": "License ends"
+            },
+            "wind_down_period": {
+              "type": "string",
+              "description": "Wind down period"
+            },
+            "return_materials": {
+              "type": "boolean",
+              "description": "Return materials"
+            },
+            "survival_provisions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Survival provisions"
+            }
+          },
+          "description": "Effect of termination"
+        }
+      },
+      "description": "Term termination"
+    },
+    "fees_payment": {
+      "type": "object",
+      "properties": {
+        "fee_structure": {
+          "type": "string",
+          "enum": [
+            "One-time",
+            "Recurring",
+            "Royalty",
+            "Hybrid"
+          ],
+          "description": "Fee structure"
+        },
+        "upfront_fee": {
+          "type": "string",
+          "description": "Upfront fee"
+        },
+        "annual_fee": {
+          "type": "string",
+          "description": "Annual fee"
+        },
+        "royalty": {
+          "type": "object",
+          "properties": {
+            "rate": {
+              "type": "string",
+              "description": "Rate"
+            },
+            "basis": {
+              "type": "string",
+              "description": "Basis"
+            },
+            "minimum_royalty": {
+              "type": "string",
+              "description": "Minimum royalty"
+            },
+            "maximum_royalty": {
+              "type": "string",
+              "description": "Maximum royalty"
+            }
+          },
+          "description": "Royalty"
+        },
+        "milestone_payments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "milestone": {
+                "type": "string",
+                "description": "Milestone"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              }
+            }
+          },
+          "description": "Milestone payments"
+        },
+        "payment_terms": {
+          "type": "string",
+          "description": "Payment terms"
+        },
+        "currency": {
+          "type": "string",
+          "description": "Currency"
+        },
+        "late_payment_interest": {
+          "type": "string",
+          "description": "Late payment interest"
+        }
+      },
+      "description": "Fees payment"
+    },
+    "reporting_audit": {
+      "type": "object",
+      "properties": {
+        "royalty_reports": {
+          "type": "object",
+          "properties": {
+            "frequency": {
+              "type": "string",
+              "description": "Frequency"
+            },
+            "due_date": {
+              "type": "string",
+              "description": "Due date"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content"
+            }
+          },
+          "description": "Royalty reports"
+        },
+        "audit_rights": {
+          "type": "object",
+          "properties": {
+            "permitted": {
+              "type": "boolean",
+              "description": "Permitted"
+            },
+            "frequency": {
+              "type": "string",
+              "description": "Frequency"
+            },
+            "notice_days": {
+              "type": "string",
+              "description": "Notice days"
+            },
+            "cost_responsibility": {
+              "type": "string",
+              "description": "Cost responsibility"
+            },
+            "underpayment_threshold": {
+              "type": "string",
+              "description": "Underpayment threshold"
+            }
+          },
+          "description": "Audit rights"
+        },
+        "records_retention": {
+          "type": "string",
+          "description": "Records retention"
+        }
+      },
+      "description": "Reporting audit"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "ownership": {
+          "type": "object",
+          "properties": {
+            "licensed_ip": {
+              "type": "string",
+              "description": "Licensed ip"
+            },
+            "improvements": {
+              "type": "string",
+              "description": "Improvements"
+            },
+            "joint_inventions": {
+              "type": "string",
+              "description": "Joint inventions"
+            },
+            "feedback": {
+              "type": "string",
+              "description": "Feedback"
+            }
+          },
+          "description": "Ownership"
+        },
+        "prosecution_maintenance": {
+          "type": "object",
+          "properties": {
+            "responsibility": {
+              "type": "string",
+              "description": "Responsibility"
+            },
+            "cost_sharing": {
+              "type": "string",
+              "description": "Cost sharing"
+            },
+            "abandonment_notice": {
+              "type": "string",
+              "description": "Abandonment notice"
+            }
+          },
+          "description": "Prosecution maintenance"
+        },
+        "enforcement": {
+          "type": "object",
+          "properties": {
+            "responsibility": {
+              "type": "string",
+              "description": "Responsibility"
+            },
+            "cooperation": {
+              "type": "string",
+              "description": "Cooperation"
+            },
+            "cost_sharing": {
+              "type": "string",
+              "description": "Cost sharing"
+            },
+            "recovery_sharing": {
+              "type": "string",
+              "description": "Recovery sharing"
+            }
+          },
+          "description": "Enforcement"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "warranties_representations": {
+      "type": "object",
+      "properties": {
+        "licensor_warranties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Licensor warranties"
+        },
+        "licensee_warranties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Licensee warranties"
+        },
+        "disclaimers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Disclaimers"
+        }
+      },
+      "description": "Warranties representations"
+    },
+    "indemnification": {
+      "type": "object",
+      "properties": {
+        "licensor_indemnifies": {
+          "type": "object",
+          "properties": {
+            "ip_infringement": {
+              "type": "boolean",
+              "description": "Ip infringement"
+            },
+            "third_party_claims": {
+              "type": "boolean",
+              "description": "Third party claims"
+            },
+            "cap": {
+              "type": "string",
+              "description": "Cap"
+            }
+          },
+          "description": "Licensor indemnifies"
+        },
+        "licensee_indemnifies": {
+          "type": "object",
+          "properties": {
+            "misuse": {
+              "type": "boolean",
+              "description": "Misuse"
+            },
+            "products_liability": {
+              "type": "boolean",
+              "description": "Products liability"
+            },
+            "third_party_claims": {
+              "type": "boolean",
+              "description": "Third party claims"
+            }
+          },
+          "description": "Licensee indemnifies"
+        },
+        "indemnification_procedure": {
+          "type": "string",
+          "description": "Indemnification procedure"
+        }
+      },
+      "description": "Indemnification"
+    },
+    "limitation_of_liability": {
+      "type": "object",
+      "properties": {
+        "liability_cap": {
+          "type": "string",
+          "description": "Liability cap"
+        },
+        "cap_basis": {
+          "type": "string",
+          "description": "Cap basis"
+        },
+        "consequential_damages_excluded": {
+          "type": "boolean",
+          "description": "Consequential damages excluded"
+        },
+        "exclusions_from_cap": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Exclusions from cap"
+        }
+      },
+      "description": "Limitation of liability"
+    },
+    "confidentiality": {
+      "type": "object",
+      "properties": {
+        "mutual": {
+          "type": "boolean",
+          "description": "Mutual"
+        },
+        "confidential_info_defined": {
+          "type": "string",
+          "description": "Confidential info defined"
+        },
+        "obligations": {
+          "type": "string",
+          "description": "Obligations"
+        },
+        "term_years": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Term years"
+        }
+      },
+      "description": "Confidentiality"
+    },
+    "restrictions": {
+      "type": "object",
+      "properties": {
+        "use_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Use restrictions"
+        },
+        "reverse_engineering": {
+          "type": "string",
+          "description": "Reverse engineering"
+        },
+        "modification": {
+          "type": "string",
+          "description": "Modification"
+        },
+        "competitive_use": {
+          "type": "string",
+          "description": "Competitive use"
+        },
+        "export_controls": {
+          "type": "string",
+          "description": "Export controls"
+        }
+      },
+      "description": "Restrictions"
+    },
+    "support_maintenance": {
+      "type": "object",
+      "properties": {
+        "included": {
+          "type": "boolean",
+          "description": "Included"
+        },
+        "support_level": {
+          "type": "string",
+          "description": "Support level"
+        },
+        "updates_included": {
+          "type": "boolean",
+          "description": "Updates included"
+        },
+        "upgrades_included": {
+          "type": "boolean",
+          "description": "Upgrades included"
+        },
+        "separate_agreement": {
+          "type": "string",
+          "description": "Separate agreement"
+        }
+      },
+      "description": "Support maintenance"
+    },
+    "governing_law": {
+      "type": "object",
+      "properties": {
+        "jurisdiction": {
+          "type": "string",
+          "description": "Jurisdiction"
+        },
+        "venue": {
+          "type": "string",
+          "description": "Venue"
+        },
+        "arbitration": {
+          "type": "boolean",
+          "description": "Arbitration"
+        },
+        "arbitration_rules": {
+          "type": "string",
+          "description": "Arbitration rules"
+        }
+      },
+      "description": "Governing law"
+    },
+    "general_provisions": {
+      "type": "object",
+      "properties": {
+        "assignment": {
+          "type": "string",
+          "description": "Assignment"
+        },
+        "entire_agreement": {
+          "type": "boolean",
+          "description": "Entire agreement"
+        },
+        "amendment": {
+          "type": "string",
+          "description": "Amendment"
+        },
+        "severability": {
+          "type": "boolean",
+          "description": "Severability"
+        },
+        "notices": {
+          "type": "string",
+          "description": "Notices"
+        }
+      },
+      "description": "General provisions"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "licensor_signed": {
+          "type": "boolean",
+          "description": "Licensor signed"
+        },
+        "licensor_signatory": {
+          "type": "string",
+          "description": "Licensor signatory"
+        },
+        "licensee_signed": {
+          "type": "boolean",
+          "description": "Licensee signed"
+        },
+        "licensee_signatory": {
+          "type": "string",
+          "description": "Licensee signatory"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "licensed_property_defined": {
+          "type": "boolean",
+          "description": "Licensed property defined"
+        },
+        "license_grant_clear": {
+          "type": "boolean",
+          "description": "License grant clear"
+        },
+        "fees_specified": {
+          "type": "boolean",
+          "description": "Fees specified"
+        },
+        "term_specified": {
+          "type": "boolean",
+          "description": "Term specified"
+        },
+        "territory_defined": {
+          "type": "boolean",
+          "description": "Territory defined"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

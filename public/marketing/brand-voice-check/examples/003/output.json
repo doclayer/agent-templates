@@ -1,0 +1,131 @@
+{
+  "content_type": "Customer Communication Email Series",
+  "brand": "Intuit Enterprise Suite (formerly QuickBooks Enterprise)",
+  "campaign_name": "Rebranding Transition Communications",
+  "analysis_date": "2025-11-15T14:00:00Z",
+  "review_period": "Transition Period Month 6 of 12",
+  "consistency_score": "48/100",
+  "tone_adherence": "Severely inconsistent - voice oscillates wildly between legacy casual and new professional standards across emails",
+  "voice_attributes": {
+    "professional_new_brand": "45%",
+    "confident_new_brand": "40%",
+    "sophisticated_new_brand": "35%",
+    "friendly_legacy": "75%",
+    "approachable_legacy": "80%",
+    "strategic_partner_positioning": "30%"
+  },
+  "posts_analyzed": 3,
+  "platform_breakdown": {
+    "email_1": {
+      "posts_count": 1,
+      "average_score": "25/100",
+      "voice_alignment": "95% legacy, 5% new - fails transition requirements"
+    },
+    "email_2": {
+      "posts_count": 1,
+      "average_score": "70/100",
+      "voice_alignment": "100% new - overshoots into inaccessible jargon"
+    },
+    "email_3": {
+      "posts_count": 1,
+      "average_score": "50/100",
+      "voice_alignment": "70% legacy, 30% new - inconsistent within single email"
+    }
+  },
+  "positives": [
+    "Email 2 demonstrates strong grasp of new enterprise positioning",
+    "Technical capabilities in Email 2 are specific and quantified",
+    "Email 3 provides comprehensive support resource information",
+    "Consistent use of new brand name throughout series",
+    "Former brand reference included per transition guidance",
+    "Clear call-to-action in each email"
+  ],
+  "issues": [
+    {
+      "type": "voice_inconsistency",
+      "location": "Email 1 - Entire email",
+      "platform": "email",
+      "text": "Hey there!, pretty exciting right?, pinky promise, Uncle Sam, holler",
+      "detail": "Email 1 uses almost exclusively legacy voice (95%+) with folksy phrases explicitly prohibited in new guidelines",
+      "recommendation": "Rewrite to blend professional confidence with approachable clarity; replace folksy idioms with straightforward professional language"
+    },
+    {
+      "type": "tone_whiplash",
+      "location": "Email 1 to Email 2 transition",
+      "platform": "email",
+      "text": "Contrast: 'pinky promise!' vs 'proprietary AI models analyzing macroeconomic indicators'",
+      "detail": "Jarring shift from casual friend to impersonal corporate entity creates cognitive dissonance for readers receiving series",
+      "recommendation": "Establish consistent transitional voice across all emails; Email 2 should maintain some warmth while adding sophistication"
+    },
+    {
+      "type": "jargon_overload",
+      "location": "Email 2 - Throughout",
+      "platform": "email",
+      "text": "enterprise ecosystem, modular architecture, ERP infrastructure, SOC 2 Type II, intercompany eliminations, granular visibility, working capital deployment",
+      "detail": "Email 2 overcorrects with excessive jargon; violates clarity principle from both old AND new guidelines",
+      "recommendation": "Reduce jargon density by 50%; explain technical terms in context or use benefit-focused language"
+    },
+    {
+      "type": "casual_signoff",
+      "location": "Email 1 - Signature",
+      "platform": "email",
+      "text": "The QuickBooks... er... Intuit Enterprise Suite Team",
+      "detail": "Self-deprecating humor undermines confidence and professionalism of new brand positioning",
+      "recommendation": "Use confident signature: 'The Intuit Enterprise Suite Team' without comedic hedging"
+    },
+    {
+      "type": "inconsistent_persona",
+      "location": "Email 3 - Mixed sections",
+      "platform": "email",
+      "text": "'Hey!' and 'Don't be a stranger' alongside 'Strategic Customer Success team provides comprehensive onboarding'",
+      "detail": "Single email contains both casual slang and formal corporate language, creating split personality effect",
+      "recommendation": "Unify voice within each email; use transitional voice that is warm but professional throughout"
+    },
+    {
+      "type": "prohibited_language",
+      "location": "Email 1, Email 3",
+      "platform": "email",
+      "text": "tech mumbo-jumbo, snazzy, holler, ya, wanna",
+      "detail": "Multiple instances of folksy phrases explicitly prohibited in new brand guidelines",
+      "recommendation": "Replace with professional alternatives: 'technical jargon', 'enhanced', 'contact us', 'you', 'want to'"
+    },
+    {
+      "type": "legacy_brand_reference",
+      "location": "Email 1 - Signature, Email 3 - P.S.",
+      "platform": "email",
+      "text": "The QuickBooks... er..., same helpful humans as before",
+      "detail": "While transition guidance allows legacy references, apologetic or nostalgic framing undermines new brand authority",
+      "recommendation": "Reference legacy brand confidently in factual context only; avoid apologetic or comedic framing"
+    },
+    {
+      "type": "missing_strategic_positioning",
+      "location": "Email 1 - Entirely",
+      "platform": "email",
+      "text": "fancy new name, snazzy new features",
+      "detail": "Initial announcement fails to establish strategic rationale for rebrand; treats major change as superficial cosmetic update",
+      "recommendation": "Add 2-3 sentences explaining strategic evolution and enhanced value proposition driving the rebrand"
+    }
+  ],
+  "issue_count": 8,
+  "severity": "significant",
+  "recommendations": [
+    "Develop explicit transitional voice guidelines with 50/50 blend examples for content creators",
+    "Rewrite Email 1 to balance warmth with professionalism - this is first impression of new brand",
+    "Simplify Email 2 jargon while maintaining sophisticated positioning - aim for 'accessible expertise'",
+    "Unify Email 3 voice to demonstrate target transitional state",
+    "Create style guide with approved/prohibited words list for transition period",
+    "Review all content with both legacy AND new guidelines to identify prohibited elements",
+    "Add strategic context to rebrand announcement explaining 'why' not just 'what'",
+    "Remove self-deprecating humor that undermines brand confidence",
+    "Ensure CFO/Controller audience sees value in elevation to enterprise positioning",
+    "Consider A/B testing transitional voice variants to optimize engagement during rebrand"
+  ],
+  "emoji_usage": {
+    "email_1": "None used",
+    "email_2": "None used",
+    "email_3": "None used"
+  },
+  "readability_score": "Email 1: Grade 7 (too simple for CFO audience), Email 2: Grade 16 (too complex), Email 3: Grade 9 (appropriate)",
+  "word_count": 892,
+  "document_type": "brand_voice_audit"
+}

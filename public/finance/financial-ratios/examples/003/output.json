@@ -1,0 +1,334 @@
+{
+  "document_type": "financial_ratios",
+  "analysis_date": "2024-12-20",
+  "period_end": "2024-10-31",
+  "fiscal_year": "2024",
+  "distressed_company": true,
+  "entity_info": {
+    "company_name": "RetailMax Holdings Inc.",
+    "ticker_symbol": "RMHI",
+    "industry": "Retail - Department Stores",
+    "sector": "Consumer Discretionary",
+    "market_cap": "$245M",
+    "enterprise_value": "$1.89B",
+    "credit_rating": "CCC+ (S&P) / Caa1 (Moody's)",
+    "outlook": "Negative"
+  },
+  "liquidity_ratios": {
+    "current_ratio": {
+      "value": "0.67",
+      "formula": "Current Assets / Current Liabilities",
+      "interpretation": "CRITICAL: Below 1.0 indicates inability to cover short-term obligations",
+      "trend": "Declining",
+      "industry_benchmark": "1.45"
+    },
+    "quick_ratio": {
+      "value": "0.13",
+      "formula": "(Current Assets - Inventory) / Current Liabilities",
+      "interpretation": "SEVERE: Extremely low acid test ratio - inventory-dependent",
+      "trend": "Declining"
+    },
+    "cash_ratio": {
+      "value": "0.04",
+      "formula": "Cash & Equivalents / Current Liabilities",
+      "interpretation": "CRITICAL: Minimal cash coverage of liabilities"
+    },
+    "working_capital": {
+      "value": "($423M)",
+      "formula": "Current Assets - Current Liabilities",
+      "interpretation": "NEGATIVE working capital position"
+    },
+    "operating_cash_flow_ratio": {
+      "value": "-0.07",
+      "formula": "Operating Cash Flow / Current Liabilities",
+      "interpretation": "NEGATIVE: Operating cash outflows"
+    }
+  },
+  "profitability_ratios": {
+    "gross_margin": {
+      "value": "25.0%",
+      "formula": "(Revenue - COGS) / Revenue",
+      "trend": "Declining",
+      "industry_benchmark": "32.5%"
+    },
+    "operating_margin": {
+      "value": "-4.3%",
+      "formula": "Operating Income / Revenue",
+      "also_known_as": "EBIT Margin",
+      "trend": "Declining",
+      "interpretation": "NEGATIVE operating margin - losing money on operations"
+    },
+    "ebitda_margin": {
+      "value": "-0.8%",
+      "formula": "EBITDA / Revenue",
+      "interpretation": "NEGATIVE EBITDA margin"
+    },
+    "net_profit_margin": {
+      "value": "-7.2%",
+      "formula": "Net Income / Revenue",
+      "trend": "Declining"
+    },
+    "return_on_assets": {
+      "value": "-8.5%",
+      "formula": "Net Income / Average Total Assets",
+      "interpretation": "NEGATIVE returns - destroying asset value",
+      "trend": "Declining"
+    },
+    "return_on_equity": {
+      "value": "N/M",
+      "formula": "Net Income / Average Shareholders Equity",
+      "interpretation": "NOT MEANINGFUL: Negative equity base",
+      "trend": "N/A",
+      "industry_benchmark": "8.5%"
+    },
+    "return_on_invested_capital": {
+      "value": "-8.7%",
+      "formula": "NOPAT / Invested Capital",
+      "interpretation": "NEGATIVE returns on capital"
+    },
+    "return_on_capital_employed": {
+      "value": "-5.0%",
+      "formula": "EBIT / Capital Employed"
+    }
+  },
+  "leverage_ratios": {
+    "debt_to_equity": {
+      "value": "N/M",
+      "formula": "Total Debt / Total Equity",
+      "interpretation": "NOT MEANINGFUL: Negative equity - technically insolvent on book basis",
+      "trend": "Critical",
+      "industry_benchmark": "0.85"
+    },
+    "debt_to_assets": {
+      "value": "0.60",
+      "formula": "Total Debt / Total Assets"
+    },
+    "debt_to_capital": {
+      "value": "1.03",
+      "formula": "Total Debt / (Total Debt + Equity)",
+      "interpretation": "EXCEEDS 1.0 due to negative equity"
+    },
+    "net_debt_to_ebitda": {
+      "value": "N/M",
+      "formula": "(Total Debt - Cash) / EBITDA",
+      "interpretation": "NOT MEANINGFUL: Negative EBITDA"
+    },
+    "interest_coverage": {
+      "value": "-0.79",
+      "formula": "EBIT / Interest Expense",
+      "interpretation": "NEGATIVE: Cannot cover interest from operations",
+      "trend": "Critical"
+    },
+    "fixed_charge_coverage": {
+      "value": "0.45",
+      "formula": "(EBIT + Lease Payments) / (Interest + Lease Payments)",
+      "interpretation": "BELOW covenant requirement of 1.25x"
+    },
+    "equity_multiplier": {
+      "value": "N/M",
+      "formula": "Total Assets / Shareholders Equity",
+      "interpretation": "NOT MEANINGFUL: Negative equity"
+    },
+    "long_term_debt_to_equity": {
+      "value": "N/M",
+      "formula": "Long-term Debt / Total Equity"
+    }
+  },
+  "efficiency_ratios": {
+    "asset_turnover": {
+      "value": "1.18",
+      "formula": "Revenue / Average Total Assets",
+      "interpretation": "Reasonable turnover but declining sales impact",
+      "trend": "Declining"
+    },
+    "fixed_asset_turnover": {
+      "value": "2.58",
+      "formula": "Revenue / Average Fixed Assets"
+    },
+    "inventory_turnover": {
+      "value": "3.20",
+      "formula": "COGS / Average Inventory",
+      "days_inventory_outstanding": "114 days",
+      "interpretation": "SLOW: Inventory build-up, obsolescence risk"
+    },
+    "receivables_turnover": {
+      "value": "32.47",
+      "formula": "Revenue / Average Accounts Receivable",
+      "days_sales_outstanding": "11 days"
+    },
+    "payables_turnover": {
+      "value": "4.87",
+      "formula": "COGS / Average Accounts Payable",
+      "days_payables_outstanding": "75 days",
+      "interpretation": "STRETCHED: Paying suppliers slowly"
+    },
+    "cash_conversion_cycle": {
+      "value": "50 days",
+      "formula": "DIO + DSO - DPO",
+      "interpretation": "Negative working capital cycle straining liquidity"
+    },
+    "working_capital_turnover": {
+      "value": "N/M",
+      "formula": "Revenue / Average Working Capital",
+      "interpretation": "NOT MEANINGFUL: Negative working capital"
+    }
+  },
+  "valuation_ratios": {
+    "price_to_earnings": {
+      "value": "N/M",
+      "formula": "Stock Price / EPS",
+      "ttm_value": "N/M",
+      "forward_value": "N/M",
+      "industry_benchmark": "12.5",
+      "interpretation": "NOT MEANINGFUL: Negative earnings"
+    },
+    "peg_ratio": {
+      "value": "N/M",
+      "formula": "P/E / Earnings Growth Rate"
+    },
+    "price_to_book": {
+      "value": "N/M",
+      "formula": "Market Cap / Book Value",
+      "interpretation": "NOT MEANINGFUL: Negative book value",
+      "industry_benchmark": "1.20"
+    },
+    "price_to_sales": {
+      "value": "0.08",
+      "formula": "Market Cap / Revenue",
+      "interpretation": "VERY LOW: Market pricing in distress"
+    },
+    "price_to_cash_flow": {
+      "value": "N/M",
+      "formula": "Market Cap / Operating Cash Flow",
+      "interpretation": "NOT MEANINGFUL: Negative cash flow"
+    },
+    "ev_to_ebitda": {
+      "value": "N/M",
+      "formula": "Enterprise Value / EBITDA",
+      "interpretation": "NOT MEANINGFUL: Negative EBITDA",
+      "industry_benchmark": "8.5"
+    },
+    "ev_to_revenue": {
+      "value": "0.65",
+      "formula": "Enterprise Value / Revenue"
+    },
+    "ev_to_ebit": {
+      "value": "N/M",
+      "formula": "Enterprise Value / EBIT"
+    },
+    "dividend_yield": {
+      "value": "0.0%",
+      "formula": "Annual Dividend / Stock Price",
+      "interpretation": "SUSPENDED: No dividend"
+    },
+    "earnings_yield": {
+      "value": "N/M",
+      "formula": "EPS / Stock Price"
+    }
+  },
+  "cash_flow_ratios": {
+    "operating_cash_flow_margin": {
+      "value": "-3.1%",
+      "formula": "Operating Cash Flow / Revenue",
+      "interpretation": "NEGATIVE: Burning cash from operations"
+    },
+    "free_cash_flow_margin": {
+      "value": "-4.3%",
+      "formula": "Free Cash Flow / Revenue"
+    },
+    "cash_flow_to_debt": {
+      "value": "-0.06",
+      "formula": "Operating Cash Flow / Total Debt",
+      "interpretation": "NEGATIVE: Cannot service debt from operations"
+    },
+    "free_cash_flow_to_equity": {
+      "value": "N/M",
+      "formula": "FCF - Interest x (1-Tax Rate) + Net Borrowing"
+    },
+    "capex_to_operating_cash_flow": {
+      "value": "N/M",
+      "formula": "Capital Expenditures / Operating Cash Flow",
+      "interpretation": "NOT MEANINGFUL: Negative operating cash flow"
+    },
+    "cash_return_on_assets": {
+      "value": "-3.6%",
+      "formula": "Operating Cash Flow / Total Assets"
+    }
+  },
+  "quality_indicators": {
+    "altman_z_score": {
+      "value": "0.45",
+      "interpretation": "DISTRESS: Well below 1.81 threshold, high bankruptcy probability"
+    },
+    "piotroski_f_score": {
+      "value": "2",
+      "interpretation": "WEAK: Score of 2 out of 9 indicates poor financial health"
+    },
+    "beneish_m_score": {
+      "value": "-1.85",
+      "interpretation": "Warning zone - above -2.22 threshold"
+    },
+    "accruals_ratio": {
+      "value": "12.5%",
+      "interpretation": "HIGH: Large accruals relative to assets, earnings quality concern"
+    }
+  },
+  "covenant_status": {
+    "minimum_ebitda": {
+      "required": "$50M",
+      "actual": "($23M)",
+      "status": "VIOLATION"
+    },
+    "fixed_charge_coverage": {
+      "required": "1.25x",
+      "actual": "0.45x",
+      "status": "VIOLATION"
+    },
+    "debt_to_ebitda": {
+      "required": "<4.0x",
+      "actual": "N/M",
+      "status": "VIOLATION"
+    },
+    "minimum_liquidity": {
+      "required": "$75M",
+      "actual": "$45M",
+      "status": "VIOLATION"
+    },
+    "waiver_status": "90-day limited waiver obtained, expires January 31, 2025"
+  },
+  "going_concern": {
+    "auditor_opinion": "Going concern paragraph included",
+    "key_concerns": [
+      "Recurring losses and negative operating cash flows",
+      "Negative working capital position",
+      "Covenant violations on debt agreements",
+      "Significant doubt about ability to continue as going concern"
+    ]
+  },
+  "calculation_inputs": {
+    "revenue": "$2,890M",
+    "cost_of_goods_sold": "$2,168M",
+    "gross_profit": "$722M",
+    "operating_income": "($123M)",
+    "ebitda": "($23M)",
+    "net_income": "($209M)",
+    "total_assets": "$2,445M",
+    "current_assets": "$846M",
+    "total_liabilities": "$2,494M",
+    "current_liabilities": "$1,269M",
+    "total_equity": "($49M)",
+    "total_debt": "$1,469M",
+    "cash_and_equivalents": "$45M",
+    "operating_cash_flow": "($89M)",
+    "capital_expenditures": "$34M",
+    "shares_outstanding": "89.5M"
+  },
+  "validation": {
+    "all_inputs_present": true,
+    "ratios_calculated_correctly": true,
+    "trends_identified": true,
+    "benchmarks_available": true,
+    "distress_indicators_flagged": true,
+    "not_meaningful_ratios_identified": true
+  }
+}

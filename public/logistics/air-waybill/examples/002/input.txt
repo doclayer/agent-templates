@@ -1,0 +1,108 @@
+HOUSE AIR WAYBILL
+Issued by: SWIFTAIR CARGO SOLUTIONS
+
+HAWB No: SCS-2024031598
+
+Master AWB: 157-98765432
+
+Shipper's Name and Address:
+NORDIC FRESH EXPORTS AB
+Hamngatan 42
+SE-411 14 Gothenburg
+Sweden
+VAT: SE556789012301
+Contact: Erik Lindqvist
+Tel: +46 31 123 4567
+Email: exports@nordicfresh.se
+
+Consignee's Name and Address:
+ARABIAN GOURMET IMPORTS LLC
+P.O. Box 28456
+Dubai Investment Park
+Dubai, UAE
+Contact: Ahmed Al-Rashid
+Tel: +971 4 885 6677
+Email: imports@arabiangourmet.ae
+
+Notify Party:
+COLD CHAIN LOGISTICS DUBAI
+Jebel Ali Free Zone
+Dubai, UAE
+Tel: +971 4 881 2233
+
+Issuing Agent:
+SWIFTAIR CARGO SOLUTIONS
+Landvetter Airport, Building C
+SE-438 80 Landvetter, Sweden
+IATA: 20-8 9876
+
+Airport of Departure: GOTHENBURG LANDVETTER (GOT)
+Airport of Destination: DUBAI INTERNATIONAL (DXB)
+
+Routing:
+To: FRA  By: LH  Flight: LH811 / 20MAR2024
+To: DXB  By: LH  Flight: LH630 / 20MAR2024
+
+Currency: EUR
+Charges: Weight PPD / Other PPD
+Declared Value for Carriage: NVD
+Declared Value for Customs: EUR 45,000.00
+
+Handling Information:
+*** PERISHABLE CARGO - PER ***
+TEMPERATURE CONTROLLED +2C TO +8C
+KEEP REFRIGERATED AT ALL TIMES
+PRIORITY HANDLING REQUIRED
+DO NOT FREEZE
+
+No. of Pieces  Gross Weight  Rate Class  Rate    Total
+12 PLT         2,450.0 K     C           2.95    7,227.50
+
+Nature and Quantity of Goods:
+1. FRESH ATLANTIC SALMON FILLETS
+   HS: 0304.41.0000
+   8 PALLETS - 1,850 KG NET
+
+2. NORWEGIAN KING CRAB LEGS
+   HS: 0306.14.9000
+   4 PALLETS - 420 KG NET
+
+TOTAL: 12 PALLETS
+PACKED IN INSULATED STYROFOAM BOXES WITH GEL PACKS
+ORIGIN: NORWAY/SWEDEN
+
+Special Cargo Indicator: PER
+
+Dimensions per pallet: 120x100x160 CM
+Total Volume: 23.04 CBM
+
+Other Charges:
+CD  A   350.00   Cool Dolly Charge
+TH  A   175.00   Temperature Handling
+FS  A   285.00   Fuel Surcharge
+SC  A    95.00   Security Charge
+AW  C    45.00   Documentation Fee
+
+Total Other Charges Due Agent: 905.00
+Total Other Charges Due Carrier: 45.00
+
+Prepaid Summary:
+Weight Charge:           7,227.50 EUR
+Valuation Charge:            0.00 EUR
+Tax:                         0.00 EUR
+Other Charges:             950.00 EUR
+TOTAL PREPAID:           8,177.50 EUR
+
+Collect: NIL
+
+This shipment complies with IATA Perishable Cargo Regulations (PCR).
+Shipper has verified cold chain integrity.
+
+Signature of Shipper or his Agent: E. Lindqvist
+Date: 2024-03-19
+Place: Gothenburg, Sweden
+
+Executed on: 2024-03-19
+At: Landvetter Airport
+Signature of Issuing Carrier or its Agent: [SIGNED]
+For: SWIFTAIR CARGO SOLUTIONS as Agent for LUFTHANSA CARGO

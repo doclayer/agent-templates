@@ -1,0 +1,1 @@
+Example demonstrating extraction of sales pipeline metrics including stage distribution, forecast accuracy, and deal aging analysis. Generates health report identifying bottlenecks and opportunities for acceleration.

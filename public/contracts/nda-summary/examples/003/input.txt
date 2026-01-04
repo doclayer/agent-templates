@@ -1,0 +1,277 @@
+MULTILATERAL CONFIDENTIALITY AND STANDSTILL AGREEMENT
+
+This Multilateral Confidentiality and Standstill Agreement (the "Agreement") is entered into as of December 15, 2025, by and among:
+
+(1) ATLANTIS HOLDINGS PLC, a public limited company incorporated in England and Wales (registered number 12345678) with its registered office at 1 Corporate Square, London EC2M 7AA (the "Target");
+
+(2) PACIFIC ACQUISITION CORP., a Delaware corporation with its principal place of business at 500 Financial District, San Francisco, CA 94111 (the "Initial Bidder");
+
+(3) EUROVENTURES S.A., a societe anonyme organized under the laws of Luxembourg with its registered office at 25 Boulevard Royal, L-2449 Luxembourg (the "Consortium Lead");
+
+(4) ASIAN INFRASTRUCTURE PARTNERS PTE. LTD., a private limited company incorporated in Singapore (UEN 202512345A) with its registered office at 10 Marina Boulevard, Singapore 018983 (the "Consortium Member");
+
+(5) DEUTSCHE KAPITAL GMBH, a limited liability company organized under the laws of Germany with its registered office at Taunusanlage 12, 60325 Frankfurt am Main, Germany (the "Financial Advisor" or "Sponsor"); and
+
+(6) SOVEREIGN WEALTH FUND OF [COUNTRY REDACTED], a sovereign wealth fund established under the laws of [JURISDICTION REDACTED] (the "Co-Investor")
+
+(each a "Party" and together the "Parties")
+
+WHEREAS:
+
+(A) Target is a publicly listed company on the London Stock Exchange (Premium Listing, FTSE 250 constituent);
+
+(B) Initial Bidder has made a preliminary approach regarding a potential acquisition of Target (the "Transaction") and has entered into a prior bilateral NDA dated October 1, 2025 with Target (the "Prior NDA");
+
+(C) Consortium Lead is forming a consortium (the "Consortium") with Consortium Member, Sponsor, and Co-Investor to submit a competing offer;
+
+(D) Target has agreed to permit all Parties access to confidential information regarding Target for the purpose of evaluating and, if applicable, pursuing the Transaction;
+
+(E) The UK Takeover Panel has been consulted regarding information sharing arrangements under Rule 21.3;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the Parties agree as follows:
+
+1. DEFINITIONS AND INTERPRETATION
+
+1.1 "Confidential Information" means all information relating to Target, its subsidiaries, business, assets, liabilities, financial position, customers, suppliers, employees, or prospects, in whatever form, disclosed by or on behalf of Target to any Receiving Party, including:
+
+(a) Due diligence materials made available in the virtual data room;
+(b) Management presentations and Q&A sessions;
+(c) Financial models, projections, and budgets;
+(d) Customer and supplier contracts and relationships;
+(e) Employee information and compensation data;
+(f) Pending and threatened litigation;
+(g) Regulatory correspondence and investigations;
+(h) The fact that discussions or negotiations are taking place;
+(i) The terms of any offer or indication of interest;
+(j) [ADDITIONAL CATEGORIES TO BE SPECIFIED]
+
+1.2 "Receiving Party" means any Party receiving Confidential Information from Target.
+
+1.3 "Representatives" means directors, officers, employees, agents, advisors (including legal, financial, and accounting advisors), consultants, and financing sources, in each case who have a need to know for purposes of evaluating the Transaction.
+
+[NOTE: Definition of "Associates" under the Takeover Code to be confirmed with counsel]
+
+2. CONFIDENTIALITY OBLIGATIONS
+
+2.1 Basic Obligation. Each Receiving Party agrees to:
+
+(a) Hold all Confidential Information in strict confidence;
+(b) Use Confidential Information solely for the purpose of evaluating the Transaction;
+(c) Not disclose Confidential Information to any person except as permitted herein;
+(d) Protect Confidential Information with at least the same degree of care used to protect its own confidential information, but in no event less than reasonable care.
+
+2.2 Permitted Disclosures. A Receiving Party may disclose Confidential Information to:
+
+(a) Its Representatives who need to know for Transaction evaluation, provided such Representatives are bound by confidentiality obligations at least as protective as this Agreement;
+
+(b) Within the Consortium: Consortium Lead, Consortium Member, Sponsor, and Co-Investor may share Confidential Information with each other and their respective Representatives for purposes of coordinating the Consortium's evaluation and potential offer;
+
+[DISPUTED: Initial Bidder objects to Consortium information sharing - matter referred to Takeover Panel]
+
+2.3 Asymmetric Disclosure Rights.
+
+(a) Initial Bidder shall receive access to Category A Information (financial due diligence) and Category B Information (commercial due diligence);
+
+(b) Consortium Members shall initially receive access to Category A Information only; access to Category B Information shall be granted only upon submission of a formal offer meeting Target's valuation expectations;
+
+(c) Co-Investor shall receive only summary information until regulatory approvals for investment in Target's jurisdiction are obtained;
+
+[Co-Investor STATUS: Foreign Investment Review pending - expected timeline 4-6 months]
+
+3. CONFIDENTIALITY TERM
+
+3.1 Varying Durations.
+
+(a) General Confidential Information: Two (2) years from the date of disclosure;
+
+(b) Trade Secrets: For so long as such information remains a trade secret, or five (5) years from disclosure, whichever is longer;
+
+(c) Personal Data (including employee information): Perpetual, or as required by applicable data protection laws;
+
+(d) Information regarding the Transaction process, negotiations, and offers: [DURATION DISPUTED - Target proposes perpetual; Initial Bidder proposes 12 months; Consortium proposes 2 years]
+
+3.2 Survival. The confidentiality obligations shall survive any termination of this Agreement for the applicable periods set forth in Section 3.1.
+
+4. CLEANSING STATEMENT PROVISIONS
+
+4.1 Public Disclosure Right. Notwithstanding Section 2, Target may publicly disclose information regarding any offer, indication of interest, or material term through a "cleansing statement" made via Regulatory Information Service announcement if:
+
+(a) Required by applicable law or regulation;
+(b) Required by the Takeover Panel or Takeover Code;
+(c) Target determines, acting reasonably, that disclosure is necessary to ensure an informed market for Target's securities; or
+(d) [ADDITIONAL TRIGGERS UNDER NEGOTIATION]
+
+4.2 Effect of Cleansing. Any information properly disclosed pursuant to Section 4.1 shall no longer constitute Confidential Information.
+
+4.3 [DISPUTED: Initial Bidder requests 24-hour advance notice before cleansing; Target has offered "reasonable efforts" to provide notice "where practicable" - not agreed]
+
+5. STANDSTILL PROVISIONS
+
+5.1 Initial Bidder Standstill. Initial Bidder agrees that, for a period of twelve (12) months from the date hereof, without Target's prior written consent, it will not:
+
+(a) Acquire or agree to acquire any voting securities or assets of Target;
+(b) Make any public announcement regarding an intention to acquire Target;
+(c) Solicit proxies or seek to influence voting of Target's securities;
+(d) Enter into any arrangement with others regarding the foregoing;
+(e) Request Target to waive or amend any standstill provisions.
+
+5.2 Consortium Standstill. Each Consortium Party agrees to the same restrictions in Section 5.1, with the following modifications:
+
+(a) Consortium Members may coordinate among themselves regarding a joint offer;
+(b) Fall-away provision: Standstill terminates automatically if Target announces agreement with a third party;
+(c) [DISPUTED: Consortium requests "put up or shut up" deadline protection - under discussion]
+
+5.3 [NOTE: Standstill provisions to be reviewed for Takeover Code compliance]
+
+6. MANDATORY DISCLOSURES
+
+6.1 Permitted Legal Disclosures. A Receiving Party may disclose Confidential Information if required by:
+
+(a) Applicable law, regulation, or legal process;
+(b) Any governmental, regulatory, or supervisory authority with jurisdiction;
+(c) Stock exchange rules applicable to any Party;
+(d) The UK Takeover Code or Takeover Panel;
+
+PROVIDED that the disclosing Party shall:
+(i) To the extent legally permitted, provide Target with prompt notice of the disclosure requirement;
+(ii) Cooperate with Target in seeking a protective order or confidential treatment;
+(iii) Disclose only such information as is legally required.
+
+6.2 Conflicting Regulatory Requirements.
+
+[NOTE: Parties are subject to disclosure requirements under multiple regulatory regimes that may conflict:]
+
+(a) Initial Bidder: U.S. Securities and Exchange Commission disclosure requirements under Hart-Scott-Rodino, Schedule 13D, and tender offer rules
+
+(b) Consortium Lead: Luxembourg CSSF disclosure requirements and EU Market Abuse Regulation
+
+(c) Consortium Member: Singapore Securities and Futures Act and Code on Takeovers and Mergers
+
+(d) Sponsor: German Securities Trading Act (WpHG) and BaFin disclosure requirements
+
+(e) Target: UK FCA Listing Rules, Disclosure Guidance and Transparency Rules, and UK Takeover Code
+
+[CONFLICTS IDENTIFIED: SEC 13D timing may require disclosure before UK Takeover Code permits announcement. EU MAR may require disclosure that would violate standstill. Legal opinions being obtained from each jurisdiction.]
+
+7. RETURN AND DESTRUCTION OF INFORMATION
+
+7.1 Upon Request. Upon Target's written request, each Receiving Party shall promptly:
+
+(a) Return to Target all documents and materials containing Confidential Information; OR
+(b) Destroy such documents and materials;
+
+AND in either case, certify in writing that it has complied with this Section 7.1.
+
+7.2 Retention Requirements.
+
+[DISPUTED: Parties cannot agree on retention requirements]
+
+(a) Initial Bidder position: Entitled to retain copies as required by U.S. litigation hold policies for 7 years
+(b) Consortium Lead position: Entitled to retain copies as required by Luxembourg record-keeping for 10 years
+(c) Target position: All copies must be destroyed within 30 days, with limited exception for legal holds in active litigation
+(d) Sponsor position: German regulatory requirements mandate 6-year retention for compliance records
+
+7.3 Electronic Copies. [PROVISION INCOMPLETE - parties acknowledge that complete destruction of electronic copies may not be practicable given automatic backup systems; wording under negotiation]
+
+8. REMEDIES
+
+8.1 Injunctive Relief. Each Party acknowledges that breach of this Agreement may cause irreparable harm for which monetary damages would be inadequate. Accordingly, each Party shall be entitled to seek injunctive relief without posting bond.
+
+8.2 [SECTION RESERVED - indemnification provisions under negotiation]
+
+9. GOVERNING LAW AND JURISDICTION
+
+9.1 Governing Law. This Agreement shall be governed by:
+
+(a) As between Target and Initial Bidder: The laws of England and Wales
+(b) As between Target and Consortium Members: The laws of England and Wales
+(c) As among Consortium Members: [DISPUTED - Luxembourg law proposed by Consortium Lead; Singapore law proposed by Consortium Member; English law proposed by Sponsor]
+(d) As to Co-Investor: [TO BE DETERMINED pending foreign investment approval]
+
+9.2 Jurisdiction. The courts of [JURISDICTION TO BE AGREED] shall have exclusive jurisdiction over disputes arising hereunder.
+
+[NOTE: Forum selection clause must be consistent with Takeover Panel's jurisdiction over offer-related disputes]
+
+10. GENERAL PROVISIONS
+
+10.1 Entire Agreement. This Agreement constitutes the entire agreement among the Parties regarding the subject matter hereof.
+
+[NOTE: Initial Bidder's Prior NDA dated October 1, 2025 remains in effect for matters not covered by this Agreement. Interaction between agreements to be clarified.]
+
+10.2 Amendments. No amendment shall be effective unless in writing and signed by all Parties.
+
+10.3 Assignment. No Party may assign this Agreement without consent of all other Parties.
+
+10.4 Severability. If any provision is held invalid, the remaining provisions shall remain in full force and effect.
+
+10.5 Counterparts. This Agreement may be executed in counterparts.
+
+10.6 No Partnership or Joint Venture. Nothing herein creates a partnership or joint venture among the Parties.
+
+[IMPORTANT: Consortium members should document that the Consortium does not constitute "acting in concert" under the Takeover Code other than with respect to the formal offer, if made]
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date first above written.
+
+ATLANTIS HOLDINGS PLC
+
+By: ___________________________
+Name: [TO BE CONFIRMED]
+Title: General Counsel
+Date: December 15, 2025
+
+PACIFIC ACQUISITION CORP.
+
+By: ___________________________
+Name: Jonathan Michaels
+Title: Chief Executive Officer
+Date: December 15, 2025
+
+EUROVENTURES S.A.
+
+By: ___________________________
+Name: [TO BE CONFIRMED]
+Title: Managing Director
+Date: [NOT YET SIGNED - awaiting board approval]
+
+ASIAN INFRASTRUCTURE PARTNERS PTE. LTD.
+
+By: ___________________________
+Name: Chen Wei Lin
+Title: Executive Director
+Date: December 15, 2025
+
+DEUTSCHE KAPITAL GMBH
+
+By: ___________________________
+Name: [TO BE CONFIRMED]
+Title: [TO BE CONFIRMED]
+Date: [NOT YET SIGNED - awaiting supervisory board approval]
+
+SOVEREIGN WEALTH FUND OF [COUNTRY REDACTED]
+
+By: ___________________________
+Name: [REDACTED]
+Title: [REDACTED]
+Date: [SIGNING CONDITIONAL ON FOREIGN INVESTMENT APPROVAL]
+
+================================================================================
+OPEN ITEMS TRACKER
+
+| # | Issue | Status | Owner |
+|---|-------|--------|-------|
+| 1 | Consortium information sharing - Initial Bidder objection | Takeover Panel referral | Target |
+| 2 | Transaction information confidentiality period | Disputed | All Parties |
+| 3 | Cleansing statement advance notice | Not agreed | Initial Bidder/Target |
+| 4 | Put up or shut up protection | Under discussion | Consortium |
+| 5 | Regulatory conflict analysis | Legal opinions pending | Each Party |
+| 6 | Return/destruction retention requirements | Disputed | All Parties |
+| 7 | Electronic copies destruction wording | Incomplete | All Parties |
+| 8 | Indemnification provisions | Under negotiation | All Parties |
+| 9 | Governing law for Consortium relationships | Disputed | Consortium |
+| 10 | Forum selection clause | Not agreed | All Parties |
+| 11 | Prior NDA interaction | To be clarified | Initial Bidder/Target |
+| 12 | "Acting in concert" documentation | Required | Consortium |
+| 13 | EuroVentures board approval | Pending | Consortium Lead |
+| 14 | Deutsche Kapital supervisory board approval | Pending | Sponsor |
+| 15 | Co-Investor foreign investment approval | Pending (4-6 months) | Co-Investor |
+================================================================================

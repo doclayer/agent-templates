@@ -1,0 +1,99 @@
+USMCA CERTIFICATION OF ORIGIN
+(United States-Mexico-Canada Agreement)
+
+CERTIFICATION REFERENCE: USMCA-2024-MX-00892
+
+BLANKET PERIOD: From April 1, 2024 To March 31, 2025
+
+CERTIFIER:
+[X] EXPORTER  [ ] PRODUCER  [ ] IMPORTER
+
+1. CERTIFIER INFORMATION:
+Name: Carlos Mendez
+Title: Export Operations Director
+Company: ELECTRONICA MONTERREY S.A. DE C.V.
+Address: Av. Industriales 2500, Parque Industrial Apodaca
+         Apodaca, Nuevo Leon, C.P. 66600
+         Mexico
+Tax ID (RFC): EMO890512AB3
+Telephone: +52 81 8156 7890
+Email: cmendez@electronicamty.com.mx
+
+2. EXPORTER:
+ELECTRONICA MONTERREY S.A. DE C.V.
+Av. Industriales 2500
+Parque Industrial Apodaca
+Apodaca, Nuevo Leon, C.P. 66600
+Mexico
+Tax ID: EMO890512AB3
+
+3. PRODUCER:
+[X] Same as Exporter
+[ ] Available upon request by importing authorities
+[ ] See attached list
+
+4. IMPORTER:
+TECH COMPONENTS USA LLC
+9800 Westheimer Road, Suite 1200
+Houston, TX 77042
+United States
+EIN: 76-4567891
+
+5. DESCRIPTION OF GOODS:
+
+HS Code           Description                        Origin Criterion    Country of Origin
+--------------------------------------------------------------------------------------
+8534.00.0040     PRINTED CIRCUIT ASSEMBLIES         C                   MEXICO
+                 - Multi-layer PCBs
+                 - SMT Assembled Boards
+                 - LED Driver Circuits
+
+8536.90.4000     ELECTRICAL CONNECTORS              C                   MEXICO
+                 - USB-C Connectors
+                 - Board-to-Board Connectors
+                 - Wire Harness Assemblies
+
+8542.31.0000     INTEGRATED CIRCUITS                B                   MEXICO
+                 - Microcontrollers
+                 - Power Management ICs
+                 (Produced from originating materials)
+
+6. ORIGIN CRITERIA USED:
+Criterion C: Goods produced in the territory using non-originating materials
+            that satisfy the product-specific rule of origin
+
+Note: For HS 8542.31.0000 - Criterion B applied as all materials used in
+production were originating materials from USMCA territory.
+
+7. ADDITIONAL CERTIFICATION ELEMENTS:
+- De Minimis applied: No
+- Cumulation applied: Yes (materials from USA used in production)
+- Net Cost method used for RVC calculation where applicable
+
+8. INVOICE REFERENCES (where applicable):
+Multiple shipments under this blanket certificate
+Sample Invoice: EM-INV-2024-0456 dated April 15, 2024
+
+9. CERTIFICATION:
+I certify that:
+- The information on this document is true and accurate and I assume the
+  responsibility for proving such representations. I understand that I am
+  liable for any false statements or material omissions made on or in
+  connection with this document.
+- I agree to maintain and present upon request, documentation necessary to
+  support this certification, and to inform, in writing, all persons to whom
+  the certification was given of any changes that could affect the accuracy
+  or validity of this certification.
+- The goods originated in the territory of one or more of the Parties, and
+  comply with the origin requirements specified for those goods in the
+  United States-Mexico-Canada Agreement. There has been no further production
+  or any other operation outside the territories of the Parties, other than
+  unloading, reloading, or any other operation necessary to preserve the
+  goods in good condition or to transport the goods to the territory of a Party.
+
+AUTHORIZED SIGNATURE: [SIGNED]
+Carlos Mendez
+Export Operations Director
+
+DATE: April 1, 2024
+PLACE: Monterrey, Nuevo Leon, Mexico

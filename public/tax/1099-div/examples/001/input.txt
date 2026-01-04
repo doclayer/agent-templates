@@ -1,0 +1,52 @@
+1099-DIV                                                    2024
+Dividends and Distributions                                 Copy B
+                                                           For Recipient
+
+PAYER'S name, street address, city, state, ZIP code:
+FIDELITY INVESTMENTS
+PO BOX 770001
+CINCINNATI, OH 45277
+
+PAYER'S TIN: 00-0000000
+PAYER'S telephone number: (800) 555-3456
+
+RECIPIENT'S TIN: 000-00-1234
+
+RECIPIENT'S name, street address, city, state, ZIP code:
+ROBERT J ANDERSON
+567 INVESTMENT LANE
+BOSTON, MA 02101
+
+Account number: ****7890
+
+                                                           OMB No. 1545-0110
+
+1a  Total ordinary dividends ................................. $4,567.89
+1b  Qualified dividends ...................................... $3,890.00
+2a  Total capital gain distr. ................................ $1,234.56
+2b  Unrecap. Sec. 1250 gain .................................. $0.00
+2c  Section 1202 gain ........................................ $0.00
+2d  Collectibles (28%) gain .................................. $0.00
+2e  Section 897 ordinary dividends ........................... $0.00
+2f  Section 897 capital gain ................................. $0.00
+3   Nondividend distributions ................................ $0.00
+4   Federal income tax withheld .............................. $0.00
+5   Section 199A dividends ................................... $456.78
+6   Investment expenses ...................................... $0.00
+7   Foreign tax paid ......................................... $67.89
+8   Foreign country or U.S. possession ....................... VARIOUS
+9   Cash liquidation distributions ........................... $0.00
+10  Noncash liquidation distributions ........................ $0.00
+11  FATCA filing requirement ................................. [ ]
+12  Exempt-interest dividends ................................ $234.56
+13  Specified private activity bond interest dividends ....... $0.00
+
+14  State   15 State identification no.   16 State tax withheld
+    MA          00-0000000                    $0.00
+
+Form 1099-DIV                    www.irs.gov/Form1099DIV      Department of the Treasury - IRS
+
+This is important tax information and is being furnished to the IRS.
+If you are required to file a return, a negligence penalty or other
+sanction may be imposed on you if this income is taxable and the IRS
+determines that it has not been reported.

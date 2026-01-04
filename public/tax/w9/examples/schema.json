@@ -1,0 +1,203 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form W-9 Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form W-9 (Request for Taxpayer Identification Number and Certification) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "taxpayer_info",
+    "tin",
+    "validation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "w9",
+      "description": "Document type identifier"
+    },
+    "form_revision_date": {
+      "type": "string",
+      "description": "Rev. Month Year (e.g., Rev. March 2024)"
+    },
+    "taxpayer_info": {
+      "type": "object",
+      "required": [
+        "name",
+        "tax_classification"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name as shown on income tax return (Line 1)"
+        },
+        "business_name": {
+          "type": "string",
+          "description": "Business name/DBA if different (Line 2)"
+        },
+        "tax_classification": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "individual",
+                "sole_proprietor",
+                "c_corp",
+                "s_corp",
+                "partnership",
+                "trust_estate",
+                "llc",
+                "other"
+              ],
+              "description": "Tax classification type"
+            },
+            "llc_tax_classification": {
+              "type": "string",
+              "enum": [
+                "C",
+                "S",
+                "P"
+              ],
+              "description": "C/S/P if LLC"
+            },
+            "other_description": {
+              "type": "string",
+              "description": "If other, description"
+            }
+          },
+          "description": "Tax classification"
+        },
+        "exempt_payee_code": {
+          "type": "string",
+          "description": "Code 1-13 if applicable"
+        },
+        "fatca_exemption_code": {
+          "type": "string",
+          "description": "FATCA code if applicable"
+        }
+      },
+      "description": "Taxpayer info"
+    },
+    "address": {
+      "type": "object",
+      "properties": {
+        "street": {
+          "type": "string",
+          "description": "Number, street, apt/suite (Line 5)"
+        },
+        "city": {
+          "type": "string",
+          "description": "City"
+        },
+        "state": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "State code"
+        },
+        "zip": {
+          "type": "string",
+          "description": "Zip"
+        },
+        "requester_name_address": {
+          "type": "string",
+          "description": "Requester info if shown (Line 6)"
+        }
+      },
+      "description": "Address"
+    },
+    "account_numbers": {
+      "type": "string",
+      "description": "List account number(s) if provided (Line 7)"
+    },
+    "tin": {
+      "type": "object",
+      "required": [
+        "type",
+        "number"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "SSN",
+            "EIN"
+          ],
+          "description": "Type of TIN"
+        },
+        "number": {
+          "type": "string",
+          "description": "TIN (masked)"
+        },
+        "last_4": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$",
+          "description": "Last 4 digits"
+        },
+        "format_valid": {
+          "type": "boolean",
+          "description": "Whether TIN format is valid"
+        }
+      },
+      "description": "Tin"
+    },
+    "certification": {
+      "type": "object",
+      "properties": {
+        "signed": {
+          "type": "boolean",
+          "description": "Whether form is signed"
+        },
+        "signature_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signature date"
+        },
+        "backup_withholding_exempt": {
+          "type": "boolean",
+          "description": "Whether exempt from backup withholding"
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of certifications made"
+        }
+      },
+      "description": "Certification"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "name_present": {
+          "type": "boolean",
+          "description": "Name present"
+        },
+        "tin_present": {
+          "type": "boolean",
+          "description": "Tin present"
+        },
+        "classification_selected": {
+          "type": "boolean",
+          "description": "Classification selected"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        },
+        "date_present": {
+          "type": "boolean",
+          "description": "Date present"
+        },
+        "form_complete": {
+          "type": "boolean",
+          "description": "Form complete"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

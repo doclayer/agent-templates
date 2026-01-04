@@ -1,0 +1,1 @@
+Polish national ID card with regional variations and PESEL number. Tests extraction of Central European identity format with nationality and issuing authority details.

@@ -1,0 +1,1 @@
+Distressed company financial ratio analysis with negative equity, operating losses, negative EBITDA, and covenant violations. Demonstrates handling of N/M (not meaningful) ratios when denominators are negative or zero, Altman Z-score in distress zone, going concern issues, and multiple covenant breaches.

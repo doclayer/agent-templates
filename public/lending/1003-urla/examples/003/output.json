@@ -1,0 +1,254 @@
+{
+  "document_type": "1003_urla",
+  "form_version": "redesigned_2020",
+  "lender_info": {
+    "lender_name": "Mountain View Mortgage Partners",
+    "lender_nmls": "334455",
+    "loan_originator": "Kevin O'Brien",
+    "lo_nmls": "556677",
+    "loan_number": "MVMP-2024-SE-00234"
+  },
+  "section_1_borrower_info": {
+    "borrower": {
+      "first_name": "Marcus",
+      "middle_name": "Anthony",
+      "last_name": "Chen",
+      "suffix": "",
+      "ssn": "XXX-XX-8934",
+      "date_of_birth": "1978-09-12",
+      "citizenship": "us_citizen",
+      "marital_status": "separated",
+      "dependents_count": "3",
+      "dependents_ages": "16, 14, 10",
+      "contact": {
+        "home_phone": "",
+        "cell_phone": "(512) 555-9876",
+        "work_phone": "(512) 555-4321",
+        "email": "marcus.chen@techconsulting.com"
+      }
+    },
+    "co_borrower": {
+      "present": false,
+      "first_name": "",
+      "last_name": "",
+      "ssn": "",
+      "date_of_birth": "",
+      "citizenship": "",
+      "marital_status": ""
+    }
+  },
+  "section_2_financial_assets": {
+    "checking_savings": [
+      {
+        "institution": "Silicon Valley Bank",
+        "account_type": "checking",
+        "account_number": "XXXX7823",
+        "balance": "145670.00",
+        "business_account": true
+      },
+      {
+        "institution": "Chase Bank",
+        "account_type": "checking",
+        "account_number": "XXXX4512",
+        "balance": "28340.00"
+      },
+      {
+        "institution": "Capital One",
+        "account_type": "savings",
+        "account_number": "XXXX9901",
+        "balance": "52180.00"
+      },
+      {
+        "institution": "Schwab",
+        "account_type": "money_market",
+        "account_number": "XXXX3345",
+        "balance": "78500.00"
+      }
+    ],
+    "other_assets": [
+      {
+        "type": "retirement",
+        "description": "Vanguard SEP-IRA",
+        "value": "412000.00"
+      },
+      {
+        "type": "stocks",
+        "description": "Individual Brokerage - Stocks/ETFs",
+        "value": "156780.00"
+      },
+      {
+        "type": "other",
+        "description": "2023 Tesla Model S - Automobile",
+        "value": "65000.00"
+      },
+      {
+        "type": "other",
+        "description": "Cryptocurrency Holdings (Bitcoin/Ethereum)",
+        "value": "45000.00"
+      }
+    ],
+    "total_assets": "983470.00"
+  },
+  "section_3_liabilities": {
+    "liabilities": [
+      {
+        "creditor": "American Express Business Platinum",
+        "account_type": "revolving",
+        "account_number": "XXXX6789",
+        "unpaid_balance": "12450.00",
+        "monthly_payment": "500.00",
+        "to_be_paid_off": false,
+        "business_debt": true
+      },
+      {
+        "creditor": "Tesla Financing",
+        "account_type": "installment",
+        "account_number": "XXXX2234",
+        "unpaid_balance": "42800.00",
+        "monthly_payment": "1125.00",
+        "to_be_paid_off": false
+      },
+      {
+        "creditor": "Discover Personal Loan",
+        "account_type": "installment",
+        "account_number": "XXXX5567",
+        "unpaid_balance": "8900.00",
+        "monthly_payment": "325.00",
+        "to_be_paid_off": true
+      }
+    ],
+    "child_support_obligation": {
+      "monthly_payment": "2400.00",
+      "court_ordered": true
+    },
+    "total_liabilities": "64150.00",
+    "total_monthly_payments": "4350.00"
+  },
+  "section_4_employment_income": {
+    "current_employment": {
+      "employer_name": "Chen Technology Consulting LLC",
+      "employer_address": "892 Entrepreneur Way, Suite 100, Austin, TX 78701",
+      "position_title": "Owner/Principal Consultant",
+      "start_date": "2016-03-01",
+      "years_in_profession": "15",
+      "employment_type": "self_employed",
+      "ownership_share": "100",
+      "business_type": "S-Corporation"
+    },
+    "self_employment_income": {
+      "year_2023": {
+        "gross_receipts": "485000.00",
+        "business_expenses": "142500.00",
+        "net_business_income": "342500.00",
+        "depreciation_add_back": "28000.00",
+        "adjusted_net_income": "370500.00"
+      },
+      "year_2022": {
+        "gross_receipts": "412000.00",
+        "net_business_income": "298000.00",
+        "depreciation_add_back": "25000.00",
+        "adjusted_net_income": "323000.00"
+      },
+      "two_year_average": "346750.00",
+      "income_trend": "increasing"
+    },
+    "income": {
+      "base_monthly": "28895.83",
+      "overtime_monthly": "0.00",
+      "bonus_monthly": "0.00",
+      "commission_monthly": "0.00",
+      "other_monthly": "1250.00",
+      "total_monthly": "30145.83"
+    },
+    "previous_employment": []
+  },
+  "section_5_loan_property": {
+    "loan_info": {
+      "loan_purpose": "purchase",
+      "loan_amount": "850000.00",
+      "loan_term_months": "360",
+      "interest_rate": "7.125",
+      "loan_type": "conventional",
+      "loan_program": "jumbo",
+      "amortization_type": "fixed",
+      "arm_type": ""
+    },
+    "property": {
+      "address": {
+        "street": "4567 Hill Country Estate Drive",
+        "unit": "",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78746",
+        "county": "Travis"
+      },
+      "property_value": "1200000.00",
+      "property_type": "single_family",
+      "units": "1",
+      "occupancy": "primary_residence",
+      "year_built": "2021",
+      "legal_description": "Lot 12, Block 3, Hill Country Estates Phase II, as recorded in Volume 2456, Page 789, Travis County Records"
+    },
+    "title_info": {
+      "title_manner": "Marcus Anthony Chen as Sole and Separate Property",
+      "estate_type": "fee_simple",
+      "source_of_down_payment": "Personal Savings: $250,000.00; Liquidation of Stocks: $100,000.00"
+    }
+  },
+  "section_6_declarations": {
+    "outstanding_judgments": false,
+    "bankruptcy_past_7_years": false,
+    "foreclosure_past_7_years": false,
+    "lawsuit_party": false,
+    "loan_default": false,
+    "alimony_child_support": true,
+    "alimony_child_support_amount": "2400.00",
+    "borrowed_down_payment": false,
+    "co_maker_endorser": false,
+    "us_citizen": true,
+    "permanent_resident": false,
+    "primary_residence": true,
+    "ownership_interest_past_3_years": true,
+    "ownership_interest_explanation": "Sold previous primary residence 06/2024 for $650,000"
+  },
+  "section_7_demographic": {
+    "ethnicity": "not_hispanic_latino",
+    "race": ["asian"],
+    "sex": "male",
+    "collection_method": "face_to_face"
+  },
+  "section_8_loan_originator": {
+    "organization_name": "Mountain View Mortgage Partners",
+    "organization_nmls": "334455",
+    "organization_address": "500 Congress Avenue, Suite 1200, Austin, TX 78701",
+    "originator_name": "Kevin O'Brien",
+    "originator_nmls": "556677",
+    "originator_email": "kevin.obrien@mvmortgage.com",
+    "originator_phone": "(512) 555-8000"
+  },
+  "section_9_signatures": {
+    "borrower_signed": true,
+    "borrower_date": "2024-11-05",
+    "co_borrower_signed": false,
+    "co_borrower_date": ""
+  },
+  "calculated_ratios": {
+    "ltv": "70.83",
+    "dti_front": "22.4",
+    "dti_back": "36.8"
+  },
+  "underwriting_notes": {
+    "self_employed": true,
+    "documentation_type": "full_doc",
+    "income_analysis": "Two-year average of self-employment income with increasing trend",
+    "child_support_deducted": true,
+    "asset_liquidation_for_down_payment": true
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "ssn_format_valid": true,
+    "income_documented": true,
+    "signatures_present": true,
+    "self_employment_verified": true
+  }
+}

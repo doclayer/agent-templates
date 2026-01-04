@@ -1,0 +1,1 @@
+Example showing extraction of EU VAT invoice with multiple VAT rates and reverse charge rules. Handles cross-border invoice scenarios with VAT compliance validation for different jurisdictions.

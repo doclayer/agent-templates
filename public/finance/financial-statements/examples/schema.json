@@ -1,0 +1,622 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Financial Statements Extractor",
+  "description": "Extract data from financial statements including balance sheets, income statements, and cash flow statements.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "financial_statements",
+        "balance_sheet",
+        "income_statement",
+        "cash_flow",
+        "equity"
+      ],
+      "description": "Document type"
+    },
+    "statement_type": {
+      "type": "string",
+      "description": "Statement type"
+    },
+    "reporting_standard": {
+      "type": "string",
+      "enum": [
+        "GAAP",
+        "IFRS",
+        "Other"
+      ],
+      "description": "Reporting standard"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date",
+      "description": "Period end"
+    },
+    "period_type": {
+      "type": "string",
+      "enum": [
+        "Annual",
+        "Quarterly",
+        "Monthly"
+      ],
+      "description": "Period type"
+    },
+    "comparative_periods": {
+      "type": "boolean",
+      "description": "Comparative periods"
+    },
+    "entity_info": {
+      "type": "object",
+      "properties": {
+        "company_name": {
+          "type": "string",
+          "description": "Company name"
+        },
+        "ticker_symbol": {
+          "type": "string",
+          "description": "Ticker symbol"
+        },
+        "fiscal_year_end": {
+          "type": "string",
+          "description": "Fiscal year end"
+        },
+        "reporting_currency": {
+          "type": "string",
+          "description": "Reporting currency"
+        }
+      },
+      "description": "Entity info"
+    },
+    "balance_sheet": {
+      "type": "object",
+      "properties": {
+        "as_of_date": {
+          "type": "string",
+          "format": "date",
+          "description": "As of date"
+        },
+        "assets": {
+          "type": "object",
+          "properties": {
+            "current_assets": {
+              "type": "object",
+              "properties": {
+                "cash_and_equivalents": {
+                  "type": "string",
+                  "description": "Cash and equivalents"
+                },
+                "short_term_investments": {
+                  "type": "string",
+                  "description": "Short term investments"
+                },
+                "accounts_receivable_net": {
+                  "type": "string",
+                  "description": "Accounts receivable net"
+                },
+                "inventory": {
+                  "type": "string",
+                  "description": "Inventory"
+                },
+                "prepaid_expenses": {
+                  "type": "string",
+                  "description": "Prepaid expenses"
+                },
+                "total_current_assets": {
+                  "type": "string",
+                  "description": "Total "
+                }
+              },
+              "description": "Current assets"
+            },
+            "non_current_assets": {
+              "type": "object",
+              "properties": {
+                "property_plant_equipment_net": {
+                  "type": "string",
+                  "description": "Property plant equipment net"
+                },
+                "goodwill": {
+                  "type": "string",
+                  "description": "Goodwill"
+                },
+                "intangible_assets": {
+                  "type": "string",
+                  "description": "Intangible assets"
+                },
+                "deferred_tax_assets": {
+                  "type": "string",
+                  "description": "Deferred tax assets"
+                },
+                "other_non_current_assets": {
+                  "type": "string",
+                  "description": "Other non current assets"
+                },
+                "total_non_current_assets": {
+                  "type": "string",
+                  "description": "Total "
+                }
+              },
+              "description": "Non current assets"
+            },
+            "total_assets": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Assets"
+        },
+        "liabilities": {
+          "type": "object",
+          "properties": {
+            "current_liabilities": {
+              "type": "object",
+              "properties": {
+                "accounts_payable": {
+                  "type": "string",
+                  "description": "Accounts payable"
+                },
+                "accrued_expenses": {
+                  "type": "string",
+                  "description": "Accrued expenses"
+                },
+                "current_portion_long_term_debt": {
+                  "type": "string",
+                  "description": "Current portion long term debt"
+                },
+                "deferred_revenue": {
+                  "type": "string",
+                  "description": "Deferred revenue"
+                },
+                "other_current_liabilities": {
+                  "type": "string",
+                  "description": "Other current liabilities"
+                },
+                "total_current_liabilities": {
+                  "type": "string",
+                  "description": "Total "
+                }
+              },
+              "description": "Current liabilities"
+            },
+            "non_current_liabilities": {
+              "type": "object",
+              "properties": {
+                "long_term_debt": {
+                  "type": "string",
+                  "description": "Long term debt"
+                },
+                "deferred_tax_liabilities": {
+                  "type": "string",
+                  "description": "Deferred tax liabilities"
+                },
+                "pension_obligations": {
+                  "type": "string",
+                  "description": "Pension obligations"
+                },
+                "other_non_current_liabilities": {
+                  "type": "string",
+                  "description": "Other non current liabilities"
+                },
+                "total_non_current_liabilities": {
+                  "type": "string",
+                  "description": "Total "
+                }
+              },
+              "description": "Non current liabilities"
+            },
+            "total_liabilities": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Liabilities"
+        },
+        "equity": {
+          "type": "object",
+          "properties": {
+            "common_stock": {
+              "type": "string",
+              "description": "Common stock"
+            },
+            "additional_paid_in_capital": {
+              "type": "string",
+              "description": "Additional paid in capital"
+            },
+            "retained_earnings": {
+              "type": "string",
+              "description": "Retained earnings"
+            },
+            "treasury_stock": {
+              "type": "string",
+              "description": "Treasury stock"
+            },
+            "accumulated_other_comprehensive_income": {
+              "type": "string",
+              "description": "Accumulated other comprehensive income"
+            },
+            "total_stockholders_equity": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Equity"
+        },
+        "total_assets": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_liabilities": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_stockholders_equity": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_liabilities_and_equity": {
+          "type": "string",
+          "description": "Total "
+        }
+      },
+      "description": "Balance sheet"
+    },
+    "income_statement": {
+      "type": "object",
+      "properties": {
+        "period_start": {
+          "type": "string",
+          "format": "date",
+          "description": "Period start"
+        },
+        "period_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Period end"
+        },
+        "revenue": {
+          "type": "object",
+          "properties": {
+            "product_revenue": {
+              "type": "string",
+              "description": "Product revenue"
+            },
+            "service_revenue": {
+              "type": "string",
+              "description": "Service revenue"
+            },
+            "net_revenue": {
+              "type": "string",
+              "description": "Net revenue"
+            },
+            "revenue_breakdown": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "segment": {
+                    "type": "string",
+                    "description": "Segment"
+                  },
+                  "amount": {
+                    "type": "string",
+                    "description": "Amount"
+                  }
+                }
+              },
+              "description": "Revenue breakdown"
+            }
+          },
+          "description": "Revenue"
+        },
+        "cost_of_revenue": {
+          "type": "object",
+          "properties": {
+            "cost_of_products": {
+              "type": "string",
+              "description": "Cost of products"
+            },
+            "cost_of_services": {
+              "type": "string",
+              "description": "Cost of services"
+            },
+            "total_cost_of_revenue": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Cost of revenue"
+        },
+        "gross_profit": {
+          "type": "string",
+          "description": "Gross profit"
+        },
+        "operating_expenses": {
+          "type": "object",
+          "properties": {
+            "research_development": {
+              "type": "string",
+              "description": "Research development"
+            },
+            "selling_general_admin": {
+              "type": "string",
+              "description": "Selling general admin"
+            },
+            "depreciation_amortization": {
+              "type": "string",
+              "description": "Depreciation amortization"
+            },
+            "total_operating_expenses": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Operating expenses"
+        },
+        "operating_income": {
+          "type": "string",
+          "description": "Operating income"
+        },
+        "other_income_expense": {
+          "type": "object",
+          "properties": {
+            "interest_income": {
+              "type": "string",
+              "description": "Interest income"
+            },
+            "interest_expense": {
+              "type": "string",
+              "description": "Interest expense"
+            },
+            "other_income": {
+              "type": "string",
+              "description": "Other income"
+            },
+            "total_other_income_expense": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Other income expense"
+        },
+        "income_before_taxes": {
+          "type": "string",
+          "description": "Income before taxes"
+        },
+        "income_tax_expense": {
+          "type": "string",
+          "description": "Income tax expense"
+        },
+        "net_income": {
+          "type": "string",
+          "description": "Net income"
+        },
+        "net_revenue": {
+          "type": "string",
+          "description": "Net revenue"
+        },
+        "earnings_per_share": {
+          "type": "object",
+          "properties": {
+            "basic_eps": {
+              "type": "string",
+              "description": "Basic eps"
+            },
+            "diluted_eps": {
+              "type": "string",
+              "description": "Diluted eps"
+            },
+            "weighted_avg_shares_basic": {
+              "type": "string",
+              "description": "Weighted avg shares basic"
+            },
+            "weighted_avg_shares_diluted": {
+              "type": "string",
+              "description": "Weighted avg shares diluted"
+            }
+          },
+          "description": "Earnings per share"
+        }
+      },
+      "description": "Income statement"
+    },
+    "cash_flow_statement": {
+      "type": "object",
+      "properties": {
+        "net_cash_from_operating": {
+          "type": "string",
+          "description": "Net cash from operating"
+        },
+        "net_cash_from_investing": {
+          "type": "string",
+          "description": "Net cash from investing"
+        },
+        "net_cash_from_financing": {
+          "type": "string",
+          "description": "Net cash from financing"
+        },
+        "net_change_in_cash": {
+          "type": "string",
+          "description": "Net change in cash"
+        }
+      },
+      "description": "Cash flow statement"
+    },
+    "prior_period": {
+      "type": "object",
+      "properties": {
+        "as_of_date": {
+          "type": "string",
+          "format": "date",
+          "description": "As of date"
+        },
+        "period_end": {
+          "type": "string",
+          "format": "date",
+          "description": "Period end"
+        },
+        "total_assets": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_liabilities": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_stockholders_equity": {
+          "type": "string",
+          "description": "Total "
+        },
+        "net_revenue": {
+          "type": "string",
+          "description": "Net revenue"
+        },
+        "gross_profit": {
+          "type": "string",
+          "description": "Gross profit"
+        },
+        "operating_income": {
+          "type": "string",
+          "description": "Operating income"
+        },
+        "net_income": {
+          "type": "string",
+          "description": "Net income"
+        },
+        "basic_eps": {
+          "type": "string",
+          "description": "Basic eps"
+        },
+        "diluted_eps": {
+          "type": "string",
+          "description": "Diluted eps"
+        }
+      },
+      "description": "Prior period"
+    },
+    "year_over_year_change": {
+      "type": "object",
+      "properties": {
+        "revenue_growth": {
+          "type": "string",
+          "description": "Revenue growth"
+        },
+        "gross_profit_growth": {
+          "type": "string",
+          "description": "Gross profit growth"
+        },
+        "operating_income_growth": {
+          "type": "string",
+          "description": "Operating income growth"
+        },
+        "net_income_growth": {
+          "type": "string",
+          "description": "Net income growth"
+        },
+        "eps_growth": {
+          "type": "string",
+          "description": "Eps growth"
+        }
+      },
+      "description": "Year over year change"
+    },
+    "key_metrics": {
+      "type": "object",
+      "properties": {
+        "gross_margin": {
+          "type": "string",
+          "description": "Gross margin"
+        },
+        "operating_margin": {
+          "type": "string",
+          "description": "Operating margin"
+        },
+        "net_margin": {
+          "type": "string",
+          "description": "Net margin"
+        },
+        "current_ratio": {
+          "type": "string",
+          "description": "Current ratio"
+        },
+        "debt_to_equity": {
+          "type": "string",
+          "description": "Debt to equity"
+        },
+        "working_capital": {
+          "type": "string",
+          "description": "Working capital"
+        },
+        "effective_tax_rate": {
+          "type": "string",
+          "description": "Effective tax rate"
+        },
+        "ebitda": {
+          "type": "string",
+          "description": "Ebitda"
+        },
+        "ebitda_margin": {
+          "type": "string",
+          "description": "Ebitda margin"
+        },
+        "free_cash_flow": {
+          "type": "string",
+          "description": "Free cash flow"
+        }
+      },
+      "description": "Key metrics"
+    },
+    "shares_info": {
+      "type": "object",
+      "properties": {
+        "common_shares_authorized": {
+          "type": "string",
+          "description": "Common shares authorized"
+        },
+        "common_shares_outstanding": {
+          "type": "string",
+          "description": "Common shares outstanding"
+        },
+        "treasury_shares": {
+          "type": "string",
+          "description": "Treasury shares"
+        },
+        "par_value": {
+          "type": "string",
+          "description": "Par value"
+        }
+      },
+      "description": "Shares info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "balance_sheet_balances": {
+          "type": "boolean",
+          "description": "Balance sheet balances"
+        },
+        "assets_equal_liabilities_plus_equity": {
+          "type": "boolean",
+          "description": "Assets equal liabilities plus equity"
+        },
+        "income_statement_foots": {
+          "type": "boolean",
+          "description": "Income statement foots"
+        },
+        "gross_profit_calculation_correct": {
+          "type": "boolean",
+          "description": "Gross profit calculation correct"
+        },
+        "eps_calculation_verified": {
+          "type": "boolean",
+          "description": "Eps calculation verified"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "required": [
+    "document_type",
+    "period_end"
+  ]
+}

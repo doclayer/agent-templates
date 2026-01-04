@@ -1,0 +1,1 @@
+Suspicious passport with potential forgery indicators including misaligned photo and font inconsistencies. Tests fraud detection and flagging of suspicious authenticity features.

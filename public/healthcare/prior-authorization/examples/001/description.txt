@@ -1,0 +1,1 @@
+Example prior authorization request for urgent orthopedic surgery. Demonstrates extraction of authorization request details, medical justification, and clinical necessity documentation.

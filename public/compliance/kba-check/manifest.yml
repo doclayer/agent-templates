@@ -1,0 +1,217 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: compliance.kba-check
+  displayName: KBA Check
+  version: 1.0.0
+  description: 'KBA Check: Verify Knowledge-Based Authentication answers against public sources.'
+  tags:
+  - compliance
+  - kba-check
+  - risk
+  - audit
+  - regulatory
+  category: compliance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Verify Knowledge-Based Authentication (KBA) answers and extract identity verification results from authentication challenge documents.
+
+    DOCUMENT TYPES HANDLED:
+    - KBA verification reports from identity verification providers
+    - Out-of-wallet question challenge results
+    - Identity quiz/challenge session logs
+    - Authentication failure analysis reports
+    - Fraud investigation KBA review documents
+    - Customer identity verification (CIP) records
+    - eKYC verification session summaries
+
+    KEY FIELDS TO EXTRACT AND FORMATS:
+    - customer_name: Full legal name of the person being verified (string)
+    - customer_id: Internal customer/account identifier (string)
+    - date_of_birth: ISO 8601 format (YYYY-MM-DD)
+    - verification_date: Date/time of verification attempt (ISO 8601)
+    - verification_provider: Name of KBA service provider (e.g., LexisNexis, Experian)
+    - session_id: Unique session identifier for the verification attempt
+    - questions_asked: Array of question objects with category, question text, and source
+    - answers_provided: Array of corresponding answers given by the customer
+    - verification_results: Array of result objects (MATCH, NO_MATCH, UNABLE_TO_VERIFY)
+    - questions_total: Integer count of questions asked
+    - questions_correct: Integer count of correct answers
+    - questions_incorrect: Integer count of incorrect answers
+    - pass_threshold: Minimum correct answers required (integer or percentage)
+    - overall_result: "PASS", "FAIL", or "INCONCLUSIVE"
+    - confidence_score: Verification confidence as decimal (0.00-1.00)
+    - risk_indicators: Array of fraud/risk flags detected
+    - recommended_action: Next step based on verification result
+
+    KBA QUESTION CATEGORIES:
+    - ADDRESS_HISTORY: Previous addresses, counties, ZIP codes
+    - FINANCIAL: Bank accounts, loan types, credit cards, mortgage lenders
+    - PROPERTY: Property ownership, vehicle registration
+    - EMPLOYMENT: Previous employers, job titles
+    - PERSONAL: Family members, associates, educational history
+    - PUBLIC_RECORD: Court records, liens, judgments
+
+    EDGE CASES AND VALIDATION:
+    - Handle partial matches where answer is close but not exact
+    - Distinguish between "incorrect answer" and "no data available"
+    - Account for timeout scenarios where customer did not respond
+    - Flag multiple failed attempts from same customer
+    - Handle out-of-wallet questions that customer legitimately cannot answer
+    - Identify potential identity theft indicators (too-perfect scores, rapid answers)
+    - Process both real-time and batch verification results
+    - Handle cases where verification data sources are unavailable
+
+    OUTPUT FORMATTING:
+    - Dates: Always ISO 8601 (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SSZ)
+    - Scores: As decimals with two decimal places (e.g., 0.80 for 80%)
+    - Results: Uppercase enum values (PASS, FAIL, MATCH, NO_MATCH)
+    - Time durations: In seconds as integers
+    - Boolean flags: Use true/false, not "Yes"/"No"
+    - Null values: Use null for fields where data is not available
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from KBA verification documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'KBA VERIFICATION REPORT: Customer: John Smith, DOB: 1985-03-15. Questions: Previous address (2018-2020), Mother''s
+        maiden name, First car make/model. Answers provided: 123 Oak Street, Johnson, Honda Civic. Verification sources: Public
+        records, Credit bureau data, DMV records. Match results: Address: Verified, Maiden name: Verified, Car: Verified.
+        Overall score: 95%.'
+      output:
+        customer: John Smith
+        dob: '1985-03-15'
+        questions:
+        - Previous address (2018-2020)
+        - Mother's maiden name
+        - First car make/model
+        answers:
+        - 123 Oak Street
+        - Johnson
+        - Honda Civic
+        verification_sources:
+        - Public records
+        - Credit bureau data
+        - DMV records
+        match_results:
+          Address: Verified
+          Maiden name: Verified
+          Car: Verified
+        overall_score: 95%
+        document_type: kba_verification_report
+    - input: 'IDENTITY VERIFICATION FAILURE: Customer ID: CUST-12345. Failed questions: Previous employer (answered: TechCorp,
+        actual: Microsoft), Bank account type (answered: Checking, actual: Savings). Risk indicators: Multiple failed attempts,
+        Inconsistent information, High-risk geographic location. Action taken: Account flagged for manual review.'
+      output:
+        customer_id: CUST-12345
+        failed_questions:
+        - Previous employer
+        - Bank account type
+        incorrect_answers:
+          Previous employer: 'TechCorp (actual: Microsoft)'
+          Bank account type: 'Checking (actual: Savings)'
+        risk_indicators:
+        - Multiple failed attempts
+        - Inconsistent information
+        - High-risk geographic location
+        action_taken: Account flagged for manual review
+        document_type: identity_verification_failure
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: api_call
+    description: Make API calls to external services
+    module: builtin:api_call
+  capabilities:
+  - regulatory_check
+  - risk_scoring
+  - audit_trail
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: compliance.kba-check
+    _original_name: KBA Check
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.241558'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

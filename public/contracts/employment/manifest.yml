@@ -1,0 +1,303 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.employment
+  displayName: Employment Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from employment agreements, offer letters, and employment contracts. Captures compensation, benefits, restrictive covenants, and termination provisions.'
+  tags:
+  - contracts
+  - employment
+  - hr
+  - legal
+  - offer-letter
+  - compensation
+  - benefits
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Employment Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EMPLOYMENT AGREEMENT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Document Types:
+    - Offer Letter: Initial job offer
+    - Employment Agreement: Formal contract
+    - Executive Employment Agreement: C-suite/executive terms
+    - Amendment: Changes to existing agreement
+
+    Key Sections:
+    - Position and duties
+    - Compensation and benefits
+    - Equity/Stock options
+    - Restrictive covenants (non-compete, non-solicit)
+    - Termination provisions
+    - Intellectual property assignment
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "employment_agreement",
+      "document_subtype": "offer_letter/employment_contract/executive_agreement/amendment",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "employer": {
+          "name": "Company name",
+          "address": "Company address",
+          "state_of_incorporation": "State"
+        },
+        "employee": {
+          "name": "Employee name",
+          "address": "Employee address"
+        }
+      },
+
+      "position": {
+        "title": "Job title",
+        "department": "Department",
+        "reports_to": "Reporting manager/title",
+        "location": "Work location",
+        "remote_work": "Remote/Hybrid/On-site",
+        "start_date": "YYYY-MM-DD",
+        "employment_type": "Full-time/Part-time/Temporary",
+        "exempt_status": "Exempt/Non-exempt",
+        "duties": "Description of duties"
+      },
+
+      "compensation": {
+        "base_salary": {
+          "amount": "Annual salary amount",
+          "pay_frequency": "Bi-weekly/Semi-monthly/Monthly",
+          "effective_date": "YYYY-MM-DD"
+        },
+        "bonus": {
+          "target_bonus": "Target bonus percentage/amount",
+          "bonus_plan": "Bonus plan name",
+          "discretionary": true/false,
+          "payment_timing": "When bonus is paid",
+          "proration": "Proration for partial year"
+        },
+        "commission": {
+          "applicable": true/false,
+          "structure": "Commission structure",
+          "plan_reference": "Commission plan reference"
+        },
+        "signing_bonus": {
+          "amount": "Signing bonus amount",
+          "payment_date": "When paid",
+          "clawback": "Clawback provisions"
+        }
+      },
+
+      "equity": {
+        "stock_options": {
+          "granted": true/false,
+          "shares": "Number of shares",
+          "grant_type": "ISO/NSO/RSU/RSA",
+          "vesting_schedule": "Vesting schedule (e.g., 4 years, 1-year cliff)",
+          "vesting_start": "YYYY-MM-DD",
+          "exercise_price": "Exercise price if options",
+          "plan_reference": "Equity plan reference"
+        },
+        "acceleration": {
+          "single_trigger": true/false,
+          "double_trigger": true/false,
+          "acceleration_percentage": "Percentage accelerated"
+        }
+      },
+
+      "benefits": {
+        "health_insurance": true/false,
+        "dental_vision": true/false,
+        "life_insurance": true/false,
+        "disability": true/false,
+        "retirement_401k": {
+          "offered": true/false,
+          "match": "Employer match percentage",
+          "vesting": "Match vesting schedule"
+        },
+        "paid_time_off": {
+          "vacation_days": "Days per year",
+          "sick_days": "Days per year",
+          "personal_days": "Days per year",
+          "unlimited_pto": true/false
+        },
+        "other_benefits": ["List of other benefits"]
+      },
+
+      "term": {
+        "at_will": true/false,
+        "fixed_term": true/false,
+        "term_length": "Duration if fixed term",
+        "term_end": "YYYY-MM-DD if fixed",
+        "renewal": "Renewal provisions"
+      },
+
+      "termination": {
+        "termination_by_employer": {
+          "for_cause": {
+            "notice_days": "Notice required",
+            "cause_definition": "How cause is defined"
+          },
+          "without_cause": {
+            "notice_days": "Notice required",
+            "severance": "Severance provisions"
+          }
+        },
+        "termination_by_employee": {
+          "voluntary_resignation": {
+            "notice_days": "Notice required"
+          },
+          "good_reason": {
+            "available": true/false,
+            "definition": "Good reason definition",
+            "cure_period_days": "Days for employer to cure"
+          }
+        },
+        "severance": {
+          "for_cause": "Severance if terminated for cause",
+          "without_cause": "Severance if terminated without cause",
+          "resignation": "Severance on resignation",
+          "severance_formula": "How severance is calculated",
+          "cobra_continuation": "COBRA payment period",
+          "benefits_continuation": "Benefits continuation period"
+        },
+        "release_required": true/false,
+        "garden_leave": true/false
+      },
+
+      "restrictive_covenants": {
+        "non_compete": {
+          "present": true/false,
+          "duration_months": "Duration after termination",
+          "geographic_scope": "Geographic limitations",
+          "industry_scope": "Industry/competitor scope",
+          "consideration": "Consideration for non-compete"
+        },
+        "non_solicitation_employees": {
+          "present": true/false,
+          "duration_months": "Duration after termination",
+          "scope": "Which employees covered"
+        },
+        "non_solicitation_customers": {
+          "present": true/false,
+          "duration_months": "Duration after termination",
+          "scope": "Which customers covered"
+        },
+        "non_disparagement": true/false,
+        "confidentiality": {
+          "present": true/false,
+          "perpetual": true/false,
+          "duration_years": "Duration if not perpetual"
+        }
+      },
+
+      "intellectual_property": {
+        "invention_assignment": true/false,
+        "work_for_hire": true/false,
+        "prior_inventions": "Handling of prior inventions",
+        "disclosure_obligations": "Invention disclosure requirements",
+        "moral_rights_waiver": true/false
+      },
+
+      "other_provisions": {
+        "arbitration": true/false,
+        "arbitration_rules": "AAA/JAMS/other",
+        "class_action_waiver": true/false,
+        "governing_law": "Governing law jurisdiction",
+        "entire_agreement": true/false,
+        "amendment": "How agreement may be amended"
+      },
+
+      "change_of_control": {
+        "applicable": true/false,
+        "coc_definition": "Change of control definition",
+        "acceleration": "Equity acceleration provisions",
+        "severance_enhancement": "Enhanced severance on CoC"
+      },
+
+      "signatures": {
+        "employer_signed": true/false,
+        "employer_signatory": "Name and title",
+        "employee_signed": true/false,
+        "date_signed": "YYYY-MM-DD",
+        "acceptance_deadline": "YYYY-MM-DD"
+      },
+
+      "exhibits": [
+        {
+          "exhibit_id": "Exhibit A/B/etc.",
+          "title": "Title",
+          "description": "Content description"
+        }
+      ],
+
+      "validation": {
+        "position_defined": true/false,
+        "compensation_clear": true/false,
+        "start_date_specified": true/false,
+        "at_will_or_term_specified": true/false,
+        "restrictive_covenants_enforceable": "Likely/Unlikely/Varies by state"
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract employment agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - employment_terms
+  - compensation_analysis
+  - covenant_extraction
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

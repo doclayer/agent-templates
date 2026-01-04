@@ -1,0 +1,58 @@
+{
+  "document_type": "1099-int",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "CHASE BANK, N.A.",
+    "address": {
+      "street": "270 PARK AVENUE",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10017"
+    },
+    "tin": "XX-XXX4650",
+    "phone": "(800) 935-9935",
+    "rtq": "021000021"
+  },
+  "recipient": {
+    "name": "MICHAEL T JOHNSON",
+    "address": {
+      "street": "1425 CEDAR DRIVE",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60614"
+    },
+    "tin": "XXX-XX-4321",
+    "tin_type": "SSN",
+    "account_number": "****8956"
+  },
+  "interest_amounts": {
+    "box_1_interest_income": "2847.63",
+    "box_2_early_withdrawal_penalty": "0.00",
+    "box_3_us_savings_bonds": "0.00",
+    "box_4_federal_tax_withheld": "0.00",
+    "box_5_investment_expenses": "0.00",
+    "box_6_foreign_tax_paid": "0.00",
+    "box_7_foreign_country": "",
+    "box_8_tax_exempt_interest": "0.00",
+    "box_9_private_activity_bond": "0.00",
+    "box_10_market_discount": "0.00",
+    "box_11_bond_premium": "0.00",
+    "box_12_treasury_bond_premium": "0.00",
+    "box_13_tax_exempt_bond_premium": "0.00",
+    "box_14_tin_code": "",
+    "box_15_state": "IL",
+    "box_16_state_id": "13-4994650",
+    "box_17_state_tax_withheld": "0.00"
+  },
+  "fatca_filing": false,
+  "cusip_numbers": [],
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "interest_reported": true,
+    "year_valid": true
+  }
+}

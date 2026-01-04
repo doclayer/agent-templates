@@ -1,0 +1,231 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.audit-report
+  displayName: Audit Report Extractor
+  version: 1.0.0
+  description: 'Extract data from audit reports, auditor opinions, and assurance reports. Captures opinion type, key audit matters, findings, and auditor details.'
+  tags:
+  - finance
+  - audit
+  - assurance
+  - opinion
+  - pcaob
+  - gaas
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Audit Report data for compliance and analysis.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    AUDIT REPORT TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Financial Statement Audits:
+    - Annual audit report
+    - Quarterly review
+    - Compilation report
+
+    Internal Control Reports:
+    - SOX 404 (Management assessment)
+    - SOX 404 (Auditor attestation)
+
+    Other Assurance:
+    - SOC 1 / SOC 2 / SOC 3
+    - Agreed-upon procedures
+    - Compliance audits
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "audit_report",
+      "report_type": "financial_audit/internal_control/soc/compliance/review",
+      "report_date": "YYYY-MM-DD",
+
+      "auditor_info": {
+        "firm_name": "Audit firm name",
+        "firm_location": "City, State/Country",
+        "pcaob_registered": true/false,
+        "partner_name": "Engagement partner",
+        "auditor_id": "PCAOB firm ID"
+      },
+
+      "client_info": {
+        "company_name": "Audited entity name",
+        "fiscal_year_end": "YYYY-MM-DD",
+        "industry": "Industry classification",
+        "public_company": true/false,
+        "sec_filer": true/false
+      },
+
+      "audit_scope": {
+        "statements_audited": ["Balance Sheet", "Income Statement", "Cash Flow"],
+        "periods_covered": ["YYYY-MM-DD to YYYY-MM-DD"],
+        "comparative_periods": true/false,
+        "standards_applied": "GAAS/PCAOB/ISA"
+      },
+
+      "opinion": {
+        "opinion_type": "Unqualified/Qualified/Adverse/Disclaimer",
+        "opinion_date": "YYYY-MM-DD",
+        "opinion_text": "Key opinion language",
+        "going_concern": {
+          "present": true/false,
+          "emphasis_of_matter": true/false,
+          "language": "Going concern disclosure text"
+        }
+      },
+
+      "basis_for_opinion": {
+        "audit_standards": "Standards followed",
+        "independence_statement": true/false,
+        "ethical_requirements": "Ethical framework cited",
+        "sufficient_evidence": true/false
+      },
+
+      "key_audit_matters": [
+        {
+          "matter_title": "KAM title",
+          "description": "Description of the matter",
+          "audit_response": "How audit addressed the matter",
+          "related_disclosures": "Reference to notes"
+        }
+      ],
+
+      "critical_audit_matters": [
+        {
+          "cam_title": "CAM title (PCAOB term)",
+          "description": "Description",
+          "principal_considerations": "Why this is a CAM",
+          "audit_procedures": "How auditor addressed",
+          "financial_statement_accounts": "Affected accounts"
+        }
+      ],
+
+      "emphasis_of_matter": [
+        {
+          "matter": "Description of emphasized matter",
+          "note_reference": "Reference to financial statement note"
+        }
+      ],
+
+      "other_matters": [
+        {
+          "matter": "Description",
+          "impact": "Impact on opinion"
+        }
+      ],
+
+      "internal_control_opinion": {
+        "included": true/false,
+        "opinion_type": "Unqualified/Adverse",
+        "material_weakness": {
+          "identified": true/false,
+          "description": "Description of weakness"
+        },
+        "significant_deficiencies": {
+          "identified": true/false,
+          "description": "Description of deficiencies"
+        }
+      },
+
+      "management_responsibilities": {
+        "fair_presentation": true/false,
+        "internal_control": true/false,
+        "going_concern_assessment": true/false
+      },
+
+      "auditor_responsibilities": {
+        "reasonable_assurance": true/false,
+        "material_misstatement": "Detection of material misstatement",
+        "internal_control_understanding": true/false
+      },
+
+      "other_information": {
+        "reviewed": true/false,
+        "scope": "Scope of other information reviewed",
+        "findings": "Any issues identified"
+      },
+
+      "comparative_information": {
+        "prior_auditor": "Prior auditor if different",
+        "prior_opinion": "Prior period opinion type"
+      },
+
+      "signatures": {
+        "firm_signature": true/false,
+        "partner_signature": true/false,
+        "date": "YYYY-MM-DD"
+      },
+
+      "soc_specific": {
+        "soc_type": "SOC 1/SOC 2/SOC 3",
+        "type_1_or_2": "Type 1/Type 2",
+        "service_organization": "Service organization name",
+        "control_objectives": ["Control objectives covered"],
+        "trust_service_criteria": ["Security", "Availability", "etc."],
+        "period_covered": "YYYY-MM-DD to YYYY-MM-DD",
+        "exceptions_noted": true/false,
+        "exceptions": ["Description of exceptions"]
+      },
+
+      "validation": {
+        "opinion_clearly_stated": true/false,
+        "periods_specified": true/false,
+        "signatures_present": true/false,
+        "standards_identified": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OPINION TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Unqualified (Clean): Financial statements are fairly presented
+    Qualified: Except for specific matter, statements are fair
+    Adverse: Statements are NOT fairly presented
+    Disclaimer: Auditor cannot express an opinion
+
+  tools:
+  - name: langextract_tool
+    description: Extract audit report data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - audit_analysis
+  - opinion_extraction
+  - compliance_verification
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

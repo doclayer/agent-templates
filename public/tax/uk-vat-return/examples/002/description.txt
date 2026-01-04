@@ -1,0 +1,1 @@
+Example showing extraction of UK VAT return with EC acquisitions and supplies with various VAT treatments. Handles special schemes and validates VAT calculation compliance for HMRC reporting.

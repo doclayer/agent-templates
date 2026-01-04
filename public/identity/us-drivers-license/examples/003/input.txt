@@ -1,0 +1,110 @@
+[NEW YORK STATE DRIVER LICENSE - EXPIRED WITH EXTENSION STICKER]
+
+NEW YORK STATE
+DRIVER LICENSE
+
+DL: 123 456 789
+Class: D
+
+[PHOTO - Slightly worn/faded]
+
+Name: MARTINEZ-GONZALEZ, MARIA ELENA DEL CARMEN
+      (Note: Full Spanish-style name with both parents' surnames)
+
+DOB: 08/22/1988
+SEX: F
+HGT: 5-04
+EYES: BRN
+
+Address:
+APT 4F
+1234 BROADWAY
+NEW YORK NY 10001
+
+Issued: 03/15/2019
+Expires: 08/22/2024  [EXPIRED]
+
+[COVID-19 EXTENSION STICKER AFFIXED]
+
+DMV EXTENSION NOTICE:
+Expiration Extended to: 08/22/2025
+Per Executive Order 202.XX
+Extension applies to licenses expired between 03/2020-12/2024
+
+[!] Note: NY COVID extensions were phased out in 2024.
+    This extension sticker may or may not still be valid
+    depending on current date and DMV processing backlog.
+
+Restrictions: A (Corrective Lenses)
+Endorsements: NONE
+
+Document Discriminator: 1234567890123456789012345
+
+[REAL ID STAR NOT PRESENT]
+Note: This is a standard license, NOT REAL ID compliant
+Cannot be used for federal purposes (TSA, federal buildings) after 05/07/2025
+
+[BACK OF LICENSE]
+
+[PDF417 BARCODE - SCANNABLE]
+
+Organ Donor: YES
+Veteran Designation: NO
+
+[SPECIAL CONSIDERATIONS]
+
+1. NAME FORMAT:
+   Full Spanish naming convention with maternal and paternal surnames:
+   - Given names: MARIA ELENA DEL CARMEN
+   - Paternal surname: MARTINEZ
+   - Maternal surname: GONZALEZ
+   - Combined as: MARTINEZ-GONZALEZ
+   - Some systems may parse this incorrectly
+
+2. LICENSE NUMBER FORMAT:
+   NY format: 3-3-3 with spaces (123 456 789)
+   Some systems expect: 9 continuous digits (123456789)
+
+3. EXPIRATION STATUS:
+   Base expiration: 08/22/2024 (EXPIRED)
+   Extended expiration: 08/22/2025 (if extension valid)
+
+   [!] VERIFICATION REQUIRED:
+   - Check NY DMV current policy on extension validity
+   - Physical sticker may be genuine but extension period ended
+   - Holder should have renewed by now
+
+4. REAL ID COMPLIANCE:
+   This license does NOT have REAL ID star
+   - Valid for driving purposes
+   - Valid for state-level ID purposes
+   - NOT valid for TSA after 05/07/2025 deadline
+   - Holder needs to obtain REAL ID compliant license
+
+5. ADDRESS NOTES:
+   - Apartment number (4F) on separate line
+   - Standard NYC address format
+   - ZIP code is Manhattan (10001)
+
+[DOCUMENT CONDITION]
+
+- Physical card shows normal wear for 5+ year old license
+- Photo slightly faded but identifiable
+- Extension sticker properly affixed (appears genuine)
+- Lamination intact
+- Barcode likely still scannable
+
+[VALIDATION CONCERNS]
+
+For KYC/identity verification:
+[X] Document shows EXPIRED on face
+[?] Extension sticker validity uncertain
+[X] Not REAL ID compliant
+[+] Valid for non-federal ID purposes if extension valid
+[+] Legitimate document (not fraudulent)
+
+RECOMMENDATION:
+1. Verify extension status with NY DMV or current policy
+2. If within acceptance criteria, document is genuine
+3. Request updated license for REAL ID-dependent use cases
+4. Ensure name is captured with both surnames

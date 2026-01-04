@@ -1,0 +1,247 @@
+{
+  "document_type": "prior_authorization",
+  "document_subtype": "second_level_appeal",
+  "document_date": "2024-12-28",
+
+  "authorization_info": {
+    "authorization_number": null,
+    "request_date": "2024-11-15",
+    "original_pa_number": "PA-2024-ORG-445566",
+    "first_appeal_number": "APP-2024-L1-778899",
+    "second_appeal_number": "APP-2024-L2-PENDING",
+    "determination_date": null,
+    "status": "Second Level Appeal - Pending",
+    "urgency": "Expedited",
+    "turnaround_time": "72 hours for expedited",
+    "reason_for_expedited": "Patient experiencing rapid disease progression; current treatment failing; irreversible harm if delayed"
+  },
+
+  "denial_history": [
+    {
+      "level": "Original Denial",
+      "date": "2024-11-22",
+      "reason_code": "MNC-005",
+      "reason": "Not medically necessary",
+      "rationale": "Single-agent nivolumab is preferred per step therapy requirement. Combination therapy not justified.",
+      "provider_response": "Patient already failed anti-PD-1 monotherapy (pembrolizumab). Per FDA label and NCCN, combination is appropriate for prior anti-PD-1 failures."
+    },
+    {
+      "level": "First Appeal Denial",
+      "date": "2024-12-15",
+      "reason_code": "EXP-002",
+      "reason": "Experimental/Investigational for this indication",
+      "rationale": "Use of ipilimumab + nivolumab after prior PD-1 failure is not established in the published literature.",
+      "reviewing_physician": "Dr. [Name Redacted], MD",
+      "reviewer_specialty": "Family Medicine",
+      "provider_response": "This rationale is factually incorrect. Combination is FDA-approved for advanced melanoma. CheckMate 067 5-year data published in NEJM (2019) included patients who received prior therapy. NCCN Guidelines explicitly list this combination for prior-IO failure. Reviewer was not an oncologist - request oncology specialist review."
+    }
+  ],
+
+  "member_info": {
+    "member_name": "Chen, Li Wei",
+    "member_id": "PHP-889900112",
+    "date_of_birth": "1967-09-03",
+    "group_number": "GRP-BIOTECH-2024",
+    "plan_name": "Pacific Health Platinum HMO",
+    "phone": "(503) 555-7890",
+    "address": "8847 Cherry Blossom Lane, Portland, OR 97201",
+    "language_preference": "Mandarin",
+    "interpreter_required": true
+  },
+
+  "authorized_representative": {
+    "name": "Michael Chen",
+    "relationship": "Son",
+    "phone": "(503) 555-7891",
+    "hipaa_authorization_date": "2024-11-10"
+  },
+
+  "requesting_provider": {
+    "provider_name": "Dr. Amanda Rodriguez, MD, PhD",
+    "provider_npi": "4455667788",
+    "specialty": "Hematology/Oncology",
+    "board_certifications": ["Medical Oncology", "Hematology"],
+    "practice_name": "Pacific Northwest Cancer Institute",
+    "phone": "(503) 555-3456",
+    "fax": "(503) 555-3457",
+    "address": "1000 Cancer Center Way, Suite 500, Portland, OR 97239",
+    "contact_person": "Nancy Williams, RN, BSN (Oncology Navigator)",
+    "p2p_direct_line": "(503) 555-3460",
+    "p2p_availability": "Weekdays 8am-5pm PT, or by appointment"
+  },
+
+  "servicing_provider": {
+    "provider_name": null,
+    "provider_npi": "5566778899",
+    "facility_name": "Pacific NW Cancer Institute Infusion Center",
+    "facility_type": "Infusion Center"
+  },
+
+  "medication_request": {
+    "medication_names": ["OPDIVO (nivolumab)", "YERVOY (ipilimumab)"],
+    "treatment_type": "Combination Immunotherapy Regimen",
+    "ndc_numbers": {
+      "opdivo": "0003-3772-11",
+      "yervoy": "0003-2327-11"
+    },
+    "dosage": {
+      "opdivo": "3 mg/kg IV every 3 weeks",
+      "yervoy": "1 mg/kg IV every 3 weeks x 4 doses, then Opdivo monotherapy"
+    },
+    "duration": "24 months (or until disease progression)",
+    "estimated_cost_combination": "$38,500 per cycle",
+    "estimated_cost_monotherapy": "$14,200 per cycle",
+    "specialty_medication": true
+  },
+
+  "service_requested": {
+    "service_type": "Medication",
+    "service_description": "Nivolumab + Ipilimumab combination immunotherapy for metastatic melanoma",
+    "cpt_codes": null,
+    "icd_10_codes": ["C43.9", "C78.7", "C78.00", "Z85.820"],
+    "quantity": null,
+    "frequency": "Every 3 weeks",
+    "duration": "24 months",
+    "place_of_service": "Pacific NW Cancer Institute Infusion Center",
+    "start_date": "URGENT - Within 7 days of approval",
+    "end_date": null
+  },
+
+  "clinical_information": {
+    "primary_diagnosis": "Malignant melanoma of skin, Stage IV (M1c) - Metastatic to liver and lung",
+    "secondary_diagnoses": [
+      "Secondary malignant neoplasm of liver",
+      "Secondary malignant neoplasm of lung",
+      "Personal history of malignant melanoma"
+    ],
+    "biomarkers": {
+      "braf_status": "Wild-type (BRAF V600 negative)",
+      "pd_l1_expression": "85% (High expression)",
+      "tmb": null
+    },
+    "ecog_performance_status": "1 (Ambulatory, capable of self-care)",
+    "clinical_rationale": "Per NCCN Guidelines (Melanoma v4.2024) and FDA-approved indications, nivolumab + ipilimumab is a Category 1 recommendation for unresectable or metastatic melanoma regardless of BRAF status. Patient has progressed on prior anti-PD-1 therapy (pembrolizumab). Combination has shown efficacy in anti-PD-1 refractory patients. High PD-L1 expression suggests potential response to immunotherapy.",
+    "prior_treatments": [
+      {
+        "treatment": "Wide local excision + sentinel lymph node biopsy",
+        "date": "July 2024",
+        "outcome": "Positive lymph node"
+      },
+      {
+        "treatment": "Pembrolizumab (Keytruda) 200mg IV q3w x 3 cycles",
+        "start_date": "August 2024",
+        "end_date": "November 2024",
+        "outcome": "FAILED - Disease progression while on therapy (Primary resistance)"
+      }
+    ],
+    "not_eligible_treatments": [
+      {
+        "treatment": "Dabrafenib/Trametinib",
+        "reason": "Patient is BRAF wild-type"
+      }
+    ],
+    "disease_progression": {
+      "initial_diagnosis": "June 2024 - Stage IIIC melanoma",
+      "metastasis_confirmed": "November 2024",
+      "current_tumor_burden": "40% increase on repeat imaging (December 2024)"
+    },
+    "clinical_notes_attached": true,
+    "lab_results_attached": true,
+    "imaging_attached": true
+  },
+
+  "criteria_references": {
+    "guidelines_used": "NCCN Guidelines (Melanoma v4.2024)",
+    "fda_indication": "FDA-approved for unresectable or metastatic melanoma",
+    "supporting_literature": [
+      "Zimmer L, et al. Ann Oncol. 2017 (Ipilimumab after anti-PD-1)",
+      "Olson DJ, et al. J Clin Oncol. 2021 (Sequence analysis)",
+      "Postow MA, et al. JAMA Oncol. 2018 (Salvage ipilimumab)",
+      "CheckMate 067 5-year data, NEJM 2019"
+    ],
+    "tumor_board_recommendation": true,
+    "tumor_board_date": "2024-12-20"
+  },
+
+  "peer_to_peer": {
+    "p2p_requested": true,
+    "p2p_attempts": [
+      {
+        "date": "2024-12-05",
+        "outcome": "Requested, not scheduled by plan"
+      },
+      {
+        "date": "2024-12-12",
+        "outcome": "Requested again, declined by plan as 'not necessary'"
+      }
+    ],
+    "p2p_date": null,
+    "p2p_time": null,
+    "requesting_physician": "Dr. Amanda Rodriguez, MD, PhD",
+    "reviewing_physician": null,
+    "outcome": null,
+    "specialty_reviewer_requested": "Board-certified Medical Oncologist or Hematologist/Oncologist",
+    "regulatory_citation": "OAR 836-053-1400 (Oregon insurance regulations)"
+  },
+
+  "determination": {
+    "decision": null,
+    "decision_date": null,
+    "effective_date": null,
+    "expiration_date": null,
+    "approved_quantity": null,
+    "approved_units": null,
+    "approved_visits": null,
+    "approved_days": null,
+    "approved_cpt_codes": null,
+    "modifications": null
+  },
+
+  "timeline": {
+    "original_request": "2024-11-15",
+    "initial_denial": "2024-11-22",
+    "first_appeal_submitted": "2024-12-01",
+    "first_appeal_denial": "2024-12-15",
+    "second_appeal_submitted": "2024-12-28",
+    "decision_due": "72 hours from receipt (expedited)"
+  },
+
+  "attachments": {
+    "clinical_notes": true,
+    "lab_results": true,
+    "imaging_reports": true,
+    "pathology_reports": true,
+    "genetic_testing": true,
+    "nccn_guidelines": true,
+    "fda_package_insert": true,
+    "published_literature": true,
+    "letter_of_medical_necessity": true,
+    "tumor_board_recommendation": true,
+    "peer_to_peer_request_form": true
+  },
+
+  "appeal_rights": {
+    "external_review_available": true,
+    "external_review_deadline": "4 months from final decision",
+    "state_regulation": "Oregon insurance regulations"
+  },
+
+  "regulatory_info": {
+    "state": "Oregon",
+    "turnaround_compliant": null,
+    "cms_requirements_met": null,
+    "erisa_plan": null,
+    "specialty_reviewer_requirement": "Same or similar specialty per OAR 836-053-1400"
+  },
+
+  "validation": {
+    "all_required_fields_present": true,
+    "diagnosis_supports_service": true,
+    "provider_in_network": true,
+    "timeline_compliant": true,
+    "is_appeal": true,
+    "appeal_level": 2,
+    "is_expedited": true,
+    "specialty_reviewer_issue_documented": true
+  }
+}

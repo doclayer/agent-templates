@@ -1,0 +1,170 @@
+{
+  "document_type": "1005_voe",
+  "verification_type": "current",
+  "lender_info": {
+    "lender_name": "Southwest Regional Mortgage",
+    "lender_address": "4500 Central Avenue NW, Suite 300, Albuquerque, NM 87105",
+    "loan_number": "SRM-2024-567890"
+  },
+  "applicant": {
+    "name": "Diana Marie Kowalski",
+    "ssn": "XXX-XX-4523",
+    "address": "1892 Rio Grande Boulevard, Albuquerque, NM 87104",
+    "signature_authorization": true,
+    "authorization_date": "2024-10-20"
+  },
+  "employer": {
+    "name": "New Mexico Health Sciences Center",
+    "address": {
+      "street": "2211 Lomas Boulevard NE",
+      "city": "Albuquerque",
+      "state": "NM",
+      "zip": "87106"
+    },
+    "phone": "(505) 555-7200",
+    "fax": "(505) 555-7201",
+    "contact_name": "Patricia Hernandez",
+    "contact_title": "Director of Human Resources",
+    "contact_email": "phernandez@nmhsc.edu"
+  },
+  "employment_details": {
+    "currently_employed": true,
+    "employment_date_start": "2024-07-15",
+    "employment_date_end": "",
+    "position_title": "Clinical Nurse Manager - ICU",
+    "employment_type": "full_time",
+    "is_new_hire": true,
+    "probationary_status": {
+      "in_probation": true,
+      "probation_period_months": 6,
+      "probation_end_date": "2025-01-15",
+      "performance_review_date": "2024-12-15",
+      "employer_notes": "Employee is performing well. Based on current performance, we anticipate successful completion of probation."
+    },
+    "rehire_status": {
+      "is_rehire": true,
+      "prior_employment_dates": "2019-03 to 2023-02",
+      "prior_position": "Staff RN - Emergency Department",
+      "reason_for_prior_departure": "Relocation to Phoenix, AZ for family reasons",
+      "was_eligible_for_rehire": true
+    },
+    "if_on_leave": {
+      "currently_on_leave": false,
+      "leave_type": "",
+      "expected_return_date": ""
+    }
+  },
+  "employment_gap": {
+    "gap_exists": true,
+    "gap_period": "02/2023 - 07/2024",
+    "gap_duration_months": 17,
+    "gap_explanation": "Employee relocated to Phoenix, AZ. Worked at Banner Health (02/2023 - 05/2024) before returning to NM.",
+    "gap_employment_verified": true,
+    "gap_employer": "Banner Health"
+  },
+  "current_income": {
+    "pay_frequency": "biweekly",
+    "current_gross_base": {
+      "amount": "95000.00",
+      "period": "per_year"
+    },
+    "additional_compensation": {
+      "shift_differential": {
+        "rate": "4.50",
+        "description": "$4.50/hour for evening shifts (approx. 40% of shifts)"
+      },
+      "weekend_differential": {
+        "rate": "6.00",
+        "description": "$6.00/hour for weekend shifts (approx. 25% of shifts)"
+      },
+      "on_call_pay": {
+        "rate": "5.00",
+        "description": "$5.00/hour + 1.5x for call-backs"
+      }
+    },
+    "projected_annual_income": {
+      "base_salary": "95000.00",
+      "shift_differentials": "8400.00",
+      "weekend_differentials": "4680.00",
+      "on_call_callback": "3200.00",
+      "total_projected": "111280.00"
+    },
+    "year_to_date_earnings": {
+      "period_end_date": "2024-10-15",
+      "months_employed": 3,
+      "base_earnings": "23750.00",
+      "shift_differential": "2100.00",
+      "weekend_differential": "1170.00",
+      "on_call_callback": "845.00",
+      "overtime": "1875.00",
+      "total": "29740.00"
+    },
+    "ytd_extrapolated_annual": "118960.00"
+  },
+  "prior_employment_income": {
+    "same_employer_prior_tenure": true,
+    "prior_year_2022": {
+      "year": "2022",
+      "base_earnings": "78000.00",
+      "shift_differential": "7200.00",
+      "weekend_differential": "4100.00",
+      "overtime": "12450.00",
+      "total": "101750.00"
+    },
+    "prior_year_2021": {
+      "year": "2021",
+      "base_earnings": "74000.00",
+      "shift_differential": "6800.00",
+      "weekend_differential": "3900.00",
+      "overtime": "15200.00",
+      "total": "99900.00"
+    },
+    "prior_position_notes": "Employee was in Staff RN position during prior employment. Current position (Nurse Manager) is higher level with increased base salary but less opportunity for overtime."
+  },
+  "probability_continued_employment": {
+    "good": false,
+    "undetermined": true,
+    "unlikely": false,
+    "comments": "Employee is currently in 6-month probationary period (standard for all new hires and rehires). Performance to date has been excellent, and we have every expectation that employment will continue beyond the probationary period. The employee has a strong track record from prior employment with our organization (2019-2023) and left in good standing. Healthcare industry in Albuquerque has critical nursing shortage. Clinical Nurse Manager positions are difficult to fill."
+  },
+  "additional_information": {
+    "union_status": false,
+    "employment_position_type": "permanent",
+    "benefits_eligible": true,
+    "health_insurance_enrolled": true,
+    "retirement_plan_enrolled": true,
+    "retirement_plan_name": "NM PERA (Public Employees Retirement)",
+    "date_of_next_pay_increase": "2025-01-01",
+    "amount_of_next_increase": "3-5% based on performance evaluation",
+    "professional_license": {
+      "type": "RN License",
+      "number": "RN-123456",
+      "state": "NM",
+      "status": "Active",
+      "expiration": "2026-06-30"
+    }
+  },
+  "employer_certification": {
+    "completed_by": "Patricia Hernandez",
+    "title": "Director of Human Resources",
+    "signature_date": "2024-10-25",
+    "phone": "(505) 555-7200 ext 4512",
+    "email": "phernandez@nmhsc.edu"
+  },
+  "supplemental_letter_provided": true,
+  "supplemental_letter_summary": {
+    "confirms_rehire_status": true,
+    "confirms_good_standing": true,
+    "probation_concern_level": "low",
+    "industry_demand_context": "Nursing positions in high demand in New Mexico, particularly ICU and management roles"
+  },
+  "validation": {
+    "employer_signed": true,
+    "dates_verified": true,
+    "income_verified": true,
+    "current_employment_confirmed": true,
+    "probationary_status_disclosed": true,
+    "employment_gap_explained": true,
+    "prior_employment_verified": true
+  }
+}

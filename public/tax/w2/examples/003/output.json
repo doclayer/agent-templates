@@ -1,0 +1,247 @@
+{
+  "document_type": "w2",
+  "form_variant": "W-2c",
+  "tax_year": "2024",
+  "is_correction": true,
+
+  "correction_details": {
+    "reasons": [
+      "Information was incorrect",
+      "Administrative error"
+    ],
+    "correcting_year": "2024",
+    "is_supplemental": false,
+    "ssn_corrected": true,
+    "name_corrected": false,
+    "previous_ssn": "987-65-4312"
+  },
+
+  "employee": {
+    "ssn": "XXX-XX-4321",
+    "ssn_last_4": "4321",
+    "first_name": "ALEXANDRA",
+    "middle_initial": "M",
+    "last_name": "O'CONNOR-SANTOS",
+    "suffix": "",
+    "full_name": "ALEXANDRA M O'CONNOR-SANTOS",
+    "address": {
+      "street": "1847 PACIFIC COAST HIGHWAY, UNIT 2301",
+      "city": "MALIBU",
+      "state": "CA",
+      "zip": "90265-4567"
+    }
+  },
+
+  "employer": {
+    "ein": "13-9876543",
+    "name": "INTERNATIONAL TECH SOLUTIONS INC",
+    "legal_entity": "A DELAWARE CORPORATION",
+    "address": {
+      "street": "100 INNOVATION DRIVE, TOWER A, FLOOR 25",
+      "city": "SAN JOSE",
+      "state": "CA",
+      "zip": "95110-1234"
+    },
+    "control_number": "W2C-2024-CORR-78945"
+  },
+
+  "previously_reported": {
+    "box_1_wages_tips": "285000.00",
+    "box_2_federal_tax": "68400.00",
+    "box_3_ss_wages": "168600.00",
+    "box_4_ss_tax": "10453.20",
+    "box_5_medicare_wages": "285000.00",
+    "box_6_medicare_tax": "4132.50",
+    "box_7_ss_tips": "0.00",
+    "box_8_allocated_tips": "0.00",
+    "box_10_dependent_care": "0.00",
+    "box_11_nonqualified_plans": "45000.00",
+    "box_12_codes": [
+      {"code": "D", "amount": "23000.00"},
+      {"code": "Y", "amount": "45000.00"},
+      {"code": "DD", "amount": "24600.00"}
+    ],
+    "box_14_other": [
+      {"description": "CA SDI", "amount": "1378.48"},
+      {"description": "ESPP DISCOUNT", "amount": "3250.00"}
+    ],
+    "state_wages": "285000.00",
+    "state_tax": "25935.00"
+  },
+
+  "wages_and_compensation": {
+    "box_1_wages_tips": "312500.00",
+    "box_2_federal_tax": "76875.00",
+    "box_3_ss_wages": "168600.00",
+    "box_4_ss_tax": "10453.20",
+    "box_5_medicare_wages": "312500.00",
+    "box_6_medicare_tax": "4531.25",
+    "box_7_ss_tips": "",
+    "box_8_allocated_tips": "",
+    "box_10_dependent_care": "5000.00",
+    "box_11_nonqualified_plans": "67500.00"
+  },
+
+  "box_12_codes": [
+    {
+      "code": "D",
+      "description": "Elective deferrals to 401(k)",
+      "amount": "23000.00"
+    },
+    {
+      "code": "Y",
+      "description": "Deferrals under 409A nonqualified deferred compensation",
+      "amount": "67500.00"
+    },
+    {
+      "code": "DD",
+      "description": "Cost of employer-sponsored health coverage",
+      "amount": "24600.00"
+    },
+    {
+      "code": "V",
+      "description": "Income from exercise of nonstatutory stock options",
+      "amount": "27500.00"
+    }
+  ],
+
+  "box_13_checkboxes": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": true
+  },
+
+  "box_14_other": [
+    {
+      "description": "CA SDI",
+      "amount": "1601.12"
+    },
+    {
+      "description": "ESPP DISCOUNT",
+      "amount": "5875.00"
+    },
+    {
+      "description": "ISO DISQ DISP",
+      "amount": "18500.00"
+    }
+  ],
+
+  "state_local_info": [
+    {
+      "state": "CA",
+      "state_id": "13-9876543",
+      "state_wages": "312500.00",
+      "state_tax": "28437.50",
+      "local_wages": "",
+      "local_tax": "",
+      "locality_name": ""
+    }
+  ],
+
+  "correction_explanations": [
+    {
+      "item": "SSN Transposition Error",
+      "box": "a",
+      "detail": "Last two digits transposed from 4312 to 4321"
+    },
+    {
+      "item": "Q4 Bonus",
+      "box": "1",
+      "amount_added": "22500.00",
+      "detail": "December 28, 2024 bonus not included"
+    },
+    {
+      "item": "NQSO Exercise",
+      "box": "12 Code V",
+      "amount_added": "27500.00",
+      "detail": "1,000 shares exercised November 15, 2024 at $45 with FMV $72.50"
+    },
+    {
+      "item": "Section 409A Deferrals",
+      "box": "12 Code Y",
+      "amount_added": "22500.00",
+      "detail": "December supplemental deferral election"
+    },
+    {
+      "item": "Dependent Care FSA",
+      "box": "10",
+      "amount_added": "5000.00",
+      "detail": "Pre-tax contribution omitted"
+    },
+    {
+      "item": "ISO Disqualifying Disposition",
+      "box": "14",
+      "amount_added": "18500.00",
+      "detail": "ISO shares sold within disqualifying period"
+    },
+    {
+      "item": "Third-Party Sick Pay",
+      "box": "13",
+      "detail": "Short-term disability from MetLife ($4,800) - checkbox corrected"
+    },
+    {
+      "item": "ESPP Discount",
+      "box": "14",
+      "amount_added": "2625.00",
+      "detail": "November 2024 ESPP purchase discount"
+    }
+  ],
+
+  "equity_compensation": {
+    "nqso": {
+      "exercise_date": "2024-11-15",
+      "grant_date": "2021-03-01",
+      "shares": 1000,
+      "exercise_price": "45.00",
+      "fmv_at_exercise": "72.50",
+      "ordinary_income": "27500.00"
+    },
+    "iso_disqualifying_disposition": {
+      "original_exercise_date": "2023-06-15",
+      "sale_date": "2024-08-20",
+      "exercise_price": "32.00",
+      "fmv_at_exercise": "50.50",
+      "sale_price": "68.00",
+      "ordinary_income_w2": "18500.00",
+      "capital_gain_1099b": "17500.00"
+    },
+    "espp": {
+      "purchase_periods": ["May 2024", "November 2024"],
+      "discount_rate": "15%",
+      "total_discount": "5875.00"
+    }
+  },
+
+  "additional_medicare_tax": {
+    "applicable": true,
+    "total_medicare_wages": "312500.00",
+    "threshold": "200000.00",
+    "excess_wages": "112500.00",
+    "additional_tax_rate": "0.9%",
+    "additional_tax_amount": "1012.50"
+  },
+
+  "tax_impact": {
+    "additional_federal_withholding": "8475.00",
+    "additional_medicare_regular": "398.75",
+    "additional_medicare_extra": "247.50",
+    "total_additional_medicare": "646.25",
+    "additional_ca_withholding": "2502.50"
+  },
+
+  "filing_dates": {
+    "employer_copy_retained": true,
+    "employee_copy_provided": "2025-01-28",
+    "ssa_copy_filed": "2025-02-01"
+  },
+
+  "verification": {
+    "all_boxes_extracted": true,
+    "amounts_valid": true,
+    "ssn_format_valid": true,
+    "ein_format_valid": true,
+    "corrections_documented": true,
+    "ss_wage_base_respected": true,
+    "box_12_codes_valid": true
+  }
+}

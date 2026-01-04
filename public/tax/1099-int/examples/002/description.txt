@@ -1,0 +1,1 @@
+Example showing extraction of Form 1099-INT with early withdrawal penalties and US savings bond interest. Handles multiple financial institutions and validates interest income reporting requirements.

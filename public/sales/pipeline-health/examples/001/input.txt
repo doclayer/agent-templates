@@ -1,0 +1,132 @@
+PIPELINE HEALTH REPORT
+======================
+Period: Q1 2025 (January 1 - March 31)
+Report Date: January 20, 2025
+Scope: North America Sales Team
+
+EXECUTIVE SUMMARY
+-----------------
+The North America sales team enters Q1 with a solid pipeline foundation, though coverage in the Mid-Market segment requires attention. Overall pipeline health is HEALTHY with some areas to monitor.
+
+QUOTA & COVERAGE
+----------------
+Q1 Quota: $8.5M
+Total Open Pipeline: $28.7M
+Coverage Ratio: 3.38x
+
+Pipeline by Segment:
+- Enterprise: $18.2M (3.8x coverage vs $4.8M quota)
+- Mid-Market: $7.5M (2.3x coverage vs $3.2M quota)
+- SMB: $3.0M (6.0x coverage vs $500K quota)
+
+PIPELINE BY STAGE
+-----------------
+Stage               | Deals | Value    | % of Pipe | Avg Days | Conv Rate
+--------------------|-------|----------|-----------|----------|----------
+Discovery           | 45    | $8.2M    | 28.6%     | 12       | 65%
+Qualification       | 38    | $7.8M    | 27.2%     | 18       | 58%
+Proposal            | 28    | $6.5M    | 22.6%     | 15       | 45%
+Negotiation         | 18    | $4.2M    | 14.6%     | 22       | 72%
+Contract Review     | 8     | $2.0M    | 7.0%      | 8        | 90%
+--------------------|-------|----------|-----------|----------|----------
+TOTAL               | 137   | $28.7M   | 100%      | --       | --
+
+Weighted Pipeline (by stage probability): $12.4M
+
+WIN/LOSS ANALYSIS (Rolling 12 Months)
+-------------------------------------
+Total Closed: 156 deals
+- Won: 47 deals ($14.2M)
+- Lost: 109 deals ($28.5M)
+
+Win Rate: 30.1%
+Average Deal Size (Won): $302K
+Average Sales Cycle: 68 days
+
+Top Loss Reasons:
+1. Price (34%)
+2. No Decision (28%)
+3. Competitor (22%)
+4. Timing (16%)
+
+DEAL VELOCITY METRICS
+---------------------
+Average Days by Stage:
+- Discovery → Qualification: 14 days
+- Qualification → Proposal: 21 days
+- Proposal → Negotiation: 18 days
+- Negotiation → Close: 25 days
+
+Total Average Cycle: 68 days
+Median Cycle: 54 days
+Deals Progressed This Month: 42
+
+SLIPPING DEALS
+--------------
+Deals Past Close Date: 12
+Value at Risk: $2.8M
+Percentage of Pipeline: 9.8%
+
+Notable Slipping Deals:
+1. GlobalTech Industries - $850K - 15 days past (awaiting legal review)
+2. Unified Healthcare - $620K - 22 days past (budget approval)
+3. Metro Financial Corp - $480K - 8 days past (contract redlines)
+
+STALE DEALS (No Activity 30+ Days)
+----------------------------------
+Count: 8 deals
+Value: $1.4M
+Primary Issue: Lack of champion engagement
+
+PIPELINE GENERATION
+-------------------
+New Opportunities (January):
+- Deals Created: 24
+- Value: $5.8M
+- vs Last Month: +18%
+- vs Same Period LY: +12%
+
+Source Breakdown:
+- Inbound (Marketing): 14 deals, $3.2M
+- Outbound (SDR): 7 deals, $1.8M
+- Partner Referrals: 3 deals, $800K
+
+CLOSED BUSINESS (MTD)
+---------------------
+Closed Won: 6 deals, $1.65M
+Closed Lost: 4 deals, $920K
+Win Rate (MTD): 60%
+
+Notable Wins:
+- Vertex Manufacturing: $520K (new logo)
+- DataSphere Analytics: $380K (expansion)
+
+FORECAST SUMMARY
+----------------
+Commit: $2.8M
+Best Case: $4.2M
+Upside: $1.8M
+
+Forecast Accuracy (Q4 2024): 87%
+
+HEALTH INDICATORS
+-----------------
+[HEALTHY] Coverage Ratio: 3.38x (target: 3x)
+[HEALTHY] Win Rate: 30.1% (target: 25%)
+[WARNING] Mid-Market Coverage: 2.3x (below 3x target)
+[HEALTHY] Slipping Deals: 9.8% (target: <10%)
+[HEALTHY] Pipe Generation: +18% MoM
+[WARNING] Stale Deals: 8 deals need attention
+
+RECOMMENDATIONS
+---------------
+1. Focus pipe gen efforts on Mid-Market segment to improve coverage
+2. Review and re-engage 8 stale opportunities
+3. Accelerate legal review for GlobalTech deal
+4. Schedule executive alignment calls for top 5 slipping deals
+5. Analyze "No Decision" losses for qualification improvements
+
+---
+Report Generated: January 20, 2025 09:00 AM EST
+Next Review: January 27, 2025
+Prepared by: Sales Operations

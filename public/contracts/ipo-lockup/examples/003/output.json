@@ -1,0 +1,35 @@
+{
+  "document_type": "lockup_agreement",
+  "company": "SolarFlow Holdings, Inc. (New SolarFlow) - formed through SPAC Business Combination of GreenTech Acquisition Corp. and SolarFlow Energy, Inc.",
+  "ipo_date": "August 15, 2025 (Agreement date); Closing anticipated October 15, 2025",
+  "lockup_period": "Base Lock-Up: 12 months with tiered release (25% at Month 6, 50% at Month 9, 100% at Month 12) contingent on VWAP exceeding $12.50 (125% of $10 Closing Reference Price) for 20 of 30 trading days. Earnout Shares: additional 6 months after issuance.",
+  "restricted_parties": [
+    "Sarah Chen (Co-Founder, Chief Technology Officer, and Director of Target/New SolarFlow)"
+  ],
+  "exceptions": [
+    "Gifts to immediate family members or trusts (with transferee agreement)",
+    "Estate planning transfers to trusts, family limited partnerships",
+    "Charitable donations to 501(c)(3) organizations (max 50,000 shares)",
+    "Tax obligation sales for withholding on equity vesting/exercise",
+    "Qualified domestic orders or divorce settlements",
+    "Distribution by will or intestacy upon death",
+    "10b5-1 trading plans (established 30+ days post-Closing, approved by General Counsel, no sales first 6 months, max 100,000 shares/month)",
+    "SPAC redemption alternative (sale of equivalent shares after 6 months if public shares not redeemed)",
+    "Board-approved transactions including strategic sales or Company liquidity programs",
+    "Option exercises and cashless exercises (shares remain locked)",
+    "RSU settlements (shares remain locked)",
+    "Tender offers approved by Board"
+  ],
+  "penalties": "Violation results in automatic 180-day lock-up extension, disgorgement of all profits, forfeiture of unearned Earnout Shares, potential return of previously issued Earnout Shares, entitlement to specific performance and injunctive relief, reimbursement of attorneys' fees, liability for stock price decline.",
+  "shareholder": "Sarah Chen (Co-Founder, CTO, Director)",
+  "shares_locked": "Total maximum 6,375,000 shares: 4,500,000 Closing Shares, 750,000 shares underlying assumed options, up to 1,125,000 Earnout Shares (approximately 6.2% of post-Closing shares excluding earnout)",
+  "lockup_expiration": "Base shares: tiered release at Months 6, 9, and 12 (subject to VWAP condition). Earnout Shares: 6 months after each tranche issuance (Tranche 1: Month 18, Tranche 2: Month 24, Tranche 3: Month 30).",
+  "early_release_conditions": "Full release: if VWAP exceeds $20.00 for 30 consecutive trading days after 6-month anniversary. Partial release (additional 25%): if Company enters partnership/contract with cumulative value exceeding $100M. SPAC Sponsor parity: if Sponsor receives early release, Holder receives pro rata release. Performance-based tiered release contingent on $12.50 VWAP milestone.",
+  "transfer_restrictions": [
+    "No offers, pledges, sales, or contracts to sell",
+    "No options or warrants to purchase",
+    "No swaps, hedges, or arrangements transferring economic consequences",
+    "No demands for or exercises of registration rights during lock-up (except permitted under Registration Rights Agreement)",
+    "No public disclosure of intention to do any of the foregoing"
+  ]
+}

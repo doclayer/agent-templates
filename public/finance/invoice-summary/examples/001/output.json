@@ -1,0 +1,12 @@
+{
+  "invoice_number": "INV-2025-001",
+  "vendor": "Acme Corporation",
+  "vendor_address": "123 Business St, City, State 12345",
+  "client": "Client Solutions LLC",
+  "client_address": "456 Client Ave, City, State 67890",
+  "invoice_date": "2025-03-15",
+  "due_date": "2025-04-15",
+  "po_number": "PO-2025-001",
+  "services": "Consulting Services",
+  "total_amount": "$2,500.00"
+}

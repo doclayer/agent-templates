@@ -1,0 +1,19 @@
+QBR PREP - ACCOUNT DATA
+
+Account: TechCorp Solutions
+
+Usage Highlights:
+- DAU: 85 (target: 100)
+- Key Feature: Reporting Dashboard - 92% adoption
+
+Pain Points Raised:
+- Mobile app performance
+- API rate limits for enterprise tier
+
+Success Stories:
+- Reduced report generation time by 70%
+- Automated 15 manual processes
+
+Next Quarter Goals:
+- Onboard remaining 2 departments
+- Integrate with Salesforce

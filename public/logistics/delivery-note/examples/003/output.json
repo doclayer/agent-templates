@@ -1,0 +1,257 @@
+{
+  "document_type": "delivery_note",
+  "document_subtype": "cmr",
+  "document_number": "CMR-2024-DE-892567",
+  "document_date": "2024-11-28",
+
+  "sender": {
+    "name": "BAYERN PRECISION TOOLS GMBH",
+    "address": {
+      "street": "Industriestrasse 78",
+      "city": "Nurnberg",
+      "state_province": null,
+      "postal_code": "D-90411",
+      "country": "Germany"
+    },
+    "contact": null,
+    "phone": "+49 911 456 7890",
+    "email": null,
+    "vat_number": "DE234567890"
+  },
+
+  "recipient": {
+    "name": "TOOLMASTERS DISTRIBUTION SRL",
+    "address": {
+      "street": "Strada Industriilor 45, Sector 6",
+      "city": "Bucharest",
+      "state_province": null,
+      "postal_code": "060754",
+      "country": "Romania"
+    },
+    "contact": "Ionescu Alexandru",
+    "phone": "+40 72 123 4567",
+    "delivery_instructions": "Delivery appointment required 24h in advance. Handle with care - precision instruments. Signature required from authorized personnel."
+  },
+
+  "carrier_info": {
+    "carrier_name": "SCHENKER DEUTSCHLAND AG",
+    "driver_name": "Thomas Weber",
+    "vehicle_number": "D-ES 4567",
+    "trailer_number": "D-ES 891",
+    "tracking_number": "CMR-2024-DE-892567"
+  },
+
+  "shipment_details": {
+    "ship_date": "2024-11-25",
+    "ship_time": "08:00",
+    "expected_delivery_date": "2024-11-28",
+    "expected_delivery_time": null,
+    "service_type": "International Road Freight",
+    "priority": "Normal"
+  },
+
+  "delivery_details": {
+    "delivery_date": "2024-11-28",
+    "delivery_time": "15:45",
+    "delivery_status": "Partial",
+    "delivery_location": "Toolmasters Warehouse, Delivery Bay 3",
+    "delivery_attempt": 1,
+    "left_with": null
+  },
+
+  "items": [
+    {
+      "line_number": "1",
+      "item_number": "EM-CARB-10MM",
+      "description": "END MILLS (CARBIDE)",
+      "quantity_ordered": 100,
+      "quantity_shipped": 100,
+      "quantity_received": 95,
+      "quantity_damaged": 5,
+      "quantity_short": 0,
+      "unit": "BOXES",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Partial damage - 5 boxes with water damage"
+    },
+    {
+      "line_number": "2",
+      "item_number": "DB-HSS-8MM",
+      "description": "DRILL BITS (HSS/COBALT)",
+      "quantity_ordered": 80,
+      "quantity_shipped": 80,
+      "quantity_received": 78,
+      "quantity_damaged": 0,
+      "quantity_short": 2,
+      "unit": "BOXES",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Shortage - 2 boxes missing"
+    },
+    {
+      "line_number": "3",
+      "item_number": "TD-MIX-SET",
+      "description": "TAPS AND DIES",
+      "quantity_ordered": 30,
+      "quantity_shipped": 30,
+      "quantity_received": 30,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "unit": "BOXES",
+      "batch_lot": null,
+      "serial_numbers": [],
+      "condition": "Good"
+    },
+    {
+      "line_number": "4",
+      "item_number": "CF-25L",
+      "description": "CUTTING FLUID (25L DRUMS)",
+      "quantity_ordered": 8,
+      "quantity_shipped": 8,
+      "quantity_received": 7,
+      "quantity_damaged": 0,
+      "quantity_short": 0,
+      "quantity_refused": 1,
+      "unit": "DRUMS",
+      "batch_lot": "LOT2024-8956",
+      "serial_numbers": [],
+      "condition": "1 drum refused - dented and leaked seal"
+    }
+  ],
+
+  "package_info": {
+    "total_packages": 6,
+    "package_types": ["EUR PALLETS"],
+    "packages_received": 6,
+    "total_weight": 4850,
+    "weight_unit": "KG",
+    "total_volume": 14.5,
+    "volume_unit": "CBM"
+  },
+
+  "references": {
+    "order_number": "TM-2024-5678",
+    "purchase_order": "TM-2024-5678",
+    "sales_order": null,
+    "invoice_number": "BPT-INV-2024-8956",
+    "asn_number": null,
+    "bill_of_lading": null,
+    "shipment_id": "CMR-2024-DE-892567"
+  },
+
+  "receipt_confirmation": {
+    "received_by": "Ionescu Alexandru",
+    "signature_captured": true,
+    "signature_type": "Physical",
+    "printed_name": "Ionescu Alexandru",
+    "title_position": "Warehouse Manager",
+    "company_stamp": true,
+    "date_signed": "2024-11-28",
+    "time_signed": "15:45"
+  },
+
+  "condition_notes": {
+    "goods_condition": "Mixed",
+    "packaging_condition": "Damaged",
+    "damage_description": "Pallet 1/6: 5 boxes with water damage, rust visible. Pallet 2/6: Minor shrink wrap tear.",
+    "photos_taken": true,
+    "photo_count": 15,
+    "discrepancies": [
+      "2 boxes missing from Pallet 3/6",
+      "5 boxes water damaged on Pallet 1/6",
+      "1 drum refused on Pallet 6/6"
+    ],
+    "shortages": ["2 boxes HSS Drill Bits (Pallet 3/6)"],
+    "overages": []
+  },
+
+  "exceptions": {
+    "exception_type": "Shortage/Damage/Refusal",
+    "exception_description": "Shortage: 2 boxes missing (Pallet 3/6). Damage: 5 boxes water damaged (Pallet 1/6). Refused: 1 drum with dent and leaked seal (Pallet 6/6).",
+    "reported_to": "Schenker Deutschland AG, Bayern Precision Tools GmbH",
+    "exception_date": "2024-11-28",
+    "claim_filed": true,
+    "claim_number": "CLM-2024-TM-00892"
+  },
+
+  "cmr_specific": {
+    "cmr_number": "CMR-2024-DE-892567",
+    "sender_instructions": "Temperature 5-25C for cutting fluid. Handle with care. Verify quantities before signing.",
+    "payment_instructions": "CARRIAGE PREPAID BY SENDER - EUR 2,850.00",
+    "goods_nature": "Precision Cutting Tools, Cutting Fluid",
+    "adr_class": null,
+    "customs_info": "EUR.1 DE/2024/789012",
+    "successive_carriers": [
+      {
+        "carrier_name": "DHL FREIGHT AUSTRIA GMBH",
+        "license": "EU-AT-2024-234567",
+        "driver": "Franz Huber",
+        "vehicle": "W-45678F",
+        "segment": "Austria"
+      },
+      {
+        "carrier_name": "WABERER'S INTERNATIONAL ZRT",
+        "license": "EU-HU-2024-345678",
+        "driver": "Kovacs Istvan",
+        "vehicle": "AAA-567",
+        "segment": "Hungary to Romania"
+      }
+    ],
+    "reservations": [
+      "Loading (Nurnberg, 25.11.2024): Pallet 6/6 - 1 drum with visible dent",
+      "Vienna (26.11.2024): No additional observations",
+      "Budapest (27.11.2024): Pallet 2/6 - Minor shrink wrap tear"
+    ]
+  },
+
+  "timestamps": {
+    "created_date": "2024-11-25 08:00",
+    "dispatched_date": "2024-11-25 08:00",
+    "in_transit_date": null,
+    "out_for_delivery_date": "2024-11-28",
+    "delivered_date": "2024-11-28 15:45",
+    "confirmed_date": "2024-11-28 15:45"
+  },
+
+  "special_services": {
+    "signature_required": true,
+    "age_verification": false,
+    "id_checked": false,
+    "temperature_monitored": true,
+    "temperature_reading": "5-25C (cutting fluid)",
+    "white_glove": false,
+    "installation": false,
+    "return_pickup": true
+  },
+
+  "return_info": {
+    "returns_included": true,
+    "return_items": ["CF-25L-LOT2024-8956-08 (1 drum - refused)"],
+    "return_reason": "Dented and leaked seal - contents possibly contaminated",
+    "return_authorization": "CMR-2024-RO-456789",
+    "return_scheduled": "2024-11-30"
+  },
+
+  "claim_info": {
+    "claim_reference": "CLM-2024-TM-00892",
+    "claim_date": "2024-11-28",
+    "claim_amount_preliminary": 3250.00,
+    "claim_currency": "EUR",
+    "claim_breakdown": {
+      "missing_goods": 1800.00,
+      "damaged_goods": 1200.00,
+      "refused_goods": 250.00
+    },
+    "claim_notified_to": ["Schenker Deutschland AG", "Bayern Precision Tools GmbH"]
+  },
+
+  "validation": {
+    "document_complete": true,
+    "quantities_match": false,
+    "signature_present": true,
+    "delivery_confirmed": true,
+    "exceptions_documented": true,
+    "cmr_reservations_noted": true,
+    "claim_filed_within_deadline": true
+  }
+}

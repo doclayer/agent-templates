@@ -1,0 +1,194 @@
+================================================================================
+                    EXPLANATION OF BENEFITS
+                  This is NOT a bill
+================================================================================
+
+BlueCross BlueShield of California
+P.O. Box 629007
+El Dorado Hills, CA 95762-9007
+
+Customer Service: 1-800-333-0912
+Member Portal: www.bluecrossca.com/member
+
+================================================================================
+                         STATEMENT DATE: November 15, 2024
+================================================================================
+
+MEMBER INFORMATION:
+-------------------
+Member Name: Michael R. Thompson
+Member ID: XBC789456123
+Group Number: GRP-TECH2024
+Plan Name: PPO Gold 1500
+
+Patient Name: Michael R. Thompson
+Relationship to Subscriber: Self
+
+Mailing Address:
+1234 Sunset Boulevard, Apt 5B
+Los Angeles, CA 90028
+
+================================================================================
+                           CLAIM INFORMATION
+================================================================================
+
+Claim Number: CLM-2024-8847291
+Date Received: October 28, 2024
+Date Processed: November 12, 2024
+Claim Status: PAID
+
+================================================================================
+                         PROVIDER INFORMATION
+================================================================================
+
+Provider: Westside Family Medicine
+Address: 5678 Wilshire Blvd, Suite 300, Los Angeles, CA 90036
+Provider NPI: 1234567890
+Provider Type: Primary Care Physician
+Network Status: IN-NETWORK
+
+================================================================================
+                         SERVICE DETAILS
+================================================================================
+
+Date of Service: October 22, 2024
+Place of Service: Office
+Type of Service: Preventive Care / Office Visit
+
+--------------------------------------------------------------------------------
+                          CLAIM LINE DETAILS
+--------------------------------------------------------------------------------
+
+Line 1:
+  Service Date: 10/22/2024
+  Procedure: 99395 - Preventive visit, established patient, 18-39 years
+  Billed Amount:                    $285.00
+  Allowed Amount:                   $185.00
+  Plan Discount (You Save):         $100.00
+  Deductible Applied:               $0.00
+  Copay:                            $0.00
+  Coinsurance (0%):                 $0.00
+  Not Covered:                      $0.00
+  Plan Paid:                        $185.00
+  YOUR RESPONSIBILITY:              $0.00
+  Remark: Preventive services covered at 100% when using in-network provider
+
+Line 2:
+  Service Date: 10/22/2024
+  Procedure: 36415 - Venipuncture (blood draw)
+  Billed Amount:                    $35.00
+  Allowed Amount:                   $22.00
+  Plan Discount (You Save):         $13.00
+  Deductible Applied:               $0.00
+  Copay:                            $0.00
+  Coinsurance (0%):                 $0.00
+  Not Covered:                      $0.00
+  Plan Paid:                        $22.00
+  YOUR RESPONSIBILITY:              $0.00
+  Remark: Lab draw included with preventive visit
+
+Line 3:
+  Service Date: 10/22/2024
+  Procedure: 80053 - Comprehensive metabolic panel
+  Billed Amount:                    $125.00
+  Allowed Amount:                   $78.00
+  Plan Discount (You Save):         $47.00
+  Deductible Applied:               $0.00
+  Copay:                            $0.00
+  Coinsurance (0%):                 $0.00
+  Not Covered:                      $0.00
+  Plan Paid:                        $78.00
+  YOUR RESPONSIBILITY:              $0.00
+  Remark: Preventive lab work covered at 100%
+
+Line 4:
+  Service Date: 10/22/2024
+  Procedure: 80061 - Lipid panel (cholesterol)
+  Billed Amount:                    $95.00
+  Allowed Amount:                   $62.00
+  Plan Discount (You Save):         $33.00
+  Deductible Applied:               $0.00
+  Copay:                            $0.00
+  Coinsurance (0%):                 $0.00
+  Not Covered:                      $0.00
+  Plan Paid:                        $62.00
+  YOUR RESPONSIBILITY:              $0.00
+  Remark: Preventive lab work covered at 100%
+
+================================================================================
+                            TOTALS SUMMARY
+================================================================================
+
+                          BILLED      ALLOWED    YOU SAVE    PLAN PAID   YOU OWE
+--------------------------------------------------------------------------------
+Total:                    $540.00     $347.00    $193.00     $347.00     $0.00
+================================================================================
+
+================================================================================
+                    YOUR BENEFIT SUMMARY (Year-to-Date)
+================================================================================
+
+DEDUCTIBLE STATUS:
+  Individual Deductible:           $1,500.00
+  Amount Met Year-to-Date:         $1,247.50
+  Remaining:                       $252.50
+
+  Family Deductible:               $3,000.00
+  Amount Met Year-to-Date:         $1,247.50
+  Remaining:                       $1,752.50
+
+OUT-OF-POCKET MAXIMUM:
+  Individual Maximum:              $6,000.00
+  Amount Met Year-to-Date:         $2,134.25
+  Remaining:                       $3,865.75
+
+  Family Maximum:                  $12,000.00
+  Amount Met Year-to-Date:         $2,134.25
+  Remaining:                       $9,865.75
+
+================================================================================
+                         PAYMENT INFORMATION
+================================================================================
+
+Payment Date: November 14, 2024
+Payment Method: EFT (Electronic Funds Transfer)
+Paid To: Westside Family Medicine
+Amount Paid: $347.00
+
+================================================================================
+                           IMPORTANT MESSAGES
+================================================================================
+
+MSG-001: This Explanation of Benefits is not a bill. You may receive a
+         separate bill from your provider for any amount you owe.
+
+MSG-002: Preventive care services are covered at 100% with no deductible
+         when you use an in-network provider.
+
+MSG-003: Keep this statement for your records and for tax purposes.
+
+================================================================================
+                           YOUR APPEAL RIGHTS
+================================================================================
+
+If you disagree with this decision, you have the right to appeal.
+
+Appeal Deadline: May 15, 2025 (180 days from processing date)
+
+To file an appeal:
+- Write to: BlueCross BlueShield of California
+            Appeals Department
+            P.O. Box 629008
+            El Dorado Hills, CA 95762-9008
+- Call: 1-800-333-0913
+- Online: www.bluecrossca.com/appeals
+
+External Review: If your internal appeal is denied, you may request an
+independent external review. Contact the California Department of Managed
+Health Care at 1-888-466-2219.
+
+================================================================================
+                Questions? Contact Customer Service
+                      1-800-333-0912
+                  Monday - Friday, 8am - 8pm PT
+================================================================================

@@ -1,0 +1,86 @@
+AIR WAYBILL
+Issued by: EMIRATES
+NOT NEGOTIABLE
+
+AWB No: 172-45678901
+
+Shipper's Name and Address:
+PACIFIC RIM ELECTRONICS LTD
+Unit 2301, Tower B, China Hong Kong City
+33 Canton Road, Tsim Sha Tsui
+Hong Kong SAR
+Contact: Michael Wong
+Tel: +852 2736 9988
+
+Consignee's Name and Address:
+WESTCOAST TECH DISTRIBUTORS INC
+18500 Von Karman Ave, Suite 450
+Irvine, CA 92612
+United States
+Contact: Jennifer Martinez
+Tel: +1 949 555 7890
+
+Issuing Carrier's Agent Name and City:
+GLOBAL AIR LOGISTICS (HKG) LTD
+IATA Code: 89-7 2345
+Hong Kong
+
+Airport of Departure: HONG KONG INTERNATIONAL
+Airport of Destination: LOS ANGELES INTL
+
+Routing and Destination:
+To: LAX  By First Carrier: EK  Flight/Date: EK318/15MAR2024
+
+Currency: USD
+WT/VAL: PPD   Other: PPD
+Declared Value for Carriage: NVD
+Declared Value for Customs: NVD
+
+Handling Information:
+HANDLE WITH CARE - ELECTRONIC EQUIPMENT
+KEEP DRY
+
+No. of Pieces: 45
+Gross Weight: 892.5 K
+Rate Class: Q
+Chargeable Weight: 1125.0
+Rate: 3.85
+Total: 4331.25
+
+Nature and Quantity of Goods:
+LAPTOP COMPUTERS MODEL XP-500
+HS CODE: 8471.30.0100
+COUNTRY OF ORIGIN: CHINA
+45 CARTONS
+
+Dimensions: 120x80x95 CM (45 CTNS)
+Volume Weight: 1125.0 KG
+
+Other Charges:
+MY  A  85.00    Fuel Surcharge
+SC  A  125.00   Security Charge
+AW  C  35.00    AWB Fee
+
+Total Other Charges Due Agent: 210.00
+Total Other Charges Due Carrier: 35.00
+
+Weight Charge Prepaid: 4331.25
+Valuation Charge: NIL
+Tax: NIL
+Total Other Charges: 245.00
+Total Prepaid: 4576.25
+Total Collect: NIL
+
+Shipper certifies that the particulars on the face hereof are correct and that insofar
+as any part of the consignment contains dangerous goods, such part is properly
+described by name and is in proper condition for carriage by air according to
+applicable Dangerous Goods Regulations.
+
+Signature of Shipper or his Agent: [SIGNED]
+Date: 2024-03-14
+Place: Hong Kong
+
+Executed on: 2024-03-14
+At: Hong Kong
+Signature of Issuing Carrier or its Agent: [SIGNED]
+For Carrier: EMIRATES

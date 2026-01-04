@@ -1,0 +1,230 @@
+COMMERCIAL LEASE AGREEMENT
+
+This Commercial Lease Agreement ("Lease") is made and entered into as of January 15, 2025 ("Effective Date"), by and between:
+
+LANDLORD:
+METROPOLITAN PROPERTIES LLC, a Delaware limited liability company ("Landlord")
+Address: 1200 Commerce Boulevard, Suite 1500, Chicago, IL 60601
+Contact: Thomas Richards, Property Manager
+Email: trichards@metroproperties.com
+Phone: (312) 555-8900
+
+TENANT:
+INNOVATIVE TECH SOLUTIONS INC., a California corporation ("Tenant")
+Address: 500 Innovation Way, San Jose, CA 95110
+Contact: Sarah Chen, Chief Operations Officer
+Email: schen@innovativetech.com
+Phone: (408) 555-1200
+
+GUARANTOR:
+MICHAEL CHEN, an individual residing at 1842 Oak Lane, Palo Alto, CA 94301 ("Guarantor")
+
+RECITALS
+
+WHEREAS, Landlord is the owner of that certain office building known as Metropolitan Tower located at 400 North Michigan Avenue, Chicago, Illinois 60611 (the "Building"); and
+
+WHEREAS, Tenant desires to lease certain space within the Building for its regional headquarters and technology center;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements herein contained, the parties agree as follows:
+
+ARTICLE 1 - PREMISES
+
+1.1 Leased Premises. Landlord hereby leases to Tenant, and Tenant hereby leases from Landlord, those certain premises comprising approximately 25,000 rentable square feet (22,500 usable square feet) located on the 18th and 19th floors of the Building, as more particularly described in Exhibit A attached hereto (the "Premises"). The load factor for the Building is 11.11%.
+
+1.2 Building Name. The Building is known as "Metropolitan Tower."
+
+1.3 Parking. Landlord shall provide Tenant with forty (40) parking spaces in the Building's parking garage, consisting of thirty (30) unreserved spaces at $150/month each and ten (10) reserved spaces at $250/month each.
+
+1.4 Storage. Tenant shall have access to 500 square feet of storage space in the Building's basement at no additional charge.
+
+1.5 Permitted Use. The Premises shall be used and occupied only for general office purposes, including technology research and development, software development, administrative functions, and related ancillary uses consistent with a Class A office building.
+
+1.6 Exclusive Use. Landlord grants Tenant the exclusive right to operate a technology training center within the Building.
+
+ARTICLE 2 - TERM
+
+2.1 Initial Term. The initial term of this Lease shall be ten (10) years, commencing on May 1, 2025 (the "Commencement Date") and expiring on April 30, 2035 (the "Expiration Date"), unless sooner terminated in accordance with the terms hereof.
+
+2.2 Rent Commencement. Notwithstanding the Commencement Date, Tenant's obligation to pay Base Rent shall commence on August 1, 2025 (the "Rent Commencement Date"), providing Tenant with three (3) months of free rent for buildout purposes.
+
+2.3 Early Access. Tenant shall have access to the Premises commencing April 1, 2025 for purposes of installing fixtures, furniture, and equipment, subject to coordination with Landlord's contractor.
+
+2.4 Holdover. If Tenant holds over after the Expiration Date without Landlord's consent, Tenant shall pay holdover rent equal to one hundred fifty percent (150%) of the then-current Base Rent on a month-to-month basis, plus all Additional Rent.
+
+ARTICLE 3 - RENT
+
+3.1 Base Rent. Tenant shall pay Landlord annual Base Rent as follows:
+
+Lease Year 1 (Months 1-12):    $1,125,000 ($45.00/RSF)    $93,750/month
+Lease Year 2 (Months 13-24):   $1,162,500 ($46.50/RSF)    $96,875/month
+Lease Year 3 (Months 25-36):   $1,200,000 ($48.00/RSF)    $100,000/month
+Lease Year 4 (Months 37-48):   $1,237,500 ($49.50/RSF)    $103,125/month
+Lease Year 5 (Months 49-60):   $1,275,000 ($51.00/RSF)    $106,250/month
+Lease Year 6 (Months 61-72):   $1,312,500 ($52.50/RSF)    $109,375/month
+Lease Year 7 (Months 73-84):   $1,350,000 ($54.00/RSF)    $112,500/month
+Lease Year 8 (Months 85-96):   $1,387,500 ($55.50/RSF)    $115,625/month
+Lease Year 9 (Months 97-108):  $1,425,000 ($57.00/RSF)    $118,750/month
+Lease Year 10 (Months 109-120): $1,462,500 ($58.50/RSF)   $121,875/month
+
+3.2 Rent Escalations. Base Rent shall increase by 3% annually as shown in the schedule above.
+
+3.3 Payment Due Date. Base Rent shall be due and payable on the first (1st) day of each calendar month, in advance, without notice, demand, deduction, or setoff.
+
+3.4 Free Rent. Tenant shall receive three (3) months of free Base Rent (May, June, and July 2025), conditioned upon Tenant not being in default under this Lease.
+
+ARTICLE 4 - ADDITIONAL RENT
+
+4.1 Operating Expenses (CAM). Tenant shall pay its proportionate share (8.33%) of Operating Expenses in excess of the Base Year (2025) Operating Expenses. Estimated monthly CAM charges are $12,500 ($6.00/RSF). Operating Expense increases shall be capped at 5% per year on a cumulative, compounding basis.
+
+4.2 Property Taxes. Tenant shall pay its proportionate share of Real Property Taxes in excess of the Base Year (2025) taxes. Estimated monthly property tax escrow is $5,000.
+
+4.3 Insurance. Landlord shall maintain Building insurance, and Tenant shall pay its proportionate share of insurance costs in excess of the Base Year.
+
+4.4 Utilities. Tenant shall pay for all utilities consumed within the Premises, including electricity, gas, water, and telecommunications. The Premises are separately metered for electricity. Landlord provides HVAC service during normal business hours (8:00 AM - 6:00 PM, Monday through Friday); after-hours HVAC is available at $75/hour.
+
+ARTICLE 5 - SECURITY DEPOSIT
+
+5.1 Amount. Upon execution of this Lease, Tenant shall deposit with Landlord the sum of $281,250, representing three (3) months' Base Rent, as a security deposit.
+
+5.2 Letter of Credit Alternative. In lieu of a cash deposit, Tenant may provide an irrevocable letter of credit from a financial institution acceptable to Landlord.
+
+5.3 Reduction. Provided Tenant is not in default, the security deposit shall be reduced by one month's rent at the end of Lease Year 3 and again at the end of Lease Year 5.
+
+5.4 Interest. The security deposit shall not bear interest.
+
+5.5 Return. Landlord shall return the security deposit, less any amounts applied for Tenant defaults, within thirty (30) days following termination of this Lease and Tenant's surrender of the Premises.
+
+ARTICLE 6 - RENEWAL OPTIONS
+
+6.1 Grant of Options. Tenant shall have two (2) options to renew this Lease for additional periods of five (5) years each, upon the same terms and conditions except for Base Rent.
+
+6.2 Notice. Tenant must exercise each renewal option by providing written notice to Landlord not less than twelve (12) months prior to the Expiration Date or the expiration of the then-current renewal term.
+
+6.3 Renewal Rent. The Base Rent during each renewal term shall be the greater of (a) Fair Market Value as determined by appraisal or negotiation, or (b) the Base Rent in effect during the last year of the preceding term plus 3%.
+
+ARTICLE 7 - EXPANSION RIGHTS
+
+7.1 Right of First Offer. Landlord grants Tenant a right of first offer on any space that becomes available on the 17th or 20th floors of the Building.
+
+7.2 Right of First Refusal. If Landlord receives a bona fide offer from a third party for space on the 17th or 20th floors, Landlord shall first offer such space to Tenant on the same terms.
+
+7.3 Exercise. Tenant shall have ten (10) business days to exercise its expansion rights after receipt of Landlord's notice.
+
+ARTICLE 8 - TERMINATION
+
+8.1 Early Termination Right. Tenant shall have a one-time right to terminate this Lease effective at the end of Lease Year 5 upon twelve (12) months' prior written notice and payment of a termination fee equal to nine (9) months' Base Rent then in effect, plus unamortized tenant improvement costs and leasing commissions.
+
+8.2 Casualty Termination. If the Premises are substantially damaged by fire or other casualty and cannot be restored within 270 days, either party may terminate this Lease.
+
+8.3 Condemnation Termination. If a substantial portion of the Premises is taken by eminent domain, either party may terminate this Lease.
+
+ARTICLE 9 - TENANT IMPROVEMENTS
+
+9.1 Tenant Improvement Allowance. Landlord shall provide a tenant improvement allowance of $1,250,000 ($50.00/RSF) toward the cost of designing, permitting, and constructing tenant improvements to the Premises.
+
+9.2 Landlord's Work. Landlord shall deliver the Premises in warm shell condition with base building systems operational.
+
+9.3 Tenant's Work. Tenant shall be responsible for all tenant-specific improvements, subject to Landlord's approval of plans and specifications.
+
+9.4 Construction Timeline. Tenant shall substantially complete construction within 120 days following access to the Premises.
+
+9.5 Excess Costs. Any improvement costs exceeding the Tenant Improvement Allowance shall be paid by Tenant.
+
+ARTICLE 10 - MAINTENANCE AND REPAIRS
+
+10.1 Landlord Responsibilities. Landlord shall maintain and repair: (a) Building structure, foundation, and roof; (b) Building exterior and common areas; (c) Base building mechanical, electrical, and plumbing systems; (d) Elevators and life safety systems; (e) Parking garage.
+
+10.2 Tenant Responsibilities. Tenant shall maintain and repair: (a) Interior of the Premises; (b) Tenant's fixtures and equipment; (c) HVAC systems serving exclusively the Premises; (d) Supplemental HVAC units; (e) Any alterations or improvements made by Tenant.
+
+10.3 HVAC. Tenant shall be responsible for maintenance and repair of HVAC equipment serving exclusively the Premises, subject to Landlord's maintenance of base building systems.
+
+ARTICLE 11 - INSURANCE REQUIREMENTS
+
+11.1 Tenant's Insurance. Tenant shall maintain:
+(a) Commercial General Liability Insurance: $2,000,000 per occurrence, $5,000,000 aggregate
+(b) Property Insurance: Full replacement cost of Tenant's property and improvements
+(c) Workers' Compensation: As required by law
+(d) Business Interruption Insurance: Minimum 12 months coverage
+
+11.2 Additional Insured. Landlord shall be named as an additional insured on Tenant's liability policies.
+
+11.3 Waiver of Subrogation. Both parties waive rights of subrogation against the other for insured losses.
+
+11.4 Landlord's Insurance. Landlord shall maintain property insurance on the Building and commercial general liability insurance.
+
+ARTICLE 12 - ASSIGNMENT AND SUBLETTING
+
+12.1 Consent Required. Tenant shall not assign this Lease or sublet the Premises without Landlord's prior written consent, which consent shall not be unreasonably withheld, conditioned, or delayed.
+
+12.2 Landlord's Recapture Right. Upon Tenant's request to assign or sublet more than 50% of the Premises, Landlord shall have the right to recapture such space.
+
+12.3 Profit Sharing. In the event of any assignment or sublease at a rental rate exceeding the Base Rent, Tenant shall pay to Landlord fifty percent (50%) of such excess rental after deducting reasonable transaction costs.
+
+12.4 Affiliate Transfers. Notwithstanding the foregoing, Tenant may assign this Lease or sublet to a parent, subsidiary, or affiliate without Landlord's consent, provided such entity assumes all obligations under this Lease.
+
+ARTICLE 13 - ALTERATIONS
+
+13.1 Consent Required. Tenant shall not make any alterations, additions, or improvements to the Premises without Landlord's prior written consent, except for cosmetic alterations costing less than $25,000.
+
+13.2 Structural Changes. Any structural alterations require Landlord's prior approval and must be performed by Landlord's designated contractor.
+
+13.3 Signage. Tenant shall have the right to Building-standard suite signage and directory listing. Tenant shall also have the right to install lobby signage and Building exterior signage, subject to Landlord's approval and applicable codes.
+
+13.4 Removal. At Landlord's election, Tenant shall remove designated alterations at the end of the Lease term and restore the Premises to their original condition.
+
+ARTICLE 14 - DEFAULT AND REMEDIES
+
+14.1 Monetary Default Cure Period. A monetary default shall occur if Tenant fails to pay rent when due and such failure continues for ten (10) days after written notice.
+
+14.2 Non-Monetary Default Cure Period. A non-monetary default shall occur if Tenant fails to perform any other obligation and such failure continues for thirty (30) days after written notice, or such longer period as reasonably required to cure if the default cannot be cured within 30 days and Tenant is diligently pursuing cure.
+
+14.3 Landlord's Remedies. Upon default, Landlord may: (a) Terminate this Lease; (b) Accelerate all rent due for the balance of the term; (c) Re-enter and relet the Premises; (d) Exercise any other remedy available at law or equity.
+
+14.4 Tenant's Remedies. If Landlord defaults, Tenant may: (a) Pursue specific performance; (b) Abate rent for interruption of essential services; (c) Self-help after notice and opportunity to cure; (d) Terminate if Landlord's default renders the Premises untenantable for more than 30 consecutive days.
+
+ARTICLE 15 - MISCELLANEOUS
+
+15.1 Quiet Enjoyment. Landlord covenants that Tenant, upon paying rent and performing its obligations, shall peaceably and quietly enjoy the Premises.
+
+15.2 Subordination. This Lease shall be subordinate to any mortgage or deed of trust now or hereafter affecting the Building, provided the holder agrees to a non-disturbance agreement with Tenant.
+
+15.3 Estoppel Certificates. Each party shall provide estoppel certificates within fifteen (15) days of request.
+
+15.4 Relocation Right. Landlord shall not have the right to relocate Tenant.
+
+15.5 Force Majeure. Neither party shall be liable for delays due to causes beyond its reasonable control.
+
+15.6 Governing Law. This Lease shall be governed by the laws of the State of Illinois.
+
+15.7 Attorney's Fees. In any litigation arising under this Lease, the prevailing party shall be entitled to recover reasonable attorney's fees.
+
+EXHIBITS
+
+Exhibit A - Floor Plan and Premises Description
+Exhibit B - Work Letter Agreement
+Exhibit C - Building Rules and Regulations
+Exhibit D - Form of SNDA
+
+IN WITNESS WHEREOF, the parties have executed this Lease as of the date first written above.
+
+LANDLORD:
+METROPOLITAN PROPERTIES LLC
+
+By: _______________________________
+Name: Thomas Richards
+Title: Managing Director
+Date: January 15, 2025
+
+TENANT:
+INNOVATIVE TECH SOLUTIONS INC.
+
+By: _______________________________
+Name: Sarah Chen
+Title: Chief Operations Officer
+Date: January 15, 2025
+
+GUARANTOR:
+
+By: _______________________________
+Name: Michael Chen
+Date: January 15, 2025

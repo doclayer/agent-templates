@@ -1,0 +1,250 @@
+PROFESSIONAL SERVICES AGREEMENT
+
+Agreement Number: PSA-2025-0892
+
+Effective Date: June 15, 2025
+
+BETWEEN:
+
+STRATEGIC CONSULTING PARTNERS LLP, a Delaware limited liability partnership, with offices at 450 Park Avenue, 18th Floor, New York, NY 10022 (hereinafter "Consultant")
+
+AND:
+
+MIDWEST MANUFACTURING CORP., an Ohio corporation, with its principal place of business at 1200 Industrial Boulevard, Cleveland, OH 44114 (hereinafter "Company")
+
+BACKGROUND
+
+A. Consultant specializes in providing management consulting, operational improvement, and strategic advisory services to manufacturing companies.
+
+B. Company desires to engage Consultant to perform a comprehensive operational transformation initiative.
+
+C. The parties wish to establish terms governing their professional services relationship.
+
+TERMS AND CONDITIONS
+
+ARTICLE 1 - SERVICES AND DELIVERABLES
+
+1.1 Project Scope. Consultant shall perform the services described in Exhibit A (Statement of Work) attached hereto, including:
+(a) Operational assessment and diagnostic review
+(b) Process optimization and lean manufacturing implementation
+(c) Supply chain redesign and vendor management
+(d) Change management and organizational development
+(e) Technology roadmap and digital transformation planning
+
+1.2 Deliverables. The project shall produce the following deliverables as specified in Exhibit A:
+- Phase 1: Current State Assessment Report
+- Phase 2: Future State Design and Recommendations
+- Phase 3: Implementation Roadmap and Quick Wins
+- Phase 4: Change Management Plan
+- Phase 5: Final Report and Knowledge Transfer
+
+1.3 Acceptance. Company shall review each deliverable within ten (10) business days of delivery. Deliverables shall be deemed accepted unless Company provides written notice of deficiencies. Consultant shall have fifteen (15) business days to cure any deficiencies.
+
+1.4 Exclusions. The following services are expressly excluded:
+- Legal, tax, or accounting advice
+- Recruitment or staffing services
+- IT system implementation (separate engagement required)
+
+ARTICLE 2 - TERM AND TERMINATION
+
+2.1 Project Term. This Agreement shall commence on the Effective Date and continue until completion of all services, estimated at eighteen (18) months, unless terminated earlier.
+
+2.2 Termination for Cause. Either party may terminate this Agreement upon thirty (30) days written notice if the other party materially breaches and fails to cure within such notice period.
+
+2.3 Termination for Convenience. Company may terminate this Agreement for convenience upon forty-five (45) days written notice. Upon such termination, Company shall pay:
+(a) All fees for services performed through termination;
+(b) A termination fee equal to 20% of the remaining unpaid fixed fees;
+(c) Reasonable wind-down costs.
+
+2.4 Effect of Termination. Upon termination:
+(a) Consultant shall provide all completed deliverables and work in progress;
+(b) Each party shall return confidential information within ten (10) days;
+(c) Accrued rights and obligations shall survive.
+
+ARTICLE 3 - COMPENSATION
+
+3.1 Project Fee Structure. This engagement utilizes a hybrid fee structure:
+
+Phase 1 (Assessment): Fixed fee of $450,000
+- Due: 50% upon commencement, 50% upon delivery
+
+Phase 2 (Design): Fixed fee of $675,000
+- Due: Upon milestone completion per Exhibit A
+
+Phase 3 (Implementation): Time & Materials, estimated $1,200,000
+- Senior Partner: $750/hour
+- Partner: $600/hour
+- Senior Manager: $450/hour
+- Manager: $350/hour
+- Consultant: $275/hour
+
+Phase 4 (Change Management): Fixed fee of $325,000
+- Due: Monthly over 6-month period
+
+Phase 5 (Knowledge Transfer): Fixed fee of $150,000
+- Due: Upon final report acceptance
+
+Total Estimated Project Value: $2,800,000
+
+3.2 Success Fee. Upon achievement of verified operational savings of $10,000,000 or more within 24 months of project completion, Company shall pay Consultant a success fee equal to 5% of documented savings, capped at $1,500,000.
+
+3.3 Invoicing. Consultant shall invoice:
+(a) Fixed fees per the payment schedule in Exhibit A;
+(b) T&M fees monthly in arrears with detailed time records;
+(c) Expenses monthly with receipts for items over $100.
+
+3.4 Payment. All invoices are payable within fifteen (15) days of receipt. Overdue amounts bear interest at the lesser of 18% per annum or the maximum legal rate.
+
+3.5 Expense Policy. Company shall reimburse:
+(a) Economy class airfare (business class for flights over 5 hours);
+(b) Hotel accommodations up to $350/night;
+(c) Meals up to $100/day per person;
+(d) Ground transportation and parking.
+All expenses require receipts. No markup applied.
+
+ARTICLE 4 - PERSONNEL AND SUBCONTRACTORS
+
+4.1 Key Personnel. The following individuals are designated as Key Personnel:
+- James Morrison, Senior Partner (Project Sponsor)
+- Dr. Sarah Kim, Partner (Engagement Lead)
+- Michael Rodriguez, Senior Manager (Operations Lead)
+
+4.2 Key Personnel Changes. Consultant shall not remove Key Personnel without Company's prior written consent, except due to termination of employment. Replacement personnel must be of equivalent experience and approved by Company.
+
+4.3 Subcontractors. Consultant may engage pre-approved subcontractors listed in Exhibit B. Additional subcontractors require Company's written approval, not to be unreasonably withheld.
+
+ARTICLE 5 - INTELLECTUAL PROPERTY
+
+5.1 Company Materials. Company retains all rights in its proprietary information, data, processes, and materials.
+
+5.2 Deliverables. All deliverables created specifically for Company under this Agreement shall be owned by Company upon payment in full.
+
+5.3 Consultant IP. Consultant retains all rights in:
+(a) Pre-existing methodologies, frameworks, and tools;
+(b) Generic knowledge, ideas, concepts, and techniques;
+(c) Industry benchmarks and best practices databases.
+
+Consultant grants Company a perpetual, royalty-free, non-exclusive license to use Consultant IP embedded in deliverables for Company's internal purposes.
+
+5.4 Joint Developments. Any improvements to Consultant's methodologies arising from this engagement shall be owned by Consultant, with Company receiving a perpetual license for internal use.
+
+ARTICLE 6 - CONFIDENTIALITY
+
+6.1 Confidential Information. Each party shall maintain in confidence all proprietary or confidential information received from the other party, including:
+- Financial data and business plans
+- Customer and supplier information
+- Manufacturing processes and trade secrets
+- Personnel information
+- The terms of this Agreement
+
+6.2 Permitted Disclosure. Confidential information may be disclosed to employees, contractors, and advisors with a need to know, provided they are bound by confidentiality obligations.
+
+6.3 Duration. Confidentiality obligations shall survive for seven (7) years following termination, except for trade secrets which shall remain confidential indefinitely.
+
+6.4 Return of Information. Upon termination, each party shall return or destroy confidential information and certify destruction in writing within thirty (30) days.
+
+ARTICLE 7 - WARRANTIES
+
+7.1 Consultant Warranties. Consultant represents and warrants that:
+(a) Services will be performed with the degree of skill and care expected of leading management consulting firms;
+(b) Consultant has full authority to enter into this Agreement;
+(c) Key Personnel have the qualifications and experience represented;
+(d) Deliverables will be original work not infringing third-party rights;
+(e) Consultant shall comply with all applicable laws.
+
+7.2 Warranty Remedy. If any deliverable fails to conform to specifications, Consultant shall re-perform the deficient work at no additional cost within thirty (30) days of notice.
+
+7.3 Disclaimer. EXCEPT AS EXPRESSLY STATED, CONSULTANT DISCLAIMS ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. CONSULTANT DOES NOT WARRANT THAT COMPANY WILL ACHIEVE ANY PARTICULAR BUSINESS RESULTS.
+
+ARTICLE 8 - INDEMNIFICATION
+
+8.1 Consultant Indemnity. Consultant shall defend, indemnify, and hold harmless Company from all claims, damages, and expenses arising from:
+(a) Infringement of intellectual property rights by deliverables;
+(b) Gross negligence or willful misconduct by Consultant;
+(c) Breach of confidentiality obligations;
+(d) Death or bodily injury caused by Consultant's personnel.
+
+8.2 Company Indemnity. Company shall defend, indemnify, and hold harmless Consultant from all claims arising from:
+(a) Company's implementation of Consultant's recommendations;
+(b) Company's materials or data provided to Consultant;
+(c) Gross negligence or willful misconduct by Company.
+
+8.3 Indemnification Procedure. The indemnified party shall provide prompt notice, allow the indemnifying party to control the defense, and cooperate as reasonably requested.
+
+ARTICLE 9 - LIMITATION OF LIABILITY
+
+9.1 Liability Cap. EXCEPT FOR EXCLUDED CLAIMS, EACH PARTY'S TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF:
+(a) TWO TIMES (2X) THE FEES ACTUALLY PAID UNDER THIS AGREEMENT; OR
+(b) THREE MILLION DOLLARS ($3,000,000).
+
+9.2 Exclusion of Damages. NEITHER PARTY SHALL BE LIABLE FOR CONSEQUENTIAL, INDIRECT, INCIDENTAL, PUNITIVE, OR SPECIAL DAMAGES, INCLUDING LOST PROFITS, LOST SAVINGS, OR BUSINESS INTERRUPTION.
+
+9.3 Excluded Claims. The limitations in Sections 9.1 and 9.2 shall not apply to:
+(a) Breach of confidentiality;
+(b) IP indemnification;
+(c) Gross negligence or willful misconduct;
+(d) Payment obligations.
+
+ARTICLE 10 - INSURANCE
+
+10.1 Coverage Requirements. Consultant shall maintain:
+(a) Professional Liability: $10,000,000 per claim and aggregate
+(b) General Liability: $2,000,000 per occurrence, $5,000,000 aggregate
+(c) Workers' Compensation: Statutory limits
+(d) Umbrella Liability: $5,000,000
+
+10.2 Evidence of Insurance. Consultant shall provide certificates of insurance within ten (10) days of request.
+
+ARTICLE 11 - DISPUTE RESOLUTION
+
+11.1 Escalation. Disputes shall first be escalated to senior executives of each party for resolution within thirty (30) days.
+
+11.2 Mediation. Unresolved disputes shall be submitted to non-binding mediation under JAMS rules before litigation.
+
+11.3 Litigation. Following unsuccessful mediation, disputes may be resolved in the state or federal courts of Ohio.
+
+11.4 Governing Law. This Agreement is governed by Ohio law without regard to conflicts of law provisions.
+
+11.5 Prevailing Party. The prevailing party in any dispute shall be entitled to reasonable attorneys' fees.
+
+ARTICLE 12 - GENERAL PROVISIONS
+
+12.1 Independent Contractor. Consultant is an independent contractor. Nothing herein creates an employment, agency, or partnership relationship.
+
+12.2 Assignment. Neither party may assign this Agreement without prior written consent, which shall not be unreasonably withheld. Either party may assign to an affiliate or successor in a merger.
+
+12.3 Entire Agreement. This Agreement, including all exhibits, constitutes the entire agreement. Prior agreements are superseded.
+
+12.4 Amendments. Amendments must be in writing signed by authorized representatives of both parties.
+
+12.5 Notices. Notices shall be sent by overnight courier or certified mail to the addresses above, with copy by email.
+
+12.6 Severability. Invalid provisions shall be modified to be enforceable; remaining provisions continue in effect.
+
+12.7 Waiver. Waiver of any breach shall not waive any subsequent breach.
+
+12.8 Counterparts. This Agreement may be executed in counterparts, including electronic signatures.
+
+12.9 Order of Precedence. In case of conflict: (1) this Agreement, (2) Exhibit A (SOW), (3) other exhibits.
+
+IN WITNESS WHEREOF, the parties execute this Agreement as of the Effective Date.
+
+STRATEGIC CONSULTING PARTNERS LLP
+
+By: ________________________________
+Name: Margaret O'Brien
+Title: Managing Partner
+Date: June 15, 2025
+
+MIDWEST MANUFACTURING CORP.
+
+By: ________________________________
+Name: William Thompson
+Title: President and CEO
+Date: June 15, 2025
+
+EXHIBIT A - STATEMENT OF WORK
+[Detailed project plan, milestones, and payment schedule attached]
+
+EXHIBIT B - APPROVED SUBCONTRACTORS
+[List of pre-approved subcontractors attached]

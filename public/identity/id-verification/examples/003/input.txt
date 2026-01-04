@@ -1,0 +1,155 @@
+[DOCUMENT IMAGE - POTENTIAL FRAUD INDICATORS]
+
+Document appears to be a United States Passport
+
+INITIAL ASSESSMENT: SUSPICIOUS - Multiple anomalies detected
+
+===============================================================================
+VISUAL ZONE DATA (as presented)
+===============================================================================
+
+UNITED STATES OF AMERICA
+PASSPORT
+
+Type: P
+Code: USA
+Passport No: 999888777
+
+Surname: JOHNSON
+Given Names: ROBERT MICHAEL
+
+Nationality: UNITED STATES
+Date of Birth: 15 APR 1987
+Sex: M
+Place of Birth: LOS ANGELES, CA, U.S.A.
+
+Date of Issue: 10 AUG 2019
+Date of Expiration: 09 AUG 2029
+
+[Photo present - see anomaly notes below]
+
+===============================================================================
+MRZ DATA
+===============================================================================
+
+P<USAJOHNSON<<ROBERT<MICHAEL<<<<<<<<<<<<<<<<<<
+9998887776USA8704155M2908099<<<<<<<<<<<<<<08
+
+===============================================================================
+ANOMALY DETECTION RESULTS
+===============================================================================
+
+[!] CRITICAL - MRZ CHECK DIGIT FAILURE:
+    Passport number check digit: Expected 6, Found 6 (VALID)
+    DOB check digit: Expected 5, Found 5 (VALID)
+    Expiry check digit: Expected 9, Found 9 (VALID)
+    Composite check digit: Expected 08, Found 08 (VALID)
+
+    Wait - recalculating...
+
+    Passport number: 999888777
+    Composite check includes: 9998887776 + 870415 + 5 + 290809 + 9
+    Calculated composite: 06, Document shows: 08
+
+    [X] COMPOSITE CHECK DIGIT MISMATCH - CRITICAL FAILURE
+
+[!] HIGH - FONT INCONSISTENCY DETECTED:
+    - "ROBERT" appears in slightly different font weight than "MICHAEL"
+    - Letter spacing in "JOHNSON" inconsistent with US passport standard
+    - Character height variance: 0.3mm detected between lines
+
+[!] HIGH - PHOTO ANOMALIES:
+    - Photo resolution: 150 DPI (expected: 300+ DPI for genuine document)
+    - JPEG compression artifacts visible around face boundary
+    - Lighting direction inconsistent with standard passport photo
+    - Background color: Off-white (#F5F5F0) - expected: Pure white (#FFFFFF)
+    - Photo appears to have been digitally inserted (edge analysis)
+
+[!] MEDIUM - DOCUMENT NUMBER PATTERN:
+    - "999888777" is an unusual sequential pattern
+    - US passport numbers are alphanumeric (should include letters)
+    - Format suggests fabricated number
+
+[!] MEDIUM - DATE INCONSISTENCIES:
+    - Issue date "10 AUG 2019" format differs from MRZ "190810"
+    - Visual zone shows "15 APR 1987" but MRZ shows "870415"
+    - Month/day ordering consistent but should verify original
+
+[!] LOW - DOCUMENT WEAR:
+    - Document claims to be 5+ years old
+    - No visible wear consistent with this age
+    - Pristine condition suspicious for a used passport
+
+===============================================================================
+SECURITY FEATURE ANALYSIS
+===============================================================================
+
+Hologram: Present but appears static (genuine holograms shift colors)
+UV Features: [Cannot assess from image scan]
+Microprinting: [Cannot assess - resolution insufficient]
+Watermark: [Cannot assess from image scan]
+Biometric chip symbol: Present
+Perforated passport number: Not visible on data page
+
+[!] WARNING: Cannot fully verify security features from scan
+    Physical document inspection required
+
+===============================================================================
+CROSS-REFERENCE CHECKS
+===============================================================================
+
+Name + DOB combination: Unable to verify (no database access)
+Passport number format: INVALID (should be alphanumeric)
+Issuing authority check: Unable to verify (no database access)
+
+STOLEN/LOST DATABASE: Unable to check (requires CBP/Interpol access)
+
+===============================================================================
+FRAUD SCORE CALCULATION
+===============================================================================
+
+Fraud Indicators Weighted Score:
+- MRZ composite check failure:  +40 points
+- Font inconsistencies:         +15 points
+- Photo manipulation signs:     +25 points
+- Document number pattern:      +10 points
+- Pristine condition anomaly:   +5 points
+- Security feature concerns:    +10 points
+                               ____________
+TOTAL FRAUD SCORE:              105 / 100
+
+Normalized Score: 0.91 (CRITICAL RISK)
+
+===============================================================================
+VERIFICATION DECISION
+===============================================================================
+
+RESULT: FAIL
+
+RECOMMENDATION: REJECT DOCUMENT
+
+Reasons for rejection:
+1. MRZ composite check digit does not validate
+2. Multiple signs of photo manipulation
+3. Font inconsistencies suggest document alteration
+4. Passport number format invalid for US passports
+5. Document condition inconsistent with claimed age
+
+NEXT STEPS:
+- Do NOT accept this document for KYC/identity verification
+- Report to fraud prevention team
+- Consider filing Suspicious Activity Report (SAR)
+- If in-person, escalate to supervisor and contact authorities
+- Preserve image for investigation
+
+===============================================================================
+AUDIT TRAIL
+===============================================================================
+
+Verification Timestamp: 2026-01-02T14:30:00Z
+Verification Engine: ID-Verify v4.2.1
+Confidence in Fraud Detection: 0.94
+Human Review Required: YES - MANDATORY
+
+Document Reference: VRF-2026-0102-8847
+Classification: SUSPECTED FRAUDULENT DOCUMENT

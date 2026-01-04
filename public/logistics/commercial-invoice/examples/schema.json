@@ -1,0 +1,555 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Commercial Invoice Extraction Schema",
+  "description": "JSON Schema for Commercial Invoice document extraction output",
+  "type": "object",
+  "required": [
+    "document_type",
+    "invoice_number",
+    "invoice_date"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "commercial_invoice",
+      "description": "Document type identifier"
+    },
+    "invoice_number": {
+      "type": "string",
+      "description": "Unique invoice number"
+    },
+    "invoice_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Invoice date in ISO 8601 format"
+    },
+    "seller": {
+      "type": "object",
+      "description": "Seller/exporter details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Tax ID or VAT number"
+        },
+        "eori_number": {
+          "type": "string",
+          "description": "EORI for EU exporters"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email"
+        }
+      }
+    },
+    "buyer": {
+      "type": "object",
+      "description": "Buyer/importer details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": "string",
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "Country code"
+            }
+          },
+          "description": "Address"
+        },
+        "tax_id": {
+          "type": "string",
+          "description": "Tax id"
+        },
+        "eori_number": {
+          "type": "string",
+          "description": "Eori number"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email"
+        }
+      }
+    },
+    "ship_to": {
+      "type": "object",
+      "description": "Ship-to party if different from buyer",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Country code"
+        }
+      }
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "purchase_order": {
+          "type": "string",
+          "description": "Purchase order"
+        },
+        "sales_order": {
+          "type": "string",
+          "description": "Sales order"
+        },
+        "contract_number": {
+          "type": "string",
+          "description": "Contract number"
+        },
+        "lc_number": {
+          "type": "string",
+          "description": "Letter of Credit number"
+        },
+        "proforma_invoice": {
+          "type": "string",
+          "description": "Proforma invoice"
+        },
+        "customer_reference": {
+          "type": "string",
+          "description": "Customer reference"
+        }
+      },
+      "description": "References"
+    },
+    "shipping_info": {
+      "type": "object",
+      "properties": {
+        "ship_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Ship date"
+        },
+        "ship_via": {
+          "type": "string",
+          "description": "Ship via"
+        },
+        "vessel_flight": {
+          "type": "string",
+          "description": "Vessel flight"
+        },
+        "port_of_loading": {
+          "type": "string",
+          "description": "Port of loading"
+        },
+        "port_of_discharge": {
+          "type": "string",
+          "description": "Port of discharge"
+        },
+        "final_destination": {
+          "type": "string",
+          "description": "Final destination"
+        },
+        "country_of_origin": {
+          "type": "string",
+          "description": "Country of origin"
+        },
+        "country_of_export": {
+          "type": "string",
+          "description": "Country of export"
+        }
+      },
+      "description": "Shipping info"
+    },
+    "terms": {
+      "type": "object",
+      "properties": {
+        "incoterms": {
+          "type": "string",
+          "description": "Incoterm 2020 code"
+        },
+        "incoterms_place": {
+          "type": "string",
+          "description": "Named place"
+        },
+        "payment_terms": {
+          "type": "string",
+          "description": "Net 30/L/C/etc."
+        },
+        "payment_method": {
+          "type": "string",
+          "description": "Payment method"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 code"
+        }
+      },
+      "description": "Terms"
+    },
+    "line_items": {
+      "type": "array",
+      "description": "Invoice line items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "line_number": {
+            "type": "integer",
+            "description": "Line number"
+          },
+          "item_number": {
+            "type": "string",
+            "description": "SKU/Part number"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "6-10 digit HS code"
+          },
+          "country_of_origin": {
+            "type": "string",
+            "description": "Country of origin"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Quantity"
+          },
+          "unit_of_measure": {
+            "type": "string",
+            "description": "Unit of measure"
+          },
+          "unit_price": {
+            "type": "number",
+            "description": "Unit price"
+          },
+          "total_price": {
+            "type": "number",
+            "description": "Total "
+          },
+          "net_weight": {
+            "type": "number",
+            "description": "Net weight"
+          },
+          "net_weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Net weight unit"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Gross weight"
+          },
+          "gross_weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Gross weight unit"
+          }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "subtotal": {
+          "type": "number",
+          "description": "Subtotal"
+        },
+        "discount": {
+          "type": "number",
+          "description": "Discount"
+        },
+        "discount_reason": {
+          "type": "string",
+          "description": "Discount reason"
+        },
+        "freight_charges": {
+          "type": "number",
+          "description": "Freight charges"
+        },
+        "insurance": {
+          "type": "number",
+          "description": "Insurance"
+        },
+        "other_charges": {
+          "type": "number",
+          "description": "Other charges"
+        },
+        "other_charges_description": {
+          "type": "string",
+          "description": "Other charges description"
+        },
+        "total_invoice_value": {
+          "type": "number",
+          "description": "Total "
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency"
+        }
+      },
+      "description": "Totals"
+    },
+    "weight_summary": {
+      "type": "object",
+      "properties": {
+        "total_packages": {
+          "type": "integer",
+          "description": "Total "
+        },
+        "package_type": {
+          "type": "string",
+          "description": "Package type"
+        },
+        "total_net_weight": {
+          "type": "number",
+          "description": "Total "
+        },
+        "total_gross_weight": {
+          "type": "number",
+          "description": "Total "
+        },
+        "weight_unit": {
+          "type": "string",
+          "enum": [
+            "KG",
+            "LBS"
+          ],
+          "description": "Weight unit"
+        },
+        "total_volume": {
+          "type": "number",
+          "description": "Total "
+        },
+        "volume_unit": {
+          "type": "string",
+          "enum": [
+            "CBM",
+            "CFT"
+          ],
+          "description": "Volume unit"
+        }
+      },
+      "description": "Weight summary"
+    },
+    "customs_info": {
+      "type": "object",
+      "properties": {
+        "export_license_required": {
+          "type": "boolean",
+          "description": "Export license required"
+        },
+        "export_license_number": {
+          "type": "string",
+          "description": "Export license number"
+        },
+        "eccn": {
+          "type": "string",
+          "description": "Export Control Classification Number"
+        },
+        "schedule_b": {
+          "type": "string",
+          "description": "US Schedule B number"
+        },
+        "aes_itn": {
+          "type": "string",
+          "description": "AES Internal Transaction Number"
+        },
+        "reason_for_export": {
+          "type": "string",
+          "description": "Reason for export"
+        },
+        "ultimate_consignee": {
+          "type": "string",
+          "description": "Ultimate consignee"
+        }
+      },
+      "description": "Customs info"
+    },
+    "declarations": {
+      "type": "object",
+      "properties": {
+        "country_of_origin_statement": {
+          "type": "string",
+          "description": "Country of origin statement"
+        },
+        "value_declaration": {
+          "type": "string",
+          "description": "Value declaration"
+        },
+        "authorized_signature": {
+          "type": "boolean",
+          "description": "Authorized signature"
+        },
+        "signature_name": {
+          "type": "string",
+          "description": "Signature name"
+        },
+        "signature_title": {
+          "type": "string",
+          "description": "Signature title"
+        },
+        "signature_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signature date"
+        }
+      },
+      "description": "Declarations"
+    },
+    "banking_info": {
+      "type": "object",
+      "properties": {
+        "bank_name": {
+          "type": "string",
+          "description": "Bank name"
+        },
+        "bank_address": {
+          "type": "string",
+          "description": "Bank address"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "swift_code": {
+          "type": "string",
+          "description": "Swift code"
+        },
+        "iban": {
+          "type": "string",
+          "description": "Iban"
+        },
+        "routing_number": {
+          "type": "string",
+          "description": "Routing number"
+        }
+      },
+      "description": "Banking info"
+    },
+    "marks_numbers": {
+      "type": "object",
+      "properties": {
+        "shipping_marks": {
+          "type": "string",
+          "description": "Shipping marks"
+        },
+        "case_numbers": {
+          "type": "string",
+          "description": "Case numbers"
+        }
+      },
+      "description": "Marks numbers"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "invoice_complete": {
+          "type": "boolean",
+          "description": "Invoice complete"
+        },
+        "hs_codes_present": {
+          "type": "boolean",
+          "description": "Hs codes present"
+        },
+        "values_consistent": {
+          "type": "boolean",
+          "description": "Values consistent"
+        },
+        "origin_declared": {
+          "type": "boolean",
+          "description": "Origin declared"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

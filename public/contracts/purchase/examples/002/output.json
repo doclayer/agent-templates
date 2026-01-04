@@ -1,0 +1,152 @@
+{
+  "document_type": "purchase_agreement",
+  "agreement_type": "real_property",
+  "effective_date": "2025-02-28",
+
+  "parties": {
+    "seller": {
+      "name": "Hartwell Family Trust",
+      "type": "individual",
+      "address": "445 Oak Lane, Palo Alto, California 94301"
+    },
+    "buyer": {
+      "name": "Pacific Industrial Holdings Inc.",
+      "type": "corporation",
+      "address": "2100 Market Street, Floor 15, San Francisco, California 94114"
+    }
+  },
+
+  "assets_purchased": {
+    "description": "Real property at 8900 Industrial Boulevard, Oakland, California 94621 - approximately 5.2 acres with 125,000 square foot industrial warehouse facility",
+    "included_assets": [
+      "Land (approximately 5.2 acres) as described in Exhibit A",
+      "125,000 square foot industrial warehouse facility with building systems, HVAC, 12 dock-high loading doors, and parking",
+      "Fixtures, equipment, and personal property attached to the Property (Exhibit B)",
+      "Easements, rights-of-way, water rights, mineral rights, and development rights",
+      "Permits, licenses, and approvals relating to the Property"
+    ],
+    "excluded_assets": [
+      "Seller's personal property and removable trade fixtures",
+      "Environmental remediation equipment temporarily on site",
+      "Security deposits held from current tenants (to be credited at Closing)"
+    ],
+    "assumed_liabilities": [
+      "Existing tenant leases",
+      "Service contracts that are not terminated"
+    ],
+    "excluded_liabilities": [
+      "Claims arising from Seller's ownership prior to Closing",
+      "Environmental contamination occurring prior to Closing"
+    ]
+  },
+
+  "purchase_price": {
+    "total_price": "$18,500,000",
+    "allocation": "Not specified - single real property transaction",
+    "earnout": {
+      "applicable": false,
+      "structure": null,
+      "maximum": null,
+      "period": null
+    },
+    "adjustments": {
+      "working_capital": false,
+      "target": null,
+      "mechanism": "Not applicable - real property transaction"
+    }
+  },
+
+  "payment_terms": {
+    "cash_at_closing": "$17,000,000",
+    "seller_financing": {
+      "applicable": false,
+      "amount": null,
+      "interest_rate": null,
+      "term": null
+    },
+    "escrow": {
+      "amount": "$1,500,000 total ($500,000 initial deposit + $1,000,000 additional deposit upon waiver of Due Diligence Contingency)",
+      "term": "Until Closing",
+      "release_conditions": "Initial deposit refundable if terminated during Due Diligence Period; deposits become non-refundable after Due Diligence Period; Seller may retain as liquidated damages upon Buyer default"
+    }
+  },
+
+  "closing": {
+    "closing_date": "2025-05-15",
+    "closing_conditions": [
+      "Title company commitment to issue required title insurance policy",
+      "Representations and warranties true and correct at Closing",
+      "No material adverse change in physical condition of Property"
+    ],
+    "buyer_conditions": [
+      "Title company commitment to issue ALTA extended coverage owner's title insurance",
+      "Seller representations and warranties true and correct at Closing",
+      "No material adverse change in physical condition of Property",
+      "Estoppel certificates from tenants occupying at least 80% of leased space",
+      "Subordination, non-disturbance, and attornment agreements from major tenants",
+      "Termination or assignment of existing property management agreement"
+    ],
+    "seller_conditions": [
+      "Buyer representations and warranties true and correct at Closing",
+      "Buyer has deposited all required funds with Escrow Agent",
+      "Buyer has executed all required closing documents"
+    ],
+    "termination_rights": "If Closing does not occur by Outside Date (May 15, 2025) due to Seller default, Buyer receives full refund plus reasonable expenses. If due to Buyer default, Seller retains deposits as liquidated damages."
+  },
+
+  "representations_warranties": {
+    "seller_reps": [
+      "Authority to execute Agreement and convey Property",
+      "Good and marketable fee simple title",
+      "No notices of violations of law, ordinance, or regulation",
+      "Rent roll is accurate and complete (3 tenants, 85% occupancy, 2-5 year remaining terms)",
+      "No hazardous substances released except as disclosed in Phase I report",
+      "No pending or threatened litigation affecting Property",
+      "No condemnation or eminent domain proceedings",
+      "Service contracts listed on Exhibit D, terminable on 30 days notice"
+    ],
+    "buyer_reps": [
+      "Authority to execute Agreement",
+      "Sufficient funds at Closing",
+      "Not a prohibited party under OFAC regulations"
+    ],
+    "survival_period": "12 months after Closing",
+    "disclosure_schedules": true
+  },
+
+  "covenants": {
+    "pre_closing": [
+      "Maintain Property in current condition (ordinary wear and tear excepted)",
+      "Maintain existing insurance policies",
+      "Not enter into new leases or modify existing leases without Buyer consent",
+      "Not encumber Property or grant easements",
+      "Promptly notify Buyer of material changes or events"
+    ],
+    "post_closing": [
+      "Seller to cooperate with transition of property management",
+      "Seller to assign all warranties and guaranties for improvements",
+      "Seller to provide all records, files, and documentation"
+    ],
+    "non_compete": {
+      "present": false,
+      "scope": null,
+      "duration": null
+    }
+  },
+
+  "indemnification": {
+    "seller_indemnifies": "Breach of representations/warranties, claims from Seller's ownership prior to Closing, environmental contamination prior to Closing",
+    "buyer_indemnifies": "Breach of representations/warranties, claims from Buyer's ownership after Closing",
+    "basket": "$50,000",
+    "cap": "$1,850,000 (10% of Purchase Price), except for fraud or intentional misrepresentation",
+    "survival": "12 months after Closing; environmental matters survive 3 years"
+  },
+
+  "governing_law": "State of California",
+
+  "signatures": {
+    "seller_signed": true,
+    "buyer_signed": true,
+    "date_signed": "2025-02-28"
+  }
+}

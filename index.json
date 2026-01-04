@@ -1,0 +1,2169 @@
+{
+  "generated_at": "2026-01-04T20:37:27.909366+00:00Z",
+  "templates": [
+    {
+      "id": "compliance.aml-entity-lookup",
+      "name": "AML Entity Lookup",
+      "description": "AML Entity Lookup: Search OFAC/PEP lists and return match confidence.",
+      "scope": "public",
+      "path": "public/compliance/aml-entity-lookup/manifest.yml",
+      "version": "1.0.0",
+      "category": "compliance",
+      "tags": [
+        "compliance",
+        "aml",
+        "ofac",
+        "pep",
+        "risk"
+      ],
+      "sha1": "4084c685f2b0d44414aff1bfd95f30bf83fdd6b0"
+    },
+    {
+      "id": "compliance.iso-gap-report",
+      "name": "ISO27001 Gap Report",
+      "description": "ISO27001 Gap Report: Identify missing clauses vs ISO 27001 Annex A.",
+      "scope": "public",
+      "path": "public/compliance/iso-gap-report/manifest.yml",
+      "version": "1.0.0",
+      "category": "compliance",
+      "tags": [
+        "compliance",
+        "audit",
+        "risk",
+        "iso-gap-report",
+        "regulatory"
+      ],
+      "sha1": "f05aae4f7442800c383e6f80c4738af8fd272e39"
+    },
+    {
+      "id": "compliance.kba-check",
+      "name": "KBA Check",
+      "description": "KBA Check: Verify Knowledge-Based Authentication answers against public sources.",
+      "scope": "public",
+      "path": "public/compliance/kba-check/manifest.yml",
+      "version": "1.0.0",
+      "category": "compliance",
+      "tags": [
+        "compliance",
+        "kba-check",
+        "risk",
+        "audit",
+        "regulatory"
+      ],
+      "sha1": "35c3a0f2a68e8dfad6b662520ebb5cd464929504"
+    },
+    {
+      "id": "compliance.privacy-notice-check",
+      "name": "Privacy Notice Checker",
+      "description": "Privacy Notice Checker: Ensure privacy notice includes required disclosures (data subject rights, contact).",
+      "scope": "public",
+      "path": "public/compliance/privacy-notice-check/manifest.yml",
+      "version": "1.0.0",
+      "category": "compliance",
+      "tags": [
+        "compliance",
+        "audit",
+        "risk",
+        "privacy-notice-check",
+        "regulatory"
+      ],
+      "sha1": "d1c1c18fa403bae9506ffde12457caec5cf60c29"
+    },
+    {
+      "id": "compliance.sox-control-mapper",
+      "name": "SOX Control Mapper",
+      "description": "SOX Control Mapper: Map narrative to SOX control framework IDs.",
+      "scope": "public",
+      "path": "public/compliance/sox-control-mapper/manifest.yml",
+      "version": "1.0.0",
+      "category": "compliance",
+      "tags": [
+        "compliance",
+        "audit",
+        "risk",
+        "sox-control-mapper",
+        "regulatory"
+      ],
+      "sha1": "58d24f24cfb95698e05e179fefae8378635c97cb"
+    },
+    {
+      "id": "contracts.clause-library",
+      "name": "Universal Clause Extractor",
+      "description": "Identify and extract individual clauses from any contract type. Detects 200+ standard clause types, captures exact language, and provides risk assessment for each clause.",
+      "scope": "public",
+      "path": "public/contracts/clause-library/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "clauses",
+        "legal",
+        "risk",
+        "universal"
+      ],
+      "sha1": "d10c6bd4f03b6fec89bd8052489fcdd21be5614c"
+    },
+    {
+      "id": "contracts.consulting",
+      "name": "Consulting Agreement Extractor",
+      "description": "Extract terms from consulting agreements and independent contractor contracts. Captures scope, fees, deliverables, IP assignment, and contractor status provisions.",
+      "scope": "public",
+      "path": "public/contracts/consulting/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "consulting",
+        "contractor",
+        "professional-services",
+        "independent-contractor",
+        "legal"
+      ],
+      "sha1": "09d2b85a209a5dbf460f38f84bdf53138a8eb04a"
+    },
+    {
+      "id": "contracts.contract",
+      "name": "Contract Analysis",
+      "description": "General contract analysis: Extract key terms, parties, and obligations from contracts.",
+      "scope": "public",
+      "path": "public/contracts/manifest.yml",
+      "version": "0.2.0",
+      "category": "contracts",
+      "tags": [
+        "analysis",
+        "contracts",
+        "legal",
+        "document-processing"
+      ],
+      "sha1": "adcdaa95de376c46cfe6f5cfcc82c510b0371c2d"
+    },
+    {
+      "id": "contracts.distribution",
+      "name": "Distribution Agreement Extractor",
+      "description": "Extract terms from distribution agreements, reseller agreements, and channel partner contracts. Captures territory, exclusivity, pricing, and sales obligations.",
+      "scope": "public",
+      "path": "public/contracts/distribution/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "distribution",
+        "reseller",
+        "channel",
+        "sales",
+        "territory"
+      ],
+      "sha1": "a8bf1ef1bccfe77330a7778b64bf6dfbc0a1e9dd"
+    },
+    {
+      "id": "contracts.dpa-gdpr",
+      "name": "DPA GDPR Flags",
+      "description": "DPA GDPR Flags: Check if Data Processing Agreement meets GDPR requirements (sub-processing, breach notice, SCCs).",
+      "scope": "public",
+      "path": "public/contracts/dpa-gdpr/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "gdpr",
+        "privacy",
+        "compliance",
+        "data-processing"
+      ],
+      "sha1": "382cd61bfdf686e5f85eb3b92a9da0a05c20da23"
+    },
+    {
+      "id": "contracts.employment",
+      "name": "Employment Agreement Extractor",
+      "description": "Extract terms from employment agreements, offer letters, and employment contracts. Captures compensation, benefits, restrictive covenants, and termination provisions.",
+      "scope": "public",
+      "path": "public/contracts/employment/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "employment",
+        "hr",
+        "legal",
+        "offer-letter",
+        "compensation",
+        "benefits"
+      ],
+      "sha1": "a9ebd3f6505468ad5b488dd4367983ba10bfd397"
+    },
+    {
+      "id": "contracts.ipo-lockup",
+      "name": "IPO Lock-Up Extractor",
+      "description": "IPO Lock-Up Extractor: Identify lock-up period and exceptions in IPO underwriting agreement.",
+      "scope": "public",
+      "path": "public/contracts/ipo-lockup/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "ipo",
+        "securities",
+        "lockup",
+        "underwriting"
+      ],
+      "sha1": "466641e2e64d6c0950725a0a29d3828976538d13"
+    },
+    {
+      "id": "contracts.lease",
+      "name": "Lease Agreement Extractor",
+      "description": "Extract terms from commercial and residential lease agreements. Captures rent, term, renewal options, maintenance responsibilities, and lease-specific provisions.",
+      "scope": "public",
+      "path": "public/contracts/lease/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "lease",
+        "real-estate",
+        "commercial",
+        "residential",
+        "property",
+        "rental"
+      ],
+      "sha1": "383751845b50a8f9a041da20089eef7cc2e0e142"
+    },
+    {
+      "id": "contracts.license",
+      "name": "License Agreement Extractor",
+      "description": "Extract terms from software, IP, and technology license agreements. Captures license grants, restrictions, fees, and intellectual property provisions.",
+      "scope": "public",
+      "path": "public/contracts/license/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "license",
+        "software",
+        "intellectual-property",
+        "technology",
+        "patent",
+        "copyright"
+      ],
+      "sha1": "d4962b32e4b66c08f695be33060d30926ece3f82"
+    },
+    {
+      "id": "contracts.loan",
+      "name": "Loan Agreement Extractor",
+      "description": "Extract terms from loan agreements, credit facilities, and promissory notes. Captures principal, interest, repayment terms, covenants, and security provisions.",
+      "scope": "public",
+      "path": "public/contracts/loan/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "loan",
+        "credit",
+        "finance",
+        "promissory-note",
+        "debt"
+      ],
+      "sha1": "4a6ec7c516fc8fb9d35216cf6135964d085d7f27"
+    },
+    {
+      "id": "contracts.merger",
+      "name": "M&A Agreement Extractor",
+      "description": "Extract terms from merger agreements, acquisition agreements, and definitive M&A documentation. Captures deal structure, consideration, conditions, and closing mechanics.",
+      "scope": "public",
+      "path": "public/contracts/merger/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "merger",
+        "acquisition",
+        "ma",
+        "transaction",
+        "corporate"
+      ],
+      "sha1": "45ae382e02d8b1d9babc5f86e7ae743f8a61c264"
+    },
+    {
+      "id": "contracts.msa",
+      "name": "Master Services Agreement Extractor",
+      "description": "Extract terms from Master Services Agreements (MSA), Master Service Contracts, and umbrella service agreements. Captures service scope, pricing, SLAs, and governing terms.",
+      "scope": "public",
+      "path": "public/contracts/msa/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "msa",
+        "services",
+        "legal",
+        "master-agreement",
+        "professional-services"
+      ],
+      "sha1": "a75f1c144c798784ff35e85bf719daec7b44f552"
+    },
+    {
+      "id": "contracts.msa-risks",
+      "name": "MSA Risk Checker",
+      "description": "MSA Risk Checker: List risk clauses (limitation of liability, termination, indemnity) in a Master Services Agreement.",
+      "scope": "public",
+      "path": "public/contracts/msa-risks/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "msa",
+        "risk-assessment",
+        "liability",
+        "legal"
+      ],
+      "sha1": "c3c728126639dc50793f2f2ceae83c26dc7abe81"
+    },
+    {
+      "id": "contracts.nda",
+      "name": "Non-Disclosure Agreement Extractor",
+      "description": "Extract confidentiality terms from NDAs, Confidentiality Agreements, and similar protective agreements. Captures disclosure scope, exclusions, term, and obligations.",
+      "scope": "public",
+      "path": "public/contracts/nda/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "nda",
+        "confidentiality",
+        "legal",
+        "non-disclosure",
+        "trade-secrets"
+      ],
+      "sha1": "78510fc572d9d7300253eb0919eadab21f651834"
+    },
+    {
+      "id": "contracts.nda-summary",
+      "name": "NDA Summary Agent",
+      "description": "Extracts and summarizes key information from Non-Disclosure Agreements including parties, obligations, term, and governing law.",
+      "scope": "public",
+      "path": "public/contracts/nda-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "nda",
+        "legal",
+        "summary"
+      ],
+      "sha1": "324de1a3dad9d38419ddc74f84af71a93b4d0edd"
+    },
+    {
+      "id": "contracts.partnership",
+      "name": "Partnership Agreement Extractor",
+      "description": "Extract terms from partnership agreements, joint venture agreements, and LLC operating agreements. Captures ownership, governance, profit sharing, and exit provisions.",
+      "scope": "public",
+      "path": "public/contracts/partnership/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "partnership",
+        "joint-venture",
+        "llc",
+        "ownership",
+        "governance"
+      ],
+      "sha1": "e7a482de76ad707401e53f1933079316a799cd66"
+    },
+    {
+      "id": "contracts.purchase",
+      "name": "Purchase Agreement Extractor",
+      "description": "Extract terms from purchase agreements, sales contracts, and acquisition agreements. Captures purchase price, payment terms, conditions, and closing provisions.",
+      "scope": "public",
+      "path": "public/contracts/purchase/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "purchase",
+        "sales",
+        "acquisition",
+        "transaction",
+        "commercial"
+      ],
+      "sha1": "468f1bf6ff9cbb328d62dca42e47d3dba19d5be9"
+    },
+    {
+      "id": "contracts.saas",
+      "name": "SaaS Agreement Extractor",
+      "description": "Extract terms from SaaS, subscription, and cloud service agreements. Captures service terms, data handling, SLAs, and subscription-specific provisions.",
+      "scope": "public",
+      "path": "public/contracts/saas/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "saas",
+        "subscription",
+        "cloud",
+        "software",
+        "technology",
+        "data-processing"
+      ],
+      "sha1": "cab237e53b2af9e879ad35a5beeed9baa940f5be"
+    },
+    {
+      "id": "contracts.sla",
+      "name": "Service Level Agreement Extractor",
+      "description": "Extract service level commitments from SLAs and service level exhibits. Captures metrics, targets, measurement methods, credits, and escalation procedures.",
+      "scope": "public",
+      "path": "public/contracts/sla/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "sla",
+        "service-levels",
+        "metrics",
+        "uptime",
+        "performance",
+        "credits"
+      ],
+      "sha1": "54d734cd9a0a4edd9a81f2569a19e5808704f7fe"
+    },
+    {
+      "id": "contracts.sla-highlights",
+      "name": "SLA Highlights",
+      "description": "SLA Highlights: Extract uptime target, response time, and penalties from a Service Level Agreement.",
+      "scope": "public",
+      "path": "public/contracts/sla-highlights/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "sla",
+        "uptime",
+        "service-level",
+        "legal"
+      ],
+      "sha1": "823e9bed59d2240a69c6f25be027a8e5bacd79a2"
+    },
+    {
+      "id": "contracts.vendor",
+      "name": "Vendor Agreement Extractor",
+      "description": "Extract terms from vendor agreements, supplier contracts, and procurement contracts. Captures pricing, delivery terms, quality requirements, and supplier obligations.",
+      "scope": "public",
+      "path": "public/contracts/vendor/manifest.yml",
+      "version": "1.0.0",
+      "category": "contracts",
+      "tags": [
+        "contracts",
+        "vendor",
+        "supplier",
+        "procurement",
+        "supply-chain",
+        "commercial"
+      ],
+      "sha1": "f67b7783adfc7b1e3552f1131567ab8f1c70e318"
+    },
+    {
+      "id": "finance",
+      "name": "Financial Document Extractors",
+      "description": "Enhanced financial document extraction templates for financial statements, audit reports, investment documents, and financial analysis. Supports GAAP, IFRS, and regulatory reporting.",
+      "scope": "public",
+      "path": "public/finance/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "accounting",
+        "financial-statements",
+        "audit",
+        "investment",
+        "gaap",
+        "ifrs"
+      ],
+      "sha1": "11183ae6851d9a70b8df98304a8af74cd345d0f9"
+    },
+    {
+      "id": "finance.audit-report",
+      "name": "Audit Report Extractor",
+      "description": "Extract data from audit reports, auditor opinions, and assurance reports. Captures opinion type, key audit matters, findings, and auditor details.",
+      "scope": "public",
+      "path": "public/finance/audit-report/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "audit",
+        "assurance",
+        "opinion",
+        "pcaob",
+        "gaas"
+      ],
+      "sha1": "26fd2ef7d37c035332cac4c1502f774c861594d7"
+    },
+    {
+      "id": "finance.bank-reconciliation",
+      "name": "Bank Reconciliation Extractor",
+      "description": "Extract data from bank reconciliation statements. Captures book balance, bank balance, outstanding items, and reconciling differences.",
+      "scope": "public",
+      "path": "public/finance/bank-reconciliation/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "bank-reconciliation",
+        "accounting",
+        "treasury",
+        "cash-management"
+      ],
+      "sha1": "2bc841086e0e3076fe6c8dbb1888563ad3f730b3"
+    },
+    {
+      "id": "finance.cap-table-checker",
+      "name": "Cap Table Checker",
+      "description": "Cap Table Checker: Validate cap table CSV and flag rounding / option pool issues.",
+      "scope": "public",
+      "path": "public/finance/cap-table-checker/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "cap-table-checker",
+        "financial",
+        "reporting",
+        "accounting"
+      ],
+      "sha1": "b71212036f55aec85bb5db3ca5d7f5cb272e5c1c"
+    },
+    {
+      "id": "finance.expense-normaliser",
+      "name": "Expense Normaliser",
+      "description": "Expense Normaliser: Categorise expense items and normalise currency / VAT.",
+      "scope": "public",
+      "path": "public/finance/expense-normaliser/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "expense-normaliser",
+        "financial",
+        "reporting",
+        "accounting"
+      ],
+      "sha1": "78d11dd6429734e78115ca1b5abb32e4b8a87184"
+    },
+    {
+      "id": "finance.fin-statement-kpis",
+      "name": "Financial KPIs",
+      "description": "Financial KPIs: Compute EBITDA, gross margin, net margin from company financial statements.",
+      "scope": "public",
+      "path": "public/finance/fin-statement-kpis/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "financial",
+        "reporting",
+        "fin-statement-kpis",
+        "accounting"
+      ],
+      "sha1": "2d3be2c6cfb36c5b9d999fee775abd228de590f1"
+    },
+    {
+      "id": "finance.financial-ratios",
+      "name": "Financial Ratios Analyzer",
+      "description": "Extract and calculate financial ratios from financial statements and analysis reports. Covers liquidity, profitability, leverage, efficiency, and valuation metrics with trend analysis.",
+      "scope": "public",
+      "path": "public/finance/financial-ratios/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "financial-ratios",
+        "financial-analysis",
+        "valuation",
+        "metrics",
+        "benchmarking"
+      ],
+      "sha1": "31f43be3985bc94176de68ac952330be1e039625"
+    },
+    {
+      "id": "finance.financial-statements",
+      "name": "Financial Statements Extractor",
+      "description": "Extract data from financial statements including balance sheets, income statements, cash flow statements, and statements of equity. Supports GAAP and IFRS formats.",
+      "scope": "public",
+      "path": "public/finance/financial-statements/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "financial-statements",
+        "balance-sheet",
+        "income-statement",
+        "cash-flow",
+        "gaap",
+        "ifrs"
+      ],
+      "sha1": "4a3c7a08be6f4ddaeabd961534a4b39d9f3c32bc"
+    },
+    {
+      "id": "finance.investment-statement",
+      "name": "Investment Statement Extractor",
+      "description": "Extract data from brokerage statements, investment account statements, and retirement account statements. Captures holdings, transactions, and account values.",
+      "scope": "public",
+      "path": "public/finance/investment-statement/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "investment",
+        "brokerage",
+        "securities",
+        "portfolio",
+        "retirement"
+      ],
+      "sha1": "adc72f70340c75daaaa923cb0cefb3217aff3e57"
+    },
+    {
+      "id": "finance.invoice-summary",
+      "name": "Invoice Summary",
+      "description": "Invoice Summary: Summarise total, due date, PO number, and vendor details from a PDF invoice.",
+      "scope": "public",
+      "path": "public/finance/invoice-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "invoice-summary",
+        "finance",
+        "financial",
+        "reporting",
+        "accounting"
+      ],
+      "sha1": "f34f1bfcf87151a004cb734412fd9fb7d37a813c"
+    },
+    {
+      "id": "finance.payroll-variance",
+      "name": "Payroll Variance Report",
+      "description": "Payroll Variance Report: Highlight >10% month-over-month changes in payroll CSV.",
+      "scope": "public",
+      "path": "public/finance/payroll-variance/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "financial",
+        "reporting",
+        "payroll-variance",
+        "accounting"
+      ],
+      "sha1": "ac741884de8d8a3a15d9f070b8d90d5ec73cada9"
+    },
+    {
+      "id": "finance.portfolio-report",
+      "name": "Portfolio Report Extractor",
+      "description": "Extract data from portfolio performance reports, investment summaries, and wealth management reports. Captures performance metrics, asset allocation, benchmark comparisons, and manager commentary.",
+      "scope": "public",
+      "path": "public/finance/portfolio-report/manifest.yml",
+      "version": "1.0.0",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "portfolio",
+        "performance",
+        "investment",
+        "wealth-management",
+        "asset-allocation"
+      ],
+      "sha1": "7766d28c100b7ba5ccf338787049d437f6e87e3a"
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare Document Extractors",
+      "description": "Healthcare document extraction templates for insurance claims, medical records, and health administration. Designed with HIPAA compliance considerations and PHI protection.",
+      "scope": "public",
+      "path": "public/healthcare/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "medical",
+        "insurance",
+        "hipaa",
+        "phi",
+        "claims"
+      ],
+      "sha1": "dd0c1a9d14336675babf116d2f08cca43778da69"
+    },
+    {
+      "id": "healthcare.cms-1500",
+      "name": "CMS-1500 Claim Form Extractor",
+      "description": "Extract professional/physician claim data from CMS-1500 (HCFA-1500) forms. Captures patient, provider, diagnosis, procedure, and billing information for claims processing.",
+      "scope": "public",
+      "path": "public/healthcare/cms-1500/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "claims",
+        "cms-1500",
+        "hcfa-1500",
+        "professional-claims",
+        "medical-billing",
+        "hipaa"
+      ],
+      "sha1": "0dbdd86918eb40810f89c1a607eea88a9a2aa265"
+    },
+    {
+      "id": "healthcare.eob",
+      "name": "Explanation of Benefits (EOB) Extractor",
+      "description": "Extract payment and benefit information from Explanation of Benefits statements. Captures claim details, allowed amounts, deductibles, copays, and patient responsibility.",
+      "scope": "public",
+      "path": "public/healthcare/eob/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "insurance",
+        "eob",
+        "claims",
+        "benefits",
+        "payment",
+        "remittance"
+      ],
+      "sha1": "a3f2b288db4dff150dac83540c34a387b8dd751e"
+    },
+    {
+      "id": "healthcare.eu-ehic",
+      "name": "EU European Health Insurance Card Extractor",
+      "description": "Extract information from European Health Insurance Cards (EHIC) and UK Global Health Insurance Cards (GHIC). Supports cards from all EU/EEA member states plus Switzerland and UK.",
+      "scope": "public",
+      "path": "public/healthcare/eu-ehic/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "insurance",
+        "ehic",
+        "ghic",
+        "eu",
+        "europe",
+        "travel-health"
+      ],
+      "sha1": "43339c5711fa7f970f8ecd791e9c1a55a360353b"
+    },
+    {
+      "id": "healthcare.insurance-card",
+      "name": "Health Insurance Card Extractor",
+      "description": "Extract member information, plan details, and coverage data from health insurance cards. Supports major US insurers, Medicare, Medicaid, and international health cards.",
+      "scope": "public",
+      "path": "public/healthcare/insurance-card/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "insurance",
+        "insurance-card",
+        "member-id",
+        "coverage",
+        "eligibility"
+      ],
+      "sha1": "14ca1e63492a8a63e2d128ea34841d1cf9f3ff08"
+    },
+    {
+      "id": "healthcare.lab-results",
+      "name": "Laboratory Results Extractor",
+      "description": "Extract clinical laboratory test results including chemistry panels, CBC, metabolic panels, urinalysis, and specialty tests. Captures values, reference ranges, and abnormal flags.",
+      "scope": "public",
+      "path": "public/healthcare/lab-results/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "laboratory",
+        "lab-results",
+        "clinical",
+        "diagnostics",
+        "pathology",
+        "hipaa"
+      ],
+      "sha1": "ddfee6744e05787caad2a805a4bcb59e80871b67"
+    },
+    {
+      "id": "healthcare.medical-summary",
+      "name": "Medical Summary Document Extractor",
+      "description": "Extract clinical information from medical summaries, discharge summaries, and clinical notes. Captures diagnoses, procedures, medications, and care instructions.",
+      "scope": "public",
+      "path": "public/healthcare/medical-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "medical-summary",
+        "discharge-summary",
+        "clinical-notes",
+        "diagnoses",
+        "treatment",
+        "hipaa"
+      ],
+      "sha1": "87830fdde0313a58337643bcd7ce81a31d31fc3b"
+    },
+    {
+      "id": "healthcare.prescription",
+      "name": "Prescription Document Extractor",
+      "description": "Extract prescription information from Rx documents, e-prescriptions, and medication orders. Captures drug details, dosing, prescriber information, and pharmacy data.",
+      "scope": "public",
+      "path": "public/healthcare/prescription/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "prescription",
+        "rx",
+        "medication",
+        "pharmacy",
+        "eprescribing",
+        "controlled-substance"
+      ],
+      "sha1": "046940c6bdc8e6eec54309e9a47f666d43d640fa"
+    },
+    {
+      "id": "healthcare.prior-authorization",
+      "name": "Prior Authorization Document Extractor",
+      "description": "Extract prior authorization request and determination data from healthcare authorization documents. Captures service details, clinical justification, and approval/denial information.",
+      "scope": "public",
+      "path": "public/healthcare/prior-authorization/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "prior-authorization",
+        "preauth",
+        "utilization-management",
+        "medical-necessity",
+        "insurance"
+      ],
+      "sha1": "c1b0aa9425f9a14ed48aff1c29c37d3102715701"
+    },
+    {
+      "id": "healthcare.ub-04",
+      "name": "UB-04 Institutional Claim Extractor",
+      "description": "Extract institutional/hospital claim data from UB-04 (CMS-1450) forms. Captures facility, patient, diagnosis, procedure, revenue codes, and billing information.",
+      "scope": "public",
+      "path": "public/healthcare/ub-04/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "claims",
+        "ub-04",
+        "cms-1450",
+        "institutional-claims",
+        "hospital-billing",
+        "hipaa"
+      ],
+      "sha1": "64319bad3adf2ab09e9108ba54cd0ae4cdce6429"
+    },
+    {
+      "id": "healthcare.vaccination",
+      "name": "Vaccination Record Extractor",
+      "description": "Extract immunization data from vaccination records, immunization cards, and digital vaccine certificates. Supports CDC, WHO, EU Digital COVID Certificate, and national formats.",
+      "scope": "public",
+      "path": "public/healthcare/vaccination/manifest.yml",
+      "version": "1.0.0",
+      "category": "healthcare",
+      "tags": [
+        "healthcare",
+        "vaccination",
+        "immunization",
+        "vaccine",
+        "covid",
+        "travel",
+        "public-health"
+      ],
+      "sha1": "a5378c63985ae6560321e07402ff6376568245fa"
+    },
+    {
+      "id": "hr.cv-screener",
+      "name": "CV Screener",
+      "description": "CV Screener: Extract candidate skills, years of experience, and location from resume PDF.",
+      "scope": "public",
+      "path": "public/hr/cv-screener/manifest.yml",
+      "version": "1.0.0",
+      "category": "hr",
+      "tags": [
+        "cv-screener",
+        "recruiting",
+        "policy",
+        "human-resources",
+        "hr"
+      ],
+      "sha1": "791f19bedb63514188c52e7b5f7da71cc3fe954c"
+    },
+    {
+      "id": "hr.leave-balance-audit",
+      "name": "Leave Balance Audit",
+      "description": "Leave Balance Audit: Find employees with negative or >30-day leave balance.",
+      "scope": "public",
+      "path": "public/hr/leave-balance-audit/manifest.yml",
+      "version": "1.0.0",
+      "category": "hr",
+      "tags": [
+        "recruiting",
+        "policy",
+        "leave-balance-audit",
+        "human-resources",
+        "hr"
+      ],
+      "sha1": "f175675ad424e210f989dc210992e3da6b7bdcf1"
+    },
+    {
+      "id": "hr.offer-letter-generator",
+      "name": "Offer Letter Draft",
+      "description": "Offer Letter Draft: Generate offer letter draft based on template and candidate data.",
+      "scope": "public",
+      "path": "public/hr/offer-letter-generator/manifest.yml",
+      "version": "1.0.0",
+      "category": "hr",
+      "tags": [
+        "recruiting",
+        "policy",
+        "human-resources",
+        "offer-letter-generator",
+        "hr"
+      ],
+      "sha1": "cba5156db2160e238395ccbb55c1e273aee23979"
+    },
+    {
+      "id": "hr.policy-summariser",
+      "name": "HR Policy Summariser",
+      "description": "HR Policy Summariser: Produce one-page summary of employee handbook section.",
+      "scope": "public",
+      "path": "public/hr/policy-summariser/manifest.yml",
+      "version": "1.0.0",
+      "category": "hr",
+      "tags": [
+        "policy-summariser",
+        "recruiting",
+        "policy",
+        "human-resources",
+        "hr"
+      ],
+      "sha1": "f765c3c6ad9e0bf132a125fbd5ea00d915383faa"
+    },
+    {
+      "id": "hr.salary-benchmark",
+      "name": "Salary Benchmark",
+      "description": "Salary Benchmark: Compare proposed salary to market data and output percentile.",
+      "scope": "public",
+      "path": "public/hr/salary-benchmark/manifest.yml",
+      "version": "1.0.0",
+      "category": "hr",
+      "tags": [
+        "hr",
+        "recruiting",
+        "policy",
+        "human-resources",
+        "salary-benchmark"
+      ],
+      "sha1": "32a7b9fbe41df459bd3b68f9b590a27492a038ce"
+    },
+    {
+      "id": "identity.eu-national-id",
+      "name": "EU National ID Card Extractor",
+      "description": "Extract personal information from European Union national identity cards including MRZ data, biometric indicators, and travel eligibility within the Schengen area.",
+      "scope": "public",
+      "path": "public/identity/eu-national-id/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "national-id",
+        "kyc",
+        "eu",
+        "schengen",
+        "mrz",
+        "compliance"
+      ],
+      "sha1": "2f599c6fb123f0f68f9deb9328bf8a2de60f5569"
+    },
+    {
+      "id": "identity.eu-passport",
+      "name": "EU Passport Extractor",
+      "description": "Extract personal and travel data from European Union member state passports including MRZ data, Schengen information, and biometric indicators.",
+      "scope": "public",
+      "path": "public/identity/eu-passport/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "passport",
+        "kyc",
+        "eu",
+        "schengen",
+        "mrz",
+        "travel",
+        "compliance"
+      ],
+      "sha1": "bf3b1f2add576c8249988fb4f6b7290ebf805fdb"
+    },
+    {
+      "id": "identity.id-verification",
+      "name": "Identity Document Verification",
+      "description": "Advanced identity verification combining document extraction with fraud detection, authenticity analysis, and compliance scoring. Identifies tampering, validates security features, and assesses document legitimacy.",
+      "scope": "public",
+      "path": "public/identity/id-verification/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "verification",
+        "fraud-detection",
+        "kyc",
+        "aml",
+        "compliance",
+        "authenticity",
+        "security"
+      ],
+      "sha1": "5e0566231370bff7a74d79a60275d19c20d9e759"
+    },
+    {
+      "id": "identity.identity",
+      "name": "Identity Document Analysis",
+      "description": "Base identity document extraction: Extract personal information, document validity, and verification data from identity documents.",
+      "scope": "public",
+      "path": "public/identity/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "kyc",
+        "verification",
+        "compliance",
+        "document-processing"
+      ],
+      "sha1": "c72a2c399ed00e8c2d94d386ebfbf2224962ce3c"
+    },
+    {
+      "id": "identity.international-passport",
+      "name": "International Passport Extractor",
+      "description": "Universal passport extraction for 190+ countries following ICAO 9303 standard. Extracts MRZ data, biographical information, and document validity from any compliant passport.",
+      "scope": "public",
+      "path": "public/identity/international-passport/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "passport",
+        "kyc",
+        "international",
+        "mrz",
+        "icao",
+        "travel",
+        "compliance",
+        "global"
+      ],
+      "sha1": "aafa53f2c3cf3dd9bb0e315913ddc5940eae5025"
+    },
+    {
+      "id": "identity.proof-of-address",
+      "name": "Proof of Address Document Extractor",
+      "description": "Extract and validate proof of address from utility bills, bank statements, government correspondence, and other address verification documents. Supports global address formats for KYC compliance.",
+      "scope": "public",
+      "path": "public/identity/proof-of-address/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "proof-of-address",
+        "poa",
+        "kyc",
+        "compliance",
+        "utility-bill",
+        "bank-statement",
+        "address-verification"
+      ],
+      "sha1": "b5cfb83eb4fcf0dbb69c12dbc4062e1c989fda1d"
+    },
+    {
+      "id": "identity.uk-passport",
+      "name": "UK Passport Extractor",
+      "description": "Extract personal and travel data from United Kingdom passports (post-Brexit format) including MRZ data, biometric indicators, and British citizenship details.",
+      "scope": "public",
+      "path": "public/identity/uk-passport/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "passport",
+        "kyc",
+        "uk",
+        "british",
+        "mrz",
+        "travel",
+        "compliance"
+      ],
+      "sha1": "06b82c30430186bb85a4dab5561b601e2001e61f"
+    },
+    {
+      "id": "identity.us-drivers-license",
+      "name": "US Driver's License Extractor",
+      "description": "Extract personal information, driving privileges, and document data from US state-issued driver licenses including PDF417 barcode data when available.",
+      "scope": "public",
+      "path": "public/identity/us-drivers-license/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "drivers-license",
+        "kyc",
+        "us",
+        "dmv",
+        "real-id",
+        "compliance"
+      ],
+      "sha1": "6643c7bade2a042dd7b8bf50273b2227990ad84a"
+    },
+    {
+      "id": "identity.us-passport",
+      "name": "US Passport Extractor",
+      "description": "Extract personal and travel data from United States passports including MRZ (Machine Readable Zone) data, biographical information, and document validity details.",
+      "scope": "public",
+      "path": "public/identity/us-passport/manifest.yml",
+      "version": "1.0.0",
+      "category": "identity",
+      "tags": [
+        "identity",
+        "passport",
+        "kyc",
+        "us",
+        "mrz",
+        "travel",
+        "compliance"
+      ],
+      "sha1": "aa59f8d7033495d8ea61d18bc134b691a0fa1bb5"
+    },
+    {
+      "id": "legal.case-law-summariser",
+      "name": "Case Law Summariser",
+      "description": "Case Law Summariser: Summarise court case and extract holding, reasoning, citations.",
+      "scope": "public",
+      "path": "public/legal/case-law-summariser/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "regulatory",
+        "legal",
+        "research",
+        "case-law-summariser"
+      ],
+      "sha1": "56602cd6219467bd056798e364fa0e9e3f418ae2"
+    },
+    {
+      "id": "legal.clause-extractor",
+      "name": "Clause Extractor",
+      "description": "Extract and categorize clauses from legal documents for version comparison and analysis.",
+      "scope": "public",
+      "path": "public/legal/clause-extractor/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "clause-extraction",
+        "legal",
+        "contracts",
+        "version-detection"
+      ],
+      "sha1": "b05ed7e3175429dfea78fa732fbf040a6fa046f9"
+    },
+    {
+      "id": "legal.gdpr-clauses-extractor",
+      "name": "GDP\u200bR Clauses Extractor",
+      "description": "GDP\u200bR Clauses Extractor: Pull GDPR-related clauses from contract and rate adequacy.",
+      "scope": "public",
+      "path": "public/legal/gdpr-clauses-extractor/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "gdpr-clauses-extractor",
+        "legal",
+        "research",
+        "regulatory"
+      ],
+      "sha1": "4e081e98fc89a9c9f38b1fac5f6be1ce666bbbde"
+    },
+    {
+      "id": "legal.legal-qa",
+      "name": "Legal Q&A",
+      "description": "Legal Q&A: Answer legal question using uploaded statutes and case law.",
+      "scope": "public",
+      "path": "public/legal/legal-qa/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "legal-qa",
+        "legal",
+        "research",
+        "regulatory"
+      ],
+      "sha1": "484cde5d3426ce159af5e295b51a2a6d3054d63e"
+    },
+    {
+      "id": "legal.ma-due-diligence",
+      "name": "M&A Due Diligence",
+      "description": "Analyze legal documents for M&A due diligence: change of control provisions, consent requirements, deal blockers, and risk assessment.",
+      "scope": "public",
+      "path": "public/legal/ma-due-diligence/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "ma-due-diligence",
+        "legal",
+        "contracts",
+        "mergers-acquisitions",
+        "risk-assessment"
+      ],
+      "sha1": "34dc5b471a0a9238d3f8a773b8767a4badfa98dc"
+    },
+    {
+      "id": "legal.nda-compliance-check",
+      "name": "NDA Compliance Check",
+      "description": "NDA Compliance Check: Check if NDA meets internal playbook requirements.",
+      "scope": "public",
+      "path": "public/legal/nda-compliance-check/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "nda-compliance-check",
+        "legal",
+        "research",
+        "regulatory"
+      ],
+      "sha1": "d2ee290044e0fa9fa9caf24f4affeeded0b1e246"
+    },
+    {
+      "id": "legal.trademark-risk",
+      "name": "Trademark Risk Assessment",
+      "description": "Trademark Risk Assessment: Assess likelihood of confusion between two marks.",
+      "scope": "public",
+      "path": "public/legal/trademark-risk/manifest.yml",
+      "version": "1.0.0",
+      "category": "legal",
+      "tags": [
+        "trademark-risk",
+        "legal",
+        "research",
+        "regulatory"
+      ],
+      "sha1": "3d47d9534b94560f676b4a821ba1cd55ccf68fb8"
+    },
+    {
+      "id": "lending.1003-urla",
+      "name": "Uniform Residential Loan Application (Form 1003)",
+      "description": "Extract borrower information, financial data, and property details from Fannie Mae/Freddie Mac Form 1003 (URLA). Supports both legacy and redesigned 2020 format.",
+      "scope": "public",
+      "path": "public/lending/1003-urla/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "1003",
+        "urla",
+        "loan-application",
+        "fannie-mae",
+        "freddie-mac",
+        "compliance"
+      ],
+      "sha1": "4e98a7f9d3652aec35366637203f063713615757"
+    },
+    {
+      "id": "lending.1004-urar",
+      "name": "Uniform Residential Appraisal Report (Form 1004)",
+      "description": "Extract property appraisal data from Fannie Mae Form 1004 (URAR). Captures property details, comparable sales, adjustments, and final value opinion.",
+      "scope": "public",
+      "path": "public/lending/1004-urar/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "1004",
+        "urar",
+        "appraisal",
+        "property-valuation",
+        "fannie-mae",
+        "compliance"
+      ],
+      "sha1": "5cb532623d5a0a32571d957fc643f9d3920908a7"
+    },
+    {
+      "id": "lending.1005-voe",
+      "name": "Verification of Employment (Form 1005)",
+      "description": "Extract employment verification data from Fannie Mae Form 1005 (VOE). Captures employer details, employment dates, income, and probability of continued employment.",
+      "scope": "public",
+      "path": "public/lending/1005-voe/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "1005",
+        "voe",
+        "employment",
+        "income-verification",
+        "fannie-mae",
+        "compliance"
+      ],
+      "sha1": "efe1d070930a832a18c84d5da4730e2bb21eb749"
+    },
+    {
+      "id": "lending.1008-summary",
+      "name": "Transmittal Summary (Form 1008)",
+      "description": "Extract loan summary data from Fannie Mae Form 1008 (Transmittal Summary). Captures loan terms, borrower qualification ratios, and underwriting recommendations.",
+      "scope": "public",
+      "path": "public/lending/1008-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "1008",
+        "transmittal",
+        "underwriting",
+        "fannie-mae",
+        "compliance"
+      ],
+      "sha1": "6d0c2e591f436a6b800295f4646f75cbc2dddd1b"
+    },
+    {
+      "id": "lending.bank-statement",
+      "name": "Bank Statement Extractor",
+      "description": "Extract account information, transactions, and balances from bank statements for mortgage underwriting, asset verification, and cash flow analysis.",
+      "scope": "public",
+      "path": "public/lending/bank-statement/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "bank-statement",
+        "assets",
+        "verification",
+        "underwriting",
+        "compliance"
+      ],
+      "sha1": "9deb7f8712e86c41b6a07e435fda166ce680a60e"
+    },
+    {
+      "id": "lending.closing-disclosure",
+      "name": "Closing Disclosure (TRID) Extractor",
+      "description": "Extract loan closing information from CFPB Closing Disclosure form. Captures final loan terms, closing costs, cash to close, and summaries of transactions for TRID compliance.",
+      "scope": "public",
+      "path": "public/lending/closing-disclosure/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "closing-disclosure",
+        "trid",
+        "cfpb",
+        "settlement",
+        "compliance"
+      ],
+      "sha1": "3aa9503e38c44416b12446891bafb6f3c542c448"
+    },
+    {
+      "id": "lending.credit-report",
+      "name": "Credit Report Extractor",
+      "description": "Extract credit data from tri-merge credit reports for mortgage underwriting. Captures credit scores, tradelines, public records, and liability information.",
+      "scope": "public",
+      "path": "public/lending/credit-report/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "credit-report",
+        "credit-score",
+        "underwriting",
+        "compliance"
+      ],
+      "sha1": "0d1fbaa4ac920ffe10b31bcdf1e9e42177e5af72"
+    },
+    {
+      "id": "lending.deed",
+      "name": "Property Deed Extractor",
+      "description": "Extract property ownership and legal information from deeds, including warranty deeds, quitclaim deeds, and trust deeds. Captures grantors, grantees, legal descriptions, and recording information.",
+      "scope": "public",
+      "path": "public/lending/deed/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "deed",
+        "title",
+        "property",
+        "real-estate",
+        "compliance"
+      ],
+      "sha1": "d34df641dfd77f9052e82386f90c3d759337f039"
+    },
+    {
+      "id": "lending.eu-mortgage",
+      "name": "EU Mortgage Document Extractor",
+      "description": "Extract mortgage application and documentation data from European mortgage products. Supports ESIS (European Standardised Information Sheet), loan agreements, and property valuations across EU member states.",
+      "scope": "public",
+      "path": "public/lending/eu-mortgage/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "eu",
+        "europe",
+        "esis",
+        "property",
+        "compliance"
+      ],
+      "sha1": "15488c8ba9d2a7868dc17fa39f5af69711a092c5"
+    },
+    {
+      "id": "lending.income-verification",
+      "name": "Income Verification Document Extractor",
+      "description": "Extract income data from paystubs, tax returns, and other income verification documents for mortgage underwriting and affordability assessment.",
+      "scope": "public",
+      "path": "public/lending/income-verification/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "income",
+        "paystub",
+        "verification",
+        "underwriting",
+        "compliance"
+      ],
+      "sha1": "2d386350c70658678a27d2ad55b1706c8fe31d53"
+    },
+    {
+      "id": "lending.lending",
+      "name": "Lending Document Analysis",
+      "description": "Base lending document extraction: Extract mortgage, loan application, and financial verification data from lending documents.",
+      "scope": "public",
+      "path": "public/lending/manifest.yml",
+      "version": "1.0.0",
+      "category": "lending",
+      "tags": [
+        "lending",
+        "mortgage",
+        "finance",
+        "underwriting",
+        "compliance"
+      ],
+      "sha1": "0afc28589703b3a975834a02ddaa20af197acc56"
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics & Shipping Document Extractors",
+      "description": "Logistics and supply chain document extraction templates for shipping, customs, and trade compliance. Supports international shipping documents, customs declarations, and trade documentation.",
+      "scope": "public",
+      "path": "public/logistics/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "shipping",
+        "customs",
+        "trade",
+        "supply-chain",
+        "freight",
+        "international"
+      ],
+      "sha1": "1ad0f1a082959c118fef9684536b84abf299ab28"
+    },
+    {
+      "id": "logistics.air-waybill",
+      "name": "Air Waybill Extractor",
+      "description": "Extract shipping data from Air Waybills (AWB). Captures shipper, consignee, cargo details, routing, and charges for air freight shipments following IATA standards.",
+      "scope": "public",
+      "path": "public/logistics/air-waybill/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "shipping",
+        "air-waybill",
+        "awb",
+        "air-freight",
+        "cargo",
+        "iata"
+      ],
+      "sha1": "ba767bf6c01abd0e65c9cc55a1b2a20ac8a3f808"
+    },
+    {
+      "id": "logistics.bill-of-lading",
+      "name": "Bill of Lading Extractor",
+      "description": "Extract shipping data from ocean/sea Bills of Lading (B/L). Captures shipper, consignee, cargo details, container information, and shipping terms for maritime freight.",
+      "scope": "public",
+      "path": "public/logistics/bill-of-lading/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "shipping",
+        "bill-of-lading",
+        "ocean-freight",
+        "maritime",
+        "container",
+        "trade"
+      ],
+      "sha1": "4ab5f219e5fede182a8186457fb19df55259aa77"
+    },
+    {
+      "id": "logistics.certificate-origin",
+      "name": "Certificate of Origin Extractor",
+      "description": "Extract data from Certificates of Origin (CO) for trade compliance. Supports generic COs, preferential origin certificates (EUR.1, USMCA, GSP Form A), and chamber-issued documents.",
+      "scope": "public",
+      "path": "public/logistics/certificate-origin/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "customs",
+        "certificate-origin",
+        "trade",
+        "fta",
+        "preferential",
+        "compliance"
+      ],
+      "sha1": "3a1e5c031afe526e7681e1781740bec099e8ba79"
+    },
+    {
+      "id": "logistics.commercial-invoice",
+      "name": "Commercial Invoice Extractor",
+      "description": "Extract trade data from commercial invoices for import/export transactions. Captures seller, buyer, goods description, values, and customs-relevant information.",
+      "scope": "public",
+      "path": "public/logistics/commercial-invoice/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "trade",
+        "commercial-invoice",
+        "export",
+        "import",
+        "customs",
+        "invoice"
+      ],
+      "sha1": "e756b9266b471e1ead22d5156017ad9dec457ace"
+    },
+    {
+      "id": "logistics.customs-declaration",
+      "name": "Customs Declaration Extractor",
+      "description": "Extract data from customs declarations and entry documents. Supports US CBP forms, EU SAD (Single Administrative Document), and other national customs formats.",
+      "scope": "public",
+      "path": "public/logistics/customs-declaration/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "customs",
+        "declaration",
+        "import",
+        "export",
+        "cbp",
+        "sad",
+        "trade-compliance"
+      ],
+      "sha1": "a9a4b531af0ce599616c3e92a3ac9a3f5b01e514"
+    },
+    {
+      "id": "logistics.dangerous-goods",
+      "name": "Dangerous Goods Declaration Extractor",
+      "description": "Extract hazardous materials data from Dangerous Goods Declarations (DGD). Supports IATA DGR, IMDG Code, ADR, and DOT requirements for shipping hazmat cargo.",
+      "scope": "public",
+      "path": "public/logistics/dangerous-goods/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "dangerous-goods",
+        "hazmat",
+        "dg",
+        "iata",
+        "imdg",
+        "compliance",
+        "safety"
+      ],
+      "sha1": "3ba2d547d963066eb17749520e8534c2d83800c8"
+    },
+    {
+      "id": "logistics.delivery-note",
+      "name": "Delivery Note Extractor",
+      "description": "Extract delivery information from delivery notes, proof of delivery (POD), and delivery receipts. Captures shipment details, delivery confirmation, and recipient signatures.",
+      "scope": "public",
+      "path": "public/logistics/delivery-note/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "delivery",
+        "pod",
+        "proof-of-delivery",
+        "receipt",
+        "last-mile",
+        "fulfillment"
+      ],
+      "sha1": "5cf150ae30147b71b008ca718adaf18c0f380b82"
+    },
+    {
+      "id": "logistics.packing-list",
+      "name": "Packing List Extractor",
+      "description": "Extract package and cargo details from packing lists. Captures item quantities, weights, dimensions, and package contents for shipping and customs verification.",
+      "scope": "public",
+      "path": "public/logistics/packing-list/manifest.yml",
+      "version": "1.0.0",
+      "category": "logistics",
+      "tags": [
+        "logistics",
+        "shipping",
+        "packing-list",
+        "cargo",
+        "customs",
+        "freight"
+      ],
+      "sha1": "4fc2a95c89573c77c8b88f4d391e35486a368d4c"
+    },
+    {
+      "id": "marketing.blog-outline",
+      "name": "Blog Outline",
+      "description": "Blog Outline: Produce blog post outline for given topic and persona.",
+      "scope": "public",
+      "path": "public/marketing/blog-outline/manifest.yml",
+      "version": "1.0.0",
+      "category": "marketing",
+      "tags": [
+        "branding",
+        "marketing",
+        "analysis",
+        "content",
+        "blog-outline"
+      ],
+      "sha1": "4025b2ff118cca5716d2e43c0d3f6897b30bed43"
+    },
+    {
+      "id": "marketing.brand-voice-check",
+      "name": "Brand Voice Consistency",
+      "description": "Brand Voice Consistency: Score text for adherence to brand voice guidelines.",
+      "scope": "public",
+      "path": "public/marketing/brand-voice-check/manifest.yml",
+      "version": "1.0.0",
+      "category": "marketing",
+      "tags": [
+        "branding",
+        "marketing",
+        "analysis",
+        "content",
+        "brand-voice-check"
+      ],
+      "sha1": "fe3de81eb3210d1a63dae93f0b16c7db53491b41"
+    },
+    {
+      "id": "marketing.keyword-cluster",
+      "name": "Keyword Cluster Generator",
+      "description": "Keyword Cluster Generator: Group keyword list into topical clusters.",
+      "scope": "public",
+      "path": "public/marketing/keyword-cluster/manifest.yml",
+      "version": "1.0.0",
+      "category": "marketing",
+      "tags": [
+        "branding",
+        "marketing",
+        "analysis",
+        "content",
+        "keyword-cluster"
+      ],
+      "sha1": "03be6e4fa8a7853b08df8ed58f18cf59f251c786"
+    },
+    {
+      "id": "marketing.social-posts",
+      "name": "Social Posts",
+      "description": "Social Posts: Generate 5 LinkedIn post variations from article.",
+      "scope": "public",
+      "path": "public/marketing/social-posts/manifest.yml",
+      "version": "1.0.0",
+      "category": "marketing",
+      "tags": [
+        "branding",
+        "marketing",
+        "analysis",
+        "social-posts",
+        "content"
+      ],
+      "sha1": "1038c7d276cf4e938a3943999f3823358ab01ce1"
+    },
+    {
+      "id": "ops.incident-summary",
+      "name": "Incident Summary",
+      "description": "Incident Summary: Summarise incident timeline and actions from Slack export.",
+      "scope": "public",
+      "path": "public/ops/incident-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "ops",
+      "tags": [
+        "ops",
+        "monitoring",
+        "operations",
+        "incident-summary",
+        "incident"
+      ],
+      "sha1": "ac74fe2e57e5e53fb73592fa6c5963acd75932f8"
+    },
+    {
+      "id": "ops.log-anomaly",
+      "name": "Log Anomaly Detector",
+      "description": "Log Anomaly Detector: Detect anomalies in log file and label severity.",
+      "scope": "public",
+      "path": "public/ops/log-anomaly/manifest.yml",
+      "version": "1.0.0",
+      "category": "ops",
+      "tags": [
+        "log-anomaly",
+        "ops",
+        "monitoring",
+        "operations",
+        "incident"
+      ],
+      "sha1": "a0cce992ebaeeecd424f6c93e4e80dddf4b3382c"
+    },
+    {
+      "id": "ops.playbook-drafter",
+      "name": "Playbook Drafter",
+      "description": "Playbook Drafter: Draft incident response playbook skeleton for given service.",
+      "scope": "public",
+      "path": "public/ops/playbook-drafter/manifest.yml",
+      "version": "1.0.0",
+      "category": "ops",
+      "tags": [
+        "ops",
+        "monitoring",
+        "operations",
+        "playbook-drafter",
+        "incident"
+      ],
+      "sha1": "929df11a1021dbbf1260b0369e305eaf0626686b"
+    },
+    {
+      "id": "ops.uptime-slo-report",
+      "name": "Uptime SLO Report",
+      "description": "Uptime SLO Report: Compute SLO compliance from uptime CSV and produce report.",
+      "scope": "public",
+      "path": "public/ops/uptime-slo-report/manifest.yml",
+      "version": "1.0.0",
+      "category": "ops",
+      "tags": [
+        "ops",
+        "monitoring",
+        "operations",
+        "uptime-slo-report",
+        "incident"
+      ],
+      "sha1": "6cf41a8203e7019bb097e96347f99e050828e34e"
+    },
+    {
+      "id": "research.citation-extractor",
+      "name": "Citation Extractor",
+      "description": "Citation Extractor: Extract and normalise references from PDF.",
+      "scope": "public",
+      "path": "public/research/citation-extractor/manifest.yml",
+      "version": "1.0.0",
+      "category": "research",
+      "tags": [
+        "research",
+        "citations",
+        "bibliography",
+        "references",
+        "academic"
+      ],
+      "sha1": "ee466a69c1b7b1b15d9328389f5a8f85680f298a"
+    },
+    {
+      "id": "research.code-docstring",
+      "name": "Code Docstring Generator",
+      "description": "Code Docstring Generator: Generate docstring for given Python function.",
+      "scope": "public",
+      "path": "public/research/code-docstring/manifest.yml",
+      "version": "1.0.0",
+      "category": "research",
+      "tags": [
+        "research",
+        "python",
+        "documentation",
+        "code",
+        "docstrings"
+      ],
+      "sha1": "0b43176945589df45dc4154b3bddc69413c765a5"
+    },
+    {
+      "id": "research.dataset-card",
+      "name": "Dataset Card",
+      "description": "Dataset Card: Create Dataset Card (motivation, composition, usage) from metadata.",
+      "scope": "public",
+      "path": "public/research/dataset-card/manifest.yml",
+      "version": "1.0.0",
+      "category": "research",
+      "tags": [
+        "research",
+        "datasets",
+        "machine-learning",
+        "documentation",
+        "metadata"
+      ],
+      "sha1": "a4cb0c214e28d5b856c6cfcf3d52eebe6e449f25"
+    },
+    {
+      "id": "research.paper-digest",
+      "name": "Paper Digest",
+      "description": "Paper Digest: Generate 200-word digest of academic paper.",
+      "scope": "public",
+      "path": "public/research/paper-digest/manifest.yml",
+      "version": "1.0.0",
+      "category": "research",
+      "tags": [
+        "research",
+        "academic",
+        "papers",
+        "summarization",
+        "citations"
+      ],
+      "sha1": "94b519d83ef0d6413c0a2e2813a5552b1c2300d1"
+    },
+    {
+      "id": "sales.churn-risk-alert",
+      "name": "Churn Risk Alert",
+      "description": "Churn Risk Alert: Flag accounts with >30% drop in usage and negative NPS.",
+      "scope": "public",
+      "path": "public/sales/churn-risk-alert/manifest.yml",
+      "version": "1.0.0",
+      "category": "sales",
+      "tags": [
+        "pipeline",
+        "reporting",
+        "churn-risk-alert",
+        "sales"
+      ],
+      "sha1": "5fb475a3a58ce1aeaccd00346bb294c3fd306a6f"
+    },
+    {
+      "id": "sales.deal-desk-summary",
+      "name": "Deal Desk Summary",
+      "description": "Deal Desk Summary: Summarise non-standard terms in draft order form.",
+      "scope": "public",
+      "path": "public/sales/deal-desk-summary/manifest.yml",
+      "version": "1.0.0",
+      "category": "sales",
+      "tags": [
+        "pipeline",
+        "reporting",
+        "sales",
+        "deal-desk-summary"
+      ],
+      "sha1": "e09eb8c44383fcc585a20975a78edec57b61300b"
+    },
+    {
+      "id": "sales.pipeline-health",
+      "name": "Pipeline Health Check",
+      "description": "Pipeline Health Check: Analyse CRM CSV and output win-rate, velocity, coverage.",
+      "scope": "public",
+      "path": "public/sales/pipeline-health/manifest.yml",
+      "version": "1.0.0",
+      "category": "sales",
+      "tags": [
+        "pipeline",
+        "reporting",
+        "sales",
+        "pipeline-health"
+      ],
+      "sha1": "115c282d499f7365eb453aac473749595c382475"
+    },
+    {
+      "id": "sales.qbr-slide-generator",
+      "name": "QBR Slide Generator",
+      "description": "QBR Slide Generator: Generate QBR summary slides from usage & support tickets.",
+      "scope": "public",
+      "path": "public/sales/qbr-slide-generator/manifest.yml",
+      "version": "1.0.0",
+      "category": "sales",
+      "tags": [
+        "pipeline",
+        "reporting",
+        "qbr-slide-generator",
+        "sales"
+      ],
+      "sha1": "2027805735af7ce8521801a794ab02fd3b75a27e"
+    },
+    {
+      "id": "sales.rfp-compliance",
+      "name": "RFP Compliance Matrix",
+      "description": "RFP Compliance Matrix: Map RFP requirements to product features and compliance.",
+      "scope": "public",
+      "path": "public/sales/rfp-compliance/manifest.yml",
+      "version": "1.0.0",
+      "category": "sales",
+      "tags": [
+        "rfp-compliance",
+        "pipeline",
+        "reporting",
+        "sales"
+      ],
+      "sha1": "c83dd30ff693b048726822a6be3e14287c63d6b7"
+    },
+    {
+      "id": "tax.1040",
+      "name": "IRS Form 1040 Extractor",
+      "description": "Extract individual income tax return data from IRS Form 1040 and schedules. Captures filing status, income, deductions, credits, and tax liability.",
+      "scope": "public",
+      "path": "public/tax/1040/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1040",
+        "irs",
+        "income-tax",
+        "individual",
+        "us",
+        "compliance"
+      ],
+      "sha1": "bfcf4314074e3594781159dba370098f4f5e92a2"
+    },
+    {
+      "id": "tax.1098",
+      "name": "IRS Form 1098 Extractor",
+      "description": "Extract mortgage interest information from IRS Form 1098 (Mortgage Interest Statement). Captures deductible mortgage interest, points, and property tax payments.",
+      "scope": "public",
+      "path": "public/tax/1098/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1098",
+        "irs",
+        "mortgage",
+        "interest",
+        "real-estate",
+        "us",
+        "compliance"
+      ],
+      "sha1": "f1e62724251f37e4d2512659d1b117a70930f8e0"
+    },
+    {
+      "id": "tax.1099-div",
+      "name": "IRS Form 1099-DIV Extractor",
+      "description": "Extract dividend and capital gain distribution information from IRS Form 1099-DIV. Captures ordinary dividends, qualified dividends, capital gains, and nontaxable distributions.",
+      "scope": "public",
+      "path": "public/tax/1099-div/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1099",
+        "1099-div",
+        "irs",
+        "dividends",
+        "investments",
+        "us",
+        "compliance"
+      ],
+      "sha1": "890b29c5d2108f31999e86cc95b98e4833d9e41b"
+    },
+    {
+      "id": "tax.1099-int",
+      "name": "IRS Form 1099-INT Extractor",
+      "description": "Extract interest income information from IRS Form 1099-INT (Interest Income). Captures interest payments from banks, savings bonds, and other interest-bearing accounts.",
+      "scope": "public",
+      "path": "public/tax/1099-int/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1099",
+        "1099-int",
+        "irs",
+        "interest",
+        "banking",
+        "us",
+        "compliance"
+      ],
+      "sha1": "e82337446e4b3fd31b3ebe58b9d3af150e76f4ea"
+    },
+    {
+      "id": "tax.1099-misc",
+      "name": "IRS Form 1099-MISC Extractor",
+      "description": "Extract miscellaneous income information from IRS Form 1099-MISC. Captures rents, royalties, prizes, awards, medical/healthcare payments, and other income types.",
+      "scope": "public",
+      "path": "public/tax/1099-misc/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1099",
+        "1099-misc",
+        "irs",
+        "income",
+        "us",
+        "compliance"
+      ],
+      "sha1": "ec62255054446e5c31672b82dcbd9b004dc0841d"
+    },
+    {
+      "id": "tax.1099-nec",
+      "name": "IRS Form 1099-NEC Extractor",
+      "description": "Extract nonemployee compensation from IRS Form 1099-NEC. Captures contractor payments, freelancer income, and self-employment earnings subject to self-employment tax.",
+      "scope": "public",
+      "path": "public/tax/1099-nec/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "1099",
+        "1099-nec",
+        "irs",
+        "contractor",
+        "freelance",
+        "self-employment",
+        "us",
+        "compliance"
+      ],
+      "sha1": "64b03129ee012674ab78d44b5f7107ca96b02865"
+    },
+    {
+      "id": "tax.de-umsatzsteuer",
+      "name": "German Umsatzsteuer (VAT) Extractor",
+      "description": "Extract German VAT (Umsatzsteuer) information from UStVA declarations, invoices, and tax documents. Supports monthly/quarterly returns and annual declarations for Finanzamt compliance.",
+      "scope": "public",
+      "path": "public/tax/de-umsatzsteuer/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "vat",
+        "umsatzsteuer",
+        "germany",
+        "de",
+        "finanzamt",
+        "compliance"
+      ],
+      "sha1": "0487802f7973281e597a6d6a7e65ec2d51e3b956"
+    },
+    {
+      "id": "tax.eu-vat-invoice",
+      "name": "EU VAT Invoice Extractor",
+      "description": "Extract VAT information from European Union invoices. Captures VAT numbers, tax amounts, reverse charge, and intra-community transaction details compliant with EU VAT Directive.",
+      "scope": "public",
+      "path": "public/tax/eu-vat-invoice/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "vat",
+        "invoice",
+        "eu",
+        "europe",
+        "b2b",
+        "compliance"
+      ],
+      "sha1": "e36ba2a520d977bc99769b0670ba87465bc6fcbe"
+    },
+    {
+      "id": "tax.tax",
+      "name": "Tax Document Analysis",
+      "description": "Base tax document extraction: Extract tax information, filing details, and financial data from tax forms and returns.",
+      "scope": "public",
+      "path": "public/tax/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "finance",
+        "compliance",
+        "irs",
+        "document-processing"
+      ],
+      "sha1": "8cde9d69414592d8ebf0d7c08ab369ff751fde66"
+    },
+    {
+      "id": "tax.tax-residency-certificate",
+      "name": "Tax Residency Certificate Extractor",
+      "description": "Extract information from Tax Residency Certificates (TRC) and Certificates of Residence for tax purposes. Supports global formats for treaty benefit claims and withholding tax reduction.",
+      "scope": "public",
+      "path": "public/tax/tax-residency-certificate/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "residency",
+        "certificate",
+        "treaty",
+        "withholding",
+        "international",
+        "compliance"
+      ],
+      "sha1": "73da6df2abdd22dda3586ee613db2a00fb2fcc6b"
+    },
+    {
+      "id": "tax.uk-vat-return",
+      "name": "UK VAT Return Extractor",
+      "description": "Extract VAT return information from UK VAT100 forms and MTD submissions. Captures output tax, input tax, net VAT, and EC sales/acquisitions for HMRC compliance.",
+      "scope": "public",
+      "path": "public/tax/uk-vat-return/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "vat",
+        "uk",
+        "hmrc",
+        "mtd",
+        "compliance"
+      ],
+      "sha1": "33bc661a6844440b0dd48ebe427a7774f727623c"
+    },
+    {
+      "id": "tax.w2",
+      "name": "IRS Form W-2 Extractor",
+      "description": "Extract wage and tax information from IRS Form W-2 (Wage and Tax Statement). Captures all boxes including wages, tips, federal/state/local taxes withheld, and benefits.",
+      "scope": "public",
+      "path": "public/tax/w2/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "w2",
+        "irs",
+        "wages",
+        "payroll",
+        "us",
+        "compliance"
+      ],
+      "sha1": "20f44a9358f11d6ec5db75e33e4b834727750bbe"
+    },
+    {
+      "id": "tax.w9",
+      "name": "IRS Form W-9 Extractor",
+      "description": "Extract taxpayer identification information from IRS Form W-9 (Request for Taxpayer Identification Number and Certification). Captures TIN, business classification, and certification details.",
+      "scope": "public",
+      "path": "public/tax/w9/manifest.yml",
+      "version": "1.0.0",
+      "category": "tax",
+      "tags": [
+        "tax",
+        "w9",
+        "irs",
+        "tin",
+        "vendor",
+        "us",
+        "compliance"
+      ],
+      "sha1": "364eb1406a735159fd1206d0bc32e580a7744ac9"
+    }
+  ]
+}

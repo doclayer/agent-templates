@@ -1,0 +1,31 @@
+[ITALIAN CARTA D'IDENTITA ELETTRONICA - FRONT]
+
+REPUBBLICA ITALIANA
+CARTA D'IDENTITA / IDENTITY CARD
+CARTE D'IDENTITE
+
+[EU Flag with IT]
+
+Cognome / Surname: ROSSI
+Nome / Given names: GIULIA MARIA
+Luogo e data di nascita / Place and date of birth: ROMA, 25/06/1990
+Sesso / Sex: F
+Statura / Height: 1.65 m
+Cittadinanza / Nationality: ITALIANA / ITALIAN
+Scadenza / Expiry: 15/12/2033
+
+Numero documento / Document number: CA12345AB
+
+[Photo of holder]
+[Biometric chip symbol visible]
+[Signature]
+
+[BACK]
+Comune di rilascio / Issuing municipality: COMUNE DI ROMA
+Data di rilascio / Date of issue: 15/12/2023
+Codice Fiscale: RSSGLA90H65H501X
+
+MRZ:
+IDITA<CA12345AB<<<<<<<<<<<<<<<<
+9006251F3312150ITA<<<<<<<<<<<2
+ROSSI<<GIULIA<MARIA<<<<<<<<<<<<

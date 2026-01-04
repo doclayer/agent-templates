@@ -1,0 +1,182 @@
+================================================================================
+                      PACIFIC COAST BUSINESS BANK
+                    COMMERCIAL CHECKING STATEMENT
+================================================================================
+
+Bank Information:
+Pacific Coast Business Bank
+Commercial Banking Division
+Customer Service: 1-877-555-8900
+Routing Number: 121042882
+
+Account Holder:
+MARTINEZ DESIGN STUDIO LLC
+DBA: MARTINEZ CREATIVE CONSULTING
+CARLOS A. MARTINEZ - SOLE MEMBER
+2847 Artisan Boulevard, Suite 105
+San Diego, CA 92101
+
+================================================================================
+ACCOUNT SUMMARY
+================================================================================
+
+Account Number: XXXX-XXXX-XXXX-7834
+Account Type: Business Checking - Premium
+Statement Period: October 1, 2024 - October 31, 2024
+
+Beginning Balance (10/01/2024):        $47,892.45
+Total Deposits:                        $68,425.00
+Total Withdrawals:                     $52,718.33
+Interest Earned:                       $12.88
+Service Fees:                          $35.00
+Ending Balance (10/31/2024):           $63,577.00
+
+Average Daily Balance:                 $52,341.67
+Lowest Balance (10/22/2024):           $28,456.12
+
+================================================================================
+DEPOSITS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+10/02/2024  WIRE TRANSFER - SUNSET HOSPITALITY GROUP     $18,500.00
+10/05/2024  ACH CREDIT - BAYVIEW MEDICAL CENTER          $8,750.00
+10/08/2024  CHECK DEPOSIT #4521 - CHEN ENTERPRISES       $4,200.00
+10/11/2024  WIRE TRANSFER - PACIFIC RIM VENTURES LLC     $12,500.00
+10/15/2024  ACH CREDIT - GREENFIELD REALTY PARTNERS      $6,875.00
+10/18/2024  MOBILE DEPOSIT - HARBOR RESTAURANTS INC      $3,200.00
+10/22/2024  WIRE TRANSFER - COASTAL WELLNESS SPA         $7,500.00
+10/25/2024  ACH CREDIT - MISSION BAY DENTAL GROUP        $4,400.00
+10/29/2024  CHECK DEPOSIT #4522 - PERSONAL TRANSFER      $2,500.00
+
+TOTAL DEPOSITS:                                           $68,425.00
+
+================================================================================
+LARGE DEPOSIT DOCUMENTATION
+================================================================================
+
+The following deposits exceed $5,000 and may require source verification:
+
+10/02/2024  WIRE - SUNSET HOSPITALITY GROUP      $18,500.00
+            Invoice #MDS-2024-0892 for brand identity project
+
+10/11/2024  WIRE - PACIFIC RIM VENTURES LLC      $12,500.00
+            Invoice #MDS-2024-0901 for marketing collateral
+
+10/22/2024  WIRE - COASTAL WELLNESS SPA          $7,500.00
+            Invoice #MDS-2024-0915 for website redesign
+
+10/15/2024  ACH - GREENFIELD REALTY PARTNERS     $6,875.00
+            Invoice #MDS-2024-0907 for property brochures
+
+================================================================================
+WITHDRAWALS
+================================================================================
+
+Date        Description                                    Amount      Check #
+----------  ---------------------------------------------  ----------  -------
+10/01/2024  ACH DEBIT - ADOBE CREATIVE CLOUD              $599.88
+10/03/2024  ACH DEBIT - PACIFIC GAS & ELECTRIC            $287.45
+10/04/2024  DEBIT CARD - STAPLES OFFICE SUPPLIES          $342.18
+10/05/2024  ACH DEBIT - WELLSPRING HEALTH INSURANCE       $1,875.00
+10/07/2024  WIRE TRANSFER - FREELANCE DESIGNER (M. WONG)  $4,500.00
+10/08/2024  ACH DEBIT - VERIZON BUSINESS                  $245.00
+10/10/2024  OWNER DRAW - CARLOS MARTINEZ                  $8,500.00
+10/12/2024  DEBIT CARD - AMAZON BUSINESS                  $456.78
+10/14/2024  CHECK - LANDLORD (ARTISAN PROPERTIES LLC)     $3,200.00   4519
+10/15/2024  ACH DEBIT - STATE FARM BUSINESS INSURANCE     $425.00
+10/17/2024  DEBIT CARD - COSTCO BUSINESS                  $387.92
+10/18/2024  ACH DEBIT - QUICKBOOKS SUBSCRIPTION           $85.00
+10/19/2024  WIRE TRANSFER - CONTRACTOR (J. RIVERA)        $3,800.00
+10/21/2024  DEBIT CARD - PRINT SHOP PLUS                  $1,245.67
+10/22/2024  OWNER DRAW - CARLOS MARTINEZ                  $8,500.00
+10/24/2024  ACH DEBIT - CALIFORNIA EDD TAXES              $2,847.00
+10/25/2024  ACH DEBIT - IRS ESTIMATED TAX Q3              $12,500.00
+10/26/2024  DEBIT CARD - NETWORKING EVENT                 $175.00
+10/28/2024  CHECK - PROFESSIONAL LIABILITY INSURANCE      $650.00     4520
+10/29/2024  ACH DEBIT - SAN DIEGO GAS & ELECTRIC          $198.45
+10/30/2024  DEBIT CARD - APPLE - MACBOOK PRO              $2,499.00
+10/31/2024  SERVICE FEE - MONTHLY ACCOUNT FEE             $35.00
+
+TOTAL WITHDRAWALS:                                        $52,718.33
+
+================================================================================
+OWNER DRAWS / DISTRIBUTIONS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+10/10/2024  OWNER DRAW - CARLOS MARTINEZ                  $8,500.00
+10/22/2024  OWNER DRAW - CARLOS MARTINEZ                  $8,500.00
+--------------------------------------------------------------------------------
+TOTAL OWNER DRAWS THIS PERIOD:                            $17,000.00
+YTD OWNER DRAWS:                                          $145,000.00
+
+================================================================================
+RECURRING TRANSACTIONS IDENTIFIED
+================================================================================
+
+Recurring Deposits (Business Income):
+- Client payments vary by project - see income pattern below
+
+Recurring Withdrawals (Business Expenses):
+- ADOBE CREATIVE CLOUD (Monthly): $599.88
+- WELLSPRING HEALTH INSURANCE (Monthly): $1,875.00
+- VERIZON BUSINESS (Monthly): $245.00
+- ARTISAN PROPERTIES LLC - Rent (Monthly): $3,200.00
+- STATE FARM BUSINESS INSURANCE (Monthly): $425.00
+- QUICKBOOKS SUBSCRIPTION (Monthly): $85.00
+
+Owner Draw Pattern:
+- Bi-monthly owner draws: ~$8,500 (approximately $17,000/month)
+
+================================================================================
+BUSINESS INCOME TREND ANALYSIS (LAST 6 MONTHS)
+================================================================================
+
+Month           Gross Deposits    Owner Draws    Net Business Income
+-----------     --------------    -----------    -------------------
+May 2024        $52,340.00        $15,000.00     $37,340.00
+June 2024       $61,875.00        $16,000.00     $45,875.00
+July 2024       $48,920.00        $16,000.00     $32,920.00
+August 2024     $72,450.00        $17,000.00     $55,450.00
+September 2024  $58,125.00        $16,500.00     $41,625.00
+October 2024    $68,425.00        $17,000.00     $51,425.00
+--------------------------------------------------------------------------------
+6-Month Average $60,355.83        $16,250.00     $44,105.83
+YTD Total       $548,240.00       $145,000.00    $403,240.00
+
+================================================================================
+TAX PAYMENTS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+10/24/2024  CA EDD - STATE EMPLOYMENT TAXES               $2,847.00
+10/25/2024  IRS - ESTIMATED TAX PAYMENT Q3 2024           $12,500.00
+
+YTD Tax Payments:
+Federal Estimated Taxes:                                  $50,000.00
+California State Taxes:                                   $11,388.00
+California EDD:                                           $8,541.00
+
+================================================================================
+ACCOUNT NOTICES
+================================================================================
+
+- 1 NSF return item on 10/15/2024 - ACH DEBIT RETURNED (insufficient
+  funds during daily low balance) - Fee: $35.00
+- Average balance qualifies for reduced service fees
+- Business line of credit available: $75,000 (unused)
+
+================================================================================
+LINKED ACCOUNTS
+================================================================================
+
+Business Savings: XXXX-7835 - Balance: $25,450.00
+Business Money Market: XXXX-7836 - Balance: $42,000.00
+
+================================================================================
+                        END OF STATEMENT
+================================================================================

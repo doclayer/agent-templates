@@ -1,0 +1,124 @@
+{
+  "report_period": "Q1 2025",
+  "report_date": "2025-01-19",
+  "scope": {
+    "level": "rep",
+    "name": "Marcus Thompson - Southwest Region"
+  },
+  "total_pipeline": "$1.42M",
+  "weighted_pipeline": "$700K",
+  "quota": "$750K",
+  "coverage_ratio": "1.89x",
+  "pipeline_by_stage": [
+    {
+      "stage_name": "Discovery",
+      "deal_count": 7,
+      "value": "$411K",
+      "percentage_of_pipeline": "29.0%",
+      "avg_days_in_stage": 18,
+      "conversion_rate": null
+    },
+    {
+      "stage_name": "Qualified",
+      "deal_count": 5,
+      "value": "$365K",
+      "percentage_of_pipeline": "26.0%",
+      "avg_days_in_stage": 25,
+      "conversion_rate": null
+    },
+    {
+      "stage_name": "Proposal",
+      "deal_count": 4,
+      "value": "$373K",
+      "percentage_of_pipeline": "26.0%",
+      "avg_days_in_stage": 20,
+      "conversion_rate": null
+    },
+    {
+      "stage_name": "Negotiation",
+      "deal_count": 2,
+      "value": "$310K",
+      "percentage_of_pipeline": "22.0%",
+      "avg_days_in_stage": 15,
+      "conversion_rate": null
+    }
+  ],
+  "win_rate": "24.0%",
+  "loss_rate": "76.0%",
+  "avg_deal_size": "$78K",
+  "sales_cycle_days": 58,
+  "deal_velocity": {
+    "avg_days_to_close": 58,
+    "median_days_to_close": null,
+    "deals_progressed_this_period": null
+  },
+  "slipping_deals": {
+    "count": 0,
+    "value": "$0",
+    "percentage_of_pipeline": "0.0%"
+  },
+  "stale_deals": {
+    "count": 5,
+    "value": "$331K"
+  },
+  "new_pipeline": {
+    "deal_count": null,
+    "value": null,
+    "vs_previous_period": null
+  },
+  "closed_this_period": {
+    "won_count": 0,
+    "won_value": "$0",
+    "lost_count": 0,
+    "lost_value": "$0"
+  },
+  "forecast": {
+    "commit": null,
+    "best_case": null,
+    "upside": null,
+    "accuracy_last_period": null
+  },
+  "health_status": "AT_RISK",
+  "health_indicators": [
+    {
+      "metric": "Coverage Ratio",
+      "status": "critical",
+      "observation": "1.89x coverage significantly below 3x target - needs 8-10 new qualified opportunities"
+    },
+    {
+      "metric": "Stale Deals",
+      "status": "critical",
+      "observation": "5 deals (23% of pipeline) have no activity in 30+ days"
+    },
+    {
+      "metric": "Deal Velocity",
+      "status": "warning",
+      "observation": "All stages running behind target velocity (Discovery +4 days, Qualified +4 days, Proposal +6 days, Negotiation +5 days)"
+    },
+    {
+      "metric": "Weighted Pipeline",
+      "status": "warning",
+      "observation": "Weighted pipeline at $700K (93% of quota) leaves insufficient buffer"
+    },
+    {
+      "metric": "Near-Term Deals",
+      "status": "warning",
+      "observation": "Only 2 deals closing in next 14 days totaling $233K"
+    },
+    {
+      "metric": "Historical Win Rate",
+      "status": "warning",
+      "observation": "24% win rate below team average - Q4 attainment was 75.6%"
+    }
+  ],
+  "recommendations": [
+    "URGENT: Re-engage 5 stale opportunities within 48 hours or move to closed-lost",
+    "Prioritize Southwest Medical ($185K) close - largest near-term deal with Jan 31 deadline",
+    "Generate 8-10 new qualified opportunities to achieve 3x coverage ($2.25M target pipeline)",
+    "Accelerate deals in Proposal stage - running 6 days behind target velocity",
+    "Schedule weekly pipeline review with manager Diana Reyes to track progress",
+    "Conduct win/loss analysis to improve 24% win rate"
+  ],
+  "document_type": "pipeline_health_report",
+  "generated_at": "2025-01-19T17:30:00Z"
+}

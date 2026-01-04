@@ -1,0 +1,16 @@
+{
+  "parties": ["TechCorp Inc.", "DataSolutions LLC"],
+  "term": "5 years",
+  "governing_law": "State of California",
+  "obligations": [
+    "Hold and maintain Confidential Information in strictest confidence",
+    "Take all reasonable precautions to protect Confidential Information"
+  ],
+  "confidential_information": [
+    "Business plans",
+    "Customer lists",
+    "Financial information",
+    "Technical data"
+  ],
+  "return_of_information": "Return all Confidential Information upon termination"
+}

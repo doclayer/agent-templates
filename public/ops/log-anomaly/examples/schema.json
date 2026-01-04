@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Log Anomaly Detector",
+  "description": "Log Anomaly Detector: Detect anomalies in log file and label severity.",
+  "type": "object",
+  "properties": {
+    "anomaly_detected": {
+      "type": "string",
+      "description": "Anomaly detected"
+    },
+    "anomaly_type": {
+      "type": "string",
+      "description": "Anomaly type"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Severity"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Start time"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "End time"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Duration"
+    },
+    "error_count": {
+      "type": "string",
+      "description": "Error count"
+    },
+    "affected_services": {
+      "type": "string",
+      "description": "Affected services"
+    },
+    "root_cause": {
+      "type": "string",
+      "description": "Root cause"
+    },
+    "resolution": {
+      "type": "string",
+      "description": "Resolution"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "normal_latency": {
+      "type": "string",
+      "description": "Normal latency"
+    },
+    "anomaly_latency": {
+      "type": "string",
+      "description": "Anomaly latency"
+    },
+    "affected_requests": {
+      "type": "string",
+      "description": "Affected requests"
+    },
+    "gateway_timeout": {
+      "type": "string",
+      "description": "Gateway timeout"
+    },
+    "endpoint": {
+      "type": "string",
+      "description": "Endpoint"
+    }
+  },
+  "required": [
+    "anomaly_detected",
+    "anomaly_type",
+    "document_type",
+    "severity"
+  ]
+}

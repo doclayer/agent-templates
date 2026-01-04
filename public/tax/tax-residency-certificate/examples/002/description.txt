@@ -1,0 +1,1 @@
+Example showing extraction of tax residency certificate with treaty benefits information and signature validation. Handles multiple jurisdictional requirements for withholding tax documentation.

@@ -1,0 +1,330 @@
+CREDIT AGREEMENT
+
+This Credit Agreement ("Agreement") is entered into as of January 20, 2025 ("Effective Date"), by and among:
+
+LENDER:
+PACIFIC WESTERN BANK, N.A., a national banking association ("Lender")
+Principal Address: 9701 Wilshire Boulevard, Suite 700, Beverly Hills, CA 90212
+Contact: Commercial Lending Department
+Phone: (310) 555-4500
+Attention: David Morrison, Senior Vice President
+
+BORROWER:
+SUMMIT MANUFACTURING CORP., a Delaware corporation ("Borrower")
+Principal Address: 2200 Industrial Parkway, Suite 100, Irvine, CA 92614
+Tax ID: 82-1234567
+Contact: Robert Williams, Chief Financial Officer
+Phone: (949) 555-8800
+
+GUARANTORS:
+SUMMIT HOLDINGS LLC, a Delaware limited liability company
+JAMES THORNTON, an individual residing at 445 Harbor View Drive, Newport Beach, CA 92660
+
+RECITALS
+
+WHEREAS, Borrower has requested that Lender extend credit facilities to Borrower; and
+
+WHEREAS, Lender is willing to extend such credit facilities upon the terms and conditions set forth herein;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Base Rate" means the greater of (a) Prime Rate, (b) Federal Funds Rate plus 0.50%, or (c) SOFR plus 1.00%.
+
+1.2 "Loan Documents" means this Agreement, the Note, the Security Agreement, the Guaranty, and all related documents.
+
+1.3 "Maturity Date" means January 20, 2030.
+
+1.4 "SOFR" means the Secured Overnight Financing Rate as published by the Federal Reserve Bank of New York.
+
+ARTICLE 2 - CREDIT FACILITIES
+
+2.1 Commitment. Subject to the terms of this Agreement, Lender agrees to make available to Borrower the following credit facilities:
+
+(a) Term Loan Facility: $15,000,000 (Fifteen Million Dollars)
+(b) Revolving Credit Facility: $5,000,000 (Five Million Dollars)
+
+Total Commitment: $20,000,000 (Twenty Million Dollars)
+
+2.2 Term Loan. The Term Loan shall be advanced in a single draw on the Closing Date and shall be used for:
+- Refinancing of existing indebtedness: $8,500,000
+- Acquisition of manufacturing equipment: $4,500,000
+- Working capital and general corporate purposes: $2,000,000
+
+2.3 Revolving Credit Facility. The Revolving Credit Facility may be drawn, repaid, and redrawn from time to time until the Maturity Date, subject to the Borrowing Base limitations.
+
+2.4 Borrowing Base. Advances under the Revolving Credit Facility shall not exceed the Borrowing Base, calculated as:
+- 80% of Eligible Accounts Receivable, plus
+- 50% of Eligible Inventory, plus
+- $500,000 for equipment
+Maximum Revolving Advance: The lesser of $5,000,000 or the Borrowing Base
+
+2.5 Currency. All loans shall be denominated in United States Dollars.
+
+ARTICLE 3 - INTEREST
+
+3.1 Interest Rate.
+
+(a) Term Loan: SOFR + 3.25% (currently 8.50% based on SOFR of 5.25%)
+(b) Revolving Credit: SOFR + 3.75% (currently 9.00%)
+
+3.2 Rate Type. Interest rates are FLOATING, adjusting monthly based on SOFR.
+
+3.3 Interest Payment. Interest shall be calculated on an Actual/360-day basis and paid monthly in arrears on the first business day of each month.
+
+3.4 Default Interest. Upon the occurrence of an Event of Default, all outstanding amounts shall bear interest at the applicable rate plus 3.00% per annum.
+
+ARTICLE 4 - FEES
+
+4.1 Commitment Fee. Borrower shall pay a non-refundable commitment fee of $100,000 (0.50% of Total Commitment) upon execution of this Agreement.
+
+4.2 Origination Fee. Borrower shall pay an origination fee of $150,000 (0.75% of Total Commitment) at closing.
+
+4.3 Unused Line Fee. Borrower shall pay a fee of 0.25% per annum on the average daily unused portion of the Revolving Credit Facility, payable quarterly in arrears.
+
+4.4 Exit Fee. Upon prepayment or termination:
+- Year 1: 2.00% of amount prepaid
+- Year 2: 1.50% of amount prepaid
+- Year 3: 1.00% of amount prepaid
+- Year 4+: No exit fee
+
+4.5 Other Fees.
+- Late payment fee: 5% of any payment more than 10 days past due
+- Wire transfer fee: $25 per transfer
+- Audit fee: Actual costs, not to exceed $15,000 per audit
+
+ARTICLE 5 - REPAYMENT
+
+5.1 Maturity Date. All outstanding principal, accrued interest, and fees shall be due and payable on January 20, 2030 (5-year term).
+
+5.2 Term Loan Amortization. The Term Loan shall be repaid in equal monthly installments of principal as follows:
+- Months 1-24: $150,000 per month
+- Months 25-48: $200,000 per month
+- Months 49-60: $250,000 per month
+- Maturity: Remaining balance due as balloon payment
+
+5.3 Revolving Credit. The Revolving Credit Facility shall be repaid on the Maturity Date. Borrower may prepay and reborrow amounts at any time.
+
+5.4 Prepayment.
+
+(a) Voluntary Prepayment: Borrower may prepay all or any portion of the outstanding loans upon 30 days' prior written notice, subject to the Exit Fee in Article 4.4.
+
+(b) Mandatory Prepayment: Borrower shall prepay the loans with:
+    - 100% of net proceeds from asset sales exceeding $250,000
+    - 50% of net proceeds from debt issuances
+    - 50% of Excess Cash Flow, annually
+
+ARTICLE 6 - SECURITY
+
+6.1 Secured Obligations. The loans are secured by a first-priority lien on substantially all assets of Borrower.
+
+6.2 Collateral. Collateral includes:
+- All accounts receivable
+- All inventory
+- All equipment and machinery
+- All intellectual property
+- All general intangibles
+- All proceeds of the foregoing
+
+6.3 Security Documents. Borrower shall execute and deliver:
+- Security Agreement
+- UCC-1 Financing Statements
+- Intellectual Property Security Agreement
+- Deposit Account Control Agreements
+- Landlord Waivers
+
+6.4 Lien Priority. Lender shall have a first-priority perfected security interest in all Collateral.
+
+ARTICLE 7 - GUARANTY
+
+7.1 Guarantors. The following shall execute and deliver an unconditional guaranty of all Borrower obligations:
+- Summit Holdings LLC (Full Guaranty - unlimited)
+- James Thornton (Limited Guaranty - capped at $5,000,000)
+
+7.2 Nature of Guaranty. Guaranties shall be continuing, unconditional, and irrevocable.
+
+ARTICLE 8 - COVENANTS
+
+8.1 Affirmative Covenants. Borrower shall:
+
+(a) Financial Reporting:
+    - Monthly: Unaudited financial statements within 30 days
+    - Quarterly: Management-certified financials within 45 days
+    - Annually: Audited financial statements within 120 days
+
+(b) Maintain insurance as required by Lender
+
+(c) Pay all taxes when due
+
+(d) Maintain corporate existence and comply with all laws
+
+(e) Provide access for inspections and audits
+
+(f) Notify Lender of any Material Adverse Change within 5 business days
+
+8.2 Negative Covenants. Borrower shall NOT:
+
+(a) Incur additional indebtedness exceeding $100,000 without Lender consent
+
+(b) Create or permit liens on Collateral other than Permitted Liens
+
+(c) Make capital expenditures exceeding $500,000 annually without consent
+
+(d) Pay dividends or make distributions while any Event of Default exists
+
+(e) Sell, transfer, or dispose of assets outside the ordinary course of business
+
+(f) Enter into mergers, acquisitions, or consolidations without Lender consent
+
+(g) Make investments or loans exceeding $100,000 without consent
+
+(h) Change the nature of its business
+
+8.3 Financial Covenants. Borrower shall maintain:
+
+(a) Debt Service Coverage Ratio: Minimum 1.25x, tested quarterly
+    Calculation: (EBITDA - CapEx - Taxes) / (Principal + Interest Payments)
+
+(b) Total Leverage Ratio: Maximum 3.50x, tested quarterly
+    Calculation: Total Funded Debt / EBITDA
+
+(c) Current Ratio: Minimum 1.20x, tested quarterly
+    Calculation: Current Assets / Current Liabilities
+
+(d) Minimum Liquidity: $1,000,000 in unrestricted cash at all times
+
+ARTICLE 9 - REPRESENTATIONS AND WARRANTIES
+
+9.1 Borrower Representations. Borrower represents and warrants that:
+
+(a) It is duly organized and in good standing
+
+(b) Execution of this Agreement is within its corporate powers
+
+(c) No consents or approvals are required
+
+(d) The Loan Documents are valid and binding obligations
+
+(e) No litigation threatens Borrower's ability to perform
+
+(f) All financial statements are complete and accurate
+
+(g) There has been no Material Adverse Change since the most recent financial statements
+
+(h) Borrower is not in default under any material agreement
+
+(i) All taxes have been paid
+
+(j) Borrower owns the Collateral free of liens except Permitted Liens
+
+9.2 Bring-Down. All representations and warranties shall be true and correct on each borrowing date.
+
+ARTICLE 10 - CONDITIONS PRECEDENT
+
+10.1 Conditions to Closing. Lender's obligation to make the initial advance is subject to:
+
+(a) Execution of all Loan Documents
+(b) Receipt of corporate resolutions and officer's certificates
+(c) Satisfactory completion of due diligence
+(d) Receipt of lien searches showing no prior liens
+(e) Filing of UCC financing statements
+(f) Receipt of insurance certificates naming Lender as loss payee
+(g) Payment of all fees due at closing
+(h) Opinion of Borrower's counsel
+(i) No Material Adverse Change
+
+10.2 Conditions to Each Advance. Each advance under the Revolving Credit is subject to:
+
+(a) No Event of Default or Default
+(b) Representations and warranties remain true
+(c) Borrowing Base Certificate dated within 30 days
+(d) Availability under Borrowing Base
+
+ARTICLE 11 - EVENTS OF DEFAULT
+
+11.1 Events of Default. The following constitute Events of Default:
+
+(a) Payment Default: Failure to pay principal when due or interest/fees within 5 days of due date
+
+(b) Covenant Default: Breach of any covenant, with 30-day cure period for non-financial covenants
+
+(c) Representation Default: Any representation proves materially false
+
+(d) Cross-Default: Default under any other agreement involving indebtedness exceeding $250,000
+
+(e) Judgment Default: Entry of judgment exceeding $500,000 that remains unsatisfied for 30 days
+
+(f) Material Adverse Change: Occurrence of a Material Adverse Change
+
+(g) Insolvency: Borrower or any Guarantor becomes insolvent, files for bankruptcy, or has involuntary petition filed
+
+(h) Change of Control: Any Change of Control without Lender consent
+
+(i) Collateral Impairment: Material impairment of Collateral or Lender's lien
+
+11.2 Cure Periods.
+- Monetary defaults: 5 days
+- Financial covenant defaults: No cure period (immediate default)
+- Other covenant defaults: 30 days (or longer if diligently pursuing cure)
+
+ARTICLE 12 - REMEDIES
+
+12.1 Acceleration. Upon an Event of Default, Lender may declare all amounts immediately due and payable.
+
+12.2 Enforcement. Lender may exercise all rights and remedies under the Loan Documents, UCC, and applicable law, including:
+- Foreclosure on Collateral
+- Collection of accounts receivable directly from account debtors
+- Taking possession of inventory and equipment
+- Applying cash collateral to obligations
+
+12.3 Setoff. Lender may set off amounts in any deposit accounts maintained with Lender against amounts owed under this Agreement.
+
+ARTICLE 13 - GENERAL PROVISIONS
+
+13.1 Governing Law. This Agreement shall be governed by the laws of the State of California.
+
+13.2 Jury Waiver. EACH PARTY WAIVES ITS RIGHT TO A JURY TRIAL IN ANY ACTION ARISING UNDER THIS AGREEMENT.
+
+13.3 Entire Agreement. This Agreement and the other Loan Documents constitute the entire agreement.
+
+13.4 Amendment. This Agreement may be amended only by written instrument signed by both parties.
+
+13.5 Notices. All notices shall be in writing and delivered to the addresses above.
+
+13.6 Successors and Assigns. This Agreement binds the parties and their successors. Borrower may not assign without Lender consent. Lender may assign or participate its interest.
+
+13.7 Severability. If any provision is unenforceable, the remaining provisions shall remain in effect.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+LENDER:
+PACIFIC WESTERN BANK, N.A.
+
+By: _________________________________
+Name: David Morrison
+Title: Senior Vice President
+Date: January 20, 2025
+
+BORROWER:
+SUMMIT MANUFACTURING CORP.
+
+By: _________________________________
+Name: Robert Williams
+Title: Chief Financial Officer
+Date: January 20, 2025
+
+GUARANTORS:
+
+SUMMIT HOLDINGS LLC
+
+By: _________________________________
+Name: James Thornton
+Title: Managing Member
+Date: January 20, 2025
+
+JAMES THORNTON, Individually
+
+_________________________________
+James Thornton
+Date: January 20, 2025

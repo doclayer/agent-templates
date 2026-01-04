@@ -1,0 +1,357 @@
+DATA SHARING AGREEMENT
+(Controller-to-Controller)
+
+This Data Sharing Agreement ("Agreement") is entered into as of June 1, 2025 ("Effective Date"), by and between:
+
+EUROPHARMA RESEARCH GROUP AG
+A company incorporated under the laws of Switzerland
+Bahnhofstrasse 10
+8001 Zurich, Switzerland
+("Disclosing Controller" or "EuroPharma")
+
+AND
+
+NATIONAL HEALTH REGISTRY FOUNDATION
+A non-profit organization established under Dutch law
+Lange Voorhout 19
+2514 EB The Hague, Netherlands
+("Receiving Controller" or "Registry")
+
+COLLECTIVELY REFERRED TO AS THE "PARTIES" OR INDIVIDUALLY AS A "PARTY"
+
+RECITALS
+
+A. EuroPharma is a pharmaceutical research company that conducts clinical trials and collects patient health data in connection with drug development programs across the European Union.
+
+B. Registry operates a national health registry and conducts epidemiological research in the public interest, including post-market surveillance studies and population health research.
+
+C. The Parties wish to establish a framework for sharing anonymized and pseudonymized patient data for joint research purposes, scientific collaboration, and public health benefit.
+
+D. Both Parties act as independent data controllers with respect to their own processing activities and wish to ensure that data sharing complies with the General Data Protection Regulation (EU) 2016/679 ("GDPR"), the Swiss Federal Act on Data Protection ("FADP"), and other applicable data protection laws.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. DEFINITIONS AND INTERPRETATION
+
+1.1 "Applicable Data Protection Law" means all applicable privacy and data protection laws, including GDPR, FADP, and national implementing legislation.
+
+1.2 "Data Subject" means an identified or identifiable natural person whose Personal Data is subject to this Agreement.
+
+1.3 "Personal Data" means any information relating to a Data Subject as defined in Article 4(1) of GDPR.
+
+1.4 "Pseudonymized Data" means Personal Data processed in such manner that it can no longer be attributed to a specific Data Subject without the use of additional information (the "Key").
+
+1.5 "Anonymized Data" means data that has been irreversibly altered such that a Data Subject is not or no longer identifiable.
+
+1.6 "Joint Research Purpose" means the approved research projects described in Schedule A.
+
+1.7 "Shared Data" means the Personal Data and Pseudonymized Data transferred under this Agreement, as described in Schedule B.
+
+2. NATURE OF RELATIONSHIP
+
+2.1 Independent Controllers. Each Party is an independent data controller with respect to its processing of Shared Data. This Agreement does not establish a joint controller relationship under Article 26 of GDPR.
+
+2.2 Own Responsibility. Each Party shall be independently responsible for:
+(a) Compliance with its obligations under Applicable Data Protection Law;
+(b) Responding to Data Subject requests relating to its own processing activities;
+(c) Notifying relevant supervisory authorities of data breaches affecting data under its control;
+(d) Maintaining appropriate records of processing activities.
+
+2.3 Scope Distinction. EuroPharma controls the Personal Data in its capacity as sponsor of clinical trials. Registry controls the Shared Data once received for the purpose of population health research.
+
+3. CATEGORIES OF DATA SUBJECTS AND PERSONAL DATA
+
+3.1 Data Subjects. The Shared Data relates to the following categories of Data Subjects:
+(a) Clinical trial participants who have provided informed consent
+(b) Patients enrolled in post-market surveillance programs
+(c) Healthcare professionals participating in clinical research studies
+(d) Patient caregivers and emergency contacts (limited data)
+
+3.2 Categories of Personal Data. The categories of Personal Data to be shared include:
+
+(a) Clinical Data:
+    - Medical history and diagnoses (ICD-10 coded)
+    - Laboratory test results (hematology, chemistry, biomarkers)
+    - Vital signs and physical examination findings
+    - Medication and treatment history
+    - Adverse event reports
+    - Imaging study results (summaries only, no raw images)
+
+(b) Demographic Data:
+    - Age range (not date of birth)
+    - Gender
+    - Geographic region (NUTS-2 level, not specific addresses)
+    - Ethnicity (where consented and legally permitted)
+
+(c) Study-Related Data:
+    - Trial participation dates
+    - Treatment arm assignment (blinded where applicable)
+    - Study completion/withdrawal status
+    - Follow-up outcomes
+
+3.3 Special Categories of Personal Data. This Agreement involves processing of special categories of Personal Data (health data) under Article 9 of GDPR. Processing is permitted based on:
+(a) Explicit consent of Data Subjects (Article 9(2)(a))
+(b) Scientific research purposes with appropriate safeguards (Article 9(2)(j))
+(c) Public health purposes (Article 9(2)(i))
+
+3.4 Excluded Data. The following data shall NOT be shared:
+(a) Direct identifiers (names, national ID numbers, addresses, contact information)
+(b) Genetic data requiring separate consent not obtained
+(c) Biometric data used for identification
+(d) Data of Data Subjects who have withdrawn consent or exercised right to erasure
+(e) Data subject to legal hold or regulatory investigation
+
+4. PURPOSES OF DATA SHARING
+
+4.1 Permitted Purposes. Registry may process Shared Data solely for the following Joint Research Purposes:
+(a) Post-market surveillance and pharmacovigilance studies
+(b) Epidemiological research on treatment outcomes
+(c) Comparative effectiveness research
+(d) Population health trend analysis
+(e) Health economic outcomes research
+(f) Publication of anonymized aggregate findings in peer-reviewed journals
+
+4.2 Purpose Limitation. Registry shall not process Shared Data for any purpose not specified in this Agreement without EuroPharma's prior written consent and confirmation that such processing has a valid legal basis.
+
+4.3 Commercial Prohibition. Registry shall not:
+(a) Use Shared Data for commercial marketing or advertising
+(b) Sell or license Shared Data to third parties
+(c) Use Shared Data to identify or contact individual Data Subjects for commercial purposes
+
+5. LEGAL BASIS AND CONSENT
+
+5.1 EuroPharma Legal Basis. EuroPharma transfers Shared Data based on:
+(a) Explicit informed consent obtained during clinical trial enrollment (consent form template attached as Schedule C)
+(b) Legitimate interest in advancing scientific research, balanced against Data Subject rights
+(c) Public interest in medical research under national law implementing GDPR Article 89
+
+5.2 Registry Legal Basis. Registry processes Shared Data based on:
+(a) Scientific research exemption under GDPR Article 89(1)
+(b) Public health research in the public interest under Article 9(2)(i)
+(c) Dutch implementation of GDPR for scientific research (UAVG Article 24)
+
+5.3 Consent Management.
+(a) EuroPharma maintains the master consent database and is responsible for tracking consent status
+(b) EuroPharma shall notify Registry within ten (10) business days of any consent withdrawal affecting Shared Data
+(c) Upon notification, Registry shall cease processing and delete or return the affected data within thirty (30) days
+
+6. DATA TRANSFER MECHANISMS
+
+6.1 Transfer from Switzerland to Netherlands. Data transfers from Switzerland to the EU are permitted based on the European Commission's adequacy decision recognizing Switzerland as providing adequate protection.
+
+6.2 Onward Transfers. Registry shall not make onward transfers of Shared Data to third countries without:
+(a) EuroPharma's prior written approval
+(b) Implementation of appropriate safeguards (SCCs, BCRs, or adequacy decision)
+(c) Data Protection Impact Assessment where required
+
+6.3 Secure Transfer Method. All data transfers shall be conducted via:
+(a) Encrypted file transfer protocol (SFTP) with AES-256 encryption
+(b) Secure research data platform with end-to-end encryption
+(c) Physical media transfer is prohibited without specific written authorization
+
+7. DATA SECURITY MEASURES
+
+7.1 EuroPharma Measures. EuroPharma implements:
+(a) ISO 27001 certified information security management system
+(b) GxP-compliant data integrity controls
+(c) Role-based access control with two-factor authentication
+(d) Data encryption in transit (TLS 1.3) and at rest (AES-256)
+(e) Regular security assessments and penetration testing
+(f) Secure audit trails for all data access
+
+7.2 Registry Measures. Registry implements:
+(a) ISO 27001 certified environment for research data
+(b) Secure data enclave with restricted access
+(c) De-identification pipelines before researcher access
+(d) Statistical disclosure control on all outputs
+(e) Physical security of computing facilities
+(f) Annual security audits by independent assessor
+
+7.3 Key Management. For Pseudonymized Data:
+(a) EuroPharma retains sole custody of re-identification Keys
+(b) Keys shall never be shared with Registry
+(c) Re-identification is prohibited except as required for Data Subject rights compliance
+
+8. DATA SUBJECT RIGHTS
+
+8.1 Transparency.
+(a) EuroPharma provides notice of data sharing through informed consent process and privacy notices
+(b) Registry publishes privacy notice for research activities on its website
+(c) Both Parties shall respond to Data Subject inquiries about processing
+
+8.2 Access and Portability.
+(a) EuroPharma handles Data Subject access requests for source data
+(b) Registry provides access to its derived data upon request forwarded by EuroPharma
+(c) Data portability applies to EuroPharma's source data, not Registry's research outputs
+
+8.3 Rectification.
+(a) Data Subjects submit rectification requests to EuroPharma
+(b) EuroPharma notifies Registry of corrections within ten (10) business days
+(c) Registry implements corrections within twenty (20) business days
+
+8.4 Erasure and Restriction.
+(a) Right to erasure may be limited for ongoing research under Article 17(3)(d)
+(b) Where erasure cannot be implemented, restriction of processing applies
+(c) Registry maintains "stop list" of Data Subject identifiers who have exercised erasure rights to prevent future inclusion
+
+8.5 Objection.
+(a) Data Subjects may object to processing for research purposes
+(b) Objections communicated through EuroPharma to Registry
+(c) Registry ceases processing within thirty (30) days unless compelling legitimate grounds demonstrated
+
+9. DATA BREACH NOTIFICATION
+
+9.1 Definition. "Personal Data Breach" means a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, Personal Data.
+
+9.2 EuroPharma Obligations. If EuroPharma experiences a breach affecting Shared Data before transfer:
+(a) Notify Registry without undue delay, and within forty-eight (48) hours
+(b) Assess impact on research data integrity
+(c) Coordinate on Data Subject notification if required
+(d) Report to Swiss Federal Data Protection and Information Commissioner (FDPIC) if required
+
+9.3 Registry Obligations. If Registry experiences a breach affecting Shared Data after receipt:
+(a) Notify EuroPharma without undue delay, and within twenty-four (24) hours
+(b) Notify Dutch Autoriteit Persoonsgegevens within seventy-two (72) hours if required
+(c) Provide EuroPharma with information necessary to assess impact on Data Subjects
+(d) Cooperate on Data Subject notification
+(e) Document breach in internal register
+
+9.4 Breach Response Coordination.
+(a) Both Parties designate breach response coordinators (Schedule D)
+(b) Joint assessment calls within twenty-four (24) hours of breach discovery
+(c) Coordinated communications to avoid conflicting messages to Data Subjects
+(d) Post-incident review within thirty (30) days
+
+10. DATA RETENTION AND DELETION
+
+10.1 Retention Period.
+(a) Research Data: Registry may retain Shared Data for the duration of the research project plus ten (10) years for scientific reproducibility
+(b) Audit Data: Access logs and security records retained for seven (7) years
+(c) Anonymized Data: May be retained indefinitely once irreversibly anonymized
+
+10.2 Deletion Upon Termination. Upon termination of this Agreement:
+(a) Registry shall cease processing within thirty (30) days
+(b) All Pseudonymized Data shall be securely deleted within sixty (60) days
+(c) Anonymized aggregate data may be retained
+(d) Registry provides written certification of deletion
+
+10.3 Archival. Research data may be archived for regulatory compliance if required by:
+(a) Good Clinical Practice (GCP) requirements
+(b) National archival laws for publicly funded research
+(c) Journal data sharing requirements
+
+11. DATA PROTECTION OFFICERS
+
+11.1 EuroPharma DPO:
+Dr. Klaus Weber
+privacy@europharma-research.eu
++41 44 xxx xxxx
+
+11.2 Registry DPO:
+Marieke van der Berg
+dpo@nationalhealthregistry.nl
++31 70 xxx xxxx
+
+11.3 Cooperation. DPOs shall cooperate on:
+(a) Data Subject rights requests affecting both Parties
+(b) Supervisory authority inquiries
+(c) Joint DPIA reviews for high-risk processing
+(d) Incident response coordination
+
+12. DATA PROTECTION IMPACT ASSESSMENT
+
+12.1 Completed Assessments. Both Parties have completed DPIAs for their respective processing activities. Summaries attached as Schedule E.
+
+12.2 Ongoing Assessment. DPIAs shall be reviewed:
+(a) Annually
+(b) Upon material changes to processing
+(c) Upon request by supervisory authority
+(d) Following any significant security incident
+
+12.3 Joint Assessment. For new Joint Research Purposes, Parties shall conduct coordinated DPIAs before commencing data sharing.
+
+13. AUDIT AND COMPLIANCE
+
+13.1 Audit Rights. Each Party may audit the other's compliance with this Agreement:
+(a) Upon thirty (30) days' written notice
+(b) No more than once per calendar year unless incident occurs
+(c) Scope limited to processing activities under this Agreement
+(d) Conducted by mutually agreed independent auditor for sensitive facilities
+
+13.2 Records. Each Party shall maintain:
+(a) Records of processing activities under Article 30 GDPR
+(b) Evidence of Data Subject consents
+(c) Data transfer logs
+(d) Security assessment reports
+
+14. LIABILITY AND INDEMNIFICATION
+
+14.1 Each Party's Liability. Each Party is liable for its own violations of Applicable Data Protection Law and this Agreement.
+
+14.2 Indemnification. Each Party shall indemnify the other for:
+(a) Fines, penalties, or sanctions imposed due to the indemnifying Party's violation
+(b) Third-party claims arising from the indemnifying Party's breach
+(c) Costs of breach notification and remediation caused by indemnifying Party
+
+14.3 Limitation. Each Party's liability is limited to EUR 5,000,000 per calendar year, except for:
+(a) Willful misconduct or gross negligence
+(b) Liability that cannot be limited under applicable law
+
+15. TERM AND TERMINATION
+
+15.1 Term. This Agreement commences on the Effective Date and continues for five (5) years unless earlier terminated.
+
+15.2 Renewal. This Agreement automatically renews for successive two (2) year terms unless either Party provides six (6) months' notice of non-renewal.
+
+15.3 Termination for Cause. Either Party may terminate immediately if the other:
+(a) Materially breaches and fails to cure within thirty (30) days
+(b) Receives an adverse finding from a supervisory authority regarding processing under this Agreement
+(c) Experiences a significant security breach affecting the safety of Shared Data
+
+15.4 Survival. Sections 10 (Deletion), 14 (Liability), and confidentiality obligations survive termination.
+
+16. GOVERNING LAW AND DISPUTES
+
+16.1 Governing Law. This Agreement is governed by the laws of the Netherlands, with GDPR taking precedence for data protection matters.
+
+16.2 Disputes. Disputes shall be resolved by:
+(a) Good faith negotiation between DPOs (30 days)
+(b) Mediation through the European Data Protection Board complaint mechanism if applicable
+(c) Binding arbitration in The Hague under ICC Rules
+
+17. GENERAL PROVISIONS
+
+17.1 Confidentiality. The terms of this Agreement and all Shared Data are confidential. Publication of research findings permitted only in anonymized, aggregate form.
+
+17.2 No Joint Venture. Nothing creates a partnership, joint venture, or employment relationship.
+
+17.3 Entire Agreement. This Agreement, including Schedules A-E, constitutes the entire agreement.
+
+17.4 Amendment. Amendments require written agreement signed by authorized representatives of both Parties.
+
+17.5 Severability. Invalid provisions shall be severed without affecting remaining terms.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+EUROPHARMA RESEARCH GROUP AG                NATIONAL HEALTH REGISTRY FOUNDATION
+
+By: _____________________________           By: _____________________________
+Name: Dr. Stefan Richter                    Name: Prof. Johan de Vries
+Title: Chief Scientific Officer             Title: Executive Director
+Date: June 1, 2025                          Date: June 1, 2025
+
+
+SCHEDULE A - APPROVED JOINT RESEARCH PROJECTS
+[List of research projects with scope, objectives, and data requirements]
+
+SCHEDULE B - SHARED DATA SPECIFICATION
+[Detailed data dictionary and field definitions]
+
+SCHEDULE C - CONSENT FORM TEMPLATE
+[Model informed consent language for data sharing]
+
+SCHEDULE D - CONTACT INFORMATION
+[DPOs, breach coordinators, project leads]
+
+SCHEDULE E - DPIA SUMMARIES
+[Summary of completed Data Protection Impact Assessments]

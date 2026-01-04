@@ -1,0 +1,1 @@
+Paystub from technology employer showing regular employment income and deductions. Demonstrates extraction of earnings and wage data for income verification in loan applications.

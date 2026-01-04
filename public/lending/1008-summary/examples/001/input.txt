@@ -1,0 +1,158 @@
+TRANSMITTAL SUMMARY
+Fannie Mae Form 1008
+
+================================================================================
+SECTION I - LENDER AND LOAN IDENTIFICATION
+================================================================================
+
+Lender: Midwest Mortgage Corporation
+Seller/Servicer Number: 12345-67890
+Loan Number: MMC-2024-456789
+Investor Loan Number: INV-2024-789012
+
+================================================================================
+SECTION II - BORROWER INFORMATION
+================================================================================
+
+Borrower: David Alan Mitchell
+SSN: XXX-XX-3456
+Co-Borrower: Rachel Marie Mitchell
+Co-Borrower SSN: XXX-XX-7890
+
+================================================================================
+SECTION III - PROPERTY INFORMATION
+================================================================================
+
+Property Address: 4521 Willow Creek Drive
+                  Naperville, IL 60540
+County: DuPage
+State: IL
+
+Property Type: [X] Single Family  [ ] Condo  [ ] PUD  [ ] Co-op  [ ] Manufactured
+Number of Units: 1
+Year Built: 2015
+Occupancy: [X] Primary Residence  [ ] Second Home  [ ] Investment
+
+================================================================================
+SECTION IV - LOAN TERMS
+================================================================================
+
+Loan Type: [X] Conventional  [ ] FHA  [ ] VA  [ ] USDA
+Loan Purpose: [X] Purchase  [ ] Cash-Out Refi  [ ] Rate/Term Refi
+Loan Amount: $520,000.00
+Interest Rate: 6.500%
+Loan Term: 360 months
+Amortization Type: [X] Fixed Rate  [ ] ARM  [ ] Balloon
+Payment Frequency: Monthly
+First Payment Date: 12/01/2024
+Maturity Date: 11/01/2054
+
+================================================================================
+SECTION V - PROPERTY VALUATION
+================================================================================
+
+Sales Price: $650,000.00
+Appraised Value: $660,000.00
+Lower of Sale/Appraised: $650,000.00
+Appraisal Type: Full Interior/Exterior
+Appraisal Date: 10/05/2024
+
+================================================================================
+SECTION VI - LOAN-TO-VALUE RATIOS
+================================================================================
+
+LTV: 80.00%
+CLTV: 80.00%
+HCLTV: 80.00%
+Subordinate Financing: $0.00
+
+================================================================================
+SECTION VII - QUALIFYING RATIOS
+================================================================================
+
+Monthly Housing Expense:
+  First Mortgage P&I:    $3,286.12
+  Other Financing P&I:   $0.00
+  Hazard Insurance:      $225.00
+  Real Estate Taxes:     $650.00
+  Mortgage Insurance:    $0.00
+  HOA Dues:              $75.00
+  Other:                 $0.00
+  TOTAL:                 $4,236.12
+
+Total Monthly Income: $15,833.33
+Total Monthly Debt: $5,186.12
+
+Housing Expense Ratio (Front-end DTI): 26.76%
+Total Debt Ratio (Back-end DTI): 32.76%
+
+================================================================================
+SECTION VIII - FUNDS REQUIRED TO CLOSE
+================================================================================
+
+Sales Price:                     $650,000.00
+Closing Costs:                   $12,500.00
+Prepaid Items:                   $3,800.00
+Discount Points:                 $0.00
+Less: Seller Credits:            ($8,000.00)
+TOTAL FUNDS REQUIRED:            $658,300.00
+
+Loan Amount:                     $520,000.00
+Borrower Funds:                  $138,300.00
+TOTAL:                           $658,300.00
+
+================================================================================
+SECTION IX - MORTGAGE INSURANCE
+================================================================================
+
+Mortgage Insurance Required: [ ] Yes  [X] No
+Type: N/A
+Coverage Percent: N/A
+Monthly Premium: N/A
+Upfront Premium: N/A
+
+================================================================================
+SECTION X - CREDIT INFORMATION
+================================================================================
+
+Borrower Credit Score: 762 (Equifax)
+Co-Borrower Credit Score: 745 (Equifax)
+Representative Score: 745
+Credit Report Date: 10/01/2024
+
+================================================================================
+SECTION XI - UNDERWRITING
+================================================================================
+
+Underwriting Method: [X] DU  [ ] LP  [ ] Manual
+DU/LP Findings: Approve/Eligible
+Finding Case ID: DU-2024-987654321
+Underwriter Name: Patricia Chen
+Underwriter ID: UC-4567
+Approval Date: 10/12/2024
+
+Conditions:
+1. Verify funds to close prior to closing
+2. Final title insurance commitment
+3. Clear flood zone determination
+
+================================================================================
+SECTION XII - SPECIAL FEATURES
+================================================================================
+
+Buydown: [ ] Yes  [X] No
+Escrow Waiver: [ ] Yes  [X] No
+Interest Only: [ ] Yes  [X] No
+Prepayment Penalty: [ ] Yes  [X] No
+
+================================================================================
+CERTIFICATION
+================================================================================
+
+I certify that all information provided is true and complete.
+
+Lender Representative: James Morrison
+Title: Senior Underwriter
+Date: 10/15/2024
+
+================================================================================

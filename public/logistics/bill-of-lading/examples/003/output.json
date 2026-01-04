@@ -1,0 +1,194 @@
+{
+  "document_type": "bill_of_lading",
+  "bl_type": "master",
+  "bl_number": "MAEU240892567",
+  "booking_number": "2851789456",
+  "document_date": "2024-11-22",
+  "carrier_info": {
+    "carrier_name": "Maersk Line A/S",
+    "carrier_code": "MAEU",
+    "vessel_name": "MAERSK EMERALD",
+    "voyage_number": "445W",
+    "flag_state": "Denmark",
+    "imo_number": "9778852"
+  },
+  "shipper": {
+    "name": "CHILEAN PREMIUM FRUITS EXPORTADORA S.A.",
+    "address": {
+      "street": "Av. El Bosque Norte 500, Piso 18, Las Condes",
+      "city": "Santiago",
+      "state_province": null,
+      "postal_code": null,
+      "country": "Chile",
+      "country_code": "CL"
+    },
+    "contact": null,
+    "phone": "+56 2 2370 8900",
+    "email": "exports@cpfruits.cl"
+  },
+  "consignee": {
+    "name": "HSBC BANK MIDDLE EAST LIMITED",
+    "to_order": true,
+    "to_order_of": "HSBC BANK MIDDLE EAST LIMITED",
+    "address": {
+      "street": "BRSAE Tower, Level 25, Sheikh Zayed Road",
+      "city": "Dubai",
+      "state_province": null,
+      "postal_code": null,
+      "country": "United Arab Emirates",
+      "country_code": "AE"
+    },
+    "contact": "Documentary Credits Department",
+    "phone": null
+  },
+  "notify_party": {
+    "name": "GULF FRESH PRODUCE TRADING LLC",
+    "address": "P.O. Box 28456, Jebel Ali Free Zone, Dubai, UAE",
+    "phone": "+971 4 881 5500"
+  },
+  "routing": {
+    "port_of_loading": "San Antonio, Chile",
+    "port_of_loading_code": "CLSAI",
+    "port_of_discharge": "Jebel Ali, UAE",
+    "port_of_discharge_code": "AEJEA",
+    "place_of_receipt": "Packing House - Rancagua, Chile",
+    "place_of_delivery": "Jebel Ali Free Zone",
+    "transshipment_port": "Cartagena, Colombia",
+    "on_board_date": "2024-11-22",
+    "estimated_arrival": null
+  },
+  "containers": [
+    {
+      "container_number": "MAEU5891234",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "CL2024-7891",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28650,
+      "vgm_method": null,
+      "temperature": "-0.5C",
+      "humidity": "90-95%"
+    },
+    {
+      "container_number": "MAEU5891235",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "CL2024-7892",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28420,
+      "vgm_method": null,
+      "temperature": "-0.5C",
+      "humidity": "90-95%"
+    },
+    {
+      "container_number": "MAEU5891236",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "CL2024-7893",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28780,
+      "vgm_method": null,
+      "temperature": "-0.5C",
+      "humidity": "90-95%"
+    },
+    {
+      "container_number": "MAEU5891237",
+      "container_type": "40RH",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "CL2024-7894",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 27950,
+      "vgm_method": null,
+      "temperature": "-0.5C",
+      "humidity": "90-95%"
+    }
+  ],
+  "cargo_details": [
+    {
+      "marks_numbers": "GULF FRESH DUBAI L/C: DC/DXB/2024/892567 PO# GFP-2024-1892 C/NO. 1-4800 PRODUCE OF CHILE KEEP REFRIGERATED",
+      "description": "FRESH CHERRIES (PRUNUS AVIUM) VARIETY: LAPINS, SANTINA, REGINA - CLASS 1 EXPORT QUALITY, PACKED IN CORRUGATED BOXES WITH MODIFIED ATMOSPHERE",
+      "hs_code": "0809.29.0000",
+      "package_count": 4800,
+      "package_type": "CARTONS",
+      "gross_weight": 28200,
+      "gross_weight_unit": "KG",
+      "net_weight": 24000,
+      "net_weight_unit": "KG",
+      "volume": 96.0,
+      "volume_unit": "CBM"
+    }
+  ],
+  "cargo_totals": {
+    "total_packages": 4800,
+    "total_gross_weight": 28200,
+    "total_gross_weight_unit": "KG",
+    "total_volume": 96.0,
+    "total_volume_unit": "CBM",
+    "total_containers": 4
+  },
+  "freight_charges": {
+    "freight_terms": "Collect",
+    "freight_payable_at": "Jebel Ali",
+    "freight_amount": null,
+    "currency": "USD",
+    "incoterms": "CFR",
+    "incoterms_place": "Jebel Ali"
+  },
+  "bl_terms": {
+    "shipped_on_board": true,
+    "clean_bl": false,
+    "clauses": [
+      "CONTAINER MAEU5891237 - EXTERNAL DAMAGE TO CONTAINER DOOR NOTED AT LOADING. CONTENTS VERIFIED INTACT. SHIPPER LOAD AND COUNT.",
+      "48 CARTONS IN CONTAINER MAEU5891234 NOTED WITH MINOR EXTERNAL WET STAINING. CONTENTS NOT INSPECTED. SHIPPER LOAD, STOW AND COUNT."
+    ],
+    "number_of_originals": 3,
+    "negotiable": true,
+    "liner_terms": null
+  },
+  "documentary_credit": {
+    "lc_number": "DC/DXB/2024/892567",
+    "lc_issuing_bank": "HSBC Bank Middle East Limited",
+    "lc_date": "2024-10-15"
+  },
+  "references": {
+    "shipper_reference": null,
+    "forwarder_reference": null,
+    "po_number": "GFP-2024-1892",
+    "export_reference": "SAG-2024-089234"
+  },
+  "agent_info": {
+    "agent_name": null,
+    "agent_address": null
+  },
+  "issue_info": {
+    "place_of_issue": "San Antonio, Chile",
+    "date_of_issue": "2024-11-22",
+    "signatory": "As Agent for the Carrier"
+  },
+  "reefer_details": {
+    "temperature_setting": "-0.5C +/- 0.5C",
+    "humidity": "90-95%",
+    "ventilation": "25 CBM/HR",
+    "controlled_atmosphere": {
+      "o2_percentage": "5%",
+      "co2_percentage": "3%"
+    }
+  },
+  "validation": {
+    "bl_number_present": true,
+    "parties_complete": true,
+    "container_numbers_valid": true,
+    "weights_provided": true,
+    "on_board_notation": true,
+    "claused_bl": true,
+    "lc_reference_present": true
+  }
+}

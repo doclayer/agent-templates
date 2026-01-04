@@ -1,0 +1,192 @@
+{
+  "document_type": "financial_statements",
+  "statement_type": "comprehensive",
+  "reporting_standard": "IFRS",
+  "period_end": "2024-12-31",
+  "period_type": "Annual",
+  "comparative_periods": true,
+  "prior_period_restated": true,
+  "entity_info": {
+    "company_name": "Meridian International Group PLC",
+    "fiscal_year_end": "December 31",
+    "reporting_currency": "EUR"
+  },
+  "restatement_notes": [
+    "Hyperinflationary accounting for Turkish subsidiary (IAS 29)",
+    "Change in functional currency of UK subsidiary from GBP to EUR",
+    "Prior period error correction in inventory valuation (EUR 4,210)"
+  ],
+  "balance_sheet": {
+    "as_of_date": "2024-12-31",
+    "assets": {
+      "non_current_assets": {
+        "property_plant_equipment_net": "EUR 456,780,000",
+        "right_of_use_assets": "EUR 89,450,000",
+        "goodwill": "EUR 234,560,000",
+        "intangible_assets": "EUR 78,900,000",
+        "investments_in_associates": "EUR 45,670,000",
+        "deferred_tax_assets": "EUR 23,450,000",
+        "other_non_current_assets": "EUR 12,340,000",
+        "total_non_current_assets": "EUR 941,150,000"
+      },
+      "current_assets": {
+        "inventories": "EUR 234,560,000",
+        "trade_and_other_receivables": "EUR 178,900,000",
+        "contract_assets": "EUR 34,560,000",
+        "current_tax_receivable": "EUR 5,670,000",
+        "cash_and_equivalents": "EUR 145,670,000",
+        "assets_held_for_sale": "EUR 45,000,000",
+        "total_current_assets": "EUR 644,360,000"
+      },
+      "total_assets": "EUR 1,585,510,000"
+    },
+    "equity": {
+      "share_capital": "EUR 56,780,000",
+      "share_premium": "EUR 234,560,000",
+      "merger_reserve": "(EUR 45,670,000)",
+      "translation_reserve": "(EUR 78,900,000)",
+      "hedging_reserve": "(EUR 5,670,000)",
+      "revaluation_reserve": "EUR 23,450,000",
+      "retained_earnings": "EUR 456,780,000",
+      "equity_attributable_to_parent": "EUR 641,330,000",
+      "non_controlling_interests": "EUR 45,670,000",
+      "total_equity": "EUR 687,000,000"
+    },
+    "liabilities": {
+      "non_current_liabilities": {
+        "borrowings": "EUR 345,670,000",
+        "lease_liabilities": "EUR 67,890,000",
+        "deferred_tax_liabilities": "EUR 34,560,000",
+        "post_employment_benefit_obligations": "EUR 89,450,000",
+        "provisions": "EUR 23,450,000",
+        "other_non_current_liabilities": "EUR 12,340,000",
+        "total_non_current_liabilities": "EUR 573,360,000"
+      },
+      "current_liabilities": {
+        "trade_and_other_payables": "EUR 178,900,000",
+        "contract_liabilities": "EUR 45,670,000",
+        "current_tax_payable": "EUR 0",
+        "borrowings_current": "EUR 56,780,000",
+        "lease_liabilities_current": "EUR 23,450,000",
+        "provisions": "EUR 12,340,000",
+        "liabilities_held_for_sale": "EUR 8,010,000",
+        "total_current_liabilities": "EUR 325,150,000"
+      },
+      "total_liabilities": "EUR 898,510,000"
+    },
+    "total_liabilities_and_equity": "EUR 1,585,510,000"
+  },
+  "income_statement": {
+    "period_start": "2024-01-01",
+    "period_end": "2024-12-31",
+    "continuing_operations": {
+      "revenue": "EUR 1,234,560,000",
+      "cost_of_sales": "(EUR 789,450,000)",
+      "gross_profit": "EUR 445,110,000",
+      "other_operating_income": "EUR 12,340,000",
+      "distribution_costs": "(EUR 123,450,000)",
+      "administrative_expenses": "(EUR 156,780,000)",
+      "other_operating_expenses": "(EUR 23,450,000)",
+      "impairment_losses_receivables": "(EUR 4,560,000)",
+      "operating_profit": "EUR 149,210,000",
+      "finance_income": "EUR 5,670,000",
+      "finance_costs": "(EUR 34,560,000)",
+      "share_of_profit_associates": "EUR 3,340,000",
+      "hyperinflation_monetary_gain": "EUR 8,900,000",
+      "profit_before_tax": "EUR 132,560,000",
+      "income_tax_expense": "(EUR 34,560,000)",
+      "profit_from_continuing": "EUR 98,000,000"
+    },
+    "discontinued_operations": {
+      "loss_from_discontinued": "(EUR 12,340,000)",
+      "description": "Nordic division (Sweden, Norway, Denmark) - disposal expected H1 2025"
+    },
+    "profit_for_year": "EUR 85,660,000",
+    "profit_attributable_to": {
+      "owners_of_parent": "EUR 78,450,000",
+      "non_controlling_interests": "EUR 7,210,000"
+    },
+    "earnings_per_share": {
+      "basic_continuing": "EUR 1.72",
+      "diluted_continuing": "EUR 1.68",
+      "basic_total": "EUR 1.38",
+      "diluted_total": "EUR 1.35"
+    }
+  },
+  "other_comprehensive_income": {
+    "profit_for_year": "EUR 85,660,000",
+    "items_not_reclassified": {
+      "remeasurement_post_employment": "(EUR 12,340,000)",
+      "revaluation_property": "EUR 1,560,000",
+      "income_tax_effect": "EUR 2,890,000",
+      "subtotal": "(EUR 7,890,000)"
+    },
+    "items_may_be_reclassified": {
+      "foreign_currency_translation": "(EUR 56,780,000)",
+      "hyperinflation_adjustment": "EUR 12,340,000",
+      "cash_flow_hedges_effective": "(EUR 4,560,000)",
+      "cash_flow_hedges_reclassified": "EUR 1,230,000",
+      "income_tax_effect": "EUR 3,450,000",
+      "subtotal": "(EUR 44,320,000)"
+    },
+    "total_oci_net_of_tax": "(EUR 52,210,000)",
+    "total_comprehensive_income": "EUR 33,450,000",
+    "comprehensive_income_attributable_to": {
+      "owners_of_parent": "EUR 26,240,000",
+      "non_controlling_interests": "EUR 7,210,000"
+    }
+  },
+  "ifrs_specific_items": {
+    "ifrs_15_contract_assets": "EUR 34,560,000",
+    "ifrs_15_contract_liabilities": "EUR 45,670,000",
+    "ifrs_15_revenue_timing": {
+      "point_in_time": "EUR 892,340,000 (72.3%)",
+      "over_time": "EUR 342,220,000 (27.7%)"
+    },
+    "ifrs_16_right_of_use_assets": "EUR 89,450,000",
+    "ifrs_16_lease_liabilities": "EUR 91,340,000",
+    "ifrs_5_assets_held_for_sale": "EUR 45,000,000",
+    "ifrs_5_liabilities_held_for_sale": "EUR 8,010,000",
+    "ifrs_9_impairment_receivables": "EUR 4,560,000",
+    "ias_29_hyperinflation_gain": "EUR 8,900,000"
+  },
+  "reserves_with_negative_balances": [
+    {
+      "reserve": "Merger reserve",
+      "amount": "(EUR 45,670,000)"
+    },
+    {
+      "reserve": "Translation reserve",
+      "amount": "(EUR 78,900,000)"
+    },
+    {
+      "reserve": "Hedging reserve",
+      "amount": "(EUR 5,670,000)"
+    }
+  ],
+  "key_metrics": {
+    "gross_margin": "36.0%",
+    "operating_margin": "12.1%",
+    "net_margin": "6.9%",
+    "current_ratio": "1.98",
+    "debt_to_equity": "0.59"
+  },
+  "prior_period": {
+    "as_of_date": "2023-12-31",
+    "total_assets_restated": "EUR 1,443,840,000",
+    "total_equity_restated": "EUR 647,010,000",
+    "restatement_adjustment": {
+      "inventories_decrease": "EUR 4,210,000",
+      "retained_earnings_decrease": "EUR 4,210,000"
+    }
+  },
+  "validation": {
+    "balance_sheet_balances": true,
+    "income_statement_foots": true,
+    "oci_reconciles": true,
+    "all_periods_present": true,
+    "ifrs_disclosures_complete": true,
+    "hyperinflation_applied": true,
+    "discontinued_ops_separated": true
+  }
+}

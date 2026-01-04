@@ -1,0 +1,196 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Proof of Address Extraction Schema",
+  "description": "JSON Schema for Proof of Address document extraction output for KYC/AML compliance",
+  "type": "object",
+  "required": ["document_type", "addressee", "address"],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "enum": ["utility_bill", "bank_statement", "government_letter", "insurance", "other"],
+      "description": "Type of proof of address document"
+    },
+    "document_subtype": {
+      "type": "string",
+      "description": "Specific type of document (e.g., electricity_bill, council_tax, savings_account_statement)"
+    },
+    "proof_tier": {
+      "type": "string",
+      "enum": ["TIER_1", "TIER_2", "TIER_3"],
+      "description": "Proof tier classification: TIER_1 (Strong), TIER_2 (Acceptable), TIER_3 (Limited)"
+    },
+    "issuer": {
+      "type": "object",
+      "description": "Document issuer information",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Company or organization name"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["utility", "bank", "government", "insurance", "telecom", "other"],
+          "description": "Type of issuing organization"
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Phone or address if shown"
+        }
+      }
+    },
+    "addressee": {
+      "type": "object",
+      "description": "Person/entity the document is addressed to",
+      "properties": {
+        "full_name": {
+          "type": "string",
+          "description": "Full name as shown on document"
+        },
+        "title": {
+          "type": "string",
+          "description": "Title (Mr/Mrs/Ms/Dr) if present"
+        },
+        "first_name": {
+          "type": "string",
+          "description": "First name"
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Last name"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account or customer number if shown"
+        }
+      }
+    },
+    "address": {
+      "type": "object",
+      "description": "Address details from the document",
+      "properties": {
+        "full_address": {
+          "type": "string",
+          "description": "Complete address as printed"
+        },
+        "address_line_1": {
+          "type": "string",
+          "description": "First line (house number, street)"
+        },
+        "address_line_2": {
+          "type": "string",
+          "description": "Second line if present"
+        },
+        "city": {
+          "type": "string",
+          "description": "City or town"
+        },
+        "state_province": {
+          "type": "string",
+          "description": "State, province, or county"
+        },
+        "postal_code": {
+          "type": "string",
+          "description": "ZIP or postal code"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country name"
+        },
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code"
+        }
+      }
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date on document in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "statement_period": {
+      "type": "object",
+      "description": "Statement period if applicable",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period start date in ISO 8601 format"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period end date in ISO 8601 format"
+        }
+      }
+    },
+    "amount": {
+      "type": "object",
+      "description": "Amount information if shown",
+      "properties": {
+        "total": {
+          "type": "string",
+          "description": "Total amount as string"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 currency code (USD, EUR, GBP, etc.)"
+        }
+      }
+    },
+    "validity_assessment": {
+      "type": "object",
+      "description": "Assessment of document validity for proof of address",
+      "properties": {
+        "is_valid_poa": {
+          "type": "boolean",
+          "description": "Whether the document is valid as proof of address"
+        },
+        "document_age_days": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Calculated age of the document in days"
+        },
+        "within_90_days": {
+          "type": "boolean",
+          "description": "Whether document is within 90-day validity window"
+        },
+        "within_6_months": {
+          "type": "boolean",
+          "description": "Whether document is within 6-month validity window"
+        },
+        "address_complete": {
+          "type": "boolean",
+          "description": "Whether the address is complete including postal code"
+        },
+        "name_present": {
+          "type": "boolean",
+          "description": "Whether a full name is present on the document"
+        },
+        "date_present": {
+          "type": "boolean",
+          "description": "Whether a date is present on the document"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of any validity issues identified"
+        }
+      }
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Extraction confidence score (0.0-1.0)"
+    }
+  }
+}

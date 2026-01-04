@@ -1,0 +1,350 @@
+EMPLOYMENT AGREEMENT
+(Contractor Conversion - Part-Time to Full-Time Transition)
+
+This Employment Agreement ("Agreement") is made and entered into as of July 1, 2025 ("Effective Date"), by and between:
+
+EMPLOYER:
+VELOCITY LABS, INC.
+A Delaware corporation
+2200 Innovation Parkway, Suite 500
+Austin, TX 78759
+("Company" or "Employer")
+
+AND
+
+EMPLOYEE:
+DAVID PARK
+3847 Riverside Drive, Apt 1402
+Austin, TX 78704
+("Employee")
+
+RECITALS
+
+WHEREAS, Employee has been providing services to Company as an independent contractor since January 15, 2024, pursuant to an Independent Contractor Agreement dated January 10, 2024 (the "Prior Agreement");
+
+WHEREAS, Company has determined that the nature of Employee's role, level of integration with Company operations, and the parties' mutual desire for a long-term relationship warrant conversion to employee status;
+
+WHEREAS, Employee desires to transition from contractor to employee status and initially commence employment on a part-time basis, with transition to full-time employment after a defined period;
+
+NOW, THEREFORE, in consideration of the mutual promises herein, the parties agree as follows:
+
+1. TERMINATION OF PRIOR AGREEMENT
+
+1.1 Prior Agreement Superseded. The Prior Agreement between the parties dated January 10, 2024, is hereby terminated as of the Effective Date and superseded in its entirety by this Agreement.
+
+1.2 Settlement of Prior Amounts. All amounts due under the Prior Agreement through June 30, 2025, have been or will be paid in full. Employee acknowledges receipt of final contractor payment of $47,500.00 for services rendered in June 2025.
+
+1.3 No Prior Claims. Employee releases and waives any claims arising from contractor classification during the Prior Agreement period, including claims for employee benefits, overtime, or misclassification.
+
+2. POSITION AND DUTIES
+
+2.1 Title. Employee is hereby employed as Director of Engineering Partnerships, with dual reporting to the Chief Technology Officer (Dr. Amanda Richards) and the VP of Business Development (Robert Torres).
+
+2.2 Department. Engineering Partnerships, within the Technology Division.
+
+2.3 Location. Company headquarters in Austin, Texas. This position is designated as Hybrid, with a requirement to be on-site a minimum of two (2) days per week, with flexibility on specific days.
+
+2.4 Start Date. Employment commences on July 1, 2025.
+
+2.5 Employment Type and Transition Schedule.
+(a) Phase 1 - Part-Time: July 1, 2025 through September 30, 2025 (3 months)
+    - Twenty-four (24) hours per week
+    - Three (3) days per week, mutually agreed schedule
+    - Compensation prorated accordingly
+
+(b) Phase 2 - Transition: October 1, 2025 through December 31, 2025 (3 months)
+    - Thirty-two (32) hours per week
+    - Four (4) days per week
+    - Compensation adjusted per Section 3.3
+
+(c) Phase 3 - Full-Time: January 1, 2026 and thereafter
+    - Forty (40) hours per week standard schedule
+    - Full compensation and benefits as specified herein
+
+2.6 Exempt Status. Employee is classified as Exempt under the Fair Labor Standards Act and applicable Texas state law, based on the executive and administrative exemptions.
+
+2.7 Duties. Employee's duties include but are not limited to:
+(a) Leading technical partnership evaluations and integrations
+(b) Managing relationships with technology partners and vendors
+(c) Overseeing engineering collaboration projects with external parties
+(d) Contributing to product roadmap decisions involving partner technologies
+(e) Building and managing the engineering partnerships team (upon full-time transition)
+(f) Such other duties as may be assigned consistent with the role
+
+2.8 Transition of Contractor Work. Employee shall complete the transition of ongoing contractor projects according to the Transition Plan attached as Exhibit A, including:
+(a) Documentation of all work in progress
+(b) Knowledge transfer to assigned team members
+(c) Close-out of contractor deliverables by August 31, 2025
+
+3. COMPENSATION
+
+3.1 Base Salary (Full-Time Rate). Employee's annualized base salary upon achieving full-time status shall be One Hundred Ninety-Five Thousand Dollars ($195,000.00), payable in accordance with Company's standard payroll schedule (bi-weekly, 26 pay periods).
+
+3.2 Part-Time Compensation (Phase 1). During Phase 1:
+(a) Base Rate: $93.75 per hour (equivalent to $195,000 annual / 2,080 hours)
+(b) Weekly Target: 24 hours
+(c) Monthly Estimate: $9,000.00 (based on 24 hours/week average)
+(d) Annual Prorated: $117,000.00
+
+3.3 Transition Compensation (Phase 2). During Phase 2:
+(a) Weekly Target: 32 hours
+(b) Monthly Estimate: $12,000.00 (based on 32 hours/week average)
+(c) Annual Prorated: $156,000.00
+
+3.4 Pay Frequency. Bi-weekly (26 pay periods per year for full-time). Part-time periods paid bi-weekly based on hours worked.
+
+3.5 Compensation Review. Compensation will be reviewed annually as part of Company's performance review cycle, typically in March, with adjustments effective April 1.
+
+4. BONUS
+
+4.1 Annual Bonus Target. Upon achieving full-time status, Employee is eligible for an annual performance bonus:
+(a) Target Bonus: 20% of base salary ($39,000 at target)
+(b) Maximum Bonus: 30% of base salary ($58,500 at maximum performance)
+
+4.2 Bonus Plan. Company Executive Bonus Plan, subject to Company and individual performance metrics established annually.
+
+4.3 Discretionary. Bonus amounts are discretionary and not guaranteed. Actual payout depends on:
+(a) Company financial performance (50% weighting)
+(b) Individual performance objectives (50% weighting)
+
+4.4 Payment Timing. Bonuses are paid in Q1 following the performance year, typically by March 15.
+
+4.5 2025 Prorated Bonus. For calendar year 2025, Employee's bonus will be prorated based on:
+(a) Effective employment start date
+(b) Full-time equivalent hours worked
+(c) Actual proration formula: (Total hours worked / 2,080) x Target Bonus
+
+4.6 Contractor Transition Bonus. In recognition of seamless transition from contractor status, Employee shall receive a one-time transition bonus of $15,000.00, payable within thirty (30) days of the Effective Date. This bonus is not subject to clawback.
+
+5. EQUITY
+
+5.1 Initial Grant. Subject to Board of Directors approval, Employee will receive:
+(a) Grant Type: Incentive Stock Options (ISOs) to the extent permitted, with the balance as Non-Qualified Stock Options (NSOs)
+(b) Number of Shares: Options to purchase 25,000 shares of Common Stock
+(c) Exercise Price: Fair market value on grant date, to be determined by Board
+
+5.2 Vesting Schedule.
+(a) Four (4) year vesting with one (1) year cliff
+(b) Twenty-five percent (25%) vests on the first anniversary of Employment Start Date (July 1, 2026)
+(c) Remaining seventy-five percent (75%) vests monthly over the following thirty-six (36) months
+(d) Vesting is based on continuous employment through each vesting date
+
+5.3 Vesting Start Date. July 1, 2025 (Employment Start Date).
+
+5.4 Plan Reference. Velocity Labs, Inc. 2023 Equity Incentive Plan, as amended.
+
+5.5 Acceleration.
+(a) Single Trigger: Not applicable.
+(b) Double Trigger: In the event of a Change of Control followed by termination without Cause or resignation for Good Reason within twelve (12) months, one hundred percent (100%) of unvested options shall accelerate.
+
+5.6 Contractor Equity Recognition. Employee acknowledges that no equity was granted during the contractor period, and Employee waives any claim to equity consideration for services rendered prior to the Effective Date.
+
+6. BENEFITS
+
+6.1 Eligibility. Employee becomes eligible for benefits as follows:
+(a) During Part-Time Phase: Limited benefits per Section 6.2
+(b) Upon Full-Time Status: Full benefits per Section 6.3
+
+6.2 Part-Time Benefits (Phases 1 and 2).
+(a) 401(k) participation eligible (no employer match until full-time)
+(b) Employee Assistance Program (EAP) access
+(c) Professional development budget: $1,250 (prorated from full-time $2,500)
+(d) Company laptop and equipment
+(e) Health insurance: Not eligible during part-time phases (Employee may continue personal coverage or COBRA from prior employer)
+
+6.3 Full-Time Benefits (Phase 3 and beyond).
+
+Health Insurance:
+(a) Medical: Company covers 85% of employee premium, 60% of dependent premium
+(b) Dental: Company covers 80% of employee and dependent premiums
+(c) Vision: Company covers 100% of employee premium, 50% of dependent premium
+(d) Effective Date: First day of month following 30 days of full-time employment (February 1, 2026)
+
+Life Insurance: Company-provided coverage of 2x annual salary (up to $400,000), plus optional supplemental coverage.
+
+Disability:
+(a) Short-term disability: 60% of salary for up to 12 weeks
+(b) Long-term disability: 60% of salary after STD exhaustion
+
+401(k):
+(a) Eligibility: Immediate upon full-time transition
+(b) Company Match: 50% of employee contributions up to 6% of salary (maximum 3% employer contribution)
+(c) Vesting: Employer match vests 100% after one (1) year of service
+
+6.4 Paid Time Off.
+(a) Part-Time Phases: Prorated based on hours worked
+(b) Full-Time:
+    - Vacation: 20 days per year (accrued bi-weekly)
+    - Sick Leave: 10 days per year
+    - Personal Days: 3 days per year
+    - Company Holidays: 10 paid holidays plus office closure between Christmas and New Year
+    - Unlimited PTO: Not applicable
+
+6.5 Other Benefits.
+(a) Remote work stipend: $100/month for home office expenses
+(b) Gym/wellness reimbursement: $75/month
+(c) Commuter benefits: Pre-tax up to IRS limits
+(d) Parental leave: 12 weeks paid for all new parents (after 1 year of service)
+(e) Sabbatical: 4 weeks paid after 5 years of service
+
+7. TERM OF EMPLOYMENT
+
+7.1 At-Will Employment. Employee's employment is "at-will," meaning either Employee or Company may terminate the employment relationship at any time, for any reason or no reason, with or without cause, subject to the notice and severance provisions below.
+
+7.2 Not Fixed Term. This Agreement does not create a fixed-term employment relationship.
+
+8. TERMINATION
+
+8.1 Termination by Employer for Cause.
+(a) Company may terminate Employee immediately for Cause without notice.
+(b) "Cause" means:
+    (i) Material breach of this Agreement or Company policies;
+    (ii) Conviction of or plea of guilty/nolo contendere to a felony or crime of moral turpitude;
+    (iii) Gross negligence or willful misconduct;
+    (iv) Fraud, embezzlement, or dishonesty affecting Company;
+    (v) Failure to perform duties after written notice and fifteen (15) day cure period;
+    (vi) Violation of confidentiality, non-solicitation, or IP assignment obligations.
+
+8.2 Termination by Employer Without Cause.
+(a) Company may terminate Employee without Cause upon thirty (30) days' written notice, or pay in lieu of notice.
+(b) Severance: If terminated without Cause after achieving full-time status (Phase 3), Employee shall receive:
+    - Four (4) months of base salary continuation
+    - Four (4) months of COBRA premium subsidy
+    - Prorated bonus for year of termination (paid at target level)
+    - Three (3) months accelerated vesting of unvested equity
+(c) Part-Time Termination: If terminated without Cause during Phases 1 or 2, Employee receives two (2) weeks of pay at then-current rate.
+
+8.3 Resignation by Employee.
+(a) Notice Period: Employee shall provide at least thirty (30) days' written notice of resignation.
+(b) Upon resignation, Employee receives accrued but unpaid salary and unused vacation only.
+(c) No severance for voluntary resignation.
+
+8.4 Good Reason Resignation.
+(a) Employee may resign for Good Reason upon thirty (30) days' notice if not cured by Company.
+(b) "Good Reason" means, without Employee's consent:
+    (i) Material diminution in duties, title, or reporting relationship;
+    (ii) Reduction in base salary of more than 10%;
+    (iii) Required relocation of more than 50 miles from current office location;
+    (iv) Material breach of this Agreement by Company.
+(c) Cure Period: Company has fifteen (15) days to cure after notice.
+(d) If Company fails to cure, resignation for Good Reason treated as termination without Cause for severance purposes.
+
+8.5 Severance Conditions.
+(a) Severance is contingent upon Employee signing a Separation Agreement and General Release.
+(b) Release must be executed within forty-five (45) days of termination.
+(c) Seven (7) day revocation period applies under ADEA.
+
+9. RESTRICTIVE COVENANTS
+
+9.1 Non-Compete.
+(a) Present: No non-compete restriction applies, consistent with Texas law limiting enforcement.
+(b) Employee acknowledges awareness of FTC guidance on non-compete agreements.
+
+9.2 Non-Solicitation of Employees.
+(a) Duration: Twelve (12) months following termination.
+(b) Scope: Employee shall not solicit, recruit, or hire any Company employee with whom Employee worked or had supervisory responsibility.
+(c) Passive Responses: Responding to unsolicited inquiries does not violate this provision.
+
+9.3 Non-Solicitation of Customers.
+(a) Duration: Twelve (12) months following termination.
+(b) Scope: Employee shall not solicit business from customers or partners with whom Employee had material contact during employment, for services competitive to Company's offerings.
+
+9.4 Non-Disparagement.
+(a) Mutual: Both parties agree not to make disparaging statements about the other.
+(b) Exceptions: Truthful statements in legal proceedings or to regulatory agencies are not violations.
+
+9.5 Confidentiality.
+(a) Present: Yes, perpetual for trade secrets.
+(b) Duration: Five (5) years for non-trade-secret confidential information.
+(c) Scope: All non-public business, technical, financial, and strategic information.
+
+9.6 Contractor Period Information. Confidentiality obligations extend to information learned during the contractor engagement period.
+
+10. INTELLECTUAL PROPERTY
+
+10.1 Invention Assignment. Employee agrees to assign to Company all inventions, ideas, improvements, and works of authorship created during employment that:
+(a) Relate to Company's current or anticipated business;
+(b) Are developed using Company resources; or
+(c) Result from work performed for Company.
+
+10.2 Work for Hire. Works of authorship created in scope of employment are "works made for hire" under U.S. copyright law and owned by Company.
+
+10.3 Prior Inventions. Employee has disclosed on Exhibit B all prior inventions that Employee wishes to exclude from this Agreement. If no exhibit is attached, Employee represents no such exclusions exist.
+
+10.4 Contractor Work Product. Work product created during the contractor period was assigned to Company under the Prior Agreement. Employee confirms and ratifies such assignment.
+
+10.5 Disclosure Obligations. Employee shall promptly disclose all inventions created during employment and assist Company in obtaining intellectual property protection.
+
+10.6 Moral Rights. To the extent permitted by law, Employee waives moral rights in work product.
+
+11. OTHER PROVISIONS
+
+11.1 Arbitration.
+(a) Applicable: Yes
+(b) Arbitration Rules: JAMS Employment Arbitration Rules
+(c) Location: Austin, Texas
+(d) Individual Proceedings Only: Employee waives right to participate in class or collective actions.
+
+11.2 Class Action Waiver. Yes, included in arbitration agreement.
+
+11.3 Governing Law. Laws of the State of Texas.
+
+11.4 Entire Agreement. This Agreement, together with Exhibits, supersedes all prior agreements, including the Prior Agreement and any oral understandings.
+
+11.5 Amendment. This Agreement may be amended only by written instrument signed by both parties.
+
+11.6 Withholding. Company may withhold from amounts payable all required taxes and deductions.
+
+12. CHANGE OF CONTROL
+
+12.1 Applicable. Yes.
+
+12.2 Change of Control Definition. "Change of Control" means:
+(a) Acquisition of more than 50% of Company voting securities;
+(b) Sale of substantially all Company assets;
+(c) Merger or consolidation where Company shareholders own less than 50% of surviving entity;
+(d) Complete liquidation of Company.
+
+12.3 Acceleration. Double-trigger acceleration per Section 5.5.
+
+12.4 Severance Enhancement. If Employee is terminated without Cause or resigns for Good Reason within twelve (12) months of a Change of Control:
+(a) Severance increases from four (4) months to six (6) months salary continuation
+(b) COBRA subsidy increases from four (4) to six (6) months
+(c) Full acceleration of all unvested equity
+
+13. SIGNATURES
+
+This Agreement is executed as of the Effective Date.
+
+VELOCITY LABS, INC.
+
+By: _____________________________
+Name: Dr. Amanda Richards
+Title: Chief Technology Officer
+Date: July 1, 2025
+
+EMPLOYEE
+
+_____________________________
+David Park
+Date: July 1, 2025
+
+ACCEPTANCE
+
+I accept employment on the terms set forth in this Agreement. I understand that my employment is at-will and that this Agreement supersedes all prior agreements.
+
+_____________________________
+David Park
+Date: July 1, 2025
+
+Anticipated Start Date: July 1, 2025
+
+
+EXHIBIT A - TRANSITION PLAN
+[Contractor project handoff schedule and deliverables]
+
+EXHIBIT B - PRIOR INVENTIONS
+[List of excluded prior inventions, if any]
+
+EXHIBIT C - CONFIDENTIALITY, INVENTION ASSIGNMENT, AND NON-SOLICITATION AGREEMENT
+[Detailed CIIA terms]

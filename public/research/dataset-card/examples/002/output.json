@@ -1,0 +1,22 @@
+{
+  "dataset_name": "Financial News Sentiment",
+  "size": "50,000 articles",
+  "time_period": "2020-2024",
+  "language": "English",
+  "domain": [
+    "Financial news",
+    "stock market analysis"
+  ],
+  "annotations": [
+    "Sentiment labels (positive, negative, neutral)",
+    "Entity mentions",
+    "Stock symbols"
+  ],
+  "quality": "Human-annotated, Inter-annotator agreement: 85%",
+  "limitations": [
+    "English-only",
+    "US market focus",
+    "Limited to major news outlets"
+  ],
+  "document_type": "dataset_metadata"
+}

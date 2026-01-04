@@ -1,0 +1,154 @@
+===============================================================================
+             COVID-19 VACCINATION RECORD CARD
+                 U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES
+               CENTERS FOR DISEASE CONTROL AND PREVENTION
+===============================================================================
+
+PATIENT INFORMATION
+-------------------
+Last Name: CHEN
+First Name: SARAH
+Middle Initial: L
+Date of Birth: 06/28/1992
+Patient Number: CDC-VAX-2021-445566
+
+===============================================================================
+
+                    COVID-19 VACCINATION RECORD
+
+-------------------------------------------------------------------------------
+| VACCINE        | PRODUCT NAME/        | DATE       | HEALTHCARE         |
+|                | MANUFACTURER         | MM/DD/YYYY | PROFESSIONAL       |
+|                |                      |            | OR CLINIC SITE     |
+-------------------------------------------------------------------------------
+
+1st DOSE
+COVID-19
+
+Product Name: Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)
+Manufacturer: Pfizer Inc.
+Lot Number: EL9262
+Date: 04/15/2021
+Site: Right Deltoid
+Route: IM
+Dose: 0.3 mL
+
+Healthcare Professional/Clinic Site:
+Memorial Hospital Mass Vaccination Site
+Dr. James Wilson, MD
+500 Medical Center Drive
+San Francisco, CA 94102
+NPI: 1234567890
+
+-------------------------------------------------------------------------------
+
+2nd DOSE
+COVID-19
+
+Product Name: Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)
+Manufacturer: Pfizer Inc.
+Lot Number: ER8732
+Date: 05/06/2021
+Site: Left Deltoid
+Route: IM
+Dose: 0.3 mL
+
+Healthcare Professional/Clinic Site:
+Memorial Hospital Mass Vaccination Site
+RN Patricia Adams
+500 Medical Center Drive
+San Francisco, CA 94102
+NPI: 1234567890
+
+-------------------------------------------------------------------------------
+
+1st BOOSTER (3rd Dose)
+COVID-19
+
+Product Name: Comirnaty (Pfizer-BioNTech COVID-19 Vaccine)
+Manufacturer: Pfizer Inc.
+Lot Number: FF8833
+Date: 11/20/2021
+Site: Right Deltoid
+Route: IM
+Dose: 0.3 mL
+
+Healthcare Professional/Clinic Site:
+Walgreens Pharmacy #9876
+Pharmacist: Michael Chang, PharmD
+2100 Market Street
+San Francisco, CA 94114
+NPI: 0987654321
+
+-------------------------------------------------------------------------------
+
+BIVALENT BOOSTER (4th Dose)
+COVID-19
+
+Product Name: Pfizer-BioNTech COVID-19 Vaccine, Bivalent
+             (Original and Omicron BA.4/BA.5)
+Manufacturer: Pfizer Inc.
+Lot Number: GJ5678
+Date: 10/05/2022
+Site: Left Deltoid
+Route: IM
+Dose: 0.3 mL
+
+Healthcare Professional/Clinic Site:
+CVS Pharmacy #1234
+Pharmacist: Linda Martinez, PharmD
+789 Castro Street
+San Francisco, CA 94114
+NPI: 1122334455
+
+-------------------------------------------------------------------------------
+
+2023-2024 UPDATED COVID-19 VACCINE (5th Dose)
+COVID-19
+
+Product Name: Pfizer-BioNTech COVID-19 Vaccine (2023-2024 Formula)
+             (Monovalent XBB.1.5)
+Manufacturer: Pfizer Inc.
+Lot Number: HK9012
+Date: 09/28/2023
+Site: Right Deltoid
+Route: IM
+Dose: 0.3 mL
+
+Healthcare Professional/Clinic Site:
+UCSF Medical Center
+Nurse: Robert Kim, RN
+505 Parnassus Ave
+San Francisco, CA 94143
+NPI: 5566778899
+
+===============================================================================
+
+                        ADDITIONAL INFORMATION
+
+CVX Code: 207 (Primary Series), 300 (Bivalent), 308 (2023-2024 Formula)
+NDC: 59267-1000-1 (Primary/Booster), 59267-1055-1 (Bivalent)
+
+PRIMARY SERIES STATUS: COMPLETE (2 doses)
+TOTAL BOOSTERS RECEIVED: 3
+MOST RECENT VACCINATION: 09/28/2023
+
+===============================================================================
+
+                     SMART HEALTH CARD INFORMATION
+
+Issuer: State of California
+Issue Date: 09/28/2023
+FHIR Bundle Type: Collection
+Verification URL: https://myvaccinerecord.cdph.ca.gov/verify
+
+[QR CODE PLACEHOLDER]
+
+===============================================================================
+
+IMPORTANT: Keep this record card. You may need it for future reference.
+
+This vaccine has been authorized for emergency use by FDA under an EUA.
+For more information, visit: www.cdc.gov/coronavirus
+
+===============================================================================

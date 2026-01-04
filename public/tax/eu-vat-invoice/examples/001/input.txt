@@ -1,0 +1,67 @@
+FACTURE / INVOICE
+No: FR-2024-00892
+Date: 22 March 2024
+Date de livraison / Supply date: 18 March 2024
+
+FOURNISSEUR / SUPPLIER:
+Dupont Technologies SARL
+42 Rue de la République
+69002 Lyon
+France
+TVA / VAT: FR12345678901
+SIRET: 123 456 789 00012
+Contact: comptabilite@dupont-tech.fr
+
+CLIENT / CUSTOMER:
+Innovazione Software S.r.l.
+Via Roma 156
+20121 Milano
+Italy
+P.IVA / VAT: IT12345678901
+Riferimento ordine / PO: PO-2024-IT-0456
+
+DÉTAILS / LINE ITEMS:
+--------------------------------------------------------------------------------
+Description                          Qty    Unit    Prix/Unit    Montant HT
+--------------------------------------------------------------------------------
+Enterprise Software License          5      pcs     EUR 2,500.00  EUR 12,500.00
+  - Annual subscription
+  - Multi-user license
+
+Professional Services                24     hrs     EUR 175.00    EUR 4,200.00
+  - Installation and configuration
+  - User training
+
+Technical Support Package            1      unit    EUR 3,000.00  EUR 3,000.00
+  - 12 months premium support
+  - 24/7 hotline access
+--------------------------------------------------------------------------------
+
+RÉCAPITULATIF TVA / VAT SUMMARY:
+--------------------------------------------------------------------------------
+Taux TVA / VAT Rate    Base HT / Net        TVA / VAT
+--------------------------------------------------------------------------------
+0% (Livraison IC)      EUR 19,700.00        EUR 0.00
+--------------------------------------------------------------------------------
+
+TOTAUX / TOTALS:
+--------------------------------------------------------------------------------
+Sous-total HT / Subtotal (excl. VAT):      EUR 19,700.00
+TVA totale / Total VAT:                     EUR 0.00
+Total TTC / Total (incl. VAT):              EUR 19,700.00
+--------------------------------------------------------------------------------
+
+Livraison intracommunautaire exonérée de TVA
+Article 138 de la Directive 2006/112/CE
+
+Intra-community supply exempt from VAT
+Article 138 of VAT Directive 2006/112/EC
+
+INFORMATIONS DE PAIEMENT / PAYMENT DETAILS:
+Conditions: 30 jours net / 30 days net
+Échéance / Due date: 21 April 2024
+IBAN: FR76 3000 4000 0500 0012 3456 789
+BIC: BNPAFRPP
+Référence: FR-2024-00892-IT
+
+Merci pour votre confiance / Thank you for your business

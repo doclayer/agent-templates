@@ -1,0 +1,265 @@
+UNIFORM RESIDENTIAL APPRAISAL REPORT
+Fannie Mae Form 1004
+
+═══════════════════════════════════════════════════════════════════════════════
+FILE INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+File No.: 2024-APR-01456
+Lender/Client File No.: PCM-2024-REFI-0892
+Property Address: 3421 Mountain View Terrace
+City: Denver  State: CO  Zip Code: 80205
+County: Denver
+Legal Description: Lot 8, Block 2, Highland Park Addition
+Assessor's Parcel No.: 02-056-78-001
+Tax Year: 2023  R.E. Taxes: $4,250.00
+Neighborhood Name: Highland
+Map Reference: 02-056  Census Tract: 0035.01
+
+═══════════════════════════════════════════════════════════════════════════════
+BORROWER/CLIENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Borrower: Jennifer Lynn Martinez
+Owner of Public Record: Jennifer Lynn Martinez
+Lender/Client: Mountain West Credit Union
+Address: 1500 17th Street, Suite 200, Denver, CO 80202
+
+═══════════════════════════════════════════════════════════════════════════════
+ASSIGNMENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Property Rights Appraised: [X] Fee Simple  [ ] Leasehold  [ ] Other
+Assignment Type: [ ] Purchase Transaction  [X] Refinance Transaction  [ ] Other
+
+Is the subject property currently offered for sale or has it been offered
+for sale in the twelve months prior to the effective date of this appraisal?
+[ ] Yes  [X] No
+
+Contract Price: N/A (Refinance)
+Is there any financial assistance (loan charges, sale concessions, gift or
+downpayment assistance, etc.) to be paid by any party on behalf of the
+borrower? [ ] Yes  [X] No
+
+Prior Sale History (3 years):
+Sold 04/15/2021 for $385,000 - Arm's length transaction
+
+═══════════════════════════════════════════════════════════════════════════════
+NEIGHBORHOOD DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+Location: [X] Urban  [ ] Suburban  [ ] Rural
+Built-Up: [X] Over 75%  [ ] 25-75%  [ ] Under 25%
+Growth: [X] Rapid  [ ] Stable  [ ] Slow
+Property Values: [X] Increasing  [ ] Stable  [ ] Declining
+Demand/Supply: [X] Shortage  [ ] In Balance  [ ] Over Supply
+Marketing Time: [X] Under 3 Mths  [ ] 3-6 Mths  [ ] Over 6 Mths
+
+One-Unit Housing Trends:
+                    Low         High        Predominant
+Price:              $450,000    $850,000    $550,000 - $700,000
+Age:                85 yrs      130 yrs     100 - 115 yrs
+
+Present Land Use:
+One-Unit: 70%  2-4 Unit: 15%  Multi-Family: 5%  Commercial: 8%  Other: 2%
+
+Neighborhood Boundaries: North: 38th Avenue; South: 32nd Avenue;
+East: Zuni Street; West: Federal Boulevard
+
+Neighborhood Description: Highland is a highly desirable urban neighborhood
+featuring a mix of renovated Victorian-era homes and modern infill construction.
+The area has experienced significant appreciation due to walkability, proximity
+to downtown Denver, and quality restaurants/retail. Properties sell quickly
+and often above asking price. Limited inventory contributes to upward price
+pressure.
+
+═══════════════════════════════════════════════════════════════════════════════
+SITE DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+Dimensions: 50 x 125
+Area: 6,250 Sq. Ft. (0.14 Acres)
+Shape: Rectangular
+View: [X] Residential  [ ] Water  [ ] Park  [X] Mountain (Partial)
+Specific Zoning Classification: U-SU-B1 (Urban Single-Unit B1)
+Zoning Description: Urban single-unit residential, minimum lot 6,000 SF
+Zoning Compliance: [X] Legal  [ ] Legal Nonconforming  [ ] Illegal
+
+Utilities:
+Public - Electricity: [X]  Gas: [X]  Water: [X]  Sanitary Sewer: [X]
+
+Off-site Improvements:
+Street: [X] Public  [ ] Private
+Surface: [X] Asphalt  [ ] Concrete  [ ] Gravel
+Alley: [X] Public - Concrete
+
+FEMA Special Flood Hazard Area: [ ] Yes  [X] No
+FEMA Flood Zone: X
+FEMA Map No.: 08031C0447G  FEMA Map Date: 12/17/2020
+
+═══════════════════════════════════════════════════════════════════════════════
+IMPROVEMENTS DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+General Description:
+Units: 1  Stories: 2  Type: [X] Det.  [ ] Att.  [ ] S-Det./End Unit
+Design (Style): Victorian/Queen Anne
+Existing: [X]  Proposed: [ ]  Under Construction: [ ]
+Year Built: 1905  Effective Age: 25 years (Extensively renovated 2019)
+
+Foundation:
+[ ] Full Basement  [X] Partial Basement  [ ] Crawl Space  [ ] Slab
+[ ] Concrete Block  [X] Stone/Brick
+Basement Area: 650 Sq. Ft.  Basement Finish: 100%
+Finished Basement Sq. Ft.: 650 (Laundry, Storage, Mechanical)
+Outside Entry/Exit: [ ] Yes  [X] No  Sump Pump: [X] Yes  [ ] No
+Evidence of Dampness: [ ] Yes  [X] No  Settlement: [ ] Yes  [X] No
+
+Exterior Description:
+Foundation Walls: Stone/Brick
+Exterior Walls: Wood Clapboard (Restored)
+Roof Surface: Architectural Shingles
+Gutters & Downspouts: Copper
+Window Type: Wood Double-Hung (Restored/Replica)
+Storm Sash/Insulated: Insulated Glass Inserts
+
+Interior Description:
+Floors: Refinished Hardwood/Tile
+Walls: Plaster (Restored)
+Trim/Finish: Original Wood Trim (Restored)
+Bath Floor: Tile
+Bath Wainscot: Subway Tile
+
+Heating/Cooling:
+Fuel: Natural Gas
+Type: High-Efficiency Boiler/Radiators
+Central Air Conditioning: [X] Yes (Mini-Split System)
+
+Amenities:
+Fireplace(s) #: 2 (1 Gas, 1 Decorative)
+Patio/Deck: Rear Deck, Front Porch (Covered)
+Pool: [ ] Yes  [X] No
+Fence: Ornamental Iron (Front), Wood Privacy (Rear)
+
+Car Storage:
+[X] Garage  [ ] Carport  [ ] None
+Type: [ ] Attached  [X] Detached  [ ] Built-In
+Cars: 2 (Detached garage accessed from alley)
+
+Recent Updates (2019):
+- Complete kitchen renovation with custom cabinetry
+- Master bathroom addition on second floor
+- HVAC upgrade (high-efficiency boiler, mini-splits)
+- Electrical panel upgrade to 200 amp
+- Plumbing updates throughout
+- Restored original hardwood floors
+- New roof (2020)
+
+═══════════════════════════════════════════════════════════════════════════════
+ROOM COUNT / GROSS LIVING AREA
+═══════════════════════════════════════════════════════════════════════════════
+
+                        Rooms   Bedrooms   Baths
+Above Grade:              7         3        2.0
+Below Grade:              0         0        0.0
+
+Gross Living Area (Above Grade): 1,875 Sq. Ft.
+Source: County Records, Verified by Appraiser Measurement
+
+Below Grade:
+Basement Sq. Ft.: 650
+Finished Sq. Ft.: 650 (Not included in GLA - ceiling height < 7')
+
+═══════════════════════════════════════════════════════════════════════════════
+SALES COMPARISON APPROACH
+═══════════════════════════════════════════════════════════════════════════════
+
+                        SUBJECT         COMPARABLE 1       COMPARABLE 2       COMPARABLE 3
+Address                 3421 Mountain   3256 Vallejo       2945 W 34th        3512 Osage
+                        View Terrace    Street             Avenue             Street
+Proximity to Subject    N/A             0.4 miles          0.6 miles          0.2 miles
+Sale Price              N/A             $625,000           $590,000           $675,000
+Sale Price/GLA          N/A             $329.11            $322.40            $346.15
+Data Source             Inspection      MLS #23456789      MLS #23456790      MLS #23456791
+Verification Source                     Closed Sale        Closed Sale        Closed Sale
+VALUE ADJUSTMENTS       Description     Description  +/- $ Description  +/- $ Description  +/- $
+Sale or Financing       N/A             Conv         0     Conv         0     Conv         0
+Concessions            N/A              None         0     $5,000     +5,000  None         0
+Date of Sale/Time       N/A             09/05/2024   0     08/20/2024   0     07/15/2024 +10,000
+Location               Highland         Highland     0     Highland     0     Highland     0
+Leasehold/Fee Simple   Fee Simple       Fee Simple   0     Fee Simple   0     Fee Simple   0
+Site                   6,250 SF         5,500 SF   +5,000  6,000 SF   +1,500  4,800 SF   +10,000
+View                   Res/Mtn(Part)    Residential+10,000 Residential+10,000 Res/Mtn     0
+Design (Style)         Victorian        Victorian    0     Craftsman  +5,000  Victorian    0
+Quality of Const.      Good+            Good         0     Good       +5,000  Good+        0
+Actual Age             119 yrs          112 yrs      0     108 yrs      0     115 yrs      0
+Condition              Good             Good         0     Average   +15,000  Good         0
+(Renovated)            (2019)           (2021)             (Partial)          (2020)
+Above Grade            7|3|2.0          6|3|2.0   +3,000   7|3|1.5   +5,000   7|3|2.0      0
+Room Count
+Gross Living Area      1,875 SF         1,900 SF   -2,500  1,830 SF   +4,500  1,950 SF   -7,500
+Basement & Finished    650/650          750/500   +5,000   600/400   +7,500   700/700   -1,500
+Rooms Below Grade
+Functional Utility     Good             Good         0     Good         0     Good         0
+Heating/Cooling        Boiler/Mini      FWA/CAC    +3,000  FWA/CAC    +3,000  Boiler/Mini  0
+Energy Efficient Items Above Avg        Average    +5,000  Average    +5,000  Above Avg    0
+Garage/Carport         2-Car Det.       1-Car Det.+10,000  2-Car Det.   0     2-Car Det.   0
+Porch/Patio/Deck       Porch/Deck       Porch/Patio  0     Deck Only  +3,000  Porch/Deck   0
+
+Net Adjustment (Total)                            +38,500             +69,500             +11,000
+Gross Adjustment (Total)                          +43,500             +74,500             +29,000
+Net Adj. %                                         6.2%               11.8%                1.6%
+Gross Adj. %                                       7.0%               12.6%                4.3%
+Adjusted Sale Price                               $663,500            $659,500            $686,000
+of Comparables
+
+═══════════════════════════════════════════════════════════════════════════════
+RECONCILIATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Indicated Value by Sales Comparison Approach: $670,000
+
+Indicated Value by Cost Approach: $655,000 (Site value + depreciated cost)
+
+Indicated Value by Income Approach: N/A (Owner-occupied; rental market data
+available but income approach not typical for SFR in this market)
+
+FINAL RECONCILIATION:
+The Sales Comparison Approach is given greatest weight as it best reflects
+the behavior of buyers and sellers in this active urban market. Comparable
+3 required the smallest adjustments and is most similar to the subject in
+terms of renovation quality and overall condition. Comparable 1 also provides
+strong support with modest adjustments. Comparable 2 required larger
+adjustments due to partial renovation status. The property has appreciated
+significantly since the 2021 purchase at $385,000 due to: (1) extensive
+renovations in 2019 adding substantial value, (2) general market appreciation
+in the Highland neighborhood, and (3) continued demand for renovated
+historic homes. The Cost Approach supports the value conclusion.
+
+This appraisal is made [X] "as is"
+
+OPINION OF MARKET VALUE: $670,000
+
+As of: 10/05/2024 (Effective Date)
+
+═══════════════════════════════════════════════════════════════════════════════
+APPRAISER CERTIFICATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Appraiser: Susan Chen, CG
+Company: Rocky Mountain Appraisal Group
+Address: 1700 Broadway, Suite 400, Denver, CO 80202
+Phone: (303) 555-7890
+Email: s.chen@rockymtnappraisal.com
+
+State Certification #: CG40012345
+State: CO
+Expiration Date: 06/30/2025
+
+Signature: Susan Chen
+Date of Signature: 10/08/2024
+
+Did appraiser inspect interior of subject property? [X] Yes  [ ] No
+Date of Inspection: 10/05/2024
+
+SUPERVISORY APPRAISER (if applicable): N/A

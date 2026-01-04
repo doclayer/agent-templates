@@ -1,0 +1,1 @@
+Example demonstrating extraction of tax identification and payee information from Form W-9. Captures name, address, SSN/EIN, and exemption status for contractor payments documentation.

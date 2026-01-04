@@ -1,0 +1,98 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of March 15, 2025, by and between:
+
+ACME Technologies Inc., a Delaware corporation with principal offices at 500 Innovation Drive, Suite 300, Austin, Texas 78701 ("Party A" or "ACME"),
+
+and
+
+GlobalData Solutions Ltd., a company incorporated in the United Kingdom with registered offices at 10 Finsbury Square, London EC2A 1AF ("Party B" or "GlobalData").
+
+RECITALS
+
+WHEREAS, the parties wish to explore a potential business relationship involving cloud computing infrastructure and data analytics services (the "Purpose"); and
+
+WHEREAS, in connection with the Purpose, each party may disclose to the other certain confidential and proprietary information;
+
+NOW, THEREFORE, in consideration of the mutual covenants set forth herein, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+"Confidential Information" means any non-public information disclosed by either party to the other, whether orally, in writing, or by inspection, including but not limited to:
+
+(a) Technical information: software code, algorithms, APIs, system architectures, and technical specifications;
+(b) Business information: business plans, financial data, customer lists, pricing strategies, and marketing plans;
+(c) Trade secrets and know-how;
+(d) Any other information marked as "Confidential" or reasonably understood to be confidential.
+
+For oral disclosures to be protected, the disclosing party must identify the information as confidential at the time of disclosure and provide a written summary within thirty (30) days.
+
+2. EXCLUSIONS
+
+Confidential Information does not include information that:
+(a) Is or becomes publicly available without breach of this Agreement;
+(b) Was known to the receiving party prior to disclosure, as evidenced by written records;
+(c) Is independently developed by the receiving party without use of Confidential Information;
+(d) Is rightfully received from a third party without restriction on disclosure;
+(e) Is required to be disclosed by law, provided the receiving party gives prompt notice.
+
+3. OBLIGATIONS
+
+Each receiving party shall:
+(a) Hold Confidential Information in strict confidence using the same degree of care as it uses to protect its own confidential information, but no less than reasonable care;
+(b) Not disclose Confidential Information to any third party without prior written consent;
+(c) Use Confidential Information solely for the Purpose;
+(d) Limit access to employees and contractors with a need to know who are bound by confidentiality obligations at least as protective as this Agreement.
+
+4. PERMITTED DISCLOSURES
+
+Confidential Information may be disclosed to:
+(a) Employees and contractors with a need to know;
+(b) Professional advisors (attorneys, accountants) under duty of confidentiality;
+(c) Affiliates subject to written confidentiality agreements.
+
+Prior written notice is required before disclosure to government authorities unless prohibited by law.
+
+5. TERM AND TERMINATION
+
+This Agreement shall remain in effect for three (3) years from the Effective Date. Either party may terminate with thirty (30) days written notice. The confidentiality obligations shall survive for five (5) years after termination. Trade secrets shall remain protected for as long as they qualify as trade secrets under applicable law.
+
+6. RETURN OF INFORMATION
+
+Upon termination or written request, each party shall promptly return or destroy all Confidential Information and provide written certification of destruction within fifteen (15) days. Each party may retain copies required for legal compliance or archived in backup systems, subject to continuing confidentiality obligations.
+
+7. NO LICENSE
+
+Nothing in this Agreement grants any license or right in the Confidential Information. All rights, title, and interest remain with the disclosing party.
+
+8. REMEDIES
+
+Each party acknowledges that breach may cause irreparable harm for which monetary damages are inadequate. The disclosing party shall be entitled to seek injunctive relief without posting bond. The prevailing party in any dispute shall be entitled to reasonable attorneys' fees.
+
+9. NON-SOLICITATION
+
+During the term and for one (1) year thereafter, neither party shall solicit for employment any employee of the other party with whom it had contact in connection with the Purpose.
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Delaware, without regard to conflicts of law principles. Any disputes shall be resolved in the state or federal courts located in Delaware. Both parties waive the right to a jury trial.
+
+11. GENERAL PROVISIONS
+
+This Agreement constitutes the entire agreement between the parties regarding confidentiality. Amendments must be in writing signed by both parties. Neither party may assign this Agreement without written consent. If any provision is unenforceable, the remaining provisions shall continue in effect.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+ACME TECHNOLOGIES INC.
+
+By: _______________________
+Name: Sarah Johnson
+Title: Chief Executive Officer
+Date: March 15, 2025
+
+GLOBALDATA SOLUTIONS LTD.
+
+By: _______________________
+Name: James Thompson
+Title: Managing Director
+Date: March 15, 2025

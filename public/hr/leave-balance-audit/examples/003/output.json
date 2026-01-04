@@ -1,0 +1,137 @@
+{
+  "employee_name": "Sarah Chen-Williams",
+  "employee_name_former": "Sarah Chen",
+  "name_change_date": "2025-06-15",
+  "name_change_reason": "Marriage",
+  "employee_id": "EMP-7234",
+  "department": "Legal",
+  "manager": null,
+  "manager_note": "Position Vacant - Interim: HR Director",
+  "hire_date": "2018-03-01",
+  "employment_status": "Full-Time (returning from extended leave)",
+  "leave_balances": {
+    "annual_leave": -8.5,
+    "sick_leave": 42,
+    "personal_leave": 0,
+    "fmla_leave": 0,
+    "parental_leave": 0
+  },
+  "total_balance": -8.5,
+  "balance_unit": "days",
+  "system_reported_balance": {
+    "annual_leave": 15,
+    "discrepancy_detected": true,
+    "discrepancy_amount": 23.5,
+    "discrepancy_reason": "Overlapping leave periods not correctly deducted during FMLA transition"
+  },
+  "fmla_status": {
+    "currently_protected": true,
+    "protection_end_date": "2026-02",
+    "weeks_used": 12,
+    "weeks_entitled": 12,
+    "exhausted_date": "2025-11-30",
+    "intermittent_fmla_requested": true
+  },
+  "parental_leave_status": {
+    "weeks_used": 12,
+    "weeks_entitled": 12,
+    "combined_with_fmla": true
+  },
+  "return_to_work_date": "2025-11-15",
+  "ada_accommodation": {
+    "request_pending": true,
+    "accommodation_type": "Modified schedule",
+    "response_deadline_days": 15
+  },
+  "audit_flags": {
+    "is_negative": true,
+    "exceeds_cap": false,
+    "no_leave_taken": false,
+    "high_pending": false,
+    "carryover_risk": false,
+    "discrepancy": true,
+    "fmla_protected": true,
+    "ada_pending": true,
+    "multi_state_issue": true,
+    "system_migration_issue": true,
+    "manager_transition_issue": true
+  },
+  "status": "FLAGGED - MULTIPLE ISSUES",
+  "flag_reasons": [
+    "Negative leave balance (-8.5 days)",
+    "System/manual discrepancy (23.5 day variance)",
+    "Employee in FMLA protected status",
+    "Pending ADA accommodation request",
+    "Multi-state relocation (TX to CA) with retroactive law applicability",
+    "System migration data quality issues",
+    "Manager vacancy affecting leave approvals"
+  ],
+  "multi_state_considerations": {
+    "previous_state": "TX",
+    "current_state": "CA",
+    "relocation_date": "2025-07",
+    "applicable_laws": ["California CFRA", "California PDL", "Federal FMLA"],
+    "note": "California laws may apply retroactively; legal review recommended"
+  },
+  "system_migration_notes": {
+    "legacy_system_period": "2018-2024",
+    "migration_date": "2025-10",
+    "data_quality_issues": [
+      "Historical leave records may be incomplete",
+      "Hours to days conversion (8:1) may have rounding errors"
+    ]
+  },
+  "leave_liability": {
+    "daily_rate": 538.46,
+    "negative_balance_amount": -4576.91,
+    "currency": "USD",
+    "legal_note": "Recovery may be restricted under FMLA regulations"
+  },
+  "recommended_actions": [
+    {
+      "priority": "IMMEDIATE",
+      "action": "Reconcile system balance with manual audit",
+      "variance": "23.5 days"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Review California CFRA entitlements for returning employee"
+    },
+    {
+      "priority": "REQUIRED",
+      "action": "Process ADA accommodation request",
+      "deadline_days": 15
+    },
+    {
+      "priority": "PENDING",
+      "action": "Complete name change across all HR systems"
+    },
+    {
+      "priority": "AUDIT",
+      "action": "Verify leave approvals during manager transition period"
+    }
+  ],
+  "report_date": "2025-12-20",
+  "report_period": "Q4 2025",
+  "report_id": "LBA-2025-Q4-7234",
+  "document_type": "leave_balance_audit_complex",
+  "compliance_requirements": [
+    "Federal FMLA",
+    "California CFRA",
+    "California PDL",
+    "ADA reasonable accommodation"
+  ],
+  "pii_handling_notes": [
+    "Contains employee name and ID",
+    "Contains salary information",
+    "Contains medical leave status (HIPAA considerations)",
+    "Contains ADA accommodation details (sensitive)",
+    "Subject to GDPR/CCPA if applicable"
+  ],
+  "extraction_confidence": 0.88,
+  "data_quality_notes": [
+    "Manager position vacant - interim assignment noted",
+    "Name change may cause record matching issues",
+    "System discrepancy requires manual reconciliation"
+  ]
+}

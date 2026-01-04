@@ -1,0 +1,99 @@
+LEAVE AUDIT SUMMARY
+Human Resources Department
+Audit Date: 2025-11-28
+
+═══════════════════════════════════════════════════════════════════
+EMPLOYEE DETAILS
+═══════════════════════════════════════════════════════════════════
+
+Name: Robert Thompson
+Employee Number: EMP-5193
+Department: Engineering - Platform Team
+Direct Manager: Lisa Park
+Start Date: 2023-02-01
+
+═══════════════════════════════════════════════════════════════════
+LEAVE BALANCE SUMMARY
+═══════════════════════════════════════════════════════════════════
+
+                          Current    Used YTD    Accrued YTD
+Annual Leave (PTO):       -4.5 days   22 days     15 days
+Sick Leave:                8 days      7 days     15 days
+Personal Days:             1 day       2 days      3 days
+Floating Holidays:         0 days      2 days      2 days
+
+Net Balance: 4.5 days (includes negative PTO offset by sick leave)
+
+BALANCE UNIT: Days
+
+═══════════════════════════════════════════════════════════════════
+ISSUE IDENTIFIED
+═══════════════════════════════════════════════════════════════════
+
+*** NEGATIVE BALANCE ALERT ***
+
+The employee's Annual Leave (PTO) balance is NEGATIVE (-4.5 days).
+
+Root Cause Analysis:
+- Employee took 7 days emergency family leave in October 2025
+- Leave advance was granted verbally but not formally approved
+- Manager authorization was obtained but HR paperwork incomplete
+- System shows unapproved leave advance
+
+Impact:
+- Current payroll deduction on hold pending resolution
+- Employee may owe company 4.5 days if not resolved
+
+═══════════════════════════════════════════════════════════════════
+PENDING LEAVE REQUESTS
+═══════════════════════════════════════════════════════════════════
+
+1. Holiday Leave Request
+   Start Date: 2025-12-23
+   End Date: 2025-12-27
+   Days Requested: 3 days
+   Type: Annual Leave
+   Status: APPROVED (Pending Balance Resolution)
+
+Total Pending: 3 days
+
+═══════════════════════════════════════════════════════════════════
+ACCRUAL SCHEDULE
+═══════════════════════════════════════════════════════════════════
+
+Accrual Rate: 1.25 days per month (2-5 years tenure)
+Pay Period: Bi-weekly
+Next Accrual Date: 2025-12-01
+Projected Balance by Dec 31: -2.0 days (after pending leave)
+
+═══════════════════════════════════════════════════════════════════
+CARRYOVER STATUS
+═══════════════════════════════════════════════════════════════════
+
+No carryover from 2024 (employee started Feb 2023, used all balance)
+
+═══════════════════════════════════════════════════════════════════
+AUDIT STATUS: ACTION_REQUIRED
+═══════════════════════════════════════════════════════════════════
+
+Flags Triggered:
+[X] NEGATIVE BALANCE - PTO balance is -4.5 days
+[X] HIGH PENDING - 3 days pending while balance negative
+[ ] EXCEEDS CAP - N/A
+[ ] NO LEAVE TAKEN - N/A
+[ ] CARRYOVER RISK - N/A
+[ ] DISCREPANCY - Under investigation
+
+Required Actions:
+1. Obtain formal manager approval for leave advance (Lisa Park)
+2. Process Leave Advance Form (HR-204) within 5 business days
+3. Update payroll system with approved advance
+4. Review December leave request feasibility
+
+Last Leave Taken: 2025-10-18
+
+HR Case Reference: HR-CASE-2025-1847
+Assigned To: Benefits Team
+Priority: HIGH
+
+Contact: hr-escalations@company.com

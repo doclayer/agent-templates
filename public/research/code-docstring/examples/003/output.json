@@ -1,0 +1,154 @@
+{
+  "name": "process_data",
+  "document_type": "python_function",
+  "purpose": "Unknown - placeholder docstring indicates incomplete documentation",
+  "purpose_inferred": "Processes data with conditional logic based on input types and configuration flags",
+  "confidence": "low",
+  "description": "Function with complex control flow that processes input data differently based on type and flags. Contains multiple code quality issues that make purpose unclear.",
+  "parameters": [
+    {
+      "name": "x",
+      "type": "int | float | list",
+      "type_note": "Ambiguous - function handles both scalar and list inputs differently",
+      "description": "Primary input value, compared against magic number 42 or iterated if list",
+      "required": true
+    },
+    {
+      "name": "y",
+      "type": "Unknown",
+      "description": "Secondary input, passed to undefined helper or multiplied by 2.5",
+      "required": true
+    },
+    {
+      "name": "z",
+      "type": "Unknown",
+      "default": "None",
+      "description": "Unused parameter - no references in function body",
+      "required": false,
+      "issue": "Dead parameter"
+    },
+    {
+      "name": "*args",
+      "type": "tuple",
+      "description": "Variadic positional arguments - unused in function body",
+      "required": false,
+      "issue": "Dead parameter"
+    },
+    {
+      "name": "flag1",
+      "type": "bool",
+      "default": "True",
+      "description": "Controls return type - if True, returns result directly",
+      "required": false
+    },
+    {
+      "name": "flag2",
+      "type": "bool",
+      "default": "False",
+      "description": "Controls return type - if True (and flag1 is False), returns None",
+      "required": false
+    },
+    {
+      "name": "**kwargs",
+      "type": "dict",
+      "description": "Arbitrary keyword arguments, expects 'a' and 'b' keys",
+      "required": false,
+      "expected_keys": ["a", "b"]
+    }
+  ],
+  "return_type": "int | float | None | dict",
+  "return_type_note": "Multiple return types based on flag values",
+  "return_description": "Returns numeric result, None, or dict depending on flag1, flag2, and 'a' kwarg",
+  "raises": [
+    {
+      "exception": "ValueError",
+      "condition": "When flag1=False, flag2=False, and 'a' is not provided",
+      "message": "Something went wrong (vague - original message)"
+    }
+  ],
+  "side_effects": [
+    {
+      "type": "global_state_modification",
+      "description": "Increments GLOBAL_COUNTER global variable",
+      "severity": "warning"
+    },
+    {
+      "type": "recursive_call",
+      "description": "Recursively calls itself with different arguments when x is a list",
+      "severity": "info"
+    }
+  ],
+  "complexity": {
+    "time": "O(n) when x is list, O(1) otherwise",
+    "space": "O(n) recursive call stack depth",
+    "note": "Complexity depends on input type"
+  },
+  "code_quality_issues": [
+    {
+      "issue": "Magic number",
+      "location": "if x > 42",
+      "recommendation": "Extract 42 to named constant with documentation"
+    },
+    {
+      "issue": "Undefined reference",
+      "location": "_helper(y)",
+      "recommendation": "Define _helper function or document as external dependency"
+    },
+    {
+      "issue": "Unexplained constant",
+      "location": "y * 2.5",
+      "recommendation": "Document why 2.5 multiplier is used"
+    },
+    {
+      "issue": "Unclear parameter naming",
+      "location": "kwargs 'a' and 'b'",
+      "recommendation": "Use descriptive parameter names"
+    },
+    {
+      "issue": "Unused parameters",
+      "location": "z, *args",
+      "recommendation": "Remove or document intended future use"
+    },
+    {
+      "issue": "Multiple return types",
+      "location": "return statements",
+      "recommendation": "Consider consistent return type or use Union type hint"
+    },
+    {
+      "issue": "Vague error message",
+      "location": "ValueError",
+      "recommendation": "Provide specific error information"
+    },
+    {
+      "issue": "Dead code",
+      "location": "print statement after raise",
+      "recommendation": "Remove unreachable code"
+    },
+    {
+      "issue": "Global state mutation",
+      "location": "GLOBAL_COUNTER",
+      "recommendation": "Avoid side effects or document clearly"
+    }
+  ],
+  "is_async": false,
+  "is_generator": false,
+  "decorators": [],
+  "examples": [],
+  "examples_note": "Cannot provide reliable examples due to undefined dependencies and unclear behavior",
+  "docstring_style": "google",
+  "generated_docstring": "\"\"\"Process data with type-dependent logic and flag-based return behavior.\n\n    WARNING: This function has significant code quality issues.\n    Review code_quality_issues before use.\n\n    Args:\n        x: Primary input (int, float, or list). Compared against threshold\n            or iterated if list type.\n        y: Secondary input passed to helper or used in calculation.\n        z: Unused parameter (consider removing).\n        *args: Unused variadic arguments (consider removing).\n        flag1: If True, return computed result directly. Defaults to True.\n        flag2: If True (and flag1 False), return None. Defaults to False.\n        **kwargs: Expects 'a' and 'b' keys with undocumented purposes.\n\n    Returns:\n        Union[int, float, None, dict]: Return type varies:\n            - Numeric result if flag1=True\n            - None if flag2=True\n            - Dict with status/data if 'a' provided\n\n    Raises:\n        ValueError: When no return condition is met.\n\n    Side Effects:\n        Modifies global GLOBAL_COUNTER.\n        May call undefined _helper function.\n\n    Note:\n        This function requires refactoring. See code quality issues.\n    \"\"\"",
+  "refactoring_recommendations": [
+    "Add comprehensive unit tests before modifying",
+    "Trace all 47 callers to understand actual usage patterns",
+    "Split into smaller, single-responsibility functions",
+    "Define explicit type hints",
+    "Replace magic numbers with named constants",
+    "Standardize return type"
+  ],
+  "extraction_warnings": [
+    "Original docstring was placeholder 'TODO: add docstring later'",
+    "Function contains undefined reference to _helper",
+    "Multiple code quality issues affect documentation accuracy",
+    "No tests available for behavioral verification"
+  ]
+}

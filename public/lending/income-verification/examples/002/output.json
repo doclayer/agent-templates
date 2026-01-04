@@ -1,0 +1,110 @@
+{
+  "document_type": "paystub",
+  "document_date": "2024-09-27",
+  "pay_period": {
+    "start_date": "2024-09-08",
+    "end_date": "2024-09-21",
+    "pay_date": "2024-09-27",
+    "frequency": "biweekly"
+  },
+  "employee_info": {
+    "name": "Sarah Elizabeth Thompson",
+    "ssn": "XXX-XX-7834",
+    "address": "1234 Maple Avenue, Apt 5B, Springfield, IL 62701",
+    "employee_id": "SGH-78901"
+  },
+  "employer_info": {
+    "name": "Springfield General Hospital",
+    "address": "1000 Health Center Blvd, Springfield, IL 62703",
+    "ein": "XX-XXX7890",
+    "phone": "(217) 555-9000"
+  },
+  "current_period_earnings": {
+    "regular_hours": 80,
+    "regular_rate": "33.65",
+    "regular_earnings": "2692.00",
+    "overtime_hours": 12,
+    "overtime_rate": "50.48",
+    "overtime_earnings": "605.76",
+    "bonus": "0.00",
+    "commission": "0.00",
+    "other_earnings": [
+      {
+        "type": "Shift Differential (Evening Premium)",
+        "amount": "160.00"
+      },
+      {
+        "type": "On-Call Pay",
+        "amount": "64.00"
+      }
+    ],
+    "gross_pay": "3521.76"
+  },
+  "year_to_date": {
+    "regular_earnings": "52494.00",
+    "overtime_earnings": "8472.64",
+    "bonus": "0.00",
+    "commission": "0.00",
+    "other_earnings": "4577.00",
+    "gross_pay": "65543.64",
+    "federal_tax": "8154.22",
+    "state_tax": "2690.79",
+    "social_security": "4063.71",
+    "medicare": "950.38",
+    "net_pay": "36969.36"
+  },
+  "deductions_current": {
+    "federal_tax": "412.34",
+    "state_tax": "136.12",
+    "social_security": "218.35",
+    "medicare": "51.07",
+    "health_insurance": "312.50",
+    "dental_insurance": "28.00",
+    "vision_insurance": "8.50",
+    "retirement_401k": "176.09",
+    "fsa": "50.00",
+    "union_dues": "45.00",
+    "other_deductions": [
+      {
+        "type": "Short-Term Disability",
+        "amount": "22.00"
+      },
+      {
+        "type": "Life Insurance (Voluntary)",
+        "amount": "18.00"
+      }
+    ],
+    "total_deductions": "1477.97",
+    "net_pay": "2043.79"
+  },
+  "leave_balances": {
+    "vacation_hours": null,
+    "sick_hours": null,
+    "pto_hours": 96,
+    "personal_hours": null
+  },
+  "calculated_income": {
+    "monthly_gross": "7102.12",
+    "annual_gross": "85225.44",
+    "monthly_base": "5833.33",
+    "monthly_overtime_avg": "548.88",
+    "total_monthly_qualifying": "6382.21"
+  },
+  "income_analysis": {
+    "pay_periods_in_year": 26,
+    "is_consistent": true,
+    "variance_from_prior": "+5%",
+    "notes": [
+      "Hourly employee with regular overtime",
+      "Shift differential for evening/night shifts",
+      "On-call pay varies by schedule",
+      "Overtime averaged over YTD for qualifying income"
+    ]
+  },
+  "validation": {
+    "employer_verified": true,
+    "dates_consistent": true,
+    "math_verified": true,
+    "ytd_reconciles": true
+  }
+}

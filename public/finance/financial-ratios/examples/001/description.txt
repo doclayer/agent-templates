@@ -1,0 +1,1 @@
+Comprehensive financial ratio analysis for software technology company including valuation multiples and performance metrics. Demonstrates extraction of P/E ratios, enterprise value, and industry benchmarking data.

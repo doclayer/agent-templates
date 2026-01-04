@@ -1,0 +1,89 @@
+[INDIAN PASSPORT DATA PAGE - EMIGRATION CHECK REQUIRED]
+
+REPUBLIC OF INDIA
+PASSPORT / PASSEPORT
+
+Type / Type: P
+Country Code / Code du pays: IND
+Passport No / No de passeport: Z1234567
+
+Surname / Nom: VENKATARAMAN
+Given Name(s) / Prenom(s): KRISHNAMURTHY SUBRAMANIAM
+
+Nationality / Nationalite: INDIAN
+Date of Birth / Date de naissance: 02 FEB 1990
+Sex / Sexe: M
+Place of Birth / Lieu de naissance: CHENNAI, TAMIL NADU
+
+Date of Issue / Date de delivrance: 18 JUL 2021
+Date of Expiry / Date d'expiration: 17 JUL 2031
+
+Place of Issue: CHENNAI
+Issuing Authority: PASSPORT OFFICE
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+[OBSERVATIONS/ENDORSEMENTS PAGE]
+
+EMIGRATION CHECK REQUIRED (ECR)
+Category: ECR Passport
+
+Note: ECR status appears on Page 2 and in observations section.
+Holders of ECR passports require Emigration Clearance for travel
+to certain countries for employment purposes.
+
+ECR Countries (as of document issue):
+UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain, Malaysia,
+Libya, Jordan, Yemen, Sudan, Syria, Lebanon, Thailand, Indonesia
+
+To change ECR to ECNR (Emigration Check Not Required):
+Holder must meet criteria such as:
+- 10th standard pass or higher education
+- Professional degree or diploma
+- Income tax payer for 3 years
+- Government employee
+- etc.
+
+[ADDITIONAL OBSERVATIONS]
+
+Father's Name: VENKATARAMAN GOPALAN
+Mother's Name: LAKSHMI VENKATARAMAN
+Spouse Name: [Not Applicable - Unmarried at issue]
+
+File Number: CHN/12345/2021
+Old Passport Number: J9876543 (Expired 2020)
+
+Address: 123, ANNA NAGAR WEST
+         CHENNAI - 600040
+         TAMIL NADU, INDIA
+
+[MRZ ZONE]
+
+P<INDVENKATARAMAN<<KRISHNAMURTHY<SUBRAMANIAM<
+Z12345673IND9002020M3107171<<<<<<<<<<<<<<02
+
+[TRANSLITERATION NOTE]
+South Indian names may have complex structures:
+- VENKATARAMAN is the family/father's name
+- KRISHNAMURTHY SUBRAMANIAM are given names
+- Tamil naming convention: Given Name + Father's Name
+- The MRZ shows: VENKATARAMAN<<KRISHNAMURTHY<SUBRAMANIAM
+
+Unlike Western convention (Given, Middle, Surname), South Indian
+names may use different ordering. Father's name is used as surname
+in passport for ICAO compliance.
+
+[VALIDITY NOTES]
+
+Document Status: VALID
+Days until Expiry: ~2,000 days
+ECNR Upgrade Eligibility: Check if holder now qualifies
+
+For travel to ECR countries for employment:
+1. Obtain Emigration Clearance from Protector of Emigrants
+2. Valid work visa/permit from destination country
+3. Employment contract verified by Indian Embassy
+
+For non-employment travel (tourism, family visit):
+Emigration Clearance NOT required even for ECR passport holders

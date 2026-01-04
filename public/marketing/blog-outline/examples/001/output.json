@@ -1,0 +1,40 @@
+{
+  "topic": "Building Scalable Microservices with Kubernetes",
+  "target_audience": [
+    "Backend developers with 2-5 years experience",
+    "DevOps engineers transitioning to cloud-native",
+    "Technical architects evaluating container orchestration"
+  ],
+  "tone": "Technical but accessible, with practical examples",
+  "structure": [
+    "Introduction: The Microservices Imperative",
+    "Understanding Microservices Architecture Fundamentals",
+    "Kubernetes Essentials for Microservices",
+    "Deployment Strategies: Rolling Updates and Blue-Green",
+    "Service Mesh Integration with Istio",
+    "Solving Common Scaling Challenges",
+    "Conclusion: Next Steps for Your Journey"
+  ],
+  "key_points": [
+    "Monolith vs microservices trade-offs and when to migrate",
+    "Core Kubernetes concepts: pods, services, deployments, and ingress",
+    "Configuring horizontal pod autoscaling for traffic spikes",
+    "Implementing zero-downtime deployments with rollback capabilities",
+    "Service discovery and load balancing across microservices",
+    "Monitoring and observability best practices for distributed systems"
+  ],
+  "call_to_action": [
+    "Download our Kubernetes deployment checklist",
+    "Sign up for the advanced Kubernetes webinar",
+    "Start a free trial of our monitoring platform"
+  ],
+  "estimated_word_count": 2750,
+  "seo_keywords": [
+    "kubernetes microservices",
+    "container orchestration",
+    "service mesh",
+    "cloud native architecture"
+  ],
+  "document_type": "blog_outline",
+  "created_at": "2025-03-15T00:00:00Z"
+}

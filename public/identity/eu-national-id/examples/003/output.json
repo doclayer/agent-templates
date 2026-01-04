@@ -1,0 +1,96 @@
+{
+  "document_type": "eu_national_id",
+  "card_number": "ABC 123456",
+  "card_number_format": "Old format (3 letters + 6 digits)",
+  "issuing_country": "PL",
+  "issuing_country_name": "Poland",
+  "surname": "KOWALSKA-NOWAK",
+  "surname_note": "Hyphenated following marriage (maiden name: KOWALSKA)",
+  "given_names": "ANNA MARIA ZOFIA",
+  "given_names_note": "Three given names (common in Poland)",
+  "full_name": "ANNA MARIA ZOFIA KOWALSKA-NOWAK",
+  "nationality": "POLSKIE / POLISH",
+  "nationality_code": "POL",
+  "date_of_birth": "1989-11-23",
+  "sex": "F",
+  "sex_original": "K",
+  "sex_note": "K = Kobieta (Polish for Female)",
+  "place_of_birth": "WROCLAW",
+  "issue_date": "2015-02-15",
+  "expiry_date": "2025-02-15",
+  "issuing_authority": "PREZYDENT MIASTA WROCLAWIA",
+  "personal_number": "8911231****234",
+  "personal_number_type": "PESEL",
+  "personal_number_note": "Partially obscured by document wear",
+  "address": "UL. DLUGA 45/12, 50-123 WROCLAW",
+  "height": "",
+  "eye_color": "",
+  "signature": true,
+  "signature_condition": "Faded but present",
+  "mrz_line_1": null,
+  "mrz_line_2": null,
+  "mrz_line_3": null,
+  "mrz_valid": null,
+  "mrz_note": "No MRZ zone - pre-2021 format document",
+  "biometric": false,
+  "biometric_note": "No biometric chip symbol visible",
+  "new_format": false,
+  "eu_2019_1157_compliant": false,
+  "format_notes": [
+    "Pre-2021 format - not credit card size",
+    "No MRZ (Machine Readable Zone)",
+    "No biometric chip"
+  ],
+  "schengen_travel_valid": true,
+  "schengen_note": "Valid for Schengen travel until expiry, but expiring soon",
+  "document_status": "expiring_soon",
+  "days_until_expiry": 43,
+  "expiry_warning": "Document expires in approximately 6 weeks - renewal required",
+  "document_condition": {
+    "overall": "Fair - showing age and wear",
+    "issues": [
+      "Corner slightly bent",
+      "Lamination lifting at one edge",
+      "Some text fading",
+      "Photo quality degraded but identifiable",
+      "PESEL partially obscured"
+    ],
+    "photo_condition": "Slightly faded but recognizable"
+  },
+  "name_change_history": {
+    "detected": true,
+    "maiden_name": "KOWALSKA",
+    "married_name": "KOWALSKA-NOWAK",
+    "marriage_date": "2018-06-20"
+  },
+  "data_inconsistency": {
+    "detected": true,
+    "issue": "Marriage date (2018-06-20) is after issue date (2015-02-15), but document shows married name",
+    "possible_explanations": [
+      "Document was reissued after marriage (issue date may be incorrect)",
+      "Document may have been replaced - original issue date retained incorrectly",
+      "Data entry error in source document"
+    ],
+    "recommendation": "Verify issue date and document history"
+  },
+  "extraction_confidence": 0.78,
+  "data_quality_issues": [
+    "PESEL number partially obscured",
+    "Issue date inconsistent with name change history",
+    "Document showing physical wear",
+    "No MRZ for validation cross-check"
+  ],
+  "verification_recommendations": [
+    "Request new/replacement ID before expiry",
+    "Verify PESEL via official registry if critical",
+    "Cross-reference with marriage certificate for name change verification",
+    "Consider document replacement due to condition"
+  ],
+  "pii_handling_notes": [
+    "Contains Polish national ID number (PESEL)",
+    "PESEL encodes date of birth and gender",
+    "Address information present",
+    "Subject to GDPR and Polish data protection law",
+    "PESEL is highly sensitive unique identifier in Poland"
+  ]
+}

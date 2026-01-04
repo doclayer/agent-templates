@@ -1,0 +1,333 @@
+================================================================================
+               1099 INCOME VERIFICATION PACKAGE
+               INDEPENDENT CONTRACTOR DOCUMENTATION
+================================================================================
+
+CONTRACTOR INFORMATION:
+Amanda Nicole Chen
+SSN: XXX-XX-8847
+2156 Innovation Way, Apt 304
+Austin, TX 78701
+
+Business Name: Amanda Chen Consulting
+Business Type: Sole Proprietor
+Industry: Information Technology / Software Development
+Self-Employment Start Date: January 2020
+
+================================================================================
+                    FORM 1099-NEC SUMMARY - TAX YEAR 2023
+================================================================================
+
+The following 1099-NEC forms were received for tax year 2023:
+
+1099-NEC #1
+---------------------------------------------------------------------------
+Payer: TechForward Solutions Inc.
+Payer TIN: XX-XXX4521
+Payer Address: 500 Tech Boulevard, Suite 400, San Francisco, CA 94105
+Box 1 - Nonemployee Compensation: $78,450.00
+Box 4 - Federal Income Tax Withheld: $0.00
+
+1099-NEC #2
+---------------------------------------------------------------------------
+Payer: DataStream Analytics LLC
+Payer TIN: XX-XXX7892
+Payer Address: 1200 Data Center Drive, Austin, TX 78758
+Box 1 - Nonemployee Compensation: $52,300.00
+Box 4 - Federal Income Tax Withheld: $0.00
+
+1099-NEC #3
+---------------------------------------------------------------------------
+Payer: CloudNine Enterprises
+Payer TIN: XX-XXX3456
+Payer Address: 800 Cloud Avenue, Seattle, WA 98101
+Box 1 - Nonemployee Compensation: $34,875.00
+Box 4 - Federal Income Tax Withheld: $0.00
+
+1099-NEC #4
+---------------------------------------------------------------------------
+Payer: StartUp Ventures Corp.
+Payer TIN: XX-XXX9012
+Payer Address: 250 Venture Lane, Austin, TX 78702
+Box 1 - Nonemployee Compensation: $18,625.00
+Box 4 - Federal Income Tax Withheld: $0.00
+
+1099-NEC #5
+---------------------------------------------------------------------------
+Payer: MobileFirst Technologies
+Payer TIN: XX-XXX5678
+Payer Address: 75 App Development Way, San Jose, CA 95110
+Box 1 - Nonemployee Compensation: $12,750.00
+Box 4 - Federal Income Tax Withheld: $0.00
+
+================================================================================
+TOTAL 1099-NEC INCOME (2023):                              $197,000.00
+================================================================================
+
+================================================================================
+                    FORM 1099-NEC SUMMARY - TAX YEAR 2022
+================================================================================
+
+1099-NEC #1
+---------------------------------------------------------------------------
+Payer: TechForward Solutions Inc.
+Box 1 - Nonemployee Compensation: $68,200.00
+
+1099-NEC #2
+---------------------------------------------------------------------------
+Payer: DataStream Analytics LLC
+Box 1 - Nonemployee Compensation: $45,800.00
+
+1099-NEC #3
+---------------------------------------------------------------------------
+Payer: CloudNine Enterprises
+Box 1 - Nonemployee Compensation: $28,500.00
+
+1099-NEC #4
+---------------------------------------------------------------------------
+Payer: Innovate Systems Inc.
+Box 1 - Nonemployee Compensation: $22,400.00
+
+================================================================================
+TOTAL 1099-NEC INCOME (2022):                              $164,900.00
+================================================================================
+
+================================================================================
+                 SCHEDULE C SUMMARY - TAX YEAR 2023
+                     (From Filed Tax Return)
+================================================================================
+
+SCHEDULE C - PROFIT OR LOSS FROM BUSINESS
+
+Taxpayer: Amanda Nicole Chen
+SSN: XXX-XX-8847
+Principal Business: Software Development Consulting
+Business Code: 541511
+
+PART I - INCOME
+---------------------------------------------------------------------------
+Line 1  - Gross Receipts:                              $197,000.00
+Line 2  - Returns and Allowances:                      $0.00
+Line 3  - Subtract Line 2 from Line 1:                 $197,000.00
+Line 4  - Cost of Goods Sold:                          $0.00
+Line 5  - Gross Profit:                                $197,000.00
+Line 6  - Other Income:                                $0.00
+Line 7  - Gross Income:                                $197,000.00
+
+PART II - EXPENSES
+---------------------------------------------------------------------------
+Line 8  - Advertising:                                 $2,450.00
+Line 9  - Car and Truck Expenses:                      $4,875.00
+Line 10 - Commissions and Fees:                        $0.00
+Line 11 - Contract Labor:                              $8,500.00
+Line 12 - Depletion:                                   $0.00
+Line 13 - Depreciation:                                $3,200.00
+Line 14 - Employee Benefit Programs:                   $0.00
+Line 15 - Insurance (other than health):               $2,400.00
+Line 16 - Interest (Mortgage):                         $0.00
+Line 17 - Interest (Other):                            $0.00
+Line 18 - Legal and Professional Services:             $1,850.00
+Line 19 - Office Expense:                              $1,245.00
+Line 20 - Pension and Profit-Sharing Plans:            $0.00
+Line 21 - Rent or Lease - Vehicles/Equipment:          $0.00
+Line 22 - Rent or Lease - Other Business Property:     $0.00
+Line 23 - Repairs and Maintenance:                     $450.00
+Line 24 - Supplies:                                    $2,180.00
+Line 25 - Taxes and Licenses:                          $1,200.00
+Line 26 - Travel:                                      $5,875.00
+Line 27 - Deductible Meals:                            $1,625.00
+Line 28 - Utilities:                                   $1,800.00
+Line 29 - Wages:                                       $0.00
+Line 30 - Other Expenses:
+          - Software Subscriptions:                    $3,450.00
+          - Professional Development:                  $2,500.00
+          - Home Office (Simplified):                  $1,500.00
+          - Computer Equipment (<$2,500):              $1,875.00
+---------------------------------------------------------------------------
+Line 31 - Total Expenses:                              $46,975.00
+
+PART III - NET PROFIT
+---------------------------------------------------------------------------
+Line 31 - Net Profit (Gross Income - Expenses):        $150,025.00
+
+================================================================================
+                 SCHEDULE C SUMMARY - TAX YEAR 2022
+================================================================================
+
+Gross Receipts:                                        $164,900.00
+Total Business Expenses:                               $38,420.00
+Net Profit (Schedule C, Line 31):                      $126,480.00
+
+================================================================================
+                    YEAR-TO-DATE 2024 INCOME
+                   (January - October 2024)
+================================================================================
+
+Client                              Invoice Date    Amount Paid    Payment Date
+---------------------------------------------------------------------------
+TechForward Solutions Inc.          01/15/2024     $7,500.00      01/28/2024
+TechForward Solutions Inc.          02/15/2024     $7,500.00      02/26/2024
+DataStream Analytics LLC            01/20/2024     $4,800.00      02/05/2024
+CloudNine Enterprises               02/01/2024     $3,500.00      02/15/2024
+TechForward Solutions Inc.          03/15/2024     $7,500.00      03/28/2024
+DataStream Analytics LLC            03/20/2024     $5,200.00      04/02/2024
+MobileFirst Technologies            03/25/2024     $2,800.00      04/10/2024
+TechForward Solutions Inc.          04/15/2024     $7,500.00      04/29/2024
+CloudNine Enterprises               04/01/2024     $4,200.00      04/15/2024
+DataStream Analytics LLC            04/20/2024     $4,500.00      05/03/2024
+TechForward Solutions Inc.          05/15/2024     $7,500.00      05/28/2024
+DataStream Analytics LLC            05/20/2024     $5,800.00      06/02/2024
+StartUp Ventures Corp.              05/25/2024     $3,200.00      06/10/2024
+TechForward Solutions Inc.          06/15/2024     $7,500.00      06/28/2024
+CloudNine Enterprises               06/01/2024     $3,800.00      06/15/2024
+DataStream Analytics LLC            06/20/2024     $4,200.00      07/05/2024
+TechForward Solutions Inc.          07/15/2024     $8,200.00      07/29/2024
+MobileFirst Technologies            07/10/2024     $3,500.00      07/25/2024
+DataStream Analytics LLC            07/20/2024     $5,500.00      08/02/2024
+TechForward Solutions Inc.          08/15/2024     $8,200.00      08/28/2024
+CloudNine Enterprises               08/01/2024     $4,500.00      08/15/2024
+DataStream Analytics LLC            08/20/2024     $4,800.00      09/03/2024
+StartUp Ventures Corp.              08/25/2024     $2,800.00      09/08/2024
+TechForward Solutions Inc.          09/15/2024     $8,200.00      09/30/2024
+DataStream Analytics LLC            09/20/2024     $5,200.00      10/04/2024
+CloudNine Enterprises               09/05/2024     $4,000.00      09/18/2024
+TechForward Solutions Inc.          10/15/2024     $8,200.00      10/28/2024
+MobileFirst Technologies            10/10/2024     $3,200.00      10/24/2024
+DataStream Analytics LLC            10/20/2024     $4,500.00      11/01/2024
+---------------------------------------------------------------------------
+TOTAL YTD 2024 (Jan-Oct):                          $158,300.00
+
+================================================================================
+                    MONTHLY INCOME BREAKDOWN 2024
+================================================================================
+
+Month           Gross Income    # of Clients    Primary Client
+---------------------------------------------------------------------------
+January 2024    $12,300.00      2               TechForward Solutions
+February 2024   $11,000.00      2               TechForward Solutions
+March 2024      $15,500.00      3               TechForward Solutions
+April 2024      $16,200.00      3               TechForward Solutions
+May 2024        $16,500.00      3               TechForward Solutions
+June 2024       $15,500.00      3               TechForward Solutions
+July 2024       $17,200.00      3               TechForward Solutions
+August 2024     $15,500.00      3               TechForward Solutions
+September 2024  $17,400.00      3               TechForward Solutions
+October 2024    $15,900.00      3               TechForward Solutions
+---------------------------------------------------------------------------
+TOTAL YTD:      $158,300.00
+Monthly Avg:    $15,830.00
+
+================================================================================
+                    INCOME TREND ANALYSIS
+================================================================================
+
+Annual Income History:
+---------------------------------------------------------------------------
+Tax Year 2022 - Gross 1099 Income:         $164,900.00
+Tax Year 2022 - Net Schedule C Profit:     $126,480.00
+
+Tax Year 2023 - Gross 1099 Income:         $197,000.00  (+19.5% YoY)
+Tax Year 2023 - Net Schedule C Profit:     $150,025.00  (+18.6% YoY)
+
+Tax Year 2024 (Projected) - Gross:         $189,960.00  (-3.6% from 2023)
+Tax Year 2024 (Projected) - Net:           $142,470.00  (-5.0% from 2023)
+
+2-Year Average (2022-2023):
+  Gross Income:                            $180,950.00
+  Net Profit:                              $138,252.50
+  Monthly Net Average:                     $11,521.04
+
+================================================================================
+                    CLIENT CONCENTRATION ANALYSIS
+================================================================================
+
+2023 Client Breakdown:
+---------------------------------------------------------------------------
+TechForward Solutions Inc.     $78,450.00     39.8%    Ongoing contract
+DataStream Analytics LLC       $52,300.00     26.5%    Project-based
+CloudNine Enterprises          $34,875.00     17.7%    Retainer
+StartUp Ventures Corp.         $18,625.00      9.5%    Project-based
+MobileFirst Technologies       $12,750.00      6.5%    Project-based
+---------------------------------------------------------------------------
+TOTAL                         $197,000.00    100.0%
+
+Primary Client (TechForward) Status:
+- Relationship: Active since 2021
+- Contract Type: Master Services Agreement (auto-renewing annually)
+- Payment Terms: Net 15
+- 2024 YTD Revenue: $70,100.00
+
+================================================================================
+                    ESTIMATED TAX PAYMENTS 2024
+================================================================================
+
+Quarter     Due Date       IRS Amount    TX State    Total Paid
+---------------------------------------------------------------------------
+Q1 2024     04/15/2024    $9,500.00     $0.00       $9,500.00
+Q2 2024     06/17/2024    $9,500.00     $0.00       $9,500.00
+Q3 2024     09/16/2024    $9,500.00     $0.00       $9,500.00
+Q4 2024     01/15/2025    (Due)         $0.00       (Pending)
+---------------------------------------------------------------------------
+YTD Estimated Tax Payments:                          $28,500.00
+
+Note: Texas has no state income tax.
+
+================================================================================
+                    SELF-EMPLOYMENT TAX (2023)
+================================================================================
+
+Net Self-Employment Income (Schedule C):    $150,025.00
+Self-Employment Tax Rate:                   15.3%
+  - Social Security (12.4% on first $160,200): $18,603.10
+  - Medicare (2.9% on all):                    $4,350.73
+Total Self-Employment Tax (2023):              $22,953.83
+Deductible 1/2 of SE Tax:                      $11,476.92
+
+================================================================================
+                    CPA LETTER OF ATTESTATION
+================================================================================
+
+[On Letterhead of Austin Tax & Accounting Partners, CPA]
+
+Date: November 1, 2024
+
+To Whom It May Concern:
+
+This letter is to confirm that Amanda Nicole Chen (SSN: XXX-XX-8847) has been
+a client of our firm for tax preparation and business consulting services
+since 2020.
+
+Based on our review of Ms. Chen's tax returns and business records, we can
+attest to the following:
+
+1. Ms. Chen has been self-employed as an independent IT consultant since
+   January 2020.
+
+2. Her business has demonstrated consistent growth:
+   - 2022 Net Schedule C Profit: $126,480.00
+   - 2023 Net Schedule C Profit: $150,025.00
+   - 2024 YTD Gross Income (Jan-Oct): $158,300.00
+
+3. Ms. Chen maintains a diversified client base with ongoing contracts
+   and retainer arrangements.
+
+4. Based on current trajectory, we project her 2024 net income to be
+   approximately $142,470.00.
+
+5. Ms. Chen is current on all federal estimated tax payments and has
+   no outstanding tax liabilities.
+
+This letter is provided for mortgage lending purposes only and should not
+be construed as a guarantee of future income.
+
+Respectfully,
+
+Margaret L. Thompson, CPA
+License #: TX-078456
+Austin Tax & Accounting Partners
+1500 Congress Avenue, Suite 800
+Austin, TX 78701
+Phone: (512) 555-8900
+Email: mthompson@austintaxcpa.com
+
+================================================================================

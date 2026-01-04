@@ -1,0 +1,19 @@
+SALARY BENCHMARK ANALYSIS
+
+Position: Senior Data Scientist
+Location: New York, NY
+Industry: Financial Services
+Company Size: 1000-5000 employees
+
+Proposed Salary: $175,000
+
+Market Data (Source: Radford 2024):
+25th Percentile: $145,000
+50th Percentile (Median): $168,000
+75th Percentile: $195,000
+90th Percentile: $225,000
+
+Proposed Position: 54th percentile
+
+Recommendation: Competitive offer, slightly above median.
+Consider equity component for retention.

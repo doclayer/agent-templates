@@ -1,0 +1,94 @@
+{
+  "document_type": "vendor_agreement",
+  "effective_date": "2025-07-15",
+
+  "parties": {
+    "buyer": {
+      "name": "Horizon Financial Services, Inc.",
+      "address": "200 Park Avenue, 35th Floor, New York, NY 10166"
+    },
+    "vendor": {
+      "name": "TechForce Consulting Group, LLC",
+      "address": "100 Corporate Center Drive, Suite 500, Parsippany, NJ 07054"
+    }
+  },
+
+  "products_services": {
+    "description": "IT consulting, software development, project management, and technical support services as defined in individual Statements of Work (SOW)",
+    "specifications": "Services performed in accordance with specifications, deliverables, and timelines in each SOW",
+    "approved_substitutions": "Key personnel may not be substituted without Buyer's prior written approval; 2 weeks notice required for proposed substitutions"
+  },
+
+  "pricing": {
+    "price_list": "Rate schedule: Senior Consultant $225/hr, Technical Lead $275/hr, Project Manager $250/hr, Software Developer $175/hr, Quality Assurance $150/hr",
+    "pricing_model": "Fixed",
+    "price_protection": "Rates fixed for Initial Term (2 years)",
+    "price_changes": "90 days notice upon renewal; annual increases capped at 4%",
+    "most_favored_customer": false
+  },
+
+  "ordering_delivery": {
+    "ordering_process": "Individual SOWs for specific projects; binding when signed by both parties",
+    "lead_time": "3 weeks to staff projects for standard engagements",
+    "delivery_terms": "N/A - professional services",
+    "shipping_method": "N/A - services delivered remotely and/or on-site as specified in SOW",
+    "title_transfer": "All work product becomes Buyer's property upon creation (work made for hire)",
+    "risk_of_loss": "N/A"
+  },
+
+  "quality_acceptance": {
+    "quality_standards": "Professional and workmanlike manner consistent with industry standards; key personnel must have relevant certifications and experience",
+    "inspection_rights": "Buyer may review work in progress, attend status meetings, access project documentation",
+    "acceptance_period": "15 business days following deliverable submission",
+    "rejection_process": "Written notice specifying deficiencies; Vendor corrects within 5 business days at no additional cost",
+    "warranty": {
+      "period": "60 days following acceptance",
+      "coverage": "Software defects and material non-conformance with specifications",
+      "remedy": "Repair"
+    }
+  },
+
+  "term_termination": {
+    "initial_term": "2 years from Effective Date",
+    "renewal": "Automatic 1-year renewals unless 60 days notice of non-renewal",
+    "termination_for_convenience": "Either party with 30 days notice; Buyer pays for services rendered through termination date",
+    "termination_for_cause": "Either party may terminate immediately for material breach uncured within 15 days"
+  },
+
+  "payment": {
+    "payment_terms": "Net 30 days",
+    "invoicing": "Monthly for prior month services; includes detailed time records, personnel names, project/SOW references",
+    "disputed_invoices": "Buyer may dispute within 15 days; undisputed amounts remain due"
+  },
+
+  "compliance": {
+    "regulatory_compliance": true,
+    "code_of_conduct": true,
+    "audit_rights": true,
+    "sustainability": "N/A - focus on data protection (GLBA, CCPA, GDPR) and background checks for personnel with system access"
+  },
+
+  "insurance_indemnity": {
+    "insurance_requirements": [
+      "Professional Liability/E&O: $3,000,000 per claim, $5,000,000 aggregate",
+      "Commercial General Liability: $1,000,000 per occurrence",
+      "Workers' Compensation: As required by law",
+      "Cyber Liability: $2,000,000"
+    ],
+    "indemnification": "Vendor indemnifies Buyer for: negligence/misconduct, employment disputes, IP infringement, data breaches caused by Vendor",
+    "liability_cap": "Greater of $2,000,000 or fees paid in prior 12 months; excludes indemnification, willful misconduct, confidentiality breaches"
+  },
+
+  "confidentiality": {
+    "present": true,
+    "scope": "Business information, customer data, systems architecture, marked confidential information; return/destroy upon termination; survives 3 years after termination"
+  },
+
+  "governing_law": "State of New York",
+
+  "signatures": {
+    "buyer_signed": true,
+    "vendor_signed": true,
+    "date_signed": "2025-07-15"
+  }
+}

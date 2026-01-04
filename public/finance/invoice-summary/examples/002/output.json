@@ -1,0 +1,9 @@
+{
+  "invoice_number": "INV-001",
+  "vendor": "TechCorp Inc.",
+  "invoice_date": "2025-01-01",
+  "services": "Software Development",
+  "total_amount": "$5,000.00",
+  "due_date": "2025-02-01",
+  "po_number": "PO-2025-001"
+}

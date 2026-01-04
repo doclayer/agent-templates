@@ -1,0 +1,1 @@
+Example showing extraction of Form 1098 with refinancing data and prior year mortgage information. Handles multiple loan scenarios and validates reported amounts for tax return reconciliation.

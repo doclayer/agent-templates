@@ -1,0 +1,197 @@
+NEXGEN MANUFACTURING CORP.
+PAYROLL VARIANCE REPORT - RESTRUCTURING ANALYSIS
+Period: November 2024 vs October 2024
+
+================================================================================
+                              EXECUTIVE SUMMARY
+================================================================================
+
+** CRITICAL ALERT: Mass Restructuring Event - Significant Variance Detected **
+
+Due to the Q4 2024 workforce restructuring program announced October 28, 2024,
+this period reflects substantial payroll variances requiring executive review.
+
+Restructuring Program Overview:
+- Total positions eliminated: 342 employees (28.5% of workforce)
+- Effective dates: November 1-30, 2024 (phased terminations)
+- Total severance package value: $8,247,500
+- WARN Act notifications issued: October 15, 2024
+
+================================================================================
+                              SUMMARY
+================================================================================
+
+                          November 2024    October 2024    Variance
+                          -------------    ------------    --------
+Total Gross Payroll       $4,892,340.00   $2,847,500.00  +$2,044,840.00
+Total Employees (EOM)             858           1,200          -342
+Average per Employee        $5,702.03        $2,372.92    +$3,329.11
+
+VARIANCE PERCENTAGE: +71.82%
+
+** CRITICAL ALERT: Variance exceeds 20% threshold - Restructuring Impact **
+
+================================================================================
+                           PAYROLL COMPONENTS
+================================================================================
+
+REGULAR PAYROLL (Active Employees):
+                          November 2024    October 2024    Variance      %
+Regular Wages             $1,842,500.00   $2,156,000.00   -$313,500.00  -14.5%
+Overtime                     $87,340.00     $142,500.00    -$55,160.00  -38.7%
+Shift Differentials          $24,500.00      $38,000.00    -$13,500.00  -35.5%
+                          -------------    ------------    -----------
+Subtotal Active           $1,954,340.00   $2,336,500.00   -$382,160.00  -16.4%
+
+RESTRUCTURING-RELATED PAYMENTS:
+                          November 2024    October 2024    Variance
+Severance Pay (Lump Sum)  $2,438,000.00          $0.00  +$2,438,000.00
+Severance Pay (Accrued)      $512,000.00         $0.00    +$512,000.00
+COBRA Subsidy (3 months)     $247,500.00         $0.00    +$247,500.00
+Outplacement Services        $156,000.00         $0.00    +$156,000.00
+Retention Bonuses (Key)      $285,000.00         $0.00    +$285,000.00
+Accrued PTO Payout           $412,000.00      $62,000.00  +$350,000.00
+                          -------------    -----------    -----------
+Subtotal Restructuring    $4,050,500.00      $62,000.00 +$3,988,500.00
+
+OTHER PAYROLL COMPONENTS:
+                          November 2024    October 2024    Variance
+Commissions                  $178,500.00    $245,000.00    -$66,500.00
+Bonuses (Regular)                 $0.00     $204,000.00   -$204,000.00
+                          -------------    -----------    -----------
+Subtotal Other              $178,500.00    $449,000.00   -$270,500.00
+
+================================================================================
+TOTAL PAYROLL             $4,892,340.00   $2,847,500.00  +$2,044,840.00
+================================================================================
+
+================================================================================
+                      DEPARTMENT BREAKDOWN
+================================================================================
+
+Department           Nov 2024     Oct 2024     Variance      Status    Headcount
+                                                                       Nov | Oct
+--------------------------------------------------------------------------------
+Manufacturing     $2,145,000   $1,425,000   +$720,000.00   ALERT       412 | 623
+  - Regular Pay:    $892,500   $1,125,000    -$232,500.00
+  - Severance:    $1,252,500         $0.00 +$1,252,500.00   (211 terms)
+
+Engineering         $485,000     $412,000    +$73,000.00   WARNING     145 | 168
+  - Regular Pay:    $378,000     $412,000     -$34,000.00
+  - Severance:      $107,000         $0.00   +$107,000.00   (23 terms)
+
+Quality Control     $312,500     $198,000   +$114,500.00   ALERT        67 | 112
+  - Regular Pay:    $134,500     $198,000     -$63,500.00
+  - Severance:      $178,000         $0.00   +$178,000.00   (45 terms)
+
+Supply Chain        $287,000     $185,000   +$102,000.00   ALERT        52 | 89
+  - Regular Pay:    $117,000     $185,000     -$68,000.00
+  - Severance:      $170,000         $0.00   +$170,000.00   (37 terms)
+
+Finance             $245,000     $187,500    +$57,500.00   WARNING      48 | 62
+  - Regular Pay:    $156,000     $187,500     -$31,500.00
+  - Severance:       $89,000         $0.00    +$89,000.00   (14 terms)
+
+HR                  $198,500     $142,000    +$56,500.00   WARNING      32 | 38
+  - Regular Pay:    $112,500     $142,000     -$29,500.00
+  - Severance:       $86,000         $0.00    +$86,000.00   (6 terms)
+  - Note: HR retained for transition support
+
+IT                  $178,000     $156,000    +$22,000.00   WARNING      42 | 48
+  - Regular Pay:    $142,000     $156,000     -$14,000.00
+  - Severance:       $36,000         $0.00    +$36,000.00   (6 terms)
+
+Sales               $156,340     $142,000    +$14,340.00   INFO         60 | 60
+  - Regular Pay:    $156,340     $142,000    +$14,340.00
+  - Note: Sales team retained, no terminations
+
+================================================================================
+                    SEVERANCE BREAKDOWN BY TIER
+================================================================================
+
+Executive Level (VP+):
+- Employees Affected: 8
+- Average Tenure: 12.3 years
+- Severance Formula: 2 weeks per year + 6 months base
+- Total Severance: $1,456,000
+- Average per Person: $182,000
+
+Management Level:
+- Employees Affected: 34
+- Average Tenure: 7.8 years
+- Severance Formula: 2 weeks per year + 3 months base
+- Total Severance: $1,632,000
+- Average per Person: $48,000
+
+Individual Contributor:
+- Employees Affected: 300
+- Average Tenure: 4.2 years
+- Severance Formula: 1 week per year + 2 weeks minimum
+- Total Severance: $5,159,500
+- Average per Person: $17,198
+
+================================================================================
+                       ACCRUAL STATUS
+================================================================================
+
+Severance Liability as of November 30, 2024:
+- Total Accrued (Q4 Estimate):        $8,247,500
+- Paid in November 2024:              $2,438,000
+- Remaining Accrual (Dec-Feb):        $5,809,500
+
+Future Cash Outflows:
+- December 2024 (estimated):          $2,845,000
+- January 2025 (estimated):           $1,892,500
+- February 2025 (estimated):          $1,072,000
+
+COBRA Subsidy Liability:
+- 3-month subsidy offered to all terminated employees
+- Monthly cost estimate: $82,500
+- Total 3-month liability: $247,500
+
+================================================================================
+                       KEY METRICS COMPARISON
+================================================================================
+
+                          November 2024    October 2024    Industry Avg
+Cost per Employee (Active)    $2,278.02       $1,947.08       $2,450.00
+Overtime as % of Regular          4.7%            6.6%            5.2%
+Turnover Rate (Monthly)         28.5%            2.1%            1.8%
+Severance as % of Payroll       49.8%            2.2%            3.5%
+
+================================================================================
+                       RETENTION PROGRAM
+================================================================================
+
+Key Employee Retention Bonuses Paid in November:
+- 15 critical role employees identified
+- Retention period: 12 months from restructuring announcement
+- Bonus Structure: 25% of annual salary paid upfront, 25% after 12 months
+- November payment: $285,000 (upfront portion)
+- Remaining obligation: $285,000 (deferred)
+
+================================================================================
+
+Report Generated: December 5, 2024
+Prepared by: Payroll Department / Corporate Restructuring Team
+Approved by: CFO Michael Chen, CHRO Patricia Williams
+External Review: Deloitte Consulting LLP (Restructuring Advisory)
+
+================================================================================
+                           COMPLIANCE NOTES
+================================================================================
+
+WARN Act Compliance:
+- 60-day notice provided: Yes (October 15, 2024)
+- State notifications filed: CA, TX, OH, MI
+- All requirements met as of report date
+
+ERISA Compliance:
+- Pension plan notifications: Completed
+- 401(k) distribution notices: In progress
+- COBRA notices: Sent to all terminated employees
+
+SEC Disclosure:
+- Form 8-K filed: October 28, 2024
+- Q4 earnings impact disclosed: Estimated $12.5M restructuring charge
+- Material event threshold met: Yes

@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Financial Statement KPIs",
+  "description": "Extract key performance indicators from financial statements.",
+  "type": "object",
+  "required": [
+    "period",
+    "revenue",
+    "ebitda",
+    "gross_margin",
+    "net_margin"
+  ],
+  "properties": {
+    "period": {
+      "type": "string",
+      "description": "Period"
+    },
+    "revenue": {
+      "type": "string",
+      "description": "Revenue"
+    },
+    "cost_of_goods_sold": {
+      "type": "string",
+      "description": "Cost of goods sold"
+    },
+    "gross_profit": {
+      "type": "string",
+      "description": "Gross profit"
+    },
+    "operating_expenses": {
+      "type": "string",
+      "description": "Operating expenses"
+    },
+    "operating_income": {
+      "type": "string",
+      "description": "Operating income"
+    },
+    "ebitda": {
+      "type": "string",
+      "description": "Ebitda"
+    },
+    "depreciation": {
+      "type": "string",
+      "description": "Depreciation"
+    },
+    "interest_expense": {
+      "type": "string",
+      "description": "Interest expense"
+    },
+    "net_income": {
+      "type": "string",
+      "description": "Net income"
+    },
+    "gross_margin": {
+      "type": "string",
+      "description": "Gross margin"
+    },
+    "operating_margin": {
+      "type": "string",
+      "description": "Operating margin"
+    },
+    "ebitda_margin": {
+      "type": "string",
+      "description": "Ebitda margin"
+    },
+    "net_margin": {
+      "type": "string",
+      "description": "Net margin"
+    },
+    "revenue_growth": {
+      "type": "string",
+      "description": "Revenue growth"
+    },
+    "earnings_per_share_basic": {
+      "type": "string",
+      "description": "Earnings per share basic"
+    },
+    "earnings_per_share_diluted": {
+      "type": "string",
+      "description": "Earnings per share diluted"
+    }
+  },
+  "additionalProperties": false
+}

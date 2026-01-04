@@ -1,0 +1,87 @@
+{
+  "document_type": "insurance_card",
+  "card_side": "both",
+  "insurance_company": {
+    "name": "BlueCross BlueShield of Illinois",
+    "logo_identified": true,
+    "parent_company": "Health Care Service Corporation",
+    "plan_administrator": null
+  },
+  "plan_info": {
+    "plan_name": "BlueCard PPO Nationwide",
+    "plan_type": "PPO",
+    "group_number": "GRP-00125847",
+    "group_name": "Midwest Tech Solutions Inc",
+    "plan_id": null,
+    "network": "BlueCard PPO",
+    "effective_date": "2024-01-01",
+    "termination_date": null
+  },
+  "member_info": {
+    "member_id": "XEA987654321-01",
+    "member_name": "Sarah M Johnson",
+    "relationship": "subscriber",
+    "date_of_birth": null,
+    "suffix": "01"
+  },
+  "subscriber_info": {
+    "subscriber_id": "XEA987654321",
+    "subscriber_name": "Sarah M Johnson",
+    "ssn_last_4": null
+  },
+  "coverage_details": {
+    "medical_coverage": true,
+    "pharmacy_coverage": true,
+    "dental_coverage": false,
+    "vision_coverage": false,
+    "mental_health_coverage": true
+  },
+  "copay_info": {
+    "office_visit": "$25",
+    "specialist": "$50",
+    "urgent_care": "$75",
+    "emergency_room": "$250",
+    "rx_generic": "$10",
+    "rx_preferred_brand": "$35",
+    "rx_non_preferred": "$70",
+    "rx_specialty": "20%"
+  },
+  "pharmacy_benefit": {
+    "rxbin": "004336",
+    "rxpcn": "ADV",
+    "rxgroup": "RX1234",
+    "rxid": "XEA987654321",
+    "pbm_name": "CVS Caremark"
+  },
+  "claims_info": {
+    "claims_address": "BlueCross BlueShield of Illinois, P.O. Box 805107, Chicago, IL 60680-5107",
+    "payer_id": "00060",
+    "claims_phone": null
+  },
+  "contact_info": {
+    "member_services_phone": "1-800-538-8833",
+    "provider_services_phone": "1-800-972-8088",
+    "nurse_line": "1-800-299-0274",
+    "mental_health_phone": "1-800-851-7498",
+    "website": "www.bcbsil.com",
+    "app_name": "Blue Access for Members"
+  },
+  "medicare_specific": null,
+  "medicaid_specific": null,
+  "network_identifiers": {
+    "blue_cross_prefix": "XEA",
+    "suitcase_logo": true,
+    "national_network": "BlueCard Program"
+  },
+  "authorization_requirements": {
+    "preauth_phone": "1-800-635-4837",
+    "preauth_required": "Inpatient hospital admissions, Outpatient surgery, Advanced imaging (MRI, CT, PET), Durable medical equipment over $500, Home health services",
+    "referral_required": false
+  },
+  "validation": {
+    "card_appears_valid": true,
+    "all_key_fields_present": true,
+    "id_format_valid": true,
+    "dates_reasonable": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "document_type": "insurance_card",
+  "card_side": "both",
+  "insurance_company": {
+    "name": "UnitedHealthcare",
+    "logo_identified": true,
+    "parent_company": "UnitedHealth Group",
+    "plan_administrator": null
+  },
+  "plan_info": {
+    "plan_name": "Choice Plus POS Plan",
+    "plan_type": "POS",
+    "group_number": "752891",
+    "group_name": "National Financial Services LLC",
+    "plan_id": null,
+    "network": "Choice Plus",
+    "effective_date": "2023-03-15",
+    "termination_date": null
+  },
+  "member_info": {
+    "member_id": "U7892456123",
+    "member_name": "Michael R Thompson",
+    "relationship": "subscriber",
+    "date_of_birth": null,
+    "suffix": null
+  },
+  "subscriber_info": {
+    "subscriber_id": "U7892456123",
+    "subscriber_name": "Michael R Thompson",
+    "ssn_last_4": null
+  },
+  "coverage_details": {
+    "medical_coverage": true,
+    "pharmacy_coverage": true,
+    "dental_coverage": true,
+    "vision_coverage": false,
+    "mental_health_coverage": true
+  },
+  "copay_info": {
+    "office_visit": "$20",
+    "specialist": "$40",
+    "urgent_care": "$50",
+    "emergency_room": "$150",
+    "rx_generic": "$15",
+    "rx_preferred_brand": "$40",
+    "rx_non_preferred": "$80",
+    "rx_specialty": "25%"
+  },
+  "pharmacy_benefit": {
+    "rxbin": "610494",
+    "rxpcn": "9999",
+    "rxgroup": "UHRX",
+    "rxid": "U7892456123",
+    "pbm_name": "OptumRx"
+  },
+  "claims_info": {
+    "claims_address": "UnitedHealthcare, P.O. Box 740800, Atlanta, GA 30374-0800",
+    "payer_id": "87726",
+    "claims_phone": null
+  },
+  "contact_info": {
+    "member_services_phone": "1-800-357-0978",
+    "provider_services_phone": null,
+    "nurse_line": "1-800-846-4678",
+    "mental_health_phone": "1-800-888-2998",
+    "website": "myuhc.com",
+    "app_name": "UnitedHealthcare App"
+  },
+  "medicare_specific": null,
+  "medicaid_specific": null,
+  "network_identifiers": {
+    "blue_cross_prefix": null,
+    "suitcase_logo": false,
+    "national_network": null
+  },
+  "authorization_requirements": {
+    "preauth_phone": "1-800-366-7304",
+    "preauth_required": "All inpatient admissions (non-emergency), Outpatient procedures and surgeries, High-cost imaging (MRI, CT, PET scans), Injectable medications, Physical/Occupational therapy beyond 12 visits, Mental health/substance abuse treatment",
+    "referral_required": true
+  },
+  "validation": {
+    "card_appears_valid": true,
+    "all_key_fields_present": true,
+    "id_format_valid": true,
+    "dates_reasonable": true
+  }
+}

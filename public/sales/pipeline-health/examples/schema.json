@@ -1,0 +1,263 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Pipeline Health Check Output",
+  "description": "Structured output for sales pipeline analysis and health metrics",
+  "type": "object",
+  "required": [
+    "total_pipeline",
+    "coverage_ratio",
+    "win_rate",
+    "health_status",
+    "document_type"
+  ],
+  "properties": {
+    "report_period": {
+      "type": "string",
+      "description": "Reporting period (e.g., Q1 2025, January 2025)"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date report was generated (YYYY-MM-DD)"
+    },
+    "scope": {
+      "type": "object",
+      "description": "Scope of the pipeline analysis",
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": ["company", "region", "territory", "team", "rep"],
+          "description": "Level of analysis"
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of region/territory/team/rep if applicable"
+        }
+      }
+    },
+    "total_pipeline": {
+      "type": "string",
+      "description": "Total open pipeline value (e.g., $4.2M)",
+      "pattern": "^\\$[0-9.]+(K|M|B)?$"
+    },
+    "weighted_pipeline": {
+      "type": "string",
+      "description": "Probability-weighted pipeline value"
+    },
+    "quota": {
+      "type": "string",
+      "description": "Sales quota for the period"
+    },
+    "coverage_ratio": {
+      "type": "string",
+      "description": "Pipeline to quota ratio (e.g., 3.2x)",
+      "pattern": "^[0-9.]+x$"
+    },
+    "pipeline_by_stage": {
+      "type": "array",
+      "description": "Pipeline breakdown by sales stage",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage_name": {
+            "type": "string",
+            "description": "Name of the sales stage"
+          },
+          "deal_count": {
+            "type": "integer",
+            "description": "Number of deals in this stage"
+          },
+          "value": {
+            "type": "string",
+            "description": "Total value in this stage"
+          },
+          "percentage_of_pipeline": {
+            "type": "string",
+            "description": "Percentage of total pipeline"
+          },
+          "avg_days_in_stage": {
+            "type": "integer",
+            "description": "Average days deals spend in this stage"
+          },
+          "conversion_rate": {
+            "type": "string",
+            "description": "Historical conversion rate to next stage"
+          }
+        }
+      }
+    },
+    "win_rate": {
+      "type": "string",
+      "description": "Win rate percentage (e.g., 28.5%)",
+      "pattern": "^[0-9.]+%$"
+    },
+    "loss_rate": {
+      "type": "string",
+      "description": "Loss rate percentage"
+    },
+    "avg_deal_size": {
+      "type": "string",
+      "description": "Average deal size (e.g., $85K)"
+    },
+    "sales_cycle_days": {
+      "type": "integer",
+      "description": "Average sales cycle length in days"
+    },
+    "deal_velocity": {
+      "type": "object",
+      "description": "Deal progression metrics",
+      "properties": {
+        "avg_days_to_close": {
+          "type": "integer",
+          "description": "Average days from creation to close"
+        },
+        "median_days_to_close": {
+          "type": "integer",
+          "description": "Median days from creation to close"
+        },
+        "deals_progressed_this_period": {
+          "type": "integer",
+          "description": "Number of deals that moved stages"
+        }
+      }
+    },
+    "slipping_deals": {
+      "type": "object",
+      "description": "Deals past their expected close date",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "description": "Number of slipping deals"
+        },
+        "value": {
+          "type": "string",
+          "description": "Total value of slipping deals"
+        },
+        "percentage_of_pipeline": {
+          "type": "string",
+          "description": "Slipping deals as percentage of pipeline"
+        }
+      }
+    },
+    "stale_deals": {
+      "type": "object",
+      "description": "Deals with no activity for extended period",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "description": "Number of stale deals (>30 days no activity)"
+        },
+        "value": {
+          "type": "string",
+          "description": "Total value of stale deals"
+        }
+      }
+    },
+    "new_pipeline": {
+      "type": "object",
+      "description": "New pipeline created in period",
+      "properties": {
+        "deal_count": {
+          "type": "integer",
+          "description": "Number of new deals created"
+        },
+        "value": {
+          "type": "string",
+          "description": "Value of new pipeline"
+        },
+        "vs_previous_period": {
+          "type": "string",
+          "description": "Change vs previous period (e.g., +15.0%)"
+        }
+      }
+    },
+    "closed_this_period": {
+      "type": "object",
+      "description": "Deals closed in current period",
+      "properties": {
+        "won_count": {
+          "type": "integer",
+          "description": "Number of deals won"
+        },
+        "won_value": {
+          "type": "string",
+          "description": "Value of deals won"
+        },
+        "lost_count": {
+          "type": "integer",
+          "description": "Number of deals lost"
+        },
+        "lost_value": {
+          "type": "string",
+          "description": "Value of deals lost"
+        }
+      }
+    },
+    "forecast": {
+      "type": "object",
+      "description": "Forecast metrics",
+      "properties": {
+        "commit": {
+          "type": "string",
+          "description": "Committed forecast value"
+        },
+        "best_case": {
+          "type": "string",
+          "description": "Best case forecast value"
+        },
+        "upside": {
+          "type": "string",
+          "description": "Upside pipeline value"
+        },
+        "accuracy_last_period": {
+          "type": "string",
+          "description": "Forecast accuracy from previous period"
+        }
+      }
+    },
+    "health_status": {
+      "type": "string",
+      "enum": ["HEALTHY", "AT_RISK", "CRITICAL"],
+      "description": "Overall pipeline health status"
+    },
+    "health_indicators": {
+      "type": "array",
+      "description": "Key health indicators and observations",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string",
+            "description": "Name of the metric"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["healthy", "warning", "critical"],
+            "description": "Status of this metric"
+          },
+          "observation": {
+            "type": "string",
+            "description": "Observation or recommendation"
+          }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "description": "Actionable recommendations",
+      "items": {
+        "type": "string"
+      }
+    },
+    "document_type": {
+      "type": "string",
+      "const": "pipeline_health_report",
+      "description": "Document type identifier"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Report generation timestamp"
+    }
+  }
+}

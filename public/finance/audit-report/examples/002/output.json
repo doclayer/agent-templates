@@ -1,0 +1,93 @@
+{
+  "document_type": "audit_report",
+  "report_type": "financial_audit",
+  "report_date": "2025-03-15",
+  "auditor_info": {
+    "firm_name": "BDK International LLP",
+    "firm_location": "Vancouver, British Columbia, Canada",
+    "pcaob_registered": false,
+    "credentials": "Chartered Professional Accountants, Licensed Public Accountants"
+  },
+  "client_info": {
+    "company_name": "Coastal Manufacturing Corporation",
+    "fiscal_year_end": "2024-12-31",
+    "public_company": false,
+    "industry": "Manufacturing"
+  },
+  "audit_scope": {
+    "statements_audited": [
+      "Consolidated Balance Sheet",
+      "Consolidated Statement of Income",
+      "Consolidated Statement of Comprehensive Income",
+      "Consolidated Statement of Changes in Equity",
+      "Consolidated Statement of Cash Flows"
+    ],
+    "periods_covered": ["2024-01-01 to 2024-12-31"],
+    "comparative_periods": false,
+    "standards_applied": "ISA"
+  },
+  "opinion": {
+    "opinion_type": "Qualified",
+    "opinion_date": "2025-03-15",
+    "opinion_text": "In our opinion, except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report, the accompanying consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024, and its financial performance and its cash flows for the year then ended in accordance with International Financial Reporting Standards (IFRS).",
+    "going_concern": {
+      "present": true,
+      "emphasis_of_matter": true,
+      "language": "Material uncertainty exists that may cast significant doubt on the Company's ability to continue as a going concern"
+    }
+  },
+  "basis_for_qualified_opinion": {
+    "qualification_reason": "Non-consolidation of subsidiary",
+    "description": "The Company has not consolidated a subsidiary, Pacific Components Ltd., because it was unable to obtain financial information for this entity. Under IFRS 10, this subsidiary should have been consolidated.",
+    "affected_accounts": "Investment in subsidiary - $12.5 million",
+    "applicable_standard": "IFRS 10",
+    "effects_determined": false
+  },
+  "going_concern_details": {
+    "indicators": [
+      "Net loss of $28.5 million during 2024",
+      "Current liabilities exceeded current assets by $45.2 million"
+    ],
+    "management_plans": [
+      "Proposed refinancing",
+      "Cost reduction initiatives"
+    ],
+    "dependency": "Successful completion of refinancing and cost reduction actions",
+    "note_reference": "Note 3"
+  },
+  "key_audit_matters": [
+    {
+      "matter_title": "Inventory Valuation and Obsolescence",
+      "description": "The Company holds inventory of $67.8 million. Determining net realizable value requires significant judgments regarding future demand and market conditions.",
+      "audit_response": "Evaluated management's process for identifying slow-moving inventory, tested aging reports accuracy, assessed reasonableness of net realizable value assumptions",
+      "related_disclosures": "Inventory - $67.8 million"
+    }
+  ],
+  "emphasis_of_matter": [
+    {
+      "matter": "Material uncertainty related to going concern",
+      "note_reference": "Note 3"
+    }
+  ],
+  "basis_for_opinion": {
+    "audit_standards": "International Standards on Auditing (ISAs)",
+    "independence_statement": true,
+    "ethical_requirements": "IESBA Code of Ethics for Professional Accountants",
+    "sufficient_evidence": true
+  },
+  "internal_control_opinion": {
+    "included": false
+  },
+  "signatures": {
+    "firm_signature": true,
+    "date": "2025-03-15"
+  },
+  "validation": {
+    "opinion_clearly_stated": true,
+    "periods_specified": true,
+    "signatures_present": true,
+    "standards_identified": true,
+    "qualification_basis_explained": true,
+    "going_concern_adequately_disclosed": true
+  }
+}

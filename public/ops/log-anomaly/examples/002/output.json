@@ -1,0 +1,11 @@
+{
+  "anomaly_detected": "true",
+  "anomaly_type": "Latency Spike",
+  "severity": "Warning",
+  "normal_latency": "0.023-0.028s",
+  "anomaly_latency": "2.45-30s",
+  "affected_requests": "3",
+  "gateway_timeout": "1",
+  "endpoint": "/api/users",
+  "document_type": "log_anomaly_report"
+}

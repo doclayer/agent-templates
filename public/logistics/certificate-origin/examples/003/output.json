@@ -1,0 +1,175 @@
+{
+  "document_type": "certificate_of_origin",
+  "certificate_type": "preferential",
+  "certificate_form": "EUR.1",
+  "certificate_number": "DE/2024/EUR1/789456",
+  "issue_date": "2024-12-02",
+  "issuing_authority": {
+    "name": "Hauptzollamt Heilbronn",
+    "country": "Germany",
+    "address": null,
+    "stamp_present": true,
+    "signature_present": true
+  },
+  "exporter": {
+    "name": "SCHMIDT PRECISION COMPONENTS GMBH",
+    "address": {
+      "street": "Industriepark Sued 125",
+      "city": "Heilbronn",
+      "country": "Germany",
+      "postal_code": "D-74076"
+    },
+    "tax_id": null,
+    "registration_number": "DE789012345678901"
+  },
+  "consignee": {
+    "name": "SWISS WATCH MECHANISMS SA",
+    "address": {
+      "street": "Rue de l'Industrie 45",
+      "city": "Biel/Bienne",
+      "country": "Switzerland",
+      "postal_code": "CH-2502"
+    }
+  },
+  "producer": {
+    "name": "SCHMIDT PRECISION COMPONENTS GMBH",
+    "address": "Industriepark Sued 125, D-74076 Heilbronn, Germany",
+    "country": "Germany",
+    "same_as_exporter": true
+  },
+  "transport_details": {
+    "mode_of_transport": "Road",
+    "vessel_aircraft": "Truck registration D-HN 4567",
+    "port_of_loading": null,
+    "port_of_discharge": null,
+    "route": "Germany to Switzerland"
+  },
+  "goods": [
+    {
+      "marks_numbers": "SWISS WATCH BIEL PO# SWM-2024-4521 PKG 1-45",
+      "package_count": 45,
+      "package_type": "WOODEN CASES",
+      "description": "PRECISION WATCH COMPONENTS - Escapement Mechanisms, Steel",
+      "hs_code": "9114.90.0000",
+      "quantity": 2500,
+      "unit": "pieces",
+      "weight": null,
+      "weight_unit": "KG",
+      "country_of_origin": "EU (Germany)",
+      "origin_criterion": "PSR"
+    },
+    {
+      "marks_numbers": "SWISS WATCH BIEL PO# SWM-2024-4521 PKG 1-45",
+      "package_count": null,
+      "package_type": null,
+      "description": "GEAR TRAINS, BRASS AND STEEL - Contains Turkish steel (HS 7318)",
+      "hs_code": "9114.30.0000",
+      "quantity": 1800,
+      "unit": "sets",
+      "weight": null,
+      "weight_unit": "KG",
+      "country_of_origin": "EU (Germany)",
+      "origin_criterion": "PSR"
+    },
+    {
+      "marks_numbers": "SWISS WATCH BIEL PO# SWM-2024-4521 PKG 1-45",
+      "package_count": null,
+      "package_type": null,
+      "description": "BALANCE WHEELS WITH HAIRSPRINGS - Contains Moroccan brass (HS 7419)",
+      "hs_code": "9114.40.0000",
+      "quantity": 1500,
+      "unit": "pieces",
+      "weight": null,
+      "weight_unit": "KG",
+      "country_of_origin": "EU (Germany)",
+      "origin_criterion": "PSR"
+    }
+  ],
+  "origin_declaration": {
+    "country_of_origin": "European Union (Germany)",
+    "origin_criteria_code": "PSR",
+    "cumulation_applied": true,
+    "cumulation_countries": ["Turkey", "Morocco"],
+    "declaration_text": "The goods described above meet the conditions required for the issue of this certificate."
+  },
+  "preferential_info": {
+    "trade_agreement": "EU-Switzerland Free Trade Agreement",
+    "agreement_code": "EUR.1",
+    "preference_criterion": "PSR - Product Specific Rule with CTH and RVC",
+    "tariff_treatment": "Preferential",
+    "duty_rate_claimed": null
+  },
+  "eur1_specific": {
+    "box_1_exporter": "SCHMIDT PRECISION COMPONENTS GMBH, Industriepark Sued 125, D-74076 Heilbronn, Germany, EORI: DE789012345678901",
+    "box_2_certificate_for": "EUROPEAN UNION and SWITZERLAND",
+    "box_3_consignee": "SWISS WATCH MECHANISMS SA, Rue de l'Industrie 45, CH-2502 Biel/Bienne, Switzerland",
+    "box_4_country_origin": "EUROPEAN UNION (Germany), CUMULATION APPLIED with Turkey, Morocco",
+    "box_5_country_destination": "SWITZERLAND",
+    "box_6_transport": "Road transport: Truck D-HN 4567, CMR-2024-892567, Departure: 02.12.2024",
+    "box_7_remarks": "PARTIAL SHIPMENT 2 OF 4 UNDER BLANKET CERTIFICATE, Master Certificate: DE/2024/EUR1/789400, PAN-EURO-MEDITERRANEAN CUMULATION APPLIED",
+    "box_8_item_number": "45 WOODEN CASES - Precision watch components, gear trains, balance wheels",
+    "box_9_gross_weight": "1,250 KG",
+    "box_10_invoices": "SPC-INV-2024-4892, dated 28.11.2024, EUR 485,000.00",
+    "box_11_customs_endorsement": "Declaration certified, Export document MRN 24DE98765432109876, Office: Hauptzollamt Heilbronn, Date: 02.12.2024",
+    "box_12_exporter_declaration": "Heilbronn, 28 November 2024, Thomas Weber, Export Compliance Manager"
+  },
+  "usmca_specific": null,
+  "gsp_form_a_specific": null,
+  "references": {
+    "invoice_number": "SPC-INV-2024-4892",
+    "invoice_date": "2024-11-28",
+    "po_number": "SWM-2024-4521",
+    "bl_awb_number": "CMR-2024-892567",
+    "export_permit": "MRN 24DE98765432109876"
+  },
+  "validity": {
+    "valid_from": "2024-10-01",
+    "valid_until": "2025-09-30",
+    "blanket_certificate": true,
+    "single_shipment": false
+  },
+  "certifications": {
+    "exporter_declaration": true,
+    "exporter_signature": true,
+    "exporter_date": "2024-11-28",
+    "chamber_certification": false,
+    "chamber_signature": false,
+    "chamber_date": null,
+    "customs_endorsement": true,
+    "customs_stamp": true
+  },
+  "cumulation_details": {
+    "cumulation_type": "diagonal",
+    "pem_convention": true,
+    "material_sources": [
+      {
+        "country": "Turkey",
+        "material": "Steel components",
+        "hs_code": "7318",
+        "value_percentage": "15%"
+      },
+      {
+        "country": "Morocco",
+        "material": "Brass fittings",
+        "hs_code": "7419",
+        "value_percentage": "8%"
+      },
+      {
+        "country": "Germany",
+        "material": "Manufacturing and assembly",
+        "hs_code": null,
+        "value_percentage": "77%"
+      }
+    ],
+    "regional_value_content": "77%",
+    "rvc_threshold": "50%"
+  },
+  "validation": {
+    "certificate_complete": true,
+    "origin_clearly_stated": true,
+    "signatures_present": true,
+    "stamps_present": true,
+    "valid_for_preference": true,
+    "cumulation_properly_declared": true
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "document_type": "eu_vat_invoice",
+  "document_subtype": "credit_note",
+  "invoice_number": "CN-2024-ES-00234",
+  "original_invoice_reference": "INV-2024-ES-01567",
+  "invoice_date": "2024-11-28",
+  "original_invoice_date": "2024-09-15",
+  "supply_date": "",
+  "due_date": "2024-12-28",
+  "currency": "EUR",
+
+  "supplier": {
+    "name": "Tecnologia Avanzada S.L.",
+    "address": {
+      "street": "Calle de Serrano 45, Planta 8",
+      "city": "Madrid",
+      "postal_code": "28001",
+      "country": "Spain",
+      "country_code": "ES"
+    },
+    "vat_number": "ES-B12345678",
+    "vat_country_code": "ES",
+    "company_registration": "Registro Mercantil de Madrid: Tomo 12345, Folio 67, Hoja M-123456",
+    "eori": "ESXXXXXXX123456789",
+    "contact": "facturacion@tecnologia-avanzada.es"
+  },
+
+  "customer": {
+    "name": "Nordic Solutions AB",
+    "address": {
+      "street": "Storgatan 15",
+      "city": "Stockholm",
+      "postal_code": "SE-111 29",
+      "country": "Sweden",
+      "country_code": "SE"
+    },
+    "vat_number": "SE556677889901",
+    "vat_country_code": "SE",
+    "is_business": true,
+    "customer_reference": "PO-2024-NS-4567",
+    "organization_number": "556677-8899"
+  },
+
+  "credit_note_reasons": [
+    "Goods returned (defective units)",
+    "Retroactive discount applied per framework agreement",
+    "Price adjustment for currency fluctuation clause"
+  ],
+
+  "line_items": [
+    {
+      "line_number": 1,
+      "description": "Industrial Control Units Model X500 - Returned (manufacturing defect)",
+      "quantity": "-15",
+      "unit": "units",
+      "unit_price_net": "2500.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "-37500.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "-37500.00",
+      "hs_code": "8537.10.99",
+      "country_of_origin": "ES",
+      "return_authorization": "RMA-2024-789",
+      "original_delivery_date": "2024-09-15"
+    },
+    {
+      "line_number": 2,
+      "description": "Software License Package Premium - Downgrade to Standard",
+      "quantity": "-3",
+      "unit": "lic",
+      "unit_price_net": "8500.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "-25500.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "-25500.00",
+      "hs_code": "8523.49.45",
+      "country_of_origin": "",
+      "original_activation_date": "2024-09-20"
+    },
+    {
+      "line_number": 3,
+      "description": "Retroactive Volume Discount (5%) - Per Framework Agreement FA-2023-NS-001",
+      "quantity": "1",
+      "unit": "adj",
+      "unit_price_net": "-4687.50",
+      "discount_percent": "5",
+      "discount_amount": "4687.50",
+      "net_amount": "-4687.50",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "-4687.50",
+      "hs_code": "",
+      "country_of_origin": "",
+      "framework_agreement": "FA-2023-NS-001"
+    },
+    {
+      "line_number": 4,
+      "description": "Currency Adjustment (EUR/SEK clause) - Per contract Section 8.3",
+      "quantity": "1",
+      "unit": "adj",
+      "unit_price_net": "-2450.00",
+      "discount_percent": "",
+      "discount_amount": "",
+      "net_amount": "-2450.00",
+      "vat_rate": "0",
+      "vat_amount": "0.00",
+      "gross_amount": "-2450.00",
+      "hs_code": "",
+      "country_of_origin": "",
+      "exchange_rate_reference": "11.45",
+      "exchange_rate_adjustment": "11.68"
+    }
+  ],
+
+  "vat_summary": [
+    {
+      "vat_rate": "0",
+      "net_amount": "-70137.50",
+      "vat_amount": "0.00",
+      "reason": "Intra-community supply - Article 138 VAT Directive"
+    }
+  ],
+
+  "totals": {
+    "subtotal_net": "-70137.50",
+    "total_vat": "0.00",
+    "total_gross": "-70137.50",
+    "amount_paid": "",
+    "amount_due": "-70137.50",
+    "net_amount_due_to_customer": "70137.50"
+  },
+
+  "original_invoice_summary": {
+    "original_total_net": "156750.00",
+    "original_vat": "0.00",
+    "original_total_gross": "156750.00"
+  },
+
+  "settlement": {
+    "offset_invoice": "INV-2024-ES-02345",
+    "remaining_credit_balance": "23456.78",
+    "settlement_method": "Bank transfer"
+  },
+
+  "special_schemes": {
+    "reverse_charge": true,
+    "reverse_charge_text": "The customer (Nordic Solutions AB) is responsible for accounting for Swedish VAT on the original supply. This credit reduces the taxable base for reverse charge purposes.",
+    "intra_community": true,
+    "intra_community_text": "Intra-community supply - Article 138 of VAT Directive 2006/112/EC",
+    "export": false,
+    "export_text": "",
+    "margin_scheme": false,
+    "margin_scheme_type": "",
+    "vat_exempt": true,
+    "exemption_reason": "Article 138 VAT Directive 2006/112/EC"
+  },
+
+  "vies_validation": {
+    "supplier_vat_valid": true,
+    "supplier_vat_validation_date": "2024-11-28",
+    "customer_vat_valid": true,
+    "customer_vat_validation_date": "2024-11-28"
+  },
+
+  "transport_reference": {
+    "cmr_number": "CMR-2024-ES-SE-4567",
+    "incoterms": "DAP Stockholm",
+    "proof_of_dispatch": true
+  },
+
+  "framework_agreement": {
+    "agreement_number": "FA-2023-NS-001",
+    "valid_from": "2023-01-01",
+    "valid_to": "2025-12-31",
+    "volume_tier": "Tier 3",
+    "volume_threshold": "500000.00",
+    "discount_rate": "5%"
+  },
+
+  "payment": {
+    "terms": "30 days from credit note date",
+    "method": "SEPA Bank Transfer",
+    "bank_name": "CaixaBank S.A.",
+    "iban": "ES91 2100 0418 4502 0005 1332",
+    "bic_swift": "CAIXESBBXXX",
+    "reference": "CN-2024-ES-00234-NS"
+  },
+
+  "authorization": {
+    "supplier_signatory": "Maria Garcia Fernandez",
+    "supplier_title": "Director Comercial",
+    "supplier_date": "2024-11-28",
+    "customer_acknowledgement": "Erik Lindqvist",
+    "customer_title": "Procurement Manager",
+    "customer_acknowledgement_date": "2024-12-02"
+  },
+
+  "legal_compliance": [
+    "Spanish VAT Law (Ley 37/1992)",
+    "EU VAT Directive 2006/112/EC",
+    "Swedish VAT Act (Mervardesskattlag 1994:200)"
+  ],
+
+  "validation": {
+    "vat_number_format_valid": true,
+    "vat_calculation_correct": true,
+    "mandatory_fields_present": true,
+    "sequential_number": true,
+    "original_invoice_referenced": true,
+    "credit_amounts_negative": true,
+    "vies_validated": true
+  }
+}

@@ -1,0 +1,1 @@
+Example illustrating extraction of quarterly business review data including company metrics, achievements, goals, and action items. Produces structured content for executive presentation slides.

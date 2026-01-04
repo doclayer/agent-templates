@@ -1,0 +1,83 @@
+{
+  "document_type": "1005_voe",
+  "verification_type": "current",
+  "lender_info": {
+    "lender_name": "First Community Mortgage Corp.",
+    "lender_address": "1200 Main Street, Floor 8, Boston, MA 02110",
+    "loan_number": "FCM-2024-112233"
+  },
+  "applicant": {
+    "name": "Amanda Lynn Peterson",
+    "ssn": "XXX-XX-9012",
+    "signature_authorization": true,
+    "authorization_date": "2024-10-01"
+  },
+  "employer": {
+    "name": "Massachusetts General Hospital",
+    "address": {
+      "street": "55 Fruit Street",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02114"
+    },
+    "phone": "(617) 555-4500",
+    "fax": "(617) 555-4501",
+    "contact_name": "Thomas Wilson",
+    "contact_title": "Human Resources Specialist"
+  },
+  "employment_details": {
+    "currently_employed": true,
+    "employment_date_start": "2017-09-01",
+    "position_title": "Registered Nurse - ICU",
+    "employment_type": "full_time"
+  },
+  "current_income": {
+    "pay_frequency": "biweekly",
+    "current_gross_base": {
+      "amount": "42.50",
+      "period": "per_hour"
+    },
+    "year_to_date_earnings": {
+      "base_earnings": "66300.00",
+      "overtime": "12450.00",
+      "commissions": "0.00",
+      "bonus": "3000.00",
+      "total": "86550.00"
+    },
+    "prior_year_1": {
+      "year": "2023",
+      "base_earnings": "85000.00",
+      "overtime": "18200.00",
+      "commissions": "0.00",
+      "bonus": "4000.00",
+      "total": "113600.00"
+    },
+    "prior_year_2": {
+      "year": "2022",
+      "total": "105800.00"
+    }
+  },
+  "probability_continued_employment": {
+    "good": true,
+    "undetermined": false,
+    "unlikely": false,
+    "comments": "Ms. Peterson is a highly skilled ICU nurse with seven years of tenure. She has received multiple commendations for patient care and is scheduled for a pay increase effective January 2025."
+  },
+  "additional_information": {
+    "date_of_next_pay_increase": "2025-01-01",
+    "amount_of_next_increase": "4% annual adjustment"
+  },
+  "employer_certification": {
+    "completed_by": "Thomas Wilson",
+    "title": "Human Resources Specialist",
+    "signature_date": "2024-10-08",
+    "phone": "(617) 555-4500 ext 2245",
+    "email": "twilson@mgh.harvard.edu"
+  },
+  "validation": {
+    "employer_signed": true,
+    "dates_verified": true,
+    "income_verified": true,
+    "current_employment_confirmed": true
+  }
+}

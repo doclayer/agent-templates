@@ -1,0 +1,1 @@
+Example demonstrating extraction of VAT information from European invoices. Captures supplier details, VAT identification numbers, tax amounts, and compliance data for intra-EU transactions.

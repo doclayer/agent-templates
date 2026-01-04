@@ -1,0 +1,1 @@
+French biometric passport with regional issuing authority. Tests extraction of EU passport format including full multilingual labeling and birthplace identification.

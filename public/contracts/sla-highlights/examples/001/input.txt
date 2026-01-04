@@ -1,0 +1,140 @@
+SERVICE LEVEL AGREEMENT
+
+This Service Level Agreement ("SLA") is entered into between NexusCloud Technologies, Inc. ("Provider") and Acme Financial Corporation ("Customer") effective as of September 1, 2025.
+
+This SLA forms part of and is incorporated into the Master Services Agreement dated August 15, 2025 between Provider and Customer.
+
+1. SERVICE AVAILABILITY
+
+1.1 Uptime Commitment
+
+Provider commits to the following service availability levels:
+
+UPTIME TARGET: 99.95% availability measured on a monthly basis.
+
+This equates to a maximum of 21.9 minutes of unplanned downtime per month.
+
+Availability is calculated as:
+Monthly Uptime Percentage = ((Total Minutes in Month - Unplanned Downtime Minutes) / Total Minutes in Month) x 100
+
+1.2 Measurement Period
+
+Availability is measured on a calendar month basis, from 12:00:00 AM on the first day of the month to 11:59:59 PM on the last day of the month (UTC).
+
+1.3 Exclusions from Downtime Calculation
+
+The following are excluded from uptime calculations:
+
+a) Scheduled Maintenance: Maintenance windows occurring between 2:00 AM and 6:00 AM EST on Sundays, with at least 72 hours advance notice
+
+b) Emergency Maintenance: Critical security patches or urgent fixes, with reasonable effort to provide advance notice
+
+c) Customer-Caused Outages: Downtime resulting from Customer's actions, configurations, or third-party integrations managed by Customer
+
+d) Force Majeure Events: Natural disasters, war, terrorism, or events beyond Provider's reasonable control
+
+e) Network Connectivity: Issues with Customer's internet connectivity or ISP
+
+f) Beta Features: Any features designated as beta, preview, or experimental
+
+2. INCIDENT RESPONSE TIMES
+
+Provider shall respond to service incidents within the following timeframes:
+
+RESPONSE TIME COMMITMENTS:
+
+Critical Issues (Service Unavailable):
+- Initial Response: 15 minutes
+- Status Updates: Every 30 minutes
+- Target Resolution: 4 hours
+- Definition: Complete service outage affecting all users
+
+High Priority (Major Feature Impaired):
+- Initial Response: 1 hour
+- Status Updates: Every 2 hours
+- Target Resolution: 8 hours
+- Definition: Core functionality severely degraded, no workaround available
+
+Medium Priority (Feature Degraded):
+- Initial Response: 4 hours
+- Status Updates: Every 8 hours
+- Target Resolution: 24 hours
+- Definition: Non-critical feature impaired, workaround available
+
+Low Priority (Minor Issue):
+- Initial Response: 8 business hours
+- Status Updates: Upon request
+- Target Resolution: 5 business days
+- Definition: Minor issue with minimal business impact
+
+3. PENALTIES AND SERVICE CREDITS
+
+3.1 Service Credit Structure
+
+PENALTIES: If Provider fails to meet the uptime commitment, Customer is entitled to service credits as follows:
+
+Monthly Uptime Percentage          | Service Credit
+----------------------------------|----------------
+99.0% to < 99.95%                 | 10% of monthly fee
+98.0% to < 99.0%                  | 25% of monthly fee
+95.0% to < 98.0%                  | 50% of monthly fee
+Below 95.0%                       | 100% of monthly fee
+
+3.2 Maximum Credits
+
+Total service credits in any calendar month shall not exceed 100% of the monthly service fee for that month.
+
+3.3 Credit Request Process
+
+To receive a service credit:
+a) Customer must submit a written request within 30 days of the incident
+b) Request must include dates, times, and description of the downtime event
+c) Provider will validate the claim within 10 business days
+d) Approved credits will be applied to the next invoice
+
+3.4 Exclusive Remedy
+
+Service credits are Customer's sole and exclusive remedy for any failure to meet this SLA.
+
+4. MEASUREMENT AND REPORTING
+
+MEASUREMENT: Provider will monitor service availability using its internal monitoring systems. Customer will have access to a real-time status dashboard at status.nexuscloud.com.
+
+Monthly SLA reports will be provided within 10 business days of month end, including:
+- Actual uptime percentage achieved
+- Summary of any downtime incidents
+- Root cause analysis for Critical and High Priority incidents
+- Service credit calculations (if applicable)
+
+5. ESCALATION PROCEDURES
+
+If service levels are not being met, Customer may escalate as follows:
+
+Level 1: Technical Support Manager
+Level 2: Director of Customer Success
+Level 3: Vice President of Operations
+Level 4: Chief Operating Officer
+
+6. SLA MODIFICATIONS
+
+Provider may modify this SLA with 90 days written notice to Customer. Any material adverse changes require Customer consent.
+
+7. TERM
+
+This SLA remains in effect for the duration of the Master Services Agreement.
+
+ACKNOWLEDGED AND AGREED:
+
+NexusCloud Technologies, Inc.
+
+By: _______________________
+Name: David Mitchell
+Title: VP Operations
+Date: September 1, 2025
+
+Acme Financial Corporation
+
+By: _______________________
+Name: Sarah Park
+Title: CTO
+Date: September 1, 2025

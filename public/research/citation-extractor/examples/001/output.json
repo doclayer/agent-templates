@@ -1,0 +1,75 @@
+{
+  "citations": [
+    {
+      "authors": ["Anderson, M.", "Thompson, R."],
+      "year": "2023",
+      "title": "Deep learning approaches for medical image segmentation: A comprehensive review",
+      "journal": "Journal of Medical Imaging and Analysis",
+      "volume": "45",
+      "issue": "3",
+      "pages": "234-267",
+      "doi": "10.1016/j.jmia.2023.04.012",
+      "citation_type": "journal_article",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["Chen, L.", "Williams, S.", "Patel, N."],
+      "year": "2022",
+      "title": "Transformer architectures for time series forecasting",
+      "conference": "36th Conference on Neural Information Processing Systems (NeurIPS 2022)",
+      "pages": "1456-1469",
+      "publisher": "Curran Associates",
+      "citation_type": "conference_paper",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["Goodfellow, I.", "Bengio, Y.", "Courville, A."],
+      "year": "2016",
+      "title": "Deep learning",
+      "publisher": "MIT Press",
+      "citation_type": "book",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["Harrison, K."],
+      "year": "2024",
+      "title": "Federated learning in healthcare: Privacy-preserving machine learning for clinical applications",
+      "publisher": "Stanford University",
+      "citation_type": "thesis",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["Johnson, R."],
+      "year": "2023",
+      "title": "Attention mechanisms in natural language processing",
+      "arxiv_id": "2303.08774",
+      "citation_type": "preprint",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["Martinez, S."],
+      "year": "2021",
+      "title": "Statistical methods for genomic data analysis",
+      "book_title": "Handbook of computational biology",
+      "edition": "3rd",
+      "pages": "45-89",
+      "publisher": "Springer",
+      "editors": ["Roberts, P.", "Zhang, Q."],
+      "citation_type": "book_chapter",
+      "original_format": "APA"
+    },
+    {
+      "authors": ["World Health Organization"],
+      "year": "2023",
+      "title": "Global health statistics 2023",
+      "url": "https://www.who.int/data/global-health-statistics",
+      "access_date": "2023-12-01",
+      "citation_type": "web_resource",
+      "original_format": "APA"
+    }
+  ],
+  "total_citations": 7,
+  "format_distribution": {
+    "APA": 7
+  }
+}

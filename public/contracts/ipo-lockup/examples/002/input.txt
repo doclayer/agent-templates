@@ -1,0 +1,194 @@
+LOCK-UP AGREEMENT SUMMARY
+Institutional Investor Version
+
+OFFERING: BioGenesis Therapeutics, Inc.
+Initial Public Offering of Common Stock
+
+UNDERWRITERS:
+J.P. Morgan Securities LLC (Lead Bookrunner)
+Citigroup Global Markets Inc.
+Jefferies LLC
+Leerink Partners LLC
+
+EFFECTIVE DATE: June 1, 2025
+PRICING DATE: June 4, 2025
+EXPECTED CLOSING: June 7, 2025
+
+================================================================================
+LOCK-UP TERMS SUMMARY
+================================================================================
+
+This summary outlines the key terms of the Lock-Up Agreement executed by
+significant shareholders in connection with the IPO.
+
+1. LOCK-UP PARTIES
+
+The following parties have executed Lock-Up Agreements:
+
+A. INSIDERS (Standard 180-Day Lock-Up):
+   - All executive officers
+   - All members of the Board of Directors
+   - All employees with equity holdings
+
+B. MAJOR INSTITUTIONAL HOLDERS:
+
+   Shareholder: Venture Health Partners VI, L.P.
+   Type: Series A Lead Investor
+   Shares Locked: 15,000,000 shares (18.5% of post-IPO outstanding)
+   Lock-Up Period: 180 days from Pricing Date
+   Special Terms: Subject to early release provisions
+
+   Shareholder: OrbiMed Private Investments VII, LP
+   Type: Series B Lead Investor
+   Shares Locked: 12,500,000 shares (15.4% of post-IPO outstanding)
+   Lock-Up Period: 180 days from Pricing Date
+   Special Terms: Subject to early release provisions
+
+   Shareholder: RA Capital Healthcare Fund, L.P.
+   Type: Series C Investor
+   Shares Locked: 8,000,000 shares (9.9% of post-IPO outstanding)
+   Lock-Up Period: 90 days from Pricing Date (shorter lock-up)
+   Special Terms: Crossover investor exemption
+
+   Shareholder: Fidelity Select Biotechnology Portfolio
+   Type: IPO Investor / Crossover
+   Shares Locked: 3,000,000 shares (3.7% of post-IPO outstanding)
+   Lock-Up Period: 90 days from Pricing Date
+   Special Terms: Crossover investor exemption
+
+2. LOCK-UP PERIOD DETAILS
+
+Standard Lock-Up: 180 days from Pricing Date (June 4, 2025)
+Expiration: December 1, 2025
+
+Shortened Lock-Up (Crossover Investors): 90 days from Pricing Date
+Expiration: September 2, 2025
+
+3. TRANSFER RESTRICTIONS
+
+During the applicable Lock-Up Period, holders may NOT:
+
+(a) Offer, sell, contract to sell, pledge, grant any option to purchase, or
+    otherwise dispose of any shares
+
+(b) Enter into any hedging transaction (including swaps, collars, forward
+    sale contracts, or similar arrangements)
+
+(c) Request or demand registration of any shares
+
+(d) Publicly announce any intention to engage in any of the above
+
+4. PERMITTED TRANSFERS
+
+The following transfers ARE permitted during the Lock-Up Period:
+
+(a) Transfers as a bona fide gift (transferee must execute lock-up)
+
+(b) Distributions to limited partners, members, or shareholders of an
+    institutional holder (provided each distributee executes lock-up)
+
+(c) Transfers to affiliates or related funds under common management
+    (transferee must execute lock-up)
+
+(d) Transfers pursuant to a domestic relations order
+
+(e) Transfers to the Company for tax withholding purposes
+
+(f) Sales to cover tax obligations arising from vesting of RSUs, PROVIDED
+    such sales are made through a 10b5-1 plan established prior to IPO
+
+(g) Participation in a tender offer, merger, or other change of control
+    transaction (subject to approval by underwriters)
+
+5. EARLY RELEASE PROVISIONS
+
+A. AUTOMATIC EARLY RELEASE (applies to all locked-up shares):
+
+   Trigger: Company stock trades at 133% or more of IPO price ($26.60, based
+   on anticipated $20.00 IPO price) for 10 consecutive trading days after
+   the 90th day following Pricing Date.
+
+   Release: 33% of locked-up shares released for all holders
+
+B. PERFORMANCE-BASED RELEASE:
+
+   Trigger: Company announces positive Phase 3 clinical trial results for
+   lead drug candidate BGT-401 prior to lock-up expiration.
+
+   Release: 25% of locked-up shares released 30 days after announcement
+
+C. UNDERWRITER DISCRETIONARY RELEASE:
+
+   The Lead Bookrunner may, in its sole discretion, release any shareholder
+   from lock-up restrictions at any time, subject to:
+
+   - At least 3 business days advance notice to the Company
+   - Company press release announcement (for insiders)
+   - Volume limitations may apply
+
+6. STANDSTILL AND ORDERLY MARKET PROVISIONS
+
+For 12 months following lock-up expiration, major holders (>5%) agree to:
+
+(a) Provide 3 business days advance notice to Company before any sale
+    exceeding 1% of outstanding shares
+
+(b) Use reasonable efforts to execute sales in an orderly manner to
+    minimize market impact
+
+(c) Consider participation in any follow-on offerings before open
+    market sales
+
+7. LOCK-UP EXTENSION
+
+The Lock-Up Period will automatically extend for 18 additional days if:
+
+(a) Company releases earnings or pre-announces results during the final
+    17 days of the lock-up; OR
+
+(b) Company announces pending earnings release during the 16 days
+    following lock-up expiration
+
+8. VIOLATION PENALTIES
+
+Any violation of the Lock-Up Agreement will result in:
+
+(a) Automatic extension of lock-up by 90 days
+
+(b) Disgorgement of any trading profits to the Company
+
+(c) Potential exclusion from future Company offerings
+
+(d) The Company and Underwriters may seek specific performance and
+    injunctive relief
+
+9. TERMINATION
+
+Lock-Up Agreements automatically terminate if:
+
+(a) The IPO is not completed by December 31, 2025
+
+(b) The Underwriting Agreement is terminated prior to closing
+
+(c) The Company withdraws the Registration Statement
+
+================================================================================
+AGGREGATE LOCK-UP STATISTICS
+================================================================================
+
+Total Shares Subject to Lock-Up:     65,000,000 shares
+Percentage of Post-IPO Outstanding:  80.2%
+180-Day Lock-Up Shares:              53,500,000 shares (66.0%)
+90-Day Lock-Up Shares:               11,500,000 shares (14.2%)
+Float (Not Locked):                  16,000,000 shares (19.8%)
+
+================================================================================
+
+For questions regarding these Lock-Up terms, please contact:
+
+BioGenesis Therapeutics, Inc.
+General Counsel: Jennifer Morrison, Esq.
+Email: legal@biogenesistherapeutics.com
+
+J.P. Morgan Securities LLC
+ECM Syndicate

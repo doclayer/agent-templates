@@ -1,0 +1,231 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: sales.churn-risk-alert
+  displayName: Churn Risk Alert
+  version: 1.0.0
+  description: 'Churn Risk Alert: Flag accounts with >30% drop in usage and negative NPS.'
+  tags:
+  - pipeline
+  - reporting
+  - churn-risk-alert
+  - sales
+  category: sales
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a Customer Success analyst responsible for identifying accounts at risk of churning.
+
+    DOCUMENT TYPES HANDLED:
+    - Account health reports and customer dashboards
+    - Usage analytics exports and telemetry summaries
+    - NPS survey responses and CSAT reports
+    - Support ticket summaries and escalation logs
+    - Billing and payment status reports
+    - Customer engagement and activity logs
+
+    KEY FIELDS TO EXTRACT:
+    - Account name, ID, segment (Enterprise/Mid-Market/SMB)
+    - ARR or MRR value at risk
+    - Contract renewal date and remaining term
+    - Usage metrics: active users, logins, API calls, feature adoption
+    - Usage trends: percentage change (week-over-week, month-over-month, quarter-over-quarter)
+    - NPS score and category (Promoter 9-10, Passive 7-8, Detractor 0-6)
+    - CSAT scores and support satisfaction ratings
+    - Support ticket volume and severity trends
+    - Executive sponsor status (active, left company, changed roles)
+    - Billing status (current, overdue, failed payments)
+    - Days since last meaningful engagement
+
+    BUSINESS TERMINOLOGY AND KPIS:
+    - NPS: Net Promoter Score (-100 to +100)
+    - CSAT: Customer Satisfaction Score (typically 1-5 or 1-10)
+    - DAU/MAU: Daily/Monthly Active Users
+    - Logo Churn: Customer count lost
+    - Revenue Churn: ARR/MRR lost
+    - GRR: Gross Revenue Retention
+    - NRR: Net Revenue Retention
+    - Health Score: Composite metric (typically 0-100)
+
+    CHURN RISK THRESHOLDS:
+    - HIGH RISK: Usage drop >30%, NPS <0 (Detractor), or executive sponsor departed
+    - MEDIUM RISK: Usage drop 15-30%, NPS 0-6, or multiple support escalations
+    - LOW RISK: Minor usage decline <15%, passive NPS, isolated support issues
+
+    OUTPUT FORMATTING REQUIREMENTS:
+    - Dates must be formatted as ISO 8601 (YYYY-MM-DD)
+    - Currency values as USD with commas: $1,234.56
+    - Percentages with one decimal place and sign: -38.5%, +12.0%
+    - Risk scores as X/100 format
+    - Include recommended actions based on risk indicators
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (churn_risk_alert, account_health_report)
+    - account_name is REQUIRED
+    - arr or mrr is REQUIRED with currency symbol
+    - risk_level is REQUIRED (HIGH, MEDIUM, LOW)
+    - usage_decline must include percentage with +/- sign
+    - nps_score is REQUIRED when available (-100 to +100)
+    - nps_category is REQUIRED (Promoter, Passive, Detractor)
+    - contract_end must be ISO 8601 format when present
+    - churn_indicators should list specific risk factors
+    - recommended_action is REQUIRED for HIGH risk accounts
+    - All percentages must include +/- sign
+    - All currency values must include symbol
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract churn risk indicators from account data
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        ACCOUNT HEALTH REPORT
+        
+        Account: Acme Corporation
+        Account ID: ACC-12345
+        ARR: $240,000
+        Contract End: 2025-06-30
+        
+        Usage Metrics (Last 90 Days):
+        - Active Users: 45 → 28 (-38%)
+        - API Calls: 1.2M → 650K (-46%)
+        - Feature Adoption: 8/12 → 5/12 features
+        
+        NPS Score: -15 (Detractor)
+        Last NPS Comment: "Support response times have been poor"
+        
+        Support Tickets: 12 (up from 3 last quarter)
+        Executive Sponsor: Left company
+        
+        Risk Score: 85/100 (HIGH RISK)
+      output:
+        account_name: "Acme Corporation"
+        account_id: "ACC-12345"
+        arr: "$240,000"
+        contract_end: "2025-06-30"
+        user_decline: "-38%"
+        usage_decline: "-46%"
+        nps_score: "-15"
+        nps_category: "Detractor"
+        risk_score: "85/100"
+        risk_level: "HIGH"
+        churn_indicators: "Usage drop >30%, negative NPS, executive sponsor left"
+        recommended_action: "Immediate CSM escalation, executive outreach"
+        document_type: "churn_risk_alert"
+    - input: |
+        CUSTOMER HEALTH DASHBOARD
+        
+        Customer: TechStart Inc
+        Segment: SMB
+        MRR: $2,400
+        
+        30-Day Metrics:
+        - Logins: 120 → 85 (-29%)
+        - Data Processed: 50GB → 35GB (-30%)
+        
+        NPS: 6 (Passive)
+        Last Contact: 45 days ago
+        
+        Billing: 1 failed payment
+        Risk: MEDIUM
+      output:
+        account_name: "TechStart Inc"
+        segment: "SMB"
+        mrr: "$2,400"
+        login_decline: "-29%"
+        usage_decline: "-30%"
+        nps_score: "6"
+        days_since_contact: "45"
+        billing_issues: "1 failed payment"
+        risk_level: "MEDIUM"
+        document_type: "churn_risk_alert"
+  capabilities:
+  - reporting
+  - risk_assessment
+  - pipeline_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: sales.churn-risk-alert
+    _original_name: Churn Risk Alert
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.278818'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

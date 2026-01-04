@@ -1,0 +1,15 @@
+{
+  "parties": [
+    "NexusCloud Technologies, Inc.",
+    "Acme Financial Corporation"
+  ],
+  "uptime_target": "99.95% availability measured on a monthly basis (maximum 21.9 minutes unplanned downtime per month)",
+  "response_times": {
+    "Critical issues": "15 minutes initial response, updates every 30 minutes, 4-hour target resolution",
+    "High priority": "1 hour initial response, updates every 2 hours, 8-hour target resolution",
+    "Medium priority": "4 hours initial response, updates every 8 hours, 24-hour target resolution"
+  },
+  "penalties": "Service credits: 10% for 99.0%-99.95%; 25% for 98.0%-99.0%; 50% for 95.0%-98.0%; 100% for below 95.0%. Maximum credits capped at 100% of monthly fee.",
+  "measurement": "Monthly calendar basis (UTC). Provider internal monitoring with real-time dashboard at status.nexuscloud.com. Excludes scheduled maintenance (Sundays 2-6 AM EST), emergency maintenance, customer-caused outages, force majeure, and beta features.",
+  "document_type": "sla_agreement"
+}

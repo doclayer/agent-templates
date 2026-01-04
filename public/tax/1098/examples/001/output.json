@@ -1,0 +1,62 @@
+{
+  "document_type": "1098",
+  "tax_year": "2024",
+  "form_variant": "1098",
+  "corrected": false,
+  "lender": {
+    "name": "HOMETOWN MORTGAGE COMPANY",
+    "address": {
+      "street": "PO BOX 55555",
+      "city": "PHOENIX",
+      "state": "AZ",
+      "zip": "85001"
+    },
+    "tin": "XX-XXX0000",
+    "phone": "(800) 555-0100"
+  },
+  "borrower": {
+    "name": "JENNIFER A WILSON",
+    "address": {
+      "street": "123 SUNSET DRIVE",
+      "city": "SCOTTSDALE",
+      "state": "AZ",
+      "zip": "85251"
+    },
+    "tin": "XXX-XX-1234",
+    "account_number": "9876543210"
+  },
+  "mortgage_info": {
+    "box_1_mortgage_interest": "15234.67",
+    "box_2_outstanding_principal": "285000.00",
+    "box_3_origination_date": "2021-03-15",
+    "box_4_refund_overpaid_interest": "0.00",
+    "box_5_mortgage_insurance_premiums": "1440.00",
+    "box_6_points_paid": "0.00",
+    "box_7_property_address_different": false,
+    "box_8_property_address": "",
+    "box_9_properties_securing_mortgage": "1",
+    "box_10_other": "Property taxes paid from escrow: $3,850.00; Homeowner's insurance paid from escrow: $1,200.00",
+    "box_11_acquisition_date": "2021-03-15"
+  },
+  "property": {
+    "address": "123 SUNSET DRIVE, SCOTTSDALE, AZ 85251",
+    "is_primary_residence": true,
+    "number_of_units": "1"
+  },
+  "deduction_info": {
+    "total_deductible_interest": "15234.67",
+    "acquisition_debt_limit_applies": false,
+    "home_equity_debt_limit_applies": false,
+    "notes": [
+      "Mortgage under $750,000 limit",
+      "Originated after 12/15/2017 - new rules apply",
+      "PMI of $1,440.00 may be deductible (subject to income limits)"
+    ]
+  },
+  "validation": {
+    "lender_tin_valid": true,
+    "borrower_tin_valid": true,
+    "interest_reported": true,
+    "year_valid": true
+  }
+}

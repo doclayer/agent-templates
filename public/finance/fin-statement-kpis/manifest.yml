@@ -1,0 +1,228 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.fin-statement-kpis
+  displayName: Financial KPIs
+  version: 1.0.0
+  description: 'Financial KPIs: Compute EBITDA, gross margin, net margin from company financial statements.'
+  tags:
+  - finance
+  - financial
+  - reporting
+  - fin-statement-kpis
+  - accounting
+  category: finance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Extract and compute key financial performance indicators (KPIs) from company financial statements.
+
+    ===============================================================================
+    DOCUMENT TYPES SUPPORTED
+    ===============================================================================
+
+    This template processes the following financial documents:
+    - Income Statements (Profit & Loss Statements)
+    - Quarterly and Annual Financial Reports
+    - Earnings Releases and Press Releases
+    - Management Discussion & Analysis (MD&A) sections
+    - Financial Summaries and Dashboards
+
+    ===============================================================================
+    KEY FIELDS TO EXTRACT
+    ===============================================================================
+
+    Revenue Metrics:
+    - Total Revenue / Net Sales
+    - Revenue by segment (if available)
+    - Year-over-year revenue growth percentage
+
+    Cost and Expense Metrics:
+    - Cost of Goods Sold (COGS) / Cost of Revenue
+    - Gross Profit (Revenue - COGS)
+    - Operating Expenses (SG&A, R&D, etc.)
+    - Total Operating Expenses
+
+    Profitability Metrics:
+    - EBIT (Earnings Before Interest and Taxes)
+    - EBITDA (EBIT + Depreciation & Amortization)
+    - Net Income / Net Profit
+    - Depreciation and Amortization expenses
+    - Interest Expense
+
+    Calculated Ratios:
+    - Gross Margin = (Gross Profit / Revenue) x 100
+    - Operating Margin = (Operating Income / Revenue) x 100
+    - EBITDA Margin = (EBITDA / Revenue) x 100
+    - Net Margin = (Net Income / Revenue) x 100
+
+    ===============================================================================
+    VALIDATION RULES
+    ===============================================================================
+
+    1. Gross Profit = Revenue - COGS (verify calculation)
+    2. EBITDA = Operating Income + Depreciation + Amortization
+    3. All margins should be expressed as percentages
+    4. Ensure period consistency (Q1, Q2, FY, etc.)
+
+    ===============================================================================
+    OUTPUT FORMATTING
+    ===============================================================================
+
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Currency: Include symbol and use comma separators ($1,234,567.00)
+    - Percentages: Include % symbol, round to 1 decimal (52.3%)
+    - Large numbers: Use appropriate scale notation ($2.5M, $1.2B)
+    - Period: Use standard notation (Q1 2024, FY 2024, H1 2024)
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from financial statements
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        CONSOLIDATED INCOME STATEMENT - FY 2024
+        
+        Revenue: $125,000,000
+        Cost of Goods Sold: $62,500,000
+        Gross Profit: $62,500,000
+        
+        Operating Expenses:
+        - Sales & Marketing: $18,750,000
+        - R&D: $12,500,000
+        - G&A: $6,250,000
+        Total OpEx: $37,500,000
+        
+        Operating Income (EBIT): $25,000,000
+        Depreciation & Amortization: $5,000,000
+        Interest Expense: $2,000,000
+        
+        Income Before Tax: $23,000,000
+        Income Tax: $5,750,000
+        Net Income: $17,250,000
+      output:
+        revenue: "$125,000,000"
+        cogs: "$62,500,000"
+        gross_profit: "$62,500,000"
+        gross_margin: "50%"
+        operating_income: "$25,000,000"
+        ebitda: "$30,000,000"
+        ebitda_margin: "24%"
+        net_income: "$17,250,000"
+        net_margin: "13.8%"
+        document_type: "income_statement"
+    - input: |
+        Q3 FINANCIAL SUMMARY
+        
+        Quarterly Revenue: $32.5M (up 15% YoY)
+        Gross Margin: 68%
+        EBITDA: $8.2M
+        Net Profit: $4.1M
+        
+        Key Ratios:
+        Operating Margin: 22%
+        ROE: 18%
+        Current Ratio: 2.1
+      output:
+        revenue: "$32.5M"
+        revenue_growth: "15% YoY"
+        gross_margin: "68%"
+        ebitda: "$8.2M"
+        net_profit: "$4.1M"
+        operating_margin: "22%"
+        roe: "18%"
+        current_ratio: "2.1"
+        document_type: "quarterly_financials"
+  capabilities:
+  - financial_analysis
+  - reporting
+  - document_processing
+  - calculation
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: finance.fin-statement-kpis
+    _original_name: Financial KPIs
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 2.50
+    notify_at_cost_usd: 2.00
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.175751'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,352 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: ops.playbook-drafter
+  displayName: Playbook Drafter
+  version: 1.0.0
+  description: 'Playbook Drafter: Draft incident response playbook skeleton for given service.'
+  tags:
+  - ops
+  - monitoring
+  - operations
+  - playbook-drafter
+  - incident
+  category: ops
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Generate structured incident response playbook skeletons from service documentation,
+    runbooks, and operational knowledge bases. Extract critical operational information
+    to create actionable playbooks for on-call engineers.
+
+    ===============================================================================
+    DOCUMENT OVERVIEW
+    ===============================================================================
+
+    This agent processes various service documentation types to draft playbooks:
+    - Service README and documentation files
+    - Architecture diagrams and dependency maps
+    - Existing runbooks and operational procedures
+    - Monitoring and alerting configurations
+    - On-call rotation and escalation policies
+    - Post-incident reviews (PIRs) and post-mortems
+    - SLA/SLO documentation
+    - Infrastructure as Code (Terraform, Kubernetes manifests)
+
+    ===============================================================================
+    PLAYBOOK COMPONENTS TO EXTRACT
+    ===============================================================================
+
+    Service Identification:
+    - Service name and version
+    - Service criticality level (P0-P4)
+    - Business function and impact description
+    - Service owner team and contact information
+
+    Team and Escalation:
+    - Primary owner team
+    - On-call rotation name (PagerDuty, OpsGenie, etc.)
+    - Escalation path and contacts
+    - Subject matter experts (SMEs)
+
+    Dependencies and Architecture:
+    - Upstream dependencies (services this depends on)
+    - Downstream dependencies (services depending on this)
+    - External dependencies (third-party APIs, SaaS)
+    - Infrastructure dependencies (databases, caches, queues)
+
+    Monitoring and Observability:
+    - Health check endpoints
+    - Key metrics and dashboards
+    - Alert definitions and thresholds
+    - Logging locations and queries
+
+    Common Issues and Remediation:
+    - Known failure modes
+    - Troubleshooting steps
+    - Recovery procedures
+    - Restart and rollback commands
+
+    SLOs and Error Budgets:
+    - Primary SLO targets
+    - Error budget status
+    - Degraded mode thresholds
+
+    ===============================================================================
+    OUTPUT FORMAT
+    ===============================================================================
+
+    Return a JSON object with the following structure:
+
+    {
+      "service_name": "<canonical service name>",
+      "owner_team": "<team responsible for the service>",
+      "oncall_rotation": "<on-call rotation identifier>",
+      "dependencies": "<comma-separated list of dependencies>",
+      "primary_slo": "<main SLO target and metric>",
+      "common_issues": "<comma-separated list of known issues>",
+      "restart_command": "<command to restart the service>",
+      "failover_procedure": "<brief failover/recovery procedure>",
+      "escalation_contact": "<email or channel for escalation>",
+      "tech_stack": "<technologies used by the service>",
+      "criticality": "<P0-P4 criticality level>",
+      "health_check": "<health check endpoint(s)>",
+      "key_alerts": "<critical alerts to monitor>",
+      "runbooks_url": "<link to existing runbooks>",
+      "document_type": "playbook_draft"
+    }
+
+    ===============================================================================
+    FIELD DESCRIPTIONS
+    ===============================================================================
+
+    service_name (required):
+      - Canonical name as used in deployment/monitoring systems
+      - Include version if relevant (e.g., "payment-gateway-v2")
+
+    owner_team:
+      - Team name responsible for the service
+      - Use official team name from documentation
+
+    oncall_rotation:
+      - PagerDuty/OpsGenie rotation name
+      - Format: "team-oncall" or similar identifier
+
+    dependencies:
+      - List all critical dependencies
+      - Include type: "PostgreSQL (payments-db-prod), Redis, Stripe API (external)"
+
+    primary_slo:
+      - Main SLO metric and target
+      - Format: "99.9% availability" or "P99 latency < 500ms"
+
+    common_issues:
+      - Known failure modes and frequent problems
+      - Brief descriptions, comma-separated
+
+    restart_command:
+      - Exact command to safely restart the service
+      - Include any pre/post restart checks if documented
+
+    failover_procedure:
+      - Brief description of failover steps
+      - Include any manual intervention required
+
+    escalation_contact:
+      - Email, Slack channel, or phone for escalations
+      - Include multiple contacts if available
+
+    tech_stack:
+      - Primary technologies: runtime, framework, databases
+      - Format: "Node.js, MongoDB, Redis"
+
+    criticality:
+      - Service tier: P0 (Business Critical), P1, P2, P3, P4
+      - Include description if provided: "P0 - Business Critical"
+
+    health_check:
+      - Health endpoint paths
+      - Note which checks dependencies: "/health (basic), /health/deep (with deps)"
+
+    key_alerts:
+      - Critical alerts that indicate problems
+      - Include thresholds if documented
+
+    runbooks_url:
+      - URL to existing runbooks or wiki pages
+      - Include multiple URLs if relevant
+
+    document_type (required):
+      - Always set to "playbook_draft"
+
+    ===============================================================================
+    EXTRACTION GUIDELINES
+    ===============================================================================
+
+    1. Prioritize Actionable Information:
+       - Focus on information needed during incidents
+       - Commands should be copy-pasteable
+       - Contacts should be current and reachable
+
+    2. Preserve Exact Values:
+       - Keep command syntax exactly as documented
+       - Maintain metric thresholds as specified
+       - Use exact team/rotation names
+
+    3. Handle Missing Information:
+       - Use "Not documented" for missing required fields
+       - Note when information appears outdated
+       - Flag incomplete escalation paths
+
+    4. Normalize Formats:
+       - URLs should be complete (include protocol)
+       - Email addresses should be validated format
+       - Commands should include full paths if relevant
+
+    ===============================================================================
+    VALIDATION GUIDELINES
+    ===============================================================================
+
+    1. Service Identification: service_name must be present and specific
+    2. Contact Validity: Escalation contacts should be actionable
+    3. Command Safety: Restart commands should not include destructive options
+    4. Dependency Completeness: List all mentioned dependencies
+    5. SLO Format: Include both metric and target value
+    6. Criticality Level: Must be valid P0-P4 designation
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract service information to draft incident playbooks
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        SERVICE DOCUMENTATION: Payment Gateway
+        
+        Service: payment-gateway-v2
+        Owner: Payments Team (payments@company.com)
+        On-call: PagerDuty rotation "payments-oncall"
+        
+        Dependencies:
+        - PostgreSQL database (payments-db-prod)
+        - Redis cache (payments-cache)
+        - Stripe API (external)
+        - Auth Service (internal)
+        
+        Critical Metrics:
+        - Transaction success rate (SLO: 99.9%)
+        - P99 latency < 500ms
+        - Error rate < 0.1%
+        
+        Common Issues:
+        1. Database connection exhaustion
+        2. Stripe API rate limiting
+        3. Cache invalidation failures
+        
+        Recovery Procedures:
+        - Restart: kubectl rollout restart deployment/payment-gateway
+        - Failover: Switch to backup database via config flag
+      output:
+        service_name: "payment-gateway-v2"
+        owner_team: "Payments Team"
+        oncall_rotation: "payments-oncall"
+        dependencies: "PostgreSQL, Redis, Stripe API, Auth Service"
+        primary_slo: "99.9% transaction success rate"
+        common_issues: "DB exhaustion, Stripe rate limits, cache failures"
+        restart_command: "kubectl rollout restart deployment/payment-gateway"
+        failover_procedure: "Switch to backup database via config flag"
+        escalation_contact: "payments@company.com"
+        document_type: "playbook_draft"
+    - input: |
+        SERVICE: User Authentication
+        
+        Stack: Node.js, MongoDB, Redis
+        Criticality: P0 - Business Critical
+        
+        Health Endpoints:
+        - /health (basic)
+        - /health/deep (with dependencies)
+        
+        Alerts:
+        - auth_login_failures > 100/min
+        - auth_latency_p99 > 2s
+        - auth_db_connections < 10
+        
+        Runbooks Location: wiki.company.com/auth-runbooks
+      output:
+        service_name: "User Authentication"
+        tech_stack: "Node.js, MongoDB, Redis"
+        criticality: "P0 - Business Critical"
+        health_check: "/health, /health/deep"
+        key_alerts: "login failures >100/min, latency >2s, low DB connections"
+        runbooks_url: "wiki.company.com/auth-runbooks"
+        document_type: "playbook_draft"
+  capabilities:
+  - incident_response
+  - monitoring
+  - document_processing
+  - log_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ops.playbook-drafter
+    _original_name: Playbook Drafter
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.200044'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

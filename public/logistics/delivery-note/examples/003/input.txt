@@ -1,0 +1,217 @@
+CMR CONSIGNMENT NOTE
+INTERNATIONAL CARRIAGE OF GOODS BY ROAD
+(Convention on the Contract for the International Carriage of Goods by Road)
+
+CMR No: CMR-2024-DE-892567
+Date: November 28, 2024
+
+*** PARTIAL DELIVERY - EXCEPTIONS NOTED ***
+
+1. SENDER (Name, address, country):
+BAYERN PRECISION TOOLS GMBH
+Industriestrasse 78
+D-90411 Nurnberg
+Germany
+Tel: +49 911 456 7890
+VAT: DE234567890
+
+2. CONSIGNEE (Name, address, country):
+TOOLMASTERS DISTRIBUTION SRL
+Strada Industriilor 45
+Sector 6
+060754 Bucharest
+Romania
+Tel: +40 21 345 6789
+CUI: RO12345678
+
+3. PLACE OF DELIVERY OF THE GOODS:
+TOOLMASTERS WAREHOUSE
+Strada Industriilor 45, Bucharest
+Delivery Bay 3
+Contact: Ionescu Alexandru
+Tel: +40 72 123 4567
+
+4. PLACE AND DATE OF TAKING OVER:
+Bayern Precision Tools GmbH
+Nurnberg, Germany
+Date: November 25, 2024
+Time: 08:00
+
+5. DOCUMENTS ATTACHED:
+- Commercial Invoice: BPT-INV-2024-8956
+- Packing List: BPT-PL-2024-8956
+- Certificate of Origin: EUR.1 DE/2024/789012
+- Quality Certificates: QC-2024-001 to QC-2024-003
+- Material Safety Data Sheets (cutting fluids)
+
+6. MARKS AND NUMBERS  |  7. NUMBER OF   |  8. METHOD OF  |  9. NATURE OF GOODS
+   PACKAGES          |     PACKAGES    |    PACKING     |
+
+TOOLMASTERS BUCHAREST    6 PALLETS      EUR PALLETS    PRECISION CUTTING TOOLS
+PO# TM-2024-5678                        SHRINK WRAP    - END MILLS (CARBIDE)
+CMR-2024-DE-892567                      CARDBOARD      - DRILL BITS (HSS/COBALT)
+FRAGILE                                 BOXES          - TAPS AND DIES
+THIS SIDE UP                                           - CUTTING FLUID (25L DRUMS)
+MADE IN GERMANY                                        HS: 8207.70.1000, 8207.50.1000
+                                                       3403.19.1000
+
+PALLET BREAKDOWN:
+Pallet 1/6: END MILLS 50 BOXES
+Pallet 2/6: END MILLS 50 BOXES
+Pallet 3/6: DRILL BITS 40 BOXES
+Pallet 4/6: DRILL BITS 40 BOXES
+Pallet 5/6: TAPS AND DIES 30 BOXES
+Pallet 6/6: CUTTING FLUID 8 DRUMS (25L each)
+
+10. STATISTICAL NUMBER: 8207701000
+
+11. GROSS WEIGHT (KG): 4,850 KG
+
+12. VOLUME (M3): 14.5 CBM
+
+13. SENDER'S INSTRUCTIONS:
+- Delivery appointment required 24h in advance
+- Temperature: Cutting fluid 5-25C
+- Handle with care - precision instruments
+- Signature required from authorized personnel
+- Verify quantities before signing
+
+14. INSTRUCTIONS AS TO PAYMENT OF CARRIAGE:
+CARRIAGE PREPAID BY SENDER
+Freight Charges: EUR 2,850.00
+
+15. CASH ON DELIVERY: N/A
+
+16. CARRIER (Name, address, country):
+FIRST CARRIER:
+SCHENKER DEUTSCHLAND AG
+Kruppstrasse 4
+D-45128 Essen
+Germany
+License: EU-DE-2024-456789
+Driver: Thomas Weber
+Vehicle: D-ES 4567 / Trailer: D-ES 891
+
+17. SUCCESSIVE CARRIERS:
+SECOND CARRIER (from Austria):
+DHL FREIGHT AUSTRIA GMBH
+Cargo City Nord
+A-1300 Wien-Flughafen
+Austria
+License: EU-AT-2024-234567
+Driver: Franz Huber
+Vehicle: W-45678F
+
+THIRD CARRIER (Hungary to Romania):
+WABERER'S INTERNATIONAL ZRT
+Nagytetetenyi ut 218
+H-1225 Budapest
+Hungary
+License: EU-HU-2024-345678
+Driver: Kovacs Istvan
+Vehicle: AAA-567
+
+18. CARRIER'S RESERVATIONS AND OBSERVATIONS:
+
+*** RESERVATIONS MADE AT LOADING (Nurnberg, 25.11.2024) ***
+Carrier 1 (Schenker): Pallet 6/6 - 1 drum (Cutting fluid) with visible dent on top.
+Shipper acknowledges. Contents verified intact.
+
+*** RESERVATIONS MADE AT HANDOVER (Vienna, 26.11.2024) ***
+Carrier 2 (DHL): No additional observations. Goods received as per Carrier 1 notes.
+
+*** RESERVATIONS MADE AT HANDOVER (Budapest, 27.11.2024) ***
+Carrier 3 (Waberer's): Pallet 2/6 - Minor shrink wrap tear. Contents appear intact.
+Noted and photographed.
+
+19. SPECIAL AGREEMENTS: N/A
+
+20. TO BE PAID BY:
+[X] SENDER    [ ] CONSIGNEE    [ ] OTHERS
+
+21. ESTABLISHED IN: Nurnberg, Germany
+    DATE: November 25, 2024
+    NUMBER OF COPIES: 4 (1 Sender, 1 Consignee, 2 Carriers)
+
+DELIVERY INFORMATION:
+
+DELIVERY ATTEMPT 1: November 28, 2024, 14:30
+Status: PARTIAL DELIVERY - EXCEPTIONS NOTED
+
+*** EXCEPTIONS AT DELIVERY ***
+
+EXCEPTION 1 - SHORTAGE:
+Pallet 3/6 (Drill Bits): 40 boxes loaded, 38 boxes delivered
+2 BOXES MISSING - Contents: 200 pcs HSS Drill Bits (Item: DB-HSS-8MM)
+Driver notes: Shortage discovered at destination. Pallets were sealed at origin.
+Investigation required.
+
+EXCEPTION 2 - DAMAGE:
+Pallet 1/6 (End Mills): 5 boxes with water damage
+Boxes 12, 18, 25, 31, 47 - External cardboard wet, rust visible on packaging
+Cause: Suspected exposure during overnight parking in heavy rain (26.11.2024)
+Photos taken: IMG-2024-1128-001 to IMG-2024-1128-015
+Damaged goods: 50 pcs Carbide End Mills (Item: EM-CARB-10MM)
+
+EXCEPTION 3 - REFUSED:
+Pallet 6/6 (Cutting Fluid): 8 drums loaded, 7 drums accepted
+1 DRUM REFUSED - Visible dent (as noted at loading) AND leaked seal discovered
+Contents possibly contaminated. Return to sender required.
+Drum marking: CF-25L-LOT2024-8956-08
+
+GOODS RECEIVED:
+[ ] Complete shipment
+[X] Partial delivery - with reservations as noted
+
+ITEMS DELIVERED AND ACCEPTED:
+- Pallet 1/6: 45 boxes accepted, 5 boxes damaged (held for claim)
+- Pallet 2/6: 50 boxes accepted
+- Pallet 3/6: 38 boxes accepted, 2 boxes short
+- Pallet 4/6: 40 boxes accepted
+- Pallet 5/6: 30 boxes accepted
+- Pallet 6/6: 7 drums accepted, 1 drum refused
+
+22. SIGNATURE AND STAMP OF SENDER:
+Bayern Precision Tools GmbH
+[SIGNED & STAMPED]
+Klaus Muller, Shipping Manager
+Date: 25.11.2024
+
+23. SIGNATURE AND STAMP OF CARRIER:
+Schenker Deutschland AG
+[SIGNED & STAMPED]
+Thomas Weber, Driver
+Date: 25.11.2024
+
+24. GOODS RECEIVED BY CONSIGNEE:
+PARTIAL ACCEPTANCE WITH RESERVATIONS
+
+Received by: Ionescu Alexandru
+Title: Warehouse Manager
+Signature: [SIGNED]
+Date: November 28, 2024
+Time: 15:45
+
+Company Stamp: [TOOLMASTERS DISTRIBUTION SRL]
+
+RESERVATIONS NOTED ON RECEIPT:
+"Goods received with shortages and damages as described above.
+Right to claim reserved. Claim notification to be sent within 7 days."
+
+CLAIM NOTIFICATION:
+Claim Reference: CLM-2024-TM-00892
+Claim Filed: November 28, 2024
+Claim Amount (Preliminary): EUR 3,250.00
+- Missing goods: EUR 1,800.00
+- Damaged goods: EUR 1,200.00
+- Refused goods: EUR 250.00
+
+Claim Notified To:
+- Schenker Deutschland AG (First Carrier)
+- Bayern Precision Tools GmbH (Sender)
+
+RETURN SHIPMENT ARRANGED:
+Refused Drum (CF-25L-LOT2024-8956-08)
+Return CMR: CMR-2024-RO-456789
+Return Carrier: Waberer's International Zrt
+Scheduled Pickup: November 30, 2024

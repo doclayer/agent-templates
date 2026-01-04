@@ -1,0 +1,102 @@
+{
+  "document_type": "us_drivers_license",
+  "license_number": "123 456 789",
+  "license_number_normalized": "123456789",
+  "license_number_note": "NY format uses spaces (3-3-3); some systems expect continuous digits",
+  "state": "NY",
+  "state_full": "New York",
+  "full_name": "MARIA ELENA DEL CARMEN MARTINEZ-GONZALEZ",
+  "last_name": "MARTINEZ-GONZALEZ",
+  "last_name_note": "Combined paternal + maternal surnames (Spanish naming convention)",
+  "first_name": "MARIA",
+  "middle_name": "ELENA DEL CARMEN",
+  "suffix": "",
+  "name_parsing": {
+    "given_names": "MARIA ELENA DEL CARMEN",
+    "paternal_surname": "MARTINEZ",
+    "maternal_surname": "GONZALEZ",
+    "convention": "Spanish (both parents' surnames)",
+    "hyphenated": true
+  },
+  "date_of_birth": "1988-08-22",
+  "sex": "F",
+  "height": "5-04",
+  "weight": null,
+  "eye_color": "BRN",
+  "hair_color": null,
+  "address": {
+    "street": "1234 BROADWAY",
+    "unit": "APT 4F",
+    "city": "NEW YORK",
+    "state": "NY",
+    "zip": "10001"
+  },
+  "issue_date": "2019-03-15",
+  "expiry_date": "2024-08-22",
+  "expiry_status": {
+    "base_status": "EXPIRED",
+    "extension_applied": true,
+    "extended_expiry": "2025-08-22",
+    "extension_authority": "Executive Order 202.XX (COVID-19)",
+    "extension_validity": "UNCERTAIN",
+    "extension_note": "NY COVID extensions were phased out in 2024; verify current status with DMV"
+  },
+  "license_class": "D",
+  "restrictions": "A",
+  "restrictions_decoded": "Corrective lenses required",
+  "endorsements": "NONE",
+  "real_id_compliant": false,
+  "real_id_notes": {
+    "star_present": false,
+    "valid_for_driving": true,
+    "valid_for_state_id": true,
+    "valid_for_federal_purposes": false,
+    "federal_deadline": "2025-05-07",
+    "recommendation": "Holder should obtain REAL ID compliant license for TSA/federal use"
+  },
+  "organ_donor": true,
+  "veteran": false,
+  "document_discriminator": "1234567890123456789012345",
+  "document_status": "expired_with_extension",
+  "document_condition": {
+    "overall": "Normal wear for age",
+    "photo_condition": "Slightly faded but identifiable",
+    "extension_sticker": "Properly affixed, appears genuine",
+    "lamination": "Intact",
+    "barcode": "Likely scannable"
+  },
+  "verification_assessment": {
+    "document_genuine": true,
+    "currently_valid": "UNCERTAIN - depends on extension policy status",
+    "requires_verification": true,
+    "verification_steps": [
+      "Check NY DMV current policy on COVID extension validity",
+      "Verify if extension period has officially ended",
+      "Confirm holder has not already renewed"
+    ]
+  },
+  "extraction_confidence": 0.85,
+  "special_considerations": [
+    "Spanish naming convention with dual surnames",
+    "License shows EXPIRED on face but has extension sticker",
+    "Extension validity uncertain - policy may have ended",
+    "Not REAL ID compliant - limited federal use after deadline",
+    "NY license number format with spaces differs from some systems",
+    "Multiple given names including 'DEL CARMEN'"
+  ],
+  "acceptance_recommendations": {
+    "for_driving": "Valid if extension still in effect",
+    "for_kyc_state_level": "Acceptable with extension verification",
+    "for_federal_purposes": "NOT ACCEPTABLE - no REAL ID star",
+    "for_tsa_travel": "NOT ACCEPTABLE after 05/07/2025"
+  },
+  "pii_handling_notes": [
+    "Contains driver's license number (state-issued unique ID)",
+    "Contains full residential address",
+    "Contains date of birth",
+    "Contains physical descriptors",
+    "Organ donor status is sensitive health-related data",
+    "Subject to DPPA (Driver's Privacy Protection Act)",
+    "Subject to NY State privacy laws"
+  ]
+}

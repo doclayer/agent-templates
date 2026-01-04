@@ -1,0 +1,276 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.1099-nec
+  displayName: IRS Form 1099-NEC Extractor
+  version: 1.0.0
+  description: 'Extract nonemployee compensation from IRS Form 1099-NEC. Captures contractor payments, freelancer income, and self-employment earnings subject to self-employment tax.'
+  tags:
+  - tax
+  - '1099'
+  - 1099-nec
+  - irs
+  - contractor
+  - freelance
+  - self-employment
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form 1099-NEC (Nonemployee Compensation).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1099-NEC PURPOSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form 1099-NEC reports nonemployee compensation of $600 or more paid to:
+    - Independent contractors
+    - Freelancers
+    - Self-employed individuals
+    - Gig workers
+    - Consultants
+
+    This form was reintroduced in 2020 (nonemployee compensation previously on 1099-MISC Box 7).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1099-nec",
+      "tax_year": "YYYY",
+      "form_copy": "A/B/C/1/2",
+      "corrected": true/false,
+      "void": true/false,
+
+      "payer": {
+        "name": "Payer's business name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XX-XXXXXXX (masked)",
+        "phone": "Phone number if shown"
+      },
+
+      "recipient": {
+        "name": "Recipient's name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XXX-XX-NNNN or XX-NNNNNNN (masked)",
+        "tin_type": "SSN or EIN",
+        "account_number": "Account number if shown"
+      },
+
+      "compensation": {
+        "box_1_nonemployee_compensation": "Nonemployee compensation",
+        "box_2_payer_direct_sales": "Payer made direct sales of $5,000 or more",
+        "box_4_federal_tax_withheld": "Federal income tax withheld"
+      },
+
+      "state_info": [
+        {
+          "state": "State code",
+          "state_id": "State payer's ID number",
+          "state_income": "State income"
+        }
+      ],
+
+      "derived_calculations": {
+        "subject_to_se_tax": true/false,
+        "estimated_se_tax": "Estimated self-employment tax (15.3%)",
+        "estimated_income_tax": "Rough income tax estimate",
+        "quarterly_estimate": "Suggested quarterly payment"
+      },
+
+      "validation": {
+        "payer_tin_valid": true/false,
+        "recipient_tin_valid": true/false,
+        "threshold_met": true/false,
+        "year_valid": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BOX DESCRIPTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 - Nonemployee Compensation:
+    - Fees, commissions, prizes, awards for services
+    - Payments to independent contractors
+    - Professional fees (attorneys, accountants, etc.)
+    - Payments for services by non-employees
+
+    Box 2 - Payer made direct sales of $5,000 or more:
+    - Checkbox for consumer products sold for resale
+    - Not a dollar amount
+
+    Box 4 - Federal income tax withheld:
+    - Backup withholding (usually 24%)
+    - Applied when TIN missing/incorrect
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SELF-EMPLOYMENT TAX IMPLICATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 amounts are subject to:
+    - Self-employment tax (15.3% on 92.35% of net earnings)
+      - Social Security: 12.4% up to wage base
+      - Medicare: 2.9% (additional 0.9% above $200K/$250K)
+    - Regular income tax at marginal rate
+    - State income tax if applicable
+
+    Self-employed individuals should make quarterly estimated payments.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPORTING THRESHOLD:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - $600 or more in nonemployee compensation
+    - Any amount with backup withholding
+    - Direct sales of $5,000+ (checkbox only)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    KEY DIFFERENCES FROM W-2:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1099-NEC (Contractor):
+    - No FICA withholding by payer
+    - Recipient pays self-employment tax
+    - No benefits/401k through payer
+    - Recipient responsible for quarterly estimates
+
+    W-2 (Employee):
+    - FICA withheld by employer (6.2% + 1.45%)
+    - Employer pays matching FICA
+    - May receive benefits
+    - Taxes withheld each paycheck
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from 1099-NEC forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        1099-NEC                                   2024
+        Nonemployee Compensation                  Copy B
+
+        PAYER'S name, street address, city, state, ZIP
+        TECH SOLUTIONS INC
+        500 SILICON VALLEY BLVD
+        PALO ALTO, CA 94301
+
+        PAYER'S TIN: 94-1234567
+        PAYER'S phone: (650) 555-1234
+
+        RECIPIENT'S TIN: 123-45-6789
+        RECIPIENT'S name: ALEX DEVELOPER
+        Street address: 100 FREELANCE WAY
+        City, state, ZIP: SAN FRANCISCO, CA 94102
+
+        Account number: CONTRACTOR-2024-456
+
+        1 Nonemployee compensation: $75,000.00
+        4 Federal income tax withheld: $0.00
+
+        5 State: CA  6 State ID: 94-1234567  7 State income: $75,000.00
+      output:
+        document_type: "1099-nec"
+        tax_year: "2024"
+        form_copy: "B"
+        corrected: false
+        void: false
+        payer:
+          name: "TECH SOLUTIONS INC"
+          address:
+            street: "500 SILICON VALLEY BLVD"
+            city: "PALO ALTO"
+            state: "CA"
+            zip: "94301"
+          tin: "XX-XXX4567"
+          phone: "(650) 555-1234"
+        recipient:
+          name: "ALEX DEVELOPER"
+          address:
+            street: "100 FREELANCE WAY"
+            city: "SAN FRANCISCO"
+            state: "CA"
+            zip: "94102"
+          tin: "XXX-XX-6789"
+          tin_type: "SSN"
+          account_number: "CONTRACTOR-2024-456"
+        compensation:
+          box_1_nonemployee_compensation: "75000.00"
+          box_2_payer_direct_sales: false
+          box_4_federal_tax_withheld: "0.00"
+        state_info:
+          - state: "CA"
+            state_id: "94-1234567"
+            state_income: "75000.00"
+        derived_calculations:
+          subject_to_se_tax: true
+          estimated_se_tax: "10597.50"
+          estimated_income_tax: "12500.00"
+          quarterly_estimate: "5775.00"
+        validation:
+          payer_tin_valid: true
+          recipient_tin_valid: true
+          threshold_met: true
+          year_valid: true
+
+  capabilities:
+  - tax_extraction
+  - 1099_processing
+  - contractor_reporting
+  - self_employment_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

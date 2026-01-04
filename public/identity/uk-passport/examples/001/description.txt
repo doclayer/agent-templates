@@ -1,0 +1,1 @@
+Post-Brexit UK passport with blue cover design and current format. Tests extraction of British passports issued after EU departure with updated documentation style.

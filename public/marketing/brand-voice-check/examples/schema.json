@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Brand Voice Consistency",
+  "description": "Brand Voice Consistency: Score text for adherence to brand voice guidelines.",
+  "type": "object",
+  "properties": {
+    "content_type": {
+      "type": "string",
+      "description": "Type of content being analyzed"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Brand name being evaluated"
+    },
+    "campaign_name": {
+      "type": "string",
+      "description": "Name of the marketing campaign"
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Platforms where content will be published"
+    },
+    "review_period": {
+      "type": "string",
+      "description": "Time period covered by the review"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Date and time of analysis"
+    },
+    "consistency_score": {
+      "type": "string",
+      "description": "Overall brand voice consistency score"
+    },
+    "tone_adherence": {
+      "type": "string",
+      "description": "Assessment of tone adherence to brand guidelines"
+    },
+    "voice_attributes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Scores for individual voice attributes (e.g., professional, innovative, warm)"
+    },
+    "posts_analyzed": {
+      "type": "integer",
+      "description": "Number of posts analyzed in the review"
+    },
+    "platform_breakdown": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "posts_count": {
+            "type": "integer"
+          },
+          "average_score": {
+            "type": "string"
+          },
+          "hashtag_compliance": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Breakdown of analysis by platform"
+    },
+    "positives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Positive aspects of brand voice adherence"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "Type of issue identified"
+          },
+          "location": {
+            "type": "string",
+            "description": "Location of the issue in the content"
+          },
+          "platform": {
+            "type": "string",
+            "description": "Platform where issue was found"
+          },
+          "text": {
+            "type": "string",
+            "description": "Problematic text"
+          },
+          "detail": {
+            "type": "string",
+            "description": "Details about the issue"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommended fix for the issue"
+          }
+        }
+      },
+      "description": "List of brand voice issues identified"
+    },
+    "issue_count": {
+      "type": "integer",
+      "description": "Total number of issues found"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Overall severity of issues (e.g., minor, significant)"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of recommendations for improving brand voice"
+    },
+    "emoji_usage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Assessment of emoji usage by platform"
+    },
+    "readability_score": {
+      "type": "string",
+      "description": "Readability grade level assessment"
+    },
+    "word_count": {
+      "type": "integer",
+      "description": "Total word count of analyzed content"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of document (brand_voice_audit, content_voice_review)"
+    },
+    "asset": {
+      "type": "string",
+      "description": "Asset being analyzed"
+    },
+    "friendly_score": {
+      "type": "string",
+      "description": "Score for friendly tone"
+    },
+    "expert_score": {
+      "type": "string",
+      "description": "Score for expert positioning"
+    },
+    "innovative_score": {
+      "type": "string",
+      "description": "Score for innovative messaging"
+    },
+    "flagged_posts": {
+      "type": "string",
+      "description": "Number or list of flagged posts"
+    },
+    "readability": {
+      "type": "string",
+      "description": "Readability assessment"
+    },
+    "overall_status": {
+      "type": "string",
+      "description": "Overall status of brand voice compliance"
+    },
+    "issues_count": {
+      "type": "string",
+      "description": "Issues count as string"
+    },
+    "issues_summary": {
+      "type": "string",
+      "description": "Summary of issues found"
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "Single recommendation string"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

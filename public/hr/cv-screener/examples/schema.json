@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CV Screener Output Schema",
+  "description": "Structured output schema for CV/resume screening extraction",
+  "type": "object",
+  "required": [
+    "name",
+    "skills",
+    "experience_years"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full legal name of the candidate"
+    },
+    "title": {
+      "type": "string",
+      "description": "Current or most recent job title"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Primary email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number, preferably in E.164 format"
+    },
+    "location": {
+      "type": "string",
+      "description": "Current location (City, State/Province, Country)"
+    },
+    "experience": {
+      "type": "array",
+      "description": "List of work experience entries",
+      "items": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company or organization name"
+          },
+          "title": {
+            "type": "string",
+            "description": "Job title held"
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Start date in ISO 8601 format (YYYY-MM-DD or YYYY-MM)"
+          },
+          "end_date": {
+            "type": "string",
+            "description": "End date in ISO 8601 format or 'present'"
+          },
+          "responsibilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Key responsibilities and achievements"
+          }
+        },
+        "required": [
+          "company",
+          "title"
+        ]
+      }
+    },
+    "education": {
+      "type": "array",
+      "description": "List of educational qualifications",
+      "items": {
+        "type": "object",
+        "properties": {
+          "institution": {
+            "type": "string",
+            "description": "Name of educational institution"
+          },
+          "degree": {
+            "type": "string",
+            "description": "Degree type (BS, MS, PhD, etc.)"
+          },
+          "field": {
+            "type": "string",
+            "description": "Field of study or major"
+          },
+          "graduation_date": {
+            "type": "string",
+            "description": "Graduation date in ISO 8601 format"
+          },
+          "gpa": {
+            "type": "string",
+            "description": "Grade point average if mentioned"
+          }
+        },
+        "required": [
+          "institution"
+        ]
+      }
+    },
+    "skills": {
+      "type": "array",
+      "description": "List of technical and soft skills",
+      "items": {
+        "type": "string"
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "description": "Professional certifications",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name"
+          },
+          "issuer": {
+            "type": "string",
+            "description": "Issuer"
+          },
+          "date": {
+            "type": "string",
+            "description": "Date"
+          }
+        }
+      }
+    },
+    "languages": {
+      "type": "array",
+      "description": "Languages spoken with proficiency level",
+      "items": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string",
+            "description": "Language"
+          },
+          "proficiency": {
+            "type": "string",
+            "description": "Proficiency"
+          }
+        }
+      }
+    },
+    "experience_years": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Total years of professional experience"
+    }
+  },
+  "additionalProperties": false
+}

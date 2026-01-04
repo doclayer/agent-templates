@@ -1,0 +1,760 @@
+{
+  "document_type": "clause_extraction",
+  "source_document": "Master Professional Services Agreement",
+  "extraction_date": "2025-03-01",
+  "total_clauses_found": 28,
+  "clauses": [
+    {
+      "clause_id": "CL-001",
+      "clause_type": "Services description",
+      "clause_category": "performance_obligations",
+      "section_reference": "Article I, Section 1.1",
+      "clause_title": "Engagement",
+      "exact_language": "Client hereby engages Provider to perform the professional services described in one or more Statements of Work (\"SOW\") to be executed by the Parties from time to time.",
+      "summary": "Establishes framework for services through individual SOWs.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["SOW execution"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard MSA structure with SOW-based engagement.",
+      "related_clauses": ["CL-002"]
+    },
+    {
+      "clause_id": "CL-002",
+      "clause_type": "Deliverables",
+      "clause_category": "performance_obligations",
+      "section_reference": "Article I, Section 1.2",
+      "clause_title": "Statements of Work",
+      "exact_language": "Each SOW shall reference this Agreement and shall set forth: (i) the specific services to be performed; (ii) deliverables, if any; (iii) timeline and milestones; (iv) fees and payment schedule; and (v) any additional terms specific to such engagement.",
+      "summary": "Defines required elements for each SOW including services, deliverables, timeline, fees, and special terms.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Comprehensive SOW requirements. Consider adding acceptance criteria requirements.",
+      "related_clauses": ["CL-001"]
+    },
+    {
+      "clause_id": "CL-003",
+      "clause_type": "Performance standards",
+      "clause_category": "performance_obligations",
+      "section_reference": "Article II, Section 2.1",
+      "clause_title": "Standard of Care",
+      "exact_language": "Provider shall perform all Services in a professional and workmanlike manner consistent with industry standards for similar professional services.",
+      "summary": "Provider must meet industry-standard professional performance.",
+      "key_terms": {
+        "parties_affected": ["Provider"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard professional services clause.",
+      "related_clauses": ["CL-016"]
+    },
+    {
+      "clause_id": "CL-004",
+      "clause_type": "Key personnel",
+      "clause_category": "performance_obligations",
+      "section_reference": "Article II, Section 2.2",
+      "clause_title": "Personnel",
+      "exact_language": "Provider shall assign qualified personnel to perform the Services. Client may request removal of any personnel for reasonable cause, and Provider shall promptly provide a suitable replacement.",
+      "summary": "Client can request personnel removal for cause; Provider must replace promptly.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Removal request"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Consider adding key personnel identification for critical projects.",
+      "related_clauses": ["CL-005"]
+    },
+    {
+      "clause_id": "CL-005",
+      "clause_type": "Subcontracting",
+      "clause_category": "performance_obligations",
+      "section_reference": "Article II, Section 2.3",
+      "clause_title": "Subcontractors",
+      "exact_language": "Provider may engage subcontractors to perform portions of the Services, provided that Provider remains responsible for their performance and compliance with this Agreement.",
+      "summary": "Provider may use subcontractors but remains responsible for their work.",
+      "key_terms": {
+        "parties_affected": ["Provider"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["No prior approval requirement for subcontractors"],
+        "one_sided": true,
+        "market_standard": true,
+        "missing_protections": ["Client approval for subcontractors"]
+      },
+      "negotiation_notes": "Consider requiring Client approval before engaging subcontractors, especially for sensitive healthcare work.",
+      "related_clauses": ["CL-004"]
+    },
+    {
+      "clause_id": "CL-006",
+      "clause_type": "Pricing",
+      "clause_category": "financial",
+      "section_reference": "Article III, Section 3.1",
+      "clause_title": "Fees",
+      "exact_language": "Client shall pay Provider the fees specified in each applicable SOW. Unless otherwise specified, Provider's standard hourly rates are: Senior Consultant: $350/hour, Consultant: $275/hour, Associate: $200/hour",
+      "summary": "Fees per SOW with standard hourly rates: $350 (Senior), $275 (Consultant), $200 (Associate).",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": ["$350/hour", "$275/hour", "$200/hour"],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["No rate lock provision"]
+      },
+      "negotiation_notes": "Consider negotiating rate lock for duration of engagement or annual cap on increases.",
+      "related_clauses": ["CL-007", "CL-008"]
+    },
+    {
+      "clause_id": "CL-007",
+      "clause_type": "Expense reimbursement",
+      "clause_category": "financial",
+      "section_reference": "Article III, Section 3.2",
+      "clause_title": "Expenses",
+      "exact_language": "Client shall reimburse Provider for reasonable, pre-approved out-of-pocket expenses incurred in connection with the Services. Expenses exceeding Five Hundred Dollars ($500) individually require prior written approval.",
+      "summary": "Pre-approved expenses reimbursed; expenses over $500 need written approval.",
+      "key_terms": {
+        "parties_affected": ["Client", "Provider"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": ["$500"],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Good expense control with approval threshold.",
+      "related_clauses": ["CL-006", "CL-008"]
+    },
+    {
+      "clause_id": "CL-008",
+      "clause_type": "Payment terms",
+      "clause_category": "financial",
+      "section_reference": "Article III, Section 3.4",
+      "clause_title": "Payment",
+      "exact_language": "Payment is due within forty-five (45) days of invoice date. Late payments shall accrue interest at one percent (1%) per month.",
+      "summary": "Net 45 payment terms with 1% monthly interest on late payments.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": ["Invoice date"],
+        "time_periods": ["45 days"],
+        "monetary_values": [],
+        "percentages": ["1% per month"]
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "45-day terms and 1% interest are reasonable for healthcare industry.",
+      "related_clauses": ["CL-006", "CL-009"]
+    },
+    {
+      "clause_id": "CL-009",
+      "clause_type": "Disputed amounts",
+      "clause_category": "financial",
+      "section_reference": "Article III, Section 3.5",
+      "clause_title": "Disputed Amounts",
+      "exact_language": "Client may withhold any portion of an invoice that it disputes in good faith, provided Client notifies Provider of the dispute and pays all undisputed amounts within the payment period.",
+      "summary": "Client can withhold disputed amounts if notified and undisputed portions are paid.",
+      "key_terms": {
+        "parties_affected": ["Client", "Provider"],
+        "trigger_events": ["Invoice dispute"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Fair dispute mechanism protecting both parties.",
+      "related_clauses": ["CL-008"]
+    },
+    {
+      "clause_id": "CL-010",
+      "clause_type": "Termination for convenience",
+      "clause_category": "term_termination",
+      "section_reference": "Article IV, Section 4.2",
+      "clause_title": "Termination for Convenience",
+      "exact_language": "Either Party may terminate this Agreement or any SOW upon sixty (60) days' prior written notice.",
+      "summary": "Either party can terminate with 60 days notice.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Written notice"],
+        "time_periods": ["60 days"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Mutual convenience termination right is favorable.",
+      "related_clauses": ["CL-011", "CL-012"]
+    },
+    {
+      "clause_id": "CL-011",
+      "clause_type": "Termination for cause/breach",
+      "clause_category": "term_termination",
+      "section_reference": "Article IV, Section 4.3",
+      "clause_title": "Termination for Cause",
+      "exact_language": "Either Party may terminate this Agreement immediately if the other Party: (a) commits a material breach that remains uncured for fifteen (15) days following written notice; (b) becomes subject to bankruptcy proceedings; or (c) ceases to conduct business in the ordinary course.",
+      "summary": "Immediate termination for uncured breach (15-day cure), bankruptcy, or business cessation.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Material breach", "Bankruptcy", "Business cessation"],
+        "time_periods": ["15 days cure period"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["15-day cure period is relatively short"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "15-day cure is short; consider negotiating to 30 days for complex breaches.",
+      "related_clauses": ["CL-010", "CL-012"]
+    },
+    {
+      "clause_id": "CL-012",
+      "clause_type": "Transition assistance",
+      "clause_category": "term_termination",
+      "section_reference": "Article IV, Section 4.5",
+      "clause_title": "Transition Services",
+      "exact_language": "Upon request, Provider shall provide reasonable transition services for up to thirty (30) days following termination, at Provider's then-current rates.",
+      "summary": "Provider offers up to 30 days transition assistance at current rates upon request.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Termination"],
+        "time_periods": ["30 days"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Transition services provision is valuable. Consider fixed transition pricing.",
+      "related_clauses": ["CL-010", "CL-011"]
+    },
+    {
+      "clause_id": "CL-013",
+      "clause_type": "IP ownership",
+      "clause_category": "intellectual_property",
+      "section_reference": "Article V, Section 5.3",
+      "clause_title": "Work Product",
+      "exact_language": "All work product created specifically for Client under a SOW (\"Work Product\") shall be owned by Client upon full payment. Provider assigns all rights therein to Client.",
+      "summary": "Client owns all custom work product upon full payment.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": ["Full payment"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Clear IP assignment to Client upon payment. Favorable for Client.",
+      "related_clauses": ["CL-014", "CL-015"]
+    },
+    {
+      "clause_id": "CL-014",
+      "clause_type": "Background IP",
+      "clause_category": "intellectual_property",
+      "section_reference": "Article V, Section 5.2",
+      "clause_title": "Provider Tools",
+      "exact_language": "Provider retains all rights in its pre-existing tools, methodologies, templates, and know-how (\"Provider Tools\"). Provider grants Client a non-exclusive, perpetual license to use any Provider Tools incorporated in Deliverables, solely for Client's internal purposes.",
+      "summary": "Provider retains pre-existing IP but grants perpetual license for tools incorporated in deliverables.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": ["Perpetual license"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Perpetual license for embedded tools is favorable for Client.",
+      "related_clauses": ["CL-013"]
+    },
+    {
+      "clause_id": "CL-015",
+      "clause_type": "Third-party materials",
+      "clause_category": "intellectual_property",
+      "section_reference": "Article V, Section 5.4",
+      "clause_title": "No License to Third-Party Materials",
+      "exact_language": "If Deliverables incorporate third-party materials, Provider shall identify such materials and Client shall be responsible for obtaining any necessary licenses.",
+      "summary": "Client responsible for third-party licenses; Provider must identify such materials.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Client bears third-party licensing risk"],
+        "one_sided": true,
+        "market_standard": true,
+        "missing_protections": ["No requirement for Provider to minimize third-party materials"]
+      },
+      "negotiation_notes": "Consider requiring Provider to obtain necessary third-party licenses or use open-source alternatives.",
+      "related_clauses": ["CL-013", "CL-014"]
+    },
+    {
+      "clause_id": "CL-016",
+      "clause_type": "Warranties",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article VII, Section 7.2",
+      "clause_title": "Provider Warranties",
+      "exact_language": "Provider warrants that: (a) Services shall be performed in a professional manner; (b) Deliverables shall conform to specifications in the applicable SOW for ninety (90) days following delivery; (c) to Provider's knowledge, Deliverables will not infringe third-party intellectual property rights.",
+      "summary": "Provider warrants professional performance, 90-day conformance, and knowledge-based IP non-infringement.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": ["Delivery"],
+        "time_periods": ["90 days"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["90-day warranty period is relatively short", "IP warranty limited to Provider's knowledge"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Consider extending warranty to 180 days. Knowledge qualifier on IP warranty limits protection.",
+      "related_clauses": ["CL-003", "CL-017"]
+    },
+    {
+      "clause_id": "CL-017",
+      "clause_type": "Disclaimer of warranties",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article VII, Section 7.3",
+      "clause_title": "WARRANTY DISCLAIMER",
+      "exact_language": "EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, PROVIDER MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.",
+      "summary": "Provider disclaims all warranties except those explicitly stated.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": true,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard disclaimer. Section 7.2 warranties provide reasonable protection.",
+      "related_clauses": ["CL-016"]
+    },
+    {
+      "clause_id": "CL-018",
+      "clause_type": "Exclusion of consequential damages",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article VIII, Section 8.1",
+      "clause_title": "EXCLUSION OF DAMAGES",
+      "exact_language": "NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING OUT OF THIS AGREEMENT, INCLUDING LOST PROFITS, LOST REVENUE, OR LOSS OF GOODWILL, REGARDLESS OF WHETHER SUCH DAMAGES WERE FORESEEABLE.",
+      "summary": "Neither party liable for indirect, consequential, or special damages including lost profits.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Lost profits exclusion could limit recovery for business-critical systems"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Mutual exclusion is balanced. Consider implications for healthcare system failures.",
+      "related_clauses": ["CL-019"]
+    },
+    {
+      "clause_id": "CL-019",
+      "clause_type": "Cap on damages",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article VIII, Section 8.2",
+      "clause_title": "LIABILITY CAP",
+      "exact_language": "EXCEPT FOR (I) BREACHES OF CONFIDENTIALITY, (II) INDEMNIFICATION OBLIGATIONS, AND (III) GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, EACH PARTY'S TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF (A) THE FEES PAID UNDER THE APPLICABLE SOW OR (B) ONE HUNDRED THOUSAND DOLLARS ($100,000).",
+      "summary": "Liability capped at greater of SOW fees or $100,000, with carve-outs for confidentiality, indemnity, and intentional misconduct.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": ["$100,000"],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["$100,000 floor may be low for large healthcare projects"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Cap with floor is favorable. Consider higher floor for healthcare IT projects given regulatory risks.",
+      "related_clauses": ["CL-018", "CL-020", "CL-021"]
+    },
+    {
+      "clause_id": "CL-020",
+      "clause_type": "Indemnification (general)",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article IX, Section 9.1",
+      "clause_title": "By Provider",
+      "exact_language": "Provider shall indemnify Client against third-party claims arising from: (a) Provider's negligence or willful misconduct; (b) breach of Provider's confidentiality obligations; (c) infringement of intellectual property rights by Deliverables.",
+      "summary": "Provider indemnifies for negligence, confidentiality breach, and IP infringement.",
+      "key_terms": {
+        "parties_affected": ["Client"],
+        "trigger_events": ["Third-party claims"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard indemnification scope. Carved out from liability cap per 8.2.",
+      "related_clauses": ["CL-019", "CL-021"]
+    },
+    {
+      "clause_id": "CL-021",
+      "clause_type": "Third-party claims",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Article IX, Section 9.2",
+      "clause_title": "By Client",
+      "exact_language": "Client shall indemnify Provider against third-party claims arising from: (a) Client's use of Deliverables in violation of this Agreement; (b) Client Materials infringing third-party rights; (c) Client's negligence or willful misconduct.",
+      "summary": "Client indemnifies for misuse of deliverables, Client materials infringement, and negligence.",
+      "key_terms": {
+        "parties_affected": ["Provider"],
+        "trigger_events": ["Third-party claims"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Balanced mutual indemnification.",
+      "related_clauses": ["CL-020"]
+    },
+    {
+      "clause_id": "CL-022",
+      "clause_type": "Insurance requirements",
+      "clause_category": "compliance",
+      "section_reference": "Article X, Section 10.1",
+      "clause_title": "Required Coverage",
+      "exact_language": "Provider shall maintain throughout the term: (a) Commercial General Liability: $2,000,000 per occurrence (b) Professional Liability (E&O): $5,000,000 per claim (c) Workers' Compensation: As required by law (d) Cyber Liability: $3,000,000 per occurrence",
+      "summary": "Provider must maintain CGL ($2M), E&O ($5M), Workers Comp, and Cyber ($3M) insurance.",
+      "key_terms": {
+        "parties_affected": ["Provider"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": ["$2,000,000", "$5,000,000", "$3,000,000"],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Comprehensive insurance requirements appropriate for healthcare consulting. $5M E&O is strong.",
+      "related_clauses": ["CL-020"]
+    },
+    {
+      "clause_id": "CL-023",
+      "clause_type": "Confidentiality obligations",
+      "clause_category": "confidentiality",
+      "section_reference": "Article VI, Section 6.2",
+      "clause_title": "Obligations",
+      "exact_language": "The receiving Party shall: (a) use Confidential Information only as necessary to perform under this Agreement; (b) protect it using the same degree of care used for its own confidential information, but no less than reasonable care; (c) not disclose to third parties except as necessary to perform Services, and only under binding confidentiality obligations.",
+      "summary": "Receiving party must protect confidential info with reasonable care and limit use to agreement purposes.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard confidentiality with reasonable care standard.",
+      "related_clauses": ["CL-024", "CL-025"]
+    },
+    {
+      "clause_id": "CL-024",
+      "clause_type": "HIPAA provisions",
+      "clause_category": "data_privacy",
+      "section_reference": "Article VI, Section 6.4",
+      "clause_title": "HIPAA Compliance",
+      "exact_language": "To the extent Provider has access to Protected Health Information (\"PHI\") as defined under HIPAA, the Parties shall execute a Business Associate Agreement in accordance with HIPAA requirements.",
+      "summary": "BAA required if Provider accesses PHI under HIPAA.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Access to PHI"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "high",
+        "risk_factors": ["BAA not attached - must be executed before PHI access"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["BAA should be attached as exhibit"]
+      },
+      "negotiation_notes": "CRITICAL: Execute BAA before engagement begins given healthcare context. BAA should be attached to this Agreement.",
+      "related_clauses": ["CL-023"]
+    },
+    {
+      "clause_id": "CL-025",
+      "clause_type": "Confidentiality term",
+      "clause_category": "confidentiality",
+      "section_reference": "Article VI, Section 6.5",
+      "clause_title": "Duration",
+      "exact_language": "Confidentiality obligations survive termination for three (3) years, except for trade secrets which remain protected indefinitely.",
+      "summary": "3-year post-termination confidentiality; perpetual for trade secrets.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Termination"],
+        "time_periods": ["3 years", "Indefinitely for trade secrets"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Perpetual trade secret protection is favorable. Consider 5 years for general confidential info in healthcare.",
+      "related_clauses": ["CL-023"]
+    },
+    {
+      "clause_id": "CL-026",
+      "clause_type": "Non-solicitation (employees)",
+      "clause_category": "restrictive_covenants",
+      "section_reference": "Article XI, Section 11.1",
+      "clause_title": "Mutual Non-Solicitation",
+      "exact_language": "During the term and for twelve (12) months thereafter, neither Party shall directly solicit for employment any employee of the other Party who was materially involved in providing or receiving Services, without prior written consent. General advertising shall not constitute solicitation.",
+      "summary": "12-month mutual non-solicitation of involved employees after termination; excludes general advertising.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Termination"],
+        "time_periods": ["12 months"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Mutual and balanced. General advertising carve-out is standard.",
+      "related_clauses": []
+    },
+    {
+      "clause_id": "CL-027",
+      "clause_type": "Governing law",
+      "clause_category": "dispute_resolution",
+      "section_reference": "Article XII, Section 12.2",
+      "clause_title": "Governing Law",
+      "exact_language": "This Agreement shall be governed by the laws of the State of Texas, without regard to conflict of laws principles.",
+      "summary": "Texas law governs without conflict of laws.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Texas law favorable for Provider (headquartered there). Client in Florida should consider implications.",
+      "related_clauses": ["CL-028"]
+    },
+    {
+      "clause_id": "CL-028",
+      "clause_type": "Arbitration",
+      "clause_category": "dispute_resolution",
+      "section_reference": "Article XII, Section 12.3",
+      "clause_title": "Dispute Resolution",
+      "exact_language": "The Parties shall attempt to resolve disputes through good faith negotiation. If unresolved within thirty (30) days, either Party may initiate binding arbitration under JAMS rules in Houston, Texas. Each Party waives any right to jury trial.",
+      "summary": "30-day negotiation period, then JAMS arbitration in Houston. Jury trial waived.",
+      "key_terms": {
+        "parties_affected": ["Provider", "Client"],
+        "trigger_events": ["Dispute"],
+        "time_periods": ["30 days"],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Houston venue favors Provider", "Jury waiver may limit remedies"],
+        "one_sided": true,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Venue favors Provider. Consider neutral venue or virtual hearings. Jury waiver is market standard but impacts large claims.",
+      "related_clauses": ["CL-027"]
+    }
+  ],
+  "clause_summary": {
+    "by_category": {
+      "parties_definitions": 0,
+      "term_termination": 3,
+      "financial": 4,
+      "intellectual_property": 3,
+      "confidentiality": 3,
+      "liability_indemnity": 6,
+      "compliance": 1,
+      "dispute_resolution": 2,
+      "general_provisions": 0
+    },
+    "by_risk_level": {
+      "high_risk": 1,
+      "medium_risk": 8,
+      "low_risk": 19
+    }
+  },
+  "missing_clauses": [
+    {
+      "clause_type": "Business Associate Agreement",
+      "importance": "Critical",
+      "recommendation": "Execute HIPAA BAA before any work begins given healthcare context. Should be attached as exhibit."
+    },
+    {
+      "clause_type": "Acceptance criteria",
+      "importance": "Important",
+      "recommendation": "Add default acceptance criteria for deliverables if not specified in SOW."
+    },
+    {
+      "clause_type": "Data security",
+      "importance": "Important",
+      "recommendation": "Add specific data security requirements given healthcare context."
+    }
+  ],
+  "non_standard_provisions": [
+    {
+      "clause_id": "CL-024",
+      "description": "HIPAA BAA reference without attached agreement creates compliance gap for healthcare client",
+      "concern_level": "high"
+    },
+    {
+      "clause_id": "CL-011",
+      "description": "15-day cure period is shorter than typical 30-day standard",
+      "concern_level": "medium"
+    },
+    {
+      "clause_id": "CL-005",
+      "description": "No prior approval requirement for subcontractors in healthcare context",
+      "concern_level": "medium"
+    }
+  ]
+}

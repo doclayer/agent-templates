@@ -1,0 +1,272 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.1099-misc
+  displayName: IRS Form 1099-MISC Extractor
+  version: 1.0.0
+  description: 'Extract miscellaneous income information from IRS Form 1099-MISC. Captures rents, royalties, prizes, awards, medical/healthcare payments, and other income types.'
+  tags:
+  - tax
+  - '1099'
+  - 1099-misc
+  - irs
+  - income
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form 1099-MISC (Miscellaneous Information).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1099-MISC PURPOSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form 1099-MISC reports miscellaneous income including:
+    - Rents
+    - Royalties
+    - Prizes and awards
+    - Medical and health care payments
+    - Crop insurance proceeds
+    - Fishing boat proceeds
+    - Attorney payments
+    - Section 409A deferrals
+
+    Note: Nonemployee compensation moved to Form 1099-NEC starting 2020.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1099-misc",
+      "tax_year": "YYYY",
+      "form_copy": "A/B/C/1/2 (Copy designation)",
+      "corrected": true/false,
+      "void": true/false,
+
+      "payer": {
+        "name": "Payer's name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XX-XXXXXXX (masked)",
+        "phone": "Phone number if shown"
+      },
+
+      "recipient": {
+        "name": "Recipient's name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XXX-XX-NNNN or XX-NNNNNNN (masked)",
+        "tin_type": "SSN or EIN",
+        "account_number": "Account number if shown"
+      },
+
+      "income_amounts": {
+        "box_1_rents": "Rents",
+        "box_2_royalties": "Royalties",
+        "box_3_other_income": "Other income",
+        "box_4_federal_tax_withheld": "Federal income tax withheld",
+        "box_5_fishing_boat_proceeds": "Fishing boat proceeds",
+        "box_6_medical_payments": "Medical and health care payments",
+        "box_7_payer_direct_sales": "Payer made direct sales of $5,000 or more",
+        "box_8_substitute_payments": "Substitute payments in lieu of dividends or interest",
+        "box_9_crop_insurance": "Crop insurance proceeds",
+        "box_10_gross_proceeds_attorney": "Gross proceeds paid to an attorney",
+        "box_11_fish_resale": "Fish purchased for resale",
+        "box_12_section_409a_deferrals": "Section 409A deferrals",
+        "box_13_fatca_filing": "FATCA filing requirement checkbox",
+        "box_14_excess_golden_parachute": "Excess golden parachute payments",
+        "box_15_nonqualified_deferred_comp": "Nonqualified deferred compensation"
+      },
+
+      "state_info": [
+        {
+          "state": "State code",
+          "state_id": "State payer's ID number",
+          "state_income": "State income"
+        }
+      ],
+
+      "validation": {
+        "payer_tin_valid": true/false,
+        "recipient_tin_valid": true/false,
+        "amounts_present": true/false,
+        "year_valid": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BOX DESCRIPTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 - Rents: Real estate rentals paid for office space, land, etc.
+    Box 2 - Royalties: Payments for patents, copyrights, mineral rights
+    Box 3 - Other income: Prizes, awards, punitive damages, other taxable income
+    Box 4 - Federal tax withheld: Backup withholding
+    Box 5 - Fishing boat proceeds: Crew member share of boat catch
+    Box 6 - Medical payments: Payments to providers for medical services
+    Box 7 - Direct sales indicator: $5,000+ in consumer products for resale
+    Box 8 - Substitute payments: Payments in lieu of dividends/interest
+    Box 9 - Crop insurance: Payments for crop losses
+    Box 10 - Attorney proceeds: Gross proceeds to attorney
+    Box 11 - Fish resale: Fish purchased for resale
+    Box 12 - Section 409A: Nonqualified deferred compensation deferrals
+    Box 13 - FATCA: Foreign Account Tax Compliance Act filing required
+    Box 14 - Golden parachute: Excess parachute payments subject to 20% excise
+    Box 15 - Nonqualified deferred: Income under section 409A
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COPY DESIGNATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Copy A - For IRS (red ink)
+    Copy 1 - For State Tax Department
+    Copy B - For Recipient (to file with federal return)
+    Copy 2 - For Recipient (to file with state return)
+    Copy C - For Payer
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPORTING THRESHOLDS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Rents: $600 or more
+    - Royalties: $10 or more
+    - Other income, prizes, awards: $600 or more
+    - Medical/health care payments: $600 or more
+    - Attorney payments: any amount
+    - Fishing boat proceeds: any amount for crew
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from 1099-MISC forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        1099-MISC                                   2024
+        Miscellaneous Information                  Copy B
+
+        PAYER'S name, street address, city, state, ZIP
+        ACME PROPERTY MANAGEMENT LLC
+        100 COMMERCIAL DRIVE
+        CHICAGO, IL 60601
+
+        PAYER'S TIN: 36-1234567
+
+        RECIPIENT'S TIN: 123-45-6789
+        RECIPIENT'S name: ROBERT JOHNSON
+        Street address: 500 MAPLE AVENUE
+        City, state, ZIP: CHICAGO, IL 60602
+
+        1 Rents: $24,000.00
+        4 Federal income tax withheld: $0.00
+
+        15 State: IL  16 State ID: 36-1234567  17 State income: $24,000.00
+      output:
+        document_type: "1099-misc"
+        tax_year: "2024"
+        form_copy: "B"
+        corrected: false
+        void: false
+        payer:
+          name: "ACME PROPERTY MANAGEMENT LLC"
+          address:
+            street: "100 COMMERCIAL DRIVE"
+            city: "CHICAGO"
+            state: "IL"
+            zip: "60601"
+          tin: "XX-XXX4567"
+          phone: ""
+        recipient:
+          name: "ROBERT JOHNSON"
+          address:
+            street: "500 MAPLE AVENUE"
+            city: "CHICAGO"
+            state: "IL"
+            zip: "60602"
+          tin: "XXX-XX-6789"
+          tin_type: "SSN"
+          account_number: ""
+        income_amounts:
+          box_1_rents: "24000.00"
+          box_2_royalties: ""
+          box_3_other_income: ""
+          box_4_federal_tax_withheld: "0.00"
+          box_5_fishing_boat_proceeds: ""
+          box_6_medical_payments: ""
+          box_7_payer_direct_sales: ""
+          box_8_substitute_payments: ""
+          box_9_crop_insurance: ""
+          box_10_gross_proceeds_attorney: ""
+          box_11_fish_resale: ""
+          box_12_section_409a_deferrals: ""
+          box_13_fatca_filing: false
+          box_14_excess_golden_parachute: ""
+          box_15_nonqualified_deferred_comp: ""
+        state_info:
+          - state: "IL"
+            state_id: "36-1234567"
+            state_income: "24000.00"
+        validation:
+          payer_tin_valid: true
+          recipient_tin_valid: true
+          amounts_present: true
+          year_valid: true
+
+  capabilities:
+  - tax_extraction
+  - 1099_processing
+  - income_reporting
+  - compliance_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,13 @@
+{
+  "service": "checkout-service",
+  "slo_target": "99.9%",
+  "quarterly_average": "99.89%",
+  "quarterly_status": "MISSED",
+  "months_met": "2",
+  "months_breached": "1",
+  "breach_month": "November",
+  "breach_downtime": "64.8 minutes",
+  "breach_cause": "Memory leak in v2.3.1",
+  "recommendations": "Memory monitoring alerts, canary deployments",
+  "document_type": "slo_quarterly_report"
+}

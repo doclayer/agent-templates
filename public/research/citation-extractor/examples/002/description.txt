@@ -1,0 +1,1 @@
+Example demonstrating citation extraction from mixed-format bibliography with conference papers, books, dissertations, and web resources. Validates citation structure and classifies by type while handling incomplete or malformed references.

@@ -1,0 +1,68 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.lending
+  displayName: Lending Document Analysis
+  version: 1.0.0
+  description: 'Base lending document extraction: Extract mortgage, loan application, and financial verification data from lending documents.'
+  tags:
+  - lending
+  - mortgage
+  - finance
+  - underwriting
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gpt-4o
+  extraction_mode: text
+  instructions: |
+    Extract lending document information in a structured format. For each field:
+    - document_type: Type of lending document (loan_application, appraisal, verification, etc.)
+    - loan_number: Loan or case number
+    - borrower_name: Primary borrower name
+    - property_address: Subject property address
+    - loan_amount: Requested or approved loan amount
+    - loan_type: Conventional, FHA, VA, USDA, etc.
+    - loan_purpose: Purchase, refinance, construction, etc.
+
+    Always extract actual values from the document. Use empty string "" if a field is not found.
+    For monetary amounts, extract as decimal numbers without currency symbols.
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from lending documents
+    module: extractors.langextract_tool:extract_with_langextract
+  capabilities:
+  - lending_extraction
+  - mortgage_processing
+  - underwriting_support
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 4000
+    extraction_passes: 1
+    max_workers: 5
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,127 @@
+NEGOTIABLE BILL OF LADING
+MAERSK LINE
+
+SHIPPED ON BOARD BILL OF LADING
+B/L No: MAEU240892567
+Booking No: 2851789456
+
+*** CLAUSED BILL OF LADING ***
+*** REFRIGERATED CARGO ***
+
+Shipper:
+CHILEAN PREMIUM FRUITS EXPORTADORA S.A.
+Av. El Bosque Norte 500, Piso 18
+Las Condes, Santiago
+Chile
+RUT: 76.234.567-8
+Tel: +56 2 2370 8900
+Email: exports@cpfruits.cl
+
+Consignee:
+TO THE ORDER OF HSBC BANK MIDDLE EAST LIMITED
+Documentary Credits Department
+BRSAE Tower, Level 25
+Sheikh Zayed Road
+Dubai, United Arab Emirates
+
+Notify Party 1:
+GULF FRESH PRODUCE TRADING LLC
+P.O. Box 28456
+Jebel Ali Free Zone
+Dubai, UAE
+Tel: +971 4 881 5500
+Contact: Mohammed Al-Farsi
+
+Notify Party 2:
+HSBC BANK MIDDLE EAST LIMITED
+Documentary Credits Dept.
+Tel: +971 4 423 8888
+L/C Ref: DC/DXB/2024/892567
+
+Vessel: MAERSK EMERALD
+Voyage No: 445W
+Flag: Denmark
+IMO: 9778852
+
+Port of Loading: SAN ANTONIO, CHILE
+Port of Discharge: JEBEL ALI, UAE
+Place of Receipt: Packing House - Rancagua, Chile
+Place of Delivery: Jebel Ali Free Zone
+Transshipment Port: CARTAGENA, COLOMBIA
+
+Container Information:
+Container No.    Type    Seal No.         VGM (KG)    Temp Setting
+MAEU5891234     40RH    CL2024-7891      28,650      -0.5C
+MAEU5891235     40RH    CL2024-7892      28,420      -0.5C
+MAEU5891236     40RH    CL2024-7893      28,780      -0.5C
+MAEU5891237     40RH    CL2024-7894      27,950      -0.5C
+
+Temperature: -0.5C +/- 0.5C
+Humidity: 90-95%
+Ventilation: 25 CBM/HR
+Controlled Atmosphere: O2: 5%, CO2: 3%
+
+Marks & Numbers:
+GULF FRESH DUBAI
+L/C: DC/DXB/2024/892567
+PO# GFP-2024-1892
+C/NO. 1-4800
+PRODUCE OF CHILE
+KEEP REFRIGERATED
+THIS WAY UP
+
+Description of Goods:
+FRESH CHERRIES (PRUNUS AVIUM)
+VARIETY: LAPINS, SANTINA, REGINA
+- CLASS 1 EXPORT QUALITY
+- 4,800 CARTONS @ 5 KG NET
+- PACKED IN CORRUGATED BOXES WITH MODIFIED ATMOSPHERE
+HS CODE: 0809.29.0000
+PHYTOSANITARY CERTIFICATE: SAG-2024-089234
+ORIGIN: CHILE
+
+Total: 4,800 CARTONS (24,000 KG NET)
+
+Gross Weight: 28,200 KG (cargo only)
+Total VGM: 113,800 KG (with containers)
+Measurement: 96.0 CBM
+
+FREIGHT COLLECT
+Freight Payable at: JEBEL ALI
+
+Incoterms: CFR JEBEL ALI
+Currency: USD
+
+*** CLAUSES AND EXCEPTIONS ***
+CLAUSE 1: CONTAINER MAEU5891237 - EXTERNAL DAMAGE TO CONTAINER DOOR NOTED AT LOADING. CONTENTS VERIFIED INTACT. SHIPPER LOAD AND COUNT.
+
+CLAUSE 2: 48 CARTONS IN CONTAINER MAEU5891234 NOTED WITH MINOR EXTERNAL WET STAINING. CONTENTS NOT INSPECTED. SHIPPER LOAD, STOW AND COUNT.
+
+Documentary Credit Details:
+L/C Number: DC/DXB/2024/892567
+Issuing Bank: HSBC Bank Middle East Limited
+L/C Date: October 15, 2024
+Expiry Date: December 15, 2024
+Amount: USD 385,000.00
+
+Number of Original B/Ls: THREE (3)
+All negotiable and of equal effect
+
+SHIPPED ON BOARD DATE: November 22, 2024
+
+Laden on Board the Vessel:
+MAERSK EMERALD V.445W
+On: 22 NOV 2024
+At: San Antonio, Chile
+
+For the Carrier:
+MAERSK LINE A/S
+
+Place of Issue: San Antonio, Chile
+Date of Issue: November 22, 2024
+
+_____________________________
+As Agent for the Carrier
+[SIGNED AND STAMPED]
+
+IMPORTANT NOTICE: This is a negotiable document. Delivery of goods will only be made against presentation of at least one original Bill of Lading properly endorsed.

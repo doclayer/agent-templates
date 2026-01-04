@@ -1,0 +1,184 @@
+Form 1040-X Amended U.S. Individual Income Tax Return
+Department of the Treasury - Internal Revenue Service
+Tax Year Being Amended: 2023
+
+Calendar year 2023, or fiscal year beginning _____ and ending _____
+
+Your first name and middle initial: ALEXANDER J
+Last name: KOWALSKI
+Your social security number: 000-00-4567
+
+If joint return, spouse's first name and middle initial: MARIA E
+Spouse's last name: KOWALSKI
+Spouse's social security number: 000-00-8901
+
+Current home address (number and street): 1847 BLOCKCHAIN AVENUE
+Apartment no.: UNIT 12A
+City, town or post office: SAN FRANCISCO
+State: CA
+ZIP code: 94105
+
+Amended return filing status:
+[X] Married filing jointly
+
+Reason for Amendment:
+[X] Net Operating Loss Carryback
+[X] Foreign Tax Credit Adjustment
+[X] Additional Income Not Previously Reported
+
+PART I - EXEMPTIONS AND DEPENDENTS
+No changes from original return
+
+PART II - PRESIDENTIAL ELECTION CAMPAIGN
+No change
+
+PART III - INCOME AND DEDUCTIONS
+
+                                          Column A          Column B          Column C
+                                          Original Amount   Net Change        Correct Amount
+
+1. Adjusted gross income                  $425,780.00       +$187,450.00      $613,230.00
+
+   Income changes:
+   - Cryptocurrency gains (Schedule D)                      +$156,200.00
+     (BTC, ETH sales not reported on
+     original return - received
+     corrected 1099-DA)
+   - Foreign dividend income adjustment                     +$31,250.00
+     (Form 1116 recalculation)
+
+2. Itemized deductions or standard        $58,450.00        +$12,890.00       $71,340.00
+   deduction
+   - Additional state taxes paid                            +$8,450.00
+   - Additional charitable contributions                    +$4,440.00
+     (substantiation received)
+
+3. Subtract line 2 from line 1           $367,330.00                          $541,890.00
+
+4. Qualified business income deduction    $0.00             $0.00             $0.00
+
+5. Taxable income                        $367,330.00        +$174,560.00      $541,890.00
+
+6. Tax                                   $85,456.00         +$42,789.00       $128,245.00
+   (See attached Tax Computation
+   Worksheet for capital gains
+   calculations at 15%/20% rates)
+
+7. Nonrefundable credits                 $0.00              $0.00             $0.00
+
+8. Subtract line 7 from line 6           $85,456.00         +$42,789.00       $128,245.00
+
+9. Other taxes                           $3,875.00          +$1,256.00        $5,131.00
+   - Net Investment Income Tax (3.8%)                       +$1,256.00
+
+10. Total tax                            $89,331.00         +$44,045.00       $133,376.00
+
+11. Federal income tax withheld          $92,450.00         $0.00             $92,450.00
+
+12. Estimated tax payments               $15,000.00         $0.00             $15,000.00
+
+13. Earned income credit                 $0.00              $0.00             $0.00
+
+14. Additional child tax credit          $0.00              $0.00             $0.00
+
+15. American opportunity credit          $0.00              $0.00             $0.00
+
+16. Net premium tax credit               $0.00              $0.00             $0.00
+
+17. Amount paid with request for         $0.00              $0.00             $0.00
+    extension
+
+18. Foreign tax credit (Form 1116)       $0.00              +$8,450.00        $8,450.00
+    (Carryback from 2024)
+
+19. Credit for federal tax on fuels      $0.00              $0.00             $0.00
+
+20. Other payments and refundable        $0.00              $0.00             $0.00
+    credits
+
+21. Total payments and credits           $107,450.00        +$8,450.00        $115,900.00
+
+22. Overpayment on original return       $18,119.00         N/A               N/A
+
+23. Refund received or offset            $18,119.00         N/A               N/A
+
+24. Net change in tax due                N/A                $35,595.00        N/A
+    (Line 10 Col B minus Line 18 Col B)
+
+25. Amount you owe                                          $17,476.00
+    (Plus interest calculated from
+    original due date)
+
+Penalty and Interest:
+Interest calculated: $1,456.78 (April 15, 2024 to filing date)
+Late payment penalty: $0.00 (reasonable cause claimed)
+Total amount due with this return: $18,932.78
+
+PART IV - EXPLANATION OF CHANGES
+
+Explanation of Changes to Income, Deductions, and Credits:
+
+1. CRYPTOCURRENCY GAINS (+$156,200):
+   Originally failed to report cryptocurrency transactions. Received corrected
+   Form 1099-DA from Coinbase showing:
+   - Bitcoin sales: $892,450 proceeds, $756,200 cost basis = $136,250 gain
+   - Ethereum sales: $156,780 proceeds, $136,830 cost basis = $19,950 gain
+   Total: $156,200 long-term capital gains (held >1 year)
+   Amended Schedule D attached.
+
+2. FOREIGN DIVIDEND INCOME (+$31,250):
+   Received corrected brokerage statement showing additional qualified
+   dividends from foreign sources:
+   - MSCI EAFE Fund: $18,750
+   - Vanguard International: $12,500
+   Foreign tax withheld: $6,250 (Form 1116 attached)
+
+3. FOREIGN TAX CREDIT CARRYBACK (+$8,450):
+   Electing to carry back unused 2024 foreign tax credits under IRC 904(c).
+   2024 FTC generated: $14,700
+   2024 FTC used: $6,250
+   2024 FTC available for carryback: $8,450
+   Form 1116 for carryback year attached.
+
+4. ADDITIONAL ITEMIZED DEDUCTIONS (+$12,890):
+   - State income tax adjustment: $8,450 (additional estimated payment made)
+   - Charitable contributions: $4,440 (donor-advised fund documentation received)
+   Amended Schedule A attached.
+
+SCHEDULES ATTACHED:
+[X] Schedule 1 (Additional Income)
+[X] Schedule A (Itemized Deductions)
+[X] Schedule B (Interest and Dividends)
+[X] Schedule D (Capital Gains and Losses)
+[X] Form 8949 (Sales and Dispositions)
+[X] Form 1116 (Foreign Tax Credit)
+[X] Form 8960 (Net Investment Income Tax)
+[X] Qualified Dividends and Capital Gain Tax Worksheet
+[X] Supporting documentation for cryptocurrency transactions
+
+Third Party Designee:
+Do you want to allow another person to discuss this return with the IRS?
+[X] Yes  Name: Jennifer Walsh, CPA
+Phone: (415) 555-8900
+PIN: 45678
+
+Sign Here:
+Your signature: [SIGNED]
+Date: November 15, 2024
+Your occupation: Software Engineer
+Phone: (415) 555-1234
+
+Spouse's signature: [SIGNED]
+Date: November 15, 2024
+Spouse's occupation: Financial Analyst
+
+Paid Preparer Use Only:
+Preparer's name: Jennifer Walsh, CPA
+Firm's name: Walsh Tax Advisory LLC
+PTIN: P01234567
+Firm's EIN: 94-1234567
+Firm's address: 500 Montgomery Street, Suite 800, San Francisco, CA 94111
+Phone: (415) 555-8900
+[X] Self-employed
+
+Date: November 15, 2024

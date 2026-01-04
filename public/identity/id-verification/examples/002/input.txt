@@ -1,0 +1,28 @@
+[SUSPICIOUS PASSPORT IMAGE - POTENTIAL ISSUES]
+
+REPUBLIQUE FRANCAISE
+FRENCH REPUBLIC
+PASSEPORT / PASSPORT
+
+Type: P
+Code: F
+No du passeport: 15FR98765
+
+Nom/Surname: MARTIN
+Prenoms/Given names: JEAN PIERRE
+
+Nationalite/Nationality: FRANCAISE
+Date de naissance: 22/09/1975
+Sexe/Sex: M
+Lieu de naissance: PARIS
+
+Date de delivrance: 10/01/2020
+Date d'expiration: 09/01/2025
+
+[Photo appears slightly misaligned with background]
+[Some text appears to have different font weight]
+[Biometric chip symbol visible but faint]
+
+MRZ:
+P<FRAMARTIN<<JEAN<PIERRE<<<<<<<<<<<<<<<<<<<<
+15FR987659FRA7509224M2501099<<<<<<<<<<<<<<06

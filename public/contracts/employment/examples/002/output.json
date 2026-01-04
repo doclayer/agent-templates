@@ -1,0 +1,203 @@
+{
+  "document_type": "employment_agreement",
+  "document_subtype": "executive_agreement",
+  "effective_date": "2025-01-02",
+  "parties": {
+    "employer": {
+      "name": "Pinnacle Financial Group, Inc.",
+      "address": "200 Park Avenue, 40th Floor, New York, NY 10166",
+      "state_of_incorporation": "Delaware"
+    },
+    "employee": {
+      "name": "David Alexander Harrison",
+      "address": "452 Central Park West, Apt 18A, New York, NY 10025"
+    }
+  },
+  "position": {
+    "title": "Chief Financial Officer",
+    "department": "Executive",
+    "reports_to": "Chief Executive Officer and Board of Directors",
+    "location": "New York, NY",
+    "remote_work": "On-site",
+    "start_date": "2025-02-01",
+    "employment_type": "Full-time",
+    "exempt_status": "Exempt",
+    "duties": "Oversight of all financial operations, accounting, and reporting; treasury and capital allocation; investor relations; risk management and internal controls; strategic financial planning and M&A support"
+  },
+  "compensation": {
+    "base_salary": {
+      "amount": "$550,000.00 annually",
+      "pay_frequency": "Semi-monthly",
+      "effective_date": "2025-02-01"
+    },
+    "bonus": {
+      "target_bonus": "75% of base salary ($412,500 at target)",
+      "bonus_plan": "Annual Performance Bonus",
+      "discretionary": false,
+      "payment_timing": "No later than March 15 following the performance year",
+      "proration": "Prorated for 2025 based on Start Date"
+    },
+    "commission": {
+      "applicable": false,
+      "structure": null,
+      "plan_reference": null
+    },
+    "signing_bonus": {
+      "amount": "$150,000.00",
+      "payment_date": "Within 30 days of Start Date",
+      "clawback": "Full repayment if terminated for Cause or voluntarily resigns without Good Reason within 18 months"
+    }
+  },
+  "equity": {
+    "stock_options": {
+      "granted": true,
+      "shares": "200,000 NQSOs + 50,000 RSUs",
+      "grant_type": "NSO",
+      "vesting_schedule": "4 years: 25% on first anniversary, remainder in equal monthly installments over 36 months",
+      "vesting_start": "2025-02-01",
+      "exercise_price": "Fair market value on grant date",
+      "plan_reference": "Pinnacle Financial Group, Inc. 2023 Long-Term Incentive Plan"
+    },
+    "acceleration": {
+      "single_trigger": false,
+      "double_trigger": true,
+      "acceleration_percentage": "100% upon termination without Cause or for Good Reason within 24 months of Change of Control"
+    }
+  },
+  "benefits": {
+    "health_insurance": true,
+    "dental_vision": true,
+    "life_insurance": true,
+    "disability": true,
+    "retirement_401k": {
+      "offered": true,
+      "match": "6% Company match",
+      "vesting": "100% vested immediately"
+    },
+    "paid_time_off": {
+      "vacation_days": 25,
+      "sick_days": null,
+      "personal_days": null,
+      "unlimited_pto": false
+    },
+    "other_benefits": [
+      "Company holidays",
+      "Car allowance ($1,500/month)",
+      "Financial planning services (up to $15,000/year)",
+      "Annual executive physical",
+      "Professional club membership",
+      "Non-qualified deferred compensation plan"
+    ]
+  },
+  "term": {
+    "at_will": false,
+    "fixed_term": true,
+    "term_length": "3 years",
+    "term_end": "2028-01-31",
+    "renewal": "Automatic renewal for successive 1-year periods unless 90 days' notice of non-renewal"
+  },
+  "termination": {
+    "termination_by_employer": {
+      "for_cause": {
+        "notice_days": 0,
+        "cause_definition": "Material breach of Agreement or policies, willful misconduct or gross negligence, fraud/dishonesty/theft, felony conviction, securities law violation, failure to perform after 30-day cure period"
+      },
+      "without_cause": {
+        "notice_days": 30,
+        "severance": "18 months base salary (lump sum), pro-rated bonus, 18 months COBRA, 12 months outplacement, 12 months accelerated vesting"
+      }
+    },
+    "termination_by_employee": {
+      "voluntary_resignation": {
+        "notice_days": 60
+      },
+      "good_reason": {
+        "available": true,
+        "definition": "Material reduction in salary or target bonus, material diminution in duties/authority/reporting, relocation of more than 50 miles, material breach by Company",
+        "cure_period_days": 30
+      }
+    },
+    "severance": {
+      "for_cause": "Accrued compensation only",
+      "without_cause": "18 months base salary, pro-rated bonus, 18 months COBRA, outplacement services",
+      "resignation": "Accrued compensation only (unless Good Reason)",
+      "severance_formula": "18 months base salary plus pro-rated bonus",
+      "cobra_continuation": "18 months",
+      "benefits_continuation": "18 months"
+    },
+    "release_required": true,
+    "garden_leave": true
+  },
+  "restrictive_covenants": {
+    "non_compete": {
+      "present": true,
+      "duration_months": 18,
+      "geographic_scope": "United States",
+      "industry_scope": "Financial services competing with Company",
+      "consideration": "Severance benefits constitute adequate consideration"
+    },
+    "non_solicitation_employees": {
+      "present": true,
+      "duration_months": 24,
+      "scope": "Any employee of the Company"
+    },
+    "non_solicitation_customers": {
+      "present": true,
+      "duration_months": 18,
+      "scope": "Customers with whom Executive had material contact during last 2 years"
+    },
+    "non_disparagement": true,
+    "confidentiality": {
+      "present": true,
+      "perpetual": true,
+      "duration_years": null
+    }
+  },
+  "intellectual_property": {
+    "invention_assignment": true,
+    "work_for_hire": true,
+    "prior_inventions": "None (per Exhibit A)",
+    "disclosure_obligations": null,
+    "moral_rights_waiver": false
+  },
+  "other_provisions": {
+    "arbitration": true,
+    "arbitration_rules": "JAMS Employment Arbitration Rules",
+    "class_action_waiver": false,
+    "governing_law": "State of Delaware",
+    "entire_agreement": true,
+    "amendment": "Written instrument signed by both parties required"
+  },
+  "change_of_control": {
+    "applicable": true,
+    "coc_definition": "Acquisition of 50%+ voting securities, merger/consolidation/sale of substantially all assets, or complete liquidation",
+    "acceleration": "100% of unvested equity accelerates upon qualifying termination within 24 months of CoC",
+    "severance_enhancement": "2 years base salary, 2x target bonus, 24 months COBRA, full equity acceleration. 280G gross-up provided unless safe harbor reduction yields greater after-tax value."
+  },
+  "signatures": {
+    "employer_signed": true,
+    "employer_signatory": "Robert J. Sterling, Chief Executive Officer",
+    "employee_signed": true,
+    "date_signed": "2025-01-02",
+    "acceptance_deadline": null
+  },
+  "exhibits": [
+    {
+      "exhibit_id": "Exhibit A",
+      "title": "Prior Inventions",
+      "description": "None"
+    },
+    {
+      "exhibit_id": "Exhibit B",
+      "title": "List of Competitors",
+      "description": "Attached list of competing financial services firms"
+    }
+  ],
+  "validation": {
+    "position_defined": true,
+    "compensation_clear": true,
+    "start_date_specified": true,
+    "at_will_or_term_specified": true,
+    "restrictive_covenants_enforceable": "Varies by state - enforceable in Delaware/NY for executives with adequate consideration"
+  }
+}

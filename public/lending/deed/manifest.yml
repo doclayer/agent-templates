@@ -1,0 +1,227 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.deed
+  displayName: Property Deed Extractor
+  version: 1.0.0
+  description: 'Extract property ownership and legal information from deeds, including warranty deeds, quitclaim deeds, and trust deeds. Captures grantors, grantees, legal descriptions, and recording information.'
+  tags:
+  - lending
+  - mortgage
+  - deed
+  - title
+  - property
+  - real-estate
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract property deed information for title verification and mortgage processing.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DEED TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Common deed types:
+    - General Warranty Deed: Full title guarantees
+    - Special Warranty Deed: Limited guarantees (grantor's ownership period)
+    - Quitclaim Deed: No warranties, transfers whatever interest exists
+    - Trust Deed (Deed of Trust): Security instrument for loans
+    - Bargain and Sale Deed: No covenants against encumbrances
+    - Grant Deed: Implies certain warranties
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "deed",
+      "deed_type": "warranty/special_warranty/quitclaim/trust_deed/grant/bargain_sale",
+
+      "recording_info": {
+        "recording_date": "YYYY-MM-DD",
+        "document_number": "Recording document number",
+        "book": "Book number",
+        "page": "Page number",
+        "instrument_number": "Instrument number",
+        "county": "Recording county",
+        "state": "State",
+        "recorder_office": "Recorder's office name"
+      },
+
+      "execution_info": {
+        "execution_date": "YYYY-MM-DD",
+        "acknowledgment_date": "YYYY-MM-DD",
+        "notary_name": "Notary public name",
+        "notary_county": "County",
+        "notary_state": "State",
+        "notary_commission_expiration": "YYYY-MM-DD"
+      },
+
+      "grantor": {
+        "names": ["List of grantor names"],
+        "type": "individual/married_couple/corporation/llc/trust/estate",
+        "marital_status": "single/married/divorced/widowed",
+        "address": "Grantor address",
+        "capacity": "How signing (individually, as trustee, etc.)"
+      },
+
+      "grantee": {
+        "names": ["List of grantee names"],
+        "type": "individual/married_couple/corporation/llc/trust",
+        "vesting": "How title held (joint tenants, tenants in common, community property, etc.)",
+        "address": "Grantee address"
+      },
+
+      "property": {
+        "property_address": {
+          "street": "Street address",
+          "city": "City",
+          "county": "County",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "legal_description": "Full legal description",
+        "legal_description_type": "metes_bounds/lot_block/section_township_range/other",
+        "parcel_number": "APN/Tax ID",
+        "subdivision": "Subdivision name",
+        "lot": "Lot number",
+        "block": "Block number",
+        "section": "Section",
+        "township": "Township",
+        "range": "Range",
+        "acreage": "Property size in acres",
+        "square_footage": "Property size in sq ft"
+      },
+
+      "consideration": {
+        "amount": "Sale price or consideration",
+        "type": "cash/loan/gift/exchange/nominal",
+        "transfer_tax": "Documentary transfer tax",
+        "tax_stamps": "Revenue stamps amount"
+      },
+
+      "covenants_warranties": {
+        "covenant_of_seisin": true/false,
+        "covenant_of_right_to_convey": true/false,
+        "covenant_against_encumbrances": true/false,
+        "covenant_of_quiet_enjoyment": true/false,
+        "covenant_of_warranty": true/false,
+        "covenant_of_further_assurance": true/false
+      },
+
+      "encumbrances_exceptions": {
+        "subject_to": ["List of exceptions/encumbrances"],
+        "easements": ["Easement descriptions"],
+        "restrictions": ["CC&Rs, deed restrictions"],
+        "liens": ["Existing liens if referenced"]
+      },
+
+      "trust_deed_specific": {
+        "trustor": "Borrower name",
+        "trustee": "Trustee name",
+        "beneficiary": "Lender name",
+        "loan_amount": "Secured amount",
+        "maturity_date": "YYYY-MM-DD",
+        "interest_rate": "Interest rate",
+        "power_of_sale": true/false
+      },
+
+      "signatures": {
+        "grantor_signed": true/false,
+        "witness_1": "Witness name",
+        "witness_2": "Witness name",
+        "notarized": true/false,
+        "corporate_seal": true/false
+      },
+
+      "title_references": {
+        "prior_deed_reference": "Prior document reference",
+        "chain_of_title": ["Prior conveyances"],
+        "title_insurance_commitment": "Title commitment number"
+      },
+
+      "validation": {
+        "legally_sufficient": true/false,
+        "properly_executed": true/false,
+        "property_identified": true/false,
+        "recorded": true/false,
+        "notarization_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VESTING TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Sole and Separate Property: Individual ownership
+    - Joint Tenants with Right of Survivorship: Equal shares, survivor inherits
+    - Tenants in Common: Specified shares, no survivorship
+    - Community Property: Married couples (in community property states)
+    - Community Property with Right of Survivorship
+    - Tenancy by the Entirety: Married couples (in some states)
+    - Trust: Property held by trustee for beneficiaries
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LEGAL DESCRIPTION TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Metes and Bounds: "Beginning at the iron pin... thence N 45° E 200 feet..."
+    Lot and Block: "Lot 15, Block 3, Sunrise Subdivision, as recorded..."
+    Government Survey: "The NW ¼ of Section 12, Township 3N, Range 2E..."
+
+  tools:
+  - name: langextract_tool
+    description: Extract deed information for lending
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - deed_analysis
+  - title_verification
+  - property_identification
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 4000
+    extraction_passes: 1
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  integration:
+    a2a_enabled: true

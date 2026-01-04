@@ -1,0 +1,10 @@
+APPLICATION LOGS - api-gateway-prod
+
+2024-01-15 14:30:01 ERROR [RequestHandler] Connection timeout to database after 30s
+2024-01-15 14:30:02 ERROR [RequestHandler] Connection timeout to database after 30s
+2024-01-15 14:30:03 ERROR [RequestHandler] Connection timeout to database after 30s
+2024-01-15 14:30:15 WARN [HealthCheck] Database connection pool exhausted (0/100 available)
+2024-01-15 14:30:20 ERROR [PaymentService] Failed to process payment: DB_UNAVAILABLE
+2024-01-15 14:30:21 INFO [CircuitBreaker] Opening circuit for DatabasePool
+2024-01-15 14:32:00 INFO [HealthCheck] Database connection restored
+2024-01-15 14:32:01 INFO [CircuitBreaker] Closing circuit for DatabasePool

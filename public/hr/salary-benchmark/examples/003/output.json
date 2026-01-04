@@ -1,0 +1,196 @@
+{
+  "employee_name": "Dr. Yuki Nakamura-Johansson",
+  "current_role": "Principal AI Research Scientist",
+  "department": "Advanced AI Research Lab",
+  "tenure": "18 months",
+  "hire_context": "Joined via acquisition of Sakura AI Inc. (2023)",
+  "location": {
+    "actual": "Tokyo, Japan (Remote)",
+    "reporting_to": "Zurich HQ, Switzerland",
+    "mismatch_flag": true
+  },
+  "role_complexity": {
+    "hybrid_role": true,
+    "breakdown": "60% Research, 40% Engineering Management",
+    "rare_specialization": "Multimodal foundation models"
+  },
+  "current_salary": {
+    "amount": 28500000,
+    "currency": "JPY",
+    "usd_equivalent": 200000,
+    "chf_equivalent": 180000,
+    "exchange_rate_note": "USD/JPY decreased ~10% since hire (140 to 155)"
+  },
+  "current_bonus": {
+    "target_percentage": 20,
+    "actual_fy24_percentage": 24,
+    "performance_note": "Exceeded target"
+  },
+  "current_equity": [
+    {
+      "type": "Options",
+      "quantity": 12000,
+      "source": "Sakura AI (converted)",
+      "vesting_status": "Partially vested"
+    },
+    {
+      "type": "RSU",
+      "quantity": 5000,
+      "vesting_schedule": "4-year vest, 1-year cliff"
+    }
+  ],
+  "benchmark_data_quality": {
+    "exact_role_match": 0,
+    "data_points_available": {
+      "senior_research_scientist": 12,
+      "ai_ml_engineering_director": 8,
+      "japan_tech_compensation": 3
+    },
+    "data_issues": [
+      "No exact match for Principal AI Research Scientist",
+      "Japan-specific data limited to 3 data points",
+      "Surveys 6-12 months old in fast-moving AI market"
+    ]
+  },
+  "proxy_benchmarks": [
+    {
+      "geography": "US",
+      "location": "San Francisco",
+      "position": "Principal Research Scientist - AI/ML",
+      "percentile_25": 280000,
+      "percentile_50": 340000,
+      "percentile_75": 420000,
+      "percentile_90": 520000,
+      "currency": "USD",
+      "data_source": "Radford 2024",
+      "sample_size": 45
+    },
+    {
+      "geography": "Switzerland",
+      "location": "Zurich",
+      "position": "Senior Research Scientist",
+      "percentile_25": 195000,
+      "percentile_50": 235000,
+      "percentile_75": 280000,
+      "percentile_90": 340000,
+      "currency": "CHF",
+      "data_source": "Mercer Switzerland 2024",
+      "sample_size": 18
+    },
+    {
+      "geography": "Japan",
+      "location": "Tokyo",
+      "position": "Engineering Director",
+      "proxy_note": "Closest available - imperfect match",
+      "percentile_25": 22000000,
+      "percentile_50": 28000000,
+      "percentile_75": 35000000,
+      "percentile_90": 45000000,
+      "currency": "JPY",
+      "data_source": "Willis Towers Watson Japan 2024",
+      "sample_size": 3
+    }
+  ],
+  "percentile_analysis": {
+    "vs_us_benchmark": {
+      "current_percentile": "Below 25th (unadjusted)",
+      "location_adjustment_factor": "0.75-0.85",
+      "adjusted_percentile_range": "30th-35th"
+    },
+    "vs_switzerland_benchmark": {
+      "current_percentile": "38th",
+      "adjustment_note": "No standard COL adjustment Japan<->Switzerland"
+    },
+    "vs_japan_benchmark": {
+      "current_percentile": "51st",
+      "proxy_limitation": "Comparing research role to engineering director"
+    },
+    "conclusion": "Percentile varies 30th-51st depending on benchmark choice"
+  },
+  "internal_equity_concern": {
+    "issue_detected": true,
+    "comparisons": [
+      {
+        "peer_location": "Zurich",
+        "peer_compensation": "CHF 260,000 + 25% bonus"
+      },
+      {
+        "peer_location": "US",
+        "peer_compensation": "USD 375,000 + 20% bonus + more equity"
+      }
+    ],
+    "gap_to_peers": "23-47% below depending on comparison"
+  },
+  "flight_risk": {
+    "level": "HIGH",
+    "competitor_offer": "USD 350,000 + relocation to US",
+    "criticality": "Domain expertise critical to 3 active research projects",
+    "replacement_time_estimate": "9-12 months"
+  },
+  "budget_constraints": {
+    "japan_entity_limit": "Cannot absorb >15% increase without reforecast",
+    "corporate_budget": "Available but requires CEO approval"
+  },
+  "recommendation_scenarios": [
+    {
+      "scenario": "A",
+      "name": "Full Market Adjustment",
+      "benchmark_basis": "US benchmark, location-adjusted",
+      "new_base_jpy": 38000000,
+      "new_base_usd_equivalent": 245000,
+      "increase_percentage": 33,
+      "new_percentile": "~50th (US adjusted)",
+      "budget_impact": "Requires Japan entity reforecast + CEO approval"
+    },
+    {
+      "scenario": "B",
+      "name": "Moderate Adjustment",
+      "benchmark_basis": "Split benchmark approach",
+      "new_base_jpy": 33000000,
+      "new_base_usd_equivalent": 213000,
+      "increase_percentage": 16,
+      "new_percentile": "~40th (blended)",
+      "additional_compensation": "One-time retention bonus JPY 5,000,000"
+    },
+    {
+      "scenario": "C",
+      "name": "Minimal Adjustment",
+      "benchmark_basis": "Japan benchmark only",
+      "new_base_jpy": 30000000,
+      "increase_percentage": 5,
+      "new_percentile": "55th (Japan only)",
+      "risk_note": "Unlikely to address retention concern"
+    },
+    {
+      "scenario": "D",
+      "name": "Equity-Heavy Adjustment",
+      "benchmark_basis": "Hybrid cash/equity",
+      "new_base_jpy": 30000000,
+      "increase_percentage": 5,
+      "additional_rsus": 8000,
+      "rsu_note": "Premium grant",
+      "risk_note": "Equity value volatile; may not satisfy cash preference"
+    }
+  ],
+  "acquisition_context": {
+    "legacy_issue": true,
+    "implicit_promise": "Above-market commitment during acquisition not yet honored",
+    "integration_status": "Catch-up adjustment pending"
+  },
+  "document_type": "compensation_review_complex",
+  "extraction_confidence": 0.82,
+  "data_quality_notes": [
+    "Sparse market data for rare specialization",
+    "No direct Japan benchmark for research scientist roles",
+    "Currency volatility affects comparisons",
+    "No perfect proxy role across any geography",
+    "Multiple benchmark interpretations possible"
+  ],
+  "recommended_action": "Commission custom survey for AI research compensation if additional hires planned",
+  "pii_handling_notes": [
+    "Contains employee name and compensation details",
+    "Contains competitor offer information (sensitive)",
+    "Document classified as Highly Confidential",
+    "Flight risk assessment is HR-sensitive data"
+  ]
+}

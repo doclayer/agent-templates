@@ -1,0 +1,82 @@
+SOX CONTROL DOCUMENTATION
+==========================
+
+Control ID: FIN-REV-001
+Document Version: 3.2
+Effective Date: January 1, 2024
+
+CONTROL INFORMATION
+-------------------
+
+Process: Revenue Recognition
+Sub-Process: Monthly Revenue Close
+Control Owner: Sarah Mitchell, Senior Finance Manager
+Backup Owner: James Chen, Finance Controller
+
+CONTROL DESCRIPTION
+-------------------
+
+Monthly reconciliation of revenue accounts to ensure accuracy and completeness of recorded revenue. This control requires the Finance team to perform a detailed reconciliation of all revenue streams against source systems (CRM, billing platform, and bank statements) within 5 business days of month-end.
+
+The reconciliation must:
+1. Compare revenue recorded in the general ledger to sales orders in the CRM
+2. Verify billing amounts match contracted rates
+3. Investigate and document any variances greater than $1,000
+4. Obtain management approval for adjusting entries
+
+CONTROL ATTRIBUTES
+------------------
+
+Control Type: Detective
+Control Nature: Manual with IT-dependent components
+Control Frequency: Monthly
+Risk Level: High
+Material Account Impact: Yes
+
+KEY RISKS ADDRESSED
+-------------------
+- Inaccurate revenue recognition timing
+- Unauthorized billing adjustments
+- Revenue cut-off errors
+- Contract terms not properly applied
+
+TESTING APPROACH
+----------------
+
+Testing Frequency: Quarterly
+Sample Size: 3 months per quarter
+Test Procedures:
+1. Obtain reconciliation documentation
+2. Verify mathematical accuracy
+3. Trace sample items to source documents
+4. Confirm management sign-off obtained
+5. Review variance investigation documentation
+
+EVIDENCE REQUIREMENTS
+---------------------
+Required documentation for each period:
+- Revenue reconciliation workbook
+- Management approval signature
+- Variance investigation memos
+- Source system reports (CRM, billing, bank)
+- Adjusting journal entry support
+
+CONTROL EFFECTIVENESS
+---------------------
+
+Last Test Date: September 2024
+Test Result: Effective
+Deficiencies Noted: None
+Operating Effectiveness: Strong
+
+SOX FRAMEWORK MAPPING
+---------------------
+
+COSO Component: Control Activities
+COSO Principle: Principle 10 - Selects and develops control activities
+PCAOB AS 2201 Reference: .42-.46 (Testing Operating Effectiveness)
+
+Related Controls:
+- FIN-REV-002: Customer billing approval
+- FIN-REV-003: Revenue cut-off procedures
+- IT-GC-005: System access controls for billing platform

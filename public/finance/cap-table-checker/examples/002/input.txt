@@ -1,0 +1,31 @@
+INNOVATE LABS LLC
+CAP TABLE EXPORT
+Date: January 15, 2025
+
+Shareholder,Share Class,Shares,Ownership %
+John Smith,Common,3333333,33.33%
+Jane Doe,Common,3333333,33.33%
+Alex Johnson,Common,1666667,16.67%
+BlueChip Ventures,Series A,1000000,10.00%
+StartFund Capital,Series A,500000,5.00%
+Angel Network LLC,Series A,166667,1.67%
+
+SUMMARY
+-------
+Total Common: 8,333,333 shares (83.33%)
+Total Series A: 1,666,667 shares (16.67%)
+Total Outstanding: 10,000,000 shares (100.00%)
+
+Option Pool: 1,500,000 shares (13.04% of fully diluted)
+Fully Diluted: 11,500,000 shares
+
+NOTES:
+- Some fractional shares present due to prior stock split
+- Percentage totals may not sum exactly to 100% due to rounding
+- Option pool increased by 500,000 shares in last financing
+
+ISSUES IDENTIFIED:
+- Common shares sum: 8,333,333 (listed) vs calculated: 8,333,333 OK
+- Series A shares sum: 1,666,667 (listed) vs calculated: 1,666,667 OK
+- Individual ownership %: 33.33 + 33.33 + 16.67 + 10.00 + 5.00 + 1.67 = 100.00%
+- Rounding note: 33.33% should be 33.333...% for exact thirds

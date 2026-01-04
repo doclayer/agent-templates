@@ -1,0 +1,33 @@
+{
+  "document_type": "us_drivers_license",
+  "license_number": "12345678",
+  "state": "TX",
+  "state_full": "Texas",
+  "full_name": "JENNIFER MARIE THOMPSON",
+  "last_name": "THOMPSON",
+  "first_name": "JENNIFER",
+  "middle_name": "MARIE",
+  "suffix": "",
+  "date_of_birth": "1993-09-15",
+  "sex": "F",
+  "height": "5-06",
+  "weight": "135",
+  "eye_color": "GRN",
+  "hair_color": "BRN",
+  "address": {
+    "street": "4521 CEDAR SPRINGS ROAD APT 201",
+    "city": "DALLAS",
+    "state": "TX",
+    "zip": "75219"
+  },
+  "issue_date": "2024-09-15",
+  "expiry_date": "2029-09-15",
+  "license_class": "C",
+  "restrictions": "A",
+  "endorsements": "",
+  "real_id_compliant": true,
+  "organ_donor": false,
+  "veteran": false,
+  "document_discriminator": "12345678901234567890",
+  "document_status": "valid"
+}

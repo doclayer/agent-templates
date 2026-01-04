@@ -1,0 +1,197 @@
+{
+  "document_type": "deed",
+  "deed_type": "trustee_deed_upon_sale",
+  "is_foreclosure_deed": true,
+  "recording_info": {
+    "return_to": {
+      "company": "Western States Title Company",
+      "address": "1500 Financial Center Boulevard, Suite 400, Phoenix, AZ 85012"
+    },
+    "requested_by": "Western States Title Company",
+    "apn": "789-012-345-67",
+    "document_number": "2024-0789012",
+    "recording_date": "2024-10-21",
+    "recording_time": "9:15 AM",
+    "recording_fee": "68.00",
+    "pages": 4,
+    "recorded_by": "Riverside County Clerk-Recorder"
+  },
+  "parties": {
+    "trustee": {
+      "name": "Western States Title Company",
+      "type": "California corporation",
+      "role": "Trustee under Deed of Trust",
+      "deed_of_trust_date": "2019-03-15",
+      "deed_of_trust_recording": {
+        "date": "2019-03-22",
+        "instrument_number": "2019-0234567"
+      }
+    },
+    "trustor": {
+      "name": "SANTIAGO ALEJANDRO MORALES",
+      "status": "a single man",
+      "last_known_address": "4521 Desert Palm Drive, Palm Springs, CA 92262",
+      "is_former_owner": true
+    },
+    "beneficiary": {
+      "name": "Pacific West Mortgage Corporation",
+      "type": "Delaware corporation",
+      "loan_number": "PWM-2019-456789"
+    },
+    "grantee": {
+      "name": "FEDERAL HOME LOAN MORTGAGE CORPORATION",
+      "also_known_as": "Freddie Mac",
+      "type": "federally chartered corporation",
+      "address": "8200 Jones Branch Drive, McLean, VA 22102",
+      "purchased_at_auction": true
+    }
+  },
+  "original_loan": {
+    "date": "2019-03-15",
+    "original_principal": "345000.00",
+    "lender": "Pacific West Mortgage Corporation"
+  },
+  "foreclosure_details": {
+    "default_occurred": true,
+    "sale_date": "2024-10-15",
+    "sale_time": "10:00 AM",
+    "sale_location": "Main entrance, Riverside County Courthouse, 4050 Main Street, Riverside, CA 92501",
+    "opening_bid": "298450.00",
+    "winning_bid": "312000.00",
+    "successful_bidder": "Federal Home Loan Mortgage Corporation",
+    "indebtedness_at_sale": {
+      "principal_balance": "298456.78",
+      "accrued_interest": "18234.56",
+      "late_charges": "2345.00",
+      "trustee_fees_costs": "4567.00",
+      "attorney_fees": "3500.00",
+      "property_preservation": "8900.00",
+      "advances_taxes_insurance": "12456.00",
+      "total": "348459.34"
+    },
+    "sale_proceeds": "312000.00",
+    "deficiency_amount": "36459.34",
+    "deficiency_collectible": false,
+    "deficiency_notes": "California non-recourse state - CCP Section 580b - purchase money loan on 1-4 unit dwelling"
+  },
+  "property": {
+    "address": {
+      "street": "4521 Desert Palm Drive",
+      "city": "Palm Springs",
+      "state": "CA",
+      "zip": "92262",
+      "county": "Riverside"
+    },
+    "legal_description": "Lot 47 of Tract No. 28456, in the City of Palm Springs, County of Riverside, State of California, as per map recorded in Book 345, Pages 45 through 48 inclusive of Maps, in the Office of the County Recorder of said County.",
+    "mineral_exception": "EXCEPTING THEREFROM all oil, gas, minerals, and other hydrocarbon substances below a depth of 500 feet, without surface entry rights, as reserved in the deed recorded August 15, 1962, as Instrument No. 1962-089012",
+    "apn": "789-012-345-67"
+  },
+  "encumbrances_surviving_foreclosure": [
+    {
+      "type": "real_property_taxes",
+      "description": "Real property taxes and assessments for fiscal year 2024-2025 and subsequent years",
+      "status": "not_yet_due"
+    },
+    {
+      "type": "delinquent_taxes",
+      "description": "Unpaid real property taxes for fiscal year 2023-2024",
+      "amount": "4567.89",
+      "extinguished_by_foreclosure": false
+    },
+    {
+      "type": "special_assessment",
+      "description": "Mello-Roos Community Facilities District No. 2015-1 Special Tax",
+      "annual_amount": "1234.00",
+      "extinguished_by_foreclosure": false
+    },
+    {
+      "type": "easement",
+      "description": "Easement for public utilities over Westerly 10 feet",
+      "source": "Recorded Tract Map"
+    },
+    {
+      "type": "ccrs",
+      "description": "Covenants, Conditions, and Restrictions",
+      "original_recording": "1998-345678",
+      "amendment_recording": "2005-567890"
+    },
+    {
+      "type": "easement",
+      "description": "Easement for ingress, egress, and utilities in favor of Lot 48 over Northerly 5 feet"
+    }
+  ],
+  "encumbrances_extinguished": [
+    {
+      "type": "second_deed_of_trust",
+      "holder": "Desert Financial Credit Union",
+      "date": "2020-07-10",
+      "recording": "2020-456789",
+      "original_amount": "50000.00",
+      "status": "extinguished"
+    },
+    {
+      "type": "hoa_lien",
+      "holder": "Desert Palm Estates HOA",
+      "collection_agent": "HOA Assessment Collection Company",
+      "notice_of_default_date": "2024-01-15",
+      "recording": "2024-012345",
+      "amount_claimed": "8456.00",
+      "status": "extinguished",
+      "notes": "HOA may pursue deficiency as junior lien"
+    },
+    {
+      "type": "judgment_lien",
+      "case_number": "RIC-2023-45678",
+      "court": "Riverside Superior Court",
+      "creditor": "Palm Springs Medical Center",
+      "judgment_amount": "12345.00",
+      "recording": "2024-089012",
+      "status": "extinguished"
+    }
+  ],
+  "documentary_transfer_tax": {
+    "amount": "0.00",
+    "exempt": true,
+    "exemption_code": "California Revenue and Taxation Code Section 11911(c)",
+    "exemption_reason": "Conveyance by Trustee pursuant to power of sale"
+  },
+  "trustee_certification": {
+    "notice_requirements_met": true,
+    "sold_at_public_auction": true,
+    "highest_bidder_confirmed": true,
+    "no_bankruptcy_stay": true,
+    "no_pending_litigation_affecting_sale": true
+  },
+  "execution": {
+    "date": "2024-10-18",
+    "trustee_company": "Western States Title Company",
+    "signer_name": "Jennifer Martinez",
+    "signer_title": "Vice President, Foreclosure Services"
+  },
+  "notary": {
+    "state": "CA",
+    "county": "Riverside",
+    "notary_name": "Michael Chen",
+    "notarization_date": "2024-10-18",
+    "commission_number": "2345678",
+    "commission_expires": "2026-12-31"
+  },
+  "tenant_notice": {
+    "required": true,
+    "statute": "California Civil Code Section 2924L",
+    "notice_period_days": 90,
+    "fixed_term_lease_honored": true
+  },
+  "consideration": {
+    "amount": "312000.00",
+    "type": "auction_sale_proceeds"
+  },
+  "validation": {
+    "all_parties_identified": true,
+    "legal_description_complete": true,
+    "encumbrances_listed": true,
+    "foreclosure_process_documented": true,
+    "notarized": true,
+    "recorded": true
+  }
+}

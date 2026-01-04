@@ -1,0 +1,97 @@
+================================================================================
+                         FIRST NATIONAL BANK
+                       MONTHLY ACCOUNT STATEMENT
+================================================================================
+
+Bank Information:
+First National Bank
+Customer Service: 1-800-555-2345
+Routing Number: 071000013
+
+Account Holder:
+CHRISTOPHER M. ANDERSON
+LISA R. ANDERSON
+1847 Meadowbrook Lane
+Plano, TX 75024
+
+================================================================================
+ACCOUNT SUMMARY
+================================================================================
+
+Account Number: XXXX-XXXX-XXXX-4521
+Account Type: Premium Checking
+Statement Period: September 1, 2024 - September 30, 2024
+
+Beginning Balance (09/01/2024):        $24,567.89
+Total Deposits:                        $13,425.00
+Total Withdrawals:                     $11,234.56
+Interest Earned:                       $2.45
+Fees:                                  $0.00
+Ending Balance (09/30/2024):           $26,760.78
+
+Average Daily Balance:                 $25,432.15
+Lowest Balance (09/18/2024):           $18,234.22
+
+================================================================================
+DEPOSITS
+================================================================================
+
+Date        Description                                    Amount
+----------  ---------------------------------------------  -----------
+09/03/2024  DIRECT DEPOSIT - TECH SOLUTIONS INC          $4,875.00
+09/10/2024  TRANSFER FROM SAVINGS XXXX7892               $2,000.00
+09/17/2024  DIRECT DEPOSIT - TECH SOLUTIONS INC          $4,875.00
+09/22/2024  VENMO TRANSFER - J ANDERSON                  $350.00
+09/25/2024  CHECK DEPOSIT #1247                          $1,325.00
+
+TOTAL DEPOSITS:                                           $13,425.00
+
+================================================================================
+WITHDRAWALS
+================================================================================
+
+Date        Description                                    Amount      Check #
+----------  ---------------------------------------------  ----------  -------
+09/02/2024  MORTGAGE PMT - HOMEBANK #987654              $2,450.00
+09/04/2024  DEBIT CARD - COSTCO #4521                    $387.45
+09/05/2024  ACH PAYMENT - STATE FARM INSURANCE           $245.00
+09/08/2024  DEBIT CARD - SHELL OIL                       $62.50
+09/10/2024  ONLINE BILL PAY - AT&T                       $189.00
+09/12/2024  CHECK - PLANO ISD                            $450.00    1245
+09/14/2024  DEBIT CARD - HEB GROCERY                     $234.67
+09/15/2024  ACH PAYMENT - TOYOTA FINANCIAL               $485.00
+09/18/2024  DEBIT CARD - TARGET                          $156.78
+09/19/2024  WIRE TRANSFER - JOHNSON CONTRACTORS          $3,500.00
+09/21/2024  ATM WITHDRAWAL - FIRST NATIONAL ATM          $400.00
+09/23/2024  DEBIT CARD - AMAZON.COM                      $287.34
+09/25/2024  ACH PAYMENT - TEXAS GAS UTILITY              $145.00
+09/27/2024  CHECK - DR. SMITH DENTAL                     $275.00    1246
+09/28/2024  DEBIT CARD - KROGER                          $198.45
+09/30/2024  ACH PAYMENT - VERIZON WIRELESS               $178.37
+09/30/2024  DEBIT CARD - CHIPOTLE                        $45.00
+09/30/2024  DEBIT CARD - CVS PHARMACY                    $145.00
+
+TOTAL WITHDRAWALS:                                        $11,234.56
+
+================================================================================
+RECURRING TRANSACTIONS IDENTIFIED
+================================================================================
+
+Recurring Deposits:
+- TECH SOLUTIONS INC (Bi-weekly): ~$4,875.00
+
+Recurring Withdrawals:
+- HOMEBANK MORTGAGE (Monthly): $2,450.00
+- STATE FARM INSURANCE (Monthly): $245.00
+- TOYOTA FINANCIAL (Monthly): $485.00
+
+================================================================================
+ACCOUNT NOTICES
+================================================================================
+
+- No overdrafts or NSF fees this statement period
+- Your average daily balance qualifies for fee waiver
+
+================================================================================
+                        END OF STATEMENT
+================================================================================

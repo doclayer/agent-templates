@@ -1,0 +1,124 @@
+1099-INT                                   2024
+Interest Income                           Copy B
+                                          For Recipient
+
+*** CORRECTED ***
+
+PAYER'S name, street address, city, state, and ZIP code:
+CREDIT SUISSE (USA) INC.
+ELEVEN MADISON AVENUE
+NEW YORK, NY 10010-3629
+
+PAYER'S federal identification number: 13-2640042
+
+PAYER'S telephone number: 1-800-354-4123
+
+RECIPIENT'S identification number: 000-00-3456
+
+RECIPIENT'S name:
+SVETLANA PETROV
+
+Street address (including apt. no.):
+1847 OCEAN PARKWAY APT 12B
+
+City or town, state or province, country, and ZIP or foreign postal code:
+BROOKLYN, NY 11223
+
+Account number: INTL-7891234-USD
+
+CUSIP number: Various (see attached)
+
+1  Interest income ............................................ $18,456.78
+
+2  Early withdrawal penalty .................................... $0.00
+
+3  Interest on U.S. Savings Bonds and Treasury obligations ..... $2,340.00
+
+4  Federal income tax withheld ................................. $5,536.93
+   (BACKUP WITHHOLDING - 30% - MISSING W-9 CERTIFICATION)
+
+5  Investment expenses ......................................... $125.00
+
+6  Foreign tax paid ............................................ $892.45
+
+7  Foreign country or U.S. possession .......................... SWITZERLAND
+
+8  Tax-exempt interest ......................................... $12,780.00
+
+9  Specified private activity bond interest .................... $8,450.00
+   (SUBJECT TO ALTERNATIVE MINIMUM TAX)
+
+10 Market discount ............................................. $345.67
+
+11 Bond premium ................................................ $0.00
+
+12 Bond premium on Treasury obligations ........................ $0.00
+
+13 Bond premium on tax-exempt bond ............................. $567.89
+
+14 Tax-exempt and tax credit bond CUSIP no. .................... 123456AB7
+
+15 State ..... 16 State identification no. ... 17 State tax withheld
+   NY          13-2640042                       $1,845.68
+
+[X] FATCA filing requirement (Box 13 checked)
+
+ADDITIONAL INFORMATION:
+
+This statement reports interest income from the following accounts:
+
+1. US Dollar Savings Account (INTL-7891234-USD):
+   Taxable Interest: $8,456.78
+   Account Type: Foreign Currency Savings
+   Reporting under FATCA: Yes
+
+2. Municipal Bond Portfolio:
+   Tax-Exempt Interest: $12,780.00
+   - California GO Bonds: $4,330.00
+   - NY State Bonds: $3,450.00
+   - Private Activity Bonds: $5,000.00 (AMT)
+
+3. Private Activity Bond Holdings:
+   Specified PAB Interest: $8,450.00
+   CUSIP: 123456AB7, 234567CD8, 345678EF9
+   Issuer: Various Airport/Housing Authorities
+   THIS INTEREST IS TAX-EXEMPT BUT SUBJECT TO AMT
+
+4. Treasury Securities:
+   Interest: $2,340.00
+   30-Year Treasury Bond
+   State Tax Exempt: Yes
+
+5. Swiss Franc Account Interest (converted to USD):
+   Taxable Interest: $7,660.00
+   Exchange Rate Used: 0.8923 CHF/USD (avg. 2024)
+   Foreign Tax Withheld: CHF 1,000 = $892.45 USD
+   Country: Switzerland
+
+BACKUP WITHHOLDING NOTICE:
+Federal income tax of $5,536.93 (30%) was withheld from your
+taxable interest income because:
+[X] You did not furnish your correct TIN
+[ ] IRS notified us that you furnished an incorrect TIN
+[ ] IRS notified us that you are subject to backup withholding
+
+To stop backup withholding, please submit a certified Form W-9.
+
+FOREIGN ACCOUNT TAX COMPLIANCE ACT (FATCA):
+This account is reportable under FATCA. You may have additional
+reporting requirements on FinCEN Form 114 (FBAR) and/or
+Form 8938 if you meet the applicable thresholds.
+
+Account balances reported to IRS:
+Maximum value during 2024: $285,450.00
+Year-end balance: $267,890.00
+
+STATE TAX INFORMATION:
+New York State withheld $1,845.68 (10% of NY-source interest)
+Your NY tax-exempt interest: $3,450.00 (NY State bonds only)
+Other state bond interest taxable to NY: $9,330.00
+
+For questions or to update your W-9: 1-800-354-4123
+Online: www.credit-suisse.com/us/taxforms
+
+Form 1099-INT                 www.irs.gov/Form1099INT    Cat. No. 14410K

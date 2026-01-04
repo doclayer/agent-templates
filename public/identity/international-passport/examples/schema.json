@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "International Passport Extraction Schema",
+  "description": "JSON Schema for extracted data from ICAO 9303 compliant passports from any country",
+  "type": "object",
+  "required": [
+    "document_type",
+    "passport_number",
+    "issuing_country_code",
+    "surname",
+    "given_names",
+    "nationality_code",
+    "date_of_birth",
+    "sex",
+    "expiry_date"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "passport",
+      "description": "Document type identifier"
+    },
+    "passport_number": {
+      "type": "string",
+      "description": "Passport number from MRZ"
+    },
+    "issuing_country_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "description": "3-letter ISO country code"
+    },
+    "issuing_country_name": {
+      "type": "string",
+      "description": "Full country name in English"
+    },
+    "surname": {
+      "type": "string",
+      "description": "Family name / Surname"
+    },
+    "given_names": {
+      "type": "string",
+      "description": "Given names / First names"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Complete name"
+    },
+    "nationality": {
+      "type": "string",
+      "description": "Nationality as printed"
+    },
+    "nationality_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "description": "3-letter nationality code from MRZ"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of birth in ISO 8601 format"
+    },
+    "sex": {
+      "type": "string",
+      "enum": [
+        "M",
+        "F",
+        "X",
+        "<"
+      ],
+      "description": "Sex (M/F/X or < for unspecified)"
+    },
+    "place_of_birth": {
+      "type": "string",
+      "description": "City/Country of birth if shown"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of issue in ISO 8601 format (if visible)"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of expiry in ISO 8601 format"
+    },
+    "issuing_authority": {
+      "type": "string",
+      "description": "Authority if shown"
+    },
+    "personal_number": {
+      "type": "string",
+      "description": "National ID if in MRZ optional data"
+    },
+    "mrz_line_1": {
+      "type": "string",
+      "minLength": 44,
+      "maxLength": 44,
+      "description": "First line of MRZ"
+    },
+    "mrz_line_2": {
+      "type": "string",
+      "minLength": 44,
+      "maxLength": 44,
+      "description": "Second line of MRZ"
+    },
+    "mrz_valid": {
+      "type": "boolean",
+      "description": "Whether all MRZ check digits are valid"
+    },
+    "mrz_check_digits": {
+      "type": "object",
+      "properties": {
+        "passport_number": {
+          "type": "string",
+          "description": "Check digit for passport number"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "description": "Check digit for DOB"
+        },
+        "expiry_date": {
+          "type": "string",
+          "description": "Check digit for expiry"
+        },
+        "personal_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Check digit for personal number"
+        },
+        "composite": {
+          "type": "string",
+          "description": "Overall composite check digit"
+        }
+      },
+      "description": "Mrz check digits"
+    },
+    "biometric": {
+      "type": "boolean",
+      "description": "Whether biometric chip symbol is present"
+    },
+    "passport_type": {
+      "type": "string",
+      "enum": [
+        "P",
+        "PO",
+        "PD",
+        "PS",
+        "PA"
+      ],
+      "description": "P=ordinary, PO=official, PD=diplomatic, PS=service, PA=alien"
+    },
+    "document_status": {
+      "type": "string",
+      "enum": [
+        "valid",
+        "expired",
+        "expiring_soon"
+      ],
+      "description": "Current validity status"
+    }
+  },
+  "additionalProperties": false
+}

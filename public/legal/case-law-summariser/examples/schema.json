@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Case Law Summary",
+  "description": "Structured extraction of case law information including holding, reasoning, and citations",
+  "type": "object",
+  "required": ["case_name", "court", "date_decided", "holding", "document_type"],
+  "properties": {
+    "case_name": {
+      "type": "string",
+      "description": "Full case caption (e.g., 'Smith v. Jones Corp.')"
+    },
+    "court": {
+      "type": "string",
+      "description": "Full court name with jurisdiction and level"
+    },
+    "case_number": {
+      "type": "string",
+      "description": "Docket or case number in standard format"
+    },
+    "date_decided": {
+      "type": "string",
+      "format": "date",
+      "description": "Decision date in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "holding": {
+      "type": "string",
+      "description": "The court's ultimate conclusion or ruling"
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["affirmed", "reversed", "remanded", "reversed_and_remanded", "dismissed", "granted", "denied", "modified", "vacated"],
+      "description": "Practical result of the decision"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Key legal reasoning supporting the holding"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Case and statutory citations in Bluebook format"
+    },
+    "legal_issue": {
+      "type": "string",
+      "description": "Primary legal question(s) addressed by the court"
+    },
+    "procedural_posture": {
+      "type": "string",
+      "description": "How the case reached this court (e.g., appeal from summary judgment)"
+    },
+    "facts_summary": {
+      "type": "string",
+      "description": "Brief summary of material facts"
+    },
+    "damages_awarded": {
+      "type": "string",
+      "description": "Any monetary damages or remedies awarded"
+    },
+    "dissent_summary": {
+      "type": "string",
+      "description": "Summary of any dissenting opinions"
+    },
+    "concurrence_summary": {
+      "type": "string",
+      "description": "Summary of any concurring opinions"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": ["case_law", "appellate_decision", "supreme_court_opinion", "administrative_decision", "arbitration_award"],
+      "description": "Type of legal document"
+    }
+  },
+  "additionalProperties": false
+}

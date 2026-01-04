@@ -1,0 +1,142 @@
+FINANCIAL RATIO ANALYSIS REPORT - DISTRESSED COMPANY
+================================================================================
+
+Company: RetailMax Holdings Inc. (RMHI)
+Industry: Retail - Department Stores
+Sector: Consumer Discretionary
+Analysis Date: December 20, 2024
+Fiscal Year End: October 31, 2024
+
+================================================================================
+COMPANY OVERVIEW - DISTRESSED SITUATION
+================================================================================
+
+RetailMax Holdings is a regional department store chain facing significant
+financial challenges. The company has experienced declining sales, negative
+working capital, and covenant violations on its credit facility.
+
+Market Capitalization: $245 million (down 78% YTD)
+Enterprise Value: $1.89 billion
+Shares Outstanding: 89.5 million
+Current Stock Price: $2.74
+
+Credit Rating: CCC+ (S&P), Caa1 (Moody's)
+Outlook: Negative
+
+================================================================================
+INCOME STATEMENT DATA (FY 2024, in millions)
+================================================================================
+
+Revenue: $2,890 (down 18% YoY)
+Cost of Goods Sold: $2,168
+Gross Profit: $722
+Operating Expenses: $845
+Operating Income (EBIT): ($123) LOSS
+Interest Expense: $156
+Earnings Before Tax: ($279) LOSS
+Income Tax Benefit: $70
+Net Income: ($209) LOSS
+EBITDA: ($23) (after $100M D&A)
+Depreciation & Amortization: $100
+
+================================================================================
+BALANCE SHEET DATA (as of October 31, 2024, in millions)
+================================================================================
+
+ASSETS
+Cash and Cash Equivalents: $45
+Short-term Investments: $0
+Accounts Receivable: $89
+Inventory: $678 (elevated - 285 days on hand)
+Other Current Assets: $34
+Total Current Assets: $846
+
+Property, Plant & Equipment (net): $1,120
+Intangible Assets: $156
+Goodwill: $234 (impairment risk)
+Other Long-term Assets: $89
+Total Assets: $2,445
+
+LIABILITIES
+Accounts Payable: $445 (stretched)
+Short-term Debt: $234
+Accrued Expenses: $167
+Current Portion Long-term Debt: $345
+Other Current Liabilities: $78
+Total Current Liabilities: $1,269
+
+Long-term Debt: $890
+Deferred Tax Liabilities: $45
+Pension Obligations: $234 (underfunded)
+Other Long-term Liabilities: $56
+Total Liabilities: $2,494
+
+EQUITY
+Common Stock: $89
+Additional Paid-in Capital: $567
+Retained Earnings (Deficit): ($705)
+Total Shareholders' Equity: ($49) NEGATIVE
+
+Total Liabilities & Equity: $2,445
+
+================================================================================
+CASH FLOW DATA (FY 2024, in millions)
+================================================================================
+
+Operating Cash Flow: ($89) NEGATIVE
+Capital Expenditures: ($34)
+Free Cash Flow: ($123) NEGATIVE
+Dividends Paid: $0 (suspended)
+Asset Sales: $67
+
+================================================================================
+HISTORICAL COMPARISON (3-Year Trend - Deteriorating)
+================================================================================
+
+                          FY 2024    FY 2023    FY 2022
+Revenue                   $2,890     $3,524     $3,890
+Net Income (Loss)         ($209)     ($45)      $78
+Operating Cash Flow       ($89)      $34        $189
+Total Assets              $2,445     $2,890     $3,120
+Shareholders' Equity      ($49)      $160       $205
+Total Debt                $1,469     $1,234     $1,089
+
+================================================================================
+PEER COMPARISON DATA
+================================================================================
+
+Industry Peer Group: Department Stores (5 companies)
+
+                    RMHI      Peer Avg    Peer Median
+Revenue Growth      -18.0%    -5.2%       -4.1%
+Gross Margin        25.0%     32.5%       31.8%
+Operating Margin    -4.3%     3.2%        3.5%
+Current Ratio       0.67      1.45        1.38
+Debt/EBITDA         N/M*      3.2x        2.8x
+
+*N/M = Not Meaningful due to negative EBITDA
+
+================================================================================
+COVENANT STATUS
+================================================================================
+
+Credit Facility Covenants - VIOLATIONS NOTED:
+
+1. Minimum EBITDA: Required $50M, Actual ($23M) - VIOLATION
+2. Fixed Charge Coverage: Required 1.25x, Actual 0.45x - VIOLATION
+3. Debt/EBITDA: Required <4.0x, Actual N/M (negative) - VIOLATION
+4. Minimum Liquidity: Required $75M, Actual $45M - VIOLATION
+
+Waiver Status: 90-day limited waiver obtained, expires January 31, 2025
+Restructuring negotiations ongoing with lender group
+
+================================================================================
+GOING CONCERN NOTES
+================================================================================
+
+Auditor has included going concern paragraph in FY2024 audit opinion.
+Key concerns cited:
+- Recurring losses and negative operating cash flows
+- Negative working capital position
+- Covenant violations on debt agreements
+- Significant doubt about ability to continue as going concern

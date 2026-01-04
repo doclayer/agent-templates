@@ -1,0 +1,1 @@
+Example demonstrating extraction of UK VAT return data from Form VAT100. Captures sales tax, input tax, net payment amounts, and compliance information for quarterly VAT reporting.

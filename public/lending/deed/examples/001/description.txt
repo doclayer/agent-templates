@@ -1,0 +1,1 @@
+General warranty deed for property purchase transferring title from grantor to joint tenant grantees. Demonstrates extraction of grantor/grantee information, property details, and purchase price.

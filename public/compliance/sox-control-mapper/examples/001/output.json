@@ -1,0 +1,26 @@
+{
+  "process": "Revenue Recognition",
+  "control_id": "FIN-REV-001",
+  "control_description": "Monthly reconciliation of revenue accounts to ensure accuracy and completeness of recorded revenue against source systems (CRM, billing platform, bank statements)",
+  "control_owner": "Sarah Mitchell, Senior Finance Manager",
+  "testing_frequency": "Quarterly",
+  "control_type": "Detective",
+  "risk_level": "High",
+  "evidence": [
+    "Revenue reconciliation workbook",
+    "Management approval signature",
+    "Variance investigation memos",
+    "Source system reports",
+    "Adjusting journal entry support"
+  ],
+  "document_type": "sox_control_mapping",
+  "company": null,
+  "assessment_period": null,
+  "total_controls": null,
+  "implemented_controls": null,
+  "missing_controls": null,
+  "control_deficiencies": null,
+  "overall_rating": null,
+  "key_deficiencies": [],
+  "remediation_timeline": null
+}

@@ -1,0 +1,60 @@
+Efficacy and Safety of GLP-1 Receptor Agonists for Weight Management in Adults with Overweight or Obesity: A Systematic Review and Network Meta-Analysis
+
+Authors: Jennifer K. Martinez, David Chen, Sarah Thompson, Michael O'Brien, Amanda Liu, Robert Fischer, Elena Petrova, James Williams, Karen Singh, Thomas Anderson (for the Global Obesity Research Consortium)
+
+Published: The Lancet Diabetes & Endocrinology
+Volume 12, Issue 8, Pages 578-594
+Published Online: June 15, 2024
+DOI: 10.1016/S2213-8587(24)00147-2
+
+ABSTRACT
+
+Background: Glucagon-like peptide-1 (GLP-1) receptor agonists have emerged as a promising pharmacological approach for chronic weight management. However, comparative effectiveness across agents and optimal treatment selection remain unclear. We conducted a systematic review and network meta-analysis to evaluate the efficacy and safety of approved and investigational GLP-1 receptor agonists for weight management in adults with overweight or obesity.
+
+Methods: We systematically searched MEDLINE, Embase, Cochrane Central Register of Controlled Trials, and ClinicalTrials.gov from database inception to March 1, 2024. We included randomized controlled trials (RCTs) comparing GLP-1 receptor agonists with placebo or active comparators in adults (age >= 18 years) with BMI >= 27 kg/m2 with at least one weight-related comorbidity or BMI >= 30 kg/m2. The primary outcome was percentage change in body weight from baseline at 52-68 weeks. Secondary outcomes included proportion achieving >= 5%, >= 10%, >= 15%, and >= 20% weight loss, changes in cardiometabolic parameters, and treatment discontinuation due to adverse events. We used a Bayesian network meta-analysis framework with random effects models. Risk of bias was assessed using the Cochrane RoB 2 tool. The study protocol was registered with PROSPERO (CRD42024512847).
+
+Findings: Of 4,892 records identified, 47 RCTs (n=52,847 participants) met inclusion criteria. Trials evaluated semaglutide (2.4 mg weekly subcutaneous, 50 mg daily oral), tirzepatide (5 mg, 10 mg, 15 mg weekly), liraglutide (3.0 mg daily), dulaglutide (1.5 mg, 3.0 mg, 4.5 mg weekly), exenatide extended-release, and investigational agents orforglipron and retatrutide.
+
+For the primary outcome of percentage weight change at 52-68 weeks versus placebo:
+- Tirzepatide 15 mg: -20.9% (95% credible interval [CrI] -22.4 to -19.4)
+- Tirzepatide 10 mg: -19.5% (95% CrI -21.0 to -18.0)
+- Retatrutide 12 mg: -24.2% (95% CrI -27.1 to -21.3)
+- Semaglutide 2.4 mg SC: -14.9% (95% CrI -16.1 to -13.7)
+- Oral semaglutide 50 mg: -15.1% (95% CrI -17.0 to -13.2)
+- Tirzepatide 5 mg: -15.0% (95% CrI -16.5 to -13.5)
+- Liraglutide 3.0 mg: -7.8% (95% CrI -8.9 to -6.7)
+- Dulaglutide 4.5 mg: -6.9% (95% CrI -8.3 to -5.5)
+- Orforglipron 45 mg: -14.7% (95% CrI -17.2 to -12.2)
+
+Surface under the cumulative ranking curve (SUCRA) analysis ranked retatrutide (SUCRA 0.98), tirzepatide 15 mg (0.89), and tirzepatide 10 mg (0.78) as the most efficacious agents.
+
+For achieving >= 15% weight loss, tirzepatide 15 mg showed the highest probability (72.4% vs 9.2% placebo; OR 28.4, 95% CrI 21.2-38.0), followed by tirzepatide 10 mg (62.8%; OR 21.7, 95% CrI 16.1-29.3) and semaglutide 2.4 mg (50.5%; OR 13.2, 95% CrI 10.4-16.8).
+
+Cardiometabolic improvements were observed across all agents, with tirzepatide and retatrutide showing the greatest reductions in HbA1c (-2.1% and -2.2% respectively), systolic blood pressure (-7.2 and -8.1 mmHg), and triglycerides (-25% and -28%).
+
+Treatment discontinuation due to adverse events ranged from 4.8% (liraglutide) to 16.8% (retatrutide 12 mg). Gastrointestinal adverse events were most common, including nausea (28-52%), vomiting (12-28%), and diarrhea (15-24%). No significant difference in serious adverse events was observed across agents compared with placebo (OR 0.97, 95% CrI 0.88-1.07).
+
+Between-trial heterogeneity was moderate (tau = 0.04, I2 = 48%). Risk of bias was low in 34 trials (72%), with some concerns in 11 (23%) and high risk in 2 (4%). Publication bias assessment using comparison-adjusted funnel plots showed no significant asymmetry.
+
+Interpretation: GLP-1 receptor agonists, particularly dual and triple incretin agonists (tirzepatide, retatrutide), produce clinically meaningful weight loss with favorable cardiometabolic effects. Treatment selection should consider efficacy targets, tolerability profiles, administration preferences, and cost. Longer-term safety data, particularly for novel agents, and head-to-head trials are needed to inform clinical practice guidelines.
+
+Funding: National Institutes of Health (R01DK124589), UK Medical Research Council (MR/T025115/1), Novo Nordisk Foundation (NNF20OC0064828).
+
+Conflicts of Interest: JKM has received consulting fees from Novo Nordisk and Eli Lilly. DC has received research funding from Pfizer. Other authors declare no competing interests.
+
+Keywords: GLP-1 receptor agonists, Obesity, Weight management, Network meta-analysis, Tirzepatide, Semaglutide, Systematic review
+
+RESEARCH IN CONTEXT
+
+Evidence before this study: Previous meta-analyses have evaluated individual GLP-1 receptor agonists or compared limited agents. However, no comprehensive network meta-analysis has incorporated the newest approved and investigational dual and triple incretin agonists.
+
+Added value of this study: This is the largest systematic review and network meta-analysis comparing all approved and late-stage investigational GLP-1 receptor agonists for weight management. We provide relative efficacy rankings across agents and doses, enabling evidence-based treatment selection.
+
+Implications of all the available evidence: Dual and triple incretin agonists represent a paradigm shift in pharmacological obesity treatment, achieving weight loss previously only possible with bariatric surgery. Our findings support tiered treatment approaches based on weight loss goals and tolerability considerations.
+
+---
+
+PRISMA 2020 Checklist: Completed (Supplementary Table S1)
+GRADE Evidence Profile: Included (Supplementary Table S5)
+Network Geometry: Figure 2 (47 trials, 9 treatments, 52,847 participants)
+Registration: PROSPERO CRD42024512847

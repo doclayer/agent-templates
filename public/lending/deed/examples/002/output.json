@@ -1,0 +1,72 @@
+{
+  "document_type": "deed",
+  "deed_type": "quitclaim",
+  "recording_info": {
+    "recording_date": "2024-09-18",
+    "document_number": "2024-0654321",
+    "county": "Orange",
+    "state": "CA",
+    "recorder_office": "Orange County Clerk-Recorder"
+  },
+  "execution_info": {
+    "execution_date": "2024-09-15",
+    "acknowledgment_date": "2024-09-15",
+    "notary_name": "Robert Chen",
+    "notary_county": "Orange",
+    "notary_state": "CA",
+    "notary_commission_expiration": "2026-06-30"
+  },
+  "grantor": {
+    "names": ["MARIA ELENA VASQUEZ"],
+    "type": "individual",
+    "marital_status": "single",
+    "capacity": "a single woman"
+  },
+  "grantee": {
+    "names": ["MARIA ELENA VASQUEZ", "CARLOS ANTONIO VASQUEZ"],
+    "type": "married_couple",
+    "vesting": "Community Property with Right of Survivorship"
+  },
+  "property": {
+    "property_address": {
+      "street": "2847 Lakewood Drive, Unit 204",
+      "city": "Irvine",
+      "county": "Orange",
+      "state": "CA",
+      "zip": "92614"
+    },
+    "legal_description": "Unit 204 as shown and defined on the Condominium Plan recorded August 15, 2018 as Instrument No. 2018-0456789 of Official Records of Orange County, California. PARCEL 2: An undivided 1/150th interest in and to Lot 1 of Tract No. 18456, in the City of Irvine, County of Orange, State of California.",
+    "legal_description_type": "lot_block",
+    "parcel_number": "456-789-012",
+    "subdivision": "Tract No. 18456"
+  },
+  "consideration": {
+    "amount": "0.00",
+    "type": "nominal",
+    "transfer_tax": "0.00"
+  },
+  "covenants_warranties": {
+    "covenant_of_seisin": false,
+    "covenant_against_encumbrances": false,
+    "covenant_of_warranty": false
+  },
+  "encumbrances_exceptions": {
+    "subject_to": [
+      "Excepting therefrom all units as shown on the Condominium Plan"
+    ]
+  },
+  "signatures": {
+    "grantor_signed": true,
+    "notarized": true
+  },
+  "title_references": {
+    "prior_deed_reference": "Instrument No. 2018-0456789"
+  },
+  "validation": {
+    "legally_sufficient": true,
+    "properly_executed": true,
+    "property_identified": true,
+    "recorded": true,
+    "notarization_complete": true
+  }
+}

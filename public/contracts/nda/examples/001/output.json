@@ -1,0 +1,179 @@
+{
+  "document_type": "nda",
+  "nda_type": "bilateral",
+  "document_title": "Mutual Non-Disclosure Agreement",
+  "effective_date": "2025-03-15",
+
+  "parties": {
+    "disclosing_party": {
+      "name": "ACME Technologies Inc.",
+      "type": "corporation",
+      "jurisdiction": "Delaware",
+      "address": "500 Innovation Drive, Suite 300, Austin, Texas 78701",
+      "defined_term": "Party A"
+    },
+    "receiving_party": {
+      "name": "GlobalData Solutions Ltd.",
+      "type": "corporation",
+      "jurisdiction": "United Kingdom",
+      "address": "10 Finsbury Square, London EC2A 1AF",
+      "defined_term": "Party B"
+    },
+    "additional_parties": []
+  },
+
+  "purpose": {
+    "stated_purpose": "Explore a potential business relationship involving cloud computing infrastructure and data analytics services",
+    "permitted_use": "Solely for the Purpose",
+    "project_name": null
+  },
+
+  "confidential_information": {
+    "definition": "Any non-public information disclosed by either party to the other, whether orally, in writing, or by inspection",
+    "includes": [
+      "Software code, algorithms, APIs, system architectures, and technical specifications",
+      "Business plans, financial data, customer lists, pricing strategies, and marketing plans",
+      "Trade secrets and know-how",
+      "Information marked as Confidential"
+    ],
+    "marking_required": true,
+    "oral_disclosure_requirements": "Identify as confidential at time of disclosure and provide written summary within 30 days",
+    "confirmation_period": 30
+  },
+
+  "exclusions": {
+    "standard_exclusions": [
+      "Publicly available information",
+      "Previously known by recipient",
+      "Independently developed",
+      "Received from third party",
+      "Required by law"
+    ],
+    "custom_exclusions": [],
+    "exclusion_burden": null
+  },
+
+  "obligations": {
+    "confidentiality_standard": "Same degree of care as own confidential information, but no less than reasonable care",
+    "non_disclosure": "Not disclose to any third party without prior written consent",
+    "non_use": "Use solely for the Purpose",
+    "protection_measures": "Limit access to employees and contractors with need to know",
+    "need_to_know": true,
+    "notification_of_breach": null
+  },
+
+  "permitted_disclosures": {
+    "employees": true,
+    "contractors": true,
+    "advisors": true,
+    "affiliates": true,
+    "written_consent": "Required for third party disclosure",
+    "legal_requirement": "Prior written notice required unless prohibited by law",
+    "prior_notice_required": true
+  },
+
+  "representatives": {
+    "may_disclose_to": [
+      "Employees with need to know",
+      "Contractors with need to know",
+      "Professional advisors",
+      "Affiliates"
+    ],
+    "binding_requirements": "Bound by confidentiality obligations at least as protective as this Agreement",
+    "liability_for_representatives": null
+  },
+
+  "term": {
+    "agreement_term": "3 years from Effective Date",
+    "term_years": 3,
+    "term_start": "2025-03-15",
+    "term_end": "2028-03-15",
+    "confidentiality_survival": "5 years after termination",
+    "survival_period_years": 5,
+    "perpetual_for_trade_secrets": true
+  },
+
+  "return_destruction": {
+    "trigger": "Termination or written request",
+    "return_required": true,
+    "destruction_permitted": true,
+    "certification_required": true,
+    "retention_exceptions": "Copies required for legal compliance or archived in backup systems",
+    "electronic_copies": null,
+    "timeframe_days": 15
+  },
+
+  "remedies": {
+    "injunctive_relief": true,
+    "specific_performance": false,
+    "monetary_damages": true,
+    "attorneys_fees": "Prevailing party entitled",
+    "liquidated_damages": null
+  },
+
+  "intellectual_property": {
+    "no_license_granted": true,
+    "ownership_retained": "All rights, title, and interest remain with disclosing party",
+    "no_implied_rights": true,
+    "feedback_ownership": null
+  },
+
+  "non_solicitation": {
+    "present": true,
+    "scope": "Employees",
+    "duration": "1 year after termination",
+    "trigger": "During term and for 1 year thereafter"
+  },
+
+  "non_compete": {
+    "present": false,
+    "scope": null,
+    "duration": null
+  },
+
+  "warranties": {
+    "accuracy_warranty": false,
+    "authority_warranty": false,
+    "as_is_disclaimer": false,
+    "no_obligation_to_disclose": false
+  },
+
+  "governing_law": {
+    "jurisdiction": "State of Delaware",
+    "venue": "State or federal courts in Delaware",
+    "jury_waiver": true,
+    "arbitration": false
+  },
+
+  "general_provisions": {
+    "entire_agreement": true,
+    "amendments": "In writing signed by both parties",
+    "assignment": "Not without written consent",
+    "severability": true,
+    "waiver": null,
+    "notices": null
+  },
+
+  "signatures": {
+    "disclosing_party_signed": true,
+    "disclosing_party_signatory": "Sarah Johnson, Chief Executive Officer",
+    "receiving_party_signed": true,
+    "receiving_party_signatory": "James Thompson, Managing Director",
+    "date_signed": "2025-03-15"
+  },
+
+  "risk_analysis": {
+    "risk_level": "low",
+    "risk_factors": [],
+    "missing_protections": [],
+    "unusual_terms": []
+  },
+
+  "validation": {
+    "parties_identified": true,
+    "term_specified": true,
+    "confidential_info_defined": true,
+    "obligations_clear": true,
+    "signatures_present": true
+  }
+}

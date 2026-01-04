@@ -1,0 +1,836 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "premises",
+    "term",
+    "rent"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "lease_agreement",
+      "description": "Document type"
+    },
+    "lease_type": {
+      "type": "string",
+      "enum": [
+        "commercial",
+        "residential",
+        "ground",
+        "sublease"
+      ],
+      "description": "Lease type"
+    },
+    "lease_structure": {
+      "type": "string",
+      "enum": [
+        "gross",
+        "net",
+        "double_net",
+        "triple_net",
+        "modified_gross"
+      ],
+      "description": "Lease structure"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "landlord",
+        "tenant"
+      ],
+      "properties": {
+        "landlord": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "individual",
+                "corporation",
+                "llc",
+                "trust"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "contact": {
+              "type": "string",
+              "description": "Contact"
+            }
+          },
+          "description": "Landlord"
+        },
+        "tenant": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "individual",
+                "corporation",
+                "llc"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "contact": {
+              "type": "string",
+              "description": "Contact"
+            }
+          },
+          "description": "Tenant"
+        },
+        "guarantor": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "guarantee_type": {
+              "type": "string",
+              "enum": [
+                "Full",
+                "Limited"
+              ],
+              "description": "Guarantee type"
+            }
+          },
+          "description": "Guarantor"
+        }
+      },
+      "description": "Parties"
+    },
+    "premises": {
+      "type": "object",
+      "properties": {
+        "property_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "suite_unit": {
+              "type": "string",
+              "description": "Suite unit"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Property address"
+        },
+        "building_name": {
+          "type": "string",
+          "description": "Building name"
+        },
+        "rentable_sqft": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Rentable sqft"
+        },
+        "usable_sqft": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Usable sqft"
+        },
+        "load_factor": {
+          "type": "string",
+          "description": "Load factor"
+        },
+        "floor": {
+          "type": "string",
+          "description": "Floor"
+        },
+        "parking_spaces": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Parking spaces"
+        },
+        "storage": {
+          "type": "string",
+          "description": "Storage"
+        },
+        "permitted_use": {
+          "type": "string",
+          "description": "Permitted use"
+        },
+        "exclusive_use": {
+          "type": "string",
+          "description": "Exclusive use"
+        }
+      },
+      "description": "Premises"
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "commencement_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Commencement date"
+        },
+        "rent_commencement": {
+          "type": "string",
+          "format": "date",
+          "description": "Rent commencement"
+        },
+        "expiration_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Expiration date"
+        },
+        "term_months": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Term months"
+        },
+        "early_access": {
+          "type": "string",
+          "description": "Early access"
+        },
+        "holdover": {
+          "type": "string",
+          "description": "Holdover"
+        }
+      },
+      "description": "Term"
+    },
+    "rent": {
+      "type": "object",
+      "properties": {
+        "base_rent": {
+          "type": "object",
+          "properties": {
+            "monthly_amount": {
+              "type": "string",
+              "description": "Monthly amount"
+            },
+            "annual_amount": {
+              "type": "string",
+              "description": "Annual amount"
+            },
+            "per_sqft_rate": {
+              "type": "string",
+              "description": "Per sqft rate"
+            },
+            "payment_due": {
+              "type": "string",
+              "description": "Payment due"
+            }
+          },
+          "description": "Base rent"
+        },
+        "rent_schedule": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string",
+                "description": "Period"
+              },
+              "monthly_rent": {
+                "type": "string",
+                "description": "Monthly rent"
+              },
+              "annual_rent": {
+                "type": "string",
+                "description": "Annual rent"
+              }
+            }
+          },
+          "description": "Rent schedule"
+        },
+        "escalations": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "Fixed",
+                "CPI",
+                "Market"
+              ],
+              "description": "Type"
+            },
+            "annual_increase": {
+              "type": "string",
+              "description": "Annual increase"
+            },
+            "cpi_floor": {
+              "type": "string",
+              "description": "Cpi floor"
+            },
+            "cpi_ceiling": {
+              "type": "string",
+              "description": "Cpi ceiling"
+            }
+          },
+          "description": "Escalations"
+        },
+        "free_rent": {
+          "type": "object",
+          "properties": {
+            "months": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Months"
+            },
+            "conditions": {
+              "type": "string",
+              "description": "Conditions"
+            }
+          },
+          "description": "Free rent"
+        }
+      },
+      "description": "Rent"
+    },
+    "additional_rent": {
+      "type": "object",
+      "properties": {
+        "cam_charges": {
+          "type": "object",
+          "properties": {
+            "estimated_monthly": {
+              "type": "string",
+              "description": "Estimated monthly"
+            },
+            "cap": {
+              "type": "string",
+              "description": "Cap"
+            },
+            "base_year": {
+              "type": "string",
+              "description": "Base year"
+            },
+            "tenant_share": {
+              "type": "string",
+              "description": "Tenant share"
+            }
+          },
+          "description": "Cam charges"
+        },
+        "property_taxes": {
+          "type": "object",
+          "properties": {
+            "included": {
+              "type": "boolean",
+              "description": "Included"
+            },
+            "tenant_pays": {
+              "type": "boolean",
+              "description": "Tenant pays"
+            },
+            "base_year": {
+              "type": "string",
+              "description": "Base year"
+            }
+          },
+          "description": "Property taxes"
+        },
+        "insurance": {
+          "type": "object",
+          "properties": {
+            "included": {
+              "type": "boolean",
+              "description": "Included"
+            },
+            "tenant_pays": {
+              "type": "boolean",
+              "description": "Tenant pays"
+            }
+          },
+          "description": "Insurance"
+        },
+        "utilities": {
+          "type": "object",
+          "properties": {
+            "included": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Included"
+            },
+            "tenant_pays": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Tenant pays"
+            },
+            "submeter": {
+              "type": "boolean",
+              "description": "Submeter"
+            }
+          },
+          "description": "Utilities"
+        }
+      },
+      "description": "Additional rent"
+    },
+    "security_deposit": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "string",
+          "description": "Amount"
+        },
+        "months_rent": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Months rent"
+        },
+        "letter_of_credit": {
+          "type": "boolean",
+          "description": "Letter of credit"
+        },
+        "reduction_schedule": {
+          "type": "string",
+          "description": "Reduction schedule"
+        },
+        "interest": {
+          "type": "boolean",
+          "description": "Interest"
+        },
+        "return_timing": {
+          "type": "string",
+          "description": "Return timing"
+        }
+      },
+      "description": "Security deposit"
+    },
+    "renewal_options": {
+      "type": "object",
+      "properties": {
+        "available": {
+          "type": "boolean",
+          "description": "Available"
+        },
+        "number_of_options": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Number of options"
+        },
+        "term_per_option": {
+          "type": "string",
+          "description": "Term per option"
+        },
+        "notice_required": {
+          "type": "string",
+          "description": "Notice required"
+        },
+        "rent_determination": {
+          "type": "string",
+          "description": "Rent determination"
+        },
+        "fair_market_value": {
+          "type": "boolean",
+          "description": "Fair market value"
+        },
+        "fixed_increase": {
+          "type": "string",
+          "description": "Fixed increase"
+        }
+      },
+      "description": "Renewal options"
+    },
+    "expansion_rights": {
+      "type": "object",
+      "properties": {
+        "right_of_first_refusal": {
+          "type": "boolean",
+          "description": "Right of first refusal"
+        },
+        "right_of_first_offer": {
+          "type": "boolean",
+          "description": "Right of first offer"
+        },
+        "expansion_space": {
+          "type": "string",
+          "description": "Expansion space"
+        },
+        "exercise_notice": {
+          "type": "string",
+          "description": "Exercise notice"
+        }
+      },
+      "description": "Expansion rights"
+    },
+    "termination": {
+      "type": "object",
+      "properties": {
+        "early_termination_right": {
+          "type": "boolean",
+          "description": "Early termination right"
+        },
+        "termination_fee": {
+          "type": "string",
+          "description": "Termination fee"
+        },
+        "termination_notice": {
+          "type": "string",
+          "description": "Termination notice"
+        },
+        "casualty_termination": {
+          "type": "string",
+          "description": "Casualty termination"
+        },
+        "condemnation_termination": {
+          "type": "string",
+          "description": "Condemnation termination"
+        }
+      },
+      "description": "Termination"
+    },
+    "tenant_improvements": {
+      "type": "object",
+      "properties": {
+        "tenant_improvement_allowance": {
+          "type": "string",
+          "description": "Tenant improvement allowance"
+        },
+        "ti_per_sqft": {
+          "type": "string",
+          "description": "Ti per sqft"
+        },
+        "landlord_work": {
+          "type": "string",
+          "description": "Landlord work"
+        },
+        "tenant_work": {
+          "type": "string",
+          "description": "Tenant work"
+        },
+        "construction_timeline": {
+          "type": "string",
+          "description": "Construction timeline"
+        },
+        "excess_costs": {
+          "type": "string",
+          "description": "Excess costs"
+        }
+      },
+      "description": "Tenant improvements"
+    },
+    "maintenance_repairs": {
+      "type": "object",
+      "properties": {
+        "landlord_responsible": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Landlord responsible"
+        },
+        "tenant_responsible": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Tenant responsible"
+        },
+        "hvac": {
+          "type": "string",
+          "description": "Hvac"
+        },
+        "structural": {
+          "type": "string",
+          "description": "Structural"
+        },
+        "roof": {
+          "type": "string",
+          "description": "Roof"
+        },
+        "common_areas": {
+          "type": "string",
+          "description": "Common areas"
+        }
+      },
+      "description": "Maintenance repairs"
+    },
+    "insurance_requirements": {
+      "type": "object",
+      "properties": {
+        "tenant_insurance": {
+          "type": "object",
+          "properties": {
+            "general_liability": {
+              "type": "string",
+              "description": "General liability"
+            },
+            "property_insurance": {
+              "type": "string",
+              "description": "Property insurance"
+            },
+            "workers_comp": {
+              "type": "boolean",
+              "description": "Workers comp"
+            },
+            "additional_insured": {
+              "type": "boolean",
+              "description": "Additional insured"
+            },
+            "waiver_of_subrogation": {
+              "type": "boolean",
+              "description": "Waiver of subrogation"
+            }
+          },
+          "description": "Tenant insurance"
+        },
+        "landlord_insurance": {
+          "type": "string",
+          "description": "Landlord insurance"
+        }
+      },
+      "description": "Insurance requirements"
+    },
+    "assignment_subletting": {
+      "type": "object",
+      "properties": {
+        "permitted": {
+          "type": "boolean",
+          "description": "Permitted"
+        },
+        "landlord_consent": {
+          "type": "string",
+          "description": "Landlord consent"
+        },
+        "recapture_right": {
+          "type": "boolean",
+          "description": "Recapture right"
+        },
+        "profit_sharing": {
+          "type": "string",
+          "description": "Profit sharing"
+        },
+        "affiliate_transfers": {
+          "type": "string",
+          "description": "Affiliate transfers"
+        }
+      },
+      "description": "Assignment subletting"
+    },
+    "alterations": {
+      "type": "object",
+      "properties": {
+        "consent_required": {
+          "type": "boolean",
+          "description": "Consent required"
+        },
+        "structural_changes": {
+          "type": "string",
+          "description": "Structural changes"
+        },
+        "signage": {
+          "type": "string",
+          "description": "Signage"
+        },
+        "removal_at_termination": {
+          "type": "string",
+          "description": "Removal at termination"
+        }
+      },
+      "description": "Alterations"
+    },
+    "default_remedies": {
+      "type": "object",
+      "properties": {
+        "monetary_default_cure": {
+          "type": "string",
+          "description": "Monetary default cure"
+        },
+        "non_monetary_cure": {
+          "type": "string",
+          "description": "Non monetary cure"
+        },
+        "landlord_remedies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Landlord remedies"
+        },
+        "tenant_remedies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Tenant remedies"
+        }
+      },
+      "description": "Default remedies"
+    },
+    "miscellaneous": {
+      "type": "object",
+      "properties": {
+        "quiet_enjoyment": {
+          "type": "boolean",
+          "description": "Quiet enjoyment"
+        },
+        "subordination": {
+          "type": "boolean",
+          "description": "Subordination"
+        },
+        "estoppel_certificates": {
+          "type": "string",
+          "description": "Estoppel certificates"
+        },
+        "relocation_right": {
+          "type": "boolean",
+          "description": "Relocation right"
+        },
+        "force_majeure": {
+          "type": "boolean",
+          "description": "Force majeure"
+        },
+        "governing_law": {
+          "type": "string",
+          "description": "Governing law"
+        },
+        "attorneys_fees": {
+          "type": "string",
+          "description": "Attorneys fees"
+        }
+      },
+      "description": "Miscellaneous"
+    },
+    "exhibits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exhibit_id": {
+            "type": "string",
+            "description": "Exhibit id"
+          },
+          "title": {
+            "type": "string",
+            "description": "Title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        }
+      },
+      "description": "Exhibits"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "landlord_signed": {
+          "type": "boolean",
+          "description": "Landlord signed"
+        },
+        "landlord_signatory": {
+          "type": "string",
+          "description": "Landlord signatory"
+        },
+        "tenant_signed": {
+          "type": "boolean",
+          "description": "Tenant signed"
+        },
+        "tenant_signatory": {
+          "type": "string",
+          "description": "Tenant signatory"
+        },
+        "guarantor_signed": {
+          "type": "boolean",
+          "description": "Guarantor signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "premises_identified": {
+          "type": "boolean",
+          "description": "Premises identified"
+        },
+        "term_specified": {
+          "type": "boolean",
+          "description": "Term specified"
+        },
+        "rent_clear": {
+          "type": "boolean",
+          "description": "Rent clear"
+        },
+        "use_defined": {
+          "type": "boolean",
+          "description": "Use defined"
+        },
+        "maintenance_allocated": {
+          "type": "boolean",
+          "description": "Maintenance allocated"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

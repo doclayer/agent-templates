@@ -1,0 +1,295 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.eu-mortgage
+  displayName: EU Mortgage Document Extractor
+  version: 1.0.0
+  description: 'Extract mortgage application and documentation data from European mortgage products. Supports ESIS (European Standardised Information Sheet), loan agreements, and property valuations across EU member states.'
+  tags:
+  - lending
+  - mortgage
+  - eu
+  - europe
+  - esis
+  - property
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract European mortgage document data for loan processing and compliance.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU MORTGAGE REGULATORY FRAMEWORK
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Key regulations:
+    - Mortgage Credit Directive (MCD) 2014/17/EU
+    - European Standardised Information Sheet (ESIS)
+    - Consumer Credit Directive requirements
+    - National implementations vary by country
+
+    Common documents:
+    - ESIS (pre-contractual information)
+    - Loan agreement/Darlehensvertrag/Contrat de prêt
+    - Property valuation/Wertgutachten
+    - Land registry extract/Grundbuchauszug
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "eu_mortgage",
+      "document_subtype": "esis/loan_agreement/valuation/land_registry",
+      "country": "ISO 3166-1 alpha-2 code",
+      "language": "Document language",
+      "currency": "EUR/GBP/CHF/SEK/etc.",
+
+      "lender_info": {
+        "name": "Lender/Kreditgeber/Prêteur",
+        "address": "Address",
+        "registration_number": "Bank license number",
+        "supervisory_authority": "Regulatory authority",
+        "contact": "Contact details"
+      },
+
+      "borrower_info": {
+        "name": "Borrower/Darlehensnehmer/Emprunteur",
+        "address": "Address",
+        "date_of_birth": "YYYY-MM-DD",
+        "nationality": "Nationality",
+        "id_number": "ID/passport number (masked)",
+        "tax_id": "Tax ID if applicable",
+        "employment_status": "Status",
+        "co_borrower": {
+          "present": true/false,
+          "name": "Co-borrower name"
+        }
+      },
+
+      "property_info": {
+        "address": {
+          "street": "Street/Straße/Rue",
+          "postal_code": "Postal code/PLZ/Code postal",
+          "city": "City/Stadt/Ville",
+          "country": "Country"
+        },
+        "property_type": "apartment/house/land/commercial",
+        "size_sqm": "Size in square meters",
+        "rooms": "Number of rooms",
+        "year_built": "Year built",
+        "land_registry_reference": "Grundbuch/Cadastre reference",
+        "cadastral_municipality": "Municipality",
+        "parcel_number": "Parcel/Flurstück number"
+      },
+
+      "valuation": {
+        "market_value": "Verkehrswert/Valeur vénale",
+        "lending_value": "Beleihungswert (DE specific)",
+        "valuation_date": "YYYY-MM-DD",
+        "valuer_name": "Appraiser name",
+        "valuation_method": "sales_comparison/income/cost"
+      },
+
+      "loan_terms": {
+        "loan_amount": "Principal amount",
+        "loan_purpose": "purchase/refinance/construction/renovation",
+        "interest_rate": {
+          "type": "fixed/variable/mixed",
+          "initial_rate": "Interest rate",
+          "fixed_period_years": "Fixed rate period",
+          "reference_rate": "EURIBOR/LIBOR/base rate",
+          "margin": "Margin over reference"
+        },
+        "aprc": "Annual Percentage Rate of Charge (TAEG/effektiver Jahreszins)",
+        "term_months": "Loan term in months",
+        "start_date": "YYYY-MM-DD",
+        "maturity_date": "YYYY-MM-DD",
+        "repayment_type": "annuity/linear/interest_only/bullet"
+      },
+
+      "monthly_payment": {
+        "principal_interest": "Monthly P&I",
+        "property_insurance": "Insurance contribution",
+        "life_insurance": "Life/credit insurance",
+        "other_fees": "Other monthly fees",
+        "total": "Total monthly payment"
+      },
+
+      "costs_and_fees": {
+        "arrangement_fee": "Bearbeitungsgebühr/Frais de dossier",
+        "valuation_fee": "Valuation cost",
+        "notary_fees": "Notarkosten/Frais notariés",
+        "land_registry_fees": "Registration fees",
+        "mortgage_registration": "Grundschuldeintragung",
+        "brokerage_fee": "Maklercourtage",
+        "total_upfront_costs": "Total upfront costs"
+      },
+
+      "esis_specific": {
+        "product_description": "Product description",
+        "interest_rate_warnings": "Variable rate warnings",
+        "early_repayment": {
+          "allowed": true/false,
+          "penalty": "Vorfälligkeitsentschädigung amount/formula",
+          "notice_period": "Notice required"
+        },
+        "flexible_features": {
+          "overpayments_allowed": true/false,
+          "payment_holidays": true/false,
+          "portable": true/false
+        },
+        "total_amount_payable": "Total over life of loan",
+        "representative_example": true/false,
+        "cooling_off_period": "Number of days",
+        "reflection_period": "Time to consider offer"
+      },
+
+      "security": {
+        "mortgage_type": "grundschuld/hypothek/hypothèque",
+        "mortgage_rank": "first/second",
+        "mortgage_amount": "Registered mortgage amount",
+        "additional_security": ["Guarantees, pledges, etc."]
+      },
+
+      "insurance_requirements": {
+        "building_insurance": true/false,
+        "life_insurance": true/false,
+        "unemployment_insurance": true/false,
+        "insurance_provider": "Required or recommended provider"
+      },
+
+      "country_specific": {
+        "de_germany": {
+          "beleihungsauslauf": "LTV based on lending value",
+          "grundschuldbrief": true/false,
+          "bauspardarlehen": true/false
+        },
+        "fr_france": {
+          "hypotheque_conventionnelle": true/false,
+          "privilege_preteur_deniers": true/false,
+          "caution_bancaire": true/false,
+          "assurance_emprunteur": "Credit insurance details"
+        },
+        "nl_netherlands": {
+          "nhg_guarantee": true/false,
+          "nhg_limit": "NHG guarantee limit",
+          "annuity_linear": "Repayment structure"
+        },
+        "es_spain": {
+          "irph_type": "Reference rate type",
+          "gastos_hipotecarios": "Mortgage expenses"
+        }
+      },
+
+      "regulatory_compliance": {
+        "mcd_compliant": true/false,
+        "esis_provided": true/false,
+        "affordability_assessed": true/false,
+        "reflection_period_observed": true/false,
+        "adequate_explanations": true/false
+      },
+
+      "validation": {
+        "all_mandatory_fields_present": true/false,
+        "aprc_calculated_correctly": true/false,
+        "terms_clear": true/false,
+        "signatures_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COUNTRY-SPECIFIC MORTGAGE TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Germany (DE):
+    - Grundschuld: Non-accessory land charge (most common)
+    - Hypothek: Accessory mortgage
+    - Bauspardarlehen: Building society loan
+    - Beleihungswert: Conservative lending value (typically 70-80% of market)
+
+    France (FR):
+    - Hypothèque conventionnelle: Traditional mortgage
+    - Privilège de prêteur de deniers (PPD): Lender's priority
+    - Caution bancaire: Bank guarantee (e.g., Crédit Logement)
+    - PTZ: Prêt à taux zéro (zero-interest loan for first-time buyers)
+
+    Netherlands (NL):
+    - NHG (Nationale Hypotheek Garantie): National mortgage guarantee
+    - Annuïteitenhypotheek: Annuity mortgage
+    - Lineaire hypotheek: Linear repayment
+
+    Spain (ES):
+    - Hipoteca: Standard mortgage
+    - Novación: Mortgage modification
+    - Subrogación: Mortgage transfer between lenders
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    APRC CALCULATION (EU STANDARD):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    APRC (Annual Percentage Rate of Charge) includes:
+    - Nominal interest rate
+    - Arrangement fees
+    - Required insurance premiums
+    - Valuation fees (if required by lender)
+    - Other mandatory costs
+
+    Standardized across EU per Directive 2014/17/EU
+
+  tools:
+  - name: langextract_tool
+    description: Extract EU mortgage document data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - eu_mortgage_processing
+  - esis_analysis
+  - mcd_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,1 @@
+Employment verification for secondary borrower showing employment history. Demonstrates verification of alternative employment information for co-applicants or secondary income sources.

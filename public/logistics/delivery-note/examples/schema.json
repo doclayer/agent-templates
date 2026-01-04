@@ -1,0 +1,753 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Delivery Note Extraction Schema",
+  "description": "JSON Schema for Delivery Note and Proof of Delivery (POD) document extraction output",
+  "type": "object",
+  "required": [
+    "document_type",
+    "document_number"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "delivery_note",
+      "description": "Document type identifier"
+    },
+    "document_subtype": {
+      "type": "string",
+      "enum": [
+        "delivery_note",
+        "pod",
+        "receipt",
+        "cmr",
+        "grn"
+      ],
+      "description": "Document subtype"
+    },
+    "document_number": {
+      "type": "string",
+      "description": "Delivery note number"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date in ISO 8601 format"
+    },
+    "sender": {
+      "type": "object",
+      "description": "Sender/Shipper details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Sender/Shipper name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact person"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email address"
+        }
+      }
+    },
+    "recipient": {
+      "type": "object",
+      "description": "Recipient/Consignee details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Recipient/Consignee name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state_province": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "State province"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact person"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number"
+        },
+        "delivery_instructions": {
+          "type": "string",
+          "description": "Special delivery instructions"
+        }
+      }
+    },
+    "carrier_info": {
+      "type": "object",
+      "description": "Carrier information",
+      "properties": {
+        "carrier_name": {
+          "type": "string",
+          "description": "Carrier/Logistics provider name"
+        },
+        "driver_name": {
+          "type": "string",
+          "description": "Driver name"
+        },
+        "vehicle_number": {
+          "type": "string",
+          "description": "Vehicle/Truck number"
+        },
+        "trailer_number": {
+          "type": "string",
+          "description": "Trailer number"
+        },
+        "tracking_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Tracking/Consignment number"
+        }
+      }
+    },
+    "shipment_details": {
+      "type": "object",
+      "description": "Shipment details",
+      "properties": {
+        "ship_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Ship date"
+        },
+        "ship_time": {
+          "type": "string",
+          "description": "Ship time (HH:MM)"
+        },
+        "expected_delivery_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Expected delivery date"
+        },
+        "expected_delivery_time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Expected delivery time or window"
+        },
+        "service_type": {
+          "type": "string",
+          "description": "Standard/Express/Same-day/Scheduled"
+        },
+        "priority": {
+          "type": "string",
+          "description": "Normal/High/Critical"
+        }
+      }
+    },
+    "delivery_details": {
+      "type": "object",
+      "description": "Delivery details",
+      "properties": {
+        "delivery_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Actual delivery date"
+        },
+        "delivery_time": {
+          "type": "string",
+          "description": "Actual delivery time (HH:MM)"
+        },
+        "delivery_status": {
+          "type": "string",
+          "enum": [
+            "Delivered",
+            "Partial",
+            "Refused",
+            "Failed"
+          ],
+          "description": "Delivery status"
+        },
+        "delivery_location": {
+          "type": "string",
+          "description": "Delivery location (Door/Reception/etc.)"
+        },
+        "delivery_attempt": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Attempt number"
+        },
+        "left_with": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Neighbor/Reception/Safe place"
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "description": "Delivered items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "line_number": {
+            "type": "string",
+            "description": "Line item number"
+          },
+          "item_number": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "SKU/Part number"
+          },
+          "description": {
+            "type": "string",
+            "description": "Item description"
+          },
+          "quantity_ordered": {
+            "type": "integer",
+            "description": "Quantity ordered"
+          },
+          "quantity_shipped": {
+            "type": "integer",
+            "description": "Quantity shipped"
+          },
+          "quantity_received": {
+            "type": "integer",
+            "description": "Quantity received"
+          },
+          "quantity_damaged": {
+            "type": "integer",
+            "description": "Damaged quantity"
+          },
+          "quantity_short": {
+            "type": "integer",
+            "description": "Shortage quantity"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit (PCS/KG/CTN/etc.)"
+          },
+          "batch_lot": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Batch/Lot number"
+          },
+          "serial_numbers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Serial numbers if applicable"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "Good",
+              "Damaged",
+              "Partial"
+            ],
+            "description": "Item condition"
+          }
+        }
+      }
+    },
+    "package_info": {
+      "type": "object",
+      "description": "Package information",
+      "properties": {
+        "total_packages": {
+          "type": "integer",
+          "description": "Total package count"
+        },
+        "package_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Types of packages (Carton/Pallet/etc.)"
+        },
+        "packages_received": {
+          "type": "integer",
+          "description": "Packages actually received"
+        },
+        "total_weight": {
+          "type": "number",
+          "description": "Total weight"
+        },
+        "weight_unit": {
+          "type": "string",
+          "enum": [
+            "KG",
+            "LBS"
+          ],
+          "description": "Weight unit"
+        },
+        "total_volume": {
+          "type": "number",
+          "description": "Total volume"
+        },
+        "volume_unit": {
+          "type": "string",
+          "enum": [
+            "CBM",
+            "CFT"
+          ],
+          "description": "Volume unit"
+        }
+      }
+    },
+    "references": {
+      "type": "object",
+      "description": "Reference numbers",
+      "properties": {
+        "order_number": {
+          "type": "string",
+          "description": "Customer order number"
+        },
+        "purchase_order": {
+          "type": "string",
+          "description": "PO number"
+        },
+        "sales_order": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "SO number"
+        },
+        "invoice_number": {
+          "type": "string",
+          "description": "Related invoice number"
+        },
+        "asn_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Advance Ship Notice number"
+        },
+        "bill_of_lading": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "B/L number"
+        },
+        "shipment_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Shipment ID"
+        }
+      }
+    },
+    "receipt_confirmation": {
+      "type": "object",
+      "description": "Receipt confirmation details",
+      "properties": {
+        "received_by": {
+          "type": "string",
+          "description": "Name of person receiving"
+        },
+        "signature_captured": {
+          "type": "boolean",
+          "description": "Whether signature was captured"
+        },
+        "signature_type": {
+          "type": "string",
+          "enum": [
+            "Physical",
+            "Electronic",
+            "Photo"
+          ],
+          "description": "Type of signature"
+        },
+        "printed_name": {
+          "type": "string",
+          "description": "Printed name"
+        },
+        "title_position": {
+          "type": "string",
+          "description": "Title/Position"
+        },
+        "company_stamp": {
+          "type": "boolean",
+          "description": "Company stamp present"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        },
+        "time_signed": {
+          "type": "string",
+          "description": "Time signed (HH:MM)"
+        }
+      }
+    },
+    "condition_notes": {
+      "type": "object",
+      "description": "Condition notes",
+      "properties": {
+        "goods_condition": {
+          "type": "string",
+          "enum": [
+            "Good",
+            "Damaged",
+            "Mixed"
+          ],
+          "description": "Overall goods condition"
+        },
+        "packaging_condition": {
+          "type": "string",
+          "enum": [
+            "Intact",
+            "Damaged",
+            "Opened"
+          ],
+          "description": "Packaging condition"
+        },
+        "damage_description": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Description of any damage"
+        },
+        "photos_taken": {
+          "type": "boolean",
+          "description": "Photos taken"
+        },
+        "photo_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Photo count"
+        },
+        "discrepancies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of discrepancies"
+        },
+        "shortages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Items short or missing"
+        },
+        "overages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Items over-delivered"
+        }
+      }
+    },
+    "exceptions": {
+      "type": "object",
+      "description": "Exception details",
+      "properties": {
+        "exception_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Damage/Shortage/Refusal/Wrong Item/etc."
+        },
+        "exception_description": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Details of exception"
+        },
+        "reported_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Who was notified"
+        },
+        "exception_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Exception date"
+        },
+        "claim_filed": {
+          "type": "boolean",
+          "description": "Claim filed"
+        },
+        "claim_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Claim reference number"
+        }
+      }
+    },
+    "cmr_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "CMR consignment note specific fields",
+      "properties": {
+        "cmr_number": {
+          "type": "string",
+          "description": "CMR consignment note number"
+        },
+        "sender_instructions": {
+          "type": "string",
+          "description": "Sender's instructions"
+        },
+        "payment_instructions": {
+          "type": "string",
+          "description": "Carriage charges payment"
+        },
+        "goods_nature": {
+          "type": "string",
+          "description": "Nature of goods"
+        },
+        "adr_class": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ADR class if dangerous goods"
+        },
+        "customs_info": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Customs information"
+        },
+        "successive_carriers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reservations": {
+          "type": "string",
+          "description": "Carrier's reservations"
+        }
+      }
+    },
+    "timestamps": {
+      "type": "object",
+      "description": "Event timestamps",
+      "properties": {
+        "created_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Created timestamp"
+        },
+        "dispatched_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Dispatched timestamp"
+        },
+        "in_transit_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "In transit timestamp"
+        },
+        "out_for_delivery_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Out for delivery timestamp"
+        },
+        "delivered_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Delivered timestamp"
+        },
+        "confirmed_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Confirmed timestamp"
+        }
+      }
+    },
+    "special_services": {
+      "type": "object",
+      "description": "Special services",
+      "properties": {
+        "signature_required": {
+          "type": "boolean",
+          "description": "Signature required"
+        },
+        "age_verification": {
+          "type": "boolean",
+          "description": "Age verification"
+        },
+        "id_checked": {
+          "type": "boolean",
+          "description": "Id checked"
+        },
+        "temperature_monitored": {
+          "type": "boolean",
+          "description": "Temperature monitored"
+        },
+        "temperature_reading": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Temperature at delivery"
+        },
+        "white_glove": {
+          "type": "boolean",
+          "description": "White glove"
+        },
+        "installation": {
+          "type": "boolean",
+          "description": "Installation"
+        },
+        "return_pickup": {
+          "type": "boolean",
+          "description": "Return pickup"
+        }
+      }
+    },
+    "return_info": {
+      "type": "object",
+      "description": "Return information",
+      "properties": {
+        "returns_included": {
+          "type": "boolean",
+          "description": "Returns included"
+        },
+        "return_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Return items"
+        },
+        "return_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Return reason"
+        },
+        "return_authorization": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "RMA number"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation flags",
+      "properties": {
+        "document_complete": {
+          "type": "boolean",
+          "description": "Document complete"
+        },
+        "quantities_match": {
+          "type": "boolean",
+          "description": "Quantities match"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        },
+        "delivery_confirmed": {
+          "type": "boolean",
+          "description": "Delivery confirmed"
+        },
+        "exceptions_documented": {
+          "type": "boolean",
+          "description": "Exceptions documented"
+        }
+      }
+    }
+  }
+}

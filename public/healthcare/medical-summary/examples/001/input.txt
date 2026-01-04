@@ -1,0 +1,228 @@
+═══════════════════════════════════════════════════════════════════════════════
+                        DISCHARGE SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+
+MERCY GENERAL HOSPITAL
+4500 Healthcare Drive
+Denver, CO 80202
+Phone: (303) 555-1000
+
+Department: Internal Medicine - 4 West
+Document Status: FINAL
+
+═══════════════════════════════════════════════════════════════════════════════
+                        PATIENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Patient Name: DAVIS, MARGARET ANN
+Date of Birth: 05/18/1952
+Age: 71 years
+Gender: Female
+MRN: MRN-776655
+Account Number: IP-2024-112233
+
+═══════════════════════════════════════════════════════════════════════════════
+                        ENCOUNTER INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Admission Date: January 5, 2024 at 14:30
+Discharge Date: January 10, 2024 at 11:00
+Length of Stay: 5 days
+Admission Type: Emergency
+Admission Source: Emergency Department
+Discharge Disposition: Home with Home Health Services (06)
+
+═══════════════════════════════════════════════════════════════════════════════
+                          CARE TEAM
+═══════════════════════════════════════════════════════════════════════════════
+
+Attending Physician: Dr. William Patterson, MD
+                     Internal Medicine
+                     NPI: 1234567890
+
+Admitting Physician: Dr. Jennifer Liu, MD (Emergency Medicine)
+
+Consulting Physicians:
+  - Dr. David Kim, MD - Pulmonology
+    Reason: Management of community-acquired pneumonia
+  - Dr. Sarah Thompson, MD - Infectious Disease
+    Reason: Antibiotic selection and monitoring
+
+Primary Care Physician: Dr. Robert Garcia, MD
+                        Family Medicine Associates
+                        Phone: (303) 555-2000
+
+═══════════════════════════════════════════════════════════════════════════════
+                     CHIEF COMPLAINT
+═══════════════════════════════════════════════════════════════════════════════
+
+Shortness of breath, productive cough, and fever x 3 days
+
+═══════════════════════════════════════════════════════════════════════════════
+                   HISTORY OF PRESENT ILLNESS
+═══════════════════════════════════════════════════════════════════════════════
+
+Mrs. Davis is a 71-year-old female with a history of COPD, type 2 diabetes,
+and hypertension who presented to the ED with a 3-day history of worsening
+shortness of breath, productive cough with yellow-green sputum, and fever
+up to 102.4F at home. She reports decreased oral intake and increased fatigue.
+Denies chest pain, hemoptysis, or recent travel. She received her annual flu
+vaccine but has not received the pneumococcal vaccine.
+
+═══════════════════════════════════════════════════════════════════════════════
+                    PAST MEDICAL HISTORY
+═══════════════════════════════════════════════════════════════════════════════
+
+1. COPD - Gold Stage II, diagnosed 2018 (J44.1)
+2. Type 2 Diabetes Mellitus - controlled on oral medications (E11.9)
+3. Essential Hypertension - well controlled (I10)
+4. Osteoarthritis - bilateral knees (M17.0)
+5. Hypothyroidism (E03.9)
+
+═══════════════════════════════════════════════════════════════════════════════
+                    PAST SURGICAL HISTORY
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Cholecystectomy - 2005
+2. Right total knee replacement - 2019
+3. Cataract surgery bilateral - 2021
+
+═══════════════════════════════════════════════════════════════════════════════
+                         ALLERGIES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Penicillin - Rash (Moderate severity) - VERIFIED
+2. Codeine - Nausea/Vomiting (Mild severity) - VERIFIED
+3. Latex - Contact dermatitis (Mild severity) - VERIFIED
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ADMISSION DIAGNOSES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Community-acquired pneumonia (J18.9) - Principal - POA: Y
+2. Acute hypoxic respiratory failure (J96.01) - Secondary - POA: Y
+3. COPD with acute exacerbation (J44.1) - Secondary - POA: Y
+4. Type 2 diabetes mellitus (E11.9) - Secondary - POA: Y
+
+═══════════════════════════════════════════════════════════════════════════════
+                    DISCHARGE DIAGNOSES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Community-acquired pneumonia, resolving (J18.9) - Principal
+2. Acute hypoxic respiratory failure, resolved (J96.01) - Secondary
+3. COPD with acute exacerbation, improved (J44.1) - Secondary
+4. Type 2 diabetes mellitus, stable (E11.9) - Secondary
+5. Essential hypertension, stable (I10) - Secondary
+
+═══════════════════════════════════════════════════════════════════════════════
+                      HOSPITAL COURSE
+═══════════════════════════════════════════════════════════════════════════════
+
+Mrs. Davis was admitted through the ED with community-acquired pneumonia
+and hypoxic respiratory failure requiring 4L supplemental oxygen via nasal
+cannula. Chest X-ray showed right lower lobe infiltrate. Blood cultures
+were obtained and were negative. Sputum culture grew Streptococcus pneumoniae.
+
+She was started on IV ceftriaxone 1g daily and azithromycin 500mg daily
+(given penicillin allergy). Pulmonology was consulted and recommended
+continuation of antibiotics with transition to oral therapy. Infectious
+disease concurred with the antibiotic regimen.
+
+Her oxygen requirements gradually decreased over the hospitalization. By
+day 3, she was weaned to 2L NC, and by day 4, she was on room air with
+saturations maintained at 94-96%. Her cough improved significantly with
+decreased sputum production.
+
+Her diabetes was managed with her home medications with good glycemic
+control (BG 120-180 mg/dL range). Blood pressure remained well controlled
+throughout the stay.
+
+She was deemed safe for discharge on day 5 with completion of oral
+antibiotics, home oxygen for exertion only, and home health nursing
+for medication management and assessment.
+
+═══════════════════════════════════════════════════════════════════════════════
+                    DISCHARGE MEDICATIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+CONTINUE HOME MEDICATIONS:
+1. Metformin 1000mg PO twice daily with meals (Diabetes)
+2. Lisinopril 20mg PO once daily (Hypertension)
+3. Levothyroxine 75mcg PO once daily in the morning (Thyroid)
+4. Albuterol inhaler 2 puffs every 4-6 hours as needed (COPD)
+5. Tiotropium 18mcg inhaled once daily (COPD)
+
+NEW MEDICATIONS:
+6. Azithromycin 250mg PO once daily x 3 more days (NEW - Pneumonia)
+   Instructions: Complete full course - take with or without food
+7. Prednisone 40mg PO once daily x 5 days then stop (NEW - COPD exacerbation)
+   Instructions: Take in the morning with food
+8. Portable oxygen 2L via NC with exertion as needed (NEW - PRN)
+   Instructions: Use with walking until follow-up with pulmonology
+
+DISCONTINUED:
+- Ceftriaxone IV (converted to oral azithromycin completion)
+
+═══════════════════════════════════════════════════════════════════════════════
+                   DISCHARGE INSTRUCTIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+ACTIVITY:
+- May resume normal activities as tolerated
+- Use supplemental oxygen with exertion as instructed
+- Avoid strenuous activity until follow-up with pulmonologist
+
+DIET:
+- Regular diet, diabetic appropriate
+- Increase fluid intake to thin secretions
+- Continue monitoring blood sugars as usual
+
+WOUND CARE: N/A
+
+SYMPTOMS TO WATCH FOR:
+- Worsening shortness of breath
+- Fever greater than 101.5F
+- Chest pain
+- Coughing up blood
+- Confusion or altered mental status
+- Oxygen saturation below 90% on room air
+
+WHEN TO SEEK EMERGENCY CARE:
+Return to the emergency department immediately if you experience severe
+shortness of breath, chest pain, high fever, or feel significantly worse.
+
+═══════════════════════════════════════════════════════════════════════════════
+                   FOLLOW-UP APPOINTMENTS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Primary Care - Dr. Robert Garcia
+   Timeframe: Within 7 days
+   Phone: (303) 555-2000
+   Reason: Post-hospitalization check, medication review
+
+2. Pulmonology - Dr. David Kim
+   Timeframe: Within 2 weeks
+   Phone: (303) 555-3000
+   Reason: Follow-up on pneumonia, assess oxygen needs, COPD management
+
+3. Home Health Nursing
+   Start Date: January 11, 2024
+   Agency: ComfortCare Home Health (303) 555-4000
+   Reason: Medication management, assessment, oxygen therapy monitoring
+
+═══════════════════════════════════════════════════════════════════════════════
+                     ADDITIONAL INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+CODE STATUS: Full Code
+ADVANCE DIRECTIVES: Healthcare proxy on file - son (Michael Davis)
+DISCHARGE CONDITION: Improved/Stable
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Electronically signed by:
+Dr. William Patterson, MD
+Internal Medicine
+January 10, 2024 10:45
+
+═══════════════════════════════════════════════════════════════════════════════

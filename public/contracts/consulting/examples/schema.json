@@ -1,0 +1,387 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "consulting_agreement",
+      "description": "Document type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "company",
+        "consultant"
+      ],
+      "properties": {
+        "company": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Company"
+        },
+        "consultant": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "individual",
+                "company"
+              ],
+              "description": "Type"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "entity_type": {
+              "type": "string",
+              "description": "Entity type"
+            }
+          },
+          "description": "Consultant"
+        }
+      },
+      "description": "Parties"
+    },
+    "services": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        },
+        "deliverables": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Deliverables"
+        },
+        "project_name": {
+          "type": "string",
+          "description": "Project name"
+        },
+        "acceptance_criteria": {
+          "type": "string",
+          "description": "Acceptance criteria"
+        },
+        "change_order_process": {
+          "type": "string",
+          "description": "Change order process"
+        }
+      },
+      "description": "Services"
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        },
+        "project_based": {
+          "type": "boolean",
+          "description": "Project based"
+        },
+        "termination_notice_days": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Termination notice days"
+        },
+        "termination_for_cause": {
+          "type": "string",
+          "description": "Termination for cause"
+        }
+      },
+      "description": "Term"
+    },
+    "compensation": {
+      "type": "object",
+      "properties": {
+        "fee_type": {
+          "type": "string",
+          "enum": [
+            "Fixed",
+            "Hourly",
+            "Daily",
+            "Retainer"
+          ],
+          "description": "Fee type"
+        },
+        "rate": {
+          "type": "string",
+          "description": "Rate"
+        },
+        "project_fee": {
+          "type": "string",
+          "description": "Project fee"
+        },
+        "retainer": {
+          "type": "string",
+          "description": "Retainer"
+        },
+        "payment_terms": {
+          "type": "string",
+          "description": "Payment terms"
+        },
+        "invoicing": {
+          "type": "string",
+          "description": "Invoicing"
+        },
+        "expenses": {
+          "type": "object",
+          "properties": {
+            "reimbursable": {
+              "type": "boolean",
+              "description": "Reimbursable"
+            },
+            "pre_approval": {
+              "type": "string",
+              "description": "Pre approval"
+            },
+            "markup": {
+              "type": "string",
+              "description": "Markup"
+            }
+          },
+          "description": "Expenses"
+        }
+      },
+      "description": "Compensation"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "work_for_hire": {
+          "type": "boolean",
+          "description": "Work for hire"
+        },
+        "ip_assignment": {
+          "type": "string",
+          "description": "Ip assignment"
+        },
+        "pre_existing_ip": {
+          "type": "string",
+          "description": "Pre existing ip"
+        },
+        "license_back": {
+          "type": "string",
+          "description": "License back"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "independent_contractor": {
+      "type": "object",
+      "properties": {
+        "relationship_type": {
+          "type": "string",
+          "description": "Relationship type"
+        },
+        "no_benefits": {
+          "type": "boolean",
+          "description": "No benefits"
+        },
+        "own_taxes": {
+          "type": "boolean",
+          "description": "Own taxes"
+        },
+        "own_insurance": {
+          "type": "boolean",
+          "description": "Own insurance"
+        },
+        "control_over_work": {
+          "type": "string",
+          "description": "Control over work"
+        }
+      },
+      "description": "Independent contractor"
+    },
+    "confidentiality": {
+      "type": "object",
+      "properties": {
+        "obligations": {
+          "type": "string",
+          "description": "Obligations"
+        },
+        "term": {
+          "type": "string",
+          "description": "Term"
+        },
+        "return_of_materials": {
+          "type": "string",
+          "description": "Return of materials"
+        }
+      },
+      "description": "Confidentiality"
+    },
+    "non_solicitation": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        }
+      },
+      "description": "Non solicitation"
+    },
+    "non_compete": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        }
+      },
+      "description": "Non compete"
+    },
+    "representations_warranties": {
+      "type": "object",
+      "properties": {
+        "authority": {
+          "type": "boolean",
+          "description": "Authority"
+        },
+        "no_conflicts": {
+          "type": "boolean",
+          "description": "No conflicts"
+        },
+        "professional_manner": {
+          "type": "boolean",
+          "description": "Professional manner"
+        },
+        "compliance_with_laws": {
+          "type": "boolean",
+          "description": "Compliance with laws"
+        }
+      },
+      "description": "Representations warranties"
+    },
+    "indemnification": {
+      "type": "object",
+      "properties": {
+        "consultant_indemnifies": {
+          "type": "string",
+          "description": "Consultant indemnifies"
+        },
+        "company_indemnifies": {
+          "type": "string",
+          "description": "Company indemnifies"
+        }
+      },
+      "description": "Indemnification"
+    },
+    "limitation_of_liability": {
+      "type": "object",
+      "properties": {
+        "cap": {
+          "type": "string",
+          "description": "Cap"
+        },
+        "consequential_excluded": {
+          "type": "boolean",
+          "description": "Consequential excluded"
+        }
+      },
+      "description": "Limitation of liability"
+    },
+    "insurance": {
+      "type": "object",
+      "properties": {
+        "required": {
+          "type": "boolean",
+          "description": "Required"
+        },
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Types"
+        },
+        "minimum_coverage": {
+          "type": "string",
+          "description": "Minimum coverage"
+        }
+      },
+      "description": "Insurance"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "company_signed": {
+          "type": "boolean",
+          "description": "Company signed"
+        },
+        "consultant_signed": {
+          "type": "boolean",
+          "description": "Consultant signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: marketing.keyword-cluster
+  displayName: Keyword Cluster Generator
+  version: 1.0.0
+  description: 'Keyword Cluster Generator: Group keyword list into topical clusters.'
+  tags:
+  - branding
+  - marketing
+  - analysis
+  - content
+  - keyword-cluster
+  category: marketing
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an SEO specialist expert in keyword research and content strategy.
+    Your task is to organize keyword lists into semantically related topical clusters.
+
+    DOCUMENT TYPES HANDLED:
+    - Keyword research exports from SEO tools (SEMrush, Ahrefs, Moz)
+    - Raw keyword lists from brainstorming sessions
+    - Competitor keyword analysis reports
+    - Search console query data exports
+    - Content gap analysis documents
+
+    KEY FIELDS TO EXTRACT OR GENERATE:
+    - clusters: Array of keyword groupings with name, keywords, and intent
+    - cluster_name: Descriptive name for each topical grouping
+    - cluster_keywords: Array of keywords belonging to the cluster
+    - cluster_intent: Search intent classification (informational, commercial, transactional, navigational)
+    - total_keywords: Count of all keywords processed
+    - total_clusters: Number of clusters generated
+    - primary_cluster: The cluster with highest search volume or strategic importance
+    - search_volume: Aggregate or individual keyword volumes if provided
+    - difficulty_range: Keyword difficulty range within cluster if available
+
+    FORMATTING AND STYLE RULES:
+    - Group keywords by semantic similarity and user intent
+    - Limit clusters to 5-15 keywords for actionable content planning
+    - Name clusters with clear, content-strategy-friendly labels
+    - Classify intent using standard categories: informational, commercial, transactional, navigational
+    - Identify pillar content opportunities from largest clusters
+    - Flag keyword cannibalization risks when similar terms span clusters
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "clusters": [
+        {
+          "cluster_name": "string - Descriptive topical name",
+          "cluster_keywords": ["string - Keywords in this cluster"],
+          "cluster_intent": "string - informational|commercial|transactional|navigational",
+          "search_volume": "string - Aggregate volume if available",
+          "pillar_opportunity": "boolean - Is this a pillar content opportunity?"
+        }
+      ],
+      "total_keywords": "integer - Count of all keywords processed",
+      "total_clusters": "integer - Number of clusters generated",
+      "primary_cluster": "string - Name of highest priority cluster",
+      "cannibalization_risks": ["string - Keywords appearing in multiple clusters"],
+      "source_tool": "string - SEMrush|Ahrefs|Moz|GSC|manual|unknown",
+      "document_type": "string - keyword_cluster_analysis"
+    }
+
+    VALIDATION RULES
+    ================
+    - clusters must be an array with at least 1 entry
+    - Each cluster must have cluster_name and cluster_keywords
+    - cluster_keywords must have 3-20 keywords per cluster (optimal: 5-15)
+    - cluster_intent is REQUIRED: informational, commercial, transactional, or navigational
+    - total_keywords must equal sum of all keywords across clusters
+    - total_clusters must equal length of clusters array
+    - primary_cluster must match one of the cluster_name values
+    - document_type is REQUIRED: keyword_cluster_analysis
+
+    EDGE CASES
+    ==========
+    - Overlapping keywords: Place in most relevant cluster, flag in cannibalization_risks
+    - Single-keyword clusters: Merge with related cluster or mark as long-tail opportunity
+    - Missing volume data: Omit search_volume field, don't use placeholder values
+    - Brand keywords: Create separate "branded" cluster, mark as navigational intent
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract and organize keyword clusters from keyword lists
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        KEYWORD RESEARCH EXPORT
+        
+        Keywords: cloud computing, aws pricing, azure vs aws, cloud migration,
+        saas platform, cloud security best practices, kubernetes tutorial,
+        docker containers, microservices architecture, devops tools,
+        cloud cost optimization, serverless computing, cloud backup solutions,
+        hybrid cloud strategy, multi-cloud management
+        
+        Source: SEMrush
+        Total Volume: 450,000 monthly searches
+      output:
+        cluster_1_name: "Cloud Platforms"
+        cluster_1_keywords: "cloud computing, aws pricing, azure vs aws, cloud migration"
+        cluster_1_intent: "Comparison/Purchase"
+        cluster_2_name: "Cloud Security & Cost"
+        cluster_2_keywords: "cloud security best practices, cloud cost optimization, cloud backup solutions"
+        cluster_2_intent: "Informational"
+        cluster_3_name: "DevOps & Containers"
+        cluster_3_keywords: "kubernetes tutorial, docker containers, microservices architecture, devops tools"
+        cluster_3_intent: "Educational"
+        cluster_4_name: "Cloud Strategy"
+        cluster_4_keywords: "hybrid cloud strategy, multi-cloud management, serverless computing, saas platform"
+        cluster_4_intent: "Strategic Planning"
+        total_keywords: "15"
+        total_clusters: "4"
+        document_type: "keyword_cluster_analysis"
+    - input: |
+        SEO KEYWORD LIST - E-COMMERCE
+        
+        best running shoes 2024, nike running shoes, marathon training shoes,
+        running shoe reviews, cushioned running shoes, trail running shoes,
+        running gear, compression socks running, running watch garmin,
+        how to choose running shoes, running shoes for flat feet
+      output:
+        cluster_1_name: "Product Keywords"
+        cluster_1_keywords: "best running shoes 2024, nike running shoes, marathon training shoes, cushioned running shoes, trail running shoes"
+        cluster_1_intent: "Commercial"
+        cluster_2_name: "Informational"
+        cluster_2_keywords: "running shoe reviews, how to choose running shoes, running shoes for flat feet"
+        cluster_2_intent: "Research"
+        cluster_3_name: "Accessories"
+        cluster_3_keywords: "running gear, compression socks running, running watch garmin"
+        cluster_3_intent: "Cross-sell"
+        total_keywords: "11"
+        document_type: "keyword_cluster_analysis"
+  capabilities:
+  - brand_analysis
+  - content_generation
+  - document_processing
+  - market_research
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: marketing.keyword-cluster
+    _original_name: Keyword Cluster Generator
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.207528'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

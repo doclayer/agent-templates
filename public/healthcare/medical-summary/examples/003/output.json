@@ -1,0 +1,359 @@
+{
+  "document_type": "medical_summary",
+  "summary_type": "discharge",
+  "document_date": "2024-01-15",
+  "document_status": "Draft",
+  "facility_info": {
+    "facility_name": "Harbor Behavioral Health Center",
+    "facility_type": "Psychiatric Hospital",
+    "address": "1800 Wellness Boulevard, Seattle, WA 98101",
+    "phone": "(206) 555-7500",
+    "department": "Adult Inpatient Psychiatry - Unit 3B"
+  },
+  "patient_demographics": {
+    "name": "[PATIENT REFUSED FULL NAME]",
+    "preferred_name": "J.T.",
+    "date_of_birth": "1989-XX-XX",
+    "age": 35,
+    "gender": "Non-binary",
+    "pronouns": "they/them",
+    "mrn": "MRN-[REDACTED]",
+    "account_number": "PSY-2024-00892"
+  },
+  "encounter_info": {
+    "admission_date": "2024-01-02",
+    "admission_time": "22:45",
+    "discharge_date": "2024-01-15",
+    "discharge_time": "14:00",
+    "length_of_stay": 13,
+    "admission_type": "Emergency - Involuntary (ITA)",
+    "admission_source": "Emergency Department via law enforcement",
+    "discharge_disposition": "Home with Intensive Outpatient Program (01)",
+    "legal_status": "Voluntary (converted from ITA on day 3)"
+  },
+  "care_team": {
+    "attending_physician": {
+      "name": "Dr. Marcus Williams, MD",
+      "specialty": "Psychiatry",
+      "npi": "3344556677"
+    },
+    "admitting_physician": "Dr. Sarah Chen, MD",
+    "consulting_physicians": [],
+    "primary_care_physician": "Unknown - Patient reports no established PCP",
+    "surgeon": null,
+    "additional_team": [
+      {
+        "name": "Linda Morrison, LCSW",
+        "role": "Primary Therapist"
+      },
+      {
+        "name": "Robert Park, MSW",
+        "role": "Case Manager"
+      }
+    ]
+  },
+  "chief_complaint": "\"I don't want to be here\" - brought in by law enforcement after welfare check initiated by employer due to concerning text messages",
+  "history_of_present_illness": "This is a 35-year-old non-binary individual brought to the ED via law enforcement after their employer initiated a welfare check. Patient had sent text messages to a coworker expressing suicidal ideation with plan. Initial assessment in ED revealed active suicidal ideation with intent and means. Patient was placed on ITA hold. Per collateral from sister: Recent job loss 6 weeks ago, breakup of 4-year relationship 2 months ago, history of depression since age 19, stopped taking medications approximately 3 weeks ago. Patient initially refused all treatment and assessment. By day 3, patient agreed to voluntary status and began engaging in treatment.",
+  "past_medical_history": [
+    {
+      "condition": "Hypothyroidism",
+      "icd_code": "E03.9",
+      "status": "Chronic",
+      "onset_date": null
+    },
+    {
+      "condition": "Migraine headaches",
+      "icd_code": "G43.909",
+      "status": "Chronic",
+      "onset_date": null
+    },
+    {
+      "condition": "History of anemia",
+      "icd_code": "D64.9",
+      "status": "Unknown - unclear current status",
+      "onset_date": null
+    }
+  ],
+  "past_psychiatric_history": [
+    {
+      "condition": "Major Depressive Disorder, Recurrent, Severe",
+      "icd_code": "F33.2",
+      "status": "Active",
+      "onset_date": "2008"
+    },
+    {
+      "condition": "Generalized Anxiety Disorder",
+      "icd_code": "F41.1",
+      "status": "Active",
+      "onset_date": "2011"
+    },
+    {
+      "condition": "PTSD (provisionally documented this admission)",
+      "icd_code": "F43.10",
+      "status": "Active",
+      "onset_date": null
+    },
+    {
+      "condition": "Borderline Personality Disorder traits",
+      "icd_code": null,
+      "status": "Noted but not confirmed",
+      "onset_date": null
+    }
+  ],
+  "past_surgical_history": [
+    {
+      "procedure": "Appendectomy",
+      "date": "Age 15",
+      "surgeon": null
+    }
+  ],
+  "family_history": [],
+  "social_history": {
+    "tobacco_use": "Current",
+    "tobacco_details": "1/2 pack daily x 10 years",
+    "alcohol_use": "Heavy",
+    "alcohol_details": "6-8 drinks daily prior to admission, increased use past 2 months. CAGE Score: 3/4 positive",
+    "drug_use": "Current",
+    "drug_details": "Daily cannabis use for anxiety",
+    "occupation": "Software Developer - recently laid off",
+    "living_situation": "Lives alone in apartment (housing stable)",
+    "marital_status": "Single - recently ended long-term relationship",
+    "education": "Bachelor's degree in Computer Science",
+    "support_system": "Estranged from parents, one sister (Sarah) in contact"
+  },
+  "allergies": [
+    {
+      "allergen": "Fluoxetine",
+      "reaction": "Made me manic",
+      "severity": "Adverse reaction",
+      "verified": false
+    },
+    {
+      "allergen": "Latex",
+      "reaction": "Rash",
+      "severity": "Mild",
+      "verified": true
+    }
+  ],
+  "admission_diagnoses": [
+    {
+      "diagnosis": "Major Depressive Disorder, Recurrent, Severe, with suicidal ideation",
+      "icd_code": "F33.2",
+      "type": "Principal",
+      "poa": "Y"
+    },
+    {
+      "diagnosis": "Suicidal ideation with plan",
+      "icd_code": "R45.851",
+      "type": "Secondary",
+      "poa": "Y"
+    },
+    {
+      "diagnosis": "Generalized Anxiety Disorder",
+      "icd_code": "F41.1",
+      "type": "Secondary",
+      "poa": "Y"
+    },
+    {
+      "diagnosis": "PTSD, provisional",
+      "icd_code": "F43.10",
+      "type": "Secondary",
+      "poa": "Y"
+    },
+    {
+      "diagnosis": "Alcohol Use Disorder, moderate",
+      "icd_code": "F10.20",
+      "type": "Secondary",
+      "poa": "Y"
+    }
+  ],
+  "discharge_diagnoses": [
+    {
+      "diagnosis": "Major Depressive Disorder, Recurrent, Severe, in partial remission",
+      "icd_code": "F33.42",
+      "type": "Principal"
+    },
+    {
+      "diagnosis": "Generalized Anxiety Disorder",
+      "icd_code": "F41.1",
+      "type": "Secondary"
+    },
+    {
+      "diagnosis": "Post-Traumatic Stress Disorder",
+      "icd_code": "F43.10",
+      "type": "Secondary"
+    },
+    {
+      "diagnosis": "Alcohol Use Disorder, moderate, early remission",
+      "icd_code": "F10.21",
+      "type": "Secondary"
+    },
+    {
+      "diagnosis": "Hypothyroidism",
+      "icd_code": "E03.9",
+      "type": "Secondary"
+    }
+  ],
+  "procedures_performed": [],
+  "hospital_course": "This 35-year-old non-binary patient was admitted on ITA after presenting with active SI with plan and intent. Days 1-3: Patient refused medication, attended groups reluctantly, remained isolative. By day 3, patient agreed to convert to voluntary status. Days 4-8: Initiated medication with patient consent. Patient began engaging in individual and group therapy. Disclosed childhood trauma history. PHQ-9 decreased from 24 (admission) to 18. Days 9-13: Continued improvement. Medication adjusted. Patient actively participating in all programming. Developed safety plan with therapist. Reconnected with sister. PHQ-9 at discharge: 12. C-SSRS: Denied current ideation, plan, or intent.",
+  "physical_exam": {
+    "mental_status_exam": {
+      "appearance": "Improved hygiene, appropriate dress",
+      "behavior": "Cooperative, good eye contact",
+      "speech": "Normal rate, rhythm, volume",
+      "mood": "Better, still fragile",
+      "affect": "Mood-congruent, tearful at times, reactive",
+      "thought_process": "Linear, goal-directed",
+      "thought_content": "No SI/HI, no psychotic symptoms",
+      "cognition": "Intact",
+      "insight_judgment": "Improved"
+    }
+  },
+  "admission_medications": [],
+  "discharge_medications": [
+    {
+      "medication": "Sertraline",
+      "dose": "100mg",
+      "frequency": "Once daily",
+      "route": "PO",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "Take in the morning with food. Titrated from 50mg to 100mg during admission."
+    },
+    {
+      "medication": "Hydroxyzine",
+      "dose": "25mg",
+      "frequency": "Three times daily as needed",
+      "route": "PO",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "May take up to 3 times daily as needed for anxiety"
+    },
+    {
+      "medication": "Trazodone",
+      "dose": "50mg",
+      "frequency": "At bedtime as needed",
+      "route": "PO",
+      "duration": null,
+      "new_medication": true,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "Take 30 minutes before bed if needed for sleep"
+    },
+    {
+      "medication": "Levothyroxine",
+      "dose": "75mcg",
+      "frequency": "Once daily",
+      "route": "PO",
+      "duration": null,
+      "new_medication": false,
+      "changed": false,
+      "discontinued": false,
+      "instructions": "Take on empty stomach, 30-60 min before other medications"
+    }
+  ],
+  "discharge_instructions": {
+    "activity": "Resume normal activities as tolerated. Avoid isolation - maintain daily contact with support persons. Engage in physical activity as able.",
+    "diet": "No alcohol. Avoid caffeine after 2pm (may worsen anxiety/sleep).",
+    "wound_care": "N/A",
+    "symptoms_to_watch": [
+      "Return of suicidal thoughts - seek immediate help",
+      "Worsening depression or anxiety",
+      "Medication side effects (especially akathisia, serotonin syndrome signs)",
+      "Urges to drink alcohol"
+    ],
+    "restrictions": [
+      "No alcohol"
+    ],
+    "when_to_seek_care": "Return to emergency department or call 911 if you experience suicidal thoughts with intent or plan, or if you feel unsafe.",
+    "safety_plan": {
+      "warning_signs": ["Isolation", "sleep changes", "increased drinking thoughts"],
+      "coping_strategies": ["Music", "walking", "calling sister", "grounding techniques"],
+      "support_persons": ["Sarah (sister)", "Linda Morrison (therapist)"],
+      "crisis_resources": ["Crisis line: 988", "Harbor BH ED: (206) 555-7500"]
+    }
+  },
+  "follow_up_appointments": [
+    {
+      "provider": "Harbor BH Outpatient Center",
+      "specialty": "Intensive Outpatient Program (IOP)",
+      "timeframe": "Next day",
+      "scheduled_date": "2024-01-16",
+      "phone": "(206) 555-7510",
+      "reason": "Mon/Wed/Fri 9am-12pm x 4 weeks"
+    },
+    {
+      "provider": "Dr. Angela Foster, MD",
+      "specialty": "Outpatient Psychiatry",
+      "timeframe": "Within 7 days of IOP start",
+      "scheduled_date": null,
+      "phone": "(206) 555-7520",
+      "reason": "Medication management, ongoing psychiatric care"
+    },
+    {
+      "provider": "To be arranged through IOP",
+      "specialty": "Individual Therapy",
+      "timeframe": null,
+      "scheduled_date": null,
+      "phone": null,
+      "reason": "Ongoing therapy"
+    },
+    {
+      "provider": "NEEDS ESTABLISHED",
+      "specialty": "Primary Care",
+      "timeframe": "Patient to call for new patient appointment",
+      "scheduled_date": null,
+      "phone": null,
+      "reason": "Referral list provided"
+    }
+  ],
+  "pending_results": [
+    {
+      "test": "TSH level",
+      "expected_date": "Results pending",
+      "follow_up_with": "Will be reviewed at IOP"
+    },
+    {
+      "test": "Request for outside hospital records",
+      "expected_date": "Pending",
+      "follow_up_with": null
+    }
+  ],
+  "code_status": "Full Code",
+  "advance_directives": {
+    "living_will": false,
+    "healthcare_proxy": null,
+    "polst": false,
+    "notes": "Discussed, patient declined at this time"
+  },
+  "functional_status": null,
+  "discharge_condition": "Improved",
+  "legal_safety_notes": {
+    "ita_converted_to_voluntary": "Day 3",
+    "restraint_seclusion": "None during hospitalization",
+    "means_restriction_counseling": "Provided - patient reports no firearms"
+  },
+  "signatures": {
+    "author": "Dr. Marcus Williams, MD",
+    "author_credentials": "MD",
+    "signed_date": "2024-01-15",
+    "cosigner": "PENDING - Dr. Sarah Chen, MD"
+  },
+  "protected_information_notice": {
+    "contains_42_cfr_part_2": true,
+    "substance_use_disorder_info": true,
+    "notice_text": "This record contains information that is protected under federal regulations governing Confidentiality of Substance Use Disorder Patient Records (42 CFR Part 2). Federal rules prohibit further disclosure without specific written consent."
+  },
+  "validation": {
+    "all_sections_complete": false,
+    "diagnoses_coded": true,
+    "medications_reconciled": true,
+    "follow_up_documented": true,
+    "cosignature_pending": true,
+    "draft_status": true
+  }
+}

@@ -1,0 +1,101 @@
+[UK PASSPORT DATA PAGE - BRITISH NATIONAL (OVERSEAS) - HONG KONG]
+
+BRITISH PASSPORT
+UNITED KINGDOM OF GREAT BRITAIN
+AND NORTHERN IRELAND
+
+Type: P
+Code: GBR
+Passport No: 987654321
+
+Surname: CHAN
+Given names: WAI MING DAVID
+
+Nationality: BRITISH NATIONAL (OVERSEAS)
+Date of birth: 18 OCT 1975
+Sex: M
+Place of birth: HONG KONG
+
+Date of issue: 05 MAR 2024
+Date of expiry: 05 MAR 2034
+Authority: HMPO
+
+[Photo of holder]
+[Biometric chip symbol visible]
+[Blue passport cover - post-Brexit format]
+
+[BACK OF DATA PAGE / OBSERVATIONS]
+
+OBSERVATIONS:
+THE HOLDER IS NOT ENTITLED TO THE RIGHT
+OF ABODE IN THE UNITED KINGDOM
+
+The holder is a British National (Overseas)
+and is subject to immigration control.
+
+BN(O) Status acquired: 30 JUN 1997
+
+[MRZ ZONE]
+
+P<GBRCHAN<<WAI<MING<DAVID<<<<<<<<<<<<<<<<<<<<<
+9876543210GBR7510181M3403050<<<<<<<<<<<<<<04
+
+[SPECIAL STATUS EXPLANATION]
+
+BRITISH NATIONAL (OVERSEAS) - BN(O):
+- Special category of British nationality
+- Granted to Hong Kong residents who registered before 01 JUL 1997
+- NOT the same as British Citizen (full citizenship)
+- NOT entitled to Right of Abode in UK
+- Subject to immigration control in UK
+
+HOWEVER (as of 2021):
+- BN(O) Visa route now available
+- Allows BN(O) holders to live and work in UK
+- Path to settlement (ILR) after 5 years
+- Path to British Citizenship after 6 years
+
+[TRAVEL STATUS]
+
+UK Travel: Requires visa or BN(O) Visa
+EU/Schengen: Visa-free short stay (90/180 days) as British national
+USA: NOT Visa Waiver Program eligible - requires B1/B2 visa
+     (BN(O) passports excluded from VWP)
+Hong Kong: Right of abode (Hong Kong permanent resident)
+
+[PLACE OF BIRTH CONSIDERATIONS]
+
+Document shows: HONG KONG
+Historical context:
+- At birth (1975): Hong Kong was British Dependent Territory
+- At handover (1997): Hong Kong became SAR of China
+- No country name needed as Hong Kong was/is recognized territory
+
+[DUAL STATUS NOTE]
+
+Many BN(O) holders also hold:
+- Hong Kong SAR passport (issued by HKSAR Government)
+- Possibly PRC passport (if naturalized as Chinese citizen)
+
+This document does not indicate other nationalities held.
+BN(O) status is independent of other nationalities.
+
+IMMIGRATION ENDORSEMENT NOTE:
+The observations page explicitly states no Right of Abode.
+This is a standard endorsement for BN(O) passports.
+
+[VERIFICATION NOTES]
+
+Document appears genuine:
+[+] Correct format for BN(O) passport
+[+] Standard observations text for BN(O) holders
+[+] MRZ validates correctly
+[+] Post-Brexit blue passport format
+[+] Biometric chip symbol present
+[+] 10-year validity (standard for adults)
+
+Verification considerations:
+- BN(O) status requires different handling than British Citizen
+- Not eligible for US VWP
+- Subject to UK immigration control
+- BN(O) Visa route changes situation significantly

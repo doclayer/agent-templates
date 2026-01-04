@@ -1,0 +1,248 @@
+JOINT VENTURE AGREEMENT
+
+This Joint Venture Agreement ("Agreement") is entered into as of February 15, 2025 ("Effective Date"), by and between:
+
+PARTNER A:
+INNOVATECH SYSTEMS CORP., a Delaware corporation ("Innovatech")
+Address: 1200 Tech Park Way, Austin, TX 78759
+Contact: Amanda Chen, Chief Executive Officer
+
+PARTNER B:
+GLOBEX MANUFACTURING LTD., a UK company registered in England and Wales ("Globex")
+Address: 100 Industrial Road, Manchester M1 2AB, United Kingdom
+Contact: James Morrison, Managing Director
+
+RECITALS
+
+WHEREAS, Innovatech is engaged in the development of advanced robotics and automation software;
+
+WHEREAS, Globex specializes in industrial manufacturing and has extensive distribution networks;
+
+WHEREAS, the parties desire to form a joint venture to develop and commercialize automated manufacturing solutions for the global market;
+
+NOW, THEREFORE, the parties agree as follows:
+
+ARTICLE 1 - FORMATION OF JOINT VENTURE
+
+1.1 Entity Name. The parties hereby form a joint venture to be known as "AutoMate Solutions" (the "Joint Venture" or "JV").
+
+1.2 Entity Type. The Joint Venture shall be structured as a GENERAL PARTNERSHIP governed by this Agreement. The parties may elect to incorporate the JV as a separate entity upon mutual agreement.
+
+1.3 Purpose. The Joint Venture is formed for the purpose of:
+- Developing automated manufacturing solutions combining Innovatech's robotics software with Globex's manufacturing expertise
+- Manufacturing, marketing, and selling such solutions worldwide
+- Conducting research and development for next-generation automation products
+
+1.4 Scope. The Joint Venture's activities shall be limited to the industrial automation and robotics sector.
+
+1.5 Term. The initial term of this Agreement shall be five (5) years from the Effective Date. Thereafter, the Agreement shall automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least 180 days prior to the end of the then-current term.
+
+ARTICLE 2 - CAPITAL CONTRIBUTIONS AND OWNERSHIP
+
+2.1 Ownership Structure.
+
+Partner                      Ownership %     Initial Contribution
+----------------------------------------------------------------
+Innovatech Systems Corp.        50%          See Section 2.2
+Globex Manufacturing Ltd.       50%          See Section 2.2
+
+2.2 Initial Contributions.
+
+(a) Innovatech shall contribute:
+    - Exclusive license to AutoBot Software Platform (valued at $5,000,000)
+    - Research and development personnel (5 FTEs for Year 1)
+    - Technical documentation and know-how
+    - Cash contribution of $2,000,000
+
+(b) Globex shall contribute:
+    - Manufacturing facility access and equipment (valued at $4,000,000)
+    - Distribution network and customer relationships
+    - Sales and marketing personnel (8 FTEs for Year 1)
+    - Cash contribution of $3,000,000
+
+Total Initial Contributions: $14,000,000 (in-kind and cash combined)
+
+2.3 Additional Funding. Additional capital requirements shall be funded by the Partners in proportion to their Ownership Percentages unless otherwise agreed. No Partner shall be required to contribute more than $5,000,000 in additional capital without unanimous consent.
+
+2.4 Failure to Contribute. If a Partner fails to make a required contribution within 30 days of the due date:
+- The non-defaulting Partner may advance the shortfall as a loan at 10% annual interest; or
+- The defaulting Partner's Ownership Percentage may be diluted proportionately
+
+2.5 Capital Accounts. Each Partner's Capital Account shall be credited with contributions and share of profits, and debited with distributions and share of losses.
+
+ARTICLE 3 - GOVERNANCE
+
+3.1 Management Structure. The Joint Venture shall be PARTNER-MANAGED. All management decisions shall be made by a Joint Steering Committee.
+
+3.2 Joint Steering Committee.
+
+(a) Composition. The Steering Committee shall consist of four (4) members:
+    - Two (2) appointed by Innovatech
+    - Two (2) appointed by Globex
+
+(b) Chair. The Chair shall rotate annually between Innovatech and Globex appointees.
+
+(c) Meetings. The Steering Committee shall meet at least quarterly, with at least one in-person meeting per year.
+
+3.3 Voting Requirements.
+
+(a) Ordinary Matters. Decisions on ordinary business matters require a simple majority of the Steering Committee (3 of 4 votes).
+
+(b) Major Decisions. The following require UNANIMOUS approval of all Steering Committee members (or both Partners):
+    - Annual budget exceeding $10,000,000
+    - Capital expenditures exceeding $1,000,000
+    - Incurrence of debt exceeding $500,000
+    - Hiring or termination of senior executives
+    - Material contracts exceeding $2,000,000
+    - Admission of new partners or investors
+    - Amendment of this Agreement
+    - Expansion into new geographic markets
+    - Acquisition of other businesses
+    - Dissolution of the Joint Venture
+    - Related party transactions
+    - IP licensing to third parties
+
+3.4 Day-to-Day Management.
+
+(a) General Manager. The Partners shall appoint a General Manager by unanimous consent. The initial General Manager shall be nominated by Innovatech.
+
+(b) Authority. The General Manager shall have authority for day-to-day operations within approved budgets and policies.
+
+3.5 Deadlock Resolution.
+
+(a) If the Steering Committee is deadlocked on any Major Decision for more than 30 days:
+    - CEOs of both Partners shall meet to attempt resolution;
+    - If unresolved within 60 days, either Partner may initiate mediation;
+    - If mediation fails, either Partner may exercise buyout or dissolution rights.
+
+(b) Buyout Option. Upon deadlock, either Partner may offer to buy the other's interest at Fair Market Value. The receiving Partner must either accept or buy the offering Partner's interest at the same price.
+
+ARTICLE 4 - PROFIT AND LOSS ALLOCATION
+
+4.1 Allocation. Profits and losses shall be allocated equally (50/50) between the Partners.
+
+4.2 Distributions.
+
+(a) Timing. Distributions shall be made semi-annually within 60 days of June 30 and December 31.
+
+(b) Minimum Distribution. Distributable cash exceeding $500,000 shall be distributed unless retained for documented business needs approved by the Steering Committee.
+
+(c) Priority. Distributions shall be made:
+    First: Return of unreturned capital contributions
+    Second: 10% cumulative preferred return on unreturned capital
+    Thereafter: 50/50 between Partners
+
+(d) Tax Distributions. The JV shall make quarterly tax distributions sufficient to cover each Partner's estimated tax liability from JV income.
+
+4.3 Partner Draws. Partners may not withdraw funds except through approved distributions.
+
+ARTICLE 5 - INTELLECTUAL PROPERTY
+
+5.1 Background IP. Each Partner retains ownership of intellectual property it owned prior to the JV ("Background IP").
+
+5.2 JV IP. Intellectual property developed by the JV or jointly by the Partners ("JV IP") shall be owned jointly by the Partners in proportion to their Ownership Percentages.
+
+5.3 Licenses.
+
+(a) Each Partner grants the JV a royalty-free license to use its Background IP for JV purposes.
+
+(b) Upon termination, each Partner shall have a non-exclusive license to JV IP for its own use, subject to fair royalty terms.
+
+5.4 Prosecution. JV IP shall be filed and prosecuted jointly, with costs shared equally.
+
+ARTICLE 6 - TRANSFER RESTRICTIONS
+
+6.1 No Transfer. Neither Partner may Transfer any portion of its interest without the other Partner's prior written consent, which may be withheld in such Partner's sole discretion.
+
+6.2 Right of First Refusal. If a Partner receives a bona fide offer from a third party, the other Partner shall have 60 days to match the offer.
+
+6.3 Tag-Along. If a Partner transfers to a third party, the other Partner may participate in the transfer on the same terms.
+
+6.4 Drag-Along. NOT APPLICABLE - Any transfer requires mutual consent.
+
+6.5 Permitted Transfers. A Partner may transfer to a wholly-owned subsidiary without consent, provided the transferee assumes all obligations.
+
+ARTICLE 7 - WITHDRAWAL AND EXIT
+
+7.1 Voluntary Withdrawal. A Partner may withdraw upon 12 months' prior written notice. The withdrawing Partner's interest shall be purchased by the remaining Partner at Fair Market Value, payable over 2 years.
+
+7.2 Expulsion. A Partner may be expelled by the other Partner if:
+(a) The Partner materially breaches this Agreement and fails to cure within 90 days;
+(b) The Partner becomes insolvent or bankrupt;
+(c) A Change of Control occurs without the other Partner's consent.
+
+7.3 Buyout Valuation.
+
+(a) Trigger Events: Death of controlling individual, disability, retirement, voluntary withdrawal, expulsion, or Change of Control.
+
+(b) Fair Market Value shall be determined by an independent valuation firm mutually acceptable to both Partners.
+
+(c) Payment Terms: 30% at closing, 70% over 24 months with interest at SOFR + 3%.
+
+7.4 Non-Competition. Upon exit, the departing Partner shall not compete in industrial automation within the European Union or North America for 3 years.
+
+7.5 Non-Solicitation. The departing Partner shall not solicit JV employees or customers for 2 years.
+
+ARTICLE 8 - DISSOLUTION
+
+8.1 Dissolution Events.
+
+(a) Unanimous agreement of the Partners;
+(b) Expiration of the Term without renewal;
+(c) Bankruptcy or insolvency of either Partner;
+(d) Exercise of dissolution right following unresolved deadlock;
+(e) Court order or operation of law.
+
+8.2 Winding Up. Upon dissolution:
+(a) Assets shall be liquidated in an orderly manner;
+(b) Debts and obligations shall be paid;
+(c) Remaining assets distributed per Capital Account balances.
+
+8.3 Liquidation Priority.
+
+First: Payment of third-party creditors
+Second: Payment of amounts owed to Partners (other than capital)
+Third: Return of Capital Contributions
+Fourth: Distribution of any remaining surplus equally
+
+ARTICLE 9 - CONFIDENTIALITY AND NON-COMPETE
+
+9.1 Confidentiality. Each Partner shall maintain the confidentiality of the JV's and the other Partner's confidential information for 5 years following termination.
+
+9.2 Non-Compete During Term. During the term of this Agreement, neither Partner shall engage in any business that directly competes with the JV without the other Partner's consent.
+
+ARTICLE 10 - DISPUTE RESOLUTION
+
+10.1 Negotiation. Disputes shall first be escalated to the CEOs for good faith negotiation.
+
+10.2 Mediation. If not resolved within 30 days, disputes shall be submitted to mediation under ICC rules in Geneva, Switzerland.
+
+10.3 Arbitration. If mediation fails, disputes shall be resolved by binding arbitration under ICC rules in Geneva, Switzerland.
+
+10.4 Governing Law. This Agreement shall be governed by the laws of the State of Delaware, USA.
+
+ARTICLE 11 - GENERAL PROVISIONS
+
+11.1 Entire Agreement. This Agreement constitutes the entire agreement between the Partners.
+
+11.2 Amendment. This Agreement may only be amended by written agreement signed by both Partners.
+
+11.3 Notices. Notices shall be in writing and delivered to the addresses above.
+
+11.4 Severability. Invalid provisions shall be severed without affecting remaining provisions.
+
+IN WITNESS WHEREOF, the Partners have executed this Agreement as of the Effective Date.
+
+INNOVATECH SYSTEMS CORP.
+
+By: _________________________________
+Name: Amanda Chen
+Title: Chief Executive Officer
+Date: February 15, 2025
+
+GLOBEX MANUFACTURING LTD.
+
+By: _________________________________
+Name: James Morrison
+Title: Managing Director
+Date: February 15, 2025

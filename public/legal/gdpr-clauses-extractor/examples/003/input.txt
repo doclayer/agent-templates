@@ -1,0 +1,143 @@
+PERSONAL DATA PROTECTION ADDENDUM
+
+This Personal Data Protection Addendum ("Addendum") is entered into as of November 1, 2017, and supplements that certain Software License and Services Agreement dated March 15, 2012 (the "Main Agreement") between:
+
+LEGACY SYSTEMS INCORPORATED, a corporation organized under the laws of the State of California, with principal offices at 1234 Technology Boulevard, Silicon Valley, CA 94025, USA ("Licensor")
+
+and
+
+EUROBANK HOLDINGS SA, a societe anonyme organized under the laws of the French Republic, with registered offices at 45 Avenue des Champs-Elysees, 75008 Paris, France ("Licensee")
+
+RECITALS
+
+WHEREAS, the Main Agreement was executed prior to the adoption of Regulation (EU) 2016/679 (the "General Data Protection Regulation" or "GDPR");
+
+WHEREAS, the parties wish to update their contractual arrangements to address requirements under Directive 95/46/EC and to prepare for the forthcoming application of the GDPR on 25 May 2018;
+
+WHEREAS, certain legacy systems and processes referenced in this Addendum predate current data protection standards;
+
+NOW, THEREFORE, the parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Personal Data" shall have the meaning ascribed to it in Article 2(a) of Directive 95/46/EC, and from 25 May 2018, Article 4(1) of the GDPR.
+
+1.2 "Processing" shall have the meaning ascribed to it in Article 2(b) of Directive 95/46/EC, and from 25 May 2018, Article 4(2) of the GDPR.
+
+1.3 "Data Controller" means the Licensee.
+
+1.4 "Data Processor" means the Licensor when processing Personal Data on behalf of the Licensee.
+
+ARTICLE 2 - SCOPE OF PROCESSING
+
+2.1 Categories of Data. The Licensor processes the following categories of Personal Data on behalf of the Licensee:
+
+(a) Customer account information (names, addresses, account numbers)
+(b) Financial transaction data
+(c) Customer correspondence and complaint records
+(d) Employee access logs and authentication data
+(e) Legacy mainframe records dating from 1985-2005 (not fully catalogued)
+
+2.2 Data Subjects. Personal Data relates to:
+
+(a) Licensee's retail and corporate banking customers
+(b) Licensee's employees accessing the Licensed Software
+(c) Historical records of former customers (retention periods under review)
+
+2.3 Processing Purposes. Personal Data shall be processed solely for:
+
+(a) Providing software maintenance and support services
+(b) System monitoring and security
+(c) Regulatory reporting as required by French and EU financial regulations
+(d) Data migration from legacy systems (to be completed by Q4 2019)
+
+ARTICLE 3 - DATA PROCESSOR OBLIGATIONS
+
+3.1 Instructions. The Licensor shall process Personal Data only in accordance with the Licensee's documented instructions. The Licensee's instructions as of the date of this Addendum are set forth in Schedule A.
+
+3.2 Confidentiality. The Licensor shall ensure that all personnel processing Personal Data are subject to confidentiality obligations.
+
+3.3 Security. The Licensor shall implement appropriate technical and organizational security measures, including:
+
+(a) Access controls and authentication
+(b) Encryption of data in transit (SSL/TLS)
+(c) Regular security assessments
+(d) Note: Legacy mainframe systems utilize proprietary security protocols established in 1992 that do not support modern encryption standards. A migration plan is under development.
+
+3.4 Sub-processing. The Licensor currently uses the following sub-processors:
+
+(a) MainframeOps Inc. (USA) - legacy system maintenance
+(b) CloudStore Ltd. (Ireland) - backup services
+(c) DataCenter GmbH (Germany) - disaster recovery
+
+The Licensee hereby provides general authorization for sub-processing. The Licensor shall notify the Licensee of any new sub-processors at least 30 days prior to engagement.
+
+3.5 Assistance with Data Subject Rights. Upon request, the Licensor shall assist the Licensee in responding to data subject requests, including:
+
+(a) Access requests
+(b) Rectification requests
+(c) Deletion requests (subject to Section 3.6)
+
+3.6 Limitations on Deletion. The parties acknowledge that:
+
+(a) Legacy mainframe records may not support granular deletion due to architectural limitations
+(b) Certain records are subject to mandatory retention under French banking regulations (10-year minimum)
+(c) Backup tapes from 1995-2010 are stored at an offsite facility and are not readily accessible for deletion
+(d) The Licensor commits to implementing deletion capabilities for new data by Q2 2018
+
+3.7 Data Breach Notification. The Licensor shall notify the Licensee of any Personal Data breach:
+
+(a) Prior to 25 May 2018: within 72 hours of discovery
+(b) From 25 May 2018: without undue delay after becoming aware, in accordance with Article 33 of the GDPR
+
+3.8 Return or Destruction. Upon termination of the Main Agreement:
+
+(a) The Licensor shall return or destroy Personal Data at the Licensee's election
+(b) Exception: Legacy backup tapes require specialized destruction procedures; destruction timeline to be agreed separately
+(c) Records subject to regulatory retention shall be maintained as required by law
+
+ARTICLE 4 - INTERNATIONAL TRANSFERS
+
+4.1 Current Transfer Mechanisms. Personal Data is currently transferred to the United States under:
+
+(a) EU-US Privacy Shield certification (Licensor is certified)
+(b) Standard Contractual Clauses (Controller to Processor) - Decision 2010/87/EU
+
+4.2 Sub-processor Transfers.
+
+(a) Transfers to MainframeOps Inc. (USA): Covered by Privacy Shield
+(b) Transfers to CloudStore Ltd. (Ireland): No mechanism required (EEA)
+(c) Transfers to DataCenter GmbH (Germany): No mechanism required (EEA)
+
+4.3 Brexit Contingency. [Added December 2017] Should the United Kingdom cease to be a Member State of the European Union, the parties shall negotiate appropriate safeguards for any data transfers that may be affected.
+
+ARTICLE 5 - AUDIT AND COMPLIANCE
+
+5.1 Audit Rights. The Licensee may audit the Licensor's data protection practices upon 30 days' written notice, subject to confidentiality obligations.
+
+5.2 Certifications. The Licensor maintains:
+
+(a) SOC 2 Type II certification
+(b) ISO 27001:2013 certification (excluding legacy mainframe operations)
+
+5.3 Compliance Timeline. The Licensor commits to:
+
+(a) Completing GDPR readiness assessment by January 31, 2018
+(b) Updating security measures for legacy systems by December 31, 2019
+(c) Full GDPR compliance (including legacy systems) by December 31, 2020
+
+ARTICLE 6 - LIABILITY AND INDEMNIFICATION
+
+6.1 The Licensor shall indemnify the Licensee for any fines, penalties, or damages arising from the Licensor's breach of this Addendum or applicable data protection laws.
+
+6.2 Liability under this Addendum is subject to the limitation of liability provisions in Article 12 of the Main Agreement.
+
+ARTICLE 7 - MISCELLANEOUS
+
+7.1 Governing Law. This Addendum shall be governed by the laws of France.
+
+7.2 Conflict. In the event of conflict between this Addendum and the Main Agreement, this Addendum shall prevail with respect to data protection matters.
+
+7.3 Amendment. This Addendum may be amended to reflect changes in applicable data protection law. The parties agree to negotiate in good faith any amendments required by the GDPR.
+
+IN WITNESS WHEREOF, the parties have executed this Addendum as of the date first written above.

@@ -1,0 +1,69 @@
+{
+  "entity_name": "Zhang Wei",
+  "entity_type": null,
+  "aliases": [
+    "Zhang Wei"
+  ],
+  "date_of_birth": null,
+  "nationality": null,
+  "jurisdiction": null,
+  "registration_number": null,
+  "screening_date": "2024-03-15",
+  "ofac_match": null,
+  "ofac_details": null,
+  "eu_sanctions_match": "NEGATIVE",
+  "un_sanctions_match": null,
+  "match_confidence": null,
+  "match_type": null,
+  "pep_status": "POTENTIAL",
+  "pep_details": {
+    "position": null,
+    "country": "China",
+    "relationship": null,
+    "tenure_start": null,
+    "tenure_end": null
+  },
+  "adverse_media": {
+    "count": null,
+    "categories": [],
+    "items": []
+  },
+  "risk_level": null,
+  "risk_factors": [
+    "Multiple data quality problems",
+    "Identity verification incomplete",
+    "Screening provider systems partially unavailable",
+    "Multilingual content requires manual translation",
+    "Common name with multiple potential PEP matches",
+    "Conflicting nationality records"
+  ],
+  "recommended_action": null,
+  "document_type": "incomplete_screening_report",
+  "screening_provider": null,
+  "reference_id": "PARTIAL-2024-????",
+  "extraction_warnings": [
+    "Entity type could not be determined from document",
+    "Date of birth not provided in source document",
+    "Nationality conflicting - Chinese (PRC) vs Taiwanese noted",
+    "OFAC check failed due to connection timeout - result inconclusive",
+    "UN sanctions check pending manual review",
+    "PEP status inconclusive - multiple potential matches for common name",
+    "Adverse media results in Mandarin Chinese not translated",
+    "Risk level could not be determined - scoring system offline",
+    "Recommended action set to PENDING_REVIEW due to incomplete data"
+  ],
+  "data_quality_issues": {
+    "ocr_failures": true,
+    "missing_required_fields": [
+      "entity_type",
+      "date_of_birth",
+      "id_documents"
+    ],
+    "system_errors": [
+      "OFAC: HTTP 504 Gateway Timeout",
+      "Risk scoring system offline"
+    ],
+    "pending_manual_review": true,
+    "multilingual_content_unprocessed": true
+  }
+}

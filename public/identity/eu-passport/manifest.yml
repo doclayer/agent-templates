@@ -1,0 +1,299 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.eu-passport
+  displayName: EU Passport Extractor
+  version: 1.0.0
+  description: 'Extract personal and travel data from European Union member state passports including MRZ data, Schengen information, and biometric indicators.'
+  tags:
+  - identity
+  - passport
+  - kyc
+  - eu
+  - schengen
+  - mrz
+  - travel
+  - compliance
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this European Union Passport.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU MEMBER STATES (27 countries):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    AT (Austria), BE (Belgium), BG (Bulgaria), HR (Croatia), CY (Cyprus),
+    CZ (Czechia), DK (Denmark), EE (Estonia), FI (Finland), FR (France),
+    DE (Germany), GR (Greece), HU (Hungary), IE (Ireland), IT (Italy),
+    LV (Latvia), LT (Lithuania), LU (Luxembourg), MT (Malta), NL (Netherlands),
+    PL (Poland), PT (Portugal), RO (Romania), SK (Slovakia), SI (Slovenia),
+    ES (Spain), SE (Sweden)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT STRUCTURE - EU PASSPORT
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EU passports follow ICAO 9303 standard with common features:
+    - Burgundy/maroon cover with "EUROPEAN UNION" + country name
+    - Data Page: Photo, printed biographical information
+    - Machine Readable Zone (MRZ): Two lines at bottom (TD3 format)
+    - Biometric chip symbol (for ePassports)
+    - Multi-language labels (country language + English + French)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "eu_passport",
+      "passport_number": "Passport number",
+      "issuing_country": "2-letter ISO country code",
+      "issuing_country_name": "Full country name",
+      "surname": "Family name / Nom / Nachname",
+      "given_names": "Given names / Prénoms / Vornamen",
+      "full_name": "Complete name",
+      "nationality": "Nationality as printed",
+      "nationality_code": "3-letter nationality code from MRZ",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F or X (for countries supporting X)",
+      "place_of_birth": "City/Country of birth",
+      "issue_date": "YYYY-MM-DD format",
+      "expiry_date": "YYYY-MM-DD format",
+      "issuing_authority": "Authority that issued the passport",
+      "personal_number": "National ID number if present",
+      "height": "Height if shown (varies by country)",
+      "eye_color": "Eye color if shown (varies by country)",
+      "mrz_line_1": "First line of MRZ (44 characters)",
+      "mrz_line_2": "Second line of MRZ (44 characters)",
+      "mrz_valid": true/false,
+      "biometric": true/false (chip symbol present),
+      "schengen_area": true/false (issuing country in Schengen),
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ STRUCTURE (EU PASSPORT - TD3 FORMAT):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Line 1 (44 chars): P<DEUMULLER<<ERIKA<<<<<<<<<<<<<<<<<<<<<<<<<<
+    - Position 1-2: Document type (P<)
+    - Position 3-5: Issuing country (DEU, FRA, ESP, etc.)
+    - Position 6-44: Name (SURNAME<<GIVEN<NAMES, padded with <)
+
+    Line 2 (44 chars): C01X00T478DEU8401015F3101013<<<<<<<<<<<<<<<2
+    - Position 1-9: Passport number
+    - Position 10: Check digit for passport number
+    - Position 11-13: Nationality (DEU, FRA, etc.)
+    - Position 14-19: Date of birth (YYMMDD)
+    - Position 20: Check digit for DOB
+    - Position 21: Sex (M/F/X)
+    - Position 22-27: Expiry date (YYMMDD)
+    - Position 28: Check digit for expiry
+    - Position 29-42: Personal number (optional)
+    - Position 43: Check digit for personal number
+    - Position 44: Overall check digit
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SCHENGEN AREA COUNTRIES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EU Schengen: AT, BE, CZ, DK, EE, FI, FR, DE, GR, HU, IT, LV, LT, LU, MT,
+                 NL, PL, PT, SK, SI, ES, SE, HR (joined 2023)
+    Non-Schengen EU: IE (Ireland), CY (Cyprus), BG, RO (joining process)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COUNTRY-SPECIFIC LABELS (Common variations):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Germany: Reisepass / Passport / Passeport
+    France: Passeport / Passport
+    Spain: Pasaporte / Passport / Passeport
+    Italy: Passaporto / Passport / Passeport
+    Netherlands: Paspoort / Passport / Passeport
+    Poland: Paszport / Passport / Passeport
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE NORMALIZATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Convert all dates to YYYY-MM-DD format:
+    - "15.03.1985" (DE format) → "1985-03-15"
+    - "15/03/1985" (FR/IT format) → "1985-03-15"
+    - "15 MARS 1985" → "1985-03-15"
+    - MRZ "850315" → "1985-03-15"
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    GDPR, national data protection laws, and international travel regulations.
+
+    PII ELEMENTS IN EU PASSPORTS:
+    - Full name, date of birth, place of birth, nationality
+    - Passport number (unique travel document identifier)
+    - Personal identification numbers (if in optional MRZ data)
+    - Biometric data indicators (ePassport chip contains photo, fingerprints)
+    - MRZ data (machine-readable personal data)
+
+    GDPR COMPLIANCE REQUIREMENTS:
+    - Lawful basis required for processing (consent, contract, legal obligation)
+    - Data minimization: Extract only fields required for your use case
+    - Purpose limitation: Use extracted data only for stated purposes
+    - Storage limitation: Define retention periods and enforce deletion
+    - Data subject rights: Enable access, rectification, and erasure requests
+    - Cross-border transfers: Ensure adequate protections for non-EU processing
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+    - Implement data anonymization where possible
+
+    BORDER & TRAVEL DATA CONSIDERATIONS:
+    - Passport data may be subject to border agency regulations
+    - API/PNR data sharing requirements vary by jurisdiction
+    - Schengen Information System (SIS II) considerations
+    - Carrier obligations for passenger data
+
+    LOGGING RESTRICTIONS:
+    - Never log full passport numbers in production
+    - Never log full names or dates of birth
+    - Use anonymized reference IDs in logs
+    - Mask MRZ data in debugging output
+
+    DATA RETENTION:
+    - Follow GDPR storage limitation principle
+    - Travel industry: Align with PNR retention requirements
+    - KYC processes: Follow AML directive requirements
+    - Securely destroy PII when no longer needed
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "eu_passport"
+    - issuing_country is REQUIRED (EU member state ISO code)
+    - passport_number is REQUIRED (format varies by country)
+    - surname and given_names are REQUIRED
+    - date_of_birth must be ISO 8601 format (YYYY-MM-DD)
+    - expiry_date must be ISO 8601 format and in the future for valid documents
+    - nationality should use ISO 3166-1 codes
+    - mrz_line_1 and mrz_line_2 must be exactly 44 characters each
+    - MRZ check digits must validate correctly
+    - All dates must be normalized to YYYY-MM-DD format
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from EU passport documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [GERMAN PASSPORT DATA PAGE IMAGE]
+        EUROPEAN UNION
+        BUNDESREPUBLIK DEUTSCHLAND
+        REISEPASS / PASSPORT / PASSEPORT
+
+        Typ/Type/Type: P
+        Kode/Code/Code: D
+        Pass-Nr./Passport No./No du passeport: C01X00T478
+
+        Name/Surname/Nom: MÜLLER
+        Vornamen/Given names/Prénoms: ERIKA MARIA
+
+        Staatsangehörigkeit/Nationality/Nationalité: DEUTSCH
+        Geburtsdatum/Date of birth/Date de naissance: 01.01.1984
+        Geschlecht/Sex/Sexe: F
+        Geburtsort/Place of birth/Lieu de naissance: BERLIN
+
+        Ausstellungsdatum/Date of issue/Date de délivrance: 01.01.2021
+        Gültig bis/Date of expiry/Date d'expiration: 31.12.2031
+        Behörde/Authority/Autorité: Stadt Berlin
+
+        [Biometric chip symbol visible]
+
+        MRZ:
+        P<DEUMULLER<<ERIKA<MARIA<<<<<<<<<<<<<<<<<<<<<
+        C01X00T4780DEU8401015F3112315<<<<<<<<<<<<<<02
+      output:
+        document_type: "eu_passport"
+        passport_number: "C01X00T478"
+        issuing_country: "DE"
+        issuing_country_name: "Germany"
+        surname: "MÜLLER"
+        given_names: "ERIKA MARIA"
+        full_name: "ERIKA MARIA MÜLLER"
+        nationality: "DEUTSCH"
+        nationality_code: "DEU"
+        date_of_birth: "1984-01-01"
+        sex: "F"
+        place_of_birth: "BERLIN"
+        issue_date: "2021-01-01"
+        expiry_date: "2031-12-31"
+        issuing_authority: "Stadt Berlin"
+        personal_number: ""
+        height: ""
+        eye_color: ""
+        mrz_line_1: "P<DEUMULLER<<ERIKA<MARIA<<<<<<<<<<<<<<<<<<<<<<"
+        mrz_line_2: "C01X00T4780DEU8401015F3112315<<<<<<<<<<<<<<02"
+        mrz_valid: true
+        biometric: true
+        schengen_area: true
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - mrz_parsing
+  - passport_verification
+  - kyc_processing
+  - travel_document_analysis
+  - schengen_verification
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [passport_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

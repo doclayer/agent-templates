@@ -1,0 +1,268 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.1099-int
+  displayName: IRS Form 1099-INT Extractor
+  version: 1.0.0
+  description: 'Extract interest income information from IRS Form 1099-INT (Interest Income). Captures interest payments from banks, savings bonds, and other interest-bearing accounts.'
+  tags:
+  - tax
+  - '1099'
+  - 1099-int
+  - irs
+  - interest
+  - banking
+  - us
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract all information from IRS Form 1099-INT (Interest Income).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1099-INT PURPOSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Form 1099-INT reports interest income of $10 or more from:
+    - Bank accounts (savings, checking, CDs)
+    - Credit unions
+    - Savings bonds
+    - Treasury obligations
+    - Brokerage accounts
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1099-int",
+      "tax_year": "YYYY",
+      "form_copy": "A/B/C/1/2",
+      "corrected": true/false,
+      "void": true/false,
+
+      "payer": {
+        "name": "Financial institution name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XX-XXXXXXX (masked)",
+        "phone": "Phone number if shown",
+        "rtq": "Payer's RTN (routing number) if shown"
+      },
+
+      "recipient": {
+        "name": "Recipient's name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State code",
+          "zip": "ZIP code"
+        },
+        "tin": "XXX-XX-NNNN (masked)",
+        "tin_type": "SSN or EIN",
+        "account_number": "Account number if shown"
+      },
+
+      "interest_amounts": {
+        "box_1_interest_income": "Interest income (not including Box 3)",
+        "box_2_early_withdrawal_penalty": "Early withdrawal penalty",
+        "box_3_us_savings_bonds": "Interest on U.S. Savings Bonds and Treasury obligations",
+        "box_4_federal_tax_withheld": "Federal income tax withheld",
+        "box_5_investment_expenses": "Investment expenses",
+        "box_6_foreign_tax_paid": "Foreign tax paid",
+        "box_7_foreign_country": "Foreign country or U.S. possession",
+        "box_8_tax_exempt_interest": "Tax-exempt interest",
+        "box_9_private_activity_bond": "Specified private activity bond interest",
+        "box_10_market_discount": "Market discount",
+        "box_11_bond_premium": "Bond premium",
+        "box_12_treasury_bond_premium": "Bond premium on Treasury obligations",
+        "box_13_tax_exempt_bond_premium": "Bond premium on tax-exempt bond",
+        "box_14_tin_code": "Tax-exempt and tax credit bond CUSIP no.",
+        "box_15_state": "State",
+        "box_16_state_id": "State identification no.",
+        "box_17_state_tax_withheld": "State tax withheld"
+      },
+
+      "fatca_filing": true/false,
+
+      "cusip_numbers": ["List of CUSIP numbers if present"],
+
+      "validation": {
+        "payer_tin_valid": true/false,
+        "recipient_tin_valid": true/false,
+        "interest_reported": true/false,
+        "year_valid": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BOX DESCRIPTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Box 1 - Interest income: Taxable interest (banks, CDs, notes)
+    Box 2 - Early withdrawal penalty: Penalty for early withdrawal of savings
+    Box 3 - Interest on US obligations: Exempt from state/local tax
+    Box 4 - Federal tax withheld: Backup withholding
+    Box 5 - Investment expenses: Allocable expenses
+    Box 6 - Foreign tax paid: For foreign tax credit
+    Box 7 - Foreign country: Where foreign tax was paid
+    Box 8 - Tax-exempt interest: Municipal bond interest
+    Box 9 - Private activity bonds: AMT preference item
+    Box 10 - Market discount: For OID reporting
+    Box 11 - Bond premium: Amortizable bond premium
+    Box 12 - Treasury premium: Premium on Treasury obligations
+    Box 13 - Tax-exempt premium: Premium on tax-exempt bonds
+    Box 14 - CUSIP: Bond identification numbers
+    Box 15-17 - State information: State tax withheld
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TAX TREATMENT NOTES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Box 1: Fully taxable as ordinary income
+    - Box 3: Taxable federally but exempt from state/local tax
+    - Box 8: Exempt from federal tax (may be subject to AMT)
+    - Box 9: May be subject to Alternative Minimum Tax (AMT)
+    - Bond premiums (Boxes 11-13): May reduce interest income
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPORTING THRESHOLD:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - $10 or more in interest income
+    - Any amount of backup withholding
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from 1099-INT forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        1099-INT                                   2024
+        Interest Income                           Copy B
+
+        PAYER'S name:
+        FIRST NATIONAL BANK
+        200 MAIN STREET
+        BOSTON, MA 02101
+
+        PAYER'S TIN: 04-1234567
+
+        RECIPIENT'S TIN: 123-45-6789
+        RECIPIENT'S name: SARAH M WILLIAMS
+        456 OAK LANE
+        BOSTON, MA 02102
+
+        Account number: ****5678
+
+        1 Interest income: $1,234.56
+        3 Interest on U.S. Savings Bonds: $156.78
+        4 Federal income tax withheld: $0.00
+        8 Tax-exempt interest: $450.00
+
+        15 State: MA  16 State ID: 04-1234567  17 State tax: $0.00
+      output:
+        document_type: "1099-int"
+        tax_year: "2024"
+        form_copy: "B"
+        corrected: false
+        void: false
+        payer:
+          name: "FIRST NATIONAL BANK"
+          address:
+            street: "200 MAIN STREET"
+            city: "BOSTON"
+            state: "MA"
+            zip: "02101"
+          tin: "XX-XXX4567"
+          phone: ""
+          rtq: ""
+        recipient:
+          name: "SARAH M WILLIAMS"
+          address:
+            street: "456 OAK LANE"
+            city: "BOSTON"
+            state: "MA"
+            zip: "02102"
+          tin: "XXX-XX-6789"
+          tin_type: "SSN"
+          account_number: "****5678"
+        interest_amounts:
+          box_1_interest_income: "1234.56"
+          box_2_early_withdrawal_penalty: ""
+          box_3_us_savings_bonds: "156.78"
+          box_4_federal_tax_withheld: "0.00"
+          box_5_investment_expenses: ""
+          box_6_foreign_tax_paid: ""
+          box_7_foreign_country: ""
+          box_8_tax_exempt_interest: "450.00"
+          box_9_private_activity_bond: ""
+          box_10_market_discount: ""
+          box_11_bond_premium: ""
+          box_12_treasury_bond_premium: ""
+          box_13_tax_exempt_bond_premium: ""
+          box_14_tin_code: ""
+          box_15_state: "MA"
+          box_16_state_id: "04-1234567"
+          box_17_state_tax_withheld: "0.00"
+        fatca_filing: false
+        cusip_numbers: []
+        validation:
+          payer_tin_valid: true
+          recipient_tin_valid: true
+          interest_reported: true
+          year_valid: true
+
+  capabilities:
+  - tax_extraction
+  - 1099_processing
+  - interest_income_reporting
+  - banking_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

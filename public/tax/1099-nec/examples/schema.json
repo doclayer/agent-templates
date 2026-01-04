@@ -1,0 +1,225 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form 1099-NEC Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form 1099-NEC (Nonemployee Compensation) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "payer",
+    "recipient",
+    "compensation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1099-nec",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_copy": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "1",
+        "2"
+      ],
+      "description": "Copy designation"
+    },
+    "corrected": {
+      "type": "boolean",
+      "description": "Whether this is a corrected form"
+    },
+    "void": {
+      "type": "boolean",
+      "description": "Whether this form is void"
+    },
+    "payer": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Payer's business name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Payer TIN (masked)"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number if shown"
+        }
+      },
+      "description": "Payer"
+    },
+    "recipient": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Recipient's name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Recipient TIN (masked)"
+        },
+        "tin_type": {
+          "type": "string",
+          "enum": [
+            "SSN",
+            "EIN"
+          ],
+          "description": "Type of TIN"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number if shown"
+        }
+      },
+      "description": "Recipient"
+    },
+    "compensation": {
+      "type": "object",
+      "properties": {
+        "box_1_nonemployee_compensation": {
+          "type": "string",
+          "description": "Nonemployee compensation"
+        },
+        "box_2_payer_direct_sales": {
+          "type": "boolean",
+          "description": "Payer made direct sales of $5,000 or more"
+        },
+        "box_4_federal_tax_withheld": {
+          "type": "string",
+          "description": "Federal income tax withheld"
+        }
+      },
+      "description": "Compensation"
+    },
+    "state_info": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "State code"
+          },
+          "state_id": {
+            "type": "string",
+            "description": "State payer's ID number"
+          },
+          "state_income": {
+            "type": "string",
+            "description": "State income"
+          }
+        }
+      },
+      "description": "State info"
+    },
+    "derived_calculations": {
+      "type": "object",
+      "properties": {
+        "subject_to_se_tax": {
+          "type": "boolean",
+          "description": "Whether subject to self-employment tax"
+        },
+        "estimated_se_tax": {
+          "type": "string",
+          "description": "Estimated self-employment tax (15.3%)"
+        },
+        "estimated_income_tax": {
+          "type": "string",
+          "description": "Rough income tax estimate"
+        },
+        "quarterly_estimate": {
+          "type": "string",
+          "description": "Suggested quarterly payment"
+        }
+      },
+      "description": "Derived calculations"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "payer_tin_valid": {
+          "type": "boolean",
+          "description": "Payer tin valid"
+        },
+        "recipient_tin_valid": {
+          "type": "boolean",
+          "description": "Recipient tin valid"
+        },
+        "threshold_met": {
+          "type": "boolean",
+          "description": "Threshold met"
+        },
+        "year_valid": {
+          "type": "boolean",
+          "description": "Year valid"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

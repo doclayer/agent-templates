@@ -1,0 +1,163 @@
+RESTATED CONSOLIDATED INCOME STATEMENT - FY 2024
+HORIZON MANUFACTURING CORP.
+(All figures in thousands USD)
+
+NOTE: This statement has been restated to reflect:
+1. Prior period adjustment for inventory valuation error ($2,450K)
+2. Discontinued operations reclassification (Industrial Division)
+3. Change in revenue recognition timing per ASC 606 adoption
+
+================================================================================
+                                            FY 2024         FY 2024         FY 2023
+                                           (Restated)     (As Reported)    (Restated)
+================================================================================
+
+CONTINUING OPERATIONS
+--------------------------------------------------------------------------------
+
+Revenue from Continuing Operations:
+  Product Sales                            $185,670        $188,120        $162,340
+  Service Revenue                           $42,890         $42,890         $38,560
+  Licensing & Royalties                      $8,450          $8,450          $7,890
+  Contract Revenue (deferred recognition)  ($3,560)             $0         ($2,140)
+                                          ---------       ---------       ---------
+  Net Revenue                              $233,450        $239,460        $206,650
+
+Cost of Revenue:
+  Cost of Products Sold                    $98,670        $101,120         $89,450
+  Cost of Services                         $21,560         $21,560         $19,340
+  Inventory Valuation Adjustment            $2,450             $0              $0
+                                          ---------       ---------       ---------
+  Total Cost of Revenue                   $122,680        $122,680        $108,790
+
+GROSS PROFIT                              $110,770        $116,780         $97,860
+  Gross Margin                              47.45%          48.77%          47.35%
+
+Operating Expenses:
+  Research & Development                   $28,450         $28,450         $24,890
+  Sales & Marketing                        $35,670         $35,670         $31,450
+  General & Administrative                 $22,340         $22,340         $19,780
+  Restructuring Charges                     $4,560          $4,560             $0
+  Asset Impairment                          $3,200          $3,200          $1,250
+                                          ---------       ---------       ---------
+  Total Operating Expenses                 $94,220         $94,220         $77,370
+
+OPERATING INCOME (EBIT)                    $16,550         $22,560         $20,490
+  Operating Margin                           7.09%           9.42%           9.91%
+
+Other Income (Expense):
+  Interest Income                             $890            $890            $675
+  Interest Expense                         ($4,560)        ($4,560)        ($3,890)
+  Foreign Exchange Loss                    ($1,230)        ($1,230)          ($450)
+  Gain on Sale of Investment                $2,340          $2,340             $0
+  Other Non-Operating                        ($340)          ($340)          ($120)
+                                          ---------       ---------       ---------
+  Net Other Income (Expense)              ($2,900)        ($2,900)        ($3,785)
+
+INCOME BEFORE INCOME TAXES                 $13,650         $19,660         $16,705
+
+Income Tax Expense (Benefit):
+  Current Tax Expense                       $4,120          $5,900          $5,012
+  Deferred Tax Benefit                     ($1,450)           ($0)          ($890)
+  Prior Period Tax Adjustment                ($735)            $0              $0
+                                          ---------       ---------       ---------
+  Total Income Tax                          $1,935          $5,900          $4,122
+  Effective Tax Rate                        14.18%          30.01%          24.67%
+
+NET INCOME FROM CONTINUING OPERATIONS      $11,715         $13,760         $12,583
+
+DISCONTINUED OPERATIONS
+--------------------------------------------------------------------------------
+(Industrial Division - divested November 2024)
+
+Revenue from Discontinued Operations        $8,450              $0         $24,670
+Operating Loss from Discont. Operations   ($2,340)             $0         ($1,890)
+Gain on Disposal                            $5,670              $0              $0
+Tax Effect                                 ($1,180)             $0            $567
+                                          ---------                       ---------
+NET INCOME (LOSS) FROM DISCONT. OPS         $2,150              $0         ($1,323)
+
+================================================================================
+NET INCOME                                 $13,865         $13,760         $11,260
+================================================================================
+
+COMPREHENSIVE INCOME
+--------------------------------------------------------------------------------
+Net Income                                 $13,865         $13,760         $11,260
+Other Comprehensive Income (Loss):
+  Foreign Currency Translation             ($2,890)        ($2,890)          ($560)
+  Unrealized Gain on Securities               $450            $450            $340
+  Pension Liability Adjustment             ($1,120)        ($1,120)          ($890)
+                                          ---------       ---------       ---------
+Total Other Comprehensive Loss             ($3,560)        ($3,560)        ($1,110)
+
+TOTAL COMPREHENSIVE INCOME                 $10,305         $10,200         $10,150
+
+================================================================================
+EARNINGS PER SHARE
+================================================================================
+
+Weighted Average Shares Outstanding:
+  Basic                                 45,670,000      45,670,000      44,890,000
+  Diluted                               47,120,000      47,120,000      46,340,000
+
+Earnings Per Share - Continuing Operations:
+  Basic                                      $0.26           $0.30           $0.28
+  Diluted                                    $0.25           $0.29           $0.27
+
+Earnings Per Share - Total:
+  Basic                                      $0.30           $0.30           $0.25
+  Diluted                                    $0.29           $0.29           $0.24
+
+================================================================================
+NON-GAAP RECONCILIATION
+================================================================================
+
+Net Income (GAAP)                          $13,865         $13,760         $11,260
+
+Add Back:
+  Restructuring Charges                     $4,560          $4,560             $0
+  Asset Impairment                          $3,200          $3,200          $1,250
+  Inventory Valuation Adjustment            $2,450             $0              $0
+  Prior Period Tax Adjustment               ($735)            $0              $0
+  Discontinued Operations (net)            ($2,150)            $0          $1,323
+                                          ---------       ---------       ---------
+ADJUSTED NET INCOME (Non-GAAP)             $21,190         $21,520         $13,833
+
+EBITDA CALCULATION
+--------------------------------------------------------------------------------
+Operating Income (EBIT)                    $16,550         $22,560         $20,490
+Add: Depreciation                           $8,670          $8,670          $7,890
+Add: Amortization                           $3,450          $3,450          $2,980
+                                          ---------       ---------       ---------
+EBITDA                                     $28,670         $34,680         $31,360
+  EBITDA Margin                             12.28%          14.48%          15.18%
+
+ADJUSTED EBITDA (excluding one-time items)
+--------------------------------------------------------------------------------
+EBITDA                                     $28,670         $34,680         $31,360
+Add: Restructuring Charges                  $4,560          $4,560             $0
+Add: Asset Impairment                       $3,200          $3,200          $1,250
+Add: Inventory Adjustment                   $2,450             $0              $0
+                                          ---------       ---------       ---------
+ADJUSTED EBITDA                            $38,880         $42,440         $32,610
+  Adjusted EBITDA Margin                    16.66%          17.73%          15.78%
+
+================================================================================
+KEY METRICS SUMMARY
+================================================================================
+
+                                    FY 2024         FY 2024         FY 2023
+                                   (Restated)     (As Reported)    (Restated)
+
+Revenue Growth YoY                    12.96%          15.87%            N/A
+Gross Margin                          47.45%          48.77%          47.35%
+Operating Margin                       7.09%           9.42%           9.91%
+EBITDA Margin                         12.28%          14.48%          15.18%
+Adjusted EBITDA Margin                16.66%          17.73%          15.78%
+Net Margin                             5.94%           5.74%           5.45%
+Effective Tax Rate                    14.18%          30.01%          24.67%
+
+NOTE: Prior period comparatives have been restated for consistency.
+      Revenue recognition change reduced FY2024 revenue by $6,010K.
+      Inventory adjustment increased COGS by $2,450K.

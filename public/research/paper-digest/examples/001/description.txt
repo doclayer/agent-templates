@@ -1,0 +1,1 @@
+Example demonstrating extraction of key findings, methodology, and results from academic paper. Produces concise abstract with main contributions, research questions answered, and implications for the field.

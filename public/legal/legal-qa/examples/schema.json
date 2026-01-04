@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Legal QA Output Schema",
+  "description": "Schema for legal question answering output including case law and regulatory information",
+  "type": "object",
+  "properties": {
+    "case_name": {
+      "type": "string",
+      "description": "Name of the legal case"
+    },
+    "year": {
+      "type": "string",
+      "description": "Year of the case or regulation"
+    },
+    "court_holding": {
+      "type": "string",
+      "description": "Summary of the court's holding or decision"
+    },
+    "plaintiff_argument": {
+      "type": "string",
+      "description": "Summary of the plaintiff's argument"
+    },
+    "contract_section": {
+      "type": "string",
+      "description": "Relevant section of the contract"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of legal document (case_law, legal_statute, etc.)"
+    },
+    "regulation": {
+      "type": "string",
+      "description": "Name of the regulation (e.g., GDPR)"
+    },
+    "article": {
+      "type": "string",
+      "description": "Specific article of the regulation"
+    },
+    "requirement": {
+      "type": "string",
+      "description": "Description of the legal requirement"
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Conditions that must be met"
+    }
+  },
+  "required": ["document_type"],
+  "additionalProperties": false
+}

@@ -1,0 +1,88 @@
+{
+  "content_type": "Social Media Posts (Monthly Review)",
+  "brand": "Greenleaf Organics",
+  "platforms": ["Instagram", "LinkedIn", "Twitter/X"],
+  "review_period": "February 2025",
+  "analysis_date": "2025-03-01T09:00:00Z",
+  "consistency_score": "81/100",
+  "tone_adherence": "Generally warm and authentic with minor inconsistencies",
+  "voice_attributes": {
+    "warm": "88%",
+    "authentic": "85%",
+    "educational": "75%",
+    "approachable": "90%"
+  },
+  "posts_analyzed": 4,
+  "platform_breakdown": {
+    "instagram": {
+      "posts_count": 2,
+      "average_score": "87%",
+      "hashtag_compliance": "Exceeds limit (8 and 6 hashtags vs 5-7 guideline)"
+    },
+    "linkedin": {
+      "posts_count": 1,
+      "average_score": "72%",
+      "hashtag_compliance": "Exceeds limit (6 hashtags vs 2-3 guideline)"
+    },
+    "twitter": {
+      "posts_count": 1,
+      "average_score": "68%",
+      "hashtag_compliance": "Meets guideline (5 hashtags)"
+    }
+  },
+  "positives": [
+    "Instagram Feb 3: Excellent educational content with fun fact",
+    "Instagram Feb 3: Engaging question drives community interaction",
+    "Instagram Feb 25: Authentic behind-the-scenes content",
+    "Instagram Feb 25: Personal touch with founder mention",
+    "LinkedIn Feb 10: Strong factual achievements with specific metrics"
+  ],
+  "issues": [
+    {
+      "type": "hashtag_overuse",
+      "platform": "Instagram Feb 3",
+      "detail": "8 hashtags used, guideline is 5-7",
+      "recommendation": "Remove #PlantBased and #HealthyEating as less brand-specific"
+    },
+    {
+      "type": "tone_mismatch",
+      "platform": "LinkedIn Feb 10",
+      "detail": "Triple exclamation marks and 'shoutout' too casual for LinkedIn",
+      "recommendation": "Use single punctuation and 'thank you to our dedicated team'"
+    },
+    {
+      "type": "hashtag_overuse",
+      "platform": "LinkedIn Feb 10",
+      "detail": "6 hashtags used, guideline is 2-3",
+      "recommendation": "Keep only #BCorp #Sustainability #OrganicFarming"
+    },
+    {
+      "type": "tone_mismatch",
+      "platform": "Twitter Feb 18",
+      "detail": "'ALERT!!!' and 'spilling all the tea' clash with brand personality",
+      "recommendation": "Replace with 'New on our blog:' and more authentic language"
+    },
+    {
+      "type": "missing_educational_content",
+      "platform": "Twitter Feb 18",
+      "detail": "Post lacks the educational depth typical of brand voice",
+      "recommendation": "Include one specific fact about soil health in the post"
+    }
+  ],
+  "issue_count": 5,
+  "severity": "minor",
+  "recommendations": [
+    "Create platform-specific hashtag sets to ensure compliance",
+    "Adjust LinkedIn tone to be professional while maintaining warmth",
+    "Avoid trendy phrases like 'spilling the tea' that don't match brand personality",
+    "Include educational facts in all posts to reinforce expert positioning",
+    "Maintain excellent engagement question strategy across all platforms"
+  ],
+  "emoji_usage": {
+    "instagram": "Appropriate - moderate use",
+    "linkedin": "Slightly high - reduce by 50%",
+    "twitter": "Appropriate - moderate use"
+  },
+  "readability_score": "Grade 7 (Target: Grade 6-8)",
+  "document_type": "content_voice_review"
+}

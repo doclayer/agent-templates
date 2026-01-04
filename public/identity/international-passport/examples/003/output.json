@@ -1,0 +1,108 @@
+{
+  "document_type": "passport",
+  "passport_number": "Z1234567",
+  "issuing_country_code": "IND",
+  "issuing_country_name": "India",
+  "surname": "VENKATARAMAN",
+  "surname_note": "Father's name used as surname per South Indian naming convention",
+  "given_names": "KRISHNAMURTHY SUBRAMANIAM",
+  "full_name": "KRISHNAMURTHY SUBRAMANIAM VENKATARAMAN",
+  "full_name_note": "South Indian naming: Given names + Father's name",
+  "nationality": "INDIAN",
+  "nationality_code": "IND",
+  "date_of_birth": "1990-02-02",
+  "sex": "M",
+  "place_of_birth": "CHENNAI, TAMIL NADU",
+  "issue_date": "2021-07-18",
+  "expiry_date": "2031-07-17",
+  "place_of_issue": "CHENNAI",
+  "issuing_authority": "PASSPORT OFFICE",
+  "personal_number": "",
+  "mrz_line_1": "P<INDVENKATARAMAN<<KRISHNAMURTHY<SUBRAMANIAM<",
+  "mrz_line_2": "Z12345673IND9002020M3107171<<<<<<<<<<<<<<02",
+  "mrz_valid": true,
+  "mrz_check_digits": {
+    "passport_number": "3",
+    "date_of_birth": "0",
+    "expiry_date": "1",
+    "personal_number": null,
+    "composite": "2"
+  },
+  "biometric": true,
+  "passport_type": "P",
+  "document_status": "valid",
+  "emigration_status": {
+    "category": "ECR",
+    "full_name": "Emigration Check Required",
+    "requires_clearance_for_employment": true,
+    "ecr_countries": [
+      "UAE",
+      "Saudi Arabia",
+      "Qatar",
+      "Oman",
+      "Kuwait",
+      "Bahrain",
+      "Malaysia",
+      "Libya",
+      "Jordan",
+      "Yemen",
+      "Sudan",
+      "Syria",
+      "Lebanon",
+      "Thailand",
+      "Indonesia"
+    ],
+    "tourism_travel_exempt": true,
+    "upgrade_to_ecnr_criteria": [
+      "10th standard pass or higher education",
+      "Professional degree or diploma",
+      "Income tax payer for 3 years",
+      "Government employee"
+    ]
+  },
+  "employment_travel_requirements": [
+    "Emigration Clearance from Protector of Emigrants",
+    "Valid work visa/permit from destination country",
+    "Employment contract verified by Indian Embassy"
+  ],
+  "family_details": {
+    "father_name": "VENKATARAMAN GOPALAN",
+    "mother_name": "LAKSHMI VENKATARAMAN",
+    "spouse_name": null,
+    "marital_status_at_issue": "Unmarried"
+  },
+  "previous_passport": {
+    "number": "J9876543",
+    "status": "Expired 2020"
+  },
+  "address": {
+    "line1": "123, ANNA NAGAR WEST",
+    "city": "CHENNAI",
+    "postal_code": "600040",
+    "state": "TAMIL NADU",
+    "country": "INDIA"
+  },
+  "file_number": "CHN/12345/2021",
+  "naming_convention": {
+    "type": "South Indian (Tamil)",
+    "structure": "Given Names + Father's Name (as Surname)",
+    "note": "Unlike Western Given-Middle-Surname convention",
+    "mrz_treatment": "Father's name appears in surname position for ICAO compliance"
+  },
+  "extraction_confidence": 0.93,
+  "special_considerations": [
+    "ECR passport requires emigration clearance for employment travel to listed countries",
+    "Non-employment travel (tourism, family) does not require clearance",
+    "South Indian naming convention differs from Western format",
+    "Previous passport number linked for continuity",
+    "Address and family details included on observations page"
+  ],
+  "pii_handling_notes": [
+    "Contains passport number (unique identifier)",
+    "Contains full family names (father, mother)",
+    "Contains residential address",
+    "Contains previous passport number",
+    "Subject to Indian data protection regulations",
+    "Address data particularly sensitive - residential location"
+  ]
+}

@@ -1,0 +1,969 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties",
+    "services",
+    "subscription"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "saas_agreement",
+      "description": "Document type"
+    },
+    "document_title": {
+      "type": "string",
+      "description": "Document title"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "order_form_number": {
+      "type": "string",
+      "description": "Order form number"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "provider",
+        "customer"
+      ],
+      "properties": {
+        "provider": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Provider"
+        },
+        "customer": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "defined_term": {
+              "type": "string",
+              "description": "Defined term"
+            }
+          },
+          "description": "Customer"
+        }
+      },
+      "description": "Parties"
+    },
+    "services": {
+      "type": "object",
+      "properties": {
+        "service_description": {
+          "type": "string",
+          "description": "Service description"
+        },
+        "service_name": {
+          "type": "string",
+          "description": "Service name"
+        },
+        "features_included": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Features included"
+        },
+        "modules_licensed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Modules licensed"
+        },
+        "api_access": {
+          "type": "object",
+          "properties": {
+            "included": {
+              "type": "boolean",
+              "description": "Included"
+            },
+            "api_limits": {
+              "type": "string",
+              "description": "Api limits"
+            },
+            "documentation": {
+              "type": "string",
+              "description": "Documentation"
+            }
+          },
+          "description": "Api access"
+        },
+        "integrations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Integrations"
+        },
+        "mobile_access": {
+          "type": "boolean",
+          "description": "Mobile access"
+        },
+        "offline_access": {
+          "type": "boolean",
+          "description": "Offline access"
+        }
+      },
+      "description": "Services"
+    },
+    "subscription": {
+      "type": "object",
+      "properties": {
+        "subscription_term": {
+          "type": "object",
+          "properties": {
+            "initial_term": {
+              "type": "string",
+              "description": "Initial term"
+            },
+            "term_start": {
+              "type": "string",
+              "format": "date",
+              "description": "Term start"
+            },
+            "term_end": {
+              "type": "string",
+              "format": "date",
+              "description": "Term end"
+            },
+            "auto_renewal": {
+              "type": "boolean",
+              "description": "Auto renewal"
+            },
+            "renewal_term": {
+              "type": "string",
+              "description": "Renewal term"
+            },
+            "cancellation_notice_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Cancellation notice days"
+            }
+          },
+          "description": "Subscription term"
+        },
+        "user_licenses": {
+          "type": "object",
+          "properties": {
+            "license_type": {
+              "type": "string",
+              "enum": [
+                "Named user",
+                "Concurrent",
+                "Enterprise"
+              ],
+              "description": "License type"
+            },
+            "quantity": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Quantity"
+            },
+            "license_minimum": {
+              "type": "string",
+              "description": "License minimum"
+            },
+            "additional_users": {
+              "type": "string",
+              "description": "Additional users"
+            }
+          },
+          "description": "User licenses"
+        },
+        "usage_limits": {
+          "type": "object",
+          "properties": {
+            "storage": {
+              "type": "string",
+              "description": "Storage"
+            },
+            "api_calls": {
+              "type": "string",
+              "description": "Api calls"
+            },
+            "transactions": {
+              "type": "string",
+              "description": "Transactions"
+            },
+            "other_limits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Other limits"
+            }
+          },
+          "description": "Usage limits"
+        },
+        "overage_charges": {
+          "type": "object",
+          "properties": {
+            "applicable": {
+              "type": "boolean",
+              "description": "Applicable"
+            },
+            "overage_rates": {
+              "type": "string",
+              "description": "Overage rates"
+            },
+            "notification": {
+              "type": "string",
+              "description": "Notification"
+            }
+          },
+          "description": "Overage charges"
+        }
+      },
+      "description": "Subscription"
+    },
+    "pricing_payment": {
+      "type": "object",
+      "properties": {
+        "fee_structure": {
+          "type": "string",
+          "enum": [
+            "Monthly",
+            "Annual",
+            "Usage-based"
+          ],
+          "description": "Fee structure"
+        },
+        "subscription_fee": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "billing_frequency": {
+              "type": "string",
+              "description": "Billing frequency"
+            },
+            "per_user_fee": {
+              "type": "string",
+              "description": "Per user fee"
+            }
+          },
+          "description": "Subscription fee"
+        },
+        "implementation_fees": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "included_services": {
+              "type": "string",
+              "description": "Included services"
+            }
+          },
+          "description": "Implementation fees"
+        },
+        "professional_services": {
+          "type": "object",
+          "properties": {
+            "rate": {
+              "type": "string",
+              "description": "Rate"
+            },
+            "prepaid_hours": {
+              "type": "string",
+              "description": "Prepaid hours"
+            }
+          },
+          "description": "Professional services"
+        },
+        "price_increases": {
+          "type": "object",
+          "properties": {
+            "permitted": {
+              "type": "boolean",
+              "description": "Permitted"
+            },
+            "cap": {
+              "type": "string",
+              "description": "Cap"
+            },
+            "notice_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Notice days"
+            }
+          },
+          "description": "Price increases"
+        },
+        "payment_terms": {
+          "type": "string",
+          "description": "Payment terms"
+        },
+        "invoice_timing": {
+          "type": "string",
+          "description": "Invoice timing"
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Payment methods"
+        },
+        "late_payment": {
+          "type": "object",
+          "properties": {
+            "interest_rate": {
+              "type": "string",
+              "description": "Interest rate"
+            },
+            "suspension_right": {
+              "type": "boolean",
+              "description": "Suspension right"
+            }
+          },
+          "description": "Late payment"
+        }
+      },
+      "description": "Pricing payment"
+    },
+    "service_levels": {
+      "type": "object",
+      "properties": {
+        "uptime_sla": {
+          "type": "object",
+          "properties": {
+            "target": {
+              "type": "string",
+              "description": "Target"
+            },
+            "measurement_period": {
+              "type": "string",
+              "description": "Measurement period"
+            },
+            "exclusions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Exclusions"
+            }
+          },
+          "description": "Uptime sla"
+        },
+        "service_credits": {
+          "type": "object",
+          "properties": {
+            "available": {
+              "type": "boolean",
+              "description": "Available"
+            },
+            "credit_structure": {
+              "type": "string",
+              "description": "Credit structure"
+            },
+            "credit_cap": {
+              "type": "string",
+              "description": "Credit cap"
+            },
+            "request_process": {
+              "type": "string",
+              "description": "Request process"
+            }
+          },
+          "description": "Service credits"
+        },
+        "support": {
+          "type": "object",
+          "properties": {
+            "support_hours": {
+              "type": "string",
+              "description": "Support hours"
+            },
+            "response_times": {
+              "type": "string",
+              "description": "Response times"
+            },
+            "support_channels": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Support channels"
+            },
+            "dedicated_support": {
+              "type": "boolean",
+              "description": "Dedicated support"
+            }
+          },
+          "description": "Support"
+        },
+        "maintenance_windows": {
+          "type": "object",
+          "properties": {
+            "scheduled_maintenance": {
+              "type": "string",
+              "description": "Scheduled maintenance"
+            },
+            "notification": {
+              "type": "string",
+              "description": "Notification"
+            },
+            "emergency_maintenance": {
+              "type": "string",
+              "description": "Emergency maintenance"
+            }
+          },
+          "description": "Maintenance windows"
+        }
+      },
+      "description": "Service levels"
+    },
+    "data_terms": {
+      "type": "object",
+      "properties": {
+        "customer_data": {
+          "type": "object",
+          "properties": {
+            "ownership": {
+              "type": "string",
+              "description": "Ownership"
+            },
+            "license_to_provider": {
+              "type": "string",
+              "description": "License to provider"
+            },
+            "no_data_mining": {
+              "type": "boolean",
+              "description": "No data mining"
+            },
+            "aggregated_data": {
+              "type": "string",
+              "description": "Aggregated data"
+            }
+          },
+          "description": "Customer data"
+        },
+        "data_location": {
+          "type": "object",
+          "properties": {
+            "regions": {
+              "type": "string",
+              "description": "Regions"
+            },
+            "customer_choice": {
+              "type": "boolean",
+              "description": "Customer choice"
+            },
+            "data_residency": {
+              "type": "string",
+              "description": "Data residency"
+            }
+          },
+          "description": "Data location"
+        },
+        "data_portability": {
+          "type": "object",
+          "properties": {
+            "export_format": {
+              "type": "string",
+              "description": "Export format"
+            },
+            "export_frequency": {
+              "type": "string",
+              "description": "Export frequency"
+            },
+            "export_assistance": {
+              "type": "string",
+              "description": "Export assistance"
+            },
+            "post_termination_access": {
+              "type": "string",
+              "description": "Post termination access"
+            }
+          },
+          "description": "Data portability"
+        },
+        "data_deletion": {
+          "type": "object",
+          "properties": {
+            "upon_termination": {
+              "type": "string",
+              "description": "Upon termination"
+            },
+            "deletion_certificate": {
+              "type": "boolean",
+              "description": "Deletion certificate"
+            },
+            "backup_retention": {
+              "type": "string",
+              "description": "Backup retention"
+            }
+          },
+          "description": "Data deletion"
+        }
+      },
+      "description": "Data terms"
+    },
+    "security_compliance": {
+      "type": "object",
+      "properties": {
+        "security_measures": {
+          "type": "object",
+          "properties": {
+            "encryption_at_rest": {
+              "type": "boolean",
+              "description": "Encryption at rest"
+            },
+            "encryption_in_transit": {
+              "type": "boolean",
+              "description": "Encryption in transit"
+            },
+            "access_controls": {
+              "type": "string",
+              "description": "Access controls"
+            },
+            "audit_logging": {
+              "type": "boolean",
+              "description": "Audit logging"
+            }
+          },
+          "description": "Security measures"
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Certifications"
+        },
+        "compliance_attestations": {
+          "type": "string",
+          "description": "Compliance attestations"
+        },
+        "penetration_testing": {
+          "type": "object",
+          "properties": {
+            "frequency": {
+              "type": "string",
+              "description": "Frequency"
+            },
+            "customer_access": {
+              "type": "string",
+              "description": "Customer access"
+            }
+          },
+          "description": "Penetration testing"
+        },
+        "security_incident": {
+          "type": "object",
+          "properties": {
+            "notification_hours": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Notification hours"
+            },
+            "notification_content": {
+              "type": "string",
+              "description": "Notification content"
+            },
+            "cooperation": {
+              "type": "string",
+              "description": "Cooperation"
+            }
+          },
+          "description": "Security incident"
+        },
+        "subprocessors": {
+          "type": "object",
+          "properties": {
+            "list_available": {
+              "type": "boolean",
+              "description": "List available"
+            },
+            "notification_of_changes": {
+              "type": "string",
+              "description": "Notification of changes"
+            },
+            "objection_right": {
+              "type": "boolean",
+              "description": "Objection right"
+            }
+          },
+          "description": "Subprocessors"
+        }
+      },
+      "description": "Security compliance"
+    },
+    "data_processing": {
+      "type": "object",
+      "properties": {
+        "dpa_included": {
+          "type": "boolean",
+          "description": "Dpa included"
+        },
+        "gdpr_compliance": {
+          "type": "boolean",
+          "description": "Gdpr compliance"
+        },
+        "ccpa_compliance": {
+          "type": "boolean",
+          "description": "Ccpa compliance"
+        },
+        "controller_processor": {
+          "type": "string",
+          "description": "Controller processor"
+        },
+        "standard_contractual_clauses": {
+          "type": "boolean",
+          "description": "Standard contractual clauses"
+        },
+        "international_transfers": {
+          "type": "string",
+          "description": "International transfers"
+        }
+      },
+      "description": "Data processing"
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "service_ownership": {
+          "type": "string",
+          "description": "Service ownership"
+        },
+        "customer_data_ownership": {
+          "type": "string",
+          "description": "Customer data ownership"
+        },
+        "customizations": {
+          "type": "string",
+          "description": "Customizations"
+        },
+        "feedback": {
+          "type": "string",
+          "description": "Feedback"
+        }
+      },
+      "description": "Intellectual property"
+    },
+    "restrictions": {
+      "type": "object",
+      "properties": {
+        "use_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Use restrictions"
+        },
+        "reverse_engineering": {
+          "type": "string",
+          "description": "Reverse engineering"
+        },
+        "resale": {
+          "type": "string",
+          "description": "Resale"
+        },
+        "benchmarking": {
+          "type": "string",
+          "description": "Benchmarking"
+        },
+        "competitive_use": {
+          "type": "string",
+          "description": "Competitive use"
+        }
+      },
+      "description": "Restrictions"
+    },
+    "warranties": {
+      "type": "object",
+      "properties": {
+        "service_warranty": {
+          "type": "string",
+          "description": "Service warranty"
+        },
+        "malware_warranty": {
+          "type": "string",
+          "description": "Malware warranty"
+        },
+        "compliance_warranty": {
+          "type": "string",
+          "description": "Compliance warranty"
+        },
+        "disclaimers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Disclaimers"
+        }
+      },
+      "description": "Warranties"
+    },
+    "indemnification": {
+      "type": "object",
+      "properties": {
+        "provider_indemnifies": {
+          "type": "object",
+          "properties": {
+            "ip_infringement": {
+              "type": "boolean",
+              "description": "Ip infringement"
+            },
+            "cap": {
+              "type": "string",
+              "description": "Cap"
+            }
+          },
+          "description": "Provider indemnifies"
+        },
+        "customer_indemnifies": {
+          "type": "object",
+          "properties": {
+            "customer_data": {
+              "type": "boolean",
+              "description": "Customer data"
+            },
+            "misuse": {
+              "type": "boolean",
+              "description": "Misuse"
+            }
+          },
+          "description": "Customer indemnifies"
+        }
+      },
+      "description": "Indemnification"
+    },
+    "limitation_of_liability": {
+      "type": "object",
+      "properties": {
+        "cap": {
+          "type": "string",
+          "description": "Cap"
+        },
+        "cap_basis": {
+          "type": "string",
+          "description": "Cap basis"
+        },
+        "consequential_damages": {
+          "type": "string",
+          "description": "Consequential damages"
+        },
+        "uncapped_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Uncapped items"
+        }
+      },
+      "description": "Limitation of liability"
+    },
+    "termination": {
+      "type": "object",
+      "properties": {
+        "termination_for_breach": {
+          "type": "object",
+          "properties": {
+            "cure_period_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Cure period days"
+            },
+            "notice_required": {
+              "type": "string",
+              "description": "Notice required"
+            }
+          },
+          "description": "Termination for breach"
+        },
+        "termination_for_convenience": {
+          "type": "object",
+          "properties": {
+            "permitted": {
+              "type": "boolean",
+              "description": "Permitted"
+            },
+            "notice_days": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Notice days"
+            },
+            "refund": {
+              "type": "string",
+              "description": "Refund"
+            }
+          },
+          "description": "Termination for convenience"
+        },
+        "effect_of_termination": {
+          "type": "object",
+          "properties": {
+            "service_cessation": {
+              "type": "string",
+              "description": "Service cessation"
+            },
+            "data_retrieval_period": {
+              "type": "string",
+              "description": "Data retrieval period"
+            },
+            "survival": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Survival"
+            }
+          },
+          "description": "Effect of termination"
+        }
+      },
+      "description": "Termination"
+    },
+    "general_provisions": {
+      "type": "object",
+      "properties": {
+        "governing_law": {
+          "type": "string",
+          "description": "Governing law"
+        },
+        "dispute_resolution": {
+          "type": "string",
+          "description": "Dispute resolution"
+        },
+        "assignment": {
+          "type": "string",
+          "description": "Assignment"
+        },
+        "entire_agreement": {
+          "type": "boolean",
+          "description": "Entire agreement"
+        },
+        "amendments": {
+          "type": "string",
+          "description": "Amendments"
+        }
+      },
+      "description": "General provisions"
+    },
+    "order_form": {
+      "type": "object",
+      "properties": {
+        "products_ordered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Products ordered"
+        },
+        "quantity": {
+          "type": "string",
+          "description": "Quantity"
+        },
+        "term": {
+          "type": "string",
+          "description": "Term"
+        },
+        "pricing": {
+          "type": "string",
+          "description": "Pricing"
+        },
+        "special_terms": {
+          "type": "string",
+          "description": "Special terms"
+        }
+      },
+      "description": "Order form"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "provider_signed": {
+          "type": "boolean",
+          "description": "Provider signed"
+        },
+        "customer_signed": {
+          "type": "boolean",
+          "description": "Customer signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "services_defined": {
+          "type": "boolean",
+          "description": "Services defined"
+        },
+        "pricing_clear": {
+          "type": "boolean",
+          "description": "Pricing clear"
+        },
+        "data_handling_addressed": {
+          "type": "boolean",
+          "description": "Data handling addressed"
+        },
+        "sla_specified": {
+          "type": "boolean",
+          "description": "Sla specified"
+        },
+        "termination_rights_clear": {
+          "type": "boolean",
+          "description": "Termination rights clear"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

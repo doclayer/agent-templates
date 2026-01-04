@@ -1,0 +1,1 @@
+Japanese passport with non-Latin script and East Asian naming conventions. Tests extraction and handling of passports from diverse international jurisdictions.

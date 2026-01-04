@@ -1,0 +1,617 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vaccination Record Extraction Schema",
+  "description": "Schema for extracted vaccination data from immunization records, vaccine cards, and digital certificates",
+  "type": "object",
+  "required": [
+    "document_type",
+    "patient_info",
+    "vaccinations"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "vaccination_record",
+      "description": "Document type identifier"
+    },
+    "record_type": {
+      "type": "string",
+      "enum": [
+        "cdc_card",
+        "iis_printout",
+        "yellow_card",
+        "eu_dcc",
+        "digital_certificate",
+        "state_record"
+      ],
+      "description": "Type of vaccination record"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the document was generated in ISO 8601 format"
+    },
+    "patient_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "patient_id": {
+          "type": "string",
+          "description": "Patient or medical record number"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F",
+            "O",
+            "U"
+          ],
+          "description": "Gender"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        }
+      },
+      "description": "Patient info"
+    },
+    "vaccinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vaccine_type",
+          "administration_date"
+        ],
+        "properties": {
+          "vaccine_type": {
+            "type": "string",
+            "description": "Category of vaccine (COVID-19, Influenza, Tdap, MMR, etc.)"
+          },
+          "disease_target": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Disease(s) the vaccine protects against"
+          },
+          "vaccine_name": {
+            "type": "string",
+            "description": "Vaccine product name"
+          },
+          "manufacturer": {
+            "type": "string",
+            "description": "Manufacturer"
+          },
+          "lot_number": {
+            "type": "string",
+            "description": "Lot or batch number"
+          },
+          "dose_number": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Dose in series (1, 2, 3, Booster)"
+          },
+          "total_doses_in_series": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Total doses required for series completion"
+          },
+          "administration_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Administration date"
+          },
+          "expiration_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Expiration date"
+          },
+          "site": {
+            "type": "string",
+            "description": "Injection site (left arm, right deltoid, etc.)"
+          },
+          "route": {
+            "type": "string",
+            "enum": [
+              "IM",
+              "SC",
+              "ID",
+              "Oral",
+              "Nasal"
+            ],
+            "description": "Route of administration"
+          },
+          "dose_amount": {
+            "type": "string",
+            "description": "Dose amount"
+          },
+          "dose_unit": {
+            "type": "string",
+            "description": "mL, mcg, etc."
+          },
+          "administering_provider": {
+            "type": "string",
+            "description": "Administering provider"
+          },
+          "administering_facility": {
+            "type": "string",
+            "description": "Administering facility"
+          },
+          "facility_address": {
+            "type": "string",
+            "description": "Facility address"
+          },
+          "ndc": {
+            "type": "string",
+            "description": "National Drug Code"
+          },
+          "cvx_code": {
+            "type": "string",
+            "description": "CVX vaccine code"
+          },
+          "mvx_code": {
+            "type": "string",
+            "description": "MVX manufacturer code"
+          }
+        }
+      },
+      "description": "Vaccinations"
+    },
+    "covid_specific": {
+      "type": "object",
+      "properties": {
+        "is_covid_vaccine": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "vaccine_type": {
+          "type": "string",
+          "enum": [
+            "mRNA",
+            "Viral Vector",
+            "Protein Subunit",
+            "Inactivated"
+          ],
+          "description": "Vaccine type"
+        },
+        "primary_series_complete": {
+          "type": "boolean",
+          "description": "Primary series complete"
+        },
+        "booster_received": {
+          "type": "boolean",
+          "description": "Booster received"
+        },
+        "booster_count": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Booster count"
+        },
+        "bivalent_booster": {
+          "type": "boolean",
+          "description": "Bivalent booster"
+        },
+        "last_dose_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Last dose date"
+        }
+      },
+      "description": "Covid specific"
+    },
+    "childhood_immunizations": {
+      "type": "object",
+      "properties": {
+        "dtap_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Dtap doses"
+        },
+        "polio_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Polio doses"
+        },
+        "mmr_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Mmr doses"
+        },
+        "hib_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Hib doses"
+        },
+        "hepb_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Hepb doses"
+        },
+        "varicella_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Varicella doses"
+        },
+        "pcv_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Pcv doses"
+        },
+        "rotavirus_doses": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Rotavirus doses"
+        }
+      },
+      "description": "Childhood immunizations"
+    },
+    "travel_vaccinations": {
+      "type": "object",
+      "properties": {
+        "yellow_fever": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date"
+            },
+            "certificate_number": {
+              "type": "string",
+              "description": "Certificate number"
+            },
+            "valid_from": {
+              "type": "string",
+              "format": "date",
+              "description": "Valid from"
+            },
+            "valid_until": {
+              "type": "string",
+              "description": "Valid until"
+            }
+          },
+          "description": "Yellow fever"
+        },
+        "typhoid": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "Injectable",
+                "Oral"
+              ],
+              "description": "Type"
+            }
+          },
+          "description": "Typhoid"
+        },
+        "hepatitis_a": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "doses": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Doses"
+            }
+          },
+          "description": "Hepatitis a"
+        },
+        "japanese_encephalitis": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "doses": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Doses"
+            }
+          },
+          "description": "Japanese encephalitis"
+        },
+        "rabies": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "doses": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Doses"
+            },
+            "pre_or_post_exposure": {
+              "type": "string",
+              "enum": [
+                "Pre",
+                "Post"
+              ],
+              "description": "Pre or post exposure"
+            }
+          },
+          "description": "Rabies"
+        },
+        "meningococcal": {
+          "type": "object",
+          "properties": {
+            "received": {
+              "type": "boolean",
+              "description": "Received"
+            },
+            "type": {
+              "type": "string",
+              "description": "Type"
+            }
+          },
+          "description": "Meningococcal"
+        }
+      },
+      "description": "Travel vaccinations"
+    },
+    "eu_dcc_specific": {
+      "type": "object",
+      "properties": {
+        "is_eu_dcc": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "certificate_id": {
+          "type": "string",
+          "description": "Unique certificate identifier (UVCI)"
+        },
+        "issuing_country": {
+          "type": "string",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        "issuing_authority": {
+          "type": "string",
+          "description": "Issuing authority"
+        },
+        "certificate_valid_from": {
+          "type": "string",
+          "format": "date",
+          "description": "Certificate valid from"
+        },
+        "certificate_valid_until": {
+          "type": "string",
+          "format": "date",
+          "description": "Certificate valid until"
+        },
+        "qr_code_present": {
+          "type": "boolean",
+          "description": "Qr code present"
+        },
+        "digital_signature_valid": {
+          "type": "boolean",
+          "description": "Digital signature valid"
+        }
+      },
+      "description": "Eu dcc specific"
+    },
+    "who_yellow_card": {
+      "type": "object",
+      "properties": {
+        "is_yellow_card": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "certificate_number": {
+          "type": "string",
+          "description": "Certificate number"
+        },
+        "issuing_country": {
+          "type": "string",
+          "description": "Issuing country"
+        },
+        "approved_vaccination_center": {
+          "type": "string",
+          "description": "Approved vaccination center"
+        },
+        "official_stamp_present": {
+          "type": "boolean",
+          "description": "Official stamp present"
+        },
+        "signature_present": {
+          "type": "boolean",
+          "description": "Signature present"
+        }
+      },
+      "description": "Who yellow card"
+    },
+    "smart_health_card": {
+      "type": "object",
+      "properties": {
+        "is_shc": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "issuer": {
+          "type": "string",
+          "description": "Issuer"
+        },
+        "issue_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Issue date"
+        },
+        "fhir_bundle_type": {
+          "type": "string",
+          "description": "Fhir bundle type"
+        },
+        "verification_url": {
+          "type": "string",
+          "description": "Verification url"
+        }
+      },
+      "description": "Smart health card"
+    },
+    "administering_organization": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Hospital",
+            "Clinic",
+            "Pharmacy",
+            "Public Health",
+            "School"
+          ],
+          "description": "Type"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "npi": {
+          "type": "string",
+          "description": "Npi"
+        }
+      },
+      "description": "Administering organization"
+    },
+    "next_due": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "vaccine": {
+            "type": "string",
+            "description": "Vaccine"
+          },
+          "due_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Due date"
+          },
+          "notes": {
+            "type": "string",
+            "description": "Notes"
+          }
+        }
+      },
+      "description": "Next due"
+    },
+    "contraindications_exemptions": {
+      "type": "object",
+      "properties": {
+        "medical_exemption": {
+          "type": "boolean",
+          "description": "Medical exemption"
+        },
+        "religious_exemption": {
+          "type": "boolean",
+          "description": "Religious exemption"
+        },
+        "exemption_details": {
+          "type": "string",
+          "description": "Exemption details"
+        },
+        "contraindicated_vaccines": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Contraindicated vaccines"
+        }
+      },
+      "description": "Contraindications exemptions"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "record_appears_authentic": {
+          "type": "boolean",
+          "description": "Record appears authentic"
+        },
+        "lot_numbers_present": {
+          "type": "boolean",
+          "description": "Lot numbers present"
+        },
+        "dates_reasonable": {
+          "type": "boolean",
+          "description": "Dates reasonable"
+        },
+        "provider_info_complete": {
+          "type": "boolean",
+          "description": "Provider info complete"
+        },
+        "series_complete": {
+          "type": "boolean",
+          "description": "Series complete"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+INVOICE #INV-2025-001
+
+Acme Corporation
+
+123 Business St, City, State 12345
+
+
+Bill To: Client Solutions LLC
+
+456 Client Ave, City, State 67890
+
+
+Invoice Date: March 15, 2025
+
+Due Date: April 15, 2025
+
+PO Number: PO-2025-001
+
+
+Services Rendered: Consulting Services
+
+Total Amount: $2,500.00

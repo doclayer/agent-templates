@@ -1,0 +1,447 @@
+SEPARATION AND DISTRIBUTION AGREEMENT
+(Carve-Out and Spin-Off Transaction)
+
+This Separation and Distribution Agreement ("Agreement") is entered into as of September 1, 2025 ("Effective Date"), by and between:
+
+PARENT:
+CONSOLIDATED INDUSTRIAL HOLDINGS, INC.
+A Delaware corporation
+300 Industrial Center Boulevard
+Cleveland, OH 44114
+("Parent" or "CIH")
+
+AND
+
+SPINCO:
+PRECISIONTECH MANUFACTURING, INC.
+A Delaware corporation (to be formed)
+Registered Address: c/o Corporation Trust Company
+1209 Orange Street, Wilmington, DE 19801
+("SpinCo" or "PrecisionTech")
+
+RECITALS
+
+WHEREAS, Parent, through its wholly-owned subsidiary CIH Precision Division, LLC, currently operates a precision manufacturing business that designs, manufactures, and sells high-precision industrial components, aerospace parts, and medical device components (the "Precision Business");
+
+WHEREAS, the Board of Directors of Parent has determined that the long-term interests of Parent and its stockholders will be served by separating the Precision Business from Parent's other businesses and distributing shares of SpinCo to Parent's stockholders;
+
+WHEREAS, Parent intends to effect a tax-free spin-off of the Precision Business by (i) contributing the Precision Business and related assets and liabilities to SpinCo (the "Contribution"), and (ii) distributing all outstanding shares of SpinCo Common Stock to Parent's stockholders on a pro rata basis (the "Distribution");
+
+WHEREAS, the parties intend that the Contribution and Distribution, taken together, qualify as a tax-free reorganization under Sections 355 and 368(a)(1)(D) of the Internal Revenue Code;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agree as follows:
+
+ARTICLE I - DEFINITIONS
+
+1.1 "Action" means any claim, action, suit, proceeding, arbitration, or governmental investigation.
+
+1.2 "Adjusted EBITDA" means earnings before interest, taxes, depreciation, and amortization, adjusted as set forth in Schedule 1.2.
+
+1.3 "Business Day" means any day other than Saturday, Sunday, or a day on which banks in New York City are authorized to close.
+
+1.4 "Contribution" means the transfer of the Precision Business Assets to SpinCo in exchange for SpinCo Common Stock and SpinCo's assumption of Precision Business Liabilities.
+
+1.5 "Distribution" means the distribution of all outstanding SpinCo Common Stock to Parent stockholders on a pro rata basis.
+
+1.6 "Distribution Date" means November 15, 2025, or such other date as Parent determines.
+
+1.7 "Precision Business" means the business conducted by CIH Precision Division, LLC and its subsidiaries, consisting of precision manufacturing operations for aerospace, medical device, and industrial customers.
+
+1.8 "Precision Business Assets" means all assets related to the Precision Business as described in Schedule 1.8.
+
+1.9 "Precision Business Liabilities" means all liabilities related to the Precision Business as described in Schedule 1.9.
+
+1.10 "Record Date" means October 31, 2025, the date for determining Parent stockholders entitled to receive the Distribution.
+
+1.11 "SpinCo Common Stock" means the common stock of SpinCo, par value $0.01 per share.
+
+1.12 "Transition Services" means the services to be provided under the Transition Services Agreement.
+
+ARTICLE II - THE SEPARATION
+
+2.1 Contribution of Assets. Prior to the Distribution, Parent shall contribute, or cause to be contributed, to SpinCo all of Parent's right, title, and interest in and to the Precision Business Assets, including:
+
+(a) Operating Entities:
+    - CIH Precision Division, LLC (Delaware)
+    - Precision Components Corp. (Ohio)
+    - Aero-Precision Ltd. (United Kingdom)
+    - MedTech Precision GmbH (Germany)
+    - Asia Precision Holdings Pte. Ltd. (Singapore)
+
+(b) Real Property:
+    - Cleveland, OH manufacturing facility (500,000 sq. ft., owned)
+    - Portland, OR production center (280,000 sq. ft., owned)
+    - Birmingham, UK facility (120,000 sq. ft., leased)
+    - Munich, Germany facility (85,000 sq. ft., leased)
+    - Singapore facility (65,000 sq. ft., leased)
+
+(c) Intellectual Property:
+    - All patents, patent applications, and invention disclosures related to precision manufacturing processes (listed in Schedule 2.1(c))
+    - Trademarks, including "Precision Components," "AeroParts," and "MedPrecision" marks
+    - Trade secrets and know-how
+    - Software and technology licenses
+    - Domain names including precisiontech.com and related domains
+
+(d) Equipment and Inventory:
+    - All manufacturing equipment, machinery, and tooling
+    - Raw materials, work-in-progress, and finished goods inventory
+    - Fair market value estimated at $180 million
+
+(e) Contracts:
+    - Customer contracts for precision manufacturing services
+    - Supplier agreements
+    - Equipment leases
+    - Joint venture interests
+
+(f) Cash:
+    - SpinCo shall receive $75 million in cash at Contribution
+
+2.2 Assumption of Liabilities. SpinCo shall assume and agree to perform, discharge, and fulfill:
+
+(a) All liabilities arising from the operation of the Precision Business, whether before or after the Separation;
+
+(b) All product liability claims related to products manufactured by the Precision Business;
+
+(c) All environmental liabilities at Precision Business facilities (subject to the Environmental Matters Agreement);
+
+(d) All employee-related liabilities for Precision Business employees;
+
+(e) Debt:
+    - Existing credit facility: $150 million (to be refinanced by SpinCo)
+    - Capital leases: $25 million
+    - Pension obligations: $45 million (underfunded)
+
+2.3 Excluded Assets. The following assets shall be retained by Parent and shall NOT be transferred to SpinCo:
+
+(a) Corporate headquarters and shared services facilities;
+(b) Parent's enterprise ERP and IT systems (subject to Transition Services);
+(c) Cash in excess of $75 million;
+(d) Tax attributes and credits related to the Retained Businesses;
+(e) Insurance policies (to be replaced by SpinCo);
+(f) Any assets primarily used in the Retained Businesses.
+
+2.4 Excluded Liabilities. Parent shall retain:
+
+(a) Liabilities arising solely from the Retained Businesses;
+(b) Corporate overhead and shared services liabilities pre-Separation;
+(c) Tax liabilities related to the Retained Businesses;
+(d) Liabilities under this Agreement and ancillary agreements.
+
+2.5 Transaction Structure. The Separation is structured as:
+
+(a) Contribution: Parent contributes Precision Business Assets to SpinCo in exchange for all outstanding SpinCo Common Stock and SpinCo's assumption of Precision Business Liabilities. This constitutes a Type D reorganization under Section 368(a)(1)(D).
+
+(b) Distribution: Parent distributes all SpinCo Common Stock to Parent stockholders on the Distribution Date. This qualifies as a tax-free distribution under Section 355.
+
+(c) Surviving Entity: SpinCo (PrecisionTech Manufacturing, Inc.) will be an independent publicly traded company following the Distribution.
+
+(d) Effect: Following the Distribution, SpinCo will operate the Precision Business independently, and Parent will continue to operate the Retained Businesses.
+
+ARTICLE III - THE DISTRIBUTION
+
+3.1 Distribution Mechanics. On the Distribution Date:
+
+(a) Parent shall cause its transfer agent to distribute to each holder of Parent Common Stock of record as of the Record Date one (1) share of SpinCo Common Stock for every four (4) shares of Parent Common Stock held (the "Distribution Ratio");
+
+(b) No fractional shares shall be issued; fractional interests shall be aggregated and sold, with net proceeds distributed to entitled stockholders;
+
+(c) The distribution shall be effected through the facilities of DTC by book-entry transfer.
+
+3.2 Distribution Ratio. The Distribution Ratio of 1:4 (one SpinCo share for every four Parent shares) is based on the relative equity values of the Precision Business and Parent's Retained Businesses, as determined by independent valuation.
+
+3.3 SpinCo Capitalization. Following the Distribution:
+
+(a) Authorized Shares: 200,000,000 shares of SpinCo Common Stock; 10,000,000 shares of Preferred Stock
+(b) Outstanding Shares: Approximately 50,000,000 shares of SpinCo Common Stock (based on 200,000,000 Parent shares outstanding)
+(c) Par Value: $0.01 per share
+(d) No preferred stock shall be outstanding
+
+3.4 Stock Exchange Listing. SpinCo Common Stock shall be listed for trading on the New York Stock Exchange under the symbol "PTEC," effective as of the Distribution Date.
+
+3.5 Conditions to Distribution. The Distribution is subject to:
+
+(a) Parent Board approval of final Distribution terms;
+(b) SEC declaration of effectiveness of SpinCo's Form 10 registration statement;
+(c) Receipt of IRS private letter ruling or tax opinion confirming tax-free treatment;
+(d) NYSE approval of SpinCo listing;
+(e) No injunction or order prohibiting the Distribution;
+(f) Execution of all ancillary agreements;
+(g) Completion of refinancing of SpinCo debt;
+(h) No material adverse change in the Precision Business.
+
+ARTICLE IV - CONSIDERATION
+
+4.1 No Cash Consideration. The Distribution is a pro rata distribution to Parent stockholders. No cash consideration is paid to Parent stockholders.
+
+4.2 Per Share Consideration. Each Parent stockholder receives:
+
+(a) SpinCo Common Stock: 0.25 shares of SpinCo Common Stock for each share of Parent Common Stock held as of the Record Date
+(b) Cash for Fractional Shares: Cash in lieu of fractional shares
+
+4.3 Consideration Type. The Distribution is an all-stock, tax-free spin-off. No election for cash is available.
+
+4.4 Stock Consideration Details.
+(a) Exchange Ratio: Fixed at 1:4 (one SpinCo share for four Parent shares)
+(b) Fixed vs. Floating: Fixed
+(c) Collar: Not applicable
+
+4.5 Earnout Provisions.
+
+(a) Applicable: Yes - CVR issued to SpinCo stockholders
+
+(b) Contingent Value Right (CVR): Each SpinCo share shall have attached a CVR entitling the holder to receive additional cash consideration if SpinCo achieves certain performance milestones within twenty-four (24) months following the Distribution:
+
+(c) Structure:
+    - Milestone 1: If SpinCo Adjusted EBITDA for fiscal year 2026 exceeds $150 million, CVR holders receive $1.00 per CVR
+    - Milestone 2: If SpinCo Adjusted EBITDA for fiscal year 2027 exceeds $175 million, CVR holders receive an additional $1.50 per CVR
+    - Maximum CVR Payment: $2.50 per CVR
+
+(d) CVR Term: 24 months from Distribution Date
+(e) Funded by SpinCo, not Parent
+(f) CVRs are non-transferable except with underlying SpinCo shares
+
+4.6 Purchase Price Adjustments.
+
+(a) Working Capital Adjustment: Yes
+    - Target Net Working Capital: $85 million
+    - Mechanism: If Closing Net Working Capital differs from Target by more than $5 million, adjustment paid dollar-for-dollar
+    - Determination: Within 90 days post-Distribution via specified procedures
+
+(b) Net Debt Adjustment: Yes
+    - Target Net Debt: $175 million
+    - Cash transfer adjusted to achieve Target Net Debt at Distribution
+
+(c) Calculation: Per methodology in Schedule 4.6
+
+ARTICLE V - TREATMENT OF SECURITIES
+
+5.1 Parent Common Stock. Parent Common Stock remains outstanding and unaffected, except that Parent's market capitalization will decrease by the value of the distributed Precision Business.
+
+5.2 Parent Preferred Stock. None outstanding.
+
+5.3 Parent Stock Options and Awards. Parent equity awards shall be adjusted to preserve economic value:
+
+(a) Options and SARs: Exercise price and number of shares adjusted using the pre/post Distribution stock price ratio
+(b) Restricted Stock: Holders receive additional shares to reflect Distribution value
+(c) RSUs: Converted into RSUs of both Parent and SpinCo in proportion to relative equity values
+
+5.4 SpinCo Equity Plan. SpinCo shall adopt a new equity incentive plan with a share reserve of 5,000,000 shares for grants to SpinCo employees.
+
+5.5 Employee Stock Purchase Plans. Parent ESPP shall continue for Parent employees. SpinCo shall establish a new ESPP for SpinCo employees.
+
+ARTICLE VI - REPRESENTATIONS AND WARRANTIES
+
+6.1 Parent Representations. Parent represents and warrants:
+
+(a) Organization: Parent and each subsidiary is duly organized and in good standing;
+(b) Authority: Parent has authority to execute and perform this Agreement;
+(c) No Conflicts: This Agreement does not conflict with organizational documents or material contracts;
+(d) Precision Business: Parent has good title to Precision Business Assets, free of liens except as disclosed;
+(e) Financial Statements: The carved-out financial statements of the Precision Business fairly present its financial condition;
+(f) No Undisclosed Liabilities: No material undisclosed liabilities except as reflected in financial statements;
+(g) Intellectual Property: Precision Business owns or has rights to all IP necessary for operations;
+(h) Compliance: Precision Business is in material compliance with applicable laws;
+(i) Material Contracts: All material contracts are valid and in full force;
+(j) Litigation: No material pending or threatened litigation affecting the Precision Business;
+(k) Environmental: No material environmental violations or liabilities not disclosed;
+(l) Employees: Employee lists are complete and accurate; no material labor disputes;
+(m) Tax Matters: All tax returns have been filed and taxes paid.
+
+6.2 SpinCo Representations. SpinCo represents and warrants:
+
+(a) Organization: SpinCo is duly organized under Delaware law;
+(b) Authority: SpinCo has authority to execute and perform this Agreement;
+(c) Capitalization: SpinCo capitalization is as set forth herein;
+(d) SEC Filings: SpinCo's Form 10 and other SEC filings are accurate and complete.
+
+6.3 Survival. Representations and warranties survive the Distribution for eighteen (18) months, except fundamental representations (organization, authority, capitalization) which survive indefinitely.
+
+6.4 Disclosure Schedules. Parent has delivered disclosure schedules setting forth exceptions to representations and warranties.
+
+ARTICLE VII - COVENANTS
+
+7.1 Pre-Distribution Conduct of Business. From the Effective Date until the Distribution:
+
+(a) Parent shall operate the Precision Business in ordinary course;
+(b) No material acquisitions or dispositions;
+(c) No material contracts entered into outside ordinary course;
+(d) Preserve customer and supplier relationships;
+(e) No changes to employee compensation outside ordinary course.
+
+7.2 No-Shop/Go-Shop. Not applicable (this is a spin-off, not a sale).
+
+7.3 Employee Matters.
+
+(a) Transfer: Approximately 2,800 employees will transfer to SpinCo
+(b) Comparable Benefits: SpinCo shall provide compensation and benefits substantially comparable to Parent's programs for 12 months
+(c) Service Credit: Full credit for prior service with Parent
+(d) Severance: SpinCo responsible for severance for SpinCo employees post-Distribution
+
+7.4 Transition Services. Parent shall provide SpinCo with administrative, IT, financial, HR, and other services under the Transition Services Agreement for up to 24 months following the Distribution, at cost plus 5% markup.
+
+7.5 Access to Information. Each party shall provide reasonable access to records and information related to the other's business for regulatory, litigation, tax, and operational purposes.
+
+ARTICLE VIII - CONDITIONS TO DISTRIBUTION
+
+8.1 Mutual Conditions.
+
+(a) No court order or injunction prohibiting Distribution;
+(b) SEC effectiveness of SpinCo Form 10;
+(c) NYSE listing approval;
+(d) IRS private letter ruling or tax opinion confirming Section 355 qualification;
+(e) Execution of all ancillary agreements (TSA, TMA, EMA, IP Agreement);
+(f) SpinCo debt refinancing completed.
+
+8.2 Parent Conditions.
+
+(a) Parent Board final approval;
+(b) No material adverse change in Precision Business;
+(c) Receipt of solvency opinion for both Parent and SpinCo post-Distribution;
+(d) Separation of shared IT systems substantially complete.
+
+8.3 Regulatory Approvals.
+
+(a) HSR Act: Not applicable (Distribution exempt from HSR);
+(b) Other Antitrust: Not required;
+(c) CFIUS: No, not applicable;
+(d) Industry-Specific: No material industry-specific approvals required.
+
+8.4 Stockholder Approval.
+
+(a) Parent Stockholder Approval: No (Distribution authorized by Board; no stockholder vote required under Delaware law for spin-off);
+(b) SpinCo Stockholder Approval: No (SpinCo is wholly-owned subsidiary at time of Contribution);
+(c) Advisory Vote: Parent may conduct non-binding advisory vote on Distribution.
+
+8.5 Financing Condition. SpinCo must complete refinancing of credit facility and establish independent financing arrangements.
+
+8.6 MAC Out. Parent may cancel Distribution if Material Adverse Change occurs in Precision Business.
+
+ARTICLE IX - TERMINATION
+
+9.1 Termination Rights. This Agreement may be terminated:
+
+(a) By mutual written consent of Parent and SpinCo Boards;
+(b) By Parent in its sole discretion at any time prior to Distribution (the "Parent Termination Right");
+(c) By Parent if any condition to Distribution cannot reasonably be satisfied by the outside date;
+(d) Automatically if Distribution has not occurred by March 31, 2026 (the "Outside Date").
+
+9.2 Termination Fees.
+
+(a) Target Break-Up Fee: Not applicable (Parent owns SpinCo);
+(b) Acquirer Reverse Break-Up Fee: Not applicable;
+(c) No termination fees payable in connection with spin-off structure.
+
+9.3 Effect of Termination. If terminated:
+
+(a) This Agreement becomes void except for confidentiality obligations;
+(b) Precision Business remains part of Parent;
+(c) SpinCo shall be dissolved if formed;
+(d) Each party bears its own costs and expenses.
+
+9.4 Specific Performance. Each party is entitled to specific performance to enforce this Agreement.
+
+ARTICLE X - TAX MATTERS
+
+10.1 Tax-Free Qualification. The parties intend that:
+
+(a) The Contribution qualifies as a reorganization under Section 368(a)(1)(D);
+(b) The Distribution qualifies for tax-free treatment under Section 355;
+(c) Parent and SpinCo shall take all actions necessary to preserve tax-free treatment.
+
+10.2 Tax Matters Agreement. The parties shall enter into a Tax Matters Agreement allocating responsibility for taxes and providing procedures for tax-related matters.
+
+10.3 Protective Representations. SpinCo represents that it will:
+
+(a) Continue the active conduct of the Precision Business for 2 years post-Distribution;
+(b) Not undergo a change of control inconsistent with Section 355(e);
+(c) Not take any action that would jeopardize tax-free treatment.
+
+10.4 Indemnification for Tax Losses. If the Distribution fails to qualify for tax-free treatment due to a party's breach of this Agreement or the Tax Matters Agreement, the breaching party shall indemnify the other for all resulting taxes, penalties, and interest.
+
+ARTICLE XI - CLOSING
+
+11.1 Closing Date. The Distribution shall occur on November 15, 2025, or such other date as Parent determines.
+
+11.2 Outside Date. If Distribution has not occurred by March 31, 2026, either party may terminate.
+
+11.3 Extension Rights. Parent may extend the Outside Date by up to 90 days if the only unsatisfied condition relates to regulatory approvals or SEC effectiveness.
+
+ARTICLE XII - INDEMNIFICATION
+
+12.1 Survival Period.
+(a) General representations: 18 months post-Distribution;
+(b) Fundamental representations: Indefinite;
+(c) Tax matters: Until expiration of statute of limitations plus 60 days;
+(d) Environmental matters: 7 years.
+
+12.2 SpinCo Indemnification. SpinCo shall indemnify Parent for all losses arising from:
+(a) Precision Business Liabilities;
+(b) Breach of SpinCo's representations, warranties, or covenants;
+(c) Operation of the Precision Business post-Distribution.
+
+12.3 Parent Indemnification. Parent shall indemnify SpinCo for all losses arising from:
+(a) Retained Business Liabilities;
+(b) Breach of Parent's representations, warranties, or covenants;
+(c) Pre-Distribution shared services liabilities retained by Parent.
+
+12.4 Indemnification Cap.
+(a) General cap: $100 million (approximately 10% of Precision Business equity value);
+(b) Fundamental representations and fraud: No cap.
+
+12.5 Basket/Deductible.
+(a) Per-claim threshold: $500,000;
+(b) Aggregate deductible: $10 million;
+(c) First dollar recovery above deductible.
+
+12.6 Escrow. Not applicable (no escrow; SpinCo is independent company).
+
+12.7 R&W Insurance. Parent has obtained R&W insurance with $50 million coverage.
+
+ARTICLE XIII - GENERAL PROVISIONS
+
+13.1 Governing Law. Delaware law.
+
+13.2 Dispute Resolution. Litigation in Delaware Court of Chancery.
+
+13.3 Amendment. Written consent of both parties required.
+
+13.4 Assignment. No assignment without consent, except Parent may assign to any wholly-owned subsidiary.
+
+13.5 Confidentiality. Confidential information protected for 5 years following Distribution.
+
+13.6 Entire Agreement. This Agreement and ancillary agreements constitute the entire agreement.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+CONSOLIDATED INDUSTRIAL HOLDINGS, INC.
+
+By: _________________________________
+Name: Robert Henderson
+Title: Chairman and Chief Executive Officer
+Date: September 1, 2025
+
+PRECISIONTECH MANUFACTURING, INC.
+
+By: _________________________________
+Name: Jennifer Clarke
+Title: President and Chief Executive Officer (Designate)
+Date: September 1, 2025
+
+
+SCHEDULE 1.2 - ADJUSTED EBITDA DEFINITION
+[Detailed calculation methodology]
+
+SCHEDULE 1.8 - PRECISION BUSINESS ASSETS
+[Comprehensive asset list]
+
+SCHEDULE 1.9 - PRECISION BUSINESS LIABILITIES
+[Comprehensive liability list]
+
+SCHEDULE 2.1(c) - INTELLECTUAL PROPERTY
+[Patent and trademark list]
+
+SCHEDULE 4.6 - ADJUSTMENT METHODOLOGY
+[Working capital and net debt calculation procedures]
+
+SCHEDULE 6.1 - DISCLOSURE SCHEDULES
+[Exceptions to representations]

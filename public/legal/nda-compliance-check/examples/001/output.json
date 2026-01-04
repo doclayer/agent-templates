@@ -1,0 +1,66 @@
+{
+  "document_type": "nda",
+  "parties": [
+    "TechVision Solutions, Inc.",
+    "Global Consulting Partners LLC"
+  ],
+  "party_types": [
+    "Disclosing Party",
+    "Receiving Party"
+  ],
+  "effective_date": "2024-01-15",
+  "confidential_info": [
+    "Technical data, trade secrets, and know-how",
+    "Software source code and algorithms",
+    "Business plans, financial information, and projections",
+    "Customer lists and customer data",
+    "Product roadmaps and development plans",
+    "Marketing strategies and pricing information"
+  ],
+  "marking_requirement": true,
+  "marking_details": "Must be marked as CONFIDENTIAL or, if oral, confirmed in writing within 30 days",
+  "exclusions": [
+    "Publicly available information",
+    "Prior possession",
+    "Third party disclosure without restriction",
+    "Independent development",
+    "Legal disclosure with notice"
+  ],
+  "term": "3 years",
+  "survival_period": "2 years post-termination",
+  "return_obligation": "Return or destroy all Confidential Information with written certification",
+  "remedies": [
+    "Injunctive relief",
+    "Monetary damages",
+    "Other remedies at law or equity"
+  ],
+  "governing_law": "Delaware",
+  "compliance_status": {
+    "overall": "pass",
+    "term_compliant": true,
+    "survival_compliant": true,
+    "exclusions_compliant": true,
+    "return_obligation_compliant": true,
+    "remedies_compliant": true,
+    "definition_compliant": true
+  },
+  "risk_assessment": "low",
+  "findings": [
+    {
+      "category": "positive",
+      "description": "Standard exclusions properly defined in Section 2",
+      "clause_reference": "Section 2"
+    },
+    {
+      "category": "positive",
+      "description": "Clear return/destruction obligation with certification requirement",
+      "clause_reference": "Section 5"
+    },
+    {
+      "category": "positive",
+      "description": "Injunctive relief provision included",
+      "clause_reference": "Section 6"
+    }
+  ],
+  "recommendations": []
+}

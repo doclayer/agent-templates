@@ -1,0 +1,55 @@
+Form W-2 Wage and Tax Statement                              2024
+                                                            Copy B
+                                                            To Be Filed With
+                                                            Employee's FEDERAL
+                                                            Tax Return
+
+a  Employee's social security number: 987-65-4321
+
+b  Employer identification number (EIN): 13-9876543
+
+c  Employer's name, address, and ZIP code:
+   GLOBAL FINANCIAL SERVICES INC
+   388 GREENWICH STREET, FLOOR 45
+   NEW YORK, NY 10013
+
+d  Control number: GFS-2024-12847
+
+e  Employee's first name and initial: ELIZABETH A
+   Last name: WONG
+   Suff.: JR
+
+f  Employee's address and ZIP code:
+   156 EAST 78TH STREET
+   NEW YORK, NY 10075
+
+1  Wages, tips, other compensation ............... $245,000.00
+2  Federal income tax withheld ................... $58,750.00
+3  Social security wages ......................... $168,600.00
+4  Social security tax withheld .................. $10,453.20
+5  Medicare wages and tips ....................... $245,000.00
+6  Medicare tax withheld ......................... $4,057.50
+7  Social security tips ..........................
+8  Allocated tips ................................
+9
+10 Dependent care benefits ....................... $5,000.00
+11 Nonqualified plans ............................
+
+12a Code: D     Amount: $23,000.00
+12b Code: W     Amount: $3,850.00
+12c Code: DD    Amount: $18,500.00
+12d Code: AA    Amount: $7,500.00
+
+13 [X] Retirement plan    [ ] Statutory employee    [ ] Third-party sick pay
+
+14 Other:
+   RSU VESTING                                       $45,000.00
+   TRANSIT BENEFIT                                   $3,180.00
+
+15 State    Employer's state ID no.    16 State wages    17 State income tax
+   NY       13-9876543                 $245,000.00       $17,640.00
+
+18 Local wages, tips, etc.    19 Local income tax    20 Locality name
+   $245,000.00                $8,820.00              NEW YORK CITY
+
+Form W-2                       www.irs.gov/FormW2        Department of the Treasury - IRS

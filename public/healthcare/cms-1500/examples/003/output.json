@@ -1,0 +1,330 @@
+{
+  "document_type": "cms_1500",
+  "form_version": "02/12",
+  "claim_type": "Corrected",
+
+  "carrier_info": {
+    "box_1": "Medicare",
+    "payer_name": "Medicare Part B",
+    "payer_address": "P.O. Box 660044, Dallas, TX 75266-0044",
+    "payer_id": "00882"
+  },
+
+  "secondary_payer": {
+    "payer_name": "TRICARE For Life",
+    "payer_address": "P.O. Box 7890, Madison, WI 53707-7890",
+    "payer_id": "99726",
+    "coordination_note": "TRICARE For Life is secondary to Medicare"
+  },
+
+  "insured_info": {
+    "box_1a_id": "1AB2-CD3-EF45",
+    "box_1a_id_type": "MBI",
+    "box_4_name": "HERNANDEZ-RODRIGUEZ, MARIA ELENA",
+    "box_7_address": {
+      "street": "4521 Veteran's Memorial Drive, Apt 12B",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79901",
+      "phone": "(915) 555-[ILLEGIBLE]"
+    },
+    "box_11_group": "N/A",
+    "box_11a_dob": "1943-07-22",
+    "box_11a_sex": "F",
+    "box_11b_other_claim_id": "2024123456789012",
+    "box_11c_plan_name": "Medicare Part B",
+    "box_11d_other_insurance": "Yes"
+  },
+
+  "patient_info": {
+    "box_2_name": "HERNANDEZ-RODRIGUEZ, MARIA ELENA",
+    "box_3_dob": "1943-07-22",
+    "box_3_sex": "F",
+    "box_5_address": {
+      "street": "4521 Veteran's Memorial Drive, Apt 12B",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79901",
+      "phone": "(915) 555-[ILLEGIBLE]"
+    },
+    "box_6_relationship": "Self",
+    "box_8_reserved": "",
+    "box_10a_employment_related": "No",
+    "box_10b_auto_accident": "No",
+    "box_10b_state": "",
+    "box_10c_other_accident": "Yes"
+  },
+
+  "other_insurance": {
+    "box_9_other_insured_name": "N/A - TRICARE For Life is Secondary",
+    "box_9a_other_policy": "[USES MEDICARE MBI]",
+    "box_9b_reserved": "",
+    "box_9c_reserved": "",
+    "box_9d_other_plan": "TRICARE For Life"
+  },
+
+  "condition_info": {
+    "box_10d_claim_codes": "W18.30XA",
+    "box_14_date_of_illness": "2024-11-15",
+    "box_14_qualifier": "431",
+    "box_15_other_date": "",
+    "box_15_qualifier": "",
+    "box_16_dates_unable_work": {
+      "from": "",
+      "to": "",
+      "note": "Patient is retired"
+    },
+    "box_18_hospitalization_dates": {
+      "from": "2024-11-15",
+      "to": "2024-11-18",
+      "note": "Observation status - not admitted"
+    },
+    "accident_type": "Fall at home"
+  },
+
+  "referring_provider": {
+    "box_17_name": "MARTINEZ, CARLOS J MD",
+    "box_17_qualifier": null,
+    "box_17a_other_id": "[ILLEGIBLE - APPEARS SMUDGED]",
+    "box_17b_npi": "9988776655"
+  },
+
+  "diagnosis_codes": {
+    "box_21_icd_indicator": "0",
+    "diagnosis_a": "S72.001A",
+    "diagnosis_b": "S72.002A",
+    "diagnosis_c": "W18.30XA",
+    "diagnosis_d": "M81.0",
+    "diagnosis_e": "Z87.39",
+    "diagnosis_f": "E11.65",
+    "diagnosis_g": "I10",
+    "diagnosis_h": "G89.29",
+    "diagnosis_i": "Z79.4",
+    "diagnosis_j": "",
+    "diagnosis_k": "",
+    "diagnosis_l": "",
+    "diagnosis_notes": {
+      "A": "Right femoral neck fracture",
+      "B": "Left femoral neck fracture (BILATERAL)",
+      "C": "Fall mechanism",
+      "D": "Osteoporosis",
+      "E": "History of falls",
+      "F": "Diabetes mellitus with complications",
+      "G": "Hypertension",
+      "H": "Chronic pain",
+      "I": "Long-term insulin use"
+    },
+    "correction_note": "Corrected DX order - A is now primary (was incorrectly B on original)"
+  },
+
+  "service_lines": [
+    {
+      "line_number": 1,
+      "box_24a_dos": {
+        "from": "2024-11-15",
+        "to": "2024-11-15"
+      },
+      "box_24b_pos": "23",
+      "box_24c_emg": "Y",
+      "box_24d_cpt_hcpcs": "99284",
+      "box_24d_modifiers": ["25"],
+      "box_24e_diagnosis_pointer": "ABCDG",
+      "box_24f_charges": "485.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1234567890",
+      "box_24j_other_id": "",
+      "description": "ER E/M - High Severity"
+    },
+    {
+      "line_number": 2,
+      "box_24a_dos": {
+        "from": "2024-11-15",
+        "to": "2024-11-15"
+      },
+      "box_24b_pos": "23",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "71046",
+      "box_24d_modifiers": ["26"],
+      "box_24e_diagnosis_pointer": "AD",
+      "box_24f_charges": "125.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1234567890",
+      "box_24j_other_id": "",
+      "description": "Chest X-ray, 2 view - Professional Component"
+    },
+    {
+      "line_number": 3,
+      "box_24a_dos": {
+        "from": "2024-11-15",
+        "to": "2024-11-15"
+      },
+      "box_24b_pos": "23",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "73502",
+      "box_24d_modifiers": ["26"],
+      "box_24e_diagnosis_pointer": "AB",
+      "box_24f_charges": "185.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1234567890",
+      "box_24j_other_id": "",
+      "description": "Hip X-ray 2-3 views RT - Professional"
+    },
+    {
+      "line_number": 4,
+      "box_24a_dos": {
+        "from": "2024-11-15",
+        "to": "2024-11-15"
+      },
+      "box_24b_pos": "23",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "73502",
+      "box_24d_modifiers": ["26", "50"],
+      "box_24e_diagnosis_pointer": "AB",
+      "box_24f_charges": "185.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "1234567890",
+      "box_24j_other_id": "",
+      "description": "Hip X-ray 2-3 views LT - Bilateral modifier"
+    },
+    {
+      "line_number": 5,
+      "box_24a_dos": {
+        "from": "2024-11-16",
+        "to": "2024-11-16"
+      },
+      "box_24b_pos": "24",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "27236",
+      "box_24d_modifiers": ["RT", "51"],
+      "box_24e_diagnosis_pointer": "AB",
+      "box_24f_charges": "8450.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "2345678901",
+      "box_24j_other_id": "",
+      "description": "ORIF Femoral Neck RT - Primary Surgeon"
+    },
+    {
+      "line_number": 6,
+      "box_24a_dos": {
+        "from": "2024-11-16",
+        "to": "2024-11-16"
+      },
+      "box_24b_pos": "24",
+      "box_24c_emg": "",
+      "box_24d_cpt_hcpcs": "27236",
+      "box_24d_modifiers": ["LT", "51", "59"],
+      "box_24e_diagnosis_pointer": "AB",
+      "box_24f_charges": "6760.00",
+      "box_24g_units": "1",
+      "box_24h_epsdt": "",
+      "box_24i_id_qualifier": "",
+      "box_24j_rendering_npi": "2345678901",
+      "box_24j_other_id": "",
+      "description": "ORIF Femoral Neck LT - Reduced fee bilateral - Distinct"
+    }
+  ],
+
+  "billing_info": {
+    "box_25_federal_tax_id": "74-XXXXXXX",
+    "box_25_ssn_ein": "EIN",
+    "box_26_patient_account": "MRH-2024-BIL-0892",
+    "box_27_accept_assignment": "Yes",
+    "box_28_total_charge": "16190.00",
+    "box_29_amount_paid": "0.00",
+    "box_30_reserved": "",
+    "box_31_signature": "[Electronic Signature on File] / 12/05/2024"
+  },
+
+  "facility_info": {
+    "box_32_service_facility": [
+      {
+        "lines": "1-4",
+        "name": "El Paso Regional Medical Center - ED",
+        "address": "2001 Healthcare Parkway, El Paso, TX 79902",
+        "npi": "3456789012",
+        "other_id": ""
+      },
+      {
+        "lines": "5-6",
+        "name": "El Paso Regional Medical Center - ASC",
+        "address": "2001 Healthcare Parkway, Surgical Pavilion, El Paso, TX 79902",
+        "npi": "4567890123",
+        "other_id": ""
+      }
+    ]
+  },
+
+  "billing_provider": {
+    "box_33_name": "West Texas Orthopedic Associates, PLLC",
+    "box_33_address": {
+      "street": "1500 Medical Arts Drive, Suite 300",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79902",
+      "phone": "(915) 555-7400"
+    },
+    "box_33a_npi": "5678901234",
+    "box_33b_other_id": "TX-ORTHO-0025"
+  },
+
+  "prior_authorization": {
+    "box_23_prior_auth": "PA-2024-ELP-78901"
+  },
+
+  "additional_claim_info": {
+    "box_19_additional_info": "CORRECTED: ORIGINAL DENIED - INCORRECT DX ORDER. PRIOR AUTH: PA-2024-ELP-78901",
+    "box_20_outside_lab": "Yes",
+    "box_20_charges": "485.00",
+    "box_22_resubmission": {
+      "code": "7",
+      "code_meaning": "Corrected Claim",
+      "original_ref": "2024123456789012"
+    }
+  },
+
+  "calculated_fields": {
+    "total_line_charges": "16190.00",
+    "line_count": 6,
+    "diagnosis_count": 9,
+    "multiple_providers": true,
+    "multiple_facilities": true,
+    "bilateral_procedures": true
+  },
+
+  "data_quality_issues": {
+    "illegible_fields": [
+      "Patient phone number - partially illegible",
+      "Box 17a - appears smudged, illegible"
+    ],
+    "verification_note": "Some fields illegible on original document - verified via phone"
+  },
+
+  "attachments": {
+    "op_report": true,
+    "er_records": true,
+    "prior_auth_letter": true,
+    "corrected_claim_explanation": true
+  },
+
+  "validation": {
+    "required_fields_present": true,
+    "npi_format_valid": true,
+    "icd_codes_valid": true,
+    "cpt_codes_valid": true,
+    "pos_codes_valid": true,
+    "charges_match_total": true,
+    "dates_logical": true,
+    "is_corrected_claim": true,
+    "has_illegible_fields": true
+  }
+}

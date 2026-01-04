@@ -1,0 +1,246 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.bank-statement
+  displayName: Bank Statement Extractor
+  version: 1.0.0
+  description: 'Extract account information, transactions, and balances from bank statements for mortgage underwriting, asset verification, and cash flow analysis.'
+  tags:
+  - lending
+  - mortgage
+  - bank-statement
+  - assets
+  - verification
+  - underwriting
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract bank statement data for mortgage underwriting and asset verification.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BANK STATEMENT ANALYSIS FOR MORTGAGE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Key underwriting uses:
+    - Asset verification (down payment, closing costs, reserves)
+    - Income verification (deposits for self-employed)
+    - Cash flow analysis
+    - Large deposit identification (source required if > 50% of income)
+    - NSF/overdraft pattern analysis
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "bank_statement",
+      "statement_period": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD"
+      },
+
+      "bank_info": {
+        "bank_name": "Bank name",
+        "branch": "Branch name/number",
+        "address": "Bank address",
+        "phone": "Customer service phone",
+        "routing_number": "Routing number"
+      },
+
+      "account_holder": {
+        "name": "Account holder name(s)",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        }
+      },
+
+      "account_info": {
+        "account_number": "XXXX-NNNN (masked)",
+        "account_number_last_4": "Last 4 digits",
+        "account_type": "checking/savings/money_market/cd",
+        "ownership_type": "individual/joint/business/trust"
+      },
+
+      "balances": {
+        "beginning_balance": "Opening balance",
+        "ending_balance": "Closing balance",
+        "average_balance": "Average daily balance",
+        "lowest_balance": "Lowest balance during period",
+        "available_balance": "Available balance if shown"
+      },
+
+      "summary": {
+        "total_deposits": "Sum of all deposits",
+        "deposit_count": "Number of deposits",
+        "total_withdrawals": "Sum of all withdrawals",
+        "withdrawal_count": "Number of withdrawals",
+        "total_fees": "Total fees charged",
+        "interest_earned": "Interest earned"
+      },
+
+      "deposits": [
+        {
+          "date": "YYYY-MM-DD",
+          "description": "Transaction description",
+          "amount": "Deposit amount",
+          "type": "direct_deposit/transfer/cash/check/wire/ach",
+          "source_identified": "Source if identifiable",
+          "large_deposit": true/false
+        }
+      ],
+
+      "withdrawals": [
+        {
+          "date": "YYYY-MM-DD",
+          "description": "Transaction description",
+          "amount": "Withdrawal amount",
+          "type": "check/debit/atm/transfer/ach/wire",
+          "check_number": "Check number if applicable"
+        }
+      },
+
+      "recurring_transactions": {
+        "deposits": [
+          {
+            "description": "Recurring deposit description",
+            "typical_amount": "Typical amount",
+            "frequency": "weekly/biweekly/monthly",
+            "source_type": "payroll/pension/social_security/rental/other"
+          }
+        ],
+        "withdrawals": [
+          {
+            "description": "Recurring payment",
+            "typical_amount": "Amount",
+            "frequency": "Frequency",
+            "payment_type": "mortgage/rent/auto/insurance/utility"
+          }
+        ]
+      },
+
+      "large_deposits": [
+        {
+          "date": "YYYY-MM-DD",
+          "amount": "Amount",
+          "description": "Description",
+          "source_verification_needed": true/false,
+          "potential_source": "Gift/sale/bonus/transfer/other"
+        }
+      ],
+
+      "nsf_overdrafts": {
+        "count": "Number of NSF/overdrafts",
+        "total_fees": "Total NSF fees",
+        "dates": ["List of dates"],
+        "pattern": "none/occasional/frequent"
+      },
+
+      "income_analysis": {
+        "identifiable_income_deposits": "Total identifiable income",
+        "average_monthly_deposits": "Average monthly deposit total",
+        "primary_income_source": "Main income source identified",
+        "secondary_income_sources": ["Other income sources"]
+      },
+
+      "asset_verification": {
+        "qualifying_balance": "Balance for underwriting",
+        "seasoned": true/false,
+        "seasoning_months": "Months assets in account",
+        "large_deposits_requiring_source": "Sum requiring documentation"
+      },
+
+      "validation": {
+        "statement_authentic": true/false,
+        "all_pages_present": true/false,
+        "account_holder_matches_borrower": true/false,
+        "balances_reconcile": true/false,
+        "dates_consecutive": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LARGE DEPOSIT ANALYSIS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Large deposits requiring source documentation:
+    - Fannie Mae: > 50% of total monthly qualifying income
+    - Freddie Mac: > 50% of monthly income
+    - FHA: Cumulative deposits > 1% of sale price
+
+    Acceptable sources:
+    - Tax refund (with return or transcript)
+    - Gift (with gift letter and donor's ability)
+    - Sale of asset (with bill of sale)
+    - Bonus/commission (with employer verification)
+    - Transfer from own account (with paper trail)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    NSF/OVERDRAFT ANALYSIS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Underwriting considerations:
+    - Occasional NSF may be acceptable with explanation
+    - Pattern of NSF indicates cash management issues
+    - May require reserves documentation
+    - Could affect loan approval
+
+  tools:
+  - name: langextract_tool
+    description: Extract bank statement data for lending
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - bank_statement_analysis
+  - asset_verification
+  - cash_flow_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

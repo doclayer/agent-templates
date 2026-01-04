@@ -1,0 +1,138 @@
+1099-MISC                                  2024
+Miscellaneous Information                 Copy B
+                                          For Recipient
+
+PAYER'S name, street address, city, state, and ZIP code:
+GLOBALTECH INNOVATIONS INC.
+500 CORPORATE HEADQUARTERS DRIVE
+PALO ALTO, CA 94301
+
+PAYER'S federal identification number: 94-3456789
+
+PAYER'S telephone number: (650) 555-9000
+
+RECIPIENT'S identification number: 000-00-8765
+
+RECIPIENT'S name:
+DR. MARGARET CHEN, ESQ.
+
+Street address (including apt. no.):
+Chen & Associates Patent Law
+2500 SAND HILL ROAD, SUITE 400
+
+City or town, state or province, country, and ZIP or foreign postal code:
+MENLO PARK, CA 94025
+
+Account number: GTI-ROYALTY-2024-8765
+
+1  Rents ...................................................... $0.00
+
+2  Royalties .................................................. $245,780.00
+   (Patent Licensing Royalties - US Patents 10,123,456;
+    10,234,567; 10,345,678)
+
+3  Other income ............................................... $75,000.00
+   (Consulting fees and expert witness payments -
+    NOT nonemployee compensation)
+
+4  Federal income tax withheld ................................. $48,117.00
+   (15% backup withholding on Box 2 + 3)
+
+5  Fishing boat proceeds ...................................... $0.00
+
+6  Medical and health care payments ............................ $0.00
+
+7  [X] Payer made direct sales of $5,000 or more of consumer
+      products to a buyer (recipient) for resale
+
+8  Substitute payments in lieu of dividends or interest ........ $12,450.00
+
+9  Crop insurance proceeds ..................................... $0.00
+
+10 Gross proceeds paid to an attorney .......................... $185,000.00
+   (Settlement proceeds - Jenkins v. GlobalTech, Case No.
+    3:23-cv-04567, Class Action Settlement)
+
+11 Fish purchased for resale ................................... $0.00
+
+12 Section 409A deferrals ..................................... $125,000.00
+   (Deferred compensation plan - 2024 contributions)
+
+13 [X] FATCA filing requirement
+
+14 Excess golden parachute payments ............................ $350,000.00
+   (Change in control payment - 20% excise tax applies
+    per IRC Section 4999)
+
+15 Nonqualified deferred compensation .......................... $0.00
+
+16 State tax withheld ......... 17 State/Payer's state no. .... 18 State income
+   $32,000.00                    CA / 94-3456789              $506,230.00
+
+ADDITIONAL INFORMATION:
+
+ROYALTY DETAILS (Box 2):
+Patent License Agreement dated January 15, 2020
+Licensed Patents:
+- US 10,123,456: "AI-Enhanced Drug Discovery Method"
+- US 10,234,567: "Protein Folding Algorithm"
+- US 10,345,678: "Clinical Trial Optimization System"
+Royalty Rate: 3.5% of net sales
+2024 Licensed Product Revenue: $7,022,286
+2024 Royalty Payment: $245,780.00
+
+Dr. Chen is the named inventor on all three patents.
+Royalties reported as self-employment income.
+
+OTHER INCOME (Box 3):
+Expert Witness and Consulting:
+- Patent Infringement Trial (Microsoft v. OpenAI): $45,000
+- FDA Advisory Committee Testimony: $15,000
+- Pharmaceutical Consulting: $15,000
+Total: $75,000
+
+Note: Not reported on 1099-NEC as Dr. Chen is not providing
+services in the course of payer's trade or business.
+
+ATTORNEY PROCEEDS (Box 10):
+Jenkins v. GlobalTech Class Action Settlement
+Case No. 3:23-cv-04567 (N.D. Cal.)
+Total Settlement: $45,000,000
+Attorney Fees (40%): $18,000,000
+Portion to Dr. Chen (Lead Class Counsel): $185,000
+
+This amount represents gross proceeds. Dr. Chen must report
+the full amount and may deduct attorney-related expenses.
+
+SECTION 409A DEFERRALS (Box 12):
+Nonqualified Deferred Compensation Plan
+2024 Elective Deferrals: $125,000
+Plan: GlobalTech NQDC Plan
+Vesting: 100% vested
+Distribution: Upon separation or scheduled date (2030)
+
+GOLDEN PARACHUTE (Box 14):
+Change in Control Payment
+Triggering Event: Acquisition by MegaCorp Inc. (8/15/2024)
+Total CIC Payment: $1,250,000
+Base Amount (3-year average): $300,000
+Parachute Payment: $950,000
+Excess Parachute (over 3x base): $350,000
+
+The excess golden parachute payment of $350,000 is:
+1. Subject to 20% excise tax under IRC 4999 ($70,000)
+2. Not deductible by the payer under IRC 280G
+The excise tax should be reported on Form 4720.
+
+SUBSTITUTE PAYMENTS (Box 8):
+Payments in lieu of dividends on securities lending:
+- Securities lending income: $12,450
+- Treated as ordinary income (not qualified dividends)
+
+FATCA NOTICE:
+Box 13 is checked because Dr. Chen has foreign financial
+accounts that meet FATCA reporting thresholds.
+
+For questions: (650) 555-9000 or tax@globaltech.com
+
+Form 1099-MISC               www.irs.gov/Form1099MISC    Cat. No. 14425J

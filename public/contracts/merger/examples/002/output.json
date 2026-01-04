@@ -1,0 +1,176 @@
+{
+  "document_type": "merger_agreement",
+  "transaction_type": "stock_acquisition",
+  "effective_date": "2025-04-15",
+
+  "parties": {
+    "acquirer": {
+      "name": "Atlantic Healthcare Group Inc.",
+      "jurisdiction": "Delaware"
+    },
+    "target": {
+      "name": "MedTech Diagnostics Inc.",
+      "jurisdiction": "California"
+    },
+    "merger_sub": {
+      "name": null,
+      "type": null
+    }
+  },
+
+  "transaction_structure": {
+    "structure": "Stock purchase",
+    "surviving_entity": "MedTech Diagnostics Inc.",
+    "effect_of_merger": "Buyer acquires 100% of outstanding Company stock from Sellers"
+  },
+
+  "consideration": {
+    "total_consideration": "$85,000,000",
+    "per_share_price": "Pro rata allocation based on Share ownership",
+    "consideration_type": "Cash",
+    "stock_consideration": {
+      "exchange_ratio": null,
+      "fixed_vs_floating": null,
+      "collar": null
+    },
+    "earnout": {
+      "applicable": false,
+      "structure": null,
+      "maximum": null,
+      "period": null
+    },
+    "adjustments": {
+      "working_capital": true,
+      "net_debt": true,
+      "calculation": "Target Net Working Capital: $8M; collar of $250,000; dollar-for-dollar net debt adjustment"
+    }
+  },
+
+  "treatment_of_securities": {
+    "common_stock": "Cancelled and converted to right to receive pro rata Purchase Price",
+    "preferred_stock": "None outstanding",
+    "options": "Cancelled in exchange for cash (excess of per-share price over exercise price)",
+    "warrants": "None outstanding",
+    "restricted_stock": "None outstanding"
+  },
+
+  "representations_warranties": {
+    "target_reps": [
+      "Organization",
+      "Capitalization",
+      "Authority",
+      "Financial statements",
+      "Absence of undisclosed liabilities",
+      "Absence of changes / no MAE",
+      "Litigation",
+      "Compliance with laws including FDA",
+      "Intellectual property",
+      "Material contracts",
+      "Employees",
+      "Employee benefits / ERISA",
+      "Taxes",
+      "Environmental",
+      "Insurance",
+      "FDA compliance",
+      "No brokers"
+    ],
+    "acquirer_reps": [
+      "Organization",
+      "Authority",
+      "Sufficient funds",
+      "No required governmental approvals except HSR"
+    ],
+    "survival": "24 months general; 5 years for fundamental reps; statute of limitations + 90 days for tax; 4 years for environmental",
+    "disclosure_schedules": "Delivered with qualifying exceptions"
+  },
+
+  "covenants": {
+    "conduct_of_business": "Operate in ordinary course; no securities issuance, dividends, or material debt",
+    "no_shop": {
+      "present": true,
+      "exceptions": "None - no fiduciary out (100% stockholder sale)"
+    },
+    "go_shop": {
+      "present": false,
+      "period_days": null
+    },
+    "employee_matters": "Buyer intends to offer employment to all employees at substantially similar terms; no specific commitments",
+    "access_to_information": "Sellers provide access to Company facilities and records"
+  },
+
+  "conditions_to_closing": {
+    "mutual_conditions": [
+      "No legal prohibition",
+      "HSR waiting period expired or terminated"
+    ],
+    "acquirer_conditions": [
+      "Sellers' representations true at Closing",
+      "Sellers performed all covenants",
+      "No Material Adverse Effect",
+      "Key employees signed employment agreements",
+      "Third-party consents obtained",
+      "Payoff letters for Company indebtedness"
+    ],
+    "target_conditions": [
+      "Buyer's representations true at Closing",
+      "Buyer performed all covenants",
+      "Buyer ready to pay Purchase Price"
+    ],
+    "regulatory_approvals": {
+      "hsr": true,
+      "other_antitrust": [],
+      "cfius": false,
+      "industry_specific": []
+    },
+    "shareholder_approval": {
+      "target_approval": false,
+      "acquirer_approval": false,
+      "threshold": "N/A - 100% of stockholders are parties"
+    },
+    "financing_condition": false,
+    "mac_out": true
+  },
+
+  "termination": {
+    "termination_rights": [
+      "Mutual written consent",
+      "Outside Date (July 15, 2025)",
+      "HSR clearance denied",
+      "Material breach by other party"
+    ],
+    "termination_fee": {
+      "target_fee": null,
+      "acquirer_fee": null,
+      "trigger_events": []
+    },
+    "expense_reimbursement": "Each party bears own expenses; Company transaction expenses deducted from Seller proceeds",
+    "specific_performance": true
+  },
+
+  "closing": {
+    "closing_date": "Fifth business day after conditions satisfied",
+    "outside_date": "2025-07-15",
+    "extension_rights": "60 days if only HSR outstanding"
+  },
+
+  "indemnification": {
+    "survival_period": "24 months (5 years fundamental, SOL + 90 days tax, 4 years environmental)",
+    "indemnification_cap": "$8,500,000 (10% of Purchase Price)",
+    "basket_deductible": "$425,000 (0.5%); $50,000 per-claim threshold; first-dollar recovery after deductible",
+    "escrow": {
+      "amount": "$8,500,000 (Indemnification) + $6,500,000 (Working Capital)",
+      "term": "24 months (indemnification)",
+      "release": "50% at 12 months; remainder at 24 months less pending claims"
+    },
+    "rw_insurance": false
+  },
+
+  "governing_law": "Delaware",
+  "dispute_resolution": "Arbitration",
+
+  "signatures": {
+    "acquirer_signed": true,
+    "target_signed": true,
+    "date_signed": "2025-04-15"
+  }
+}

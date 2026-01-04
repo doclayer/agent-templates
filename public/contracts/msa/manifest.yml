@@ -1,0 +1,381 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.msa
+  displayName: Master Services Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from Master Services Agreements (MSA), Master Service Contracts, and umbrella service agreements. Captures service scope, pricing, SLAs, and governing terms.'
+  tags:
+  - contracts
+  - msa
+  - services
+  - legal
+  - master-agreement
+  - professional-services
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract Master Services Agreement (MSA) terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MSA OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    An MSA establishes the general terms governing:
+    - Multiple projects or engagements
+    - Ongoing service relationships
+    - Future statements of work (SOWs)
+    - Order forms and work orders
+
+    Common Structure:
+    - MSA: Master terms (liability, IP, confidentiality)
+    - SOW/WO: Specific project scope, timeline, fees
+    - SLA: Service level commitments
+    - Exhibits: Rate cards, specifications
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "msa",
+      "document_title": "Agreement title",
+      "effective_date": "YYYY-MM-DD",
+      "agreement_number": "Contract number",
+
+      "parties": {
+        "service_provider": {
+          "name": "Provider/Vendor name",
+          "type": "corporation/llc/partnership",
+          "jurisdiction": "State/Country",
+          "address": "Full address",
+          "defined_term": "How referred to (e.g., 'Contractor')"
+        },
+        "client": {
+          "name": "Client/Customer name",
+          "type": "corporation/llc/partnership",
+          "jurisdiction": "State/Country",
+          "address": "Full address",
+          "defined_term": "How referred to (e.g., 'Client')"
+        }
+      },
+
+      "services_overview": {
+        "general_description": "General description of services",
+        "service_categories": ["Categories of services covered"],
+        "excluded_services": ["Services explicitly excluded"],
+        "sow_required": true/false,
+        "sow_process": "How SOWs are executed"
+      },
+
+      "term_termination": {
+        "initial_term": "Duration of initial term",
+        "initial_term_years": "Number of years",
+        "term_start": "YYYY-MM-DD",
+        "term_end": "YYYY-MM-DD",
+        "auto_renewal": true/false,
+        "renewal_term": "Duration of each renewal",
+        "renewal_notice_days": "Days notice to prevent renewal",
+        "termination_for_convenience": true/false,
+        "convenience_notice_days": "Notice period for convenience termination",
+        "termination_for_cause": {
+          "material_breach": true/false,
+          "cure_period_days": "Days to cure breach",
+          "bankruptcy": true/false,
+          "change_of_control": true/false
+        },
+        "effect_of_termination": "What happens on termination",
+        "survival_provisions": ["Provisions that survive termination"]
+      },
+
+      "pricing_payment": {
+        "pricing_model": "Fixed fee/T&M/Milestone/Subscription",
+        "rates": {
+          "rate_card_attached": true/false,
+          "hourly_rates": "Rate range or reference",
+          "daily_rates": "Day rates if applicable",
+          "annual_increase": "Maximum annual rate increase"
+        },
+        "estimates": {
+          "binding": true/false,
+          "variance_allowed": "Percentage variance permitted"
+        },
+        "invoicing": {
+          "frequency": "Monthly/Milestone/Upon completion",
+          "invoice_timing": "When invoices are issued",
+          "detail_required": "Invoice detail requirements"
+        },
+        "payment": {
+          "payment_terms_days": "Net 30/45/60",
+          "late_payment_interest": "Interest rate on late payments",
+          "disputed_invoice_process": "How disputes are handled"
+        },
+        "expenses": {
+          "reimbursable": true/false,
+          "pre_approval_required": true/false,
+          "expense_cap": "Cap on expenses",
+          "markup_percentage": "Markup on expenses"
+        },
+        "taxes": {
+          "responsibility": "Who pays taxes",
+          "tax_exempt": true/false
+        }
+      },
+
+      "service_levels": {
+        "sla_included": true/false,
+        "sla_reference": "Reference to SLA exhibit",
+        "key_metrics": ["List of key SLA metrics"],
+        "service_credits": true/false,
+        "credit_calculation": "How credits are calculated",
+        "credit_cap": "Maximum credits"
+      },
+
+      "personnel": {
+        "key_personnel": {
+          "identified": true/false,
+          "removal_notice": "Notice for removal",
+          "replacement_approval": true/false
+        },
+        "subcontractors": {
+          "permitted": true/false,
+          "approval_required": true/false,
+          "liability_for_subs": "Provider remains liable"
+        },
+        "background_checks": true/false,
+        "training_requirements": "Training requirements"
+      },
+
+      "intellectual_property": {
+        "pre_existing_ip": {
+          "provider_retains": true/false,
+          "client_retains": true/false
+        },
+        "work_product": {
+          "ownership": "Client/Provider/Joint",
+          "work_for_hire": true/false,
+          "assignment": "Assignment language"
+        },
+        "license_grants": {
+          "provider_to_client": "License to deliverables",
+          "client_to_provider": "License to client materials"
+        },
+        "background_ip_license": "License to use background IP in deliverables"
+      },
+
+      "confidentiality": {
+        "mutual": true/false,
+        "definition": "Definition of confidential info",
+        "obligations": "Confidentiality obligations",
+        "term_years": "How long obligations last",
+        "return_destruction": "Return/destruction requirements"
+      },
+
+      "representations_warranties": {
+        "provider_warranties": [
+          "Authority to contract",
+          "Professional manner",
+          "No conflicts",
+          "Compliance with laws"
+        ],
+        "service_warranty": {
+          "standard": "Services will be performed in professional manner",
+          "warranty_period_days": "Days to report deficiencies",
+          "remedy": "Re-performance/Credit/Refund"
+        },
+        "deliverable_warranty": {
+          "defect_free": true/false,
+          "conformance_to_specs": true/false,
+          "warranty_period": "Duration of warranty"
+        },
+        "disclaimers": ["Warranties disclaimed"]
+      },
+
+      "indemnification": {
+        "provider_indemnifies": {
+          "ip_infringement": true/false,
+          "third_party_claims": true/false,
+          "negligence": true/false,
+          "breach": true/false,
+          "personal_injury": true/false
+        },
+        "client_indemnifies": {
+          "content_claims": true/false,
+          "third_party_claims": true/false,
+          "negligence": true/false
+        },
+        "indemnification_process": {
+          "notice_required": true/false,
+          "control_of_defense": "Who controls defense",
+          "cooperation": "Cooperation requirements",
+          "settlement_approval": true/false
+        }
+      },
+
+      "limitation_of_liability": {
+        "cap": {
+          "amount": "Dollar amount or formula",
+          "calculation": "12 months fees/Total fees paid/etc.",
+          "per_claim_vs_aggregate": "Per claim or aggregate"
+        },
+        "exclusions_from_cap": [
+          "Indemnification",
+          "Confidentiality breach",
+          "Gross negligence",
+          "IP infringement"
+        ],
+        "consequential_damages": {
+          "excluded": true/false,
+          "types_excluded": ["Lost profits", "Lost data", "etc."]
+        },
+        "mutual": true/false
+      },
+
+      "insurance": {
+        "required": true/false,
+        "types": [
+          {
+            "type": "General liability/E&O/Cyber/Workers comp",
+            "minimum_coverage": "Coverage amount",
+            "per_occurrence": "Per occurrence limit",
+            "aggregate": "Aggregate limit"
+          }
+        ],
+        "additional_insured": true/false,
+        "certificate_required": true/false
+      },
+
+      "data_protection": {
+        "data_processing_terms": true/false,
+        "gdpr_compliance": true/false,
+        "ccpa_compliance": true/false,
+        "data_security_requirements": "Security requirements",
+        "breach_notification": {
+          "required": true/false,
+          "timeframe_hours": "Hours to notify"
+        },
+        "data_return_deletion": "End of term data handling"
+      },
+
+      "audit_rights": {
+        "financial_audit": true/false,
+        "security_audit": true/false,
+        "compliance_audit": true/false,
+        "frequency": "Annual/As needed",
+        "notice_days": "Days notice required",
+        "cost_responsibility": "Who pays for audits"
+      },
+
+      "governing_law": {
+        "jurisdiction": "Governing law state/country",
+        "venue": "Exclusive venue for disputes",
+        "arbitration": true/false,
+        "arbitration_rules": "AAA/JAMS/ICC",
+        "jury_waiver": true/false
+      },
+
+      "general_provisions": {
+        "entire_agreement": true/false,
+        "amendments": "How amendments are made",
+        "assignment": {
+          "permitted": true/false,
+          "consent_required": true/false,
+          "change_of_control": "Effect of change of control"
+        },
+        "force_majeure": true/false,
+        "notices": "Notice requirements",
+        "severability": true/false,
+        "waiver": "Waiver provisions",
+        "counterparts": true/false,
+        "order_of_precedence": "MSA > SOW or SOW > MSA"
+      },
+
+      "exhibits_attachments": [
+        {
+          "exhibit_id": "Exhibit A/B/C/etc.",
+          "title": "Exhibit title",
+          "description": "What exhibit contains"
+        }
+      ],
+
+      "signatures": {
+        "provider_signed": true/false,
+        "provider_signatory": "Name and title",
+        "client_signed": true/false,
+        "client_signatory": "Name and title",
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "risk_analysis": {
+        "risk_level": "low/medium/high",
+        "key_risks": ["Identified risk areas"],
+        "favorable_terms": ["Terms favorable to client"],
+        "unfavorable_terms": ["Terms unfavorable to client"]
+      },
+
+      "validation": {
+        "parties_identified": true/false,
+        "services_defined": true/false,
+        "pricing_clear": true/false,
+        "term_specified": true/false,
+        "liability_addressed": true/false,
+        "ip_ownership_clear": true/false
+      }
+    }
+
+  tools:
+  - name: langextract_tool
+    description: Extract MSA terms and provisions
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - msa_analysis
+  - service_terms
+  - liability_assessment
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 120000
+    timeout_seconds: 600
+    max_cost_per_run_usd: 8.00
+
+  integration:
+    a2a_enabled: true

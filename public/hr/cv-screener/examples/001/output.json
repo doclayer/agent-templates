@@ -1,0 +1,23 @@
+{
+  "name": "John Smith",
+  "title": "Software Engineer",
+  "email": "john.smith@email.com",
+  "phone": "+1-555-0123",
+  "location": "San Francisco, CA",
+  "experience": [
+    "Senior Software Engineer at TechCorp (2020-2024)",
+    "Software Developer at StartupXYZ (2018-2020)"
+  ],
+  "education": [
+    "BS Computer Science, Stanford University (2018)"
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "AWS",
+    "Docker"
+  ],
+  "experience_years": 6
+}

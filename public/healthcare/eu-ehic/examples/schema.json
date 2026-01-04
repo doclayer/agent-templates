@@ -1,0 +1,267 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EU European Health Insurance Card Extraction Schema",
+  "description": "Schema for extracted data from European Health Insurance Cards (EHIC) and UK Global Health Insurance Cards (GHIC)",
+  "type": "object",
+  "required": [
+    "document_type",
+    "card_info",
+    "cardholder_info"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "ehic",
+      "description": "Document type identifier"
+    },
+    "card_type": {
+      "type": "string",
+      "enum": [
+        "EHIC",
+        "GHIC",
+        "PRC"
+      ],
+      "description": "Type of health insurance card (EHIC, GHIC, or Provisional Replacement Certificate)"
+    },
+    "card_info": {
+      "type": "object",
+      "required": [
+        "issuing_country",
+        "expiry_date"
+      ],
+      "properties": {
+        "issuing_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        "issuing_country_name": {
+          "type": "string",
+          "description": "Full country name"
+        },
+        "issuing_institution": {
+          "type": "string",
+          "description": "Insurance institution name"
+        },
+        "institution_code": {
+          "type": "string",
+          "description": "Institution identification code"
+        },
+        "card_number": {
+          "type": "string",
+          "description": "Card identification number"
+        },
+        "issue_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Card issue date in ISO 8601 format"
+        },
+        "expiry_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Card expiry date in ISO 8601 format"
+        }
+      },
+      "description": "Card info"
+    },
+    "cardholder_info": {
+      "type": "object",
+      "required": [
+        "surname",
+        "given_names",
+        "date_of_birth"
+      ],
+      "properties": {
+        "surname": {
+          "type": "string",
+          "description": "Family name"
+        },
+        "given_names": {
+          "type": "string",
+          "description": "First and middle names"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth in ISO 8601 format"
+        },
+        "personal_id": {
+          "type": "string",
+          "description": "Personal identification number"
+        },
+        "card_number_personal": {
+          "type": "string",
+          "description": "Individual card number"
+        }
+      },
+      "description": "Cardholder info"
+    },
+    "institution_details": {
+      "type": "object",
+      "properties": {
+        "field_3_1": {
+          "type": "string",
+          "description": "Institution name (Field 3.1)"
+        },
+        "field_3_2": {
+          "type": "string",
+          "description": "Institution ID number (Field 3.2)"
+        },
+        "field_3_3": {
+          "type": "string",
+          "description": "Card ID number (Field 3.3)"
+        }
+      },
+      "description": "Institution details"
+    },
+    "validity": {
+      "type": "object",
+      "properties": {
+        "valid_from": {
+          "type": "string",
+          "format": "date",
+          "description": "Valid from"
+        },
+        "valid_until": {
+          "type": "string",
+          "format": "date",
+          "description": "Valid until"
+        },
+        "is_expired": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "days_until_expiry": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of days until expiry (null if expired)"
+        }
+      },
+      "description": "Validity"
+    },
+    "coverage_info": {
+      "type": "object",
+      "properties": {
+        "coverage_type": {
+          "type": "string",
+          "enum": [
+            "Comprehensive",
+            "Limited"
+          ],
+          "description": "Coverage type"
+        },
+        "covers_eu_eea": {
+          "type": "boolean",
+          "description": "Covers eu eea"
+        },
+        "covers_switzerland": {
+          "type": "boolean",
+          "description": "Covers switzerland"
+        },
+        "covers_uk": {
+          "type": "boolean",
+          "description": "Covers uk"
+        },
+        "treatment_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Treatment types"
+        }
+      },
+      "description": "Coverage info"
+    },
+    "issuing_country_details": {
+      "type": "object",
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Country code"
+        },
+        "eu_member": {
+          "type": "boolean",
+          "description": "Eu member"
+        },
+        "eea_member": {
+          "type": "boolean",
+          "description": "Eea member"
+        },
+        "efta_member": {
+          "type": "boolean",
+          "description": "Efta member"
+        }
+      },
+      "description": "Issuing country details"
+    },
+    "card_visual": {
+      "type": "object",
+      "properties": {
+        "has_eu_flag": {
+          "type": "boolean",
+          "description": "Whether has "
+        },
+        "has_chip": {
+          "type": "boolean",
+          "description": "Whether has "
+        },
+        "card_color": {
+          "type": "string",
+          "description": "Card color"
+        },
+        "language_on_card": {
+          "type": "string",
+          "description": "Language on card"
+        }
+      },
+      "description": "Card visual"
+    },
+    "ghic_specific": {
+      "type": "object",
+      "properties": {
+        "is_ghic": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "uk_issued": {
+          "type": "boolean",
+          "description": "Uk issued"
+        },
+        "nhs_number": {
+          "type": "string",
+          "description": "Nhs number"
+        },
+        "post_brexit_card": {
+          "type": "boolean",
+          "description": "Post brexit card"
+        }
+      },
+      "description": "Ghic specific"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "card_format_valid": {
+          "type": "boolean",
+          "description": "Card format valid"
+        },
+        "expiry_date_valid": {
+          "type": "boolean",
+          "description": "Expiry date valid"
+        },
+        "issuing_country_recognized": {
+          "type": "boolean",
+          "description": "Issuing country recognized"
+        },
+        "all_required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

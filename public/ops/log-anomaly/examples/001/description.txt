@@ -1,0 +1,1 @@
+Application logs showing database connection pool exhaustion anomaly with error rate spike and circuit breaker activation. Demonstrates pattern detection from request handler timeouts through health check recovery sequence.

@@ -1,0 +1,1 @@
+Compensation review for existing employee showing gap-to-median analysis and proposed raise. Tests extraction of current vs. market salary comparisons and budget-justified adjustment recommendations.

@@ -1,0 +1,240 @@
+UNIFORM RESIDENTIAL LOAN APPLICATION
+Fannie Mae Form 1003 (Redesigned 2020)
+
+===============================================================================
+LENDER INFORMATION
+===============================================================================
+
+Lender: Mountain View Mortgage Partners
+NMLS ID: 334455
+Loan Originator: Kevin O'Brien
+LO NMLS ID: 556677
+Loan Number: MVMP-2024-SE-00234
+
+===============================================================================
+SECTION 1: BORROWER INFORMATION
+===============================================================================
+
+BORROWER:
+Name: Marcus Anthony Chen
+SSN: XXX-XX-8934
+Date of Birth: 09/12/1978
+Citizenship: U.S. Citizen
+Marital Status: Separated
+Dependents: 3 (ages 16, 14, 10)
+
+Current Address: 892 Entrepreneur Way, Austin, TX 78701
+Time at Address: 8 years 2 months
+
+Contact Information:
+Home Phone: N/A
+Cell Phone: (512) 555-9876
+Work Phone: (512) 555-4321
+Email: marcus.chen@techconsulting.com
+
+CO-BORROWER:
+None
+
+===============================================================================
+SECTION 2: FINANCIAL INFORMATION - ASSETS
+===============================================================================
+
+BANK ACCOUNTS:
+1. Silicon Valley Bank - Business Checking #XXXX7823
+   Balance: $145,670.00
+
+2. Chase Bank - Personal Checking #XXXX4512
+   Balance: $28,340.00
+
+3. Capital One - Personal Savings #XXXX9901
+   Balance: $52,180.00
+
+4. Schwab - Money Market #XXXX3345
+   Balance: $78,500.00
+
+OTHER ASSETS:
+1. Vanguard SEP-IRA - Retirement Account
+   Value: $412,000.00
+
+2. Individual Brokerage - Stocks/ETFs
+   Value: $156,780.00
+
+3. 2023 Tesla Model S - Automobile
+   Value: $65,000.00
+
+4. Cryptocurrency Holdings (Bitcoin/Ethereum)
+   Value: $45,000.00 (documented with exchange statements)
+
+TOTAL ASSETS: $983,470.00
+
+===============================================================================
+SECTION 3: FINANCIAL INFORMATION - LIABILITIES
+===============================================================================
+
+LIABILITIES:
+1. American Express Business Platinum #XXXX6789
+   Account Type: Revolving (Business)
+   Unpaid Balance: $12,450.00
+   Monthly Payment: $500.00
+   To be paid off at closing: No
+
+2. Tesla Financing - Auto Loan #XXXX2234
+   Account Type: Installment
+   Unpaid Balance: $42,800.00
+   Monthly Payment: $1,125.00
+   Months Remaining: 42
+   To be paid off at closing: No
+
+3. Discover Personal Loan #XXXX5567
+   Account Type: Installment
+   Unpaid Balance: $8,900.00
+   Monthly Payment: $325.00
+   Months Remaining: 28
+   To be paid off at closing: Yes
+
+4. Child Support Obligation
+   Monthly Payment: $2,400.00 (court-ordered)
+
+TOTAL LIABILITIES: $64,150.00
+TOTAL MONTHLY PAYMENTS: $4,350.00 (including child support)
+
+===============================================================================
+SECTION 4: EMPLOYMENT AND INCOME
+===============================================================================
+
+BORROWER - SELF-EMPLOYMENT:
+Business Name: Chen Technology Consulting LLC
+Business Type: S-Corporation
+Address: 892 Entrepreneur Way, Suite 100, Austin, TX 78701
+Phone: (512) 555-4321
+Position: Owner/Principal Consultant
+Business Start Date: 03/01/2016
+Ownership Percentage: 100%
+Years in this Line of Work: 15
+
+SELF-EMPLOYMENT INCOME (Per Tax Returns):
+2023 Tax Return (Schedule C/K-1):
+  Gross Receipts: $485,000.00
+  Business Expenses: $142,500.00
+  Net Business Income: $342,500.00
+  Depreciation Add-Back: $28,000.00
+  Adjusted Net Income: $370,500.00
+
+2022 Tax Return:
+  Gross Receipts: $412,000.00
+  Net Business Income: $298,000.00
+  Depreciation Add-Back: $25,000.00
+  Adjusted Net Income: $323,000.00
+
+Two-Year Average Adjusted Income: $346,750.00
+MONTHLY QUALIFYING INCOME: $28,895.83
+
+Additional Income:
+Dividend/Interest Income (documented): $1,250.00/month
+
+TOTAL MONTHLY INCOME: $30,145.83
+
+Note: Income trend is INCREASING. 2024 YTD P&L shows projected
+gross receipts of $520,000.00 through Q3.
+
+===============================================================================
+SECTION 5: LOAN AND PROPERTY INFORMATION
+===============================================================================
+
+LOAN INFORMATION:
+Loan Purpose: Purchase
+Loan Amount Requested: $850,000.00
+Loan Term: 360 months (30 years)
+Interest Rate: 7.125%
+Loan Type: Conventional (Jumbo)
+Amortization Type: Fixed Rate
+
+PROPERTY INFORMATION:
+Property Address: 4567 Hill Country Estate Drive, Austin, TX 78746
+County: Travis
+Property Type: Single Family
+Number of Units: 1
+Year Built: 2021
+Occupancy: Primary Residence
+
+PURCHASE PRICE: $1,200,000.00
+
+Legal Description: Lot 12, Block 3, Hill Country Estates Phase II,
+as recorded in Volume 2456, Page 789, Travis County Records
+
+TITLE INFORMATION:
+Title Will Be Held In: Marcus Anthony Chen
+Manner of Holding Title: Sole and Separate Property
+Estate Type: Fee Simple
+
+SOURCE OF DOWN PAYMENT:
+Personal Savings: $250,000.00
+Liquidation of Stocks: $100,000.00
+TOTAL DOWN PAYMENT: $350,000.00 (29.17%)
+
+CLOSING COSTS: Estimated $35,000.00
+
+===============================================================================
+SECTION 6: DECLARATIONS
+===============================================================================
+
+Borrower Declarations:
+a. Outstanding judgments against you? [ ] Yes [X] No
+b. Declared bankruptcy within past 7 years? [ ] Yes [X] No
+c. Property foreclosed upon in past 7 years? [ ] Yes [X] No
+d. Party to a lawsuit? [ ] Yes [X] No
+e. Obligated on any loan resulting in foreclosure? [ ] Yes [X] No
+f. Presently delinquent on any Federal debt? [ ] Yes [X] No
+g. Obligated to pay alimony, child support, or maintenance? [X] Yes [ ] No
+   Amount: $2,400/month child support
+h. Any part of down payment borrowed? [ ] Yes [X] No
+i. Co-maker or endorser on a note? [ ] Yes [X] No
+j. U.S. citizen? [X] Yes [ ] No
+k. Permanent resident alien? [ ] Yes [X] No
+l. Intend to occupy as primary residence? [X] Yes [ ] No
+m. Ownership interest in property last 3 years? [X] Yes [ ] No
+   Explanation: Sold previous primary residence 06/2024 for $650,000
+   (Net proceeds of $285,000 after mortgage payoff - verified)
+
+===============================================================================
+SECTION 7: DEMOGRAPHIC INFORMATION
+===============================================================================
+
+Borrower:
+Ethnicity: Not Hispanic or Latino
+Race: Asian
+Sex: Male
+Collection Method: Face-to-face interview
+
+===============================================================================
+SECTION 8: LOAN ORIGINATOR INFORMATION
+===============================================================================
+
+Lender/Broker Organization: Mountain View Mortgage Partners
+NMLS ID: 334455
+Address: 500 Congress Avenue, Suite 1200, Austin, TX 78701
+
+Loan Originator: Kevin O'Brien
+NMLS ID: 556677
+Email: kevin.obrien@mvmortgage.com
+Phone: (512) 555-8000
+
+===============================================================================
+SECTION 9: ACKNOWLEDGMENTS AND AGREEMENTS
+===============================================================================
+
+BORROWER SIGNATURE:
+Signed: Marcus Anthony Chen
+Date: 11/05/2024
+
+===============================================================================
+ADDITIONAL DOCUMENTATION PROVIDED:
+- 2 years business tax returns (2022, 2023)
+- 2 years personal tax returns (2022, 2023)
+- Year-to-date Profit & Loss Statement (CPA prepared)
+- Business bank statements (24 months)
+- Personal bank statements (2 months)
+- CPA letter confirming business viability
+- Divorce decree with child support order
+- Stock brokerage statements showing liquidation
+===============================================================================

@@ -1,0 +1,1 @@
+Residential appraisal report for owner-occupied home with property assessment details. Shows extraction of neighborhood data, property characteristics, and appraised value information.

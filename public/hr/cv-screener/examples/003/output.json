@@ -1,0 +1,118 @@
+{
+  "name": "Dr.-Ing. Hans-Peter Mueller-Schmidt",
+  "title": "Senior Developer",
+  "email": "hp.mueller-schmidt@email",
+  "email_validation": {
+    "valid": false,
+    "issue": "Domain incomplete or missing"
+  },
+  "phone": null,
+  "phone_note": "Redacted for privacy",
+  "location": null,
+  "location_note": "Redacted for privacy",
+  "experience": [
+    {
+      "company": "TechFirma GmbH",
+      "title": "Senior Entwickler / Senior Developer",
+      "start_date": "2021",
+      "end_date": "present",
+      "location": "Munich, Germany",
+      "responsibilities": [
+        "Led team of 5 developers",
+        "Additional responsibilities not translated"
+      ]
+    },
+    {
+      "company": "[Company name illegible]",
+      "title": "Software Architekt",
+      "start_date": "2015",
+      "end_date": "2018",
+      "responsibilities": [
+        "Enterprise solutions development"
+      ],
+      "data_quality_note": "Company name and exact dates unclear due to document damage"
+    },
+    {
+      "company": "Various contracts",
+      "title": "Junior to Mid-Level Developer",
+      "start_date": "2008",
+      "end_date": "2015",
+      "responsibilities": [],
+      "data_quality_note": "Contract details not provided"
+    }
+  ],
+  "employment_gaps": [
+    {
+      "period": "2019-2021",
+      "reason": "Career break for personal reasons",
+      "duration_months": 24
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technische Universitaet Muenchen",
+      "degree": "Dr.-Ing.",
+      "degree_equivalent": "PhD/Doctorate in Engineering",
+      "field": "Informatik/Computer Science",
+      "graduation_date": "2008",
+      "start_date": "2002"
+    },
+    {
+      "institution": "Universitaet Stuttgart",
+      "degree": "Diplom-Informatiker",
+      "degree_equivalent": "MSc Computer Science",
+      "field": "Computer Science",
+      "graduation_date": "2002",
+      "start_date": "1995"
+    }
+  ],
+  "skills": [
+    "C++",
+    "Hibernate",
+    "Java",
+    "Python",
+    "Spring"
+  ],
+  "skills_note": "Skill list may be incomplete due to document truncation",
+  "certifications": [
+    {
+      "name": "AWS Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": null,
+      "date_note": "Year not specified in source document"
+    }
+  ],
+  "certifications_note": "Additional certifications listed but dates missing",
+  "languages": [
+    {
+      "language": "German",
+      "proficiency": "Native (Muttersprache)"
+    },
+    {
+      "language": "English",
+      "proficiency": "B2/C1 (level unclear)"
+    },
+    {
+      "language": "French",
+      "proficiency": "Basic (Grundkenntnisse)"
+    }
+  ],
+  "experience_years": 17,
+  "experience_years_note": "Approximate calculation including 2-year career gap; actual working experience ~15 years",
+  "document_language": "German with partial English translation",
+  "extraction_confidence": 0.72,
+  "data_quality_issues": [
+    "Document partially bilingual with incomplete translations",
+    "Some text cut off at margins",
+    "Company name illegible in one position",
+    "Email address incomplete",
+    "Contact information redacted",
+    "Employment gap present (2019-2021)",
+    "Some certification dates missing"
+  ],
+  "pii_handling_notes": [
+    "Address redacted in source document",
+    "Phone number redacted in source document",
+    "German personal data subject to GDPR"
+  ]
+}

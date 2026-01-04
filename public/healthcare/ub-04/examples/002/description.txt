@@ -1,0 +1,1 @@
+Example UB-04 hospital claim for emergency department visit with observation stay and imaging services. Demonstrates extraction of ED processing, observation charges, and emergency service documentation.

@@ -1,0 +1,320 @@
+===============================================================================
+                     PSYCHIATRIC DISCHARGE SUMMARY
+                          ** DRAFT **
+===============================================================================
+
+HARBOR BEHAVIORAL HEALTH CENTER
+1800 Wellness Boulevard
+Seattle, WA 98101
+Phone: (206) 555-7500
+
+Department: Adult Inpatient Psychiatry - Unit 3B
+Document Status: DRAFT - Awaiting cosigner
+
+===============================================================================
+                     PATIENT INFORMATION
+===============================================================================
+
+Patient Name: [PATIENT REFUSED FULL NAME - Legal name withheld per request]
+Preferred Name: J.T.
+Date of Birth: XX/XX/1989
+Age: 35 years
+Gender: Non-binary (they/them)
+MRN: MRN-[REDACTED]
+Account Number: PSY-2024-00892
+
+Legal Status: Voluntary (converted from ITA on day 3)
+
+===============================================================================
+                     ENCOUNTER INFORMATION
+===============================================================================
+
+Admission Date: January 2, 2024 at 22:45
+Discharge Date: January 15, 2024 at 14:00
+Length of Stay: 13 days
+Admission Type: Emergency - Involuntary (ITA)
+Admission Source: Emergency Department via law enforcement
+Discharge Disposition: Home with Intensive Outpatient Program (01)
+
+===============================================================================
+                          CARE TEAM
+===============================================================================
+
+Attending Physician: Dr. Marcus Williams, MD
+                     Psychiatry
+                     NPI: 3344556677
+
+Admitting Physician: Dr. Sarah Chen, MD (Emergency Psychiatry)
+
+Primary Therapist: Linda Morrison, LCSW
+Case Manager: Robert Park, MSW
+
+Primary Care Physician: Unknown - Patient reports no established PCP
+
+===============================================================================
+                     CHIEF COMPLAINT
+===============================================================================
+
+"I don't want to be here" - brought in by law enforcement after welfare check
+initiated by employer due to concerning text messages
+
+===============================================================================
+                   HISTORY OF PRESENT ILLNESS
+===============================================================================
+
+[NOTE: Patient initially refused to provide history. Information gathered
+from collateral sources and gradual patient disclosure over hospitalization]
+
+This is a 35-year-old non-binary individual brought to the ED via law
+enforcement after their employer initiated a welfare check. Patient had
+sent text messages to a coworker expressing [CONTENT REDACTED - SI with plan].
+Initial assessment in ED revealed active suicidal ideation with intent
+and means. Patient was placed on ITA hold.
+
+Per collateral from sister (emergency contact, consent obtained on day 4):
+- Recent job loss 6 weeks ago from tech company layoff
+- Breakup of 4-year relationship 2 months ago
+- History of depression since age 19, previous inpatient at age 22
+- No known prior suicide attempts per family
+- Social isolation increasing over past 2 months
+- Stopped taking medications approximately 3 weeks ago
+
+Patient initially refused all treatment and assessment. By day 3, patient
+agreed to voluntary status and began engaging in treatment. Remained
+guarded about trauma history, disclosed history of [ABBREVIATED - CSA]
+in childhood during therapy sessions (42 CFR Part 2 protected).
+
+===============================================================================
+                    PAST PSYCHIATRIC HISTORY
+===============================================================================
+
+1. Major Depressive Disorder, Recurrent, Severe - diagnosed age 19
+2. Generalized Anxiety Disorder - diagnosed age 22
+3. PTSD (provisionally documented this admission) - childhood trauma
+4. ?Borderline Personality Disorder traits - noted but not confirmed
+
+Prior Hospitalizations:
+- Age 22: Inpatient psychiatric admission (unknown facility, records
+  requested but not received) - approximately 7 days per patient report
+
+Prior Suicide Attempts: Patient denies. Sister reports one "gesture" at
+age 22 prompting hospitalization.
+
+Prior Self-Harm: Patient disclosed history of NSSI (cutting) ages 16-24,
+reports not engaging in this behavior for 10+ years
+
+===============================================================================
+                    PAST MEDICAL HISTORY
+===============================================================================
+
+1. Hypothyroidism (E03.9)
+2. Migraine headaches (G43.909)
+3. History of anemia (D64.9) - unclear current status
+
+Surgical History: Appendectomy (age 15)
+
+===============================================================================
+                         ALLERGIES
+===============================================================================
+
+1. Fluoxetine - "Made me manic" (patient-reported adverse reaction)
+2. Latex - Rash (VERIFIED)
+NKDA otherwise
+
+===============================================================================
+                    SUBSTANCE USE HISTORY
+===============================================================================
+
+** 42 CFR Part 2 PROTECTED INFORMATION **
+[This section contains federally protected SUD information]
+
+Alcohol: Patient reports increased use past 2 months, approximately
+6-8 drinks daily prior to admission. Last drink: night of admission.
+No withdrawal symptoms observed during hospitalization.
+
+Cannabis: Daily use for "anxiety" - medical card in another state (not valid)
+Tobacco: 1/2 pack daily x 10 years
+Other substances: Denies
+
+CAGE Score: 3/4 (positive screening)
+
+===============================================================================
+                    SOCIAL HISTORY
+===============================================================================
+
+Living Situation: Lives alone in apartment (housing stable)
+Employment: Recently laid off from software development position
+Education: Bachelor's degree in Computer Science
+Support System: Estranged from parents, one sister (Sarah) in contact
+Relationships: Recently ended long-term relationship
+Financial: States "okay for now" with severance pay
+
+===============================================================================
+                    ADMISSION DIAGNOSES
+===============================================================================
+
+1. Major Depressive Disorder, Recurrent, Severe, with suicidal ideation
+   (F33.2) - Principal
+2. Suicidal ideation with plan (R45.851) - Secondary
+3. Generalized Anxiety Disorder (F41.1) - Secondary
+4. PTSD, provisional (F43.10) - Secondary
+5. Alcohol Use Disorder, moderate (F10.20) - Secondary
+
+===============================================================================
+                    DISCHARGE DIAGNOSES
+===============================================================================
+
+1. Major Depressive Disorder, Recurrent, Severe, in partial remission
+   (F33.42) - Principal
+2. Generalized Anxiety Disorder (F41.1) - Secondary
+3. Post-Traumatic Stress Disorder (F43.10) - Secondary
+4. Alcohol Use Disorder, moderate, early remission (F10.21) - Secondary
+5. Hypothyroidism (E03.9) - Secondary
+
+===============================================================================
+                      HOSPITAL COURSE
+===============================================================================
+
+This 35-year-old non-binary patient was admitted on ITA after presenting
+with active SI with plan and intent. Initial course was complicated by
+patient refusal to engage in treatment or provide history.
+
+Days 1-3: Patient refused medication, attended groups reluctantly, remained
+isolative on the unit. Met with attending daily. By day 3, patient began
+opening up about recent stressors and agreed to convert to voluntary status.
+
+Days 4-8: Initiated medication with patient consent (see below). Patient
+began engaging in individual and group therapy. Disclosed childhood trauma
+history in individual sessions. Started to connect with peers on unit.
+Sleep remained poor. PHQ-9 decreased from 24 (admission) to 18.
+
+Days 9-13: Continued improvement. Medication adjusted. Patient actively
+participating in all programming. Developed safety plan with therapist.
+Reconnected with sister via phone. Agreed to IOP and outpatient follow-up.
+PHQ-9 at discharge: 12. C-SSRS: Denied current ideation, plan, or intent.
+
+Mental Status at Discharge:
+- Appearance: Improved hygiene, appropriate dress
+- Behavior: Cooperative, good eye contact
+- Speech: Normal rate, rhythm, volume
+- Mood: "Better, still fragile"
+- Affect: Mood-congruent, tearful at times, reactive
+- Thought Process: Linear, goal-directed
+- Thought Content: No SI/HI, no psychotic symptoms
+- Cognition: Intact
+- Insight/Judgment: Improved
+
+===============================================================================
+                    DISCHARGE MEDICATIONS
+===============================================================================
+
+NEW MEDICATIONS:
+1. Sertraline 100mg PO once daily (NEW - Depression/Anxiety)
+   Instructions: Take in the morning with food
+   [Note: Titrated from 50mg to 100mg during admission]
+
+2. Hydroxyzine 25mg PO TID PRN anxiety (NEW - Anxiety)
+   Instructions: May take up to 3 times daily as needed for anxiety
+
+3. Trazodone 50mg PO at bedtime PRN insomnia (NEW - Sleep)
+   Instructions: Take 30 minutes before bed if needed for sleep
+
+CONTINUE HOME MEDICATIONS:
+4. Levothyroxine 75mcg PO once daily (Thyroid)
+   Instructions: Take on empty stomach, 30-60 min before other medications
+
+DISCONTINUED:
+- Escitalopram (patient had self-discontinued prior to admission)
+
+===============================================================================
+                   DISCHARGE INSTRUCTIONS
+===============================================================================
+
+ACTIVITY:
+- Resume normal activities as tolerated
+- Avoid isolation - maintain daily contact with support persons
+- Engage in physical activity as able
+
+DIET:
+- No alcohol
+- Avoid caffeine after 2pm (may worsen anxiety/sleep)
+
+SAFETY PLAN SUMMARY:
+1. Warning signs: Isolation, sleep changes, increased drinking thoughts
+2. Coping strategies: Music, walking, calling sister, grounding techniques
+3. Support persons: Sarah (sister), Linda Morrison (therapist)
+4. Crisis resources: Crisis line: 988, Harbor BH ED: (206) 555-7500
+
+SYMPTOMS TO WATCH FOR:
+- Return of suicidal thoughts - seek immediate help
+- Worsening depression or anxiety
+- Medication side effects (especially akathisia, serotonin syndrome signs)
+- Urges to drink alcohol
+
+WHEN TO SEEK EMERGENCY CARE:
+Return to emergency department or call 911 if you experience suicidal
+thoughts with intent or plan, or if you feel unsafe.
+
+===============================================================================
+                   FOLLOW-UP APPOINTMENTS
+===============================================================================
+
+1. Intensive Outpatient Program (IOP)
+   Start Date: January 16, 2024 (next day)
+   Location: Harbor BH Outpatient Center
+   Schedule: Mon/Wed/Fri 9am-12pm x 4 weeks
+   Phone: (206) 555-7510
+
+2. Outpatient Psychiatry - Dr. Angela Foster, MD
+   Timeframe: Within 7 days of IOP start
+   Phone: (206) 555-7520
+   Reason: Medication management, ongoing psychiatric care
+
+3. Individual Therapy - To be arranged through IOP
+
+4. Primary Care - NEEDS ESTABLISHED
+   Patient to call for new patient appointment. Referral list provided.
+
+===============================================================================
+                     PENDING ITEMS
+===============================================================================
+
+1. TSH level (drawn day 10) - results pending, will be reviewed at IOP
+2. Request for outside hospital records - pending
+3. PCP establishment - patient responsibility
+
+===============================================================================
+                     ADDITIONAL INFORMATION
+===============================================================================
+
+CODE STATUS: Full Code
+ADVANCE DIRECTIVES: None on file - discussed, patient declined at this time
+DISCHARGE CONDITION: Improved
+
+LEGAL/SAFETY NOTES:
+- ITA converted to voluntary status day 3
+- No restraint or seclusion during hospitalization
+- Means restriction counseling provided (patient reports no firearms)
+
+===============================================================================
+
+DRAFT - REQUIRES COSIGNATURE
+
+Prepared by:
+Dr. Marcus Williams, MD
+Attending Psychiatrist
+January 15, 2024 15:30
+
+COSIGNER REQUIRED: [PENDING]
+Dr. Sarah Chen, MD - Admitting Physician
+
+===============================================================================
+
+** THIS DOCUMENT CONTAINS 42 CFR PART 2 PROTECTED INFORMATION **
+This record contains information that is protected under federal regulations
+governing Confidentiality of Substance Use Disorder Patient Records (42 CFR
+Part 2). This information has been disclosed from records protected by
+federal confidentiality rules. Federal rules prohibit further disclosure
+without specific written consent.
+
+===============================================================================

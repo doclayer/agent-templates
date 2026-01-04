@@ -1,0 +1,46 @@
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+
+To the Board of Directors and Stockholders of
+Meridian Technologies, Inc.
+
+Opinion on the Financial Statements
+
+We have audited the accompanying consolidated balance sheets of Meridian Technologies, Inc. and subsidiaries (the "Company") as of December 31, 2024 and 2023, the related consolidated statements of operations, comprehensive income, stockholders' equity, and cash flows for each of the three years in the period ended December 31, 2024, and the related notes (collectively referred to as the "financial statements"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for each of the three years in the period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America.
+
+We have also audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) ("PCAOB"), the Company's internal control over financial reporting as of December 31, 2024, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission, and our report dated February 28, 2025, expressed an unqualified opinion on the effectiveness of the Company's internal control over financial reporting.
+
+Basis for Opinion
+
+These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.
+
+Critical Audit Matters
+
+The critical audit matters communicated below are matters arising from the current-period audit of the financial statements that were communicated or required to be communicated to the audit committee and that (1) relate to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole, and we are not, by communicating the critical audit matters below, providing separate opinions on the critical audit matters or on the accounts or disclosures to which they relate.
+
+Revenue Recognition - Multiple Performance Obligations
+
+Description of the Matter:
+As described in Notes 2 and 4 to the financial statements, the Company enters into contracts with customers that include multiple performance obligations, including software licenses, implementation services, and post-contract support. The Company recognized revenue of $1.2 billion in 2024 from such arrangements. The allocation of the transaction price to performance obligations requires significant judgment in determining standalone selling prices.
+
+How We Addressed the Matter in Our Audit:
+We obtained an understanding and evaluated the design and tested the operating effectiveness of controls over the Company's revenue recognition process. We tested management's process for determining standalone selling prices, including evaluating the methodology, significant assumptions, and underlying data. We performed substantive procedures including testing a sample of contracts to evaluate the appropriateness of management's identification of performance obligations and allocation of transaction prices.
+
+Goodwill Impairment Assessment
+
+Description of the Matter:
+As described in Note 8 to the financial statements, the Company has $425 million of goodwill as of December 31, 2024. Management performs an annual impairment test which requires significant estimates including projected future cash flows and discount rates.
+
+How We Addressed the Matter in Our Audit:
+We evaluated management's goodwill impairment assessment, including evaluating the significant assumptions used in the discounted cash flow models. With the assistance of our valuation specialists, we evaluated the reasonableness of the discount rates and compared the projected cash flows to historical results and current industry and economic trends.
+
+/s/ Anderson & Sterling LLP
+
+Anderson & Sterling LLP
+San Francisco, California
+February 28, 2025
+
+We have served as the Company's auditor since 2018.
+
+PCAOB Firm ID: 1847

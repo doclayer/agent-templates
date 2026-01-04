@@ -1,0 +1,52 @@
+KEYWORD LIST - MIXED QUALITY DATA
+
+Source: Multiple exports combined (SEMrush + manual additions + competitor scrape)
+Date: Various (2023-2025)
+
+---RAW KEYWORDS (UNFORMATTED)---
+
+best CRM software
+CRM
+crm for small business
+CRM SOFTWARE FOR SMALL BUSINESS
+Best CRM Software
+customer relationship management
+hubspot vs salesforce
+salesforce pricing 2024
+old keyword: CRM software 2019
+[DUPLICATE] best crm software
+#N/A
+undefined
+null
+ERROR_KEYWORD_EXTRACTION_FAILED
+
+crm implementation, crm training, crm support services
+marketing automation tools
+email marketing software (related?)
+salesforce alternatives cheap
+zoho crm review
+pipedrive pricing
+what is crm
+how to use crm
+crm benefits
+crm roi calculator
+crm for real estate
+crm for healthcare (niche)
+
+[LOW VOLUME - IGNORE?]
+very specific long tail crm keyword for manufacturing
+best crm software for 2 person team
+
+COMPETITOR TERMS (may be trademarked):
+Salesforce
+HubSpot
+Zoho CRM
+Microsoft Dynamics 365
+
+---NOTES---
+- Some keywords may be outdated (2019, 2024 dates)
+- Volume data missing
+- Duplicates not removed
+- Mixed case formatting
+- Some extraction errors present
+- Comma-separated values in some rows

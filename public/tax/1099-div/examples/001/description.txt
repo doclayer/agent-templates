@@ -1,0 +1,1 @@
+Example demonstrating extraction of dividend income from Form 1099-DIV. Captures ordinary dividends, qualified dividends, capital gain distributions, and related tax information for investment income reporting.

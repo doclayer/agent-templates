@@ -1,0 +1,237 @@
+Form W-2c Corrected Wage and Tax Statement                    2024
+                                                              Copy B
+                                                              To Be Filed With
+                                                              Employee's FEDERAL
+                                                              Tax Return
+
+For calendar year 2024 or tax year beginning _____________ ending _____________
+
+c   This form is being filed because:
+    [X] Information was incorrect
+    [ ] Information was omitted
+    [X] Administrative error
+
+d   If checked, this form is:
+    [X] Correcting tax year 2024 W-2
+    [ ] Supplemental W-2 for prior year
+
+a   Employee's correct SSN: 987-65-4321
+
+b   Employer's Federal EIN: 13-9876543
+
+e   Corrected SSN and/or name (Check if applicable)
+    [X] SSN    [ ] Name
+
+    Previously Reported SSN: 987-65-4312 (transposition error)
+
+c   Employer's name, address, and ZIP code:
+    INTERNATIONAL TECH SOLUTIONS INC
+    (A DELAWARE CORPORATION)
+    100 INNOVATION DRIVE, TOWER A, FLOOR 25
+    SAN JOSE, CA 95110-1234
+
+d   Control number: W2C-2024-CORR-78945
+
+e   Employee's correct first name and initial:  ALEXANDRA M
+    Employee's correct last name:               O'CONNOR-SANTOS
+    Suff.:
+
+f   Employee's correct address and ZIP code:
+    1847 PACIFIC COAST HIGHWAY, UNIT 2301
+    MALIBU, CA 90265-4567
+
+                            PREVIOUSLY             CORRECTED
+                            REPORTED               INFORMATION
+
+1   Wages, tips, other      $285,000.00           $312,500.00
+    compensation
+
+2   Federal income tax      $68,400.00            $76,875.00
+    withheld
+
+3   Social security wages   $168,600.00           $168,600.00
+    (2024 wage base limit)
+
+4   Social security tax     $10,453.20            $10,453.20
+    withheld
+
+5   Medicare wages and      $285,000.00           $312,500.00
+    tips
+
+6   Medicare tax            $4,132.50             $4,531.25
+    withheld
+
+7   Social security tips    $0.00                 $0.00
+
+8   Allocated tips          $0.00                 $0.00
+
+10  Dependent care          $0.00                 $5,000.00
+    benefits
+
+11  Nonqualified plans      $45,000.00            $67,500.00
+    (deferred compensation)
+
+12a Code: D (401k)          $23,000.00            $23,000.00
+12b Code: Y (409A def)      $45,000.00            $67,500.00
+12c Code: DD (Health)       $24,600.00            $24,600.00
+12d Code: V (NQSO income)   $0.00                 $27,500.00
+                            ___________           ___________
+
+13  [X] Retirement plan (previously and corrected)
+    [ ] Statutory employee
+    [X] Third-party sick pay (CORRECTED - was unchecked)
+
+14  Other:
+    PREVIOUSLY REPORTED:
+    CA SDI                   $1,378.48
+    ESPP DISCOUNT            $3,250.00
+
+    CORRECTED:
+    CA SDI                   $1,601.12
+    ESPP DISCOUNT            $5,875.00
+    ISO DISQ DISP            $18,500.00
+
+15  State    Employer's state ID no.
+    CA       13-9876543
+
+16  State wages, tips, etc.
+    PREVIOUSLY: $285,000.00    CORRECTED: $312,500.00
+
+17  State income tax
+    PREVIOUSLY: $25,935.00     CORRECTED: $28,437.50
+
+18  Local wages, tips, etc.
+    N/A                        N/A
+
+19  Local income tax
+    N/A                        N/A
+
+20  Locality name
+    N/A                        N/A
+
+================================================================================
+                    EXPLANATION OF CORRECTIONS
+================================================================================
+
+This Form W-2c is issued to correct the following errors on the original
+Form W-2 issued January 31, 2025:
+
+1. SSN TRANSPOSITION ERROR (Box a):
+   The last two digits of the SSN were transposed.
+   Incorrect: 987-65-4312
+   Correct: 987-65-4321
+
+2. WAGES AND COMPENSATION (Box 1):
+   Original W-2 did not include:
+   - Q4 2024 bonus paid December 28, 2024: $22,500.00
+   - Exercise of non-qualified stock options (NQSO): $27,500.00
+   - Adjustment to ISO disqualifying disposition income
+   Total correction: +$27,500.00
+
+3. NONQUALIFIED STOCK OPTIONS (Box 12, Code V):
+   NQSO exercise on November 15, 2024:
+   - Shares exercised: 1,000
+   - Exercise price: $45.00/share
+   - FMV at exercise: $72.50/share
+   - Spread (taxable income): $27,500.00
+   This was omitted from original W-2.
+
+4. SECTION 409A DEFERRALS (Box 12, Code Y):
+   Additional deferrals from December supplemental deferral election:
+   - Original: $45,000.00
+   - Additional: $22,500.00
+   - Corrected total: $67,500.00
+
+5. DEPENDENT CARE BENEFITS (Box 10):
+   FSA dependent care contribution was omitted.
+   - Employee pre-tax contribution: $5,000.00
+
+6. ISO DISQUALIFYING DISPOSITION (Box 14):
+   Employee sold ISO shares acquired in 2023 during 2024 within
+   the disqualifying disposition period.
+   - Ordinary income recognized: $18,500.00
+   (Gain from exercise price to FMV at exercise)
+
+7. THIRD-PARTY SICK PAY (Box 13):
+   Employee received short-term disability payments in March 2024
+   from third-party insurer (MetLife).
+   - Amount included in Box 1: $4,800.00
+   Box 13 checkbox should have been marked.
+
+8. ESPP DISCOUNT (Box 14):
+   Additional ESPP purchase in November 2024 with taxable discount.
+   - Original discount reported: $3,250.00
+   - Additional discount: $2,625.00
+   - Corrected total: $5,875.00
+
+================================================================================
+                    TAX IMPACT SUMMARY
+================================================================================
+
+Additional Federal Withholding Due: $8,475.00
+(Will be collected via supplemental withholding in Q1 2025)
+
+Additional Medicare Tax Due:
+- Regular Medicare (1.45%): $398.75
+- Additional Medicare Tax (0.9% on wages over $200,000): $247.50
+Total Additional Medicare: $646.25
+
+California Additional Withholding Due: $2,502.50
+
+These amounts will be reconciled on your 2024 federal and state tax returns.
+You may need to make estimated tax payments to avoid underpayment penalties.
+
+================================================================================
+                    EQUITY COMPENSATION SUMMARY
+================================================================================
+
+Stock Options (NQSO):
+- Exercise Date: November 15, 2024
+- Grant Date: March 1, 2021
+- Shares: 1,000
+- Exercise Price: $45.00
+- FMV at Exercise: $72.50
+- Ordinary Income (W-2): $27,500.00
+
+Incentive Stock Options (ISO):
+- Original Exercise: June 15, 2023
+- Sale Date: August 20, 2024 (Disqualifying Disposition)
+- Exercise Price: $32.00
+- FMV at Exercise: $50.50
+- Sale Price: $68.00
+- Ordinary Income (W-2 Box 14): $18,500.00
+- Capital Gain (Form 1099-B): $17,500.00
+
+ESPP:
+- Purchase Periods: May and November 2024
+- Discount (15%): $5,875.00
+- Included in W-2 wages
+
+================================================================================
+                    ADDITIONAL MEDICARE TAX
+================================================================================
+
+Employee wages exceeded $200,000 threshold for Additional Medicare Tax (0.9%).
+
+Total Medicare wages: $312,500.00
+Threshold: $200,000.00
+Excess subject to additional tax: $112,500.00
+Additional Medicare Tax: $1,012.50
+
+Note: Employer withholds Additional Medicare Tax only on wages exceeding
+$200,000 paid to employee. Employee may owe additional tax if married
+filing separately (threshold $125,000) or owe less if married filing
+jointly (threshold $250,000).
+
+================================================================================
+
+For questions regarding this correction:
+Payroll Department: payroll@inttechsolutions.com
+Stock Administration: equity@inttechsolutions.com
+Phone: (408) 555-7890
+
+Form W-2c               www.irs.gov/FormW2c        Department of the Treasury - IRS
+
+Employer Copy Retained: [X]
+Employee Copy Provided: 01/28/2025
+SSA Copy Filed: 02/01/2025

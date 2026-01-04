@@ -1,0 +1,163 @@
+CMR CONSIGNMENT NOTE
+INTERNATIONAL ROAD TRANSPORT
+
+CMR Note No: CMR-2024-DE-FR-45892
+Date: November 15, 2024
+
+Box 1 - SENDER (Consignor)
+Maschinenbau Weber GmbH
+Industriepark Sued 78
+70565 Stuttgart
+Germany
+Contact: Hans Mueller
+Tel: +49 711 8920 4500
+Email: logistics@weber-maschinenbau.de
+
+Box 2 - CONSIGNEE
+Equipements Industriels Lyon SAS
+Zone Industrielle de Corbas
+45 Rue des Ateliers
+69960 Corbas, Lyon
+France
+Contact: Pierre Dupont
+Tel: +33 4 7890 5500
+Delivery Instructions: Call 30 minutes before arrival
+
+Box 3 - PLACE OF DELIVERY
+Equipements Industriels Lyon SAS
+Zone Industrielle de Corbas
+69960 Corbas, Lyon, France
+
+Box 4 - PLACE AND DATE OF TAKING OVER THE GOODS
+Stuttgart, Germany
+November 15, 2024, 06:00
+
+Box 5 - DOCUMENTS ATTACHED
+- Commercial Invoice: MW-INV-2024-8921
+- Packing List: MW-PL-2024-8921
+- Certificate of Conformity: CE-2024-MW-456
+- Insurance Certificate: INS-2024-EU-78945
+
+Box 6 - MARKS AND NUMBERS
+EIL LYON
+PO# EIL-2024-FR-892
+C/NO. 1-6
+HANDLE WITH CARE
+FRAGILE
+MADE IN GERMANY
+
+Box 7 - NUMBER OF PACKAGES
+6 Wooden Crates
+
+Box 8 - NATURE OF GOODS
+Industrial CNC Machine Components
+- CNC Spindle Motor Assembly (2 units)
+- Control Panel Unit (1 unit)
+- Precision Ball Screws Set (1 set)
+- Servo Motors (4 units)
+- Mounting Hardware Kit (2 kits)
+
+Box 9 - GROSS WEIGHT (KG)
+2,450 KG
+
+Box 10 - VOLUME (M3)
+8.5 CBM
+
+Box 11 - SENDER'S INSTRUCTIONS
+- Handle with extreme care
+- Keep dry and protected
+- Do not stack
+- Temperature: Ambient (15-25°C)
+- Notify consignee 1 hour before delivery
+
+Box 12 - FREIGHT AND CHARGES
+Freight Prepaid
+Terms: DAP Lyon (Incoterms 2020)
+
+Box 13 - CARRIER
+EuroTrans Spedition AG
+Hauptstrasse 120
+79108 Freiburg, Germany
+Vehicle Registration: FR-ET 4521
+Trailer: FR-TR 8921
+Driver: Klaus Becker
+License: DE-DL-789456
+
+Box 14 - SUCCESSIVE CARRIERS
+None - Direct delivery
+
+Box 15 - CASH ON DELIVERY
+Not applicable
+
+Box 16 - DATE AND PLACE OF ISSUE
+Stuttgart, Germany
+November 15, 2024
+
+---
+
+GOODS RECEIVED AT DESTINATION
+
+Delivery Date: November 16, 2024
+Delivery Time: 14:30
+Delivery Status: Delivered - Partial Damage
+
+RECEIPT CONFIRMATION
+All 6 crates received.
+
+EXCEPTIONS NOTED:
+Crate 3 (Control Panel Unit):
+- External damage to wooden crate observed
+- Corner crushed approximately 15cm x 10cm
+- Internal inspection revealed minor cosmetic damage to control panel housing
+- Functionality not verified at time of delivery
+- Photos taken: 4 photos
+- Carrier notified immediately
+
+RESERVATIONS
+Crate 3 received with visible external damage. Contents to be inspected.
+Damage noted before signing.
+
+Received By: Pierre Dupont
+Position: Warehouse Manager
+Company Stamp: [STAMPED - Equipements Industriels Lyon SAS]
+Signature: [SIGNED]
+Date: November 16, 2024
+Time: 14:45
+
+---
+
+DRIVER ACKNOWLEDGMENT
+Driver Name: Klaus Becker
+Signature: [SIGNED]
+Date: November 16, 2024
+Time: 14:45
+Note: Damage to Crate 3 acknowledged. Occurred during loading at origin.
+
+---
+
+Box 22 - SENDER'S SIGNATURE
+Maschinenbau Weber GmbH
+Hans Mueller
+[SIGNED]
+November 15, 2024
+
+Box 23 - CARRIER'S SIGNATURE
+EuroTrans Spedition AG
+Klaus Becker
+[SIGNED]
+November 15, 2024
+
+Box 24 - CONSIGNEE'S SIGNATURE
+With reservations as noted above
+Pierre Dupont
+[SIGNED WITH RESERVATIONS]
+November 16, 2024
+
+---
+
+CLAIM INFORMATION
+Claim Status: Filed
+Claim Number: CLM-2024-ET-DE-FR-002
+Claim Filed To: EuroTrans Spedition AG
+Claim Date: November 16, 2024
+Estimated Damage Value: EUR 2,500.00

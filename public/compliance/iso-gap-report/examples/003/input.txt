@@ -1,0 +1,106 @@
+SECURITY AUDIT - DRAFT / INCOMPLETE
+====================================
+STATUS: PRELIMINARY - DO NOT DISTRIBUTE
+Confidentiality: INTERNAL ONLY
+
+Client: [REDACTED - see NDA ref. 2024-NDA-0892]
+Location: Multiple (see appendix - MISSING)
+Date: ???-04-2024 (exact date pending confirmation)
+Auditor: J. [SURNAME ILLEGIBLE DUE TO SCAN QUALITY]
+
+ASSESSMENT OVERVIEW
+-------------------
+This assessment was conducted against ISO 27001:2013 framework.
+NOTE: Client has requested mapping to ISO 27001:2022 controls -
+conversion in progress but NOT COMPLETE.
+
+SCOPE: TBD - scope document under legal review
+
+CONTROL MAPPING ISSUES
+----------------------
+Legacy control IDs found in documentation - partial translation:
+
+OLD FORMAT (2013)     NEW FORMAT (2022)     STATUS
+A.5.1.1              -> A.5.1               Mapped
+A.5.1.2              -> A.5.1               Mapped (merged)
+A.6.1.1              -> A.5.2               Mapped
+A.6.1.2              -> ???                 TRANSLATION PENDING
+A.6.2.1              -> A.6.7               Mapped
+A.6.2.2              -> A.8.1               Mapped
+A.9.1.1              -> A.5.15              Mapped
+A.9.4.3              -> A.8.5               Mapped
+A.12.6.1             -> A.8.8               Mapped
+A.14.2.1             -> A.8.25/A.8.26       Split - VERIFY
+
+PARTIAL RESULTS (Subject to revision)
+-------------------------------------
+
+DISCLAIMER: Numbers below are ESTIMATES only. Final tallies pending.
+
+Total Controls Assessed: ~60-70 (exact count TBD)
+Implemented: 45 (approx.)
+Partially Implemented: 8-12 (range)
+Not Implemented: 5-10 (range)
+Not Applicable: Some (not quantified)
+
+Estimated Compliance: 65-75% (confidence: LOW)
+
+KNOWN GAPS (Preliminary - Unverified)
+-------------------------------------
+
+Category A.5 (Organisational):
+  - A.5.?? - Politique de securite [French text - translation needed]
+  - A.5.23 - Cloud security - status unclear
+  - A.5.30 - Business continuity - MAYBE implemented?
+
+Category A.8 (Technological):
+  - A.8.8 - Vuln mgmt - NOT IMPL [abbreviated]
+  - A.8.16 - "Monitoring" - Conflicting evidence
+    * IT claims: Implemented
+    * Auditor observation: No SIEM found
+    * Status: DISPUTED
+  - A.8.25/26 - Dev security - Partially? (see notes below)
+
+UNRESOLVED FINDINGS
+-------------------
+
+1. Control A.8.16 (Monitoring)
+   IT Director states: "We have monitoring in place"
+   Evidence provided: CloudWatch screenshots (undated)
+   Auditor concern: No centralized logging, no SIEM, no 24/7 coverage
+   RESOLUTION REQUIRED: Management decision pending
+
+2. Control Evidence Missing
+   The following controls could not be verified due to missing documentation:
+   - A.5.7: Threat intel subscription expired 6 months ago??
+   - A.8.9: Config management - server list incomplete
+   - A.6.3: Training records "being migrated to new HR system"
+
+3. Data Quality Issues
+   - Multiple document versions provided (which is authoritative?)
+   - Some policies dated 2019 (>3 years old, may be obsolete)
+   - Conflicting information between IT and Compliance teams
+
+RISK ASSESSMENT: NOT POSSIBLE
+-----------------------------
+Risk level cannot be determined due to:
+- Incomplete control assessment
+- Disputed findings
+- Missing evidence
+- Scope not finalized
+
+NEXT STEPS
+----------
+[] Resolve disputed findings with management
+[] Obtain missing documentation
+[] Complete control mapping to 2022 standard
+[] Finalize scope statement
+[] Recalculate compliance percentage
+
+THIS DOCUMENT IS A WORKING DRAFT
+Report cannot be finalized until above items resolved.
+Estimated completion: Unknown
+
+---
+WATERMARK: DRAFT v0.3 - NOT FOR DISTRIBUTION
+Page: 1 of ? (additional pages pending)

@@ -1,0 +1,160 @@
+================================================================================
+                         CHARLES SCHWAB & CO., INC.
+                      INVESTMENT ACCOUNT STATEMENT
+================================================================================
+
+Account Holder: JAMES R. ANDERSON
+Account Number: ****-5678
+Account Type: Individual Brokerage Account
+Statement Period: November 1, 2024 - November 30, 2024
+Statement Date: December 1, 2024
+
+Tax ID: XXX-XX-4523
+Investment Advisor: Sarah M. Williams (License #CRD-789456)
+
+================================================================================
+                           ACCOUNT SUMMARY
+================================================================================
+
+Beginning Value (Nov 1):                              $487,234.56
+Ending Value (Nov 30):                                $512,891.23
+
+Net Change:                                            $25,656.67
+Net Change Percentage:                                      +5.27%
+
+Cash & Money Market Balance:                           $18,456.78
+Securities Value:                                     $494,434.45
+
+================================================================================
+                          ACTIVITY SUMMARY
+================================================================================
+
+Deposits:                                               $5,000.00
+Withdrawals:                                                $0.00
+Transfers In:                                               $0.00
+Transfers Out:                                              $0.00
+Dividends Received:                                     $1,234.56
+Interest Income:                                           $45.23
+Realized Gains/Losses:                                  $2,890.45
+Fees & Commissions:                                       ($12.50)
+
+================================================================================
+                            HOLDINGS
+================================================================================
+
+EQUITIES
+--------------------------------------------------------------------------------
+Symbol  | Security Name                  | Qty    | Price    | Mkt Value   | Cost Basis  | Unrealized G/L
+--------|--------------------------------|--------|----------|-------------|-------------|---------------
+AAPL    | Apple Inc.                     | 250    | $189.45  | $47,362.50  | $38,500.00  | +$8,862.50
+MSFT    | Microsoft Corporation          | 180    | $378.92  | $68,205.60  | $52,340.00  | +$15,865.60
+GOOGL   | Alphabet Inc. Class A          | 100    | $141.23  | $14,123.00  | $12,450.00  | +$1,673.00
+AMZN    | Amazon.com Inc.               | 125    | $186.54  | $23,317.50  | $18,750.00  | +$4,567.50
+NVDA    | NVIDIA Corporation             | 85     | $498.56  | $42,377.60  | $28,900.00  | +$13,477.60
+JPM     | JPMorgan Chase & Co.           | 200    | $198.34  | $39,668.00  | $35,200.00  | +$4,468.00
+
+CUSIP: 037833100 (AAPL), 594918104 (MSFT), 02079K305 (GOOGL)
+       023135106 (AMZN), 67066G104 (NVDA), 46625H100 (JPM)
+
+FIXED INCOME
+--------------------------------------------------------------------------------
+Symbol  | Security Name                  | Qty    | Price    | Mkt Value   | Cost Basis  | Unrealized G/L
+--------|--------------------------------|--------|----------|-------------|-------------|---------------
+BND     | Vanguard Total Bond Market ETF | 450    | $72.45   | $32,602.50  | $34,650.00  | -$2,047.50
+VCIT    | Vanguard Interm Corp Bond ETF  | 300    | $79.23   | $23,769.00  | $25,200.00  | -$1,431.00
+TLT     | iShares 20+ Year Treasury ETF  | 150    | $91.56   | $13,734.00  | $15,000.00  | -$1,266.00
+
+MUTUAL FUNDS
+--------------------------------------------------------------------------------
+Symbol  | Security Name                  | Shares | NAV      | Mkt Value   | Cost Basis  | Unrealized G/L
+--------|--------------------------------|--------|----------|-------------|-------------|---------------
+VFIAX   | Vanguard 500 Index Admiral     | 325.45 | $478.92  | $155,878.55 | $125,000.00 | +$30,878.55
+VBTLX   | Vanguard Total Bond Mkt Admiral| 456.78 | $9.87    | $4,508.42   | $4,800.00   | -$291.58
+
+MONEY MARKET
+--------------------------------------------------------------------------------
+SWVXX   | Schwab Value Advantage MF      | 18,456.78 | $1.00 | $18,456.78  | $18,456.78  | $0.00
+
+TOTAL HOLDINGS VALUE:                                 $512,891.23
+
+================================================================================
+                         ASSET ALLOCATION
+================================================================================
+
+Asset Class          |    Value       |  Percentage  | Target
+---------------------|----------------|--------------|--------
+Equities             |  $235,054.20   |    45.8%     |  50%
+Fixed Income         |  $74,614.92    |    14.6%     |  20%
+Mutual Funds (Equity)|  $155,878.55   |    30.4%     |  25%
+Cash & Equivalents   |  $47,343.56    |     9.2%     |   5%
+TOTAL                |  $512,891.23   |   100.0%     | 100%
+
+================================================================================
+                          TRANSACTIONS
+================================================================================
+
+Date       | Settle    | Type     | Symbol | Description              | Qty    | Price   | Amount     | Fees
+-----------|-----------|----------|--------|--------------------------|--------|---------|------------|------
+11/05/2024 | 11/07/2024| Buy      | NVDA   | NVIDIA Corporation       | 25     | $472.30 | -$11,807.50| $4.95
+11/08/2024 | 11/12/2024| Sell     | XOM    | Exxon Mobil Corp        | 100    | $118.45 | +$11,845.00| $4.95
+11/12/2024 | 11/14/2024| Buy      | AAPL   | Apple Inc.              | 50     | $185.20 | -$9,260.00 | $0.00
+11/15/2024 | 11/15/2024| Dividend | MSFT   | Microsoft Corporation    | -      | -       | +$356.40   | $0.00
+11/18/2024 | 11/18/2024| Dividend | AAPL   | Apple Inc.              | -      | -       | +$60.00    | $0.00
+11/20/2024 | 11/20/2024| Interest | SWVXX  | MM Interest             | -      | -       | +$45.23    | $0.00
+11/22/2024 | 11/26/2024| Buy      | BND    | Vanguard Total Bond ETF | 100    | $72.15  | -$7,215.00 | $0.00
+11/25/2024 | 11/25/2024| Dividend | JPM    | JPMorgan Chase & Co.    | -      | -       | +$260.00   | $0.00
+11/28/2024 | 11/28/2024| Dividend | VFIAX  | Vanguard 500 Index      | -      | -       | +$558.16   | $0.00
+11/29/2024 | 11/29/2024| Transfer | -      | ACH Deposit             | -      | -       | +$5,000.00 | $0.00
+
+================================================================================
+                      DIVIDEND & INTEREST INCOME
+================================================================================
+
+Date       | Symbol | Description                    | Type           | Amount    | Reinvested
+-----------|--------|--------------------------------|----------------|-----------|------------
+11/15/2024 | MSFT   | Microsoft Corporation          | Qualified      | $356.40   | No
+11/18/2024 | AAPL   | Apple Inc.                     | Qualified      | $60.00    | No
+11/20/2024 | SWVXX  | Money Market Interest          | Interest       | $45.23    | No
+11/25/2024 | JPM    | JPMorgan Chase & Co.           | Qualified      | $260.00   | No
+11/28/2024 | VFIAX  | Vanguard 500 Index Admiral     | Qualified      | $558.16   | Yes
+
+Year-to-Date Totals:
+  Qualified Dividends:    $8,945.67
+  Non-Qualified Dividends: $1,234.56
+  Interest Income:          $423.89
+
+================================================================================
+                         FEES & CHARGES
+================================================================================
+
+Date       | Description                          | Amount
+-----------|--------------------------------------|----------
+11/05/2024 | Commission - NVDA Buy                | $4.95
+11/08/2024 | Commission - XOM Sell                | $4.95
+11/30/2024 | Account Maintenance Fee              | $2.60
+
+Total Fees for Period: $12.50
+
+================================================================================
+                       TAX INFORMATION (YTD)
+================================================================================
+
+Taxable Dividends:                                     $10,180.23
+Qualified Dividends:                                    $8,945.67
+Tax-Exempt Interest:                                        $0.00
+Short-Term Capital Gains:                               $1,245.67
+Long-Term Capital Gains:                                $5,890.34
+Foreign Taxes Paid:                                       $123.45
+
+================================================================================
+                        IMPORTANT NOTICES
+================================================================================
+
+* Your account has been opted into dividend reinvestment for VFIAX
+* Market data as of market close November 29, 2024
+* Cost basis shown reflects average cost method
+* Contact your tax advisor for personalized tax advice
+
+================================================================================
+Member SIPC | Charles Schwab & Co., Inc. | www.schwab.com
+================================================================================

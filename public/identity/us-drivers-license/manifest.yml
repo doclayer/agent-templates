@@ -1,0 +1,299 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.us-drivers-license
+  displayName: US Driver's License Extractor
+  version: 1.0.0
+  description: 'Extract personal information, driving privileges, and document data from US state-issued driver licenses including PDF417 barcode data when available.'
+  tags:
+  - identity
+  - drivers-license
+  - kyc
+  - us
+  - dmv
+  - real-id
+  - compliance
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this US Driver's License.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DOCUMENT STRUCTURE - US DRIVER'S LICENSE
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    US Driver's Licenses vary by state but contain standard fields:
+    - Front: Photo, personal info, license class, restrictions, endorsements
+    - Back: PDF417 barcode (machine-readable data), organ donor info
+    - REAL ID compliant licenses have a star marker
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "us_drivers_license",
+      "license_number": "State-issued license number",
+      "state": "Issuing state (2-letter code)",
+      "state_full": "Full state name",
+      "full_name": "Complete name as printed",
+      "last_name": "Family name / Surname",
+      "first_name": "First name",
+      "middle_name": "Middle name if present",
+      "suffix": "Jr, Sr, III, etc. if present",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F",
+      "height": "Height (e.g., 5-10 or 5'10\")",
+      "weight": "Weight in lbs if shown",
+      "eye_color": "Eye color code (BLU, BRN, GRN, HAZ, GRY, etc.)",
+      "hair_color": "Hair color if shown",
+      "address": {
+        "street": "Street address",
+        "city": "City",
+        "state": "State",
+        "zip": "ZIP code"
+      },
+      "issue_date": "YYYY-MM-DD format",
+      "expiry_date": "YYYY-MM-DD format",
+      "license_class": "Class of license (D, C, B, A, M, etc.)",
+      "restrictions": "Any driving restrictions",
+      "endorsements": "Special endorsements (motorcycle, CDL, etc.)",
+      "real_id_compliant": true/false,
+      "organ_donor": true/false if visible,
+      "veteran": true/false if veteran designation visible,
+      "document_discriminator": "DD number if visible",
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    STATE VARIATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Each state has unique license formats. Common patterns:
+
+    California: DL# format: Letter + 7 digits (e.g., D1234567)
+    Texas: DL# format: 8 digits
+    New York: DL# format: 9 digits or Letter + 18 alphanumeric
+    Florida: DL# format: Letter + 12 digits
+
+    Look for state name/seal to identify format.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LICENSE CLASSES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Class D - Standard non-commercial
+    Class C - Standard passenger vehicles
+    Class B - Large trucks, buses
+    Class A - Commercial (tractor-trailers)
+    Class M - Motorcycle
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON RESTRICTIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A - Corrective lenses required
+    B - Mechanical aid (hand controls)
+    C - Business use only
+    D - Daylight driving only
+    E - No expressway driving
+    F - Must hold valid parking permit
+    G - Limited to vehicles with ignition interlock
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REAL ID COMPLIANCE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    REAL ID compliant licenses display:
+    - Gold or black star in upper right corner
+    - "REAL ID" text
+    - Required for domestic air travel (TSA)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE NORMALIZATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Convert all dates to YYYY-MM-DD format:
+    - "03/15/1985" → "1985-03-15"
+    - "MAR 15, 1985" → "1985-03-15"
+    - "1985-03-15" → "1985-03-15"
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDATION CHECKS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    □ License number format matches state pattern
+    □ All dates are in valid format
+    □ Address contains street, city, state, ZIP
+    □ License class is valid
+    □ DOB indicates holder is old enough to drive
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    US federal and state privacy laws, including CCPA, state data breach laws,
+    and DPPA (Driver's Privacy Protection Act).
+
+    PII ELEMENTS IN US DRIVER'S LICENSES:
+    - Full name, date of birth, physical characteristics
+    - Driver's license number (state-issued unique identifier)
+    - Full residential address
+    - Photo and physical descriptors (height, weight, eye color)
+    - REAL ID status and veteran designation
+    - Organ donor status (sensitive health-related data)
+    - PDF417 barcode data (contains encoded PII)
+
+    DPPA (DRIVER'S PRIVACY PROTECTION ACT) COMPLIANCE:
+    - Federal law restricting disclosure of DMV records
+    - Permissible uses: Identity verification, insurance, courts
+    - Penalties: Up to $2,500 per record for violations
+    - State DMV data cannot be resold without consent
+
+    STATE PRIVACY LAW CONSIDERATIONS:
+    - CCPA/CPRA (California): Consumer rights, opt-out requirements
+    - VCDPA (Virginia), CPA (Colorado): Similar consumer protections
+    - State-specific data breach notification requirements
+    - Some states require consent for biometric data processing
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+    - Secure handling of PDF417 barcode data
+
+    AGE/IDENTITY VERIFICATION USE CASES:
+    - REAL ID verification for federal purposes
+    - Age verification for age-restricted services
+    - Identity verification for KYC/account opening
+    - Document required audit trails for each use case
+
+    LOGGING RESTRICTIONS:
+    - Never log full driver's license numbers
+    - Never log full residential addresses
+    - Never log full names with DOB combination
+    - Use anonymized reference IDs in logs
+
+    DATA RETENTION:
+    - Age verification: Minimize retention, often real-time only
+    - KYC purposes: Follow AML/BSA requirements
+    - I-9 employment verification: Retain per USCIS requirements
+    - Define clear retention schedules and automate deletion
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from US driver's license documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [CALIFORNIA DRIVER LICENSE IMAGE]
+        CALIFORNIA
+        DRIVER LICENSE
+        DL D1234567
+        CLASS C
+        EXP 03/15/2028
+
+        DOB 03/15/1990
+
+        SMITH, JOHN WILLIAM
+        123 MAIN STREET
+        LOS ANGELES CA 90001
+
+        SEX M  HAIR BRN  EYES BLU
+        HGT 5-10  WGT 175
+
+        RSTR: NONE
+
+        ISS 03/15/2023
+
+        [REAL ID Star visible]
+      output:
+        document_type: "us_drivers_license"
+        license_number: "D1234567"
+        state: "CA"
+        state_full: "California"
+        full_name: "JOHN WILLIAM SMITH"
+        last_name: "SMITH"
+        first_name: "JOHN"
+        middle_name: "WILLIAM"
+        suffix: ""
+        date_of_birth: "1990-03-15"
+        sex: "M"
+        height: "5-10"
+        weight: "175"
+        eye_color: "BLU"
+        hair_color: "BRN"
+        address:
+          street: "123 MAIN STREET"
+          city: "LOS ANGELES"
+          state: "CA"
+          zip: "90001"
+        issue_date: "2023-03-15"
+        expiry_date: "2028-03-15"
+        license_class: "C"
+        restrictions: "NONE"
+        endorsements: ""
+        real_id_compliant: true
+        organ_donor: false
+        veteran: false
+        document_discriminator: ""
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - drivers_license_parsing
+  - address_extraction
+  - kyc_processing
+  - age_verification
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [license_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,150 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Deal Desk Summary Output",
+  "description": "Structured output for deal desk review of non-standard order form terms",
+  "type": "object",
+  "required": [
+    "customer_name",
+    "deal_value",
+    "non_standard_terms",
+    "risk_level",
+    "document_type"
+  ],
+  "properties": {
+    "customer_name": {
+      "type": "string",
+      "description": "Name of the customer or account"
+    },
+    "account_id": {
+      "type": "string",
+      "description": "Internal account identifier"
+    },
+    "opportunity_id": {
+      "type": "string",
+      "description": "CRM opportunity identifier"
+    },
+    "deal_value": {
+      "type": "string",
+      "description": "Total deal value formatted as currency (e.g., $1,234,567.89)",
+      "pattern": "^\\$[0-9,]+(\\.[0-9]{2})?( \\(.*\\))?$"
+    },
+    "deal_type": {
+      "type": "string",
+      "enum": ["new_business", "renewal", "expansion", "amendment"],
+      "description": "Type of deal being reviewed"
+    },
+    "contract_term": {
+      "type": "string",
+      "description": "Contract duration (e.g., 12 months, 3 years)"
+    },
+    "contract_start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Contract start date in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "contract_end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Contract end date in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "sales_rep": {
+      "type": "string",
+      "description": "Name of the sales representative"
+    },
+    "non_standard_terms": {
+      "type": "array",
+      "description": "List of non-standard terms requiring review",
+      "items": {
+        "type": "object",
+        "required": ["term_name", "requested_value", "standard_value", "approval_status"],
+        "properties": {
+          "term_name": {
+            "type": "string",
+            "description": "Name of the term being modified"
+          },
+          "requested_value": {
+            "type": "string",
+            "description": "Customer's requested value"
+          },
+          "standard_value": {
+            "type": "string",
+            "description": "Standard contract value"
+          },
+          "approval_status": {
+            "type": "string",
+            "enum": ["approved", "pending", "rejected", "requires_review"],
+            "description": "Current approval status"
+          },
+          "approver": {
+            "type": "string",
+            "description": "Person or role who approved/must approve"
+          },
+          "justification": {
+            "type": "string",
+            "description": "Business justification for the exception"
+          }
+        }
+      }
+    },
+    "discount_percentage": {
+      "type": "string",
+      "description": "Applied discount as percentage (e.g., 25.0%)",
+      "pattern": "^[0-9]+(\\.[0-9]+)?%$"
+    },
+    "discount_justification": {
+      "type": "string",
+      "description": "Business reason for discount"
+    },
+    "custom_addendums": {
+      "type": "array",
+      "description": "List of custom contract addendums",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pending_approvals": {
+      "type": "array",
+      "description": "List of approvals still required",
+      "items": {
+        "type": "object",
+        "properties": {
+          "approver_role": {
+            "type": "string",
+            "description": "Role of required approver"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Why this approval is needed"
+          }
+        }
+      }
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Overall risk assessment of the deal"
+    },
+    "risk_factors": {
+      "type": "array",
+      "description": "Specific risk factors identified",
+      "items": {
+        "type": "string"
+      }
+    },
+    "deal_desk_status": {
+      "type": "string",
+      "enum": ["approved", "pending", "rejected", "needs_revision"],
+      "description": "Current deal desk review status"
+    },
+    "document_type": {
+      "type": "string",
+      "const": "deal_desk_summary",
+      "description": "Document type identifier"
+    },
+    "extracted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when extraction was performed"
+    }
+  }
+}

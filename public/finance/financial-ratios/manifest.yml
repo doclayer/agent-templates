@@ -1,0 +1,455 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.financial-ratios
+  displayName: Financial Ratios Analyzer
+  version: 1.0.0
+  description: 'Extract and calculate financial ratios from financial statements and analysis reports. Covers liquidity, profitability, leverage, efficiency, and valuation metrics with trend analysis.'
+  tags:
+  - finance
+  - financial-ratios
+  - financial-analysis
+  - valuation
+  - metrics
+  - benchmarking
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Financial Ratios and Metrics for comprehensive financial analysis.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    RATIO CATEGORIES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Liquidity Ratios: Measure ability to meet short-term obligations
+    Profitability Ratios: Measure earnings relative to various bases
+    Leverage Ratios: Measure financial structure and debt capacity
+    Efficiency Ratios: Measure asset utilization and operational efficiency
+    Valuation Ratios: Measure market value relative to fundamentals
+    Cash Flow Ratios: Measure cash generation and coverage
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "financial_ratios",
+      "analysis_date": "YYYY-MM-DD",
+      "period_end": "YYYY-MM-DD",
+      "fiscal_year": "YYYY",
+
+      "entity_info": {
+        "company_name": "Company name",
+        "ticker_symbol": "Stock ticker",
+        "industry": "Industry classification",
+        "sector": "GICS sector",
+        "market_cap": "Market capitalization",
+        "enterprise_value": "EV"
+      },
+
+      "liquidity_ratios": {
+        "current_ratio": {
+          "value": "Ratio",
+          "formula": "Current Assets / Current Liabilities",
+          "interpretation": "Above 1.0 indicates ability to cover short-term obligations",
+          "trend": "Improving/Stable/Declining",
+          "industry_benchmark": "Industry average"
+        },
+        "quick_ratio": {
+          "value": "Ratio",
+          "formula": "(Current Assets - Inventory) / Current Liabilities",
+          "interpretation": "Acid test ratio - more conservative liquidity measure",
+          "trend": "Improving/Stable/Declining"
+        },
+        "cash_ratio": {
+          "value": "Ratio",
+          "formula": "Cash & Equivalents / Current Liabilities",
+          "interpretation": "Most conservative liquidity measure"
+        },
+        "working_capital": {
+          "value": "Amount",
+          "formula": "Current Assets - Current Liabilities"
+        },
+        "operating_cash_flow_ratio": {
+          "value": "Ratio",
+          "formula": "Operating Cash Flow / Current Liabilities"
+        }
+      },
+
+      "profitability_ratios": {
+        "gross_margin": {
+          "value": "Percentage",
+          "formula": "(Revenue - COGS) / Revenue",
+          "trend": "Improving/Stable/Declining",
+          "industry_benchmark": "Industry average"
+        },
+        "operating_margin": {
+          "value": "Percentage",
+          "formula": "Operating Income / Revenue",
+          "also_known_as": "EBIT Margin",
+          "trend": "Improving/Stable/Declining"
+        },
+        "ebitda_margin": {
+          "value": "Percentage",
+          "formula": "EBITDA / Revenue"
+        },
+        "net_profit_margin": {
+          "value": "Percentage",
+          "formula": "Net Income / Revenue",
+          "trend": "Improving/Stable/Declining"
+        },
+        "return_on_assets": {
+          "value": "Percentage",
+          "formula": "Net Income / Average Total Assets",
+          "interpretation": "Efficiency of asset utilization",
+          "trend": "Improving/Stable/Declining"
+        },
+        "return_on_equity": {
+          "value": "Percentage",
+          "formula": "Net Income / Average Shareholders Equity",
+          "interpretation": "Return generated for shareholders",
+          "trend": "Improving/Stable/Declining",
+          "industry_benchmark": "Industry average"
+        },
+        "return_on_invested_capital": {
+          "value": "Percentage",
+          "formula": "NOPAT / Invested Capital",
+          "interpretation": "Return on all capital employed"
+        },
+        "return_on_capital_employed": {
+          "value": "Percentage",
+          "formula": "EBIT / Capital Employed"
+        }
+      },
+
+      "leverage_ratios": {
+        "debt_to_equity": {
+          "value": "Ratio",
+          "formula": "Total Debt / Total Equity",
+          "interpretation": "Financial leverage measure",
+          "trend": "Improving/Stable/Declining",
+          "industry_benchmark": "Industry average"
+        },
+        "debt_to_assets": {
+          "value": "Ratio",
+          "formula": "Total Debt / Total Assets"
+        },
+        "debt_to_capital": {
+          "value": "Ratio",
+          "formula": "Total Debt / (Total Debt + Equity)"
+        },
+        "net_debt_to_ebitda": {
+          "value": "Ratio",
+          "formula": "(Total Debt - Cash) / EBITDA",
+          "interpretation": "Years to repay debt from EBITDA"
+        },
+        "interest_coverage": {
+          "value": "Ratio",
+          "formula": "EBIT / Interest Expense",
+          "interpretation": "Ability to service interest payments",
+          "trend": "Improving/Stable/Declining"
+        },
+        "fixed_charge_coverage": {
+          "value": "Ratio",
+          "formula": "(EBIT + Lease Payments) / (Interest + Lease Payments)"
+        },
+        "equity_multiplier": {
+          "value": "Ratio",
+          "formula": "Total Assets / Shareholders Equity"
+        },
+        "long_term_debt_to_equity": {
+          "value": "Ratio",
+          "formula": "Long-term Debt / Total Equity"
+        }
+      },
+
+      "efficiency_ratios": {
+        "asset_turnover": {
+          "value": "Ratio",
+          "formula": "Revenue / Average Total Assets",
+          "interpretation": "Revenue generated per dollar of assets",
+          "trend": "Improving/Stable/Declining"
+        },
+        "fixed_asset_turnover": {
+          "value": "Ratio",
+          "formula": "Revenue / Average Fixed Assets"
+        },
+        "inventory_turnover": {
+          "value": "Ratio",
+          "formula": "COGS / Average Inventory",
+          "days_inventory_outstanding": "Days"
+        },
+        "receivables_turnover": {
+          "value": "Ratio",
+          "formula": "Revenue / Average Accounts Receivable",
+          "days_sales_outstanding": "Days"
+        },
+        "payables_turnover": {
+          "value": "Ratio",
+          "formula": "COGS / Average Accounts Payable",
+          "days_payables_outstanding": "Days"
+        },
+        "cash_conversion_cycle": {
+          "value": "Days",
+          "formula": "DIO + DSO - DPO",
+          "interpretation": "Days to convert inventory to cash"
+        },
+        "working_capital_turnover": {
+          "value": "Ratio",
+          "formula": "Revenue / Average Working Capital"
+        }
+      },
+
+      "valuation_ratios": {
+        "price_to_earnings": {
+          "value": "Ratio",
+          "formula": "Stock Price / EPS",
+          "ttm_value": "Trailing 12-month P/E",
+          "forward_value": "Forward P/E",
+          "industry_benchmark": "Industry average"
+        },
+        "peg_ratio": {
+          "value": "Ratio",
+          "formula": "P/E / Earnings Growth Rate"
+        },
+        "price_to_book": {
+          "value": "Ratio",
+          "formula": "Market Cap / Book Value",
+          "industry_benchmark": "Industry average"
+        },
+        "price_to_sales": {
+          "value": "Ratio",
+          "formula": "Market Cap / Revenue"
+        },
+        "price_to_cash_flow": {
+          "value": "Ratio",
+          "formula": "Market Cap / Operating Cash Flow"
+        },
+        "ev_to_ebitda": {
+          "value": "Ratio",
+          "formula": "Enterprise Value / EBITDA",
+          "industry_benchmark": "Industry average"
+        },
+        "ev_to_revenue": {
+          "value": "Ratio",
+          "formula": "Enterprise Value / Revenue"
+        },
+        "ev_to_ebit": {
+          "value": "Ratio",
+          "formula": "Enterprise Value / EBIT"
+        },
+        "dividend_yield": {
+          "value": "Percentage",
+          "formula": "Annual Dividend / Stock Price"
+        },
+        "earnings_yield": {
+          "value": "Percentage",
+          "formula": "EPS / Stock Price (inverse of P/E)"
+        }
+      },
+
+      "cash_flow_ratios": {
+        "operating_cash_flow_margin": {
+          "value": "Percentage",
+          "formula": "Operating Cash Flow / Revenue"
+        },
+        "free_cash_flow_margin": {
+          "value": "Percentage",
+          "formula": "Free Cash Flow / Revenue"
+        },
+        "cash_flow_to_debt": {
+          "value": "Ratio",
+          "formula": "Operating Cash Flow / Total Debt"
+        },
+        "free_cash_flow_to_equity": {
+          "value": "Amount",
+          "formula": "FCF - Interest × (1-Tax Rate) + Net Borrowing"
+        },
+        "capex_to_operating_cash_flow": {
+          "value": "Ratio",
+          "formula": "Capital Expenditures / Operating Cash Flow"
+        },
+        "cash_return_on_assets": {
+          "value": "Percentage",
+          "formula": "Operating Cash Flow / Total Assets"
+        }
+      },
+
+      "dupont_analysis": {
+        "roe_decomposition": {
+          "return_on_equity": "Percentage",
+          "net_profit_margin": "Percentage",
+          "asset_turnover": "Ratio",
+          "equity_multiplier": "Ratio",
+          "formula": "ROE = NPM × Asset Turnover × Equity Multiplier"
+        },
+        "five_factor_dupont": {
+          "tax_burden": "Net Income / EBT",
+          "interest_burden": "EBT / EBIT",
+          "operating_margin": "EBIT / Revenue",
+          "asset_turnover": "Revenue / Assets",
+          "financial_leverage": "Assets / Equity"
+        }
+      },
+
+      "per_share_metrics": {
+        "earnings_per_share": {
+          "basic_eps": "Amount",
+          "diluted_eps": "Amount"
+        },
+        "book_value_per_share": "Amount",
+        "tangible_book_value_per_share": "Amount",
+        "cash_per_share": "Amount",
+        "free_cash_flow_per_share": "Amount",
+        "revenue_per_share": "Amount",
+        "dividends_per_share": "Amount"
+      },
+
+      "growth_metrics": {
+        "revenue_growth": {
+          "yoy": "Percentage",
+          "cagr_3yr": "Percentage",
+          "cagr_5yr": "Percentage"
+        },
+        "earnings_growth": {
+          "yoy": "Percentage",
+          "cagr_3yr": "Percentage",
+          "cagr_5yr": "Percentage"
+        },
+        "book_value_growth": {
+          "yoy": "Percentage"
+        },
+        "dividend_growth": {
+          "yoy": "Percentage",
+          "cagr_5yr": "Percentage"
+        }
+      },
+
+      "dividend_metrics": {
+        "dividend_yield": "Percentage",
+        "dividend_payout_ratio": {
+          "value": "Percentage",
+          "formula": "Dividends / Net Income"
+        },
+        "dividend_coverage_ratio": {
+          "value": "Ratio",
+          "formula": "EPS / DPS"
+        },
+        "free_cash_flow_payout": {
+          "value": "Percentage",
+          "formula": "Dividends / Free Cash Flow"
+        },
+        "consecutive_dividend_years": "Number of years"
+      },
+
+      "trend_analysis": {
+        "periods_compared": ["YYYY", "YYYY", "YYYY"],
+        "key_ratio_trends": [
+          {
+            "ratio": "Ratio name",
+            "values": ["Value1", "Value2", "Value3"],
+            "trend_direction": "Improving/Stable/Declining",
+            "significance": "Notable change description"
+          }
+        ]
+      },
+
+      "peer_comparison": {
+        "peer_group": ["Peer company names"],
+        "metrics_compared": [
+          {
+            "metric": "Metric name",
+            "company_value": "Value",
+            "peer_average": "Value",
+            "peer_median": "Value",
+            "percentile_rank": "Percentile"
+          }
+        ]
+      },
+
+      "quality_indicators": {
+        "altman_z_score": {
+          "value": "Score",
+          "interpretation": "Safe/Gray Zone/Distress"
+        },
+        "piotroski_f_score": {
+          "value": "Score (0-9)",
+          "interpretation": "Financial strength indicator"
+        },
+        "beneish_m_score": {
+          "value": "Score",
+          "interpretation": "Earnings manipulation indicator"
+        },
+        "accruals_ratio": {
+          "value": "Ratio",
+          "interpretation": "Earnings quality measure"
+        }
+      },
+
+      "calculation_inputs": {
+        "revenue": "Amount",
+        "cost_of_goods_sold": "Amount",
+        "gross_profit": "Amount",
+        "operating_income": "Amount",
+        "ebitda": "Amount",
+        "net_income": "Amount",
+        "total_assets": "Amount",
+        "current_assets": "Amount",
+        "total_liabilities": "Amount",
+        "current_liabilities": "Amount",
+        "total_equity": "Amount",
+        "total_debt": "Amount",
+        "cash_and_equivalents": "Amount",
+        "operating_cash_flow": "Amount",
+        "capital_expenditures": "Amount",
+        "shares_outstanding": "Number"
+      },
+
+      "validation": {
+        "all_inputs_present": true/false,
+        "ratios_calculated_correctly": true/false,
+        "trends_identified": true/false,
+        "benchmarks_available": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract financial ratios data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - ratio_calculation
+  - trend_analysis
+  - benchmarking
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 35
+    max_tokens_per_run: 100000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

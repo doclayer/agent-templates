@@ -1,0 +1,860 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Customs Declaration Extraction Schema",
+  "description": "JSON Schema for Customs Declaration document extraction output supporting US CBP, EU SAD, and other national customs formats",
+  "type": "object",
+  "required": [
+    "document_type",
+    "declaration_number"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "customs_declaration",
+      "description": "Document type identifier"
+    },
+    "declaration_type": {
+      "type": "string",
+      "enum": [
+        "import",
+        "export",
+        "transit"
+      ],
+      "description": "Type of customs declaration"
+    },
+    "form_type": {
+      "type": "string",
+      "description": "Form type (CBP 7501, SAD, CN23, C88, etc.)"
+    },
+    "declaration_number": {
+      "type": "string",
+      "description": "Entry or declaration number"
+    },
+    "declaration_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Declaration date in ISO 8601 format"
+    },
+    "customs_office": {
+      "type": "object",
+      "description": "Customs office information",
+      "properties": {
+        "entry_port": {
+          "type": "string",
+          "description": "Port of entry code and name"
+        },
+        "customs_office_code": {
+          "type": "string",
+          "description": "Customs office code"
+        },
+        "district_port": {
+          "type": "string",
+          "description": "District or port"
+        },
+        "country": {
+          "type": "string",
+          "description": "Customs territory country"
+        }
+      }
+    },
+    "importer_exporter": {
+      "type": "object",
+      "description": "Importer or exporter details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Importer/Exporter name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "importer_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Importer of Record number"
+        },
+        "eori_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "EORI number (EU)"
+        },
+        "ein_ssn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "EIN/SSN (US)"
+        },
+        "bond_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Customs bond number"
+        },
+        "bond_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Bond type (Single Entry/Continuous)"
+        }
+      }
+    },
+    "consignee": {
+      "type": "object",
+      "description": "Ultimate consignee details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Consignee name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "id_number": {
+          "type": "string",
+          "description": "ID number"
+        }
+      }
+    },
+    "exporter_manufacturer": {
+      "type": "object",
+      "description": "Foreign exporter or manufacturer details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Exporter/manufacturer name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "mid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Manufacturer ID (US)"
+        }
+      }
+    },
+    "broker_agent": {
+      "type": "object",
+      "description": "Customs broker details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Customs broker name"
+        },
+        "license_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Broker license number"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number"
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Broker reference"
+        }
+      }
+    },
+    "transport_info": {
+      "type": "object",
+      "description": "Transport information",
+      "properties": {
+        "mode_of_transport": {
+          "type": "string",
+          "description": "Sea/Air/Road/Rail/Multi-modal"
+        },
+        "carrier_code": {
+          "type": "string",
+          "description": "SCAC/IATA code"
+        },
+        "vessel_aircraft": {
+          "type": "string",
+          "description": "Vessel or aircraft name"
+        },
+        "voyage_flight": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Voyage or flight number"
+        },
+        "bill_of_lading": {
+          "type": "string",
+          "description": "B/L or AWB number"
+        },
+        "master_bill": {
+          "type": "string",
+          "description": "Master B/L number"
+        },
+        "house_bill": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "House B/L number"
+        },
+        "export_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Export date"
+        },
+        "import_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Import date"
+        },
+        "arrival_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Arrival date"
+        }
+      }
+    },
+    "countries": {
+      "type": "object",
+      "description": "Country information",
+      "properties": {
+        "country_of_origin": {
+          "type": "string",
+          "description": "Country where goods originated"
+        },
+        "country_of_export": {
+          "type": "string",
+          "description": "Country goods shipped from"
+        },
+        "country_of_destination": {
+          "type": "string",
+          "description": "Final destination country"
+        }
+      }
+    },
+    "line_items": {
+      "type": "array",
+      "description": "Customs line items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "line_number": {
+            "type": "string",
+            "description": "Line item number"
+          },
+          "description": {
+            "type": "string",
+            "description": "Goods description"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "HS/HTS code"
+          },
+          "tariff_description": {
+            "type": "string",
+            "description": "Tariff description"
+          },
+          "country_of_origin": {
+            "type": "string",
+            "description": "Country of origin code"
+          },
+          "quantity_1": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Primary quantity"
+          },
+          "uom_1": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Unit of measure 1"
+          },
+          "quantity_2": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Secondary quantity"
+          },
+          "uom_2": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Unit of measure 2"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Gross weight"
+          },
+          "net_weight": {
+            "type": "number",
+            "description": "Net weight"
+          },
+          "entered_value": {
+            "type": "number",
+            "description": "Customs value"
+          },
+          "currency": {
+            "type": "string",
+            "description": "Currency code"
+          },
+          "duty_rate": {
+            "type": "string",
+            "description": "Duty rate percentage"
+          },
+          "duty_amount": {
+            "type": "number",
+            "description": "Calculated duty amount"
+          },
+          "preference_code": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Trade preference code"
+          },
+          "preference_claimed": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "FTA/GSP/MFN preference"
+          },
+          "anti_dumping": {
+            "type": "boolean",
+            "description": "Anti-dumping duty applies"
+          },
+          "ad_rate": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Anti-dumping rate"
+          },
+          "countervailing": {
+            "type": "boolean",
+            "description": "Countervailing duty applies"
+          },
+          "cvd_rate": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "CVD rate"
+          },
+          "quota_category": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Quota category if applicable"
+          }
+        }
+      }
+    },
+    "value_info": {
+      "type": "object",
+      "description": "Value information",
+      "properties": {
+        "transaction_value": {
+          "type": "number",
+          "description": "Price actually paid"
+        },
+        "currency": {
+          "type": "string",
+          "description": "Transaction currency"
+        },
+        "exchange_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Exchange rate used"
+        },
+        "additions": {
+          "type": "object",
+          "properties": {
+            "packing_costs": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Packing costs"
+            },
+            "selling_commission": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Selling commission"
+            },
+            "assists": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Assists"
+            },
+            "royalties": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Royalties"
+            },
+            "proceeds": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Proceeds"
+            }
+          },
+          "description": "Additions"
+        },
+        "deductions": {
+          "type": "object",
+          "properties": {
+            "freight_after_import": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Freight after import"
+            },
+            "insurance_after_import": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Insurance after import"
+            },
+            "duties_taxes": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Duties taxes"
+            }
+          },
+          "description": "Deductions"
+        },
+        "total_customs_value": {
+          "type": "number",
+          "description": "Total dutiable value"
+        }
+      }
+    },
+    "duties_taxes": {
+      "type": "object",
+      "description": "Duties and taxes summary",
+      "properties": {
+        "total_duty": {
+          "type": "number",
+          "description": "Total duty amount"
+        },
+        "total_mpf": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Merchandise Processing Fee"
+        },
+        "total_hmf": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Harbor Maintenance Fee"
+        },
+        "total_taxes": {
+          "type": "number",
+          "description": "Total taxes (VAT/GST)"
+        },
+        "total_ad_cvd": {
+          "type": "number",
+          "description": "Total AD/CVD duties"
+        },
+        "total_other_fees": {
+          "type": "number",
+          "description": "Other fees"
+        },
+        "grand_total": {
+          "type": "number",
+          "description": "Total duties and fees"
+        }
+      }
+    },
+    "eu_sad_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "EU Single Administrative Document specific fields",
+      "properties": {
+        "box_1_declaration_type": {
+          "type": "string",
+          "description": "Type (IM/EX/CO/EU)"
+        },
+        "box_2_consignor": {
+          "type": "string",
+          "description": "Exporter/Consignor"
+        },
+        "box_8_consignee": {
+          "type": "string",
+          "description": "Consignee"
+        },
+        "box_14_declarant": {
+          "type": "string",
+          "description": "Declarant/Representative"
+        },
+        "box_15_country_dispatch": {
+          "type": "string",
+          "description": "Country of dispatch"
+        },
+        "box_17_country_destination": {
+          "type": "string",
+          "description": "Country of destination"
+        },
+        "box_20_delivery_terms": {
+          "type": "string",
+          "description": "Delivery terms (Incoterms)"
+        },
+        "box_22_currency_total": {
+          "type": "string",
+          "description": "Invoice currency and total"
+        },
+        "box_25_mode_transport": {
+          "type": "string",
+          "description": "Mode of transport at border"
+        },
+        "box_33_commodity_code": {
+          "type": "string",
+          "description": "Commodity code"
+        },
+        "box_37_procedure": {
+          "type": "string",
+          "description": "Procedure code"
+        },
+        "box_44_additional_info": {
+          "type": "string",
+          "description": "Additional information"
+        },
+        "box_47_duties": {
+          "type": "string",
+          "description": "Calculation of duties"
+        }
+      }
+    },
+    "us_cbp_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "US CBP specific fields",
+      "properties": {
+        "entry_type": {
+          "type": "string",
+          "description": "Entry type code (01/02/03/etc.)"
+        },
+        "entry_type_description": {
+          "type": "string",
+          "description": "Entry type description"
+        },
+        "entry_number": {
+          "type": "string",
+          "description": "Entry number"
+        },
+        "entry_filer_code": {
+          "type": "string",
+          "description": "Filer code"
+        },
+        "entry_summary_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Entry summary date"
+        },
+        "surety_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Surety code"
+        },
+        "missing_documents": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Missing documents indicator"
+        },
+        "team_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "CBP team number"
+        },
+        "live_entry_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Live entry date"
+        },
+        "pga_flags": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Partner Government Agency flags"
+        },
+        "abi_transmitted": {
+          "type": "boolean",
+          "description": "ABI transmitted flag"
+        }
+      }
+    },
+    "licenses_permits": {
+      "type": "object",
+      "description": "Licenses and permits",
+      "properties": {
+        "import_license": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Import license"
+        },
+        "export_license": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Export license"
+        },
+        "license_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "License type"
+        },
+        "fda_registration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Fda registration"
+        },
+        "usda_permit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Usda permit"
+        },
+        "epa_certification": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Epa certification"
+        },
+        "fcc_certification": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Fcc certification"
+        },
+        "other_permits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other permits"
+        }
+      }
+    },
+    "container_info": {
+      "type": "array",
+      "description": "Container information",
+      "items": {
+        "type": "object",
+        "properties": {
+          "container_number": {
+            "type": "string",
+            "description": "Container ID"
+          },
+          "seal_number": {
+            "type": "string",
+            "description": "Seal number"
+          },
+          "size_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Container size/type"
+          }
+        }
+      }
+    },
+    "payment_info": {
+      "type": "object",
+      "description": "Payment information",
+      "properties": {
+        "payment_method": {
+          "type": "string",
+          "description": "Payment method"
+        },
+        "payment_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Payment date"
+        },
+        "payment_reference": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Payment reference"
+        },
+        "payer_id": {
+          "type": "string",
+          "description": "Payer id"
+        }
+      }
+    },
+    "declarations_certifications": {
+      "type": "object",
+      "description": "Declarations and certifications",
+      "properties": {
+        "nafta_usmca_certificate": {
+          "type": "boolean",
+          "description": "Nafta usmca certificate"
+        },
+        "certificate_origin": {
+          "type": "boolean",
+          "description": "Certificate origin"
+        },
+        "origin_declaration_text": {
+          "type": "string",
+          "description": "Origin declaration text"
+        },
+        "signature": {
+          "type": "string",
+          "description": "Signature"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      }
+    },
+    "status": {
+      "type": "object",
+      "description": "Declaration status",
+      "properties": {
+        "declaration_status": {
+          "type": "string",
+          "description": "Submitted/Accepted/Released/Held/Liquidated"
+        },
+        "release_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Release date"
+        },
+        "liquidation_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Liquidation date"
+        },
+        "exam_required": {
+          "type": "boolean",
+          "description": "Exam required"
+        },
+        "hold_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Hold reason"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation flags",
+      "properties": {
+        "all_fields_complete": {
+          "type": "boolean",
+          "description": "All fields complete"
+        },
+        "hs_codes_valid": {
+          "type": "boolean",
+          "description": "Hs codes valid"
+        },
+        "values_consistent": {
+          "type": "boolean",
+          "description": "Values consistent"
+        },
+        "duties_calculated": {
+          "type": "boolean",
+          "description": "Duties calculated"
+        }
+      }
+    }
+  }
+}

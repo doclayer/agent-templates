@@ -1,0 +1,511 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EU Mortgage Document Extraction",
+  "description": "Schema for extracted European mortgage document data including ESIS",
+  "type": "object",
+  "required": [
+    "document_type",
+    "country",
+    "lender_info",
+    "borrower_info",
+    "loan_terms"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "eu_mortgage",
+      "description": "Document type"
+    },
+    "document_subtype": {
+      "type": "string",
+      "enum": [
+        "esis",
+        "loan_agreement",
+        "valuation",
+        "land_registry"
+      ],
+      "description": "Document subtype"
+    },
+    "country": {
+      "type": "string",
+      "description": "Country"
+    },
+    "language": {
+      "type": "string",
+      "description": "Language"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Currency"
+    },
+    "lender_info": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "registration_number": {
+          "type": "string",
+          "description": "Registration number"
+        },
+        "supervisory_authority": {
+          "type": "string",
+          "description": "Supervisory authority"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact"
+        }
+      },
+      "description": "Lender info"
+    },
+    "borrower_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "nationality": {
+          "type": "string",
+          "description": "Nationality"
+        },
+        "co_borrower": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "name": {
+              "type": "string",
+              "description": "Name"
+            }
+          },
+          "description": "Co borrower"
+        }
+      },
+      "description": "Borrower info"
+    },
+    "property_info": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "postal_code": {
+              "type": "string",
+              "description": "Postal code"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        },
+        "property_type": {
+          "type": "string",
+          "description": "Property type"
+        },
+        "size_sqm": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Size sqm"
+        },
+        "rooms": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Rooms"
+        },
+        "year_built": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Year built"
+        },
+        "land_registry_reference": {
+          "type": "string",
+          "description": "Land registry reference"
+        }
+      },
+      "description": "Property info"
+    },
+    "valuation": {
+      "type": "object",
+      "properties": {
+        "market_value": {
+          "type": "string",
+          "description": "Market value"
+        },
+        "lending_value": {
+          "type": "string",
+          "description": "Lending value"
+        },
+        "valuation_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Valuation date"
+        },
+        "valuation_method": {
+          "type": "string",
+          "description": "Valuation method"
+        },
+        "valuer_name": {
+          "type": "string",
+          "description": "Valuer name"
+        }
+      },
+      "description": "Valuation"
+    },
+    "loan_terms": {
+      "type": "object",
+      "properties": {
+        "loan_amount": {
+          "type": "string",
+          "description": "Loan amount"
+        },
+        "loan_purpose": {
+          "type": "string",
+          "description": "Loan purpose"
+        },
+        "interest_rate": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "initial_rate": {
+              "type": "string",
+              "description": "Initial rate"
+            },
+            "fixed_period_years": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Fixed period years"
+            },
+            "reference_rate": {
+              "type": "string",
+              "description": "Reference rate"
+            },
+            "margin": {
+              "type": "string",
+              "description": "Margin"
+            }
+          },
+          "description": "Interest rate"
+        },
+        "aprc": {
+          "type": "string",
+          "description": "Aprc"
+        },
+        "term_months": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Term months"
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "maturity_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Maturity date"
+        },
+        "repayment_type": {
+          "type": "string",
+          "description": "Repayment type"
+        }
+      },
+      "description": "Loan terms"
+    },
+    "monthly_payment": {
+      "type": "object",
+      "properties": {
+        "principal_interest": {
+          "type": "string",
+          "description": "Principal interest"
+        },
+        "property_insurance": {
+          "type": "string",
+          "description": "Property insurance"
+        },
+        "life_insurance": {
+          "type": "string",
+          "description": "Life insurance"
+        },
+        "total": {
+          "type": "string",
+          "description": "Total"
+        }
+      },
+      "description": "Monthly payment"
+    },
+    "costs_and_fees": {
+      "type": "object",
+      "properties": {
+        "arrangement_fee": {
+          "type": "string",
+          "description": "Arrangement fee"
+        },
+        "valuation_fee": {
+          "type": "string",
+          "description": "Valuation fee"
+        },
+        "notary_fees": {
+          "type": "string",
+          "description": "Notary fees"
+        },
+        "land_registry_fees": {
+          "type": "string",
+          "description": "Land registry fees"
+        },
+        "brokerage_fee": {
+          "type": "string",
+          "description": "Brokerage fee"
+        },
+        "total_upfront_costs": {
+          "type": "string",
+          "description": "Total "
+        }
+      },
+      "description": "Costs and fees"
+    },
+    "esis_specific": {
+      "type": "object",
+      "properties": {
+        "product_description": {
+          "type": "string",
+          "description": "Product description"
+        },
+        "early_repayment": {
+          "type": "object",
+          "properties": {
+            "allowed": {
+              "type": "boolean",
+              "description": "Allowed"
+            },
+            "penalty": {
+              "type": "string",
+              "description": "Penalty"
+            },
+            "notice_period": {
+              "type": "string",
+              "description": "Notice period"
+            }
+          },
+          "description": "Early repayment"
+        },
+        "flexible_features": {
+          "type": "object",
+          "properties": {
+            "overpayments_allowed": {
+              "type": "boolean",
+              "description": "Overpayments allowed"
+            },
+            "payment_holidays": {
+              "type": "boolean",
+              "description": "Payment holidays"
+            },
+            "portable": {
+              "type": "boolean",
+              "description": "Portable"
+            }
+          },
+          "description": "Flexible features"
+        },
+        "total_amount_payable": {
+          "type": "string",
+          "description": "Total "
+        },
+        "cooling_off_period": {
+          "type": "string",
+          "description": "Cooling off period"
+        },
+        "reflection_period": {
+          "type": "string",
+          "description": "Reflection period"
+        }
+      },
+      "description": "Esis specific"
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "mortgage_type": {
+          "type": "string",
+          "description": "Mortgage type"
+        },
+        "mortgage_rank": {
+          "type": "string",
+          "description": "Mortgage rank"
+        },
+        "mortgage_amount": {
+          "type": "string",
+          "description": "Mortgage amount"
+        },
+        "additional_security": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Additional security"
+        }
+      },
+      "description": "Security"
+    },
+    "insurance_requirements": {
+      "type": "object",
+      "properties": {
+        "building_insurance": {
+          "type": "boolean",
+          "description": "Building insurance"
+        },
+        "life_insurance": {
+          "type": "boolean",
+          "description": "Life insurance"
+        },
+        "unemployment_insurance": {
+          "type": "boolean",
+          "description": "Unemployment insurance"
+        },
+        "insurance_provider": {
+          "type": "string",
+          "description": "Insurance provider"
+        }
+      },
+      "description": "Insurance requirements"
+    },
+    "country_specific": {
+      "type": "object",
+      "properties": {
+        "de_germany": {
+          "type": "object",
+          "properties": {
+            "beleihungsauslauf": {
+              "type": "string",
+              "description": "Beleihungsauslauf"
+            },
+            "grundschuldbrief": {
+              "type": "boolean",
+              "description": "Grundschuldbrief"
+            },
+            "bauspardarlehen": {
+              "type": "boolean",
+              "description": "Bauspardarlehen"
+            }
+          },
+          "description": "De germany"
+        },
+        "fr_france": {
+          "type": "object",
+          "properties": {
+            "hypotheque_conventionnelle": {
+              "type": "boolean",
+              "description": "Hypotheque conventionnelle"
+            },
+            "privilege_preteur_deniers": {
+              "type": "boolean",
+              "description": "Privilege preteur deniers"
+            },
+            "caution_bancaire": {
+              "type": "boolean",
+              "description": "Caution bancaire"
+            },
+            "assurance_emprunteur": {
+              "type": "string",
+              "description": "Assurance emprunteur"
+            }
+          },
+          "description": "Fr france"
+        }
+      },
+      "description": "Country specific"
+    },
+    "regulatory_compliance": {
+      "type": "object",
+      "properties": {
+        "mcd_compliant": {
+          "type": "boolean",
+          "description": "Mcd compliant"
+        },
+        "esis_provided": {
+          "type": "boolean",
+          "description": "Esis provided"
+        },
+        "affordability_assessed": {
+          "type": "boolean",
+          "description": "Affordability assessed"
+        },
+        "reflection_period_observed": {
+          "type": "boolean",
+          "description": "Reflection period observed"
+        },
+        "adequate_explanations": {
+          "type": "boolean",
+          "description": "Adequate explanations"
+        }
+      },
+      "description": "Regulatory compliance"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_mandatory_fields_present": {
+          "type": "boolean",
+          "description": "All mandatory fields present"
+        },
+        "aprc_calculated_correctly": {
+          "type": "boolean",
+          "description": "Aprc calculated correctly"
+        },
+        "terms_clear": {
+          "type": "boolean",
+          "description": "Terms clear"
+        },
+        "signatures_present": {
+          "type": "boolean",
+          "description": "Signatures present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Uniform residential loan application with married borrowers and co-borrower information. Demonstrates extraction of borrower details, employment, and existing obligations for underwriting.

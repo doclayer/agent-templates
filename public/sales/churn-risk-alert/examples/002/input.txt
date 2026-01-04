@@ -1,0 +1,117 @@
+CUSTOMER HEALTH DASHBOARD EXPORT
+
+Export Date: January 18, 2025
+Account: Brightside Marketing Agency
+Account ID: ACC-00847
+Segment: SMB
+Industry: Marketing & Advertising
+
+CSM: Unassigned (pooled support model)
+
+CONTRACT SUMMARY
+----------------
+Product Tier: DocLayer Professional
+MRR: $1,850
+Billing: Monthly
+Start Date: August 15, 2024
+Auto-Renewal: Enabled
+Cancellation Notice: 30 days
+
+USAGE SNAPSHOT (Last 30 Days)
+-----------------------------
+Licensed Users: 15
+Active Users: 9 (60% utilization)
+Previous Period: 12 active users
+Change: -25%
+
+Login Activity:
+- Total Logins: 89 (down from 142)
+- Unique Users Logging In: 9/15
+- Average Sessions per User: 9.9
+
+Feature Usage:
+- Document Upload: Active
+- Basic Search: Active
+- Templates: Active
+- Advanced Analytics: NOT USED
+- API Access: NOT USED
+- Integrations: NOT USED (0 configured)
+
+Data Metrics:
+- Documents Stored: 2,847
+- Storage Used: 12GB of 50GB (24%)
+- Documents Added (30d): 45 (down from 180)
+
+ENGAGEMENT SIGNALS
+------------------
+Last Login: January 16, 2025 (2 days ago)
+Last Support Contact: December 5, 2024 (44 days ago)
+Training Sessions Completed: 1 of 4 available
+
+Email Engagement:
+- Product Updates: Not opened (last 3 emails)
+- Webinar Invites: No registrations
+- Newsletter: Unsubscribed November 2024
+
+SUPPORT HISTORY
+---------------
+Total Tickets (All Time): 6
+Tickets (Last 90 Days): 3
+
+Recent Tickets:
+1. Dec 2024 - "Export to PDF not working" - Resolved (user error)
+2. Nov 2024 - "How to cancel subscription" - Resolved (provided info)
+3. Nov 2024 - "Slow loading times" - Resolved (browser cache)
+
+Note: Customer inquired about cancellation process in November
+
+CSAT Responses: None submitted
+NPS Survey: Declined to participate (sent December 2024)
+
+BILLING STATUS
+--------------
+Payment Method: Credit Card (Visa ending 4521)
+Last Payment: January 15, 2025 - $1,850 - SUCCESS
+Failed Payments (12 months): 1 (October 2024 - card expired, updated)
+
+ACCOUNT NOTES
+-------------
+- 2024-11-15: Customer asked about cancellation terms during support call
+- 2024-10-20: Primary user (Marketing Director) went on maternity leave
+- 2024-09-01: Onboarding completed, expressed interest in growing usage
+- 2024-08-15: Signed up after 14-day trial
+
+DERIVED HEALTH METRICS
+----------------------
+Usage Score: 55/100
+- Utilization below target
+- Feature adoption limited to basics
+- Document velocity declining
+
+Engagement Score: 40/100
+- No recent support engagement
+- Email opt-out
+- Training incomplete
+
+Sentiment Score: N/A
+- NPS not collected
+- CSAT not submitted
+
+Financial Score: 90/100
+- Payments current
+- One historical failed payment (resolved)
+
+COMPOSITE HEALTH SCORE: 52/100
+RISK LEVEL: MEDIUM
+
+POTENTIAL CHURN INDICATORS:
+- Cancellation inquiry in November
+- Primary champion on leave
+- Declining usage trend
+- Limited feature adoption
+- Disengaged from communications
+
+SUGGESTED FOLLOW-UP:
+- Proactive check-in call
+- Offer training session
+- Share relevant use cases for marketing agencies

@@ -1,0 +1,380 @@
+{
+  "type": "object",
+  "required": [
+    "document_type",
+    "report_type",
+    "report_date",
+    "portfolio_info",
+    "portfolio_value",
+    "performance_summary",
+    "validation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "portfolio_report",
+      "description": "Document type"
+    },
+    "report_type": {
+      "type": "string",
+      "description": "Report type"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "reporting_period": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        },
+        "period_type": {
+          "type": "string",
+          "description": "Period type"
+        }
+      },
+      "description": "Reporting period"
+    },
+    "portfolio_info": {
+      "type": "object",
+      "properties": {
+        "portfolio_name": {
+          "type": "string",
+          "description": "Portfolio name"
+        },
+        "portfolio_id": {
+          "type": "string",
+          "description": "Portfolio id"
+        },
+        "manager_name": {
+          "type": "string",
+          "description": "Manager name"
+        },
+        "investment_strategy": {
+          "type": "string",
+          "description": "Investment strategy"
+        },
+        "inception_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Inception date"
+        },
+        "benchmark": {
+          "type": "string",
+          "description": "Benchmark"
+        },
+        "base_currency": {
+          "type": "string",
+          "description": "Base currency"
+        }
+      },
+      "description": "Portfolio info"
+    },
+    "portfolio_value": {
+      "type": "object",
+      "properties": {
+        "beginning_value": {
+          "type": "string",
+          "description": "Beginning value"
+        },
+        "contributions": {
+          "type": "string",
+          "description": "Contributions"
+        },
+        "withdrawals": {
+          "type": "string",
+          "description": "Withdrawals"
+        },
+        "income": {
+          "type": "string",
+          "description": "Income"
+        },
+        "market_change": {
+          "type": "string",
+          "description": "Market change"
+        },
+        "ending_value": {
+          "type": "string",
+          "description": "Ending value"
+        },
+        "net_asset_value": {
+          "type": "string",
+          "description": "Net asset value"
+        }
+      },
+      "description": "Portfolio value"
+    },
+    "performance_summary": {
+      "type": "object",
+      "properties": {
+        "period_return": {
+          "type": "object",
+          "description": "Period return"
+        },
+        "annualized_returns": {
+          "type": "object",
+          "description": "Annualized returns"
+        },
+        "calendar_year_returns": {
+          "type": "array",
+          "description": "Calendar year returns"
+        }
+      },
+      "description": "Performance summary"
+    },
+    "risk_metrics": {
+      "type": "object",
+      "properties": {
+        "volatility": {
+          "type": "object",
+          "description": "Volatility"
+        },
+        "risk_adjusted_returns": {
+          "type": "object",
+          "description": "Risk adjusted returns"
+        },
+        "downside_metrics": {
+          "type": "object",
+          "description": "Downside metrics"
+        },
+        "correlation": {
+          "type": "object",
+          "description": "Correlation"
+        }
+      },
+      "description": "Risk metrics"
+    },
+    "asset_allocation": {
+      "type": "object",
+      "properties": {
+        "by_asset_class": {
+          "type": "array",
+          "description": "By asset class"
+        },
+        "by_geography": {
+          "type": "array",
+          "description": "By geography"
+        },
+        "by_sector": {
+          "type": "array",
+          "description": "By sector"
+        },
+        "by_market_cap": {
+          "type": "array",
+          "description": "By market cap"
+        }
+      },
+      "description": "Asset allocation"
+    },
+    "holdings": {
+      "type": "object",
+      "properties": {
+        "top_holdings": {
+          "type": "array",
+          "description": "Top holdings"
+        },
+        "new_positions": {
+          "type": "array",
+          "description": "New positions"
+        },
+        "closed_positions": {
+          "type": "array",
+          "description": "Closed positions"
+        }
+      },
+      "description": "Holdings"
+    },
+    "fixed_income_details": {
+      "type": "object",
+      "properties": {
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        },
+        "modified_duration": {
+          "type": "string",
+          "description": "Modified duration"
+        },
+        "yield_to_maturity": {
+          "type": "string",
+          "description": "Yield to maturity"
+        },
+        "current_yield": {
+          "type": "string",
+          "description": "Current yield"
+        },
+        "average_credit_quality": {
+          "type": "string",
+          "description": "Average credit quality"
+        },
+        "credit_distribution": {
+          "type": "array",
+          "description": "Credit distribution"
+        },
+        "maturity_distribution": {
+          "type": "array",
+          "description": "Maturity distribution"
+        }
+      },
+      "description": "Fixed income details"
+    },
+    "attribution_analysis": {
+      "type": "object",
+      "properties": {
+        "total_excess_return": {
+          "type": "string",
+          "description": "Total "
+        },
+        "allocation_effect": {
+          "type": "string",
+          "description": "Allocation effect"
+        },
+        "selection_effect": {
+          "type": "string",
+          "description": "Selection effect"
+        },
+        "interaction_effect": {
+          "type": "string",
+          "description": "Interaction effect"
+        },
+        "by_sector": {
+          "type": "array",
+          "description": "By sector"
+        },
+        "top_contributors": {
+          "type": "array",
+          "description": "Top contributors"
+        },
+        "top_detractors": {
+          "type": "array",
+          "description": "Top detractors"
+        }
+      },
+      "description": "Attribution analysis"
+    },
+    "fees_expenses": {
+      "type": "object",
+      "properties": {
+        "management_fee": {
+          "type": "string",
+          "description": "Management fee"
+        },
+        "performance_fee": {
+          "type": "string",
+          "description": "Performance fee"
+        },
+        "total_expense_ratio": {
+          "type": "string",
+          "description": "Total "
+        },
+        "trading_costs": {
+          "type": "string",
+          "description": "Trading costs"
+        },
+        "other_expenses": {
+          "type": "string",
+          "description": "Other expenses"
+        }
+      },
+      "description": "Fees expenses"
+    },
+    "manager_commentary": {
+      "type": "object",
+      "properties": {
+        "market_outlook": {
+          "type": "string",
+          "description": "Market outlook"
+        },
+        "portfolio_positioning": {
+          "type": "string",
+          "description": "Portfolio positioning"
+        },
+        "key_changes": {
+          "type": "string",
+          "description": "Key changes"
+        },
+        "risk_assessment": {
+          "type": "string",
+          "description": "Risk assessment"
+        }
+      },
+      "description": "Manager commentary"
+    },
+    "compliance_metrics": {
+      "type": "object",
+      "properties": {
+        "guideline_status": {
+          "type": "string",
+          "description": "Guideline status"
+        },
+        "exceptions": {
+          "type": "array",
+          "description": "Exceptions"
+        }
+      },
+      "description": "Compliance metrics"
+    },
+    "esg_metrics": {
+      "type": "object",
+      "properties": {
+        "esg_score": {
+          "type": "string",
+          "description": "Esg score"
+        },
+        "environmental_score": {
+          "type": "string",
+          "description": "Environmental score"
+        },
+        "social_score": {
+          "type": "string",
+          "description": "Social score"
+        },
+        "governance_score": {
+          "type": "string",
+          "description": "Governance score"
+        },
+        "carbon_footprint": {
+          "type": "string",
+          "description": "Carbon footprint"
+        },
+        "exclusions_applied": {
+          "type": "array",
+          "description": "Exclusions applied"
+        }
+      },
+      "description": "Esg metrics"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "performance_calculated": {
+          "type": "boolean",
+          "description": "Performance calculated"
+        },
+        "allocations_sum_to_100": {
+          "type": "boolean",
+          "description": "Allocations sum to 100"
+        },
+        "benchmark_comparison_present": {
+          "type": "boolean",
+          "description": "Benchmark comparison present"
+        },
+        "risk_metrics_complete": {
+          "type": "boolean",
+          "description": "Risk metrics complete"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Privacy Notice Checker",
+  "description": "Privacy Notice Checker: Ensure privacy notice includes required disclosures (data subject rights, contact).",
+  "type": "object",
+  "properties": {
+    "company": {
+      "type": "string",
+      "description": "Company"
+    },
+    "data_controller": {
+      "type": "string",
+      "description": "Data controller"
+    },
+    "dpo_contact": {
+      "type": "string",
+      "description": "Dpo contact"
+    },
+    "personal_data": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Personal data"
+    },
+    "processing_purposes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Processing purposes"
+    },
+    "legal_basis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Legal basis"
+    },
+    "data_subject_rights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Data subject rights"
+    },
+    "retention_period": {
+      "type": "string",
+      "description": "Retention period"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "missing_elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Missing elements"
+    },
+    "present_elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Present elements"
+    },
+    "compliance_score": {
+      "type": "string",
+      "description": "Compliance score"
+    },
+    "required_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Required actions"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

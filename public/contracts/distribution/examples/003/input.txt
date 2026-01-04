@@ -1,0 +1,316 @@
+NON-EXCLUSIVE DISTRIBUTION AGREEMENT
+
+This Non-Exclusive Distribution Agreement ("Agreement") is made and entered into as of May 1, 2025 ("Effective Date"), by and between:
+
+GLOBAL RENEWABLES TECHNOLOGY, INC.
+A Delaware corporation
+800 Clean Energy Boulevard
+San Diego, CA 92121
+("Supplier" or "Principal")
+
+AND
+
+ASIA-PACIFIC ENERGY PARTNERS PTE. LTD.
+A company incorporated under the laws of Singapore
+80 Robinson Road, #15-02
+Singapore 068898
+("Distributor")
+
+RECITALS
+
+WHEREAS, Supplier manufactures and sells solar energy equipment, battery storage systems, and related renewable energy products; and
+
+WHEREAS, Distributor is an established distribution company with extensive networks across multiple Asia-Pacific territories and desires to obtain non-exclusive rights to distribute Supplier's products;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Products" means the solar panels, inverters, battery storage units, mounting systems, and related accessories described in Schedule A, as may be amended by mutual written agreement.
+
+1.2 "Territory" means the following countries and regions:
+(a) Primary Territories: Singapore, Malaysia, Thailand, Vietnam, Indonesia, Philippines
+(b) Secondary Territories: Cambodia, Laos, Myanmar, Brunei
+(c) Emerging Territories: Bangladesh, Sri Lanka, Nepal (subject to Section 2.6)
+
+1.3 "Sub-Distributor" means any third party authorized by Distributor under Section 2.5 to resell Products within the Territory.
+
+1.4 "Net Sales" means gross sales of Products less returns, allowances, customs duties, and applicable sales taxes.
+
+ARTICLE 2 - APPOINTMENT AND RIGHTS
+
+2.1 Non-Exclusive Appointment. Supplier hereby appoints Distributor as a non-exclusive distributor for the sale and distribution of Products within the Territory. Supplier expressly reserves the right to:
+(a) Appoint additional distributors in any Territory;
+(b) Sell Products directly to customers in any Territory;
+(c) Sell Products through e-commerce channels directly to end customers.
+
+2.2 Right to Sell. Distributor shall have the right to import, market, promote, sell, and distribute the Products throughout the Primary and Secondary Territories.
+
+2.3 Customer Restrictions. Distributor's appointment is limited to:
+(a) Solar installation companies
+(b) Electrical contractors and integrators
+(c) Commercial and industrial end-users
+(d) Government and institutional buyers
+Distributor shall not sell to residential retail customers except through approved installation partners.
+
+2.4 Reserved Accounts. Supplier reserves the right to service the following Global Accounts directly, without commission to Distributor:
+(a) All accounts listed in Schedule B (multinational corporations with global purchasing agreements)
+(b) Any government-to-government contracts or international development bank-funded projects
+(c) Projects exceeding USD 10,000,000 in value where Supplier is directly engaged by the end customer
+
+2.5 Sub-Distributors. Distributor is expressly authorized to appoint Sub-Distributors within the Territory, subject to the following conditions:
+(a) Maximum of three (3) Sub-Distributors per country in Primary Territories
+(b) Maximum of two (2) Sub-Distributors per country in Secondary Territories
+(c) Sub-Distributor agreements must be submitted to Supplier for approval within fifteen (15) business days of execution
+(d) All Sub-Distributors must meet minimum qualification criteria set forth in Schedule C
+(e) Sub-Distributor agreements must contain terms no less restrictive than this Agreement regarding pricing, trademark usage, and confidentiality
+(f) Distributor remains fully liable for acts and omissions of its Sub-Distributors
+(g) Supplier reserves the right to reject any Sub-Distributor appointment for reasonable cause
+
+2.6 Emerging Territories. Distribution rights in Emerging Territories (Bangladesh, Sri Lanka, Nepal) are conditional upon:
+(a) Distributor achieving at least 80% of Year 1 purchase commitments for Primary and Secondary Territories
+(b) Submission of market entry plan for each Emerging Territory
+(c) Supplier's written approval, which may be granted or withheld in Supplier's sole discretion
+
+2.7 Cross-Territory Sales.
+(a) Active Sales: Distributor may not actively solicit or target customers outside the Territory.
+(b) Passive Sales: Distributor may accept and fulfill unsolicited orders from customers in other territories, provided:
+    (i) Distributor notifies Supplier within five (5) business days of such orders
+    (ii) If another authorized distributor exists in that territory, Supplier may redirect the order or require payment of a 5% referral fee to the territorial distributor
+(c) Intra-Territory: Sub-Distributors may only sell within their designated sub-territory unless otherwise approved.
+
+ARTICLE 3 - PRODUCTS
+
+3.1 Product Description. Products covered by this Agreement include:
+(a) SolarMax Series residential and commercial solar panels (250W to 600W)
+(b) PowerStore battery storage systems (5kWh to 500kWh)
+(c) GridConnect inverter systems (3kW to 100kW)
+(d) Complete mounting and racking systems
+(e) Monitoring and control software licenses
+
+3.2 Product List. The complete product catalog is attached as Schedule A and incorporated herein.
+
+3.3 New Products. Supplier shall provide Distributor with thirty (30) days' advance notice of new product introductions. Distributor shall have right of first negotiation (but not first refusal) to distribute new products within the Territory.
+
+3.4 Product Modifications. Supplier may modify, discontinue, or replace Products upon ninety (90) days' written notice. For discontinued products, Supplier shall accept returns of unsold inventory within one hundred eighty (180) days of discontinuation notice.
+
+ARTICLE 4 - PRICING AND DISCOUNTS
+
+4.1 Pricing. Distributor shall purchase Products at the prices set forth in Schedule D ("Price List"). Prices are quoted FOB San Diego (Incoterms 2020).
+
+4.2 Discount Schedule. Distributor shall receive discounts based on aggregate annual purchase volume across all Territories:
+- Tier 1 (USD 0 - USD 5,000,000): 25% discount from list price
+- Tier 2 (USD 5,000,001 - USD 15,000,000): 30% discount from list price
+- Tier 3 (USD 15,000,001 - USD 30,000,000): 35% discount from list price
+- Tier 4 (Above USD 30,000,000): 38% discount from list price, plus quarterly rebate of 2% on incremental purchases
+
+4.3 Sub-Distributor Pricing. Distributor must maintain minimum margins of 12% on sales to Sub-Distributors. Sub-Distributors receive maximum discounts of 18% from list price on their resales.
+
+4.4 Resale Pricing. Distributor and Sub-Distributors have discretion to set resale prices to end customers, provided that prices do not materially damage Supplier's brand positioning or undercut Supplier's direct sales channel by more than 10%.
+
+4.5 Price Protection.
+(a) Price Decrease: If Supplier decreases prices, Distributor receives credit for inventory purchased within sixty (60) days prior to the decrease.
+(b) Price Increase: Supplier shall provide ninety (90) days' notice of price increases. Orders placed before the effective date ship at old prices.
+
+4.6 Currency. All prices are quoted in U.S. Dollars. Currency conversion risk is borne by Distributor.
+
+ARTICLE 5 - PURCHASE REQUIREMENTS
+
+5.1 Minimum Purchase Commitment. Distributor commits to the following minimum annual purchase volumes:
+- Year 1: USD 8,000,000
+- Year 2: USD 12,000,000
+- Year 3: USD 18,000,000
+- Years 4-5: USD 22,000,000 annually
+
+5.2 Territory Allocation. Minimum purchases must be allocated:
+- Primary Territories: at least 70% of annual minimum
+- Secondary Territories: at least 20% of annual minimum
+- Emerging Territories (if activated): no minimum allocation
+
+5.3 Failure to Meet Minimum. If Distributor fails to meet the minimum purchase commitment:
+(a) Shortfall of 10-25%: Supplier may reduce discount tier by one level for following year
+(b) Shortfall of 25-50%: Supplier may appoint additional distributors in Territory without restriction; may reduce discount tier by two levels
+(c) Shortfall exceeding 50%: Supplier may terminate Agreement upon sixty (60) days' notice
+
+5.4 Forecasting.
+(a) Distributor shall provide rolling eighteen (18) month forecasts, updated monthly
+(b) Monthly forecasts for the next three (3) months are binding commitments; Distributor must purchase at least 80% of forecast
+(c) Supplier shall use good faith efforts to fulfill orders exceeding forecasts but is not obligated to do so
+
+5.5 Purchase Targets. In addition to minimums, the parties shall establish annual stretch targets. Achievement of stretch targets (115% or more of minimum) entitles Distributor to:
+(a) 2% additional year-end rebate
+(b) Priority allocation during supply constraints
+(c) First consideration for exclusive rights in Emerging Territories
+
+ARTICLE 6 - MARKETING AND PROMOTION
+
+6.1 Marketing Obligations. Distributor and Sub-Distributors agree to:
+(a) Actively promote Products at trade shows, industry events, and through digital channels
+(b) Maintain dedicated sales teams with certified solar product specialists (minimum 5 per Primary Territory)
+(c) Operate demonstration facilities in at least three (3) Primary Territories
+(d) Conduct joint marketing campaigns with installation partners
+(e) Maintain minimum annual marketing expenditure of 3% of Net Sales, matched 50% by Supplier (up to USD 500,000 per year)
+
+6.2 Marketing Development Funds.
+(a) Base MDF: 2% of Distributor's annual purchases contributed to MDF account
+(b) Matching Funds: Supplier matches approved marketing expenditures up to 50% of MDF account balance
+(c) Digital Marketing: Additional USD 100,000 annual contribution for qualified digital marketing programs
+
+6.3 Trademark Usage. Supplier grants Distributor and approved Sub-Distributors a non-exclusive, non-transferable license to use Supplier's trademarks solely for marketing and selling Products. All usage must comply with Supplier's Brand Guidelines (Schedule E).
+
+6.4 Marketing Approval.
+(a) Tier 1 Materials (product descriptions, spec sheets): Pre-approved templates may be used without additional approval
+(b) Tier 2 Materials (advertising, promotional campaigns): Require approval within ten (10) business days; no response constitutes approval
+(c) Tier 3 Materials (press releases, major campaigns exceeding USD 50,000): Require explicit written approval
+
+6.5 Sub-Distributor Marketing. Distributor is responsible for ensuring Sub-Distributors comply with all marketing requirements. All Sub-Distributor marketing materials must be approved by Distributor before submission to Supplier.
+
+ARTICLE 7 - ORDERING AND DELIVERY
+
+7.1 Purchase Orders. Orders shall be submitted via Supplier's B2B portal or EDI system, specifying product codes, quantities, delivery dates, shipping addresses, and special instructions.
+
+7.2 Order Acceptance. Supplier shall confirm or reject orders within three (3) business days. Partial acceptance is permitted with Distributor's consent.
+
+7.3 Delivery Terms.
+(a) Standard: FOB San Diego (Incoterms 2020). Risk and title transfer upon delivery to carrier.
+(b) Alternative: Upon request and at additional cost, Supplier may arrange delivery CIF to major ports in Primary Territories.
+
+7.4 Lead Times.
+(a) Stock Products: Six (6) weeks from order acceptance
+(b) Custom Configurations: Ten (10) weeks from order acceptance
+(c) Expedited Delivery: Available for 15% premium, reducing lead time by up to 50%
+
+7.5 Returns and Defects.
+(a) Defective Products: Return within sixty (60) days for replacement or credit at Supplier's option
+(b) Order Errors (Supplier's fault): Full credit or replacement at no charge
+(c) Buyer's Remorse/Overstocking: Returns accepted within thirty (30) days of delivery subject to 20% restocking fee; product must be unopened and in original packaging
+
+ARTICLE 8 - TERM AND TERMINATION
+
+8.1 Initial Term. This Agreement has an initial term of five (5) years from the Effective Date, ending April 30, 2030.
+
+8.2 Renewal. This Agreement shall automatically renew for successive three (3) year terms unless either party provides written notice of non-renewal at least two hundred seventy (270) days prior to the end of the then-current term.
+
+8.3 Termination for Convenience.
+(a) During initial term: Neither party may terminate for convenience during Years 1 and 2. From Year 3, either party may terminate upon twelve (12) months' written notice.
+(b) During renewal terms: Either party may terminate upon nine (9) months' written notice.
+
+8.4 Termination for Cause. Either party may terminate immediately upon written notice if the other party:
+(a) Materially breaches and fails to cure within forty-five (45) days of written notice (fifteen (15) days for payment defaults);
+(b) Becomes insolvent, files for bankruptcy, enters receivership, or ceases operations;
+(c) Undergoes a change of control where a direct competitor acquires more than 50% ownership;
+(d) Is found to have engaged in bribery, corruption, or violation of anti-corruption laws.
+
+8.5 Effect on Sub-Distributors. Upon termination of this Agreement:
+(a) All Sub-Distributor appointments terminate automatically
+(b) Distributor shall provide Supplier with current list of Sub-Distributors within ten (10) days
+(c) Supplier may, at its option, offer direct agreements to qualifying Sub-Distributors
+
+8.6 Post-Termination Rights. Upon termination or expiration:
+(a) Sell-Off Period: Distributor and Sub-Distributors may sell existing inventory for one hundred twenty (120) days
+(b) Inventory Repurchase: At Supplier's option, Supplier may repurchase unsold inventory at Distributor's invoice cost less 10% handling fee
+(c) Return of Materials: All marketing materials, samples, and demonstration equipment must be returned within sixty (60) days
+(d) Trademark License: All trademark licenses terminate; Distributor must cease use immediately except for sell-off inventory
+(e) Customer Transition: Parties shall cooperate in transitioning customer relationships to minimize disruption
+
+ARTICLE 9 - INTELLECTUAL PROPERTY
+
+9.1 Trademark License. Supplier grants Distributor and approved Sub-Distributors a limited, non-exclusive, non-transferable license to use Supplier's trademarks, trade names, and logos solely for distribution of Products in the Territory.
+
+9.2 Ownership. All intellectual property rights in Products, trademarks, patents, trade secrets, and proprietary technology remain the exclusive property of Supplier.
+
+9.3 Trademark Restrictions. Distributor and Sub-Distributors shall not:
+(a) Alter, modify, or combine Supplier's trademarks with other marks
+(b) Register any trademarks, trade names, or domain names using Supplier's marks without consent
+(c) Use trademarks in any manner that may damage Supplier's reputation or goodwill
+(d) Apply for any intellectual property protection for Products or derivatives
+
+9.4 Infringement. Distributor shall promptly notify Supplier of any suspected infringement of Supplier's intellectual property and shall provide reasonable cooperation in enforcement actions.
+
+ARTICLE 10 - REPORTING AND AUDIT
+
+10.1 Sales Reporting. Distributor shall provide:
+(a) Monthly reports within fifteen (15) days of month-end: unit sales, revenue, inventory levels, Sub-Distributor sales, customer segmentation
+(b) Quarterly reports: market analysis, competitive intelligence, customer feedback, installation statistics
+(c) Annual report: comprehensive Territory review, market share estimates, growth opportunities
+
+10.2 Sub-Distributor Reporting. Distributor shall collect and consolidate sales reports from all Sub-Distributors and include in monthly reporting.
+
+10.3 System Integration. Distributor shall integrate inventory and sales systems with Supplier's partner portal within six (6) months of the Effective Date for real-time visibility.
+
+10.4 Audit Rights.
+(a) Supplier may audit Distributor's and Sub-Distributors' books and records relating to this Agreement upon thirty (30) days' notice
+(b) Audits conducted during normal business hours, no more than once per year per entity
+(c) If audit reveals underpayment or over-reporting exceeding 3%, Distributor bears audit costs and pays interest at 1.5% monthly on underpaid amounts
+
+ARTICLE 11 - WARRANTIES AND INDEMNIFICATION
+
+11.1 Product Warranty. Supplier provides:
+(a) Solar Panels: 25-year performance warranty (90% output at Year 10, 80% at Year 25)
+(b) Inverters: 10-year warranty
+(c) Battery Storage: 10-year warranty with 70% capacity guarantee
+(d) Mounting Systems: 15-year structural warranty
+
+11.2 Warranty Pass-Through. Distributor shall pass through Supplier's warranties to Sub-Distributors and end customers without modification. Warranty claims processed through Supplier's warranty portal.
+
+11.3 Supplier Indemnity. Supplier shall indemnify Distributor and Sub-Distributors against third-party claims arising from:
+(a) Product defects, product liability, or personal injury caused by Products
+(b) Infringement of intellectual property rights
+(c) Supplier's breach of this Agreement
+
+11.4 Distributor Indemnity. Distributor shall indemnify Supplier against claims arising from:
+(a) Distributor's or Sub-Distributors' negligence, misconduct, or unauthorized actions
+(b) Breach of this Agreement by Distributor or Sub-Distributors
+(c) Marketing activities not approved by Supplier
+(d) Any claims arising from Sub-Distributor activities
+
+ARTICLE 12 - COMPLIANCE
+
+12.1 Anti-Corruption. Distributor and Sub-Distributors shall comply with all applicable anti-corruption laws, including the U.S. Foreign Corrupt Practices Act and Singapore Prevention of Corruption Act. No payments, gifts, or benefits shall be provided to government officials to obtain or retain business.
+
+12.2 Trade Compliance. Distributor shall comply with all export controls, sanctions, and trade compliance requirements. No Products shall be resold to sanctioned countries or restricted parties.
+
+12.3 Certifications. Distributor shall provide annual compliance certifications and shall permit compliance audits.
+
+ARTICLE 13 - GENERAL PROVISIONS
+
+13.1 Governing Law. This Agreement shall be governed by the laws of Singapore, without regard to conflict of laws principles.
+
+13.2 Dispute Resolution. Disputes shall be resolved by arbitration in Singapore under SIAC Rules. The tribunal shall consist of three arbitrators. The language shall be English.
+
+13.3 Limitation of Liability. EXCEPT FOR INDEMNIFICATION OBLIGATIONS, NEITHER PARTY'S LIABILITY SHALL EXCEED THE GREATER OF USD 10,000,000 OR TOTAL PURCHASES DURING THE PRECEDING TWENTY-FOUR (24) MONTHS.
+
+13.4 Confidentiality. Confidential information shall be protected for five (5) years following disclosure or termination of this Agreement.
+
+13.5 Force Majeure. Neither party is liable for delays caused by events beyond reasonable control, including natural disasters, pandemics, war, or government action.
+
+13.6 Assignment. Neither party may assign without consent, except Supplier may assign to an affiliate or in connection with a merger or sale of substantially all assets.
+
+13.7 Entire Agreement. This Agreement, including all Schedules, constitutes the entire agreement.
+
+13.8 Notices. Notices shall be in writing and deemed received upon confirmed delivery to the addresses above.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+GLOBAL RENEWABLES TECHNOLOGY, INC.        ASIA-PACIFIC ENERGY PARTNERS PTE. LTD.
+
+By: _____________________________         By: _____________________________
+Name: Robert Chang                        Name: Wei Lin Tan
+Title: SVP Global Sales                   Title: Managing Director
+Date: May 1, 2025                         Date: May 1, 2025
+
+
+SCHEDULE A - PRODUCTS
+[Product catalog with specifications]
+
+SCHEDULE B - RESERVED GLOBAL ACCOUNTS
+[List of multinational accounts]
+
+SCHEDULE C - SUB-DISTRIBUTOR QUALIFICATION CRITERIA
+[Minimum requirements for Sub-Distributors]
+
+SCHEDULE D - PRICE LIST
+[Current pricing]
+
+SCHEDULE E - BRAND GUIDELINES
+[Trademark usage guidelines]

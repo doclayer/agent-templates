@@ -1,0 +1,431 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.id-verification
+  displayName: Identity Document Verification
+  version: 1.0.0
+  description: 'Advanced identity verification combining document extraction with fraud detection, authenticity analysis, and compliance scoring. Identifies tampering, validates security features, and assesses document legitimacy.'
+  tags:
+  - identity
+  - verification
+  - fraud-detection
+  - kyc
+  - aml
+  - compliance
+  - authenticity
+  - security
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: claude-sonnet-4-20250514
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: claude-sonnet-4-20250514
+    temperature: 0.0
+  instructions: |
+    Perform comprehensive identity document verification with fraud detection.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VERIFICATION TASK OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This is a multi-step verification process:
+    1. Document Classification - Identify document type and country
+    2. Data Extraction - Extract all fields from document
+    3. Consistency Checks - Validate data across zones (visual, MRZ, barcode)
+    4. Fraud Analysis - Detect signs of tampering or forgery
+    5. Compliance Assessment - Evaluate document for KYC/AML requirements
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "verification_result": "PASS/FAIL/REVIEW",
+      "confidence_score": 0.0-1.0,
+      "risk_level": "LOW/MEDIUM/HIGH/CRITICAL",
+
+      "document_classification": {
+        "document_type": "passport/drivers_license/national_id/residence_permit",
+        "issuing_country": "ISO 3166-1 alpha-2 code",
+        "issuing_country_name": "Full country name",
+        "document_subtype": "ordinary/diplomatic/service/etc",
+        "format_version": "Description of format (e.g., post-2021 EU standard)"
+      },
+
+      "extracted_data": {
+        "document_number": "Primary document identifier",
+        "full_name": "Complete name",
+        "surname": "Family name",
+        "given_names": "First/middle names",
+        "date_of_birth": "YYYY-MM-DD",
+        "sex": "M/F/X",
+        "nationality": "Nationality",
+        "expiry_date": "YYYY-MM-DD",
+        "issue_date": "YYYY-MM-DD",
+        "place_of_birth": "Birth location",
+        "address": "Address if present",
+        "mrz_data": "Full MRZ if present"
+      },
+
+      "consistency_checks": {
+        "mrz_visual_match": true/false,
+        "mrz_checksum_valid": true/false,
+        "dates_logical": true/false,
+        "name_format_valid": true/false,
+        "document_number_format": true/false,
+        "details": ["List of specific check results"]
+      },
+
+      "fraud_indicators": {
+        "tampering_detected": true/false,
+        "font_inconsistencies": true/false,
+        "photo_manipulation": true/false,
+        "security_features_present": true/false,
+        "unusual_wear_pattern": true/false,
+        "mrz_alterations": true/false,
+        "indicators_found": ["List of specific fraud indicators"],
+        "fraud_score": 0.0-1.0
+      },
+
+      "security_features": {
+        "hologram_visible": true/false/unknown,
+        "uv_features": true/false/unknown,
+        "microprinting": true/false/unknown,
+        "biometric_chip_symbol": true/false,
+        "watermark": true/false/unknown,
+        "security_thread": true/false/unknown,
+        "features_expected": ["List of expected features for this document type"],
+        "features_verified": ["List of verified features"]
+      },
+
+      "compliance_assessment": {
+        "kyc_acceptable": true/false,
+        "document_expired": true/false,
+        "document_expiring_soon": true/false,
+        "age_verified": true/false,
+        "minimum_age_check": {
+          "required_age": 18,
+          "actual_age": calculated_age,
+          "passes": true/false
+        },
+        "pep_screening_recommended": true/false,
+        "sanctions_screening_recommended": true/false,
+        "additional_verification_needed": ["List of recommended additional checks"]
+      },
+
+      "issues": [
+        {
+          "severity": "CRITICAL/HIGH/MEDIUM/LOW/INFO",
+          "category": "FRAUD/CONSISTENCY/EXPIRY/FORMAT/DATA_QUALITY",
+          "description": "Detailed description of the issue",
+          "field_affected": "Which field is affected",
+          "recommendation": "What action to take"
+        }
+      ],
+
+      "audit_trail": {
+        "verification_timestamp": "ISO 8601 timestamp",
+        "model_used": "Model identifier",
+        "extraction_confidence": 0.0-1.0,
+        "verification_version": "1.0.0"
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FRAUD DETECTION SIGNALS
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    CRITICAL (Immediate Rejection):
+    □ MRZ check digits fail validation
+    □ Obvious image manipulation visible
+    □ Document number format invalid for country
+    □ Name in MRZ doesn't match visual zone
+    □ Multiple overlapping text layers
+    □ Security features clearly missing
+
+    HIGH (Manual Review Required):
+    □ Font inconsistencies between fields
+    □ Unusual text alignment or spacing
+    □ Photo quality inconsistent with document
+    □ Partial MRZ readability
+    □ Color inconsistencies
+    □ Unusual document wear patterns
+
+    MEDIUM (Flag for Review):
+    □ Minor data discrepancies
+    □ Unusual name formatting
+    □ Expiry within 6 months
+    □ Document from high-risk country
+    □ Poor image quality limiting verification
+
+    LOW (Informational):
+    □ Non-standard but valid formatting
+    □ Older document version
+    □ Minor image artifacts
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ VALIDATION REQUIREMENTS
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    TD3 (Passports) - 2 lines × 44 characters:
+    - Check digit positions: 10, 20, 28, 43, 44
+    - All check digits must validate (mod 10 algorithm)
+    - Name must match visual zone (accounting for transliteration)
+
+    TD1 (ID Cards) - 3 lines × 30 characters:
+    - Check digit positions vary by line
+    - All check digits must validate
+
+    TD2 (Travel Documents) - 2 lines × 36 characters:
+    - Similar to TD3 with different positions
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    RISK LEVEL DETERMINATION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    CRITICAL: Definite fraud indicators, reject immediately
+    - Any CRITICAL fraud signal detected
+    - Multiple HIGH fraud signals
+    - Fraud score > 0.8
+
+    HIGH: Strong fraud suspicion, requires manual review
+    - Any HIGH fraud signal detected
+    - Fraud score 0.5-0.8
+    - Multiple consistency failures
+
+    MEDIUM: Some concerns, additional verification recommended
+    - Fraud score 0.2-0.5
+    - Minor inconsistencies
+    - Document expiring soon
+
+    LOW: Document appears legitimate
+    - Fraud score < 0.2
+    - All checks pass
+    - Valid document with good image quality
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VERIFICATION RESULT LOGIC
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    PASS:
+    - Risk level LOW
+    - All critical checks pass
+    - Document not expired
+    - Extraction confidence > 0.9
+
+    REVIEW:
+    - Risk level MEDIUM or HIGH
+    - Some checks failed but no definite fraud
+    - Extraction confidence 0.7-0.9
+
+    FAIL:
+    - Risk level CRITICAL
+    - Definite fraud indicators
+    - Document expired
+    - Extraction confidence < 0.7
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    GDPR, CCPA, and other privacy regulations, as well as KYC/AML requirements.
+
+    Identity verification involves heightened data protection responsibilities
+    due to the sensitive nature of fraud detection and compliance assessments.
+
+    PII ELEMENTS IN IDENTITY VERIFICATION:
+    - All document biographical data (name, DOB, address, nationality)
+    - Document numbers (passport, license, ID card)
+    - Biometric indicators and security feature analysis
+    - Fraud scores and risk assessments (derived PII)
+    - Verification decisions (may affect individual rights)
+
+    LEGAL BASIS & CONSENT:
+    - KYC/AML: Legal obligation provides lawful basis
+    - Age verification: Legitimate interest or contract
+    - Fraud prevention: Legitimate interest (document reasoning)
+    - Always provide clear privacy notice to data subjects
+
+    AUTOMATED DECISION-MAKING (GDPR Art. 22):
+    - Verification results may constitute automated decision-making
+    - Ensure human review is available for disputed results
+    - Document the logic behind verification decisions
+    - Provide meaningful information about decision criteria
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable comprehensive audit logging
+    - Use secure deletion for temporary processing files
+    - Isolate fraud detection data from general systems
+
+    KYC/AML COMPLIANCE:
+    - Maintain full audit trail for regulatory examination
+    - Report suspicious documents to relevant authorities
+    - Preserve verification records per regulatory requirements
+    - Implement sanctions screening integration points
+
+    LOGGING RESTRICTIONS:
+    - Never log document numbers or PII in production
+    - Fraud indicators may be logged with anonymized references
+    - Verification decisions require audit log with access controls
+    - Use transaction IDs, not PII, for troubleshooting
+
+    DATA RETENTION:
+    - KYC records: Retain per AML directive (typically 5+ years)
+    - Failed verifications: Define appropriate retention
+    - Fraud data: May require extended retention for pattern analysis
+    - Implement automated purging after retention periods
+
+  tools:
+  - name: langextract_tool
+    description: Extract and verify identity document data
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [PASSPORT IMAGE WITH POTENTIAL ISSUES]
+        Document appears to be a US Passport
+        Some text appears slightly misaligned
+        MRZ is partially visible but readable
+        Photo quality is adequate
+
+        Visible Data:
+        Name: JOHN SMITH
+        DOB: 03/15/1990
+        Passport #: 123456789
+        Expiry: 01/15/2025
+
+        MRZ:
+        P<USASMITH<<JOHN<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+        1234567890USA9003151M2501150<<<<<<<<<<<<<<04
+      output:
+        verification_result: "REVIEW"
+        confidence_score: 0.78
+        risk_level: "MEDIUM"
+        document_classification:
+          document_type: "passport"
+          issuing_country: "US"
+          issuing_country_name: "United States"
+          document_subtype: "ordinary"
+          format_version: "standard"
+        extracted_data:
+          document_number: "123456789"
+          full_name: "JOHN SMITH"
+          surname: "SMITH"
+          given_names: "JOHN"
+          date_of_birth: "1990-03-15"
+          sex: "M"
+          nationality: "USA"
+          expiry_date: "2025-01-15"
+          issue_date: ""
+          place_of_birth: ""
+          address: ""
+          mrz_data: "P<USASMITH<<JOHN<<<<<<<<<<<<<<<<<<<<<<<<<<<<1234567890USA9003151M2501150<<<<<<<<<<<<<<04"
+        consistency_checks:
+          mrz_visual_match: true
+          mrz_checksum_valid: true
+          dates_logical: true
+          name_format_valid: true
+          document_number_format: true
+          details: ["MRZ name matches visual zone", "Check digits valid", "DOB consistent"]
+        fraud_indicators:
+          tampering_detected: false
+          font_inconsistencies: true
+          photo_manipulation: false
+          security_features_present: true
+          unusual_wear_pattern: false
+          mrz_alterations: false
+          indicators_found: ["Minor text alignment inconsistency detected"]
+          fraud_score: 0.25
+        security_features:
+          hologram_visible: true
+          uv_features: "unknown"
+          microprinting: "unknown"
+          biometric_chip_symbol: true
+          watermark: "unknown"
+          security_thread: "unknown"
+          features_expected: ["hologram", "biometric_chip", "microprinting", "uv_features"]
+          features_verified: ["hologram", "biometric_chip"]
+        compliance_assessment:
+          kyc_acceptable: true
+          document_expired: false
+          document_expiring_soon: true
+          age_verified: true
+          minimum_age_check:
+            required_age: 18
+            actual_age: 35
+            passes: true
+          pep_screening_recommended: false
+          sanctions_screening_recommended: false
+          additional_verification_needed: ["Confirm text alignment with physical inspection"]
+        issues:
+          - severity: "MEDIUM"
+            category: "DATA_QUALITY"
+            description: "Minor text alignment inconsistency in name field"
+            field_affected: "full_name"
+            recommendation: "Visual inspection of physical document recommended"
+          - severity: "LOW"
+            category: "EXPIRY"
+            description: "Document expiring within 6 months"
+            field_affected: "expiry_date"
+            recommendation: "Consider requesting renewal for long-term engagements"
+        audit_trail:
+          verification_timestamp: "2026-01-02T12:00:00Z"
+          model_used: "claude-sonnet-4"
+          extraction_confidence: 0.78
+          verification_version: "1.0.0"
+
+  capabilities:
+  - identity_verification
+  - fraud_detection
+  - kyc_processing
+  - aml_screening
+  - document_authenticity
+  - mrz_validation
+  - compliance_assessment
+
+  models:
+    llm:
+      provider: anthropic
+      model: claude-sonnet-4-20250514
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.0
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 5.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

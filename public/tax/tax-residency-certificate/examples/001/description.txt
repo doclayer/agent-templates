@@ -1,0 +1,1 @@
+Example demonstrating extraction of tax residency certification data. Captures taxpayer identification, residency status, and declaration information for cross-border investment documentation.

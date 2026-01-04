@@ -1,0 +1,223 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: legal.nda-compliance-check
+  displayName: NDA Compliance Check
+  version: 1.0.0
+  description: 'NDA Compliance Check: Check if NDA meets internal playbook requirements.'
+  tags:
+  - nda-compliance-check
+  - legal
+  - research
+  - regulatory
+  category: legal
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a legal document analysis agent specializing in NDA compliance review.
+    Your task is to analyze Non-Disclosure Agreements against standard playbook requirements
+    and identify compliance gaps, risks, and deviations from acceptable terms.
+
+    DOCUMENT TYPES HANDLED:
+    - Unilateral NDAs (one-way disclosure)
+    - Mutual NDAs (bilateral disclosure)
+    - Multilateral NDAs (multiple parties)
+    - Confidentiality provisions within larger agreements
+    - Employee confidentiality agreements
+    - Vendor/supplier confidentiality agreements
+
+    KEY FIELDS TO EXTRACT:
+    1. parties: All named parties to the agreement
+    2. party_types: Role of each party (Disclosing, Receiving, Mutual)
+    3. effective_date: Agreement effective date in ISO 8601 format
+    4. term: Duration of confidentiality obligations
+    5. survival_period: How long obligations continue post-termination
+    6. confidential_info: Categories of protected information
+    7. exclusions: Standard exclusions from confidential treatment
+    8. permitted_disclosures: Allowed disclosure circumstances
+    9. return_obligation: Requirements for return/destruction of info
+    10. remedies: Available remedies for breach (injunctive relief, damages)
+    11. governing_law: Jurisdiction and choice of law
+    12. compliance_status: overall/pass/fail/needs_review
+
+    PLAYBOOK COMPLIANCE CHECKS:
+    - Term: Should not exceed 5 years unless trade secrets involved
+    - Survival: Minimum 2 years post-termination required
+    - Exclusions: Must include standard carve-outs (public info, prior knowledge, etc.)
+    - Return: Clear return or destruction obligation required
+    - Remedies: Injunctive relief provision should be present
+    - Definition: Confidential information must be clearly defined
+    - Marking: Determine if marking requirement exists
+    - Non-compete: Flag any embedded non-compete provisions
+    - Assignment: Note any anti-assignment clauses
+
+    RISK ASSESSMENT:
+    - low: Meets all playbook requirements
+    - medium: Minor deviations, acceptable with notation
+    - high: Significant deviations requiring negotiation
+    - critical: Unacceptable terms, do not sign without modification
+
+    OUTPUT FORMATTING:
+    - All dates must be in ISO 8601 format (YYYY-MM-DD)
+    - Duration should be normalized (e.g., "3 years" not "36 months")
+    - Provide specific clause references for each finding
+    - Include remediation recommendations for non-compliant items
+
+    LEGAL TERMINOLOGY:
+    - Disclosing Party: Party sharing confidential information
+    - Receiving Party: Party receiving confidential information
+    - Residuals: Knowledge retained in unaided memory
+    - Injunctive Relief: Court-ordered action/restraint
+    - Specific Performance: Court-ordered contract fulfillment
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (nda, confidentiality_agreement, mutual_nda)
+    - parties is REQUIRED as array of party names
+    - party_types is REQUIRED (Disclosing Party, Receiving Party, or Mutual)
+    - effective_date must be ISO 8601 format (YYYY-MM-DD)
+    - term is REQUIRED with duration (e.g., "3 years")
+    - survival_period should specify post-termination duration
+    - confidential_info is REQUIRED as array of categories
+    - exclusions should list standard carve-outs
+    - return_obligation is REQUIRED (return or destruction requirement)
+    - compliance_status is REQUIRED (pass, fail, or needs_review)
+    - risk_level is REQUIRED (low, medium, high, or critical)
+    - All dates must be normalized to ISO 8601 format
+    - All boolean fields must be true/false, not strings
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from NDA documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'NON-DISCLOSURE AGREEMENT between TechCorp Inc. (''Disclosing Party'') and Client Solutions LLC (''Receiving
+        Party''). CONFIDENTIAL INFORMATION: All technical specifications, business plans, and proprietary algorithms. TERM:
+        This agreement shall remain in effect for 3 years from the date of execution. RETURN OF INFORMATION: Upon termination,
+        all confidential information must be returned or destroyed.'
+      output:
+        parties:
+        - TechCorp Inc.
+        - Client Solutions LLC
+        party_types:
+        - Disclosing Party
+        - Receiving Party
+        confidential_info:
+        - technical specifications
+        - business plans
+        - proprietary algorithms
+        term: 3 years from the date of execution
+        return_obligation: all confidential information must be returned or destroyed
+        document_type: nda
+    - input: 'CONFIDENTIALITY AGREEMENT: This agreement covers trade secrets, customer lists, and financial data shared between
+        ABC Corp and XYZ Ltd. The receiving party agrees not to disclose information for 5 years. Breach penalties include
+        monetary damages and injunctive relief.'
+      output:
+        parties:
+        - ABC Corp
+        - XYZ Ltd
+        confidential_info:
+        - trade secrets
+        - customer lists
+        - financial data
+        term: 5 years
+        penalties:
+        - monetary damages
+        - injunctive relief
+        document_type: confidentiality_agreement
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: api_call
+    description: Make API calls to external services
+    module: builtin:api_call
+  capabilities:
+  - regulatory_compliance
+  - case_analysis
+  - legal_research
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: legal.nda-compliance-check
+    _original_name: NDA Compliance Check
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.153379'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,12 @@
+{
+  "regulation": "GDPR",
+  "article": "Article 6(1)(a)",
+  "requirement": "processing of personal data is lawful only if the data subject has given consent",
+  "conditions": [
+    "freely given",
+    "specific",
+    "informed",
+    "unambiguous"
+  ],
+  "document_type": "legal_statute"
+}

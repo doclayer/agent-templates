@@ -1,0 +1,29 @@
+{
+  "entity_name": "Elena Kowalski",
+  "entity_type": "individual",
+  "aliases": null,
+  "date_of_birth": "1978-07-22",
+  "nationality": "Polish",
+  "jurisdiction": null,
+  "registration_number": null,
+  "screening_date": "2024-03-15",
+  "ofac_match": "NEGATIVE",
+  "ofac_details": null,
+  "eu_sanctions_match": "NEGATIVE",
+  "un_sanctions_match": "NEGATIVE",
+  "match_confidence": null,
+  "match_type": null,
+  "pep_status": "NEGATIVE",
+  "pep_details": null,
+  "adverse_media": {
+    "count": 0,
+    "categories": [],
+    "items": []
+  },
+  "risk_level": "LOW",
+  "risk_factors": [],
+  "recommended_action": "CLEAR",
+  "document_type": "sanctions_screening_report",
+  "screening_provider": "GlobalWatch Compliance Services",
+  "reference_id": "SCR-2024-00847"
+}

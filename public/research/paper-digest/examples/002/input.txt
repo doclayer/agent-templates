@@ -1,0 +1,10 @@
+arXiv:2403.15847v2 [cs.CL]
+
+Scaling Laws for Instruction-Tuned Language Models: A Comprehensive Study
+
+Anonymous Authors (Under Review)
+
+Submitted: March 2024
+Last Revised: April 15, 2024
+
+We investigate scaling laws specifically for instruction-tuned large language models, addressing a gap in the literature where most scaling studies focus on pretraining. Through systematic experiments across model sizes ranging from 125M to 70B parameters and instruction datasets from 1K to 10M examples, we derive novel scaling coefficients that differ substantially from Chinchilla-optimal predictions. Our key finding is that instruction-tuned models exhibit a "capability plateau" phenomenon where increasing instruction data beyond a model-size-dependent threshold yields diminishing returns. We formalize this relationship as L(N,D) = aN^b + cD^d + e*min(N,kD)^f, where the interaction term captures the plateau effect. For a 7B parameter model, we find the optimal instruction dataset size to be approximately 500K high-quality examples, after which performance on held-out benchmarks (MMLU, BBH, TruthfulQA) shows marginal improvement (<0.5% absolute). These findings have significant implications for efficient LLM development and suggest current practices may be using excessive instruction data. Limitations: experiments conducted primarily on English data; synthetic instructions not evaluated.

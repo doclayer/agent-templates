@@ -1,0 +1,105 @@
+{
+  "document_type": "1008_transmittal",
+  "lender_info": {
+    "lender_name": "Pacific Coast Lending Group",
+    "seller_number": "98765-43210",
+    "loan_number": "PCLG-2024-334455",
+    "investor_loan_number": "INV-2024-556677"
+  },
+  "borrower_info": {
+    "borrower_name": "Jennifer Ann Nakamura",
+    "borrower_ssn": "XXX-XX-2345"
+  },
+  "property_info": {
+    "address": {
+      "street": "892 Ocean View Terrace, Unit 405",
+      "city": "Long Beach",
+      "state": "CA",
+      "zip": "90802",
+      "county": "Los Angeles"
+    },
+    "property_type": "condo",
+    "occupancy": "primary",
+    "number_of_units": "1",
+    "year_built": "2018"
+  },
+  "loan_terms": {
+    "loan_type": "conventional",
+    "loan_purpose": "rate_term_refi",
+    "loan_amount": "380000.00",
+    "interest_rate": "6.125",
+    "loan_term_months": "360",
+    "amortization_type": "fixed_rate",
+    "first_payment_date": "2024-11-01",
+    "maturity_date": "2054-10-01"
+  },
+  "property_valuation": {
+    "appraised_value": "525000.00",
+    "appraisal_type": "desktop",
+    "appraisal_date": "2024-09-28"
+  },
+  "loan_to_value": {
+    "ltv": "72.38",
+    "cltv": "72.38",
+    "hcltv": "72.38",
+    "subordinate_financing": "0.00"
+  },
+  "qualifying_ratios": {
+    "housing_expense_ratio": "30.43",
+    "total_debt_ratio": "37.10",
+    "monthly_housing_expense": {
+      "first_mortgage_pi": "2308.45",
+      "other_financing_pi": "0.00",
+      "hazard_insurance": "145.00",
+      "real_estate_taxes": "545.00",
+      "mortgage_insurance": "0.00",
+      "hoa_dues": "425.00",
+      "other": "0.00",
+      "total": "3423.45"
+    },
+    "total_monthly_income": "11250.00",
+    "total_monthly_debt": "4173.45"
+  },
+  "funds_required": {
+    "sales_price_or_payoffs": "395500.00",
+    "closing_costs": "8750.00",
+    "prepaid_items": "2100.00",
+    "discount_points": "950.00",
+    "other_credits": "6500.00",
+    "total_funds_required": "400800.00",
+    "borrower_funds": "20800.00"
+  },
+  "mortgage_insurance": {
+    "required": false
+  },
+  "credit_info": {
+    "credit_score_borrower": 731,
+    "representative_score": 731,
+    "credit_report_date": "2024-09-25"
+  },
+  "underwriting": {
+    "underwriting_method": "lp",
+    "du_lp_findings": "Accept/Eligible",
+    "finding_case_id": "LP-2024-112233445",
+    "underwriter_name": "Robert Gonzalez",
+    "underwriter_id": "RG-8901",
+    "approval_date": "2024-10-05",
+    "conditions": [
+      "Payoff statement for existing mortgage within 15 days of closing",
+      "Verification of employment dated within 10 days of closing",
+      "Proof of homeowners insurance with lender clause"
+    ]
+  },
+  "special_features": {
+    "buydown": false,
+    "escrow_waiver": false,
+    "interest_only": false,
+    "prepayment_penalty": false
+  },
+  "validation": {
+    "ratios_within_guidelines": true,
+    "ltv_within_guidelines": true,
+    "credit_score_eligible": true,
+    "documentation_complete": true
+  }
+}

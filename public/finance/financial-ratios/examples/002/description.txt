@@ -1,0 +1,1 @@
+Multi-period financial ratio analysis with year-over-year comparisons and trend analysis. Shows extraction of liquidity, solvency, and profitability ratios with interpretation of financial health indicators.

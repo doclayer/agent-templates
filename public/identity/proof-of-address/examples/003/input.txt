@@ -1,0 +1,121 @@
+HMRC
+HM Revenue & Customs
+
+Date: 15 August 2024
+
+Our ref: 1234567890K
+Tax year: 2023 to 2024
+
+[LETTERHEAD - OFFICIAL UK GOVERNMENT]
+
+Mrs ZHANG Wei-Lin
+(also known as: Mrs Wei-Lin ZHANG, Mrs W ZHANG)
+Flat 3B
+28 Westminster Gardens
+LONDON
+SW1P 4AA
+
+Dear Mrs Zhang,
+
+TAX CALCULATION - UNDERPAYMENT NOTICE
+
+I am writing about your tax for the year 6 April 2023 to 5 April 2024.
+
+Based on the information we hold, your tax code for 2023-24 resulted
+in you underpaying Income Tax. The amount underpaid is:
+
+Tax underpayment:        GBP 847.23
+
+This will be collected through your PAYE tax code for 2024-25.
+Your tax code has been adjusted accordingly.
+
+If you think this calculation is wrong, please contact us within
+30 days of the date of this letter.
+
+For security, we have only shown part of your National Insurance number:
+NI Number: JN ** ** ** A
+
+[PAGE 2 - CALCULATION DETAILS]
+
+YOUR TAX CALCULATION
+
+Employment income:                      GBP 68,500.00
+  Source: GLOBAL FINANCE PLC
+
+Savings interest:                       GBP 423.17
+
+Total income:                           GBP 68,923.17
+
+Personal Allowance:                     GBP 12,570.00
+Taxable income:                         GBP 56,353.17
+
+Tax due at basic rate (20%):            GBP 7,540.00
+Tax due at higher rate (40%):           GBP 5,361.27
+Total tax due:                          GBP 12,901.27
+
+Tax paid through PAYE:                  GBP 12,054.04
+Tax underpaid:                          GBP 847.23
+
+[DOCUMENT NOTES FOR KYC PURPOSES]
+
+VALIDITY ASSESSMENT:
+
+Date on document: 15 August 2024
+Current date: [Assumed January 2026]
+Document age: Approximately 17 months
+
+[!] EXCEEDS 12-MONTH THRESHOLD:
+    This document is older than 12 months.
+    Some financial institutions may not accept this as valid POA.
+    Most KYC requires documents within 3-6 months.
+
+HOWEVER:
+- Government documents sometimes accepted up to 12 months
+- HMRC letters may have extended acceptance in some contexts
+- Depends on specific institution's KYC policy
+
+ADDRESS CONSIDERATIONS:
+
+1. NAME VARIANT:
+   Document shows multiple name formats:
+   - "Mrs ZHANG Wei-Lin" (Chinese family name first)
+   - Also known as: "Mrs Wei-Lin ZHANG" (Western order)
+   Holder appears to use Chinese naming convention primarily
+
+2. FLAT DESIGNATION:
+   "Flat 3B" - Standard UK flat numbering
+   Postcode SW1P 4AA - Westminster area, Central London
+
+3. POSTCODE VERIFICATION:
+   SW1P 4AA is a valid UK postcode
+   Maps to Westminster area
+
+DOCUMENT AUTHENTICITY:
+
+[+] HMRC letterhead present
+[+] Unique reference number format correct
+[+] NI number format correct (partially masked)
+[+] Tax year format correct (6 April to 5 April)
+[+] Employer name present (GLOBAL FINANCE PLC)
+[+] Amounts in proper UK tax format
+
+[-] Older document - outside typical acceptance window
+[?] Cannot verify against HMRC systems without official access
+
+ADDITIONAL PII IN DOCUMENT:
+
+- Partial NI Number: JN ** ** ** A
+- Employer name: GLOBAL FINANCE PLC
+- Income figures: GBP 68,500 employment income
+- Tax payment history
+
+This document contains particularly sensitive financial information
+beyond standard address verification.
+
+RECOMMENDATION:
+
+If this document is submitted for KYC/POA:
+1. Check institution's policy on government document age limits
+2. Request more recent document if outside acceptable window
+3. If accepted, note document age in verification record
+4. Consider requesting supplementary recent document

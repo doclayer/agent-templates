@@ -1,0 +1,248 @@
+{
+  "document_type": "eob",
+  "statement_date": "2024-12-08",
+
+  "insurance_info": {
+    "payer_name": "Aetna Health Plans",
+    "payer_address": "P.O. Box 14079, Lexington, KY 40512-4079",
+    "payer_phone": "1-800-872-3862",
+    "payer_website": "www.aetna.com/member",
+    "plan_name": "PPO Choice POS II - Select Network"
+  },
+
+  "member_info": {
+    "member_name": "Jennifer M. Rodriguez",
+    "member_id": "W847291036",
+    "group_number": "CORPMED-2024",
+    "patient_name": "Jennifer M. Rodriguez",
+    "patient_relationship": "Self",
+    "address": "892 Magnolia Drive, Austin, TX 78704"
+  },
+
+  "claim_info": {
+    "claim_number": "ATX-2024-9928471-D",
+    "date_received": "2024-11-02",
+    "date_processed": "2024-12-05",
+    "status": "Denied"
+  },
+
+  "provider_info": {
+    "provider_name": "Austin Surgical Specialists, PA",
+    "provider_address": "4200 Medical Parkway, Suite 400, Austin, TX 78756",
+    "provider_npi": "1891234567",
+    "provider_type": "Ambulatory Surgery Center",
+    "network_status": "In-Network"
+  },
+
+  "service_info": {
+    "date_of_service": "2024-10-28",
+    "place_of_service": "Ambulatory Surgery Center",
+    "type_of_service": "Elective Surgical Procedure"
+  },
+
+  "claim_lines": [
+    {
+      "service_date": "2024-10-28",
+      "procedure_code": "27447",
+      "description": "Total knee arthroplasty",
+      "diagnosis_code": "M17.11",
+      "diagnosis_description": "Primary osteoarthritis, right knee",
+      "billed_amount": "$45,750.00",
+      "allowed_amount": "$0.00",
+      "plan_discount": "$0.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$0.00",
+      "not_covered": "$45,750.00",
+      "plan_paid": "$0.00",
+      "patient_responsibility": "Subject to appeal",
+      "remark_codes": ["39"],
+      "remark_messages": ["PRIOR AUTHORIZATION REQUIRED - NOT OBTAINED"]
+    },
+    {
+      "service_date": "2024-10-28",
+      "procedure_code": "00400",
+      "description": "Anesthesia for procedures on knee",
+      "billed_amount": "$4,250.00",
+      "allowed_amount": "$0.00",
+      "plan_discount": "$0.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$0.00",
+      "not_covered": "$4,250.00",
+      "plan_paid": "$0.00",
+      "patient_responsibility": "Subject to appeal",
+      "remark_codes": ["39"],
+      "remark_messages": ["Related to denied primary procedure"]
+    },
+    {
+      "service_date": "2024-10-28",
+      "procedure_code": "99213",
+      "description": "Pre-operative evaluation",
+      "billed_amount": "$185.00",
+      "allowed_amount": "$145.00",
+      "plan_discount": "$40.00",
+      "deductible_applied": "$0.00",
+      "copay": "$35.00",
+      "coinsurance": "$0.00",
+      "not_covered": "$0.00",
+      "plan_paid": "$110.00",
+      "patient_responsibility": "$35.00",
+      "remark_codes": [],
+      "remark_messages": ["Pre-operative evaluation is covered; surgical procedure denied"]
+    },
+    {
+      "service_date": "2024-10-28",
+      "procedure_code": "L1843",
+      "description": "Knee orthosis, post-surgical",
+      "billed_amount": "$425.00",
+      "allowed_amount": "$0.00",
+      "plan_discount": "$0.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$0.00",
+      "not_covered": "$425.00",
+      "plan_paid": "$0.00",
+      "patient_responsibility": "Subject to appeal",
+      "remark_codes": ["97"],
+      "remark_messages": ["Related to denied primary procedure"]
+    }
+  ],
+
+  "summary_totals": {
+    "total_billed": "$50,610.00",
+    "total_allowed": "$145.00",
+    "total_plan_discount": "$40.00",
+    "total_deductible": "$0.00",
+    "total_copay": "$35.00",
+    "total_coinsurance": "$0.00",
+    "total_not_covered": "$50,425.00",
+    "total_plan_paid": "$110.00",
+    "total_patient_responsibility": "$35.00 (confirmed) + $50,425.00 (subject to appeal)"
+  },
+
+  "benefit_information": {
+    "deductible_info": {
+      "individual_deductible": "$2,500.00",
+      "family_deductible": "$5,000.00",
+      "deductible_met_ytd": "$2,500.00 (individual met)",
+      "deductible_remaining": "$0.00 (individual) / $1,152.50 (family)"
+    },
+    "out_of_pocket_info": {
+      "individual_oop_max": "$8,500.00",
+      "family_oop_max": "$17,000.00",
+      "oop_met_ytd": "$4,215.00 (individual)",
+      "oop_remaining": "$4,285.00 (individual)"
+    }
+  },
+
+  "adjustment_reasons": [
+    {
+      "code": "39",
+      "description": "Services denied at the time of pre-certification/authorization",
+      "amount": "$50,000.00"
+    },
+    {
+      "code": "97",
+      "description": "Related to denied primary procedure",
+      "amount": "$425.00"
+    }
+  ],
+
+  "denial_info": {
+    "denied": true,
+    "denial_reason_code": "39",
+    "denial_reason": "Prior authorization required but not obtained. Total knee arthroplasty and related services denied because required prior authorization was not obtained. Authorization request was denied on October 24, 2024 due to medical necessity criteria not met: conservative treatment duration 8 weeks documented (12 weeks required), 6 PT sessions completed (12 required), X-ray only (MRI within 60 days required).",
+    "original_auth_request_date": "2024-10-20",
+    "original_auth_decision_date": "2024-10-24",
+    "original_auth_decision": "Denied",
+    "appeal_deadline": "2025-06-05",
+    "appeal_instructions": "Submit to Aetna Appeals Department, P.O. Box 14079, Lexington, KY 40512-4079 or call 1-800-756-7039"
+  },
+
+  "appeal_status": {
+    "appeal_in_progress": true,
+    "appeal_reference_number": "APL-2024-TX-847291-01",
+    "appeal_filed_by": "Austin Surgical Specialists, PA (on behalf of member)",
+    "appeal_receipt_date": "2024-11-15",
+    "appeal_type": "Medical Necessity - Expedited",
+    "appeal_level": "First Level Internal Appeal",
+    "expected_decision_date": "2024-12-20",
+    "documentation_received": [
+      "Letter of medical necessity from Dr. Marcus Chen, MD (Orthopedic Surgery)",
+      "Updated MRI dated November 1, 2024 (post-procedure)",
+      "Operative report documenting Grade IV cartilage loss",
+      "Pain management records (18 months)",
+      "Documentation of failed conservative treatments: NSAIDs, corticosteroid injections x 3, hyaluronic acid injections x 2, physical therapy 24 sessions over 14 months"
+    ],
+    "appeal_arguments": [
+      "Conservative treatment actually spanned 14 months, not 8 weeks",
+      "Original authorization request contained incomplete documentation",
+      "Surgery was urgent due to progressive cartilage loss",
+      "Delay would have resulted in more extensive surgery required"
+    ],
+    "additional_documentation_deadline": "2024-12-15"
+  },
+
+  "coordination_of_benefits": {
+    "cob_applicable": false,
+    "primary_payer": null,
+    "primary_paid": null,
+    "this_plan_is": "Primary"
+  },
+
+  "payment_info": {
+    "payment_date": "2024-12-06",
+    "payment_method": "EFT",
+    "check_number": null,
+    "paid_to": "Austin Surgical Specialists, PA"
+  },
+
+  "messages": [
+    {
+      "code": "MSG-D01",
+      "message": "ACTION REQUIRED - Your claim has been denied. You have the right to appeal this decision. An appeal has already been filed on your behalf by your provider."
+    },
+    {
+      "code": "MSG-D02",
+      "message": "DO NOT PAY the provider for denied services until the appeal process is complete. You are protected from balance billing during the appeals process."
+    },
+    {
+      "code": "MSG-D03",
+      "message": "If the appeal is unsuccessful, you may be responsible for the denied amounts. We recommend discussing payment arrangements with your provider pending appeal outcome."
+    },
+    {
+      "code": "MSG-D04",
+      "message": "You have the right to submit additional information to support your appeal. Any supporting documentation must be received by December 15, 2024."
+    },
+    {
+      "code": "MSG-D05",
+      "message": "Texas law protects you from surprise billing for in-network providers. Contact the Texas Department of Insurance at 1-800-252-3439 if you believe you are being improperly billed."
+    }
+  ],
+
+  "appeal_rights": {
+    "appeal_available": true,
+    "appeal_deadline": "2025-06-05",
+    "appeal_address": "Aetna Appeals Department, P.O. Box 14079, Lexington, KY 40512-4079",
+    "appeal_phone": "1-800-756-7039",
+    "appeal_fax": "1-859-455-8650",
+    "external_review_available": true,
+    "external_review_administrator": "Texas Department of Insurance",
+    "external_review_phone": "1-800-252-3439",
+    "external_review_website": "www.tdi.texas.gov/consumer/irohmo.html",
+    "expedited_review_available": true,
+    "expedited_review_phone": "1-800-756-7039 (press 3)",
+    "expedited_internal_timeline": "72 hours",
+    "expedited_external_timeline": "72 hours"
+  },
+
+  "validation": {
+    "amounts_balance": true,
+    "all_lines_have_disposition": true,
+    "dates_logical": true,
+    "member_id_matches": true,
+    "denial_reason_documented": true,
+    "appeal_rights_disclosed": true
+  }
+}

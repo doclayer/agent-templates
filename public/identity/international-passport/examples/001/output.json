@@ -1,0 +1,31 @@
+{
+  "document_type": "passport",
+  "passport_number": "TK1234567",
+  "issuing_country_code": "JPN",
+  "issuing_country_name": "Japan",
+  "surname": "TANAKA",
+  "given_names": "YUKI",
+  "full_name": "YUKI TANAKA",
+  "nationality": "JAPANESE / JAPONAISE",
+  "nationality_code": "JPN",
+  "date_of_birth": "1994-08-12",
+  "sex": "F",
+  "place_of_birth": "TOKYO",
+  "issue_date": "2023-05-20",
+  "expiry_date": "2033-05-19",
+  "issuing_authority": "MINISTRY OF FOREIGN AFFAIRS",
+  "personal_number": "",
+  "mrz_line_1": "P<JPNTANAKA<<YUKI<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line_2": "TK12345678JPN9408121F3305196<<<<<<<<<<<<<<02",
+  "mrz_valid": true,
+  "mrz_check_digits": {
+    "passport_number": "8",
+    "date_of_birth": "1",
+    "expiry_date": "6",
+    "personal_number": null,
+    "composite": "2"
+  },
+  "biometric": true,
+  "passport_type": "P",
+  "document_status": "valid"
+}

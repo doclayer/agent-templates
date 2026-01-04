@@ -1,0 +1,430 @@
+{
+  "document_type": "packing_list",
+  "packing_list_number": "PL-2024-MY-892567",
+  "date": "2024-12-01",
+
+  "seller": {
+    "name": "PENANG INDUSTRIAL SUPPLIES SDN BHD",
+    "address": "Lot 456, Bayan Lepas Free Industrial Zone, Phase 4, 11900 Penang, Malaysia",
+    "country": "Malaysia",
+    "contact": "Lee Wei Ming"
+  },
+
+  "buyer": {
+    "name": "SYDNEY MANUFACTURING IMPORTS PTY LTD",
+    "address": "Unit 12, 45 Industrial Drive, Botany, NSW 2019, Australia",
+    "country": "Australia",
+    "contact": "Michael Thompson"
+  },
+
+  "references": {
+    "invoice_number": "PIS-INV-2024-892567",
+    "invoice_date": "2024-12-01",
+    "po_number": "SMI-PO-2024-4521",
+    "so_number": "PIS-SO-2024-892567",
+    "bl_awb_number": "OOLU2412789456",
+    "container_number": "OOLU7891234, OOLU7891235"
+  },
+
+  "shipping_marks": {
+    "main_marks": "SMI SYDNEY PO# SMI-PO-2024-4521 VGM CERTIFIED",
+    "case_marks": "C/NO. 1/12 through C/NO. 12/12, C/NO. DG-1/4 through DG-4/4",
+    "destination_marks": "SYDNEY",
+    "handling_marks": "MADE IN: [MULTIPLE ORIGINS]"
+  },
+
+  "packages": [
+    {
+      "package_number": "1-2/12",
+      "package_type": "EUR Pallet",
+      "marks": "C/NO. 1/12 - 2/12",
+      "contents": [
+        {
+          "item_number": "MYS-PUMP-200",
+          "description": "Centrifugal Pumps",
+          "quantity": 8,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "CHN-MTR-100",
+          "description": "Electric Motors",
+          "quantity": 8,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 520,
+      "gross_weight": 585,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 95,
+        "unit": "CM"
+      },
+      "volume": 1.14,
+      "volume_unit": "CBM",
+      "country_of_origin": "MIXED (MY, CN)"
+    },
+    {
+      "package_number": "3-6/12",
+      "package_type": "Standard Pallet",
+      "marks": "C/NO. 3/12 - 6/12",
+      "contents": [
+        {
+          "item_number": "THA-VLV-300",
+          "description": "Industrial Valves",
+          "quantity": 50,
+          "unit": "PCS"
+        },
+        {
+          "item_number": "IND-FTG-400",
+          "description": "Pipe Fittings",
+          "quantity": 100,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 380,
+      "gross_weight": 425,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 80,
+        "unit": "CM"
+      },
+      "volume": 0.96,
+      "volume_unit": "CBM",
+      "country_of_origin": "MIXED (TH, IN)"
+    },
+    {
+      "package_number": "7-10/12",
+      "package_type": "Standard Pallet",
+      "marks": "C/NO. 7/12 - 10/12",
+      "contents": [
+        {
+          "item_number": "MYS-BRG-500",
+          "description": "Precision Bearings",
+          "quantity": 200,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 180,
+      "gross_weight": 210,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 60,
+        "unit": "CM"
+      },
+      "volume": 0.72,
+      "volume_unit": "CBM",
+      "country_of_origin": "MY"
+    },
+    {
+      "package_number": "11-12/12",
+      "package_type": "Wooden Crate",
+      "marks": "C/NO. 11/12 - 12/12",
+      "contents": [
+        {
+          "item_number": "JPN-CMP-600",
+          "description": "Hydraulic Compressors",
+          "quantity": 2,
+          "unit": "PCS"
+        }
+      ],
+      "net_weight": 850,
+      "gross_weight": 980,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 180,
+        "width": 120,
+        "height": 140,
+        "unit": "CM"
+      },
+      "volume": 3.02,
+      "volume_unit": "CBM",
+      "country_of_origin": "JP"
+    },
+    {
+      "package_number": "DG-1-2/4",
+      "package_type": "Metal Pallet",
+      "marks": "C/NO. DG-1/4 - DG-2/4, UN1263, CLASS 3",
+      "contents": [
+        {
+          "item_number": "MYS-PNT-700",
+          "description": "Industrial Paints, Flammable - UN1263, Class 3, PG II",
+          "quantity": 12,
+          "unit": "DRM"
+        }
+      ],
+      "net_weight": 240,
+      "gross_weight": 295,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 120,
+        "width": 100,
+        "height": 90,
+        "unit": "CM"
+      },
+      "volume": 1.08,
+      "volume_unit": "CBM",
+      "country_of_origin": "MY",
+      "dangerous_goods": true,
+      "un_number": "UN1263",
+      "hazard_class": "3"
+    },
+    {
+      "package_number": "DG-3/4",
+      "package_type": "Metal Pallet",
+      "marks": "C/NO. DG-3/4, UN1789, CLASS 8",
+      "contents": [
+        {
+          "item_number": "SGP-ACD-800",
+          "description": "Hydrochloric Acid Solution - UN1789, Class 8, PG II",
+          "quantity": 8,
+          "unit": "CBY"
+        }
+      ],
+      "net_weight": 200,
+      "gross_weight": 265,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 100,
+        "width": 80,
+        "height": 100,
+        "unit": "CM"
+      },
+      "volume": 0.80,
+      "volume_unit": "CBM",
+      "country_of_origin": "SG",
+      "dangerous_goods": true,
+      "un_number": "UN1789",
+      "hazard_class": "8"
+    },
+    {
+      "package_number": "DG-4/4",
+      "package_type": "Metal Pallet",
+      "marks": "C/NO. DG-4/4, UN2031, CLASS 8",
+      "contents": [
+        {
+          "item_number": "SGP-NTA-900",
+          "description": "Nitric Acid <70% - UN2031, Class 8 (5.1), PG II, Subsidiary Risk: 5.1 Oxidizer",
+          "quantity": 6,
+          "unit": "CBY"
+        }
+      ],
+      "net_weight": 165,
+      "gross_weight": 225,
+      "weight_unit": "KG",
+      "dimensions": {
+        "length": 100,
+        "width": 80,
+        "height": 85,
+        "unit": "CM"
+      },
+      "volume": 0.68,
+      "volume_unit": "CBM",
+      "country_of_origin": "SG",
+      "dangerous_goods": true,
+      "un_number": "UN2031",
+      "hazard_class": "8",
+      "subsidiary_risk": "5.1"
+    }
+  ],
+
+  "item_summary": [
+    {
+      "item_number": "MYS-PUMP-200",
+      "description": "Centrifugal Pumps",
+      "total_quantity": 16,
+      "unit": "PCS",
+      "country_of_origin": "MY",
+      "hs_code": "8413.70.9000"
+    },
+    {
+      "item_number": "CHN-MTR-100",
+      "description": "Electric Motors",
+      "total_quantity": 16,
+      "unit": "PCS",
+      "country_of_origin": "CN",
+      "hs_code": "8501.52.0000"
+    },
+    {
+      "item_number": "THA-VLV-300",
+      "description": "Industrial Valves",
+      "total_quantity": 200,
+      "unit": "PCS",
+      "country_of_origin": "TH",
+      "hs_code": "8481.80.9000"
+    },
+    {
+      "item_number": "IND-FTG-400",
+      "description": "Pipe Fittings",
+      "total_quantity": 400,
+      "unit": "PCS",
+      "country_of_origin": "IN",
+      "hs_code": "7307.99.0000"
+    },
+    {
+      "item_number": "MYS-BRG-500",
+      "description": "Precision Bearings",
+      "total_quantity": 800,
+      "unit": "PCS",
+      "country_of_origin": "MY",
+      "hs_code": "8482.10.0000"
+    },
+    {
+      "item_number": "JPN-CMP-600",
+      "description": "Hydraulic Compressors",
+      "total_quantity": 4,
+      "unit": "PCS",
+      "country_of_origin": "JP",
+      "hs_code": "8414.80.8000"
+    },
+    {
+      "item_number": "MYS-PNT-700",
+      "description": "Industrial Paints (DG)",
+      "total_quantity": 24,
+      "unit": "DRM",
+      "country_of_origin": "MY",
+      "hs_code": "3208.90.9000"
+    },
+    {
+      "item_number": "SGP-ACD-800",
+      "description": "Hydrochloric Acid (DG)",
+      "total_quantity": 8,
+      "unit": "CBY",
+      "country_of_origin": "SG",
+      "hs_code": "2806.10.0000"
+    },
+    {
+      "item_number": "SGP-NTA-900",
+      "description": "Nitric Acid (DG)",
+      "total_quantity": 6,
+      "unit": "CBY",
+      "country_of_origin": "SG",
+      "hs_code": "2808.00.0000"
+    }
+  ],
+
+  "totals": {
+    "total_packages": 16,
+    "package_breakdown": {
+      "cartons": 0,
+      "pallets": 14,
+      "crates": 2,
+      "other": 0
+    },
+    "total_net_weight": 5825,
+    "total_gross_weight": 6750,
+    "weight_unit": "KG",
+    "total_volume": 19.82,
+    "volume_unit": "CBM",
+    "total_items": 1474
+  },
+
+  "container_info": [
+    {
+      "container_number": "OOLU7891234",
+      "container_type": "40HC",
+      "seal_number": null,
+      "packages_in_container": 12,
+      "gross_weight": 5670,
+      "volume_utilized": 16.18,
+      "cargo_type": "General Cargo",
+      "vgm": 9730,
+      "container_tare": 3940,
+      "dunnage_weight": 120
+    },
+    {
+      "container_number": "OOLU7891235",
+      "container_type": "20GP",
+      "seal_number": null,
+      "packages_in_container": 4,
+      "gross_weight": 1080,
+      "volume_utilized": 3.64,
+      "cargo_type": "Dangerous Goods",
+      "vgm": 3395,
+      "container_tare": 2230,
+      "dunnage_weight": 85
+    }
+  ],
+
+  "pallet_info": [],
+
+  "vgm_declaration": {
+    "certified": true,
+    "method": "1 (Weighing the packed container)",
+    "total_vgm": 13125,
+    "authorized_signatory": "Lee Wei Ming",
+    "signatory_position": "Export Manager",
+    "certification_number": "MY-VGM-2024-00567",
+    "weighing_details": [
+      {
+        "container": "OOLU7891234",
+        "scale_id": "WBS-PEN-2024-001",
+        "scale_certificate": "CAL-2024-PEN-7891",
+        "weighing_date": "2024-12-02",
+        "weighing_time": "14:30 MYT"
+      },
+      {
+        "container": "OOLU7891235",
+        "scale_id": "WBS-PEN-2024-002",
+        "scale_certificate": "CAL-2024-PEN-7892",
+        "weighing_date": "2024-12-02",
+        "weighing_time": "15:45 MYT"
+      }
+    ]
+  },
+
+  "special_packing": {
+    "fragile_items": false,
+    "hazardous_goods": true,
+    "hazardous_goods_details": [
+      {
+        "un_number": "UN1263",
+        "description": "Industrial Paints, Flammable",
+        "class": "3",
+        "packing_group": "II"
+      },
+      {
+        "un_number": "UN1789",
+        "description": "Hydrochloric Acid Solution",
+        "class": "8",
+        "packing_group": "II"
+      },
+      {
+        "un_number": "UN2031",
+        "description": "Nitric Acid <70%",
+        "class": "8",
+        "packing_group": "II",
+        "subsidiary_risk": "5.1"
+      }
+    ],
+    "temperature_controlled": false,
+    "special_handling_notes": "DG pallets packed on metal pallets with flame-resistant dunnage. Class 3 and Class 8 segregated per IMDG Code requirements. Minimum 3M separation between Class 3 and Class 8."
+  },
+
+  "weight_certificate": {
+    "certified": true,
+    "certification_body": "Penang Port Authority Weighbridge",
+    "certificate_number": "PPA-WC-2024-892567",
+    "weighing_date": "2024-12-02"
+  },
+
+  "origin_breakdown": {
+    "countries": ["MY", "CN", "TH", "IN", "JP", "SG"],
+    "mixed_origin_packages": true,
+    "details": "Malaysia (MY): Pumps, Bearings, Paints; China (CN): Electric Motors; Thailand (TH): Industrial Valves; India (IN): Pipe Fittings; Japan (JP): Hydraulic Compressors; Singapore (SG): Acids (DG)"
+  },
+
+  "validation": {
+    "weights_sum_correctly": true,
+    "package_numbers_sequential": true,
+    "items_match_invoice": true,
+    "all_packages_listed": true,
+    "vgm_declared": true,
+    "dg_properly_segregated": true
+  }
+}

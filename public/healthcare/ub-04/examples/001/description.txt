@@ -1,0 +1,1 @@
+Example UB-04 hospital claim for inpatient stay with multiple procedures and revenue codes. Demonstrates extraction of institutional billing data, length of stay, and facility charges.

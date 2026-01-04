@@ -1,0 +1,176 @@
+MULTILATERAL CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT
+
+This Multilateral Confidentiality and Non-Disclosure Agreement (the "Agreement") is entered into as of October 15, 2024 (the "Effective Date"), by and among:
+
+1. INNOVATION CONSORTIUM LLC, a Delaware limited liability company ("Lead Party")
+
+2. UNIVERSITY OF TECHNOLOGY RESEARCH FOUNDATION, a California non-profit corporation ("Research Foundation")
+
+3. GOVERNMENT DEFENSE AGENCY, an agency of the United States federal government ("Government Agency")
+
+4. MANUFACTURING PARTNERS GMBH, a German limited liability company ("Manufacturing Partner")
+
+5. PACIFIC VENTURES LIMITED, a company incorporated under the laws of Hong Kong SAR ("Investor")
+
+(each a "Party" and collectively, the "Parties")
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a potential collaboration for the development of advanced materials technology (the "Project");
+
+WHEREAS, each Party may disclose to one or more other Parties certain Confidential Information in connection with the Project;
+
+WHEREAS, the Parties wish to protect the confidentiality of such information while permitting appropriate disclosures necessary for the Project;
+
+NOW, THEREFORE, the Parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Confidential Information" means:
+
+(a) For Lead Party: Proprietary manufacturing processes, business plans, and commercialization strategies;
+
+(b) For Research Foundation: Research data, unpublished research findings, student records (to the extent permitted by FERPA), and grant applications;
+
+(c) For Government Agency: Technical specifications, testing protocols, and performance requirements, excluding information classified under Executive Order 13526 or successor orders, which is governed by separate security protocols;
+
+(d) For Manufacturing Partner: Production techniques, quality control processes, and supplier relationships;
+
+(e) For Investor: Financial analyses, investment theses, and limited partner information.
+
+1.2 "Receiving Party" means any Party that receives Confidential Information from a Disclosing Party.
+
+1.3 "Disclosing Party" means any Party that discloses Confidential Information to a Receiving Party.
+
+ARTICLE 2 - CLASSIFICATION LEVELS (Government Agency Requirement)
+
+2.1 The Government Agency's participation in this Agreement is limited to Unclassified information, including Controlled Unclassified Information (CUI) as defined by 32 CFR Part 2002.
+
+2.2 Any Confidential Information received from or provided to the Government Agency that constitutes CUI shall be marked and handled in accordance with the CUI Program requirements.
+
+2.3 Certain Government Agency information may be subject to export control restrictions under the International Traffic in Arms Regulations (ITAR), 22 CFR Parts 120-130, or the Export Administration Regulations (EAR), 15 CFR Parts 730-774. Receiving Parties shall comply with all applicable export control requirements.
+
+2.4 Nothing in this Agreement shall require the Government Agency to disclose information that is exempt from disclosure under the Freedom of Information Act (5 U.S.C. 552) or protected from disclosure by statute.
+
+ARTICLE 3 - TREATMENT OF CONFIDENTIAL INFORMATION
+
+3.1 Standard of Care. Each Receiving Party agrees to:
+
+(a) Hold all Confidential Information in strict confidence;
+(b) Use the Confidential Information solely for purposes related to the Project;
+(c) Not disclose Confidential Information to any third party except as permitted under this Agreement;
+(d) Protect Confidential Information using at least the same degree of care used to protect its own confidential information, but in no event less than reasonable care.
+
+3.2 Permitted Disclosures. Notwithstanding Section 3.1, a Receiving Party may disclose Confidential Information:
+
+(a) To its employees, contractors, and advisors who have a need to know and are bound by confidentiality obligations at least as protective as this Agreement;
+
+(b) With respect to Research Foundation only: To affiliated researchers at other institutions pursuant to inter-institutional research agreements, provided such agreements contain confidentiality provisions substantially similar to this Agreement;
+
+(c) With respect to Government Agency only: To other federal agencies and authorized contractors in accordance with applicable federal regulations and agency policies, provided such disclosures are made in furtherance of the Project;
+
+(d) With respect to Manufacturing Partner only: To its parent company, Industrie Holdings AG (Germany), subject to the Standard Contractual Clauses (Module 1, Controller to Controller) for transfers outside the EEA;
+
+(e) With respect to Investor only: To prospective co-investors under separate NDAs, provided the identity of such co-investors is first disclosed to the Lead Party.
+
+3.3 Research Foundation Academic Exception. The Research Foundation reserves the right to:
+
+(a) Publish research results derived from non-Confidential Information without prior approval;
+
+(b) Publish research results derived from or incorporating Confidential Information only after: (i) providing the relevant Disclosing Party with a copy of the proposed publication at least sixty (60) days prior to submission; (ii) removing any Confidential Information at the Disclosing Party's request; and (iii) delaying publication for up to an additional ninety (90) days to permit patent filing.
+
+3.4 Government Agency Regulatory Authority. Nothing in this Agreement shall limit the Government Agency's authority to:
+
+(a) Disclose information as required by law, regulation, or court order;
+(b) Use or disclose information in the exercise of its regulatory, enforcement, or national security functions;
+(c) Share information with Congress, the Government Accountability Office, or Inspectors General as required by law.
+
+ARTICLE 4 - EXCLUSIONS
+
+4.1 Confidential Information does not include information that:
+
+(a) Is or becomes publicly available through no fault of the Receiving Party;
+(b) Was known to the Receiving Party prior to disclosure, as evidenced by written records;
+(c) Is rightfully obtained from a third party without restriction;
+(d) Is independently developed without use of or reference to Confidential Information, as evidenced by contemporaneous documentation;
+(e) Is required to be disclosed by law, regulation, subpoena, or court order, provided the Receiving Party gives prompt notice (to the extent legally permitted) and cooperates with efforts to obtain protective treatment.
+
+4.2 Residual Knowledge. Any Party may use for any purpose residual knowledge retained in the unaided memory of its personnel who have had access to Confidential Information, provided such use does not involve disclosure of the Confidential Information itself. "Residual knowledge" means general ideas, concepts, know-how, methodologies, and techniques.
+
+ARTICLE 5 - INTELLECTUAL PROPERTY
+
+5.1 No License. Nothing in this Agreement grants any Receiving Party a license or other right to use any Disclosing Party's patents, copyrights, trade secrets, or other intellectual property rights, except as expressly necessary to evaluate the Project.
+
+5.2 Bayh-Dole Act. Research Foundation's participation is subject to the Bayh-Dole Act (35 U.S.C. 200-212) and implementing regulations. The Government Agency retains a nonexclusive, nontransferable, irrevocable, paid-up license to practice or have practiced any invention conceived or first actually reduced to practice under funding agreements with Research Foundation.
+
+5.3 Pre-existing IP. Each Party retains all rights in its pre-existing intellectual property. Any improvements to a Party's pre-existing intellectual property made by that Party during the Project shall belong to such Party.
+
+ARTICLE 6 - TERM AND TERMINATION
+
+6.1 Term. This Agreement shall remain in effect for five (5) years from the Effective Date, unless earlier terminated.
+
+6.2 Termination by Individual Party. Any Party may terminate its participation in this Agreement upon sixty (60) days' written notice to all other Parties. Such termination shall not affect the obligations of the remaining Parties to each other.
+
+6.3 Survival. The obligations of confidentiality shall survive termination as follows:
+
+(a) For Lead Party, Manufacturing Partner, and Investor: Three (3) years following termination or expiration;
+
+(b) For Research Foundation: Two (2) years following termination or expiration, except that student records protected by FERPA shall be protected indefinitely;
+
+(c) For Government Agency: In accordance with applicable records retention requirements and the CUI Program, which may require indefinite protection for certain categories of CUI.
+
+ARTICLE 7 - RETURN OF MATERIALS
+
+7.1 Upon termination or upon request by a Disclosing Party, each Receiving Party shall promptly return or destroy all Confidential Information of the Disclosing Party, except that:
+
+(a) Research Foundation may retain one archival copy for legal compliance and research integrity purposes;
+
+(b) Government Agency shall retain Confidential Information in accordance with the Federal Records Act (44 U.S.C. 31) and applicable records schedules, which may require retention beyond the term of this Agreement;
+
+(c) Manufacturing Partner may retain Confidential Information as required by German commercial law (HGB) or regulatory requirements;
+
+(d) Investor may retain copies as required by securities law compliance and fund documentation obligations.
+
+7.2 Each Party shall certify in writing the return or destruction of materials, subject to the exceptions in Section 7.1.
+
+ARTICLE 8 - NO WARRANTY
+
+8.1 ALL CONFIDENTIAL INFORMATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. NO DISCLOSING PARTY MAKES ANY REPRESENTATIONS OR WARRANTIES REGARDING THE ACCURACY, COMPLETENESS, OR FITNESS FOR A PARTICULAR PURPOSE OF ANY CONFIDENTIAL INFORMATION.
+
+ARTICLE 9 - REMEDIES
+
+9.1 Each Party acknowledges that any breach of this Agreement may cause irreparable harm for which monetary damages would be inadequate. Accordingly, any Party may seek injunctive relief in addition to any other remedies available at law or equity.
+
+9.2 Government Agency Limitation. The Government Agency's liability under this Agreement is subject to the Federal Tort Claims Act (28 U.S.C. 2671-2680) and other applicable limitations on government liability. The Government Agency does not waive sovereign immunity by entering into this Agreement.
+
+ARTICLE 10 - GOVERNING LAW AND DISPUTE RESOLUTION
+
+10.1 Governing Law.
+
+(a) Disputes involving only private sector Parties (Lead Party, Manufacturing Partner, Investor) shall be governed by the laws of the State of New York;
+
+(b) Disputes involving Research Foundation shall be governed by the laws of the State of California;
+
+(c) Disputes involving Government Agency shall be governed by federal law.
+
+10.2 Dispute Resolution.
+
+(a) Private sector disputes shall be resolved by arbitration administered by JAMS in New York, New York;
+
+(b) Disputes involving Government Agency shall be resolved through the administrative dispute resolution procedures applicable to the Government Agency, and if necessary, through the United States Court of Federal Claims or other court of competent jurisdiction.
+
+10.3 Consent to Jurisdiction. The private sector Parties consent to the exclusive jurisdiction of the state and federal courts located in New York County, New York, for any disputes not subject to arbitration.
+
+ARTICLE 11 - MISCELLANEOUS
+
+11.1 Entire Agreement. This Agreement constitutes the entire agreement among the Parties with respect to its subject matter.
+
+11.2 Amendments. This Agreement may be amended only by written instrument signed by all Parties.
+
+11.3 Severability. If any provision is held invalid, the remaining provisions shall continue in effect.
+
+11.4 Counterparts. This Agreement may be executed in counterparts.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+[Signature blocks for all five parties]

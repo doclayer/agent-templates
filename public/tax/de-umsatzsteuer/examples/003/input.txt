@@ -1,0 +1,188 @@
+BERICHTIGTE UMSATZSTEUER-VORANMELDUNG
+KORREKTURMELDUNG
+
+Finanzamt Dusseldorf-Nord
+Eingangsstempel: 15.12.2024
+
+URSPRUNGLICHE MELDUNG: Voranmeldungszeitraum September 2024
+BERICHTIGUNGSMELDUNG: Eingereicht Dezember 2024
+
+Steuerpflichtiger: Schmidt & Partner Steuerberatungsgesellschaft mbH
+Rechtsform: GmbH (Organtrager)
+Strasse: Konigsallee 92
+PLZ/Ort: 40212 Dusseldorf
+Bundesland: Nordrhein-Westfalen
+
+Steuernummer: 103/5891/2345
+USt-IdNr.: DE812345678
+Finanzamt: Dusseldorf-Nord
+
+Umsatzsteuer-Organschaft:
+Diese Meldung umfasst auch die folgenden Organgesellschaften:
+- Schmidt Wirtschaftsprufung GmbH (USt-IdNr.: DE812345679)
+- Schmidt Consulting GmbH (USt-IdNr.: DE812345680)
+- Schmidt Digital Services GmbH (USt-IdNr.: DE812345681)
+
+Organtrager haftet gesamtschuldnerisch fur alle Umsatzsteuerschulden.
+
+Voranmeldungszeitraum: September 2024
+Grund der Berichtigung: Nachtraglich erkannte Vorsteuerberichtigung
+gemaess Paragraph 15a UStG (Anderung der Verhaltnisse)
+
+URSPRUNGLICHE WERTE:
+Kz. 81 - 19%: 425.000,00 EUR (Steuer: 80.750,00 EUR)
+Kz. 86 - 7%: 35.000,00 EUR (Steuer: 2.450,00 EUR)
+Kz. 66 - Vorsteuer: 28.500,00 EUR
+Kz. 83 - Vorauszahlung: 54.700,00 EUR
+
+KORRIGIERTE WERTE:
+
+STEUERPFLICHTIGE UMSATZE:
+
+Kz. 81 - Lieferungen und sonstige Leistungen zum Steuersatz von 19%
+Bemessungsgrundlage: 425.000,00 EUR
+Steuer: 80.750,00 EUR
+(unverandert)
+
+Kz. 86 - Lieferungen und sonstige Leistungen zum Steuersatz von 7%
+Bemessungsgrundlage: 35.000,00 EUR
+Steuer: 2.450,00 EUR
+(unverandert)
+
+Kz. 35 - Lieferungen und sonstige Leistungen zu anderen Steuersatzen
+Bemessungsgrundlage: 0,00 EUR
+Steuer: 0,00 EUR
+
+STEUERFREIE UMSATZE MIT VORSTEUERABZUG:
+
+Kz. 41 - Innergemeinschaftliche Lieferungen (Paragraph 4 Nr. 1 Buchst. b UStG)
+85.000,00 EUR
+(an Kunden in Frankreich, Niederlande, Osterreich)
+
+Kz. 44 - Innergemeinschaftliche Dreiecksgeschafte (Paragraph 25b Abs. 2 UStG)
+45.000,00 EUR
+(Ersterwerber im Dreiecksgeschaft: DE -> NL -> FR)
+
+Kz. 49 - Ausfuhrlieferungen und Lohnveredelung
+28.000,00 EUR
+(Schweiz, UK)
+
+LEISTUNGSEMPFANGER ALS STEUERSCHULDNER (PARAGRAPH 13b UStG):
+
+Kz. 46 - Nicht steuerbare sonstige Leistungen gemaess Paragraph 18b Satz 1 Nr. 2 UStG
+an im ubrigen Gemeinschaftsgebiet ansassige Unternehmer
+52.000,00 EUR
+
+Kz. 47 - Steuerpflichtige Umsatze, fur die der Leistungsempfanger die Steuer
+nach Paragraph 13b Abs. 5 UStG schuldet - Steuersatz 19%
+Bemessungsgrundlage: 35.000,00 EUR
+Steuer: 6.650,00 EUR
+(Bauleistungen von polnischem Subunternehmer)
+
+Kz. 73 - Steuerpflichtige Umsatze - Steuersatz 7%
+Bemessungsgrundlage: 0,00 EUR
+Steuer: 0,00 EUR
+
+INNERGEMEINSCHAFTLICHE ERWERBE:
+
+Kz. 89 - Steuerpflichtige innergemeinschaftliche Erwerbe zum Steuersatz von 19%
+Bemessungsgrundlage: 22.000,00 EUR
+Steuer: 4.180,00 EUR
+(IT-Ausrustung aus den Niederlanden)
+
+Kz. 93 - Steuerpflichtige innergemeinschaftliche Erwerbe zum Steuersatz von 7%
+Bemessungsgrundlage: 3.500,00 EUR
+Steuer: 245,00 EUR
+(Fachliteratur aus Osterreich)
+
+ABZIEHBARE VORSTEUERBETRGE (KORRIGIERT):
+
+Kz. 66 - Vorsteuerbetrge aus Rechnungen von anderen Unternehmern
+28.500,00 EUR (ursprunglich)
+
+Kz. 64 - Vorsteuerberichtigung (Paragraph 15a UStG)
+MINDERUNG: -12.450,00 EUR
+
+Grund der Vorsteuerberichtigung:
+Gebaude (Anschaffung 2020) wurde im September 2024 teilweise
+fur steuerfreie Umsatze (Paragraph 4 Nr. 12a UStG - Vermietung)
+verwendet. Anderung der Nutzungsverhaltnisse von 100% steuerpflichtig
+auf 60% steuerpflichtig / 40% steuerfrei.
+
+Berichtigungszeitraum: 10 Jahre (Grundstucke)
+Verbleibender Zeitraum: 6 Jahre
+Ursprungliche Vorsteuer: 185.000,00 EUR
+Berichtigung pro Jahr: 18.500,00 EUR x 40% = 7.400,00 EUR
+Anteilige Berichtigung September: 7.400,00 EUR / 12 x 1 = 616,67 EUR
+PLUS: Sofortige Berichtigung fur Oktober-Dezember 2024 bereits bekannt:
+616,67 EUR x 3 = 1.850,00 EUR
+PLUS: Berichtigung fur 5 Folgejahre: 7.400,00 EUR x 5 = 37.000,00 EUR
+Gesamt bereits zu berichtigen in dieser Periode: 12.450,00 EUR
+
+Kz. 62 - Entrichtete Einfuhrumsatzsteuer
+3.200,00 EUR
+
+Kz. 67 - Vorsteuerbetrge aus innergemeinschaftlichem Erwerb
+4.425,00 EUR (4.180,00 + 245,00)
+
+Kz. 63 - Vorsteuerbetrge aus Leistungen im Sinne des Paragraph 13b UStG
+6.650,00 EUR
+
+Vorsteuer gesamt nach Berichtigung:
+28.500,00 - 12.450,00 + 3.200,00 + 4.425,00 + 6.650,00 = 30.325,00 EUR
+
+BERECHNUNG:
+
+Umsatzsteuer (Kz. 81 + Kz. 86):
+80.750,00 + 2.450,00 = 83.200,00 EUR
+
+Umsatzsteuer Paragraph 13b (Kz. 47):
+6.650,00 EUR
+
+Umsatzsteuer innergemeinschaftliche Erwerbe (Kz. 89 + Kz. 93):
+4.180,00 + 245,00 = 4.425,00 EUR
+
+Gesamte Umsatzsteuer:
+83.200,00 + 6.650,00 + 4.425,00 = 94.275,00 EUR
+
+Abziehbare Vorsteuer gesamt:
+30.325,00 EUR
+
+Kz. 83 - Verbleibende Umsatzsteuer-Vorauszahlung:
+94.275,00 - 30.325,00 = 63.950,00 EUR
+
+DIFFERENZ ZUR URSPRUNGLICHEN MELDUNG:
+Ursprunglich: 54.700,00 EUR
+Korrigiert: 63.950,00 EUR
+Nachzahlung erforderlich: 9.250,00 EUR
+
+DAUERFRISTVERLANGERUNG:
+Genehmigt fur Kalenderjahr 2024
+Sondervorauszahlung 1/11: 6.500,00 EUR (bereits im Januar 2024 entrichtet)
+Daher: Monatliche Falligkeiten am 10. des ubernachsten Monats
+
+Zinsen gemaess Paragraph 233a AO:
+Bei verspateter Nachzahlung: 0,5% pro Monat ab 15.12.2024
+
+IST-VERSTEUERUNG:
+Genehmigt gemaess Paragraph 20 UStG
+(Gesamtumsatz Vorjahr unter 600.000 EUR pro Organgesellschaft)
+
+ELSTER-UBERMITTLUNG:
+Transfer-Ticket Ursprungsmeldung: 2024-1010-DUS-45678
+Transfer-Ticket Korrekturmeldung: 2024-1215-DUS-78901
+Telenummer: 85412369741
+
+Ort, Datum: Dusseldorf, 14.12.2024
+Unterschrift Geschaftsfuhrer: [gez. Dr. Heinrich Schmidt]
+
+Hinweis: Bei Umsatzsteuer-Organschaft ist nur der Organtrager zur
+Abgabe der Umsatzsteuer-Voranmeldung verpflichtet. Die Organgesellschaften
+sind keine eigenstandigen Unternehmer im Sinne des UStG.
+
+ZUSAMMENFASSENDE MELDUNG (ZM):
+Fur die innergemeinschaftlichen Lieferungen und Dreiecksgeschafte ist
+eine gesonderte Zusammenfassende Meldung erforderlich (Paragraph 18a UStG).
+ZM-Referenz: ZM-2024-09-812345678
+
+Form UStVA                 www.elster.de              Finanzamt Dusseldorf-Nord

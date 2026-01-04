@@ -1,0 +1,164 @@
+===============================================================================
+                UK GLOBAL HEALTH INSURANCE CARD (GHIC)
+                      POST-BREXIT REPLACEMENT CARD
+===============================================================================
+
+** NOTE: This is a UK GHIC issued after Brexit (01/01/2021) **
+** Some fields show prior EHIC data for reference **
+
+[UK Government Logo - Crown]
+
+-------------------------------------------------------------------------------
+                         CARD FRONT
+-------------------------------------------------------------------------------
+
+                    GLOBAL HEALTH INSURANCE CARD
+
+                    [UK Union Jack Flag]
+
+Field 1 - Surname / Name:
+O'CONNOR-KOWALSKI
+
+Field 2 - Given Names / Vornamen:
+ANNA MARIE [Maiden name: KOWALSKI shown in brackets]
+
+Field 3 - Date of Birth / Geburtsdatum:
+[Format appears as: ??/11/1968]
+** NOTE: Day of birth partially obscured by scratch on card **
+
+Field 4 - Personal Identification Number / Personal kennnummer:
+NHS 943 721 8042
+
+Field 5 - Institution Identification Number:
+Not applicable for UK GHIC
+
+Field 6 - Card Identification Number / Kennnummer der Karte:
+GHIC-UK-2024-1234567890
+
+Field 7 - Expiry Date / Ablaufdatum:
+31/12/2028
+
+Field 8 - Country Code:
+UK
+
+Field 9 - Institution Name:
+NHS
+
+-------------------------------------------------------------------------------
+                         CARD BACK
+-------------------------------------------------------------------------------
+
+IMPORTANT INFORMATION / WICHTIGE HINWEISE
+
+This card provides access to state-provided healthcare during a
+temporary stay in EU countries, EEA countries (Norway, Iceland,
+Liechtenstein), and Switzerland.
+
+COVERAGE LIMITATIONS POST-BREXIT:
+- Valid for medically necessary treatment only
+- Pre-existing conditions covered
+- NOT valid for private healthcare
+- May need to pay upfront and claim reimbursement
+- Some EU countries may not accept GHIC at all facilities
+
+COUNTRIES WHERE THIS CARD IS VALID:
+Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark,
+Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy,
+Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal,
+Romania, Slovakia, Slovenia, Spain, Sweden
++ Norway, Iceland, Liechtenstein, Switzerland
+
+** SPECIAL NOTES FOR SPECIFIC COUNTRIES: **
+- SPAIN: S1 form may be required for longer stays
+- FRANCE: Must present at CPAM office for reimbursement
+- GERMANY: May need to pay 10% co-payment
+- SWITZERLAND: High co-payments apply, travel insurance recommended
+
+-------------------------------------------------------------------------------
+                    PRIOR EHIC INFORMATION (Historical)
+-------------------------------------------------------------------------------
+
+** This section shows previous EHIC card data for reference **
+** Original EHIC expired during Brexit transition period **
+
+Prior EHIC Card Number: 80826000000943721804?
+Prior EHIC Expiry: 31/03/2021 (EXPIRED - Brexit transition)
+Issuing Body (Prior): NHS Business Services Authority
+
+Transition Notes:
+- Cardholder applied for GHIC during EHIC-to-GHIC transition
+- Some delays in processing during 2021
+- PRC (Provisional Replacement Certificate) was issued for
+  emergency travel in August 2021 (PRC# PRC-2021-AUG-12345)
+
+-------------------------------------------------------------------------------
+                    ISSUING AUTHORITY
+-------------------------------------------------------------------------------
+
+Issued By: NHS Business Services Authority
+           GHIC Team
+           Bridge House, 152 Pilgrim Street
+           Newcastle upon Tyne, NE1 6SN
+           United Kingdom
+
+Service Helpline: +44 191 218 1999
+Online Portal: www.ghic.org.uk / www.nhs.uk/using-the-nhs/ghic
+
+Issue Date: 15/01/2024
+
+-------------------------------------------------------------------------------
+                    CARDHOLDER NOTES
+-------------------------------------------------------------------------------
+
+Name History:
+- Birth name: Anna Marie Kowalski
+- Married name: O'Connor-Kowalski (2010)
+- NHS records may show either name depending on registration date
+
+Previous Addresses (for verification purposes):
+- Current: 47 Kensington Gardens, London W8 4PX, UK
+- Prior (until 2022): Warsaw, Poland (EU citizen family connection)
+
+Citizenship: British (naturalized 2015, originally Polish)
+
+Family Members on Separate Cards:
+- Spouse: Patrick O'Connor (GHIC-UK-2024-9876543210)
+- Dependent: Maja O'Connor, DOB 2012 (GHIC-UK-2024-1122334455)
+
+-------------------------------------------------------------------------------
+                    CLAIMS & REIMBURSEMENT
+-------------------------------------------------------------------------------
+
+To Claim Reimbursement After Treatment Abroad:
+
+1. Keep ALL receipts and medical documentation
+2. Request Form S1 for invoice details if possible
+3. Submit claim within 12 months of treatment
+4. Send to:
+   NHS Overseas Healthcare Services
+   NHSBSA
+   Bridge House
+   Newcastle upon Tyne, NE1 6SN
+
+Claim Form: Available at www.nhsbsa.nhs.uk/overseas-healthcare
+
+Expected Processing Time: 8-12 weeks (may be longer for complex claims)
+
+Emergency Contact Abroad: +44 191 218 1999 (NHS Overseas Team)
+
+-------------------------------------------------------------------------------
+
+** IMPORTANT: This GHIC does NOT replace travel insurance **
+** Travel insurance is strongly recommended for all trips abroad **
+** GHIC does not cover repatriation costs **
+
+-------------------------------------------------------------------------------
+
+Card Condition: Good, minor scratch obscuring partial date
+
+Quality Checks:
+[X] Holographic security feature present
+[X] MRZ (Machine Readable Zone) on reverse
+[?] Date partially obscured - verify with NHS portal
+
+===============================================================================

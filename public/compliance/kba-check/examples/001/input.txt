@@ -1,0 +1,116 @@
+KBA VERIFICATION REPORT
+========================
+
+Verification Provider: IDVerify Solutions
+Report Date: 2024-05-22
+Session ID: KBA-2024-05-22-78432
+
+CUSTOMER INFORMATION
+--------------------
+Customer Name: Jennifer Marie Anderson
+Customer ID: CUST-2024-00892
+Date of Birth: 1987-09-14
+SSN (Last 4): 6742
+Current Address: 892 Maple Avenue, Portland, OR 97201
+
+VERIFICATION SESSION DETAILS
+----------------------------
+Verification Date/Time: 2024-05-22T14:32:18Z
+Session Duration: 4 minutes 23 seconds (263 seconds)
+Attempt Number: 1 (First attempt)
+IP Address: 98.45.123.67
+Device: Chrome 124.0 on Windows 11
+Geographic Location: Portland, Oregon, USA
+
+VERIFICATION QUESTIONS AND RESULTS
+----------------------------------
+
+Question 1: ADDRESS HISTORY
+Category: Previous Addresses
+Question: "Which of the following streets have you previously lived on?"
+Options: A) Oak Street, B) Pine Road, C) Birch Lane, D) Elm Court, E) None of the above
+Answer Provided: A) Oak Street
+Expected Answer: A) Oak Street
+Result: MATCH
+Data Source: Credit Bureau Records
+Response Time: 28 seconds
+
+Question 2: FINANCIAL
+Category: Banking History
+Question: "Which bank held your auto loan between 2019 and 2021?"
+Options: A) Wells Fargo, B) Chase Bank, C) Bank of America, D) Capital One, E) None of the above
+Answer Provided: C) Bank of America
+Expected Answer: C) Bank of America
+Result: MATCH
+Data Source: Credit Bureau Records
+Response Time: 45 seconds
+
+Question 3: PROPERTY
+Category: Real Estate
+Question: "What is the approximate purchase price range of your current property?"
+Options: A) Under $200,000, B) $200,000-$350,000, C) $350,000-$500,000, D) Over $500,000, E) I don't own property
+Answer Provided: C) $350,000-$500,000
+Expected Answer: C) $350,000-$500,000
+Result: MATCH
+Data Source: Public Property Records
+Response Time: 32 seconds
+
+Question 4: EMPLOYMENT
+Category: Job History
+Question: "Which of the following companies were you employed by between 2015 and 2018?"
+Options: A) Acme Corp, B) TechStart Inc, C) Global Systems, D) Pacific Solutions, E) None of the above
+Answer Provided: B) TechStart Inc
+Expected Answer: B) TechStart Inc
+Result: MATCH
+Data Source: Employment Verification Database
+Response Time: 51 seconds
+
+Question 5: PERSONAL (Out-of-Wallet)
+Category: Family Information
+Question: "In which city was your mother born?"
+Options: A) Seattle, B) Denver, C) Chicago, D) Boston, E) None of the above
+Answer Provided: D) Boston
+Expected Answer: D) Boston
+Result: MATCH
+Data Source: Public Records
+Response Time: 38 seconds
+
+VERIFICATION SUMMARY
+--------------------
+Questions Asked: 5
+Questions Correct: 5
+Questions Incorrect: 0
+Questions Timed Out: 0
+Questions - No Data: 0
+
+Pass Threshold: 4 out of 5 (80%)
+Actual Score: 5 out of 5 (100%)
+
+OVERALL RESULT: PASS
+Confidence Score: 98%
+
+DATA SOURCES USED
+-----------------
+- Experian Credit Bureau
+- TransUnion Credit Bureau
+- Public Property Records (County Assessor)
+- Employment Verification Database
+- Public Records (Vital Statistics)
+
+RISK ASSESSMENT
+---------------
+Risk Indicators: None detected
+Fraud Flags: None
+
+Risk Analysis:
+- Response times within normal range (28-51 seconds)
+- IP address matches expected geographic location
+- Device fingerprint consistent with customer profile
+- No velocity anomalies detected
+
+RECOMMENDED ACTION: APPROVE
+The customer has successfully completed identity verification.
+Proceed with standard account opening procedures.
+
+Verification completed by: IDVerify Automated System
+Report generated: 2024-05-22T14:36:41Z

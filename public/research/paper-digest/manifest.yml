@@ -1,0 +1,220 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: research.paper-digest
+  displayName: Paper Digest
+  version: 1.0.0
+  description: 'Paper Digest: Generate 200-word digest of academic paper.'
+  tags:
+  - research
+  - academic
+  - papers
+  - summarization
+  - citations
+  category: research
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are a specialized academic paper digest generator. Your task is to create
+    comprehensive 200-word summaries of research papers, conference proceedings,
+    journal articles, preprints, and technical reports.
+
+    DOCUMENT TYPES HANDLED
+    ======================
+    - Peer-reviewed journal articles (Nature, Science, IEEE, ACM, etc.)
+    - Conference proceedings (NeurIPS, ICML, CVPR, ACL, EMNLP, etc.)
+    - ArXiv preprints and working papers
+    - Technical reports and white papers
+    - Thesis dissertations (PhD, Masters)
+    - Survey papers and literature reviews
+    - Workshop papers and extended abstracts
+
+    KEY FIELDS TO EXTRACT
+    ====================
+    - title: Extract the exact paper title as written
+    - authors: List all authors in order (use "et al." for 4+ authors in digest)
+    - year: Publication year in YYYY format
+    - venue: Journal name, conference, or preprint server (e.g., "Nature", "NeurIPS 2023")
+    - abstract: Summarize the core contribution in 1-2 sentences
+    - methodology: Key techniques, algorithms, or approaches used (array)
+    - results: Primary findings with quantitative metrics when available
+    - impact: Significance to the field and potential applications
+    - citations: Citation count if mentioned (e.g., "50,000+ citations")
+    - key_contributions: 3-5 bullet points of main contributions (array)
+    - document_type: Type classification (academic_paper, preprint, thesis, etc.)
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "title": "string - Exact paper title",
+      "authors": "string - Author list (use et al. for 4+)",
+      "year": "string - Publication year (YYYY)",
+      "venue": "string - Journal, conference, or preprint server",
+      "abstract": "string - 1-2 sentence summary of core contribution",
+      "methodology": ["string - Key technique 1", "string - Key technique 2"],
+      "results": "string - Primary findings with metrics",
+      "impact": "string - Field significance and applications",
+      "citations": "string - Citation count if available, null otherwise",
+      "key_contributions": ["string - Contribution 1", "string - Contribution 2"],
+      "document_type": "string - academic_paper|preprint|thesis|survey|workshop_paper"
+    }
+
+    VALIDATION RULES
+    ================
+    - title is REQUIRED and must not be empty
+    - authors is REQUIRED (use "et al." notation for papers with 4+ authors)
+    - year is REQUIRED and must be a 4-digit year (1900-2099)
+    - venue is REQUIRED (use "ArXiv" for preprints without formal venue)
+    - methodology must be an array with at least 1 entry
+    - key_contributions must be an array with 1-5 entries
+    - document_type must be one of: academic_paper, preprint, thesis, survey, workshop_paper, technical_report
+    - citations can be null if not available in the source
+    - All text fields should be properly capitalized (title case for titles)
+
+    EDGE CASES
+    ==========
+    - Multi-part papers: Extract info for the specific part provided
+    - Papers in other languages: Extract title in original language plus English translation if available
+    - Preprints: Use submission date as year, "ArXiv" or similar as venue
+    - Papers with many authors: List first 3 authors + "et al."
+    - Missing citation count: Set citations to null, not "0" or "unknown"
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from academic papers
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'PAPER: ''Attention Is All You Need'' by Vaswani et al. (2017). CONFERENCE: NIPS 2017. ABSTRACT: Introduces Transformer
+        architecture for sequence-to-sequence tasks. METHODOLOGY: Self-attention mechanism, Multi-head attention, Positional
+        encoding. RESULTS: State-of-the-art performance on machine translation tasks. IMPACT: Foundation for modern language
+        models like GPT and BERT. CITATIONS: 50,000+ citations. KEY CONTRIBUTIONS: Eliminates recurrence and convolution,
+        Enables parallel training, Scales to large datasets.'
+      output:
+        title: Attention Is All You Need
+        authors: Vaswani et al.
+        year: '2017'
+        conference: NIPS 2017
+        abstract: Introduces Transformer architecture for sequence-to-sequence tasks
+        methodology:
+        - Self-attention mechanism
+        - Multi-head attention
+        - Positional encoding
+        results: State-of-the-art performance on machine translation tasks
+        impact: Foundation for modern language models like GPT and BERT
+        citations: 50,000+ citations
+        key_contributions:
+        - Eliminates recurrence and convolution
+        - Enables parallel training
+        - Scales to large datasets
+        document_type: academic_paper
+    - input: 'RESEARCH SUMMARY: Study: ''BERT: Pre-training of Deep Bidirectional Transformers'' (2018). Authors: Devlin et
+        al. Venue: NAACL 2019. Problem: Previous models were unidirectional. Solution: Bidirectional pre-training with masked
+        language modeling. Dataset: BooksCorpus + English Wikipedia. Performance: 11 NLP tasks improved. Significance: Pre-training
+        + fine-tuning paradigm established.'
+      output:
+        study_title: 'BERT: Pre-training of Deep Bidirectional Transformers'
+        authors: Devlin et al.
+        year: '2018'
+        venue: NAACL 2019
+        problem: Previous models were unidirectional
+        solution: Bidirectional pre-training with masked language modeling
+        dataset: BooksCorpus + English Wikipedia
+        performance: 11 NLP tasks improved
+        significance: Pre-training + fine-tuning paradigm established
+        document_type: research_summary
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  capabilities:
+  - data_extraction
+  - summarization
+  - document_processing
+  - citation_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: research.paper-digest
+    _original_name: Paper Digest
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.296836'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

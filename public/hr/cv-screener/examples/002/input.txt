@@ -1,0 +1,63 @@
+CURRICULUM VITAE
+
+Maria Elena Rodriguez
+
+Contact Information:
+Email: m.rodriguez@protonmail.com
+Phone: +44-20-7946-0958
+Location: London, United Kingdom
+LinkedIn: linkedin.com/in/mariarodriguez
+
+PROFESSIONAL SUMMARY
+Career changer transitioning from financial analysis to data engineering with self-taught programming skills and recent bootcamp certification. Seeking entry-level data engineering roles.
+
+WORK EXPERIENCE
+
+Data Engineering Bootcamp Graduate
+TechSwitch Academy, London
+September 2024 - December 2024
+- Completed intensive 12-week data engineering program
+- Built ETL pipelines using Python, Apache Airflow, and AWS
+- Capstone project: Real-time stock data pipeline processing 1M+ events/day
+
+Career Break - Personal Development
+January 2023 - August 2024
+- Self-study in Python, SQL, and cloud technologies
+- Completed AWS Solutions Architect Associate certification
+- Volunteered as data analyst for local charity
+
+Senior Financial Analyst
+Barclays Investment Bank, London
+March 2018 - December 2022
+- Analyzed portfolio performance for $2B+ in assets
+- Built Excel/VBA models for risk assessment
+- Led team of 3 junior analysts
+
+Financial Analyst
+HSBC, London
+July 2015 - February 2018
+- Performed quantitative analysis on equity derivatives
+- Created automated reporting dashboards
+
+EDUCATION
+
+MSc Finance
+London School of Economics
+Graduated: June 2015
+Grade: Distinction
+
+BSc Mathematics
+University of Manchester
+Graduated: June 2013
+Grade: First Class Honours
+
+CERTIFICATIONS
+- AWS Solutions Architect Associate (2024)
+- Python for Data Science - Coursera (2023)
+- CFA Level II (2019)
+
+TECHNICAL SKILLS
+Python, SQL, Apache Airflow, AWS (S3, Lambda, Redshift), PostgreSQL, Excel/VBA, Git, Docker, Spark (basic)
+
+LANGUAGES
+English (Native), Spanish (Native), French (Conversational)

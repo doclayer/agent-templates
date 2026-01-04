@@ -1,0 +1,1 @@
+Edge case: Multi-currency commercial invoice with export license requirements (dual-use goods), mixed country of origin items, return/warranty replacement shipment, and pro-rata adjustments. Tests extraction of controlled goods (ECCN), export licenses, credit notes, and complex valuation scenarios.

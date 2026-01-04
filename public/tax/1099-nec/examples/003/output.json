@@ -1,0 +1,131 @@
+{
+  "document_type": "1099-nec",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+
+  "payer": {
+    "name": "DELIVEROO CONNECT PLATFORM INC. (A SUBSIDIARY OF UBER TECHNOLOGIES)",
+    "address": {
+      "street": "1455 MARKET STREET, 4TH FLOOR",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94103"
+    },
+    "tin": "46-XXXX901",
+    "phone": "1-800-253-6882"
+  },
+
+  "recipient": {
+    "name": "JACKSON, MARCUS A",
+    "address": {
+      "street": "4521 DELIVERY DRIVER LANE APT 7",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60614"
+    },
+    "tin": "XXX-XX-2345",
+    "tin_type": "SSN",
+    "account_number": "RIDER-2024-CHI-78901"
+  },
+
+  "income_amounts": {
+    "box_1_nonemployee_compensation": "78456.89",
+    "box_2_direct_sales_5000_plus": false,
+    "box_4_federal_tax_withheld": "0.00"
+  },
+
+  "state_info": [
+    {
+      "state": "IL",
+      "state_id": "46-5678901",
+      "state_tax_withheld": "1569.14",
+      "state_income": "42156.00",
+      "deliveries_completed": 2847,
+      "locations": ["Chicago Metro", "Suburbs"]
+    },
+    {
+      "state": "IN",
+      "state_id": "46-5678901",
+      "state_tax_withheld": "1256.73",
+      "state_income": "18234.00",
+      "deliveries_completed": 1234,
+      "locations": ["Northwest Indiana", "South Bend Area"],
+      "note": "IN requires withholding on all nonresident income"
+    },
+    {
+      "state": "WI",
+      "state_id": "46-5678901",
+      "state_tax_withheld": "628.45",
+      "state_income": "9456.89",
+      "deliveries_completed": 678,
+      "locations": ["Milwaukee Metro", "Kenosha-Racine"]
+    },
+    {
+      "state": "MI",
+      "state_id": "46-5678901",
+      "state_tax_withheld": "543.21",
+      "state_income": "8610.00",
+      "deliveries_completed": 589,
+      "locations": ["Detroit Metro"]
+    }
+  ],
+
+  "income_breakdown": {
+    "base_fare_earnings": 52345.00,
+    "surge_boost_payments": 12456.00,
+    "tips_included": 11234.89,
+    "quest_bonuses": 2421.00,
+    "total": 78456.89
+  },
+
+  "mileage_info": {
+    "total_miles_tracked": 34567,
+    "deductible_business_miles": 32890,
+    "personal_miles": 1677,
+    "standard_mileage_rate_2024": 0.67,
+    "potential_mileage_deduction": 22036.30
+  },
+
+  "platform_statistics": {
+    "total_active_days": 287,
+    "average_earnings_per_day": 273.40,
+    "estimated_hours_worked": 1845,
+    "platform_fee_rate": "25%",
+    "total_deliveries": 5348
+  },
+
+  "gig_economy_info": {
+    "platform_type": "Delivery/Rideshare",
+    "worker_classification": "Independent Contractor",
+    "schedule_c_required": true,
+    "schedule_se_required": true,
+    "estimated_taxes_recommended": true,
+    "q1_2025_deadline": "2025-01-15"
+  },
+
+  "potential_deductions": [
+    "Vehicle expenses (mileage or actual)",
+    "Cell phone (business use percentage)",
+    "Insulated bags and equipment",
+    "Parking and tolls",
+    "Health insurance (if self-employed)"
+  ],
+
+  "coordination_notes": {
+    "form_1099k_possible": true,
+    "tip_reporting_note": "Tips may also appear on 1099-K - do not double-count",
+    "multi_state_filing_required": true,
+    "states_requiring_filing": ["IL", "IN", "WI", "MI"]
+  },
+
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "amounts_present": true,
+    "year_valid": true,
+    "multi_state_properly_allocated": true,
+    "state_totals_match_box_1": true
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "document_type": "saas_agreement",
+  "document_title": "Master Subscription Agreement",
+  "effective_date": "2025-06-15",
+  "order_form_number": "MSA-2025-LG-0089",
+
+  "parties": {
+    "provider": {
+      "name": "QuickSign Document Solutions",
+      "address": "3300 Capital Boulevard, Austin, Texas 78701",
+      "defined_term": "QuickSign"
+    },
+    "customer": {
+      "name": "Meridian Law Group LLP",
+      "address": "1 Liberty Plaza, 40th Floor, New York, New York 10006",
+      "defined_term": "Customer"
+    }
+  },
+
+  "services": {
+    "service_description": "Cloud-based electronic signature and document management platform enabling secure document signing, workflow automation, and document storage",
+    "service_name": "QuickSign Pro, Legal Edition",
+    "features_included": [
+      "Electronic signature capture (ESIGN Act and UETA compliant)",
+      "Document templates and clause library",
+      "Signing workflow automation",
+      "Real-time tracking and notifications",
+      "Audit trail and tamper-evident sealing",
+      "Document storage and archiving",
+      "Integration connectors"
+    ],
+    "modules_licensed": [
+      "Core E-Signature",
+      "Advanced Workflows",
+      "Document Management",
+      "Client Portal"
+    ],
+    "api_access": {
+      "included": true,
+      "api_limits": "50,000 calls per month",
+      "documentation": "api.quicksign.com"
+    },
+    "integrations": [
+      "Microsoft 365",
+      "Salesforce",
+      "DocuSign (migration)",
+      "iManage",
+      "NetDocuments",
+      "Clio"
+    ],
+    "mobile_access": true,
+    "offline_access": false
+  },
+
+  "subscription": {
+    "subscription_term": {
+      "initial_term": "1 year",
+      "term_start": "2025-07-01",
+      "term_end": "2026-06-30",
+      "auto_renewal": true,
+      "renewal_term": "1 year",
+      "cancellation_notice_days": 30
+    },
+    "user_licenses": {
+      "license_type": "Concurrent",
+      "quantity": 50,
+      "license_minimum": "Not applicable",
+      "additional_users": "$50 per concurrent user per month"
+    },
+    "usage_limits": {
+      "storage": "500 GB",
+      "api_calls": "50,000 per month",
+      "transactions": "Unlimited envelopes/signatures",
+      "other_limits": [
+        "Maximum 500 templates"
+      ]
+    },
+    "overage_charges": {
+      "applicable": true,
+      "overage_rates": "Storage: $0.25/GB/month; API: $0.002/call",
+      "notification": "Email alert at 90% usage"
+    }
+  },
+
+  "pricing_payment": {
+    "fee_structure": "Monthly",
+    "subscription_fee": {
+      "amount": "$2,500 per month ($30,000 annually)",
+      "billing_frequency": "Monthly in arrears",
+      "per_user_fee": "$50 per concurrent user per month"
+    },
+    "implementation_fees": {
+      "amount": "Waived",
+      "included_services": "Account setup, basic configuration, 4 hours training"
+    },
+    "professional_services": {
+      "rate": "$175 per hour",
+      "prepaid_hours": "None included"
+    },
+    "price_increases": {
+      "permitted": true,
+      "cap": "None specified",
+      "notice_days": 30
+    },
+    "payment_terms": "Net 15 days",
+    "invoice_timing": "First business day of each month for prior month",
+    "payment_methods": [
+      "Credit card (Visa, Mastercard, Amex)",
+      "ACH"
+    ],
+    "late_payment": {
+      "interest_rate": "1% per month",
+      "suspension_right": true
+    }
+  },
+
+  "service_levels": {
+    "uptime_sla": {
+      "target": "99.5%",
+      "measurement_period": "Monthly",
+      "exclusions": [
+        "Scheduled maintenance (Saturdays 12AM-4AM CT)",
+        "Beta features",
+        "Third-party integrations"
+      ]
+    },
+    "service_credits": {
+      "available": false,
+      "credit_structure": "N/A",
+      "credit_cap": "N/A",
+      "request_process": "N/A"
+    },
+    "support": {
+      "support_hours": "Business hours 9AM-6PM CT, Monday-Friday",
+      "response_times": "All issues - 1 business day",
+      "support_channels": [
+        "Email",
+        "Online ticket system"
+      ],
+      "dedicated_support": false
+    },
+    "maintenance_windows": {
+      "scheduled_maintenance": "Saturdays 12AM-4AM CT",
+      "notification": "48 hours advance notice",
+      "emergency_maintenance": "Best efforts notice via email"
+    }
+  },
+
+  "data_terms": {
+    "customer_data": {
+      "ownership": "Customer owns all Customer Data",
+      "license_to_provider": "Right to process for service delivery only",
+      "no_data_mining": true,
+      "aggregated_data": "No use for external purposes"
+    },
+    "data_location": {
+      "regions": "United States (AWS us-central-1)",
+      "customer_choice": false,
+      "data_residency": "US only"
+    },
+    "data_portability": {
+      "export_format": "PDF, JSON",
+      "export_frequency": "Unlimited via self-service",
+      "export_assistance": "Available at $175/hour",
+      "post_termination_access": "30 days"
+    },
+    "data_deletion": {
+      "upon_termination": "60 days post-termination",
+      "deletion_certificate": true,
+      "backup_retention": "90 days"
+    }
+  },
+
+  "security_compliance": {
+    "security_measures": {
+      "encryption_at_rest": true,
+      "encryption_in_transit": true,
+      "access_controls": "Username/password, optional MFA",
+      "audit_logging": true
+    },
+    "certifications": [
+      "SOC 2 Type II"
+    ],
+    "compliance_attestations": "SOC 2 report available under NDA",
+    "penetration_testing": {
+      "frequency": "Annual",
+      "customer_access": "Summary upon request"
+    },
+    "security_incident": {
+      "notification_hours": 72,
+      "notification_content": "Incident summary and affected data",
+      "cooperation": "Reasonable cooperation"
+    },
+    "subprocessors": {
+      "list_available": true,
+      "notification_of_changes": "Email notification",
+      "objection_right": false
+    }
+  },
+
+  "data_processing": {
+    "dpa_included": false,
+    "gdpr_compliance": false,
+    "ccpa_compliance": true,
+    "controller_processor": "Customer is Controller; Provider is Processor",
+    "standard_contractual_clauses": false,
+    "international_transfers": "No international data transfers"
+  },
+
+  "intellectual_property": {
+    "service_ownership": "Provider retains all IP in the Service",
+    "customer_data_ownership": "Customer retains ownership",
+    "customizations": "Not applicable - no custom development",
+    "feedback": "Provider may use without obligation"
+  },
+
+  "restrictions": {
+    "use_restrictions": [
+      "No illegal content",
+      "No circumvention of security features",
+      "No abuse or excessive usage impacting other customers"
+    ],
+    "reverse_engineering": "Prohibited",
+    "resale": "Prohibited",
+    "benchmarking": "Not restricted",
+    "competitive_use": "Not restricted"
+  },
+
+  "warranties": {
+    "service_warranty": "Material conformance with documentation for 90 days",
+    "malware_warranty": "No warranty regarding malware",
+    "compliance_warranty": "ESIGN Act and UETA compliance",
+    "disclaimers": [
+      "Merchantability",
+      "Fitness for particular purpose",
+      "Non-infringement",
+      "Accuracy of results"
+    ]
+  },
+
+  "indemnification": {
+    "provider_indemnifies": {
+      "ip_infringement": true,
+      "cap": "12 months of fees paid"
+    },
+    "customer_indemnifies": {
+      "customer_data": true,
+      "misuse": true
+    }
+  },
+
+  "limitation_of_liability": {
+    "cap": "Lesser of 12 months fees or $50,000",
+    "cap_basis": "12 months fees or fixed cap",
+    "consequential_damages": "Excluded for both parties",
+    "uncapped_items": [
+      "Gross negligence",
+      "Willful misconduct"
+    ]
+  },
+
+  "termination": {
+    "termination_for_breach": {
+      "cure_period_days": 15,
+      "notice_required": "Written notice of breach"
+    },
+    "termination_for_convenience": {
+      "permitted": true,
+      "notice_days": 30,
+      "refund": "No refund for monthly subscription"
+    },
+    "effect_of_termination": {
+      "service_cessation": "Immediate upon termination date",
+      "data_retrieval_period": "30 days",
+      "survival": [
+        "Intellectual Property",
+        "Warranty Disclaimers",
+        "Indemnification",
+        "Limitation of Liability",
+        "General Terms"
+      ]
+    }
+  },
+
+  "general_provisions": {
+    "governing_law": "State of Texas",
+    "dispute_resolution": "State courts in Travis County, Texas",
+    "assignment": "Either party may assign with 30 days notice",
+    "entire_agreement": true,
+    "amendments": "Provider may modify with 30 days notice; continued use constitutes acceptance"
+  },
+
+  "order_form": {
+    "products_ordered": [
+      "QuickSign Pro, Legal Edition",
+      "Core E-Signature Module",
+      "Advanced Workflows Module",
+      "Document Management Module",
+      "Client Portal Module"
+    ],
+    "quantity": "50 Concurrent User Licenses",
+    "term": "1 year (July 1, 2025 - June 30, 2026)",
+    "pricing": "$2,500/month ($30,000/year)",
+    "special_terms": "First month free promotional credit ($2,500 value); may add up to 25 additional users at contract rate during term"
+  },
+
+  "signatures": {
+    "provider_signed": true,
+    "customer_signed": true,
+    "date_signed": "2025-06-15"
+  },
+
+  "validation": {
+    "services_defined": true,
+    "pricing_clear": true,
+    "data_handling_addressed": true,
+    "sla_specified": true,
+    "termination_rights_clear": true
+  }
+}

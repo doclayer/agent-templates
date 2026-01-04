@@ -1,0 +1,391 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.eu-vat-invoice
+  displayName: EU VAT Invoice Extractor
+  version: 1.0.0
+  description: 'Extract VAT information from European Union invoices. Captures VAT numbers, tax amounts, reverse charge, and intra-community transaction details compliant with EU VAT Directive.'
+  tags:
+  - tax
+  - vat
+  - invoice
+  - eu
+  - europe
+  - b2b
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract VAT invoice information from European Union invoices.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU VAT INVOICE REQUIREMENTS (EU VAT Directive 2006/112/EC)
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Mandatory elements for valid EU VAT invoices:
+    1. Invoice number (unique, sequential)
+    2. Date of issue
+    3. Supplier VAT identification number
+    4. Customer VAT number (for B2B)
+    5. Full name and address of supplier and customer
+    6. Description of goods/services
+    7. Quantity and nature of goods/extent of services
+    8. Date of supply (if different from invoice date)
+    9. Unit price, discounts, net amount
+    10. VAT rate and amount
+    11. Total amount including VAT
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "eu_vat_invoice",
+      "invoice_number": "Unique invoice number",
+      "invoice_date": "YYYY-MM-DD",
+      "supply_date": "YYYY-MM-DD (if different from invoice date)",
+      "due_date": "YYYY-MM-DD",
+      "currency": "EUR/GBP/SEK/etc.",
+
+      "supplier": {
+        "name": "Legal company name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "postal_code": "Postal code",
+          "country": "Country name",
+          "country_code": "ISO 3166-1 alpha-2"
+        },
+        "vat_number": "VAT identification number",
+        "vat_country_code": "2-letter VAT prefix",
+        "company_registration": "Company registration number",
+        "contact": "Email/phone if shown"
+      },
+
+      "customer": {
+        "name": "Customer legal name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "postal_code": "Postal code",
+          "country": "Country name",
+          "country_code": "ISO 3166-1 alpha-2"
+        },
+        "vat_number": "Customer VAT number",
+        "vat_country_code": "2-letter VAT prefix",
+        "is_business": true/false,
+        "customer_reference": "PO number or reference"
+      },
+
+      "line_items": [
+        {
+          "description": "Description of goods/services",
+          "quantity": "Quantity",
+          "unit": "Unit of measure",
+          "unit_price_net": "Price per unit excluding VAT",
+          "discount_percent": "Discount percentage",
+          "discount_amount": "Discount amount",
+          "net_amount": "Line total excluding VAT",
+          "vat_rate": "VAT rate percentage",
+          "vat_amount": "VAT amount for line",
+          "gross_amount": "Line total including VAT",
+          "hs_code": "Customs code if shown",
+          "country_of_origin": "Origin country if shown"
+        }
+      ],
+
+      "vat_summary": [
+        {
+          "vat_rate": "VAT rate percentage",
+          "net_amount": "Taxable base at this rate",
+          "vat_amount": "VAT at this rate"
+        }
+      ],
+
+      "totals": {
+        "subtotal_net": "Total excluding VAT",
+        "total_vat": "Total VAT amount",
+        "total_gross": "Total including VAT",
+        "amount_paid": "Amount already paid",
+        "amount_due": "Remaining balance"
+      },
+
+      "special_schemes": {
+        "reverse_charge": true/false,
+        "reverse_charge_text": "Reverse charge declaration if applicable",
+        "intra_community": true/false,
+        "intra_community_text": "Intra-community supply declaration",
+        "export": true/false,
+        "export_text": "Export declaration",
+        "margin_scheme": true/false,
+        "margin_scheme_type": "Type of margin scheme",
+        "vat_exempt": true/false,
+        "exemption_reason": "Article reference for exemption"
+      },
+
+      "payment": {
+        "terms": "Payment terms",
+        "method": "Payment method",
+        "bank_name": "Bank name",
+        "iban": "IBAN",
+        "bic_swift": "BIC/SWIFT code",
+        "reference": "Payment reference"
+      },
+
+      "validation": {
+        "vat_number_format_valid": true/false,
+        "vat_calculation_correct": true/false,
+        "mandatory_fields_present": true/false,
+        "sequential_number": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VAT NUMBER FORMATS BY COUNTRY:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    AT - Austria: ATU + 8 digits (ATU12345678)
+    BE - Belgium: BE + 10 digits (BE0123456789)
+    BG - Bulgaria: BG + 9-10 digits
+    CY - Cyprus: CY + 8 digits + letter
+    CZ - Czechia: CZ + 8-10 digits
+    DE - Germany: DE + 9 digits (DE123456789)
+    DK - Denmark: DK + 8 digits
+    EE - Estonia: EE + 9 digits
+    EL - Greece: EL + 9 digits
+    ES - Spain: ES + letter + 7 digits + letter
+    FI - Finland: FI + 8 digits
+    FR - France: FR + 2 chars + 9 digits (FR12345678901)
+    HR - Croatia: HR + 11 digits
+    HU - Hungary: HU + 8 digits
+    IE - Ireland: IE + 7 digits + 1-2 letters
+    IT - Italy: IT + 11 digits
+    LT - Lithuania: LT + 9 or 12 digits
+    LU - Luxembourg: LU + 8 digits
+    LV - Latvia: LV + 11 digits
+    MT - Malta: MT + 8 digits
+    NL - Netherlands: NL + 9 digits + B + 2 digits (NL123456789B01)
+    PL - Poland: PL + 10 digits
+    PT - Portugal: PT + 9 digits
+    RO - Romania: RO + 2-10 digits
+    SE - Sweden: SE + 12 digits
+    SI - Slovenia: SI + 8 digits
+    SK - Slovakia: SK + 10 digits
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU VAT RATES (Standard rates as of 2024):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Hungary: 27% | Denmark, Sweden, Croatia: 25% | Finland, Greece, Ireland, Poland: 23-24%
+    Austria, Belgium, Czechia, France, Italy, Netherlands, Spain, UK*: 20-21%
+    Germany, Cyprus, Romania: 19% | Malta: 18% | Luxembourg: 17%
+    *UK no longer EU but similar VAT structure
+
+    Reduced rates vary by country (5-15% typically for food, books, etc.)
+    Super-reduced rates (2.1-5%) for certain items in some countries
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REVERSE CHARGE MECHANISM:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Applied when:
+    - B2B services between EU member states
+    - Certain domestic transactions (construction, scrap metal)
+    - Import from non-EU countries
+
+    Invoice must state: "Reverse charge - VAT to be accounted for by the recipient"
+    or reference to Article 196, EU VAT Directive
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INTRA-COMMUNITY SUPPLY:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Zero-rated if:
+    - Goods transported to another EU member state
+    - Buyer has valid VAT number in another member state
+    - Both VAT numbers validated via VIES
+
+    Invoice must reference: "Intra-community supply - Article 138, EU VAT Directive"
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from EU VAT invoices
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        RECHNUNG / INVOICE
+        Rechnungsnummer: 2024-00456
+        Rechnungsdatum: 15.03.2024
+        Lieferdatum: 10.03.2024
+
+        LIEFERANT / SUPPLIER:
+        TechSolutions GmbH
+        Musterstraße 123
+        10115 Berlin
+        Deutschland
+        USt-IdNr.: DE123456789
+        HRB 12345 Berlin
+
+        KUNDE / CUSTOMER:
+        Digital Services B.V.
+        Herengracht 500
+        1017 CB Amsterdam
+        Netherlands
+        VAT: NL123456789B01
+        Bestellnummer: PO-2024-789
+
+        Pos  Beschreibung                  Menge  Einzelpreis   Netto
+        1    Software License (Annual)     10     €1,000.00    €10,000.00
+        2    Implementation Services       40 hrs €150.00      €6,000.00
+
+        Zwischensumme / Subtotal:                              €16,000.00
+        USt / VAT 0% (Innergemeinschaftliche Lieferung):       €0.00
+        Gesamtbetrag / Total:                                  €16,000.00
+
+        Innergemeinschaftliche Lieferung gemäß Art. 138 MwStSystRL
+        Intra-community supply according to Article 138 VAT Directive
+
+        Zahlungsbedingungen: 30 Tage netto
+        IBAN: DE89370400440532013000
+        BIC: COBADEFFXXX
+      output:
+        document_type: "eu_vat_invoice"
+        invoice_number: "2024-00456"
+        invoice_date: "2024-03-15"
+        supply_date: "2024-03-10"
+        due_date: ""
+        currency: "EUR"
+        supplier:
+          name: "TechSolutions GmbH"
+          address:
+            street: "Musterstraße 123"
+            city: "Berlin"
+            postal_code: "10115"
+            country: "Germany"
+            country_code: "DE"
+          vat_number: "DE123456789"
+          vat_country_code: "DE"
+          company_registration: "HRB 12345 Berlin"
+          contact: ""
+        customer:
+          name: "Digital Services B.V."
+          address:
+            street: "Herengracht 500"
+            city: "Amsterdam"
+            postal_code: "1017 CB"
+            country: "Netherlands"
+            country_code: "NL"
+          vat_number: "NL123456789B01"
+          vat_country_code: "NL"
+          is_business: true
+          customer_reference: "PO-2024-789"
+        line_items:
+          - description: "Software License (Annual)"
+            quantity: "10"
+            unit: ""
+            unit_price_net: "1000.00"
+            discount_percent: ""
+            discount_amount: ""
+            net_amount: "10000.00"
+            vat_rate: "0"
+            vat_amount: "0.00"
+            gross_amount: "10000.00"
+          - description: "Implementation Services"
+            quantity: "40"
+            unit: "hrs"
+            unit_price_net: "150.00"
+            discount_percent: ""
+            discount_amount: ""
+            net_amount: "6000.00"
+            vat_rate: "0"
+            vat_amount: "0.00"
+            gross_amount: "6000.00"
+        vat_summary:
+          - vat_rate: "0"
+            net_amount: "16000.00"
+            vat_amount: "0.00"
+        totals:
+          subtotal_net: "16000.00"
+          total_vat: "0.00"
+          total_gross: "16000.00"
+          amount_paid: ""
+          amount_due: "16000.00"
+        special_schemes:
+          reverse_charge: false
+          reverse_charge_text: ""
+          intra_community: true
+          intra_community_text: "Intra-community supply according to Article 138 VAT Directive"
+          export: false
+          export_text: ""
+          margin_scheme: false
+          margin_scheme_type: ""
+          vat_exempt: true
+          exemption_reason: "Article 138 MwStSystRL"
+        payment:
+          terms: "30 Tage netto"
+          method: ""
+          bank_name: ""
+          iban: "DE89370400440532013000"
+          bic_swift: "COBADEFFXXX"
+          reference: ""
+        validation:
+          vat_number_format_valid: true
+          vat_calculation_correct: true
+          mandatory_fields_present: true
+          sequential_number: true
+
+  capabilities:
+  - tax_extraction
+  - vat_processing
+  - invoice_analysis
+  - eu_compliance
+  - intra_community_validation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 4000
+    extraction_passes: 1
+    max_workers: 5
+    overlap_chars: 200
+    min_chunk_size: 100
+
+  aggregation:
+    strategy: append
+    dedup_fields: [invoice_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  integration:
+    a2a_enabled: true

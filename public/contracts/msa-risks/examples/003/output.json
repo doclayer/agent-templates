@@ -1,0 +1,13 @@
+{
+  "parties": null,
+  "liability_cap": null,
+  "termination_notice": null,
+  "termination_for_cause": null,
+  "indemnification": null,
+  "force_majeure_period": null,
+  "document_type": "risk_assessment",
+  "contract_type": "IT Modernization Services MSA - Department of Defense and TechDefense Solutions Inc. (Government Contract)",
+  "high_risk_clauses": "Unlimited liability for all IP claims with no cap/carve-outs/insurance backstop (Section 15.1), Unilateral Government termination for convenience with 5 days notice and no recovery of $2.4M startup costs (Section 22.1), COTS software IP ownership demands for $47M platform conflicting with DFARS 252.227-7014 (Section 16.2-16.3), Flow-down clauses from unreviewed Prime Contract creating unquantified FAR/DFARS obligations (Section 3.1-3.2), Retroactive audit rights for 10 years with unlimited Government access and Provider-borne costs (Section 19.1-19.3), Strict liability for Government-Furnished Equipment regardless of cause (Section 8.5), 15% mandatory annual price decreases creating unsustainable margins (Section 5.4), Most Favored Customer clause conflicting with commercial pricing (Section 5.6), Undefined security clearance requirements with TS/SCI likely needed (Section 12.1)",
+  "medium_risk_clauses": "1-hour cyber incident notification requirement vs industry standard 24-72 hours (Section 17.2), Immediate change implementation before price agreement with 30-day waiver deadline (Section 9.1-9.3), 14-day Key Personnel replacement timeline with security clearance constraints (Section 11.2), 25% monthly service level credit cap with cumulative exposure (Section 7.5), Insurance requirements ($20M E&O, $25M cyber) significantly exceeding current coverage with $340K premium impact (Section 13), 30-day Government payment terms with 10-day subcontractor flow-down creating cash compression (Section 6.2-6.3)",
+  "low_risk_clauses": "10-year confidentiality survival for classified information (standard for government), Contract Disputes Act resolution with ASBCA/COFC appeal rights (standard government process), Standard government contractor certifications (debarment, lobbying, drug-free workplace)"
+}

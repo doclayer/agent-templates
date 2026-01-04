@@ -1,0 +1,165 @@
+{
+  "verification_result": "FAIL",
+  "confidence_score": 0.94,
+  "risk_level": "CRITICAL",
+  "document_classification": {
+    "document_type": "passport",
+    "claimed_issuing_country": "US",
+    "claimed_issuing_country_name": "United States",
+    "document_subtype": "ordinary",
+    "authenticity_assessment": "SUSPECTED FRAUDULENT"
+  },
+  "extracted_data": {
+    "document_number": "999888777",
+    "document_number_valid": false,
+    "document_number_issue": "US passports use alphanumeric format; this is all-numeric sequential pattern",
+    "full_name": "ROBERT MICHAEL JOHNSON",
+    "surname": "JOHNSON",
+    "given_names": "ROBERT MICHAEL",
+    "date_of_birth": "1987-04-15",
+    "sex": "M",
+    "nationality": "USA",
+    "expiry_date": "2029-08-09",
+    "issue_date": "2019-08-10",
+    "place_of_birth": "LOS ANGELES, CA, U.S.A.",
+    "mrz_data": "P<USAJOHNSON<<ROBERT<MICHAEL<<<<<<<<<<<<<<<<<<9998887776USA8704155M2908099<<<<<<<<<<<<<<08"
+  },
+  "consistency_checks": {
+    "mrz_visual_match": true,
+    "mrz_checksum_valid": false,
+    "mrz_checksum_details": {
+      "passport_number_check": {"expected": 6, "found": 6, "valid": true},
+      "dob_check": {"expected": 5, "found": 5, "valid": true},
+      "expiry_check": {"expected": 9, "found": 9, "valid": true},
+      "composite_check": {"expected": 6, "found": 8, "valid": false}
+    },
+    "dates_logical": true,
+    "name_format_valid": true,
+    "document_number_format": false,
+    "details": [
+      "MRZ composite check digit FAILS validation",
+      "Passport number format invalid for US passports",
+      "Individual MRZ field check digits pass but composite fails"
+    ]
+  },
+  "fraud_indicators": {
+    "tampering_detected": true,
+    "font_inconsistencies": true,
+    "photo_manipulation": true,
+    "security_features_present": "Partial - hologram appears static",
+    "unusual_wear_pattern": true,
+    "mrz_alterations": true,
+    "indicators_found": [
+      "MRZ composite check digit mismatch (CRITICAL)",
+      "Font weight variance between given names",
+      "Letter spacing inconsistent with standard",
+      "Photo resolution 150 DPI (expected 300+)",
+      "JPEG artifacts around face boundary",
+      "Lighting inconsistent with passport photo standards",
+      "Background color off-white vs expected pure white",
+      "Photo edge analysis suggests digital insertion",
+      "Passport number sequential pattern (999888777)",
+      "Document pristine despite 5+ years claimed age",
+      "Hologram appears static (should shift colors)"
+    ],
+    "fraud_score": 0.91
+  },
+  "security_features": {
+    "hologram_visible": true,
+    "hologram_concern": "Appears static - genuine holograms shift colors",
+    "uv_features": "unknown",
+    "microprinting": "unknown",
+    "biometric_chip_symbol": true,
+    "watermark": "unknown",
+    "security_thread": "unknown",
+    "perforated_number": false,
+    "features_expected": ["hologram", "biometric_chip", "microprinting", "uv_features", "watermark", "perforated_number"],
+    "features_verified": ["biometric_chip"],
+    "features_suspicious": ["hologram"],
+    "features_unverifiable": ["uv_features", "microprinting", "watermark"],
+    "limitation_note": "Physical document inspection required for full security feature verification"
+  },
+  "compliance_assessment": {
+    "kyc_acceptable": false,
+    "document_expired": false,
+    "document_expiring_soon": false,
+    "age_verified": null,
+    "age_verification_note": "Age verification not performed due to fraud concerns",
+    "pep_screening_recommended": false,
+    "pep_screening_note": "Not applicable - document rejected as fraudulent",
+    "sanctions_screening_recommended": false,
+    "additional_verification_needed": [
+      "Do not proceed with verification",
+      "Escalate to fraud prevention team",
+      "Report suspicious document"
+    ]
+  },
+  "issues": [
+    {
+      "severity": "CRITICAL",
+      "category": "FRAUD",
+      "description": "MRZ composite check digit fails validation - calculated 06, document shows 08",
+      "field_affected": "mrz_data",
+      "recommendation": "REJECT - This is a strong indicator of document forgery"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "FRAUD",
+      "description": "Photo shows signs of digital manipulation - compression artifacts, edge anomalies, incorrect resolution",
+      "field_affected": "photo",
+      "recommendation": "REJECT - Photo appears to have been digitally inserted"
+    },
+    {
+      "severity": "HIGH",
+      "category": "FRAUD",
+      "description": "Font inconsistencies detected between name elements and compared to standard",
+      "field_affected": "full_name",
+      "recommendation": "Indicates possible text alteration"
+    },
+    {
+      "severity": "HIGH",
+      "category": "FORMAT",
+      "description": "Passport number 999888777 uses invalid format - US passports are alphanumeric",
+      "field_affected": "document_number",
+      "recommendation": "Invalid document number format for claimed issuing country"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "CONSISTENCY",
+      "description": "Document condition inconsistent with 5+ year age - appears pristine with no wear",
+      "field_affected": "document_condition",
+      "recommendation": "Unusual for genuine, used travel document"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "FRAUD",
+      "description": "Hologram appears static instead of shifting colors when viewed at angles",
+      "field_affected": "security_features",
+      "recommendation": "Physical inspection required to confirm"
+    }
+  ],
+  "recommended_actions": [
+    "REJECT this document - do not use for identity verification",
+    "Escalate to fraud prevention team immediately",
+    "File Suspicious Activity Report (SAR) if applicable",
+    "Preserve document image for investigation",
+    "If in-person verification, escalate to supervisor",
+    "Consider contacting law enforcement if fraud is confirmed"
+  ],
+  "audit_trail": {
+    "verification_timestamp": "2026-01-02T14:30:00Z",
+    "model_used": "ID-Verify v4.2.1",
+    "extraction_confidence": 0.94,
+    "verification_version": "1.0.0",
+    "document_reference": "VRF-2026-0102-8847",
+    "human_review_required": true,
+    "human_review_reason": "Suspected fraudulent document - mandatory review"
+  },
+  "pii_handling_notes": [
+    "Document suspected fraudulent - PII may be fabricated",
+    "Do not store as verified identity data",
+    "Retain for fraud investigation purposes only",
+    "Subject to fraud investigation retention policies",
+    "Report to appropriate authorities as required"
+  ]
+}

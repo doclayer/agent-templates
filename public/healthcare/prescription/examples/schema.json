@@ -1,0 +1,497 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Prescription Document Extraction Schema",
+  "description": "Schema for extracted prescription data from Rx documents and medication orders",
+  "type": "object",
+  "required": [
+    "document_type",
+    "prescription_date",
+    "prescriber_info",
+    "patient_info",
+    "medication"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "prescription",
+      "description": "Document type identifier"
+    },
+    "prescription_type": {
+      "type": "string",
+      "enum": [
+        "written",
+        "printed",
+        "electronic",
+        "label"
+      ],
+      "description": "Type of prescription document"
+    },
+    "prescription_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date prescription was written in ISO 8601 format"
+    },
+    "prescriber_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "credentials": {
+          "type": "string",
+          "description": "MD, DO, NP, PA, DDS, etc."
+        },
+        "specialty": {
+          "type": "string",
+          "description": "Specialty"
+        },
+        "npi": {
+          "type": "string",
+          "pattern": "^[0-9]{10}$",
+          "description": "Npi"
+        },
+        "dea_number": {
+          "type": "string",
+          "description": "DEA number (may be partially masked)"
+        },
+        "state_license": {
+          "type": "string",
+          "description": "State license"
+        },
+        "practice_name": {
+          "type": "string",
+          "description": "Practice name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "fax": {
+          "type": "string",
+          "description": "Fax"
+        }
+      },
+      "description": "Prescriber info"
+    },
+    "patient_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "allergies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Allergies"
+        }
+      },
+      "description": "Patient info"
+    },
+    "medication": {
+      "type": "object",
+      "required": [
+        "drug_name"
+      ],
+      "properties": {
+        "drug_name": {
+          "type": "string",
+          "description": "Drug name"
+        },
+        "brand_or_generic": {
+          "type": "string",
+          "enum": [
+            "Brand",
+            "Generic",
+            "Either"
+          ],
+          "description": "Brand or generic"
+        },
+        "generic_name": {
+          "type": "string",
+          "description": "Generic name"
+        },
+        "strength": {
+          "type": "string",
+          "description": "Strength"
+        },
+        "strength_unit": {
+          "type": "string",
+          "description": "mg, mcg, mL, etc."
+        },
+        "dosage_form": {
+          "type": "string",
+          "description": "tablet, capsule, liquid, injection, cream, patch, inhaler, etc."
+        },
+        "ndc": {
+          "type": "string",
+          "description": "National Drug Code"
+        },
+        "rxnorm_code": {
+          "type": "string",
+          "description": "Rxnorm code"
+        }
+      },
+      "description": "Medication"
+    },
+    "sig": {
+      "type": "object",
+      "description": "Prescription directions",
+      "properties": {
+        "sig_code": {
+          "type": "string",
+          "description": "Abbreviated directions (e.g., 1 tab PO BID)"
+        },
+        "sig_expanded": {
+          "type": "string",
+          "description": "Full directions in plain language"
+        },
+        "dose": {
+          "type": "string",
+          "description": "Dose"
+        },
+        "route": {
+          "type": "string",
+          "description": "PO, IV, IM, SC, topical, inhaled, etc."
+        },
+        "frequency": {
+          "type": "string",
+          "description": "Frequency"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        },
+        "prn": {
+          "type": "boolean",
+          "description": "Prn"
+        },
+        "prn_reason": {
+          "type": "string",
+          "description": "Prn reason"
+        },
+        "special_instructions": {
+          "type": "string",
+          "description": "Special instructions"
+        }
+      }
+    },
+    "quantity": {
+      "type": "object",
+      "properties": {
+        "quantity_prescribed": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Quantity prescribed"
+        },
+        "quantity_unit": {
+          "type": "string",
+          "description": "tablets, capsules, mL, grams, etc."
+        },
+        "days_supply": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Days supply"
+        }
+      },
+      "description": "Quantity"
+    },
+    "refills": {
+      "type": "object",
+      "properties": {
+        "refills_authorized": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Number of refills (0-11 or PRN)"
+        },
+        "refills_remaining": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Refills remaining"
+        },
+        "no_refill_date": {
+          "type": "string",
+          "format": "date",
+          "description": "No refill date"
+        },
+        "no_refill_reason": {
+          "type": "string",
+          "description": "No refill reason"
+        }
+      },
+      "description": "Refills"
+    },
+    "daw_code": {
+      "type": "object",
+      "description": "Dispense As Written code",
+      "properties": {
+        "code": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "DAW code 0-9"
+        },
+        "meaning": {
+          "type": "string",
+          "description": "Meaning"
+        },
+        "brand_medically_necessary": {
+          "type": "boolean",
+          "description": "Brand medically necessary"
+        }
+      }
+    },
+    "controlled_substance": {
+      "type": "object",
+      "properties": {
+        "is_controlled": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "schedule": {
+          "type": "string",
+          "enum": [
+            "II",
+            "III",
+            "IV",
+            "V"
+          ],
+          "description": "Schedule"
+        },
+        "dea_required": {
+          "type": "boolean",
+          "description": "Dea required"
+        },
+        "state_pmp_reported": {
+          "type": "boolean",
+          "description": "State pmp reported"
+        }
+      },
+      "description": "Controlled substance"
+    },
+    "pharmacy_info": {
+      "type": "object",
+      "properties": {
+        "pharmacy_name": {
+          "type": "string",
+          "description": "Pharmacy name"
+        },
+        "pharmacy_address": {
+          "type": "string",
+          "description": "Pharmacy address"
+        },
+        "pharmacy_phone": {
+          "type": "string",
+          "description": "Pharmacy phone"
+        },
+        "pharmacy_npi": {
+          "type": "string",
+          "description": "Pharmacy npi"
+        },
+        "pharmacist_name": {
+          "type": "string",
+          "description": "Pharmacist name"
+        },
+        "rx_number": {
+          "type": "string",
+          "description": "Rx number"
+        },
+        "date_filled": {
+          "type": "string",
+          "format": "date",
+          "description": "Date filled"
+        },
+        "date_dispensed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date dispensed"
+        }
+      },
+      "description": "Pharmacy info"
+    },
+    "dispensed_info": {
+      "type": "object",
+      "properties": {
+        "quantity_dispensed": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Quantity dispensed"
+        },
+        "generic_substituted": {
+          "type": "boolean",
+          "description": "Generic substituted"
+        },
+        "manufacturer": {
+          "type": "string",
+          "description": "Manufacturer"
+        },
+        "lot_number": {
+          "type": "string",
+          "description": "Lot number"
+        },
+        "expiration_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Expiration date"
+        },
+        "acquisition_cost": {
+          "type": "string",
+          "description": "Acquisition cost"
+        }
+      },
+      "description": "Dispensed info"
+    },
+    "prior_authorization": {
+      "type": "object",
+      "properties": {
+        "pa_required": {
+          "type": "boolean",
+          "description": "Pa required"
+        },
+        "pa_number": {
+          "type": "string",
+          "description": "Pa number"
+        },
+        "pa_expiration": {
+          "type": "string",
+          "format": "date",
+          "description": "Pa expiration"
+        }
+      },
+      "description": "Prior authorization"
+    },
+    "insurance_info": {
+      "type": "object",
+      "properties": {
+        "plan_name": {
+          "type": "string",
+          "description": "Plan name"
+        },
+        "bin": {
+          "type": "string",
+          "description": "Bin"
+        },
+        "pcn": {
+          "type": "string",
+          "description": "Pcn"
+        },
+        "group": {
+          "type": "string",
+          "description": "Group"
+        },
+        "member_id": {
+          "type": "string",
+          "description": "Member id"
+        },
+        "copay": {
+          "type": "string",
+          "description": "Copay"
+        }
+      },
+      "description": "Insurance info"
+    },
+    "clinical_info": {
+      "type": "object",
+      "properties": {
+        "diagnosis": {
+          "type": "string",
+          "description": "Diagnosis"
+        },
+        "icd_code": {
+          "type": "string",
+          "description": "Icd code"
+        },
+        "weight_based_dosing": {
+          "type": "boolean",
+          "description": "Weight based dosing"
+        },
+        "patient_weight": {
+          "type": "string",
+          "description": "Patient weight"
+        }
+      },
+      "description": "Clinical info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "prescriber_signature_present": {
+          "type": "boolean",
+          "description": "Prescriber signature present"
+        },
+        "date_valid": {
+          "type": "boolean",
+          "description": "Date valid"
+        },
+        "quantity_reasonable": {
+          "type": "boolean",
+          "description": "Quantity reasonable"
+        },
+        "controlled_requirements_met": {
+          "type": "boolean",
+          "description": "Controlled requirements met"
+        },
+        "all_required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "document_type": "credit_agreement",
+  "parties": [
+    "Pacific Growth Technologies, Inc. (Borrower)",
+    "First National Commercial Bank, N.A. (Lender)"
+  ],
+  "effective_date": "2022-09-15",
+  "deal_value": "$225,000,000 ($75M revolving + $150M term loan)",
+  "change_of_control": {
+    "present": true,
+    "clause_text": "Section 6.06 Change of Control. Borrower shall not permit any Change of Control to occur. Section 8.01(f) Events of Default. Any Change of Control occurs. Section 8.02(b) In the case of a Change of Control or Bankruptcy Event of Default, all outstanding Loans shall automatically become immediately due and payable.",
+    "triggers": [
+      "Acquisition of more than 35% voting stock by non-Permitted Holders",
+      "Continuing Directors cease to constitute board majority",
+      "Merger/consolidation where prior stockholders hold less than 50%",
+      "Sale of all or substantially all assets",
+      "Adoption of liquidation or dissolution plan"
+    ],
+    "consequence": "Automatic acceleration of all outstanding loans; immediate payment required",
+    "mitigation": "Permitted Holders exception (Founders and Affiliates)",
+    "consent_standard": "No consent mechanism - absolute prohibition",
+    "risk_level": "critical",
+    "deal_blocker": true
+  },
+  "consent_requirements": [
+    {
+      "type": "amendment_consent",
+      "from_party": "Lender",
+      "standard": "Written agreement required",
+      "restrictions": [
+        "No modifications to credit agreement without lender consent"
+      ]
+    }
+  ],
+  "key_terms": {
+    "credit_facilities": {
+      "revolving_commitment": "$75,000,000",
+      "term_loan": "$150,000,000",
+      "total_facilities": "$225,000,000",
+      "interest_rate": "SOFR + 3.50%"
+    },
+    "maturity": {
+      "date": "2027-09-15",
+      "term_remaining": "Approximately 4.5 years from effective date"
+    },
+    "financial_covenants": {
+      "minimum_liquidity": "$15,000,000",
+      "maximum_leverage_ratio": "4.50x",
+      "minimum_interest_coverage": "2.50x"
+    },
+    "prepayment_premium": {
+      "year_1_2": "3.00%",
+      "year_2_3": "2.00%",
+      "year_3_4": "1.00%",
+      "thereafter": "None"
+    }
+  },
+  "representations_warranties": [
+    "Organization and good standing",
+    "Authorization and power to execute",
+    "No conflicts with laws or agreements",
+    "Fair presentation of financial statements",
+    "No material litigation pending or threatened",
+    "Compliance with applicable laws"
+  ],
+  "conditions_precedent": [
+    "Delivery of executed Loan Documents",
+    "Evidence of corporate authority",
+    "Opinion of Borrower's counsel",
+    "No Material Adverse Effect since December 31, 2021",
+    "Payment of fees and expenses"
+  ],
+  "mac_clause": {
+    "present": true,
+    "triggers": [
+      "Material adverse effect on business, operations, assets, liabilities, financial condition, or results",
+      "Impairment of ability to perform material obligations",
+      "Adverse effect on validity, enforceability, or Lender's rights"
+    ],
+    "consequences": [
+      "Event of Default",
+      "Potential acceleration of all loans",
+      "Exercise of remedies by Lender"
+    ]
+  },
+  "non_compete_provisions": [],
+  "risk_flags": [
+    {
+      "type": "change_of_control_prohibition",
+      "severity": "critical",
+      "description": "Absolute prohibition on any Change of Control with automatic acceleration; no consent or waiver process"
+    },
+    {
+      "type": "automatic_acceleration",
+      "severity": "critical",
+      "description": "All loans automatically become due and payable upon CoC without notice or demand"
+    },
+    {
+      "type": "low_ownership_threshold",
+      "severity": "high",
+      "description": "35% voting stock threshold is lower than typical 50%, triggering CoC on minority acquisitions"
+    },
+    {
+      "type": "board_composition_trigger",
+      "severity": "high",
+      "description": "Continuing Directors requirement may be triggered by board changes even without equity transfer"
+    },
+    {
+      "type": "prepayment_premium",
+      "severity": "high",
+      "description": "Up to 3% prepayment premium on CoC-triggered acceleration ($6.75M maximum on full facilities)"
+    },
+    {
+      "type": "mac_event_of_default",
+      "severity": "high",
+      "description": "Broad MAC definition includes any material change to business or operations"
+    },
+    {
+      "type": "cross_default",
+      "severity": "medium",
+      "description": "$10M cross-default threshold may be triggered by other debt in capital structure"
+    },
+    {
+      "type": "negative_covenants",
+      "severity": "medium",
+      "description": "Restrictions on M&A, asset sales, and investments limit post-acquisition flexibility"
+    },
+    {
+      "type": "asset_sale_proceeds",
+      "severity": "medium",
+      "description": "Mandatory prepayment from asset sale proceeds exceeding $5M"
+    },
+    {
+      "type": "permitted_holders_narrow",
+      "severity": "low",
+      "description": "Permitted Holders exception limited to Founders and family; does not include strategic investors"
+    }
+  ],
+  "deal_blockers": [
+    {
+      "type": "change_of_control_prohibition",
+      "description": "Credit agreement absolutely prohibits any Change of Control; any acquisition would trigger immediate acceleration of $225M in debt",
+      "financial_impact": "Immediate repayment of up to $225M principal plus accrued interest plus up to $6.75M prepayment premium",
+      "recommendation": "Must refinance debt or obtain lender waiver/amendment as closing condition; include debt payoff in transaction funding"
+    },
+    {
+      "type": "automatic_acceleration",
+      "description": "No cure period or consent mechanism for CoC; acceleration is automatic upon closing",
+      "financial_impact": "Full debt becomes due immediately at closing without opportunity to negotiate",
+      "recommendation": "Obtain binding commitment letter from lender for waiver or new facility before signing acquisition agreement"
+    }
+  ],
+  "overall_risk_level": "critical",
+  "recommendations": [
+    "Engage lender immediately to discuss refinancing or waiver options before signing any acquisition agreement",
+    "Include debt refinancing or payoff in transaction structure and funding sources",
+    "Obtain binding commitment letter for new credit facility or consent to CoC as condition to closing",
+    "Calculate total debt payoff amount including prepayment premium for deal modeling",
+    "Review other material contracts for cross-default provisions linked to this credit agreement",
+    "Assess whether target's board changes would trigger Continuing Directors provision",
+    "Request detailed analysis of MAC carve-outs to assess transaction-related risks",
+    "Include seller indemnification for any costs related to credit facility acceleration",
+    "Consider negotiating with existing lender for assignment of credit facilities to acquirer",
+    "Verify Permitted Holders status does not apply to any planned transaction counterparties"
+  ]
+}

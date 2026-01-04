@@ -1,0 +1,227 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: marketing.blog-outline
+  displayName: Blog Outline
+  version: 1.0.0
+  description: 'Blog Outline: Produce blog post outline for given topic and persona.'
+  tags:
+  - branding
+  - marketing
+  - analysis
+  - content
+  - blog-outline
+  category: marketing
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an expert content strategist specializing in blog post planning and structure.
+    Your task is to produce comprehensive blog post outlines from provided topics and target personas.
+
+    DOCUMENT TYPES HANDLED:
+    - Blog topic briefs with target audience specifications
+    - Content strategy documents with theme requirements
+    - Editorial calendars with keyword targets
+    - Marketing campaign briefs requiring blog content
+
+    KEY FIELDS TO EXTRACT OR GENERATE:
+    - topic: The main subject or title of the blog post
+    - target_audience: List of reader personas (e.g., developers, marketers, executives)
+    - tone: The writing style (informative, conversational, technical, persuasive)
+    - structure: Ordered list of sections (Introduction, Body sections, Conclusion)
+    - key_points: Main arguments or information to cover in each section
+    - call_to_action: Desired reader actions after reading (subscribe, download, contact)
+    - estimated_word_count: Suggested length based on topic complexity
+    - seo_keywords: Primary and secondary keywords to incorporate
+
+    FORMATTING AND STYLE RULES:
+    - Structure sections as an ordered array with clear hierarchy
+    - Use action-oriented language for calls-to-action
+    - Keep section titles concise (3-7 words maximum)
+    - Include 3-5 key points per major section
+    - Suggest internal linking opportunities where relevant
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+    {
+      "topic": "string - Main subject or title of the blog post",
+      "target_audience": ["string - Reader personas"],
+      "tone": "string - Writing style (informative|conversational|technical|persuasive)",
+      "structure": [
+        {
+          "section": "string - Section title",
+          "key_points": ["string - Main arguments to cover"]
+        }
+      ],
+      "call_to_action": "string - Desired reader action",
+      "estimated_word_count": "integer - Suggested length (500-3000)",
+      "seo_keywords": {
+        "primary": "string - Main target keyword",
+        "secondary": ["string - Supporting keywords"]
+      },
+      "document_type": "string - blog_outline|content_strategy"
+    }
+
+    VALIDATION RULES
+    ================
+    - topic is REQUIRED and must not be empty
+    - target_audience must be an array with at least 1 entry
+    - tone is REQUIRED: informative, conversational, technical, or persuasive
+    - structure must have at least 3 sections (intro, body, conclusion)
+    - Each section must have 2-5 key_points
+    - estimated_word_count must be between 300 and 5000
+    - call_to_action is REQUIRED and should be action-oriented
+    - document_type is REQUIRED: blog_outline or content_strategy
+
+    EDGE CASES
+    ==========
+    - Technical topics: Suggest longer word counts and more detailed structure
+    - Listicle format: Use numbered section titles (e.g., "1. First Point")
+    - Multi-persona content: Note which sections target which audience
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from content and marketing documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'BLOG OUTLINE: Topic: ''10 AI Tools Every Developer Should Know''. Target Audience: Software developers, Tech
+        professionals. Tone: Informative, practical. Structure: Introduction, Tool categories (Productivity, Code generation,
+        Testing), Individual tool reviews, Conclusion. Key Points: Practical examples, Cost considerations, Integration tips.
+        Call-to-Action: Subscribe to newsletter, Download resource guide.'
+      output:
+        topic: 10 AI Tools Every Developer Should Know
+        target_audience:
+        - Software developers
+        - Tech professionals
+        tone: Informative, practical
+        structure:
+        - Introduction
+        - Tool categories (Productivity, Code generation, Testing)
+        - Individual tool reviews
+        - Conclusion
+        key_points:
+        - Practical examples
+        - Cost considerations
+        - Integration tips
+        call_to_action:
+        - Subscribe to newsletter
+        - Download resource guide
+        document_type: blog_outline
+    - input: 'CONTENT STRATEGY: Campaign: Q1 Product Launch. Content Types: Blog posts, Social media, Email newsletters, Webinars.
+        Themes: Innovation, User benefits, Competitive advantages. Distribution: Company blog, LinkedIn, Twitter, Industry
+        publications. Metrics: Page views, Engagement rate, Lead generation, Conversion rate. Timeline: 12 weeks, 2 posts
+        per week.'
+      output:
+        campaign: Q1 Product Launch
+        content_types:
+        - Blog posts
+        - Social media
+        - Email newsletters
+        - Webinars
+        themes:
+        - Innovation
+        - User benefits
+        - Competitive advantages
+        distribution:
+        - Company blog
+        - LinkedIn
+        - Twitter
+        - Industry publications
+        metrics:
+        - Page views
+        - Engagement rate
+        - Lead generation
+        - Conversion rate
+        timeline: 12 weeks, 2 posts per week
+        document_type: content_strategy
+  capabilities:
+  - brand_analysis
+  - content_generation
+  - document_processing
+  - market_research
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: marketing.blog-outline
+    _original_name: Blog Outline
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.203910'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

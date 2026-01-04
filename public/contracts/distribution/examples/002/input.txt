@@ -1,0 +1,179 @@
+NON-EXCLUSIVE RESELLER AGREEMENT
+
+This Non-Exclusive Reseller Agreement ("Agreement") is entered into as of May 15, 2025 ("Effective Date"), by and between:
+
+CLOUDSTACK SOFTWARE, INC.
+A Delaware corporation with principal offices at
+1000 Cloud Avenue, Suite 2000
+Seattle, WA 98101
+("Vendor")
+
+AND
+
+PACIFIC RIM TECHNOLOGY PARTNERS, LTD.
+A company incorporated in Singapore
+8 Marina Boulevard, #35-01
+Singapore 018981
+("Reseller")
+
+BACKGROUND
+
+A. Vendor develops and markets enterprise cloud management software solutions.
+B. Reseller operates a technology distribution business throughout the Asia-Pacific region.
+C. The parties wish to establish a non-exclusive reseller relationship for the Territory defined herein.
+
+TERMS AND CONDITIONS
+
+1. APPOINTMENT AND SCOPE
+
+1.1 Non-Exclusive Appointment. Vendor appoints Reseller as a non-exclusive reseller of the Products (defined below) within the Territory. Vendor expressly reserves the right to:
+(a) Appoint additional resellers in the Territory;
+(b) Sell Products directly to customers in the Territory;
+(c) Modify the reseller program at any time.
+
+1.2 Products. "Products" means Vendor's CloudStack Enterprise Suite and related add-on modules as described in Schedule 1, including associated documentation and support services.
+
+1.3 Territory. The Territory consists of: Singapore, Malaysia, Indonesia, Thailand, Philippines, and Vietnam.
+
+1.4 No Exclusivity. Nothing in this Agreement grants Reseller any exclusive or protected territory rights.
+
+2. RESELLER OBLIGATIONS
+
+2.1 Sales Efforts. Reseller shall use commercially reasonable efforts to promote and sell Products in the Territory, including:
+(a) Employing sales personnel with appropriate technical knowledge;
+(b) Conducting product demonstrations and presentations;
+(c) Responding to customer inquiries in a timely manner;
+(d) Meeting training and certification requirements.
+
+2.2 Minimum Orders. There is no minimum purchase requirement. However, Reseller must complete at least one (1) sale transaction per quarter to maintain active reseller status.
+
+2.3 Training and Certification. Reseller shall ensure that at least two (2) sales representatives complete Vendor's certification program within sixty (60) days of the Effective Date. Annual recertification is required.
+
+2.4 Customer Support. Reseller shall provide first-line customer support for all Products sold. Vendor provides second-line technical support subject to its standard support policies.
+
+3. ORDERING AND FULFILLMENT
+
+3.1 Customer Registration. Before submitting an order, Reseller must register the prospective customer through Vendor's partner portal. Registration is valid for ninety (90) days.
+
+3.2 Order Process. Reseller shall submit orders through Vendor's online ordering system. Orders must include customer information, product SKUs, quantities, and any applicable promotion codes.
+
+3.3 Order Acceptance. Vendor will process orders within two (2) business days. Vendor may reject orders for credit reasons or inventory constraints.
+
+3.4 Direct Fulfillment. Vendor will fulfill orders directly to the end customer. Product licenses and access credentials will be delivered electronically.
+
+3.5 License Terms. All Products are subject to Vendor's standard End User License Agreement ("EULA"). Reseller shall not modify or negotiate EULA terms without Vendor's written consent.
+
+4. PRICING AND PAYMENT
+
+4.1 Reseller Discount. Reseller shall receive a discount of twenty-five percent (25%) from Vendor's published list prices.
+
+4.2 Special Pricing. Reseller may request special pricing for competitive situations through Vendor's deal registration program. Registered deals may qualify for additional discounts of up to fifteen percent (15%).
+
+4.3 Payment Terms. Reseller shall pay all invoices within thirty (30) days of invoice date. Overdue amounts bear interest at eight percent (8%) per annum.
+
+4.4 Currency. All prices and payments are in United States Dollars (USD).
+
+4.5 Taxes. Prices are exclusive of taxes. Reseller is responsible for all applicable taxes except Vendor's income taxes.
+
+4.6 No Resale Price Requirements. Reseller may set its own resale prices. Vendor's list prices are suggested retail prices only.
+
+5. INTELLECTUAL PROPERTY AND TRADEMARKS
+
+5.1 Limited License. Vendor grants Reseller a limited, non-exclusive, non-transferable license to use Vendor's trademarks, logos, and marketing materials solely to market and sell Products during the term of this Agreement.
+
+5.2 Brand Guidelines. Reseller shall comply with Vendor's trademark usage guidelines. All marketing materials using Vendor's marks require prior approval.
+
+5.3 No Rights Granted. Reseller acquires no intellectual property rights in the Products or Vendor's marks. All rights not expressly granted are reserved by Vendor.
+
+5.4 Domain Names. Reseller shall not register any domain names containing Vendor's trademarks or confusingly similar variations.
+
+6. TERM AND TERMINATION
+
+6.1 Initial Term. This Agreement is effective from the Effective Date and continues for one (1) year ("Initial Term").
+
+6.2 Renewal. After the Initial Term, this Agreement renews automatically on a month-to-month basis until terminated by either party.
+
+6.3 Termination for Convenience. Either party may terminate this Agreement upon thirty (30) days' written notice.
+
+6.4 Immediate Termination. Vendor may terminate immediately if Reseller:
+(a) Breaches any material term that is not cured within fifteen (15) days;
+(b) Becomes insolvent or files for bankruptcy;
+(c) Engages in any conduct that may harm Vendor's reputation;
+(d) Fails to meet training or certification requirements;
+(e) Fails to complete at least one transaction in any two consecutive quarters.
+
+6.5 Effect of Termination. Upon termination:
+(a) All license rights terminate immediately;
+(b) Reseller shall cease all use of Vendor's trademarks;
+(c) Reseller shall return or destroy all confidential information;
+(d) Outstanding invoices become immediately due;
+(e) Reseller has no right to any sell-off period or inventory repurchase.
+
+7. CONFIDENTIALITY
+
+7.1 Confidential Information. Each party may disclose confidential business and technical information to the other. "Confidential Information" includes pricing, customer data, product roadmaps, and marketing plans.
+
+7.2 Protection. The receiving party shall protect Confidential Information using reasonable care and shall not disclose it to third parties without consent.
+
+7.3 Term. Confidentiality obligations survive termination for three (3) years.
+
+8. WARRANTIES AND DISCLAIMERS
+
+8.1 Product Warranty. Vendor warrants that Products will substantially conform to documentation for a period of thirty (30) days from delivery to end customer.
+
+8.2 Disclaimer. EXCEPT AS EXPRESSLY STATED, VENDOR DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+8.3 Reseller Warranty. Reseller shall not make any warranties on behalf of Vendor beyond those expressly stated in Vendor's standard documentation.
+
+9. LIMITATION OF LIABILITY
+
+9.1 Cap. VENDOR'S TOTAL LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE COMMISSIONS PAID TO RESELLER DURING THE SIX (6) MONTHS PRECEDING THE CLAIM.
+
+9.2 Exclusions. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES.
+
+10. INDEMNIFICATION
+
+10.1 By Vendor. Vendor will defend Reseller against claims that Products infringe third-party intellectual property rights, provided Reseller provides prompt notice and reasonable cooperation.
+
+10.2 By Reseller. Reseller will indemnify Vendor against claims arising from Reseller's breach of this Agreement or unauthorized representations regarding the Products.
+
+11. GENERAL PROVISIONS
+
+11.1 Independent Contractor. Reseller is an independent contractor, not an agent or employee of Vendor.
+
+11.2 Governing Law. This Agreement is governed by the laws of the State of Washington, USA.
+
+11.3 Dispute Resolution. Disputes shall be resolved through mediation in Seattle, Washington. If mediation fails within thirty (30) days, either party may pursue litigation.
+
+11.4 Assignment. Reseller may not assign this Agreement without Vendor's prior written consent.
+
+11.5 Entire Agreement. This Agreement, including all Schedules, constitutes the entire agreement. Vendor may update terms with sixty (60) days' notice, with continued participation constituting acceptance.
+
+11.6 Notices. Notices shall be sent to the addresses above or to designated email addresses.
+
+11.7 Severability. Invalid provisions shall be modified to the minimum extent necessary.
+
+11.8 No Waiver. Failure to enforce any provision does not waive future enforcement.
+
+AGREED AND ACCEPTED:
+
+CLOUDSTACK SOFTWARE, INC.              PACIFIC RIM TECHNOLOGY PARTNERS, LTD.
+
+By: ____________________________       By: ____________________________
+Name: Amanda Foster                    Name: David Tan
+Title: VP Global Partnerships          Title: Chief Executive Officer
+Date: May 15, 2025                     Date: May 15, 2025
+
+
+SCHEDULE 1 - PRODUCTS
+CloudStack Enterprise Suite
+- CloudStack Core Platform
+- CloudStack Analytics Module
+- CloudStack Security Module
+- CloudStack Integration Gateway
+
+SCHEDULE 2 - RESELLER PROGRAM TERMS
+Partner Level: Silver
+Base Discount: 25%
+Deal Registration Discount: Up to 15% additional
+Training Requirements: 2 certified representatives

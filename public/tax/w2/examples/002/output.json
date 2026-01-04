@@ -1,0 +1,97 @@
+{
+  "document_type": "w2",
+  "tax_year": "2024",
+  "form_variant": "W-2",
+  "employee": {
+    "ssn": "XXX-XX-4321",
+    "ssn_last_4": "4321",
+    "first_name": "ELIZABETH",
+    "middle_initial": "A",
+    "last_name": "WONG",
+    "suffix": "JR",
+    "full_name": "ELIZABETH A WONG JR",
+    "address": {
+      "street": "156 EAST 78TH STREET",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10075"
+    }
+  },
+  "employer": {
+    "ein": "13-9876543",
+    "name": "GLOBAL FINANCIAL SERVICES INC",
+    "address": {
+      "street": "388 GREENWICH STREET, FLOOR 45",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10013"
+    },
+    "control_number": "GFS-2024-12847"
+  },
+  "wages_and_compensation": {
+    "box_1_wages_tips": "245000.00",
+    "box_2_federal_tax": "58750.00",
+    "box_3_ss_wages": "168600.00",
+    "box_4_ss_tax": "10453.20",
+    "box_5_medicare_wages": "245000.00",
+    "box_6_medicare_tax": "4057.50",
+    "box_7_ss_tips": "",
+    "box_8_allocated_tips": "",
+    "box_10_dependent_care": "5000.00",
+    "box_11_nonqualified_plans": ""
+  },
+  "box_12_codes": [
+    {
+      "code": "D",
+      "description": "Elective deferrals to 401(k)",
+      "amount": "23000.00"
+    },
+    {
+      "code": "W",
+      "description": "Employer contributions to HSA",
+      "amount": "3850.00"
+    },
+    {
+      "code": "DD",
+      "description": "Cost of employer-sponsored health coverage",
+      "amount": "18500.00"
+    },
+    {
+      "code": "AA",
+      "description": "Designated Roth contributions under 401(k)",
+      "amount": "7500.00"
+    }
+  ],
+  "box_13_checkboxes": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "description": "RSU VESTING",
+      "amount": "45000.00"
+    },
+    {
+      "description": "TRANSIT BENEFIT",
+      "amount": "3180.00"
+    }
+  ],
+  "state_local_info": [
+    {
+      "state": "NY",
+      "state_id": "13-9876543",
+      "state_wages": "245000.00",
+      "state_tax": "17640.00",
+      "local_wages": "245000.00",
+      "local_tax": "8820.00",
+      "locality_name": "NEW YORK CITY"
+    }
+  ],
+  "verification": {
+    "all_boxes_extracted": true,
+    "amounts_valid": true,
+    "ssn_format_valid": true,
+    "ein_format_valid": true
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "clauses": [
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "11.1 EXCLUSION OF DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER PARTY OR ANY THIRD PARTY FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, LOSS OF REVENUE, LOSS OF GOODWILL, LOSS OF DATA, COST OF PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, OR ANY OTHER INTANGIBLE LOSSES, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY OF LIABILITY (WHETHER IN CONTRACT, TORT, STRICT LIABILITY, OR OTHERWISE).",
+      "excluded_damages": [
+        "Indirect damages",
+        "Incidental damages",
+        "Special damages",
+        "Consequential damages",
+        "Punitive damages",
+        "Exemplary damages",
+        "Loss of profits",
+        "Loss of revenue",
+        "Loss of goodwill",
+        "Loss of data",
+        "Cost of substitute goods or services",
+        "Intangible losses"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Broad consequential damages waiver",
+        "Applies regardless of theory of liability",
+        "Subject to maximum extent permitted by law"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "11.2 Liability Cap. EXCEPT FOR (A) EITHER PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 10, (B) EITHER PARTY'S BREACH OF ARTICLE 9 (CONFIDENTIALITY), (C) LICENSOR'S BREACH OF SECTION 3.2 (DATA SECURITY), (D) LICENSEE'S BREACH OF SECTION 2.3 (LICENSE RESTRICTIONS), OR (E) EITHER PARTY'S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, THE TOTAL CUMULATIVE LIABILITY OF EITHER PARTY ARISING OUT OF OR RELATED TO THIS AGREEMENT, WHETHER IN CONTRACT, TORT, OR OTHERWISE, SHALL NOT EXCEED THE GREATER OF (I) THE FEES PAID OR PAYABLE BY LICENSEE TO LICENSOR DURING THE TWELVE (12) MONTH PERIOD IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR (II) TWO HUNDRED FIFTY THOUSAND DOLLARS ($250,000 USD).",
+      "liability_cap": "Greater of: (1) fees paid in preceding 12 months, or (2) $250,000 USD",
+      "exceptions": [
+        "Indemnification obligations under Article 10",
+        "Breach of confidentiality under Article 9",
+        "Licensor's breach of data security (Section 3.2)",
+        "Licensee's breach of license restrictions (Section 2.3)",
+        "Gross negligence or willful misconduct"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Floor of $250,000 even for low-value contracts",
+        "Multiple carve-outs from cap",
+        "Look-back period is 12 months preceding event"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "11.3 Super Cap. NOTWITHSTANDING SECTION 11.2, FOR CLAIMS ARISING FROM INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 10, BREACH OF CONFIDENTIALITY UNDER ARTICLE 9, OR DATA SECURITY BREACHES UNDER SECTION 3.2, THE TOTAL CUMULATIVE LIABILITY OF EITHER PARTY SHALL NOT EXCEED THREE TIMES (3X) THE FEES PAID OR PAYABLE BY LICENSEE TO LICENSOR DURING THE TWELVE (12) MONTH PERIOD IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR ONE MILLION DOLLARS ($1,000,000 USD), WHICHEVER IS GREATER.",
+      "liability_cap": "Greater of: (1) 3x fees paid in preceding 12 months, or (2) $1,000,000 USD",
+      "triggers": [
+        "Indemnification obligations under Article 10",
+        "Breach of confidentiality under Article 9",
+        "Data security breaches under Section 3.2"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "high",
+      "notable_terms": [
+        "Elevated 'super cap' for sensitive obligations",
+        "Floor of $1,000,000 for data security breaches",
+        "3x multiplier on fees for serious claims"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "11.4 No Limitation for Certain Acts. THE LIMITATIONS IN SECTIONS 11.1 THROUGH 11.3 SHALL NOT APPLY TO: (A) FRAUD OR INTENTIONAL MISREPRESENTATION; (B) DEATH OR PERSONAL INJURY CAUSED BY A PARTY'S NEGLIGENCE; OR (C) ANY LIABILITY THAT CANNOT BE LIMITED OR EXCLUDED BY APPLICABLE LAW.\n\n11.5 Allocation of Risk. THE PARTIES ACKNOWLEDGE THAT THE LIMITATIONS OF LIABILITY IN THIS ARTICLE 11 REPRESENT A REASONABLE ALLOCATION OF RISK AND ARE A FUNDAMENTAL ELEMENT OF THE BASIS OF THE BARGAIN BETWEEN THE PARTIES. THE FEES CHARGED BY LICENSOR REFLECT THIS ALLOCATION OF RISK AND THE LIMITATION OF LIABILITY SPECIFIED HEREIN.",
+      "exceptions": [
+        "Fraud or intentional misrepresentation",
+        "Death or personal injury from negligence",
+        "Liability that cannot be limited by law"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "low",
+      "notable_terms": [
+        "Unlimited liability for fraud",
+        "Basis of the bargain clause for enforceability",
+        "Acknowledges fee structure reflects risk allocation"
+      ]
+    },
+    {
+      "clause_type": "force_majeure",
+      "clause_text": "12.1 Definition. \"Force Majeure Event\" means any event beyond a party's reasonable control, including but not limited to: (a) acts of God, including earthquakes, floods, hurricanes, tornadoes, or other natural disasters; (b) war, invasion, act of foreign enemies, hostilities, civil war, terrorism, or threat of terrorism; (c) riot, civil commotion, or disorder; (d) fire, explosion, or accident; (e) strikes, lockouts, or other industrial disputes (except those involving the affected party's own employees); (f) epidemic, pandemic, or quarantine restrictions; (g) embargoes, export or import restrictions, or governmental sanctions; (h) failure or shortage of power, fuel, or other utilities; (i) failure of telecommunications or internet services not caused by the affected party; (j) changes in law or governmental regulations that make performance impracticable; or (k) any other cause beyond the reasonable control of the affected party.",
+      "triggers": [
+        "Acts of God (earthquakes, floods, hurricanes, tornadoes, natural disasters)",
+        "War, invasion, terrorism",
+        "Riot, civil commotion, disorder",
+        "Fire, explosion, accident",
+        "Strikes and lockouts (excluding own employees)",
+        "Epidemic, pandemic, quarantine",
+        "Embargoes, sanctions",
+        "Utility failures",
+        "Telecommunications/internet failures",
+        "Changes in law",
+        "Other events beyond reasonable control"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Explicitly includes pandemic/epidemic",
+        "Excludes strikes by own employees",
+        "Includes regulatory changes"
+      ]
+    },
+    {
+      "clause_type": "force_majeure",
+      "clause_text": "12.2 Effect of Force Majeure. If a party is prevented, hindered, or delayed from performing any of its obligations under this Agreement by reason of a Force Majeure Event, then: (a) the affected party shall be excused from performance of the affected obligations for so long as the Force Majeure Event continues; (b) the affected party shall not be liable for any failure or delay in performance attributable to the Force Majeure Event; and (c) the time for performance of the affected obligations shall be extended by a period equal to the duration of the Force Majeure Event.\n\n12.3 Notification. The affected party shall: (a) notify the other party in writing within five (5) business days of becoming aware of the Force Majeure Event, describing the nature of the event and its expected duration; (b) use commercially reasonable efforts to mitigate the effects of the Force Majeure Event and resume performance of its obligations as soon as reasonably practicable; and (c) provide regular updates to the other party regarding the status of the Force Majeure Event and its efforts to resume performance.",
+      "obligations": [
+        "Notify other party in writing within 5 business days",
+        "Describe nature of event and expected duration",
+        "Use commercially reasonable efforts to mitigate",
+        "Resume performance as soon as reasonably practicable",
+        "Provide regular status updates"
+      ],
+      "rights": [
+        "Excused from performance during Force Majeure Event",
+        "Not liable for failure or delay",
+        "Performance time extended by duration of event"
+      ],
+      "notice_period": "5 business days",
+      "applies_to": "both parties",
+      "risk_level": "low"
+    },
+    {
+      "clause_type": "force_majeure",
+      "clause_text": "12.4 Extended Force Majeure. If a Force Majeure Event continues for more than ninety (90) consecutive days, either party may terminate this Agreement upon thirty (30) days' prior written notice to the other party, without liability for such termination. Upon such termination: (a) Licensor shall refund to Licensee a pro-rata portion of any prepaid fees for Services not yet rendered; and (b) the provisions of Articles 9, 10, and 11 shall survive such termination.",
+      "termination_type": "for extended force majeure",
+      "termination_rights": "both parties",
+      "notice_period": "30 days",
+      "triggers": [
+        "Force Majeure Event continues for more than 90 consecutive days"
+      ],
+      "post_termination_obligations": [
+        "Licensor refunds pro-rata prepaid fees",
+        "Articles 9, 10, and 11 survive termination"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "low",
+      "notable_terms": [
+        "No liability for termination due to extended force majeure",
+        "Pro-rata refund mechanism"
+      ]
+    },
+    {
+      "clause_type": "force_majeure",
+      "clause_text": "12.5 Pandemic-Specific Provisions. Notwithstanding Section 12.1, any pandemic or epidemic that was publicly known and ongoing as of the Effective Date of this Agreement shall not constitute a Force Majeure Event unless a material change in such pandemic or epidemic occurs that is beyond the affected party's reasonable control.\n\n12.6 Exclusions. Force Majeure Events shall not excuse: (a) any obligation to make payments due under this Agreement; (b) any breach of confidentiality obligations under Article 9; (c) any security incident or data breach; or (d) any failure to maintain required insurance coverage.",
+      "exceptions": [
+        "Known/ongoing pandemic at Effective Date (unless material change)",
+        "Payment obligations",
+        "Confidentiality breaches",
+        "Security incidents or data breaches",
+        "Failure to maintain insurance"
+      ],
+      "applies_to": "both parties",
+      "risk_level": "high",
+      "notable_terms": [
+        "Pandemic carve-out for known conditions at signing",
+        "Payment obligations never excused",
+        "Security and confidentiality never excused",
+        "Post-COVID clause addressing pandemic risks"
+      ]
+    }
+  ]
+}

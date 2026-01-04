@@ -1,0 +1,1 @@
+Example of controlled substance Schedule II opioid prescription for chronic pain management. Demonstrates DEA requirements, PDMP verification, and dispensary-as-written constraints.

@@ -1,0 +1,236 @@
+================================================================================
+       EUROPEAN STANDARDISED INFORMATION SHEET (ESIS)
+       FICHE D'INFORMATION STANDARDISEE EUROPEENNE
+================================================================================
+
+This document was produced for: Thomas WEBER and Anna WEBER
+Date of issue: 15 October 2024
+
+This document does not constitute an offer to lend. It is based on the
+information you have provided and current market conditions. The figures
+and terms may change if market conditions or your circumstances change.
+
+================================================================================
+1. LENDER / PRETEUR
+================================================================================
+
+Name: Deutsche Hypothekenbank AG
+Address: Friedrichstrasse 125, 10117 Berlin, Germany
+Telephone: +49 30 555 12345
+Email: info@deutsche-hypo.de
+Regulatory Authority: Bundesanstalt fur Finanzdienstleistungsaufsicht (BaFin)
+Registration Number: DE-123456789
+
+================================================================================
+2. CREDIT INTERMEDIARY / INTERMEDIAIRE DE CREDIT
+================================================================================
+
+Name: N/A (Direct application to lender)
+
+================================================================================
+3. MAIN FEATURES OF THE LOAN / CARACTERISTIQUES PRINCIPALES DU PRET
+================================================================================
+
+Type of Credit: Mortgage Loan (Hypothekendarlehen)
+Purpose of Credit: Purchase of main residence
+
+Loan Amount: EUR 420,000.00
+Currency: Euro (EUR)
+Loan Term: 300 months (25 years)
+Start Date: 01 December 2024
+Maturity Date: 01 December 2049
+
+Interest Rate Type: Fixed for 10 years, then variable
+Initial Interest Rate: 3.85% per annum
+Fixed Rate Period: 10 years (until 01 December 2034)
+Reference Rate (after fixed period): 3-month EURIBOR + 1.50% margin
+Current EURIBOR (3M): 3.95%
+
+Repayment Type: Annuity (Annuitatendarlehen)
+
+Total Amount Payable: EUR 608,432.00
+  - This includes principal, interest, and all mandatory costs
+
+Monthly Payment (during fixed period): EUR 2,178.36
+
+================================================================================
+4. INTEREST RATE AND OTHER COSTS / TAUX D'INTERET ET AUTRES FRAIS
+================================================================================
+
+Annual Percentage Rate of Charge (APRC / TAEG): 4.12%
+
+The APRC includes:
+- Nominal interest rate: 3.85%
+- Arrangement fee: EUR 2,100.00 (0.50% of loan amount)
+- Valuation fee: EUR 450.00
+- Land registry fees (estimated): EUR 840.00
+- Notary fees (estimated): EUR 1,260.00
+
+Costs NOT included in APRC:
+- Building insurance (required): approx. EUR 35.00/month
+- Life insurance (optional): approx. EUR 85.00/month
+
+================================================================================
+5. FREQUENCY AND NUMBER OF PAYMENTS / FREQUENCE ET NOMBRE DES VERSEMENTS
+================================================================================
+
+Payment Frequency: Monthly
+Number of Payments: 300
+Monthly Payment Amount: EUR 2,178.36 (during 10-year fixed period)
+
+Payment Schedule:
+Years 1-10: EUR 2,178.36 per month (fixed)
+Years 11-25: Variable - will be recalculated based on prevailing interest rate
+
+================================================================================
+6. AMOUNT OF EACH INSTALMENT / MONTANT DE CHAQUE TRANCHE
+================================================================================
+
+Fixed Period (Years 1-10):
+Monthly Payment: EUR 2,178.36
+  - Principal portion (Year 1): approx. EUR 830.00
+  - Interest portion (Year 1): approx. EUR 1,348.36
+
+At end of fixed period (Year 10):
+- Estimated remaining balance: EUR 315,234.00
+
+================================================================================
+7. ILLUSTRATIVE REPAYMENT TABLE / TABLEAU D'AMORTISSEMENT INDICATIF
+================================================================================
+
+Year    Payment       Principal     Interest      Balance
+----    -----------   -----------   -----------   -----------
+1       26,140.32     9,960.00      16,180.32     410,040.00
+2       26,140.32     10,344.00     15,796.32     399,696.00
+3       26,140.32     10,743.00     15,397.32     388,953.00
+4       26,140.32     11,157.00     14,983.32     377,796.00
+5       26,140.32     11,588.00     14,552.32     366,208.00
+...
+10      26,140.32     13,456.00     12,684.32     315,234.00
+
+Note: After Year 10, payments will be recalculated based on the then-
+applicable variable interest rate.
+
+================================================================================
+8. ADDITIONAL OBLIGATIONS / OBLIGATIONS SUPPLEMENTAIRES
+================================================================================
+
+Conditions for obtaining the loan:
+
+1. SECURITY: First-ranking mortgage (Grundschuld) to be registered on the
+   property in favor of the lender.
+
+2. INSURANCE: Buildings insurance covering the full reinstatement value is
+   required. Policy must name the lender as interested party.
+
+3. VALUATION: An independent valuation report must be obtained. The lending
+   value (Beleihungswert) will be determined in accordance with the German
+   Mortgage Lending Value Regulation.
+
+4. AFFORDABILITY: Your debt-to-income ratio must not exceed 40%.
+
+================================================================================
+9. EARLY REPAYMENT / REMBOURSEMENT ANTICIPE
+================================================================================
+
+You have the right to repay this loan early, in full or in part.
+
+Early Repayment Conditions:
+- Allowed at any time during the fixed rate period
+- Minimum partial repayment: EUR 5,000.00
+
+Early Repayment Compensation (Vorfallgkeitsentschadigung):
+- During fixed rate period: Compensation may be charged, calculated according
+  to German law (BGB SS 490, 502)
+- Maximum compensation: Generally capped at 1% of early repayment amount
+  (if remaining term > 1 year) or 0.5% (if remaining term <= 1 year)
+- After fixed rate period: No compensation charged (3-month notice required)
+
+================================================================================
+10. FLEXIBLE FEATURES / CARACTERISTIQUES FLEXIBLES
+================================================================================
+
+Overpayments:
+- Up to 5% of remaining balance per year without penalty
+- Annual special repayment option (Sondertilgung): EUR 21,000.00
+
+Payment Holidays:
+- Available after 24 months of payments
+- Maximum 6 months over life of loan
+- Interest continues to accrue
+
+Portability:
+- This loan may be transferred to a new property subject to lender approval
+  and revaluation
+
+================================================================================
+11. OTHER RIGHTS OF THE BORROWER / AUTRES DROITS DE L'EMPRUNTEUR
+================================================================================
+
+Right of Withdrawal:
+- You have 14 calendar days to withdraw from this credit agreement
+- The withdrawal period begins when you receive all contractual documentation
+
+================================================================================
+12. COMPLAINTS / RECLAMATIONS
+================================================================================
+
+For complaints, contact:
+Deutsche Hypothekenbank AG
+Kundenbeschwerde
+Friedrichstrasse 125
+10117 Berlin
+
+If not resolved satisfactorily:
+Ombudsmann der privaten Banken
+Bundesverband deutscher Banken
+Burgstrasse 28
+10178 Berlin
+
+================================================================================
+13. NON-COMPLIANCE WITH COMMITMENTS / NON-RESPECT DES ENGAGEMENTS
+================================================================================
+
+Late Payment Consequences:
+- Late payment fee: EUR 5.00 per reminder
+- Default interest: 5% above base rate (Basiszins)
+- After 90 days: Loan may be called due in full
+- Property may be subject to forced sale (Zwangsversteigerung)
+
+================================================================================
+14. ADDITIONAL INFORMATION / INFORMATIONS COMPLEMENTAIRES
+================================================================================
+
+Property Details:
+Address: Berliner Strasse 78, 10405 Berlin, Germany
+Type: Apartment (Eigentumswohnung)
+Size: 95 square meters
+Year Built: 2019
+Land Registry: Grundbuch von Berlin-Prenzlauer Berg, Blatt 4567
+
+Valuation:
+Market Value (Verkehrswert): EUR 525,000.00
+Lending Value (Beleihungswert): EUR 472,500.00
+Loan-to-Value (based on lending value): 88.9%
+
+================================================================================
+15. SUPERVISORY AUTHORITY / AUTORITE DE SURVEILLANCE
+================================================================================
+
+The lender is supervised by:
+Bundesanstalt fur Finanzdienstleistungsaufsicht (BaFin)
+Graurheindorfer Strasse 108
+53117 Bonn
+Germany
+
+================================================================================
+
+I/We acknowledge receipt of this ESIS document.
+
+Signature: _________________________ Date: _____________
+           Thomas WEBER
+
+Signature: _________________________ Date: _____________
+           Anna WEBER
+
+================================================================================

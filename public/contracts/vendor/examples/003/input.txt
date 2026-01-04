@@ -1,0 +1,211 @@
+STRATEGIC SUPPLIER AGREEMENT - INCOMPLETE DRAFT
+
+This Strategic Supplier Agreement ("Agreement") is made as of [DATE TBD], by and between:
+
+BUYER: GlobalTech Manufacturing Corporation ("Buyer")
+VENDOR: [VENDOR NAME REDACTED PENDING SELECTION] ("Vendor")
+
+RECITALS
+
+This Agreement is being prepared as a template for use with the winning bidder in RFP-2025-0892 for critical semiconductor components. Final vendor selection expected December 2025.
+
+1. PRODUCTS AND SERVICES
+
+1.1 Products. Vendor shall supply the following:
+- Category A: Advanced Logic Chips (Specifications per Exhibit A - DRAFT)
+- Category B: Memory Components (Specifications per Exhibit B - PENDING)
+- Category C: Custom ASICs (Specifications TBD based on design finalization)
+
+1.2 Annual Volume Commitments.
+- Year 1: [VOLUME TBD - estimate 500,000 units]
+- Year 2: [VOLUME TBD]
+- Year 3: [VOLUME TBD]
+[NOTE: Volumes dependent on Buyer's product demand forecasts, currently being revised]
+
+1.3 Exclusivity.
+- [OPEN ISSUE: Vendor requesting exclusivity for Category A; Buyer resisting]
+- [PROPOSED COMPROMISE: Preferred supplier status with right of first refusal]
+
+2. PRICING
+
+2.1 Unit Pricing.
+Category A: $[TBD] per unit (benchmark pricing under negotiation)
+Category B: $[TBD] per unit
+Category C: Cost-plus pricing model (overhead rate disputed)
+
+2.2 Volume Discounts.
+[PRICING SCHEDULE TO BE ATTACHED AS EXHIBIT C - PENDING FINAL NEGOTIATION]
+
+Proposed structure:
+- 0-250K units: List price
+- 250K-500K units: [__]% discount (Buyer requests 15%; Vendor offers 8%)
+- 500K-1M units: [__]% discount
+- 1M+ units: [__]% discount
+
+2.3 Price Adjustments.
+- Annual price adjustments capped at [__]% (Buyer requests 3%; Vendor requests CPI + 2%)
+- Raw material escalation clause: [DISPUTED - Vendor wants pass-through; Buyer wants cap]
+- [TARIFF PROVISIONS: Allocation of new tariffs TBD given uncertain trade policy]
+
+2.4 Most Favored Customer.
+[Buyer requests MFC clause; Vendor has existing contracts that may conflict]
+
+3. QUALITY
+
+3.1 Quality Standards.
+- ISO 9001:2015 certification required
+- IATF 16949 certification required for automotive-grade components
+- [NOTE: Vendor currently ISO 9001 certified; IATF 16949 certification in progress, expected Q2 2026]
+
+3.2 Defect Rates.
+- Maximum Acceptable Defect Rate: [__] PPM
+- [Buyer standard: 50 PPM; Vendor historical performance: 150 PPM]
+- [Improvement plan required if Vendor selected]
+
+3.3 Incoming Inspection.
+- Buyer reserves right to inspect at Vendor's facility with 48 hours' notice
+- Skip-lot inspection available upon achieving [__] consecutive conforming lots
+
+3.4 Warranty.
+- Warranty Period: [__] months (Buyer requests 24; Vendor offers 12)
+- Warranty Remedy: Repair, replace, or refund at Buyer's option
+- Latent defects: Extended warranty for design defects [DURATION DISPUTED]
+
+4. DELIVERY
+
+4.1 Delivery Terms.
+- [OPEN: DDP Buyer's facility vs. FCA Vendor's facility]
+- Lead time: [__] weeks (Buyer requires 4 weeks; Vendor requires 8 weeks minimum)
+
+4.2 On-Time Delivery.
+- OTD Target: 98%
+- Measurement Window: Monthly
+- [Penalty for late delivery: DISPUTED - Vendor objects to liquidated damages]
+
+4.3 Safety Stock.
+- Vendor shall maintain [__] weeks of safety stock (Buyer requests 4 weeks)
+- Location: [Vendor facility / Third-party warehouse / Buyer VMI location]
+- Ownership and risk: [TBD]
+
+4.4 Supply Chain Resilience.
+- [NEW REQUIREMENT post-pandemic: Dual manufacturing sites required]
+- [Vendor has single site in [COUNTRY REDACTED] - contingency plan required]
+- [Business continuity plan review: PENDING]
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Background IP.
+Each party retains ownership of its pre-existing IP.
+
+5.2 Foreground IP.
+- Improvements to Vendor's manufacturing processes: Vendor owns
+- Custom designs for Buyer: [DISPUTED - Vendor wants joint ownership; Buyer wants exclusive ownership]
+- Tooling: [TBD - Who owns? Who pays?]
+
+5.3 Indemnification.
+- Vendor indemnifies Buyer for third-party IP infringement claims arising from Products
+- [Buyer indemnifies for claims arising from Buyer's specifications - DISPUTED]
+
+6. TERM AND TERMINATION
+
+6.1 Initial Term. [__] years (Buyer wants 3 years; Vendor wants 5 years with volume guarantees)
+
+6.2 Renewal. Automatic renewal for successive [__]-year terms unless terminated.
+
+6.3 Termination for Convenience.
+- Buyer: [__] months' notice (Vendor requests 12 months)
+- Vendor: [__] months' notice
+
+6.4 Termination for Cause.
+- Material breach uncured for 30 days
+- Insolvency
+- Quality failures exceeding [__]% for [__] consecutive months
+- Sanctions violation
+
+6.5 Transition.
+Upon termination, Vendor shall:
+- Continue supply for [__] months at existing prices
+- Transfer tooling to Buyer or Buyer's designee (at what cost?)
+- Provide reasonable transition assistance
+
+7. COMPLIANCE
+
+7.1 Trade Compliance.
+- Compliance with all applicable export control laws
+- Sanctions screening of all sub-suppliers
+- [Vendor sub-supplier in [COUNTRY REDACTED] may trigger enhanced due diligence]
+
+7.2 ESG Requirements.
+- Conflict minerals reporting per SEC Rule 13p-1 (if applicable)
+- Modern slavery statement per UK Modern Slavery Act
+- Carbon footprint reporting: [NEW REQUIREMENT - scope being defined]
+- [Supplier diversity goals: TBD]
+
+7.3 Audits.
+- Buyer may audit Vendor facilities annually
+- Third-party ESG audits required every [__] years
+- Cost allocation: [DISPUTED]
+
+8. LIABILITY
+
+8.1 Limitation of Liability.
+[ENTIRE SECTION DISPUTED - LEGAL REVIEW REQUIRED]
+
+Vendor position: Cap at 100% of annual purchase volume
+Buyer position: Cap at 2x annual purchase volume; carve-outs for IP, confidentiality, recall
+
+8.2 Product Recall.
+- Vendor shall bear costs of recalls caused by Vendor defects
+- [Cap on recall liability: DISPUTED]
+- [Insurance requirements: TBD]
+
+9. GOVERNING LAW
+
+9.1 Governing Law. [DISPUTED]
+- Buyer preference: New York law
+- Vendor preference: Singapore law
+- [Potential compromise: English law]
+
+9.2 Dispute Resolution.
+[ARBITRATION vs. LITIGATION - TBD]
+
+10. SIGNATURES
+
+This Agreement shall not be binding until executed by both parties.
+
+BUYER: GlobalTech Manufacturing Corporation
+
+By: _________________________
+Name: [TBD]
+Title: VP Supply Chain
+Date: _________________________
+
+
+VENDOR: [PENDING SELECTION]
+
+By: _________________________
+Name: [TBD]
+Title: [TBD]
+Date: _________________________
+
+
+EXHIBITS:
+Exhibit A - Category A Specifications [DRAFT]
+Exhibit B - Category B Specifications [PENDING]
+Exhibit C - Pricing Schedule [PENDING NEGOTIATION]
+Exhibit D - Quality Requirements [ATTACHED]
+Exhibit E - Approved Manufacturing Locations [TBD]
+
+
+NEGOTIATION TRACKER:
+
+Critical Open Items:
+1. Vendor selection - December 2025
+2. Pricing and volume discounts
+3. Quality improvement requirements (150 PPM to 50 PPM)
+4. Lead time gap (4 weeks required vs. 8 weeks offered)
+5. IATF 16949 certification timeline
+6. Dual manufacturing site requirement
+7. Foreground IP ownership
+8. Liability caps and recall provisions
+9. Governing law and dispute resolution

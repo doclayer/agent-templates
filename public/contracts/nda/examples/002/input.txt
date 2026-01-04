@@ -1,0 +1,44 @@
+CONFIDENTIALITY AGREEMENT
+
+Date: January 8, 2025
+
+Startup Innovations LLC ("Company")
+789 Startup Lane
+San Jose, CA 95131
+
+Dear Consultant:
+
+In connection with your engagement as a consultant to Startup Innovations LLC, you agree to the following confidentiality terms:
+
+1. Confidential Information
+
+You acknowledge that during your engagement, you will have access to confidential and proprietary information of the Company including:
+- Product designs and prototypes
+- Source code and technical documentation
+- Business strategies and roadmaps
+- Customer information and sales data
+- Financial projections
+
+2. Non-Disclosure
+
+You agree not to disclose any Confidential Information to any third party without the Company's prior written consent. You will use the Confidential Information solely for performing your consulting services.
+
+3. Return of Materials
+
+Upon termination of your engagement or upon Company's request, you will immediately return all materials containing Confidential Information.
+
+4. Term
+
+Your confidentiality obligations will remain in effect for two (2) years following the end of your engagement.
+
+5. Injunctive Relief
+
+You acknowledge that any breach of this Agreement may cause irreparable harm to the Company, and the Company shall be entitled to seek injunctive relief.
+
+This Agreement is governed by California law.
+
+Acknowledged and Agreed:
+
+Consultant Signature: ________________
+Print Name: Michael Chen
+Date: January 8, 2025

@@ -1,0 +1,321 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.lease
+  displayName: Lease Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from commercial and residential lease agreements. Captures rent, term, renewal options, maintenance responsibilities, and lease-specific provisions.'
+  tags:
+  - contracts
+  - lease
+  - real-estate
+  - commercial
+  - residential
+  - property
+  - rental
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Lease Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LEASE AGREEMENT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Lease Types:
+    - Commercial Lease: Office, retail, industrial space
+    - Residential Lease: Apartments, houses
+    - Ground Lease: Land only
+    - Sublease: Tenant leases to subtenant
+
+    Lease Structures:
+    - Gross Lease: Landlord pays operating expenses
+    - Net Lease (N): Tenant pays property taxes
+    - Double Net (NN): Tenant pays taxes + insurance
+    - Triple Net (NNN): Tenant pays taxes + insurance + maintenance
+    - Modified Gross: Hybrid structure
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "lease_agreement",
+      "lease_type": "commercial/residential/ground/sublease",
+      "lease_structure": "gross/net/double_net/triple_net/modified_gross",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "landlord": {
+          "name": "Landlord/Lessor name",
+          "type": "individual/corporation/llc/trust",
+          "address": "Landlord address",
+          "contact": "Contact information"
+        },
+        "tenant": {
+          "name": "Tenant/Lessee name",
+          "type": "individual/corporation/llc",
+          "address": "Tenant's notice address",
+          "contact": "Contact information"
+        },
+        "guarantor": {
+          "present": true/false,
+          "name": "Guarantor name",
+          "guarantee_type": "Full/Limited"
+        }
+      },
+
+      "premises": {
+        "property_address": {
+          "street": "Street address",
+          "suite_unit": "Suite/Unit number",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "building_name": "Building name if applicable",
+        "rentable_sqft": "Rentable square feet",
+        "usable_sqft": "Usable square feet",
+        "load_factor": "Load factor percentage",
+        "floor": "Floor number(s)",
+        "parking_spaces": "Number of parking spaces",
+        "storage": "Storage space included",
+        "permitted_use": "Permitted use of premises",
+        "exclusive_use": "Any exclusive use rights"
+      },
+
+      "term": {
+        "commencement_date": "YYYY-MM-DD",
+        "rent_commencement": "YYYY-MM-DD",
+        "expiration_date": "YYYY-MM-DD",
+        "term_months": "Length in months",
+        "early_access": "Early access provisions",
+        "holdover": "Holdover rent rate/terms"
+      },
+
+      "rent": {
+        "base_rent": {
+          "monthly_amount": "Monthly rent",
+          "annual_amount": "Annual rent",
+          "per_sqft_rate": "Rate per square foot",
+          "payment_due": "Day of month due"
+        },
+        "rent_schedule": [
+          {
+            "period": "Year 1/Months 1-12",
+            "monthly_rent": "Monthly amount",
+            "annual_rent": "Annual amount"
+          }
+        ],
+        "escalations": {
+          "type": "Fixed/CPI/Market",
+          "annual_increase": "Percentage or formula",
+          "cpi_floor": "Minimum increase",
+          "cpi_ceiling": "Maximum increase"
+        },
+        "free_rent": {
+          "months": "Number of free rent months",
+          "conditions": "Conditions for free rent"
+        }
+      },
+
+      "additional_rent": {
+        "cam_charges": {
+          "estimated_monthly": "Estimated CAM",
+          "cap": "CAM cap if any",
+          "base_year": "Base year for comparison",
+          "tenant_share": "Tenant's pro rata share"
+        },
+        "property_taxes": {
+          "included": true/false,
+          "tenant_pays": true/false,
+          "base_year": "Base year"
+        },
+        "insurance": {
+          "included": true/false,
+          "tenant_pays": true/false
+        },
+        "utilities": {
+          "included": ["List of included utilities"],
+          "tenant_pays": ["List of tenant-paid utilities"],
+          "submeter": true/false
+        }
+      },
+
+      "security_deposit": {
+        "amount": "Security deposit amount",
+        "months_rent": "Number of months' rent",
+        "letter_of_credit": true/false,
+        "reduction_schedule": "When deposit may be reduced",
+        "interest": true/false,
+        "return_timing": "Days to return after termination"
+      },
+
+      "renewal_options": {
+        "available": true/false,
+        "number_of_options": "Number of renewal options",
+        "term_per_option": "Length of each renewal",
+        "notice_required": "Days/months notice required",
+        "rent_determination": "How renewal rent is determined",
+        "fair_market_value": true/false,
+        "fixed_increase": "Fixed increase if applicable"
+      },
+
+      "expansion_rights": {
+        "right_of_first_refusal": true/false,
+        "right_of_first_offer": true/false,
+        "expansion_space": "Identified expansion space",
+        "exercise_notice": "Notice requirements"
+      },
+
+      "termination": {
+        "early_termination_right": true/false,
+        "termination_fee": "Early termination fee",
+        "termination_notice": "Notice required",
+        "casualty_termination": "Termination right if casualty",
+        "condemnation_termination": "Termination right if condemned"
+      },
+
+      "tenant_improvements": {
+        "tenant_improvement_allowance": "TI allowance amount",
+        "ti_per_sqft": "TI allowance per square foot",
+        "landlord_work": "Work landlord will perform",
+        "tenant_work": "Work tenant will perform",
+        "construction_timeline": "Construction schedule",
+        "excess_costs": "Who pays excess costs"
+      },
+
+      "maintenance_repairs": {
+        "landlord_responsible": ["Landlord maintenance items"],
+        "tenant_responsible": ["Tenant maintenance items"],
+        "hvac": "HVAC responsibility",
+        "structural": "Structural responsibility",
+        "roof": "Roof responsibility",
+        "common_areas": "Common area maintenance"
+      },
+
+      "insurance_requirements": {
+        "tenant_insurance": {
+          "general_liability": "Required coverage amount",
+          "property_insurance": "Contents insurance",
+          "workers_comp": true/false,
+          "additional_insured": true/false,
+          "waiver_of_subrogation": true/false
+        },
+        "landlord_insurance": "Landlord's insurance coverage"
+      },
+
+      "assignment_subletting": {
+        "permitted": true/false,
+        "landlord_consent": "Required/Not unreasonably withheld",
+        "recapture_right": true/false,
+        "profit_sharing": "Share of sublease profits",
+        "affiliate_transfers": "Transfers to affiliates permitted"
+      },
+
+      "alterations": {
+        "consent_required": true/false,
+        "structural_changes": "Structural alteration rules",
+        "signage": "Signage rights",
+        "removal_at_termination": "Must remove alterations"
+      },
+
+      "default_remedies": {
+        "monetary_default_cure": "Days to cure monetary default",
+        "non_monetary_cure": "Days to cure non-monetary",
+        "landlord_remedies": ["Termination", "Acceleration", "Self-help"],
+        "tenant_remedies": ["Rent abatement", "Self-help", "Termination"]
+      },
+
+      "miscellaneous": {
+        "quiet_enjoyment": true/false,
+        "subordination": true/false,
+        "estoppel_certificates": "Estoppel requirements",
+        "relocation_right": true/false,
+        "force_majeure": true/false,
+        "governing_law": "Governing law state",
+        "attorneys_fees": "Prevailing party provision"
+      },
+
+      "exhibits": [
+        {
+          "exhibit_id": "Exhibit A/B/C",
+          "title": "Title",
+          "description": "Content description"
+        }
+      ],
+
+      "signatures": {
+        "landlord_signed": true/false,
+        "landlord_signatory": "Name and title",
+        "tenant_signed": true/false,
+        "tenant_signatory": "Name and title",
+        "guarantor_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "premises_identified": true/false,
+        "term_specified": true/false,
+        "rent_clear": true/false,
+        "use_defined": true/false,
+        "maintenance_allocated": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract lease agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - lease_analysis
+  - real_estate_terms
+  - commercial_lease
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 120000
+    timeout_seconds: 600
+    max_cost_per_run_usd: 8.00
+
+  integration:
+    a2a_enabled: true

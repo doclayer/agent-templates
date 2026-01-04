@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cap Table Checker",
+  "description": "Cap Table Checker: Validate cap table CSV and flag rounding / option pool issues.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date",
+      "description": "As of date"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "authorized_shares": {
+      "type": "string",
+      "description": "Authorized shares"
+    },
+    "total_shares": {
+      "type": "string",
+      "description": "Total "
+    },
+    "fully_diluted_shares": {
+      "type": "string",
+      "description": "Fully diluted shares"
+    },
+    "common_shares": {
+      "type": "string",
+      "description": "Common shares"
+    },
+    "common_percentage": {
+      "type": "string",
+      "description": "Common percentage"
+    },
+    "common_percentage_fully_diluted": {
+      "type": "string",
+      "description": "Common percentage fully diluted"
+    },
+    "preferred_shares": {
+      "type": "string",
+      "description": "Preferred shares"
+    },
+    "preferred_percentage": {
+      "type": "string",
+      "description": "Preferred percentage"
+    },
+    "preferred_percentage_fully_diluted": {
+      "type": "string",
+      "description": "Preferred percentage fully diluted"
+    },
+    "option_pool": {
+      "type": "string",
+      "description": "Option pool"
+    },
+    "option_pool_percentage": {
+      "type": "string",
+      "description": "Option pool percentage"
+    },
+    "options_granted": {
+      "type": "string",
+      "description": "Options granted"
+    },
+    "options_available": {
+      "type": "string",
+      "description": "Options available"
+    },
+    "employee_options": {
+      "type": "string",
+      "description": "Employee options"
+    },
+    "restricted_units": {
+      "type": "string",
+      "description": "Restricted units"
+    },
+    "warrants": {
+      "type": "string",
+      "description": "Warrants"
+    },
+    "total_employee_equity": {
+      "type": "string",
+      "description": "Total "
+    },
+    "founders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Founders"
+    },
+    "investors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Investors"
+    },
+    "employees": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Employees"
+    },
+    "validation_status": {
+      "type": "string",
+      "description": "Validation status"
+    },
+    "validation_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Validation issues"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

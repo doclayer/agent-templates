@@ -1,0 +1,440 @@
+{
+  "document_type": "loan_agreement",
+  "loan_type": "syndicated_term_loan",
+  "loan_subtype": "project_finance",
+  "effective_date": "2025-11-01",
+  "agreement_status": "draft",
+
+  "parties": {
+    "borrower": {
+      "name": "Greentech Renewable Energy Holdings Limited",
+      "type": "corporation",
+      "jurisdiction": "Cayman Islands",
+      "registration_number": "MC-123456",
+      "address": null,
+      "defined_term": "Borrower"
+    },
+    "lenders": {
+      "syndicate_structure": true,
+      "facility_agent": {
+        "name": "Global Capital Bank, N.A.",
+        "role": "Facility Agent"
+      },
+      "security_agent": {
+        "name": "International Trust Company",
+        "role": "Security Agent"
+      },
+      "original_lenders": [
+        {
+          "name": "Global Capital Bank, N.A.",
+          "commitment": "$150,000,000",
+          "percentage": "30%",
+          "tranche": "A",
+          "status": "confirmed"
+        },
+        {
+          "name": "Northern European Bank",
+          "commitment": "$125,000,000",
+          "percentage": "25%",
+          "tranche": "A",
+          "status": "confirmed"
+        },
+        {
+          "name": "Asia Pacific Finance Corporation",
+          "commitment": "$100,000,000",
+          "percentage": "20%",
+          "tranche": "A",
+          "status": "confirmed"
+        },
+        {
+          "name": "[Additional Lender TBD]",
+          "commitment": "$125,000,000",
+          "percentage": "25%",
+          "tranche": "A",
+          "status": "pending"
+        },
+        {
+          "name": "Infrastructure Fund Partners",
+          "commitment": "$100,000,000",
+          "percentage": "40%",
+          "tranche": "B",
+          "status": "confirmed"
+        },
+        {
+          "name": "Green Energy Credit Fund",
+          "commitment": "$75,000,000",
+          "percentage": "30%",
+          "tranche": "B",
+          "status": "confirmed"
+        },
+        {
+          "name": "[Mezzanine Lender TBD]",
+          "commitment": "$75,000,000",
+          "percentage": "30%",
+          "tranche": "B",
+          "status": "pending"
+        }
+      ]
+    },
+    "guarantors": null,
+    "sponsors": {
+      "identified": false,
+      "completion_guarantee": true,
+      "equity_commitment": "$250,000,000",
+      "equity_contributed": "$75,000,000"
+    }
+  },
+
+  "facility_details": {
+    "total_commitment": "$750,000,000",
+    "currency": "USD",
+    "tranches": [
+      {
+        "tranche_id": "A",
+        "name": "Construction Tranche",
+        "amount": "$500,000,000",
+        "purpose": "Project construction costs as set forth in Construction Budget",
+        "margin": "SOFR + 2.75% during Construction Period, stepping down to SOFR + 2.25% after COD",
+        "lender_count": 4,
+        "lenders_confirmed": 3
+      },
+      {
+        "tranche_id": "B",
+        "name": "Term Tranche",
+        "amount": "$250,000,000",
+        "purpose": "Debt service reserve funding, contingency funding, and permitted capital expenditures",
+        "margin": "SOFR + 3.50%",
+        "lender_count": 3,
+        "lenders_confirmed": 2
+      }
+    ],
+    "limited_recourse": true,
+    "recourse_description": "Recourse against the Borrower and the Collateral only, with no recourse against the Sponsors or their other assets except as expressly provided in the Completion Guarantee"
+  },
+
+  "interest": {
+    "base_rate": "Term SOFR",
+    "margin": {
+      "tranche_a_construction": "2.75%",
+      "tranche_a_operations": "2.25%",
+      "tranche_b": "3.50%"
+    },
+    "default_interest": "2.00% above applicable rate",
+    "payment_frequency": "Quarterly in arrears after COD",
+    "pik_interest": {
+      "permitted": true,
+      "period": "During Construction Period",
+      "cap": "$50,000,000"
+    },
+    "day_count": null
+  },
+
+  "term_maturity": {
+    "tenor": "15 years from Financial Close",
+    "construction_period": "Years 1-3",
+    "repayment_start": "Year 4",
+    "final_maturity": "Year 15",
+    "longstop_date": "36 months from Financial Close (indicative, TBD)"
+  },
+
+  "repayment": {
+    "type": "amortizing_sculpted",
+    "schedule_status": "To be finalized based on final Financial Model",
+    "amortization_profile": "Sculpted to DSCR of 1.35x during Years 4-10",
+    "principal_during_construction": "None",
+    "repayment_dates": "Quarterly after COD"
+  },
+
+  "mandatory_prepayment": {
+    "triggers": [
+      {
+        "event": "Sale of Project or change of control",
+        "amount": "100%"
+      },
+      {
+        "event": "Insurance proceeds exceeding $25,000,000",
+        "amount": "Excess over reinstatement",
+        "condition": "Subject to Reinstatement Account provisions"
+      },
+      {
+        "event": "Excess Cash Flow",
+        "amount": "75% of Excess Cash Flow after COD"
+      },
+      {
+        "event": "Illegality",
+        "amount": "Affected Lender's commitment"
+      }
+    ]
+  },
+
+  "conditions_precedent": {
+    "status": "incomplete",
+    "conditions": [
+      {
+        "item": "Constitutional Documents",
+        "status": "pending",
+        "notes": null
+      },
+      {
+        "item": "Corporate Authorizations",
+        "status": "pending",
+        "notes": null
+      },
+      {
+        "item": "Legal Opinions (4 jurisdictions)",
+        "status": "pending",
+        "notes": "Cayman Islands, England, Host Country TBD, New York"
+      },
+      {
+        "item": "EPC Contract",
+        "status": "draft_pending",
+        "notes": "Draft pending with Certified Construction Consortium"
+      },
+      {
+        "item": "O&M Agreement",
+        "status": "not_negotiated",
+        "notes": "Not yet negotiated"
+      },
+      {
+        "item": "Power Purchase Agreement",
+        "status": "under_negotiation",
+        "notes": "Offtaker TBD, under negotiation"
+      },
+      {
+        "item": "Grid Connection Agreement",
+        "status": "pending_approval",
+        "notes": "Pending regulatory approval"
+      },
+      {
+        "item": "Site Lease/License",
+        "status": "pending",
+        "notes": "Subject to government tender"
+      },
+      {
+        "item": "Insurance",
+        "status": "pending",
+        "notes": null
+      },
+      {
+        "item": "Environmental Assessment",
+        "status": "in_progress",
+        "notes": "Assessment in progress, required for Equator Principles Lenders"
+      },
+      {
+        "item": "Financial Model",
+        "status": "under_development",
+        "notes": "v0.7 currently under review"
+      },
+      {
+        "item": "Equity Contribution ($250M required)",
+        "status": "partial",
+        "notes": "Current contributions: $75,000,000 (30% of required)"
+      },
+      {
+        "item": "KYC Documentation",
+        "status": "incomplete",
+        "notes": "Incomplete for 2 Lenders"
+      }
+    ]
+  },
+
+  "security": {
+    "security_agent": "International Trust Company",
+    "collateral": [
+      {
+        "type": "Share Charge",
+        "description": "First priority charge over 100% of the shares in the Borrower"
+      },
+      {
+        "type": "Account Security",
+        "description": "Security over all Project Accounts including Construction Account, Revenue Account, Debt Service Reserve Account, Maintenance Reserve Account"
+      },
+      {
+        "type": "Assignment of Contracts",
+        "description": "Collateral assignment of Borrower's rights under all material Project Documents"
+      },
+      {
+        "type": "Offshore Asset Security",
+        "description": "Structure to be confirmed - dependent on host country law",
+        "status": "pending"
+      },
+      {
+        "type": "Floating Charge",
+        "description": "Floating charge over all present and future assets of the Borrower (to the extent permitted by applicable law)"
+      }
+    ],
+    "reserve_accounts": {
+      "debt_service_reserve": {
+        "required_amount": "6 months of projected debt service",
+        "funding_deadline": "Following COD",
+        "lc_alternative": "Acceptable - terms TBD"
+      }
+    }
+  },
+
+  "financial_covenants": {
+    "debt_service_coverage_ratio": {
+      "minimum": "1.20x (Lock-up Event)",
+      "default_trigger": "1.10x",
+      "measurement_start": "From and after COD",
+      "formula": "See Annex B (under negotiation)"
+    },
+    "cure_right": {
+      "available": true,
+      "mechanism": "Sponsors may contribute additional equity within 30 days",
+      "limitations": null
+    },
+    "loan_life_coverage_ratio": {
+      "minimum": "1.40x",
+      "notes": "Per Financial Model requirements"
+    }
+  },
+
+  "events_of_default": [
+    {
+      "event": "Non-payment of principal",
+      "grace_period": "None"
+    },
+    {
+      "event": "Non-payment of interest or fees",
+      "grace_period": "5 Business Days"
+    },
+    {
+      "event": "Breach of financial covenants",
+      "grace_period": "30 days (Cure Right)"
+    },
+    {
+      "event": "Breach of other obligations",
+      "grace_period": "30 days if capable of cure"
+    },
+    {
+      "event": "Cross-default",
+      "threshold": "$10,000,000"
+    },
+    {
+      "event": "Insolvency proceedings",
+      "grace_period": "None"
+    },
+    {
+      "event": "Material Adverse Change",
+      "grace_period": "None"
+    },
+    {
+      "event": "Project abandonment",
+      "trigger": "Cessation of operations for 90 consecutive days"
+    },
+    {
+      "event": "Material Project Document breach/termination",
+      "grace_period": "None"
+    },
+    {
+      "event": "Environmental Claim",
+      "threshold": "$25,000,000"
+    },
+    {
+      "event": "Failure to achieve COD by Longstop Date",
+      "date": "TBD (indicatively 36 months from Financial Close)"
+    }
+  ],
+
+  "representations_warranties": {
+    "standard_representations": "Per LMA form (referenced but not detailed)",
+    "environmental_social": {
+      "no_material_claims": true,
+      "equator_principles_compliance": true,
+      "esmp_status": "Draft form"
+    },
+    "sanctions": {
+      "representation_made": true,
+      "concern_noted": "Sponsor affiliate in Russia divested in 2023 - confirmation pending"
+    }
+  },
+
+  "governing_law": {
+    "jurisdiction": "English law",
+    "courts": "Courts of England (non-exclusive jurisdiction)",
+    "process_agent": "To be appointed"
+  },
+
+  "project_details": {
+    "project_name": "500 MW Offshore Wind Farm",
+    "location": "TBD",
+    "technology": "Offshore wind",
+    "capacity": "500 MW",
+    "project_documents_status": {
+      "epc_contract": "Draft pending",
+      "om_agreement": "Not yet negotiated",
+      "ppa": "Under negotiation",
+      "grid_connection": "Pending regulatory approval",
+      "site_rights": "Subject to government tender"
+    }
+  },
+
+  "signatures": {
+    "borrower_signed": false,
+    "lenders_signed": false,
+    "facility_agent_signed": false,
+    "security_agent_signed": false,
+    "all_signatories_identified": false,
+    "notes": "All signature blocks marked as 'To be confirmed'"
+  },
+
+  "incomplete_provisions": [
+    {
+      "item": "DSCR Formula (Annex B)",
+      "status": "Under negotiation"
+    },
+    {
+      "item": "Repayment Schedule (Schedule 2)",
+      "status": "To be finalized based on final Financial Model"
+    },
+    {
+      "item": "Construction Budget (Annex C)",
+      "status": "Subject to final EPC pricing"
+    },
+    {
+      "item": "Original Lenders list (Schedule 1)",
+      "status": "To be completed at signing"
+    },
+    {
+      "item": "Additional Tranche A Lender",
+      "status": "TBD"
+    },
+    {
+      "item": "Mezzanine Tranche B Lender",
+      "status": "TBD"
+    },
+    {
+      "item": "Project Location",
+      "status": "TBD"
+    },
+    {
+      "item": "PPA Offtaker",
+      "status": "TBD"
+    },
+    {
+      "item": "Longstop Date",
+      "status": "TBD (indicatively 36 months)"
+    },
+    {
+      "item": "Reserve LC Terms",
+      "status": "TBD"
+    },
+    {
+      "item": "Offshore Asset Security Structure",
+      "status": "Dependent on host country law"
+    }
+  ],
+
+  "validation": {
+    "parties_identified": false,
+    "loan_amount_specified": true,
+    "interest_rate_clear": true,
+    "repayment_schedule_complete": false,
+    "security_specified": true,
+    "covenants_defined": true,
+    "events_of_default_listed": true,
+    "conditions_precedent_met": false,
+    "document_status": "Draft - multiple incomplete provisions and pending conditions"
+  }
+}

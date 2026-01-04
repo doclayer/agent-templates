@@ -1,0 +1,274 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.eob
+  displayName: Explanation of Benefits (EOB) Extractor
+  version: 1.0.0
+  description: 'Extract payment and benefit information from Explanation of Benefits statements. Captures claim details, allowed amounts, deductibles, copays, and patient responsibility.'
+  tags:
+  - healthcare
+  - insurance
+  - eob
+  - claims
+  - benefits
+  - payment
+  - remittance
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Explanation of Benefits (EOB) data for claims reconciliation and patient billing.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EOB OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    An EOB is a statement from a health insurer explaining:
+    - What services were provided
+    - What was billed by the provider
+    - What the plan paid
+    - What the patient owes
+
+    Note: EOB is NOT a bill, but often precedes patient statements.
+
+    Related documents:
+    - ERA/835: Electronic Remittance Advice (provider version)
+    - Patient Statement: Actual bill from provider
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "eob",
+      "statement_date": "YYYY-MM-DD",
+
+      "insurance_info": {
+        "payer_name": "Insurance company name",
+        "payer_address": "Payer address",
+        "payer_phone": "Customer service number",
+        "payer_website": "Member portal URL",
+        "plan_name": "Plan name"
+      },
+
+      "member_info": {
+        "member_name": "Member/Patient name",
+        "member_id": "Member ID number",
+        "group_number": "Group number",
+        "patient_name": "Patient name (if different)",
+        "patient_relationship": "Self/Spouse/Dependent",
+        "address": "Member address"
+      },
+
+      "claim_info": {
+        "claim_number": "Claim reference number",
+        "date_received": "YYYY-MM-DD",
+        "date_processed": "YYYY-MM-DD",
+        "status": "Paid/Denied/Pending/Adjusted"
+      },
+
+      "provider_info": {
+        "provider_name": "Provider/Facility name",
+        "provider_address": "Provider address",
+        "provider_npi": "NPI if shown",
+        "provider_type": "Physician/Hospital/Lab/etc.",
+        "network_status": "In-Network/Out-of-Network/Non-Participating"
+      },
+
+      "service_info": {
+        "date_of_service": "YYYY-MM-DD or date range",
+        "place_of_service": "Office/Hospital/etc.",
+        "type_of_service": "Service category"
+      },
+
+      "claim_lines": [
+        {
+          "service_date": "YYYY-MM-DD",
+          "procedure_code": "CPT/HCPCS code if shown",
+          "description": "Service description",
+          "billed_amount": "Amount provider billed",
+          "allowed_amount": "Plan's allowed amount",
+          "plan_discount": "Provider discount/write-off",
+          "deductible_applied": "Applied to deductible",
+          "copay": "Copay amount",
+          "coinsurance": "Coinsurance amount",
+          "not_covered": "Non-covered amount",
+          "plan_paid": "Amount plan paid",
+          "patient_responsibility": "Total patient owes",
+          "remark_codes": ["Remark/reason codes"],
+          "remark_messages": ["Explanation messages"]
+        }
+      ],
+
+      "summary_totals": {
+        "total_billed": "Total billed by provider",
+        "total_allowed": "Total allowed amount",
+        "total_plan_discount": "Total savings/discount",
+        "total_deductible": "Total applied to deductible",
+        "total_copay": "Total copays",
+        "total_coinsurance": "Total coinsurance",
+        "total_not_covered": "Total non-covered",
+        "total_plan_paid": "Total plan paid to provider",
+        "total_patient_responsibility": "Total patient owes"
+      },
+
+      "benefit_information": {
+        "deductible_info": {
+          "individual_deductible": "Annual individual deductible",
+          "family_deductible": "Annual family deductible",
+          "deductible_met_ytd": "Deductible met year-to-date",
+          "deductible_remaining": "Remaining deductible"
+        },
+        "out_of_pocket_info": {
+          "individual_oop_max": "Individual out-of-pocket maximum",
+          "family_oop_max": "Family out-of-pocket maximum",
+          "oop_met_ytd": "OOP met year-to-date",
+          "oop_remaining": "Remaining OOP"
+        }
+      },
+
+      "adjustment_reasons": [
+        {
+          "code": "Adjustment reason code",
+          "description": "Reason description",
+          "amount": "Adjustment amount"
+        }
+      ],
+
+      "denial_info": {
+        "denied": true/false,
+        "denial_reason_code": "Denial code",
+        "denial_reason": "Reason for denial",
+        "appeal_deadline": "YYYY-MM-DD",
+        "appeal_instructions": "How to appeal"
+      },
+
+      "coordination_of_benefits": {
+        "cob_applicable": true/false,
+        "primary_payer": "Primary insurance",
+        "primary_paid": "Amount primary paid",
+        "this_plan_is": "Primary/Secondary/Tertiary"
+      },
+
+      "payment_info": {
+        "payment_date": "YYYY-MM-DD",
+        "payment_method": "Check/EFT/ACH",
+        "check_number": "Check number if applicable",
+        "paid_to": "Payment recipient"
+      },
+
+      "messages": [
+        {
+          "code": "Message code",
+          "message": "Informational message text"
+        }
+      ],
+
+      "appeal_rights": {
+        "appeal_available": true/false,
+        "appeal_deadline": "YYYY-MM-DD",
+        "appeal_address": "Where to send appeals",
+        "appeal_phone": "Appeals phone number",
+        "external_review_available": true/false
+      },
+
+      "validation": {
+        "amounts_balance": true/false,
+        "all_lines_have_disposition": true/false,
+        "dates_logical": true/false,
+        "member_id_matches": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON DENIAL/ADJUSTMENT REASON CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1 - Deductible Amount
+    2 - Coinsurance Amount
+    3 - Co-payment Amount
+    4 - Procedure not covered by plan
+    5 - Prior authorization required
+    16 - Claim/service lacks information
+    18 - Duplicate claim/service
+    22 - Coordination of Benefits
+    23 - Payment adjusted (COB)
+    27 - Expenses incurred after coverage terminated
+    29 - Time limit for filing has expired
+    31 - Patient cannot be identified
+    32 - Our records indicate patient is not eligible
+    35 - Lifetime benefit maximum reached
+    39 - Services denied at time of pre-certification
+    45 - Charges exceed fee schedule
+    50 - Non-covered service (excluded by plan)
+    96 - Non-covered charge
+    97 - Benefit for this service included in payment for another
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EOB vs ERA:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EOB (Explanation of Benefits):
+    - Sent to MEMBER/PATIENT
+    - Paper or portal access
+    - Summarizes claim adjudication
+
+    ERA (Electronic Remittance Advice / 835):
+    - Sent to PROVIDER
+    - Electronic format
+    - Used for posting payments
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract EOB data for claims reconciliation
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - eob_processing
+  - claims_reconciliation
+  - patient_responsibility_calculation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 12
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 240
+    max_cost_per_run_usd: 3.00
+
+  integration:
+    a2a_enabled: true

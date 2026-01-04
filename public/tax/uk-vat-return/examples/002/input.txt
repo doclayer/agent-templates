@@ -1,0 +1,111 @@
+VAT RETURN SUMMARY
+FLAT RATE SCHEME
+
+HM Revenue & Customs
+Making Tax Digital for VAT
+
+================================================================================
+                         BUSINESS INFORMATION
+================================================================================
+
+Business Name: FREELANCE DESIGN STUDIO
+Trading As: Sarah Mitchell Design
+VAT Registration Number: GB 123456789
+Business Address:
+  15 High Street
+  Bristol BS1 4QA
+  United Kingdom
+
+Contact: sarah@mitchelldesign.co.uk
+
+================================================================================
+                         RETURN PERIOD
+================================================================================
+
+Return Period: 1 July 2024 to 30 September 2024
+Period Key: 24A2
+Filing Frequency: Quarterly
+
+Submission Date: 3 November 2024
+Submission ID: HMRC-VAT-2024-FRS-456123
+MTD Compliant: Yes
+
+================================================================================
+                         VAT SCHEME DETAILS
+================================================================================
+
+VAT Scheme: Flat Rate Scheme
+Accounting Basis: Cash
+Flat Rate Percentage: 14.5% (Computer and IT consultancy)
+First Year Discount: Yes (1% discount applied)
+Effective Rate: 13.5%
+Limited Cost Trader: No
+
+================================================================================
+                           VAT RETURN BOXES
+================================================================================
+
+Box 1 - VAT due on sales and other outputs:              GBP 4,455.00
+        (Calculated: GBP 33,000 gross x 13.5%)
+
+Box 2 - VAT due on acquisitions from other
+        EC Member States:                                 GBP 0.00
+
+Box 3 - Total VAT due (Box 1 + Box 2):                   GBP 4,455.00
+
+Box 4 - VAT reclaimed on purchases and
+        other inputs:                                     GBP 380.00
+        (Capital asset: New computer GBP 2,280 incl VAT)
+
+Box 5 - Net VAT to pay to HMRC
+        (Box 3 - Box 4):                                  GBP 4,075.00
+
+================================================================================
+
+Box 6 - Total value of sales and all other
+        outputs excluding any VAT:                        GBP 27,500.00
+        (GBP 33,000 gross / 1.2 = GBP 27,500 net)
+
+Box 7 - Total value of purchases and all other
+        inputs excluding any VAT:                         GBP 5,200.00
+
+Box 8 - Total value of all supplies of goods
+        and related costs to EC Member States:            GBP 0.00
+
+Box 9 - Total value of all acquisitions of goods
+        from EC Member States:                            GBP 0.00
+
+================================================================================
+                         PAYMENT INFORMATION
+================================================================================
+
+Amount Due to HMRC:          GBP 4,075.00
+Payment Due Date:            7 November 2024
+Payment Status:              Paid
+Payment Date:                5 November 2024
+Payment Method:              Faster Payment (Bank Transfer)
+Payment Reference:           123456789Q24A2
+
+================================================================================
+                         ADJUSTMENTS
+================================================================================
+
+Error Correction from Previous Period (Q1 2024):
+Type: Error correction
+Description: Under-declared output VAT in previous quarter
+Amount: GBP 125.00 (included in Box 1)
+Original Period: April - June 2024
+
+================================================================================
+                         NOTES
+================================================================================
+
+Flat Rate Scheme Notes:
+- Gross turnover for quarter: GBP 33,000.00
+- First year discount of 1% applied (business registered 15 March 2024)
+- Cannot reclaim input VAT except on capital assets over GBP 2,000 incl VAT
+- Capital asset purchased: MacBook Pro GBP 2,280 (VAT GBP 380 reclaimed)
+
+This return has been submitted digitally via MTD-compatible software.
+
+HMRC VAT Helpline: 0300 200 3700

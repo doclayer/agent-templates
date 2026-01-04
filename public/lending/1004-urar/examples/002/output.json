@@ -1,0 +1,303 @@
+{
+  "document_type": "1004_urar",
+  "appraisal_info": {
+    "file_number": "PCM-2024-REFI-0892",
+    "appraiser_file_number": "2024-APR-01456",
+    "effective_date": "2024-10-05",
+    "report_date": "2024-10-08"
+  },
+  "subject_property": {
+    "address": {
+      "street": "3421 Mountain View Terrace",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80205",
+      "county": "Denver"
+    },
+    "legal_description": "Lot 8, Block 2, Highland Park Addition",
+    "assessor_parcel": "02-056-78-001",
+    "tax_year": "2023",
+    "real_estate_taxes": "4250.00",
+    "neighborhood_name": "Highland",
+    "map_reference": "02-056",
+    "census_tract": "0035.01"
+  },
+  "borrower_lender": {
+    "borrower": "Jennifer Lynn Martinez",
+    "owner_of_public_record": "Jennifer Lynn Martinez",
+    "lender_client": "Mountain West Credit Union",
+    "lender_address": "1500 17th Street, Suite 200, Denver, CO 80202"
+  },
+  "assignment_info": {
+    "property_rights_appraised": "fee_simple",
+    "assignment_type": "refinance",
+    "is_subject_to": "",
+    "contract_price": "",
+    "contract_date": "",
+    "seller_concessions": ""
+  },
+  "prior_sale_history": {
+    "sale_date": "2021-04-15",
+    "sale_price": "385000.00",
+    "transaction_type": "Arms length"
+  },
+  "neighborhood": {
+    "location": "urban",
+    "built_up": "over_75",
+    "growth": "rapid",
+    "property_values": "increasing",
+    "demand_supply": "shortage",
+    "marketing_time": "under_3_months",
+    "one_unit_housing_trends": {
+      "price_low": "450000.00",
+      "price_high": "850000.00",
+      "price_predominant": "550000.00 - 700000.00",
+      "age_low": "85",
+      "age_high": "130",
+      "age_predominant": "100 - 115"
+    },
+    "present_land_use": {
+      "one_unit": "70",
+      "two_four_unit": "15",
+      "multi_family": "5",
+      "commercial": "8",
+      "other": "2"
+    },
+    "neighborhood_boundaries": "North: 38th Avenue; South: 32nd Avenue; East: Zuni Street; West: Federal Boulevard",
+    "neighborhood_description": "Highland is a highly desirable urban neighborhood featuring a mix of renovated Victorian-era homes and modern infill construction. The area has experienced significant appreciation due to walkability, proximity to downtown Denver, and quality restaurants/retail."
+  },
+  "site": {
+    "dimensions": "50 x 125",
+    "area_sq_ft": "6250",
+    "area_acres": "0.14",
+    "shape": "Rectangular",
+    "view": "Residential, Mountain (Partial)",
+    "zoning": "U-SU-B1",
+    "zoning_description": "Urban Single-Unit B1",
+    "zoning_compliance": "legal",
+    "highest_best_use": "present_use",
+    "utilities": {
+      "electricity": "public",
+      "gas": "public",
+      "water": "public",
+      "sewer": "public"
+    },
+    "off_site_improvements": {
+      "street": "public",
+      "surface": "asphalt",
+      "alley": "public"
+    },
+    "fema_flood": {
+      "zone": "X",
+      "panel_number": "08031C0447G",
+      "map_date": "2020-12-17"
+    }
+  },
+  "improvements": {
+    "general": {
+      "units": "1",
+      "stories": "2",
+      "type": "detached",
+      "design_style": "Victorian/Queen Anne",
+      "existing_proposed": "existing",
+      "age_years": "119",
+      "effective_age": "25"
+    },
+    "foundation": {
+      "type": "partial_basement",
+      "basement_sqft": "650",
+      "basement_finished": "650",
+      "basement_ceiling": "",
+      "sump_pump": true,
+      "dampness": false,
+      "settlement": false,
+      "infestation": false
+    },
+    "exterior": {
+      "walls": "Wood Clapboard (Restored)",
+      "roof_surface": "Architectural Shingles",
+      "gutters": "Copper",
+      "windows": "Wood Double-Hung (Restored/Replica)",
+      "screens": true,
+      "storm_sash": false,
+      "manufactured_house": false
+    },
+    "interior": {
+      "floors": "Refinished Hardwood/Tile",
+      "walls": "Plaster (Restored)",
+      "trim_finish": "Original Wood Trim (Restored)",
+      "bath_floor": "Tile",
+      "bath_wainscot": "Subway Tile"
+    },
+    "heating_cooling": {
+      "fuel": "gas",
+      "type": "boiler_radiators",
+      "central_ac": true,
+      "ac_type": "mini_split"
+    },
+    "amenities": {
+      "fireplace_count": "2",
+      "patio_deck": "Rear Deck, Front Porch (Covered)",
+      "pool": false,
+      "fence": "Ornamental Iron (Front), Wood Privacy (Rear)"
+    },
+    "car_storage": {
+      "type": "garage",
+      "count": "2",
+      "attached_detached": "detached"
+    },
+    "recent_updates": [
+      "Complete kitchen renovation with custom cabinetry (2019)",
+      "Master bathroom addition on second floor (2019)",
+      "HVAC upgrade - high-efficiency boiler, mini-splits (2019)",
+      "Electrical panel upgrade to 200 amp (2019)",
+      "Plumbing updates throughout (2019)",
+      "Restored original hardwood floors (2019)",
+      "New roof (2020)"
+    ],
+    "room_count": {
+      "above_grade": {
+        "total_rooms": "7",
+        "bedrooms": "3",
+        "bathrooms": "2",
+        "half_baths": "0",
+        "gross_living_area": "1875"
+      },
+      "below_grade": {
+        "total_rooms": "0",
+        "bedrooms": "0",
+        "bathrooms": "0",
+        "finished_sqft": "650"
+      }
+    }
+  },
+  "sales_comparison": {
+    "comparable_1": {
+      "address": "3256 Vallejo Street",
+      "proximity": "0.4 miles",
+      "sale_price": "625000.00",
+      "price_per_sqft": "329.11",
+      "data_source": "MLS #23456789",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-09-05",
+      "adjustments": {
+        "sale_concessions": "0",
+        "financing_concessions": "0",
+        "date_of_sale": "0",
+        "location": "0",
+        "site": "+5000",
+        "view": "+10000",
+        "design_style": "0",
+        "quality": "0",
+        "age": "0",
+        "condition": "0",
+        "above_grade_room_count": "+3000",
+        "gross_living_area": "-2500",
+        "basement_finished": "+5000",
+        "functional_utility": "0",
+        "heating_cooling": "+3000",
+        "energy_efficient": "+5000",
+        "garage_carport": "+10000",
+        "porch_patio_deck": "0",
+        "net_adjustment": "+38500",
+        "gross_adjustment": "+43500"
+      },
+      "adjusted_sale_price": "663500.00",
+      "net_adjustment_percent": "6.2",
+      "gross_adjustment_percent": "7.0"
+    },
+    "comparable_2": {
+      "address": "2945 W 34th Avenue",
+      "proximity": "0.6 miles",
+      "sale_price": "590000.00",
+      "price_per_sqft": "322.40",
+      "data_source": "MLS #23456790",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-08-20",
+      "adjustments": {
+        "sale_concessions": "+5000",
+        "financing_concessions": "0",
+        "date_of_sale": "0",
+        "location": "0",
+        "site": "+1500",
+        "view": "+10000",
+        "design_style": "+5000",
+        "quality": "+5000",
+        "age": "0",
+        "condition": "+15000",
+        "above_grade_room_count": "+5000",
+        "gross_living_area": "+4500",
+        "basement_finished": "+7500",
+        "functional_utility": "0",
+        "heating_cooling": "+3000",
+        "energy_efficient": "+5000",
+        "garage_carport": "0",
+        "porch_patio_deck": "+3000",
+        "net_adjustment": "+69500",
+        "gross_adjustment": "+74500"
+      },
+      "adjusted_sale_price": "659500.00",
+      "net_adjustment_percent": "11.8",
+      "gross_adjustment_percent": "12.6"
+    },
+    "comparable_3": {
+      "address": "3512 Osage Street",
+      "proximity": "0.2 miles",
+      "sale_price": "675000.00",
+      "price_per_sqft": "346.15",
+      "data_source": "MLS #23456791",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-07-15",
+      "adjustments": {
+        "sale_concessions": "0",
+        "financing_concessions": "0",
+        "date_of_sale": "+10000",
+        "location": "0",
+        "site": "+10000",
+        "view": "0",
+        "design_style": "0",
+        "quality": "0",
+        "age": "0",
+        "condition": "0",
+        "above_grade_room_count": "0",
+        "gross_living_area": "-7500",
+        "basement_finished": "-1500",
+        "functional_utility": "0",
+        "heating_cooling": "0",
+        "energy_efficient": "0",
+        "garage_carport": "0",
+        "porch_patio_deck": "0",
+        "net_adjustment": "+11000",
+        "gross_adjustment": "+29000"
+      },
+      "adjusted_sale_price": "686000.00",
+      "net_adjustment_percent": "1.6",
+      "gross_adjustment_percent": "4.3"
+    }
+  },
+  "reconciliation": {
+    "indicated_value_sales_comparison": "670000.00",
+    "indicated_value_cost_approach": "655000.00",
+    "indicated_value_income_approach": "",
+    "final_opinion_of_value": "670000.00",
+    "reconciliation_comments": "The Sales Comparison Approach is given greatest weight as it best reflects the behavior of buyers and sellers in this active urban market. Comparable 3 required the smallest adjustments and is most similar to the subject in terms of renovation quality and overall condition. The property has appreciated significantly since the 2021 purchase at $385,000 due to extensive renovations and general market appreciation in the Highland neighborhood."
+  },
+  "appraiser": {
+    "name": "Susan Chen, CG",
+    "company": "Rocky Mountain Appraisal Group",
+    "address": "1700 Broadway, Suite 400, Denver, CO 80202",
+    "phone": "(303) 555-7890",
+    "email": "s.chen@rockymtnappraisal.com",
+    "state_license": "CG40012345",
+    "state": "CO",
+    "expiration": "2025-06-30",
+    "signature_date": "2024-10-08",
+    "supervisory_appraiser": ""
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "comps_within_guidelines": true,
+    "adjustments_supported": true,
+    "value_conclusion_supported": true
+  }
+}

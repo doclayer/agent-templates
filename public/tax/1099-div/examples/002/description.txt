@@ -1,0 +1,1 @@
+Example showing extraction of Form 1099-DIV from multiple dividend sources with foreign tax paid information. Demonstrates handling of investment income from various securities and mutual funds.

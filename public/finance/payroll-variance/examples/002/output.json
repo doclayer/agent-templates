@@ -1,0 +1,108 @@
+{
+  "document_type": "departmental_payroll_variance",
+  "company": "GlobalServ Solutions",
+  "month": "December 2024",
+  "previous_month": "November 2024",
+  "total_payroll": "$900,000",
+  "previous_payroll": "$870,000",
+  "employee_count": "75",
+  "previous_employee_count": "73",
+  "variance_amount": "+$30,000",
+  "variance_percentage": "+3.45%",
+  "variance_severity": "OK",
+  "departments": ["Engineering", "Product", "Sales", "Marketing", "Operations", "Finance", "HR"],
+  "department_details": [
+    {
+      "name": "Engineering",
+      "current": "$245,000",
+      "previous": "$210,000",
+      "variance": "+$35,000",
+      "variance_pct": "+16.67%",
+      "status": "WARNING",
+      "headcount_current": 21,
+      "headcount_previous": 18,
+      "reason": "3 new senior software engineers hired ($15,000/mo each) + year-end bonus accrual"
+    },
+    {
+      "name": "Sales",
+      "current": "$185,000",
+      "previous": "$205,000",
+      "variance": "-$20,000",
+      "variance_pct": "-9.76%",
+      "status": "WARNING",
+      "headcount_current": 13,
+      "headcount_previous": 15,
+      "reason": "2 sales reps departed, lower seasonal commissions, offset by one promotion"
+    },
+    {
+      "name": "Product",
+      "current": "$125,000",
+      "previous": "$120,000",
+      "variance": "+$5,000",
+      "variance_pct": "+4.17%",
+      "status": "OK",
+      "headcount_current": 10,
+      "headcount_previous": 10,
+      "reason": "3% cost of living adjustment"
+    },
+    {
+      "name": "Marketing",
+      "current": "$95,000",
+      "previous": "$92,000",
+      "variance": "+$3,000",
+      "variance_pct": "+3.26%",
+      "status": "OK",
+      "headcount_current": 8,
+      "headcount_previous": 8,
+      "reason": "Merit increase and contractor conversion to FTE"
+    },
+    {
+      "name": "Operations",
+      "current": "$110,000",
+      "previous": "$108,000",
+      "variance": "+$2,000",
+      "variance_pct": "+1.85%",
+      "status": "OK",
+      "headcount_current": 12,
+      "headcount_previous": 12,
+      "reason": "Standard annual increment"
+    },
+    {
+      "name": "Finance",
+      "current": "$85,000",
+      "previous": "$82,000",
+      "variance": "+$3,000",
+      "variance_pct": "+3.66%",
+      "status": "OK",
+      "headcount_current": 7,
+      "headcount_previous": 7,
+      "reason": "Year-end audit overtime"
+    },
+    {
+      "name": "HR",
+      "current": "$55,000",
+      "previous": "$53,000",
+      "variance": "+$2,000",
+      "variance_pct": "+3.77%",
+      "status": "OK",
+      "headcount_current": 5,
+      "headcount_previous": 5,
+      "reason": "Benefits administration bonus"
+    }
+  ],
+  "engineering_current": "$245,000",
+  "engineering_previous": "$210,000",
+  "engineering_variance": "+$35,000 (+16.67%)",
+  "engineering_reason": "3 new senior software engineers hired",
+  "sales_current": "$185,000",
+  "sales_previous": "$205,000",
+  "sales_variance": "-$20,000 (-9.76%)",
+  "sales_reason": "2 sales reps departed, lower seasonal commissions",
+  "new_hires": "3 employees",
+  "terminations": "2 employees",
+  "flagged_variances": [
+    "Engineering: +16.67% (WARNING) - exceeds 15% threshold",
+    "Sales: -9.76% (WARNING) - negative variance approaching 10%"
+  ],
+  "analysis_date": "2025-01-05"
+}

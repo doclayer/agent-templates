@@ -1,0 +1,237 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.payroll-variance
+  displayName: Payroll Variance Report
+  version: 1.0.0
+  description: 'Payroll Variance Report: Highlight >10% month-over-month changes in payroll CSV.'
+  tags:
+  - finance
+  - financial
+  - reporting
+  - payroll-variance
+  - accounting
+  category: finance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Analyze payroll data and identify significant month-over-month variances.
+
+    ===============================================================================
+    DOCUMENT TYPES SUPPORTED
+    ===============================================================================
+
+    This template processes the following payroll documents:
+    - Payroll summary reports (CSV, PDF)
+    - Month-over-month comparison reports
+    - Department-level payroll breakdowns
+    - Payroll register exports
+    - Labor cost analysis reports
+    - Headcount and compensation summaries
+
+    ===============================================================================
+    KEY FIELDS TO EXTRACT
+    ===============================================================================
+
+    Period Information:
+    - Current period (month/year)
+    - Previous period (month/year)
+    - Pay frequency (weekly, bi-weekly, semi-monthly, monthly)
+
+    Summary Metrics:
+    - Total payroll amount (current and previous)
+    - Total employee count (current and previous)
+    - Average salary per employee
+    - Total variance amount
+    - Variance percentage
+
+    Department-Level Data:
+    - Department name
+    - Current period payroll
+    - Previous period payroll
+    - Variance amount and percentage
+    - Headcount changes
+
+    Variance Drivers:
+    - New hires (count and cost impact)
+    - Terminations (count and cost impact)
+    - Salary adjustments/raises
+    - Overtime changes
+    - Bonus payments
+    - Commission variations
+
+    ===============================================================================
+    VARIANCE THRESHOLDS
+    ===============================================================================
+
+    Flag the following as significant variances:
+    - Total payroll change > 10% month-over-month
+    - Department variance > 15%
+    - Individual category change > 20%
+    - Any negative variance (decrease) > 5%
+
+    Severity Levels:
+    - INFO: Variance 5-10%
+    - WARNING: Variance 10-20%
+    - ALERT: Variance > 20%
+
+    ===============================================================================
+    CALCULATIONS
+    ===============================================================================
+
+    Variance Amount = Current Period - Previous Period
+    Variance % = ((Current - Previous) / Previous) x 100
+    Average Salary = Total Payroll / Employee Count
+    Per-Employee Change = Current Avg - Previous Avg
+
+    ===============================================================================
+    OUTPUT FORMATTING
+    ===============================================================================
+
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Currency: Symbol with comma separators ($125,000.00)
+    - Percentages: Include % symbol and +/- sign (+13.6%, -5.2%)
+    - Counts: Integer format (25 employees)
+    - Period: Month Year format (January 2025)
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (payroll_summary, payroll_variance_report, labor_analysis)
+    - month/period is REQUIRED (current period identifier)
+    - total_payroll is REQUIRED with currency symbol
+    - employee_count is REQUIRED (integer count)
+    - previous_month is REQUIRED for variance calculation
+    - previous_payroll is REQUIRED for variance calculation
+    - variance_amount is REQUIRED with +/- sign and currency
+    - variance_percentage is REQUIRED with +/- sign and % symbol
+    - Flag variances > 10% as significant
+    - All monetary values must include currency symbol
+    - All percentages must include +/- sign and % symbol
+    - Headcount changes should include reason when available
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from payroll documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'PAYROLL SUMMARY January 2024: Total payroll: $125,000. Employee count: 25. Average salary: $5,000. December
+        2023: Total payroll: $110,000. Employee count: 22. Variance: +$15,000 (+13.6%). New hires: 3 employees. Salary increases:
+        2 employees (+5% each).'
+      output:
+        month: January 2024
+        total_payroll: $125,000
+        employee_count: '25'
+        average_salary: $5,000
+        previous_month: December 2023
+        previous_payroll: $110,000
+        previous_employee_count: '22'
+        variance_amount: +$15,000
+        variance_percentage: +13.6%
+        new_hires: 3 employees
+        salary_increases: 2 employees (+5% each)
+        document_type: payroll_summary
+    - input: 'PAYROLL VARIANCE REPORT: Department: Engineering. Current month: $75,000. Previous month: $65,000. Variance:
+        +$10,000 (+15.4%). Reason: 2 new senior engineers hired. Department: Sales. Current month: $45,000. Previous month:
+        $50,000. Variance: -$5,000 (-10.0%). Reason: 1 sales rep left.'
+      output:
+        departments:
+        - Engineering
+        - Sales
+        engineering_current: $75,000
+        engineering_previous: $65,000
+        engineering_variance: +$10,000 (+15.4%)
+        engineering_reason: 2 new senior engineers hired
+        sales_current: $45,000
+        sales_previous: $50,000
+        sales_variance: -$5,000 (-10.0%)
+        sales_reason: 1 sales rep left
+        document_type: payroll_variance_report
+  capabilities:
+  - financial_analysis
+  - reporting
+  - document_processing
+  - calculation
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: finance.payroll-variance
+    _original_name: Payroll Variance Report
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.166710'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,28 @@
+[US PASSPORT DATA PAGE IMAGE]
+
+UNITED STATES OF AMERICA
+PASSPORT
+
+Type: P
+Code: USA
+Passport No: 567891234
+
+Surname: ANDERSON
+Given Names: MICHAEL JAMES
+
+Nationality: UNITED STATES
+Date of Birth: 22 JUL 1988
+Sex: M
+Place of Birth: CHICAGO, ILLINOIS, U.S.A.
+
+Date of Issue: 15 MAR 2022
+Date of Expiration: 14 MAR 2032
+
+Authority: United States Department of State
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+MRZ:
+P<USAANDERSON<<MICHAEL<JAMES<<<<<<<<<<<<<<<<<
+5678912347USA8807221M3203140<<<<<<<<<<<<<<02

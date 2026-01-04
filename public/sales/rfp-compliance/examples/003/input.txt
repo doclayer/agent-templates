@@ -1,0 +1,163 @@
+REQUEST FOR PROPOSAL
+
+RFP ID: GSA-FAS-ITC-2025-0047
+Issuer: U.S. General Services Administration
+      Federal Acquisition Service
+      Office of Information Technology Category
+Contracting Officer: Margaret A. Williams
+Due Date: March 28, 2025, 2:00 PM EST
+Contract Type: Indefinite Delivery/Indefinite Quantity (IDIQ)
+Period of Performance: Base Year + Four (4) Option Years
+Estimated Contract Value: $75,000,000 - $150,000,000
+NAICS Code: 541512 - Computer Systems Design Services
+Set-Aside: Total Small Business Set-Aside
+
+PROGRAM TITLE: Secure Cloud Infrastructure Management Platform (SCIMP)
+
+SECTION C: STATEMENT OF WORK
+
+C.1 BACKGROUND
+The General Services Administration requires a comprehensive cloud infrastructure management platform to support multi-cloud operations across AWS, Azure, and Google Cloud Platform for approximately 47 federal agencies.
+
+C.2 MANDATORY REQUIREMENTS
+
+M1. SECURITY CLEARANCE REQUIREMENTS
+All contractor personnel with access to the system shall possess, at minimum, a SECRET security clearance. Key personnel (Program Manager, Chief Architect, Security Lead) shall possess TOP SECRET/SCI clearance with current polygraph within the past 5 years. Contractor shall maintain a Facility Clearance Level (FCL) of SECRET or higher.
+
+M2. FedRAMP AUTHORIZATION
+Solution must hold FedRAMP High Authorization or achieve authorization within 12 months of contract award. Evidence of current authorization status or detailed Authorization Plan required.
+
+M3. SECTION 508 COMPLIANCE
+All deliverables shall comply with Section 508 of the Rehabilitation Act and WCAG 2.1 AA standards. Contractor shall provide Voluntary Product Accessibility Template (VPAT) for all software components.
+
+M4. NIST 800-53 REV 5 COMPLIANCE
+Solution shall implement all controls from NIST SP 800-53 Revision 5 at the HIGH baseline, including enhanced privacy controls per the Privacy Control Catalog.
+
+M5. DATA SOVEREIGNTY
+All federal data shall be stored and processed exclusively within the Continental United States (CONUS). No data shall traverse networks outside U.S. jurisdiction. Contractor shall certify no foreign ownership, control, or influence (FOCI).
+
+M6. SUPPLY CHAIN RISK MANAGEMENT
+Contractor shall maintain a supply chain risk management (SCRM) program compliant with NIST SP 800-161 Rev 1. Software Bill of Materials (SBOM) shall be provided for all components per EO 14028 requirements.
+
+M7. ZERO TRUST ARCHITECTURE
+Solution shall implement Zero Trust Architecture principles per NIST SP 800-207 and OMB M-22-09, including continuous verification, least privilege access, and microsegmentation.
+
+M8. CONTINUOUS AUTHORIZATION
+Solution shall support continuous Authorization to Operate (cATO) processes with automated security control assessment and real-time risk reporting per OMB M-22-01.
+
+M9. IPv6 COMPLIANCE
+All network components shall be IPv6-compliant per OMB M-21-07. Dual-stack IPv4/IPv6 operation required during transition period.
+
+M10. TIC 3.0 COMPLIANCE
+Solution shall comply with Trusted Internet Connection (TIC) 3.0 requirements, supporting CISA TIC Use Cases for cloud environments.
+
+C.3 PREFERRED REQUIREMENTS
+
+P1. ARTIFICIAL INTELLIGENCE OPERATIONS
+AI/ML-powered anomaly detection, predictive scaling, and automated remediation capabilities preferred.
+
+P2. MULTI-CLOUD COST OPTIMIZATION
+Integrated FinOps capabilities with cross-cloud cost allocation, chargeback reporting, and optimization recommendations.
+
+P3. INFRASTRUCTURE AS CODE SUPPORT
+Native support for Terraform, AWS CloudFormation, Azure ARM/Bicep, and Pulumi with policy-as-code enforcement.
+
+P4. CHAOS ENGINEERING INTEGRATION
+Built-in chaos engineering capabilities for resilience testing per GSA's Cloud Smart strategy.
+
+C.4 TECHNICAL REQUIREMENTS
+
+T1. API REQUIREMENTS
+RESTful API with OpenAPI 3.0 specification, OAuth 2.0 / OIDC authentication, and rate limiting. Must support agency-specific API gateways.
+
+T2. INTEGRATION REQUIREMENTS
+Pre-built integrations with ServiceNow (ITSM), Splunk (SIEM), CrowdStrike (EDR), and Tenable (vulnerability management). Custom integration framework required.
+
+T3. IDENTITY FEDERATION
+Support for SAML 2.0, OIDC, and PIV/CAC authentication via Login.gov and agency-specific IdPs.
+
+T4. DATA RETENTION
+Configurable data retention policies supporting National Archives and Records Administration (NARA) requirements. Minimum 7-year audit log retention with immutable storage.
+
+T5. DISASTER RECOVERY
+Recovery Point Objective (RPO) of 4 hours and Recovery Time Objective (RTO) of 8 hours for Tier 1 systems. Geographically dispersed backup sites required.
+
+T6. PERFORMANCE REQUIREMENTS
+Dashboard response time < 2 seconds (p95). API response time < 500ms (p99). Support for 10,000 concurrent users across all agencies.
+
+SECTION L: INSTRUCTIONS TO OFFERORS
+
+L.1 ORAL PRESENTATIONS
+Shortlisted offerors will be required to provide oral presentations including live system demonstrations. Key personnel shall be present and may be questioned.
+
+L.2 SECURITY DOCUMENTATION
+Offerors shall submit:
+- System Security Plan (SSP)
+- Plan of Action and Milestones (POA&M) for any open findings
+- Third-party security assessment reports (within past 12 months)
+- Incident response plan
+- Continuous monitoring strategy
+
+L.3 FACILITY CLEARANCE VERIFICATION
+DD Form 254, "Contract Security Classification Specification" required. Defense Counterintelligence and Security Agency (DCSA) verification of FCL status will be conducted.
+
+L.4 PAST PERFORMANCE
+Provide minimum of three (3) references for contracts of similar scope and complexity executed for federal civilian or DoD agencies within the past five (5) years. Contracts must demonstrate:
+- FedRAMP High or equivalent authorization experience
+- Multi-cloud management at scale (>5,000 resources)
+- Security clearance personnel management
+
+SECTION M: EVALUATION FACTORS
+
+Evaluation factors in descending order of importance:
+1. Technical Approach (30%)
+2. Security and Compliance (25%)
+3. Management Approach (20%)
+4. Past Performance (15%)
+5. Price (10%)
+
+Non-price factors are significantly more important than price.
+
+===
+
+VENDOR CAPABILITY ASSESSMENT
+
+Vendor Name: CloudSecure Federal Solutions, LLC
+Assessment Date: February 15, 2025
+
+SECURITY CLEARANCES:
+- Current FCL: SECRET (verified DCSA)
+- TOP SECRET/SCI Cleared Personnel: 12 (PM cleared, Chief Architect cleared, Security Lead pending upgrade from SECRET)
+- SECRET Cleared Personnel: 47
+- Clearance Status: Security Lead upgrade to TS/SCI submitted, expected completion April 2025
+
+FEDRAMP STATUS:
+- Current Authorization: FedRAMP Moderate (Agency ATO with GSA as sponsor)
+- FedRAMP High Status: In Progress - SAR received, awaiting JAB P-ATO decision (expected Q2 2025)
+- POA&M Items: 7 open findings (3 HIGH, 4 MODERATE), all with remediation plans
+
+CERTIFICATIONS HELD:
+- SOC 2 Type II (current through December 2025)
+- ISO 27001:2022 (current through August 2026)
+- StateRAMP Authorized
+- TX-RAMP Level 2
+
+PRODUCT CAPABILITIES:
+- Multi-cloud support: AWS (native), Azure (native), GCP (via partner integration)
+- Zero Trust: Partial implementation (identity-centric, microsegmentation roadmap Q3 2025)
+- IPv6: Dual-stack supported
+- TIC 3.0: Compliant
+- Section 508/VPAT: VPAT 2.4 available, partial conformance (3 known issues in reporting module)
+- SBOM: CycloneDX format available
+- Infrastructure as Code: Terraform, CloudFormation supported; Pulumi planned Q4 2025; Azure Bicep not currently supported
+
+INTEGRATION STATUS:
+- ServiceNow: Native integration
+- Splunk: Native integration
+- CrowdStrike: Native integration
+- Tenable: API integration available
+
+PERFORMANCE METRICS (CURRENT PLATFORM):
+- Dashboard response: 1.8s (p95)
+- API response: 420ms (p99)
+- Concurrent user support: 7,500 (scale testing for 10,000 planned Q2 2025)

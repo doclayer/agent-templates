@@ -1,0 +1,394 @@
+================================================================================
+                    MORGAN STANLEY WEALTH MANAGEMENT
+                  QUARTERLY PORTFOLIO REVIEW
+================================================================================
+
+CLIENT: THE HARRISON FAMILY TRUST
+Account Number: MS-WM-2024-4521
+Report Period: Q3 2024 (July 1 - September 30, 2024)
+Report Date: October 10, 2024
+
+Primary Contact: William J. Harrison
+Co-Trustee: Elizabeth A. Harrison
+Trust Established: March 15, 2010
+
+Financial Advisor: David Chen, CIMA, CFP
+Wealth Management Team: Private Wealth Management - Chicago
+Phone: (312) 555-7890
+Email: david.chen@morganstanley.com
+
+================================================================================
+                         PORTFOLIO OVERVIEW
+================================================================================
+
+Investment Objective: Capital Preservation with Moderate Growth
+Risk Tolerance: Moderate
+Time Horizon: 15+ Years (Multi-generational)
+Investment Strategy: Global Balanced - Conservative Growth
+Primary Benchmark: 50% MSCI World / 50% Bloomberg Global Aggregate
+Base Currency: USD
+
+Portfolio Inception: March 15, 2010
+
+================================================================================
+                        ACCOUNT SUMMARY
+================================================================================
+
+Market Value as of July 1, 2024:                     $8,456,780
+  Contributions:                                              $0
+  Withdrawals:                                         ($125,000)
+    - Quarterly distribution to beneficiaries
+  Investment Income (Reinvested):                       $78,450
+  Market Appreciation:                                 $389,770
+
+Market Value as of September 30, 2024:               $8,800,000
+
+Net Asset Value Change:                               +$343,220
+Percentage Change (Q3):                                   +4.06%
+
+Cash Available for Distribution:                       $245,000
+Estimated Annual Income:                               $312,500
+
+================================================================================
+                      PERFORMANCE SUMMARY
+================================================================================
+
+QUARTERLY PERFORMANCE (Q3 2024)
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Relative
+                              (Net)        Return       Performance
+--------------------------------------------------------------------------------
+July 2024                      +1.25%       +1.05%        +0.20%
+August 2024                    +1.15%       +1.28%        -0.13%
+September 2024                 +1.62%       +1.45%        +0.17%
+Q3 Total                       +4.06%       +3.82%        +0.24%
+
+CUMULATIVE PERFORMANCE
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Relative
+                              (Net)        Return       Performance
+--------------------------------------------------------------------------------
+Year-to-Date (2024)            +9.85%       +8.92%        +0.93%
+1 Year                        +12.45%      +11.56%        +0.89%
+3 Year (Annualized)            +7.85%       +7.12%        +0.73%
+5 Year (Annualized)            +8.92%       +8.15%        +0.77%
+10 Year (Annualized)           +7.25%       +6.78%        +0.47%
+Since Inception (Ann.)         +7.45%       +6.92%        +0.53%
+
+CALENDAR YEAR RETURNS
+--------------------------------------------------------------------------------
+Year        Portfolio (Net)    Benchmark    Relative
+--------------------------------------------------------------------------------
+2023            +12.85%          +11.92%       +0.93%
+2022             -8.45%           -9.23%       +0.78%
+2021            +11.25%          +10.45%       +0.80%
+2020             +8.92%           +8.12%       +0.80%
+2019            +14.56%          +13.78%       +0.78%
+
+================================================================================
+                        RISK ANALYSIS
+================================================================================
+
+VOLATILITY METRICS (3-Year)
+--------------------------------------------------------------------------------
+Portfolio Standard Deviation:                            8.45%
+Benchmark Standard Deviation:                            9.12%
+Downside Deviation:                                      5.67%
+Tracking Error:                                          1.85%
+
+RISK-ADJUSTED PERFORMANCE
+--------------------------------------------------------------------------------
+Sharpe Ratio:                                            0.93
+Sortino Ratio:                                           1.38
+Information Ratio:                                       0.39
+
+DRAWDOWN ANALYSIS
+--------------------------------------------------------------------------------
+Maximum Drawdown (Since Inception):                    -12.85%
+Maximum Drawdown Period:                        Feb 2020 - Mar 2020
+Recovery Time:                                         8 months
+Current Drawdown:                                       -2.15%
+
+Beta (vs Benchmark):                                     0.92
+R-Squared:                                               0.89
+95% VaR (Monthly):                                      -2.85%
+
+================================================================================
+                       ASSET ALLOCATION
+================================================================================
+
+CURRENT ALLOCATION VS. POLICY TARGETS
+--------------------------------------------------------------------------------
+Asset Class              Current $      Current %   Target %   Variance
+--------------------------------------------------------------------------------
+US Large Cap Equity     $2,200,000        25.0%      25.0%       0.0%
+US Small/Mid Cap         $616,000          7.0%       5.0%      +2.0%
+International Developed $1,408,000        16.0%      15.0%      +1.0%
+Emerging Markets         $352,000          4.0%       5.0%      -1.0%
+Total Equities          $4,576,000        52.0%      50.0%      +2.0%
+
+US Investment Grade     $1,760,000        20.0%      22.0%      -2.0%
+US High Yield            $264,000          3.0%       3.0%       0.0%
+International Bonds      $528,000          6.0%       5.0%      +1.0%
+Municipal Bonds          $616,000          7.0%       8.0%      -1.0%
+Total Fixed Income      $3,168,000        36.0%      38.0%      -2.0%
+
+Real Assets (REITs)      $440,000          5.0%       5.0%       0.0%
+Alternatives (Hedge)     $352,000          4.0%       4.0%       0.0%
+Cash & Equivalents       $264,000          3.0%       3.0%       0.0%
+Total Other Assets      $1,056,000        12.0%      12.0%       0.0%
+
+TOTAL PORTFOLIO         $8,800,000       100.0%     100.0%
+
+GEOGRAPHIC ALLOCATION
+--------------------------------------------------------------------------------
+Region                       Value           %
+--------------------------------------------------------------------------------
+United States              $6,072,000       69.0%
+Europe                     $1,144,000       13.0%
+Asia Pacific                 $792,000        9.0%
+Emerging Markets             $440,000        5.0%
+Other                        $352,000        4.0%
+TOTAL                      $8,800,000      100.0%
+
+================================================================================
+                          TOP HOLDINGS
+================================================================================
+
+TOP 15 POSITIONS
+--------------------------------------------------------------------------------
+#  | Name                           | Type       | Value      | % Port | Gain/Loss
+---|--------------------------------|------------|------------|--------|----------
+1  | Vanguard Total Stock Mkt ETF   | ETF        | $880,000   | 10.0%  | +$125,000
+2  | iShares Core S&P 500 ETF       | ETF        | $704,000   | 8.0%   | +$98,500
+3  | Vanguard Total Intl Stock ETF  | ETF        | $616,000   | 7.0%   | +$45,200
+4  | iShares Core US Aggregate Bond | ETF        | $528,000   | 6.0%   | -$12,500
+5  | Pimco Total Return Fund        | MF         | $440,000   | 5.0%   | +$8,900
+6  | Vanguard REIT Index Fund       | MF         | $352,000   | 4.0%   | +$28,400
+7  | Apple Inc.                     | Stock      | $264,000   | 3.0%   | +$89,500
+8  | Microsoft Corporation          | Stock      | $246,400   | 2.8%   | +$78,200
+9  | Vanguard Emerging Mkts ETF     | ETF        | $220,000   | 2.5%   | -$8,900
+10 | iShares iBoxx IG Corp Bond     | ETF        | $220,000   | 2.5%   | +$5,600
+11 | Blackstone Alternative Alpha   | Alt. Fund  | $176,000   | 2.0%   | +$12,300
+12 | CA Muni Bond Fund              | MF         | $176,000   | 2.0%   | +$4,500
+13 | Johnson & Johnson              | Stock      | $158,400   | 1.8%   | +$22,100
+14 | JPMorgan Chase & Co.           | Stock      | $149,600   | 1.7%   | +$35,800
+15 | Berkshire Hathaway B           | Stock      | $140,800   | 1.6%   | +$28,900
+
+INDIVIDUAL STOCK HOLDINGS (18% of portfolio)
+--------------------------------------------------------------------------------
+Symbol | Name                    | Shares  | Price    | Value    | Cost Basis
+-------|-------------------------|---------|----------|----------|------------
+AAPL   | Apple Inc.             | 1,150   | $229.57  | $264,000 | $174,500
+MSFT   | Microsoft Corporation  | 580     | $424.83  | $246,400 | $168,200
+JNJ    | Johnson & Johnson      | 975     | $162.46  | $158,400 | $136,300
+JPM    | JPMorgan Chase & Co.   | 680     | $220.00  | $149,600 | $113,800
+BRK.B  | Berkshire Hathaway B   | 320     | $440.00  | $140,800 | $111,900
+UNH    | UnitedHealth Group     | 200     | $580.00  | $116,000 | $95,600
+PG     | Procter & Gamble       | 600     | $175.33  | $105,200 | $89,400
+V      | Visa Inc.              | 350     | $280.00  | $98,000  | $78,500
+HD     | Home Depot Inc.        | 225     | $400.00  | $90,000  | $72,800
+XOM    | Exxon Mobil Corp       | 600     | $118.00  | $70,800  | $52,400
+
+================================================================================
+                    FIXED INCOME SUMMARY
+================================================================================
+
+PORTFOLIO FIXED INCOME CHARACTERISTICS
+--------------------------------------------------------------------------------
+Effective Duration:                                     5.2 years
+Modified Duration:                                      4.9 years
+Average Credit Quality:                                 A
+Yield to Maturity:                                      4.65%
+Current Yield:                                          4.15%
+Average Maturity:                                       6.8 years
+
+CREDIT QUALITY BREAKDOWN
+--------------------------------------------------------------------------------
+Rating                     %
+--------------------------------------------------------------------------------
+AAA/Govt                 32%
+AA                       18%
+A                        28%
+BBB                      17%
+Below Investment Grade    5%
+TOTAL                   100%
+
+TAX-EXEMPT INCOME
+--------------------------------------------------------------------------------
+Municipal Bond Holdings:                    $616,000 (7.0% of portfolio)
+Tax-Equivalent Yield:                       6.45% (assuming 37% bracket)
+State: California-specific munis            $440,000
+
+================================================================================
+                      INCOME ANALYSIS
+================================================================================
+
+ESTIMATED ANNUAL INCOME
+--------------------------------------------------------------------------------
+Source                          Amount        Yield
+--------------------------------------------------------------------------------
+Equity Dividends               $89,500        1.96%
+Bond Interest                 $147,500        4.66%
+REIT Distributions             $22,000        5.00%
+Alternative Fund Dist.         $14,000        3.98%
+Money Market Interest           $9,500        3.59%
+Municipal Interest (Tax-Free)  $30,000        4.87%
+TOTAL INCOME                  $312,500        3.55%
+
+After-Tax Equivalent Yield:                   4.85%
+
+QUARTERLY DISTRIBUTION SCHEDULE
+--------------------------------------------------------------------------------
+Q1 Distribution (March):                    $125,000
+Q2 Distribution (June):                     $125,000
+Q3 Distribution (September):                $125,000
+Q4 Distribution (December):                 $125,000
+Annual Total:                               $500,000
+
+Note: Distributions exceed income by $187,500; excess from capital
+
+================================================================================
+                    TRANSACTION SUMMARY (Q3 2024)
+================================================================================
+
+PURCHASES
+--------------------------------------------------------------------------------
+Date       | Security                   | Type  | Amount    | Rationale
+-----------|----------------------------|-------|-----------|------------------
+07/15/2024 | Blackstone Alt Alpha       | Buy   | $50,000   | Alternatives rebal
+08/01/2024 | iShares Core S&P 500       | Buy   | $75,000   | Quarterly invest
+08/20/2024 | CA Muni Bond Fund          | Buy   | $45,000   | Tax-efficient inc.
+09/10/2024 | Vanguard Total Intl        | Buy   | $35,000   | Intl equity rebal
+
+SALES
+--------------------------------------------------------------------------------
+Date       | Security                   | Type  | Amount    | Gain/Loss
+-----------|----------------------------|-------|-----------|------------------
+07/22/2024 | Intel Corporation          | Sell  | $45,000   | -$12,500 (LT)
+08/15/2024 | 3M Company                 | Sell  | $38,000   | +$4,200 (LT)
+09/05/2024 | Bond fund redemption       | Sell  | $125,000  | For distribution
+
+REALIZED GAINS/LOSSES (YTD)
+--------------------------------------------------------------------------------
+Short-Term Capital Gains:                   $15,200
+Short-Term Capital Losses:                  ($8,900)
+Long-Term Capital Gains:                    $125,600
+Long-Term Capital Losses:                   ($18,400)
+Net Realized Gain (YTD):                    $113,500
+
+================================================================================
+                      FEES & EXPENSES
+================================================================================
+
+ADVISORY FEE STRUCTURE (Tiered)
+--------------------------------------------------------------------------------
+First $3 million:                           0.85%
+Next $5 million:                            0.65%
+Over $8 million:                            0.50%
+
+Blended Advisory Fee Rate:                  0.68%
+
+QUARTERLY FEE SUMMARY
+--------------------------------------------------------------------------------
+Advisory Fee (Q3):                          $14,960
+Underlying Fund Expenses (est.):             $4,400
+Trading Costs:                                 $450
+Custodial Fees:                                $250
+Total Quarterly Costs:                      $20,060
+
+Annual Fee Impact (estimated):               0.91%
+
+================================================================================
+                   ADVISOR RECOMMENDATIONS
+================================================================================
+
+PORTFOLIO OBSERVATIONS:
+
+1. EQUITY OVERWEIGHT: The portfolio is currently 2% overweight equities
+   relative to target. Given strong market performance YTD, consider
+   rebalancing to target allocation during Q4.
+
+2. FIXED INCOME DURATION: Current duration of 5.2 years is appropriate
+   given expectations for Fed rate cuts in 2025. Consider maintaining
+   current positioning.
+
+3. MUNICIPAL BONDS: Tax-advantaged municipal holdings provide strong
+   after-tax yield. Recommend maintaining or slightly increasing allocation
+   given your tax bracket.
+
+4. SMALL CAP OVERWEIGHT: Small cap allocation at 7% vs 5% target. These
+   positions have performed well; recommend taking some profits.
+
+RECOMMENDED ACTIONS:
+
+- Trim US Small/Mid Cap by $176,000 (2% of portfolio)
+- Add to Emerging Markets by $88,000 (1% of portfolio)
+- Add to US Investment Grade bonds by $88,000 (1% of portfolio)
+- Total recommended rebalancing: ~$352,000 in trades
+
+TAX CONSIDERATIONS:
+
+- Estimated 2024 capital gains distribution: $113,500
+- Consider tax-loss harvesting in Intel replacement position
+- Municipal bonds generating $30,000 tax-free income annually
+
+================================================================================
+                     COMPLIANCE & RESTRICTIONS
+================================================================================
+
+INVESTMENT POLICY COMPLIANCE: IN COMPLIANCE
+
+Policy Guidelines Status:
+--------------------------------------------------------------------------------
+Guideline                           Current    Policy Limit    Status
+--------------------------------------------------------------------------------
+Single Stock Position                 3.0%     5.0% max        OK
+Equity Allocation                    52.0%     40-60%          OK
+Fixed Income Allocation              36.0%     30-50%          OK
+Cash Minimum                          3.0%     2.0% min        OK
+High Yield Bonds                      3.0%     5.0% max        OK
+International Equity                 20.0%     25% max         OK
+Alternatives                          4.0%     10% max         OK
+
+RESTRICTED SECURITIES: None
+SOCIALLY RESPONSIBLE EXCLUSIONS:
+- Tobacco manufacturers
+- Firearms manufacturers
+- Private prisons
+
+================================================================================
+                      ESG CONSIDERATIONS
+================================================================================
+
+Portfolio ESG Metrics:
+--------------------------------------------------------------------------------
+Overall ESG Score:                          68/100 (Above Average)
+Environmental Score:                        65/100
+Social Score:                               70/100
+Governance Score:                           69/100
+
+Carbon Intensity:                           145 tCO2e/$M invested
+(vs Benchmark: 168 tCO2e/$M)
+
+Sustainability Notes:
+- Portfolio carbon intensity 14% below benchmark
+- 8 holdings rated "ESG Leaders" by MSCI
+- 2 holdings on ESG watchlist (monitoring)
+
+================================================================================
+
+NEXT STEPS & UPCOMING EVENTS:
+
+1. Annual Portfolio Review Meeting - Scheduled November 15, 2024
+2. Tax Planning Session - December 2024
+3. Trust Document Review - Due Q1 2025
+4. Q4 Distribution - December 15, 2024
+
+================================================================================
+Prepared by: David Chen, CIMA, CFP
+Morgan Stanley Wealth Management
+Private Wealth Management - Chicago
+
+IMPORTANT: Past performance is not indicative of future results.
+================================================================================

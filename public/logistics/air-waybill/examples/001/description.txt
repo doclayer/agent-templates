@@ -1,0 +1,1 @@
+Master Air Waybill for electronics shipment from Hong Kong to Los Angeles via Emirates Airlines. Demonstrates standard AWB structure with cargo details, weight calculations, charges breakdown, and handling requirements for fragile goods.

@@ -1,0 +1,379 @@
+ASSET PURCHASE AGREEMENT
+(CARVE-OUT TRANSACTION WITH DISPUTED LIABILITIES)
+
+This Asset Purchase Agreement ("Agreement") is made as of December 1, 2025, by and among:
+
+SELLER:
+DIVERSIFIED INDUSTRIAL HOLDINGS, INC., a Delaware corporation ("Parent")
+and
+PRECISION MANUFACTURING DIVISION LLC, a wholly-owned subsidiary of Parent ("Division")
+(Parent and Division, collectively, "Sellers")
+
+BUYER:
+STRATEGIC MANUFACTURING PARTNERS LP, a Delaware limited partnership ("Buyer")
+
+RECITALS
+
+A. Parent operates multiple industrial manufacturing businesses through various subsidiaries, including the Division.
+
+B. Division operates a precision manufacturing business (the "Business") at facilities in Detroit, Michigan and Monterrey, Mexico.
+
+C. Parent has determined to divest the Business through a sale of substantially all of the assets of the Division.
+
+D. Certain liabilities associated with the Business are disputed or contingent, including pending product liability litigation and environmental remediation obligations, which the parties have agreed to address as set forth herein.
+
+E. The transaction is being conducted pursuant to a court-supervised process under Section 363 of the Bankruptcy Code (Case No. 25-12345, U.S. Bankruptcy Court for the District of Delaware), as Parent is a debtor in a pending Chapter 11 proceeding.
+
+AGREEMENT
+
+ARTICLE 1: DEFINITIONS
+
+1.1 "Acquired Assets" has the meaning set forth in Section 2.1.
+
+1.2 "Assumed Liabilities" has the meaning set forth in Section 2.3.
+
+1.3 "Business" means the precision manufacturing business operated by Division, including the design, manufacture, and sale of precision-machined components for the automotive and aerospace industries.
+
+1.4 "Closing" means the consummation of the transactions contemplated hereby.
+
+1.5 "Disputed Liabilities" means the liabilities described in Schedule 2.4(d), which are subject to the dispute resolution process set forth in Section 6.5.
+
+1.6 "Environmental Liabilities" means all liabilities arising from Environmental Laws or the presence of Hazardous Materials at the Facilities, as more fully described in Schedule 2.4(c).
+
+1.7 "Excluded Assets" has the meaning set forth in Section 2.2.
+
+1.8 "Excluded Liabilities" has the meaning set forth in Section 2.4.
+
+1.9 "Facilities" means the manufacturing facilities located at:
+(a) 4500 Industrial Boulevard, Detroit, MI 48201 (the "Detroit Facility")
+(b) Parque Industrial Monterrey, Av. Industria 1234, Monterrey, N.L., Mexico 66600 (the "Mexico Facility")
+
+1.10 "Product Liability Claims" means the claims and lawsuits described in Schedule 2.4(b).
+
+ARTICLE 2: PURCHASE AND SALE OF ASSETS
+
+2.1 Acquired Assets. Subject to the terms and conditions of this Agreement, Sellers agree to sell, transfer, and deliver to Buyer, and Buyer agrees to purchase, acquire, and accept from Sellers, all of the assets owned by Division and used in the Business (collectively, the "Acquired Assets"), including:
+
+(a) Real Property:
+    - Fee simple interest in the Detroit Facility (subject to the Mortgage)
+    - Leasehold interest in the Mexico Facility (lease expires 2032)
+
+(b) Tangible Personal Property:
+    - All machinery, equipment, tools, and fixtures listed on Schedule 2.1(b)
+    - All inventory, raw materials, work-in-process, and finished goods
+    - All vehicles listed on Schedule 2.1(b)
+    - Approximate book value: $45,000,000
+
+(c) Intangible Assets:
+    - Customer contracts listed on Schedule 2.1(c) [NOTE: 3 contracts require third-party consent]
+    - Supplier agreements listed on Schedule 2.1(c)
+    - Intellectual property listed on Schedule 2.1(c), including patents, trademarks, and trade secrets
+    - Permits and licenses (to the extent transferable)
+    - Goodwill
+
+(d) Books and Records relating to the Business
+
+(e) Accounts Receivable as of the Closing Date
+
+2.2 Excluded Assets. The following assets are excluded from the sale:
+
+(a) Cash and cash equivalents of Sellers
+(b) Intercompany receivables
+(c) Tax refunds and credits relating to pre-Closing periods
+(d) Corporate name "Diversified Industrial Holdings" and related marks
+(e) Insurance policies (except as provided in Section 5.8)
+(f) Rights under this Agreement
+(g) The Excluded Contracts listed on Schedule 2.2(g)
+(h) The Muskegon Facility (to be sold separately)
+(i) All causes of action arising from pre-Closing periods, including the Preference Claims
+
+2.3 Assumed Liabilities. Buyer shall assume and agree to pay, perform, and discharge only the following liabilities (collectively, the "Assumed Liabilities"):
+
+(a) All obligations arising after the Closing under the Assumed Contracts
+(b) All trade payables incurred in the ordinary course of business as of the Closing Date, up to a maximum of $8,500,000 (the "Trade Payables Cap")
+(c) Accrued vacation and PTO obligations for Transferred Employees (approximately $1,200,000)
+(d) The warranty obligations set forth on Schedule 2.3(d) arising from products sold prior to Closing (capped at $3,000,000 in aggregate)
+(e) The Assumed Environmental Liabilities described in Section 6.4
+
+2.4 Excluded Liabilities. All liabilities not expressly assumed pursuant to Section 2.3 are excluded (the "Excluded Liabilities"), including without limitation:
+
+(a) All liabilities arising prior to the Closing except as expressly assumed
+(b) Product Liability Claims (see Schedule 2.4(b)):
+    - Rodriguez v. Division (pending, claimed damages $12,000,000)
+    - Smith Class Action (pending, potential class of 2,500 plaintiffs)
+    - NHTSA Investigation No. EA-2025-001 [STATUS: UNRESOLVED]
+(c) Environmental Liabilities at the Detroit Facility (see Section 6.4 for allocation)
+(d) Disputed Liabilities:
+    - Union grievance claims ($750,000 claimed)
+    - Customer warranty dispute with Automotive OEM Corp ($4,500,000 claimed)
+    - Mexican tax assessment (MXN 15,000,000, approximately $750,000, on appeal)
+(e) All liabilities relating to the Excluded Assets
+(f) Sellers' transaction expenses
+(g) Seller benefit plan obligations (other than accrued vacation)
+(h) Any liabilities arising from the Bankruptcy Case
+
+ARTICLE 3: PURCHASE PRICE
+
+3.1 Purchase Price. The aggregate purchase price for the Acquired Assets (the "Purchase Price") shall be:
+
+Base Price:                                     $85,000,000
+Plus: Accounts Receivable (estimated)           $12,500,000
+Plus: Inventory Adjustment (if positive)        TBD at Closing
+Less: Trade Payables Assumed (up to Cap)       ($8,500,000)
+Less: Escrowed Amount for Disputed Liabilities ($6,000,000)
+                                               ---------------
+Estimated Net Price:                            $83,000,000
+
+All amounts are subject to adjustment pursuant to Section 3.3.
+
+3.2 Payment of Purchase Price. The Purchase Price shall be payable as follows:
+
+(a) At Closing:
+    - Cash payment via wire transfer: $65,000,000
+    - Assumption of Assumed Liabilities: per Section 2.3
+
+(b) Deferred Consideration:
+    - Seller Note: $15,000,000 principal amount
+      - Interest: 8% per annum, PIK for first 12 months
+      - Maturity: 36 months from Closing
+      - Subordinated to Buyer's senior financing
+      - [NOTE: Terms still under negotiation with Buyer's lenders]
+
+(c) Escrow:
+    - Indemnification Escrow: $5,000,000 (for 24 months)
+    - Disputed Liabilities Escrow: $6,000,000 (pending resolution)
+    - Environmental Escrow: $4,000,000 (see Section 6.4)
+
+3.3 Post-Closing Adjustment.
+
+(a) Within 90 days after Closing, Buyer shall prepare a Closing Statement setting forth:
+    (i) Actual Accounts Receivable as of Closing
+    (ii) Actual Inventory value as of Closing
+    (iii) Actual Trade Payables as of Closing
+    (iv) Net Working Capital
+
+(b) The Purchase Price shall be adjusted dollar-for-dollar based on variances from the Estimated Closing Statement.
+
+(c) Any payment required by this Section shall be due within 10 business days after final determination.
+
+(d) [NOTE: Working Capital target and methodology to be agreed - see Schedule 3.3]
+
+ARTICLE 4: REPRESENTATIONS AND WARRANTIES
+
+4.1 Sellers' Representations. Sellers represent and warrant to Buyer as of the date hereof and as of the Closing Date:
+
+(a) Organization and Authority. [Standard representation]
+
+(b) No Conflicts. [Standard representation, subject to Bankruptcy Court approval]
+
+(c) Title to Assets. Sellers have good and marketable title to the Acquired Assets, free and clear of all Liens, except:
+    - The Mortgage on the Detroit Facility (to be released at Closing)
+    - The Equipment Financing Liens listed on Schedule 4.1(c)
+    - Liens that will be extinguished by the 363 Sale Order
+
+(d) Contracts. The Assumed Contracts are valid and binding, except:
+    - [3 contracts listed on Schedule 4.1(d) as potentially in default]
+    - [Customer Contract No. 2023-47 is subject to termination right by OEM on change of control - WAIVER REQUESTED BUT NOT YET RECEIVED]
+
+(e) Litigation. Except as disclosed on Schedule 4.1(e), there are no pending or threatened claims. [Schedule 4.1(e) lists 12 matters including Product Liability Claims]
+
+(f) Environmental. Except as disclosed on Schedule 4.1(f):
+    [QUALIFICATION: Sellers make no representation regarding environmental conditions at the Detroit Facility due to ongoing investigation. See Section 6.4.]
+
+(g) Employees and Labor Matters.
+    - The Detroit Facility employees are represented by UAW Local 155
+    - Current CBA expires June 30, 2027
+    - Union has expressed opposition to the transaction
+    - [NOTE: Buyer has not yet agreed to assume the CBA - see Section 5.3]
+
+(h) Taxes. [Standard representation, subject to Mexican Tax Appeal]
+
+(i) [ADDITIONAL REPRESENTATIONS TO BE ADDED PER BUYER'S DUE DILIGENCE]
+
+4.2 Buyer's Representations. Buyer represents and warrants:
+
+(a) Organization and Authority. [Standard representation]
+(b) Financing. Buyer has received a debt commitment letter from [Lender TBD] for $70,000,000. [NOTE: Commitment not yet final - subject to diligence]
+(c) No Brokers. [Standard representation]
+
+4.3 Disclaimer.
+
+EXCEPT AS EXPRESSLY SET FORTH IN THIS ARTICLE 4, THE ACQUIRED ASSETS ARE BEING SOLD "AS IS, WHERE IS" AND SELLERS MAKE NO REPRESENTATIONS OR WARRANTIES OF ANY KIND. BUYER ACKNOWLEDGES THAT IT IS RELYING SOLELY ON ITS OWN INVESTIGATION AND NOT ON ANY STATEMENT BY SELLERS.
+
+ARTICLE 5: COVENANTS
+
+5.1 Conduct of Business. Between signing and Closing, Sellers shall:
+(a) Operate the Business in the ordinary course
+(b) Not sell or encumber any Acquired Assets (except inventory in ordinary course)
+(c) Maintain insurance coverage
+(d) Preserve customer and supplier relationships
+
+5.2 Third-Party Consents. Sellers shall use commercially reasonable efforts to obtain:
+(a) Consents for Assumed Contracts requiring consent (see Schedule 5.2)
+(b) Waiver of change of control rights from Automotive OEM Corp
+(c) Landlord consent for assignment of Mexico Facility lease
+
+[NOTE: As of signing, consents obtained: 4 of 7 required. Remaining: Ford consent, Mexico Lease, Tier 1 Supplier X]
+
+5.3 Union Matters.
+
+The parties acknowledge that the CBA contains a successorship clause. Buyer [SHALL/SHALL NOT - TO BE DETERMINED] assume the CBA. If Buyer does not assume the CBA, the transaction is conditioned on the Bankruptcy Court's determination that the sale is a "free and clear" sale under Section 363(f).
+
+[OPEN ISSUE: Union negotiations ongoing]
+
+5.4 Bankruptcy Court Approval. This Agreement is subject to approval by the Bankruptcy Court. Sellers shall:
+(a) File the Sale Motion within 5 business days of signing
+(b) Seek expedited consideration
+(c) Support entry of the 363 Sale Order
+
+5.5 Employees.
+
+(a) Buyer shall offer employment to substantially all Business employees (approximately 450 in Detroit, 600 in Mexico)
+(b) Terms of employment are at Buyer's discretion, subject to Section 5.3
+(c) WARN Act compliance: Seller responsible for pre-Closing notifications; Buyer responsible for post-Closing
+
+[NOTE: Severance obligations for non-transferred employees are Excluded Liabilities]
+
+ARTICLE 6: ADDITIONAL AGREEMENTS
+
+6.1 Transition Services. Sellers shall provide transition services for up to 12 months following Closing pursuant to the Transition Services Agreement attached as Exhibit A. [EXHIBIT A NOT YET FINALIZED]
+
+6.2 Non-Competition. [INTENTIONALLY OMITTED - Not required due to bankruptcy sale]
+
+6.3 Intellectual Property License-Back. Buyer grants to Sellers a non-exclusive, royalty-free license to use the licensed IP listed on Schedule 6.3 for the Muskegon Facility business for 18 months following Closing.
+
+6.4 Environmental Allocation.
+
+(a) Known Contamination at Detroit Facility: Phase II investigation (completed October 2025) identified chlorinated solvent contamination requiring remediation. Estimated cost: $3,500,000 - $8,000,000.
+
+(b) Allocation:
+    - Seller Responsibility: Pre-existing contamination discovered as of Closing Date
+    - Buyer Responsibility: Post-Closing contamination; compliance with ongoing operational permits
+
+(c) Environmental Escrow: $4,000,000 to be held in escrow pending completion of remediation. Seller entitled to return of unused escrow funds upon completion.
+
+(d) [OPEN ISSUE: Who bears responsibility if actual remediation costs exceed $8,000,000? To be negotiated.]
+
+6.5 Disputed Liabilities Resolution.
+
+(a) The Disputed Liabilities Escrow ($6,000,000) shall be held pending resolution of the Disputed Liabilities.
+
+(b) Resolution Process:
+    (i) Mexican Tax Assessment: Pending Tax Appeal, expected decision Q2 2026
+    (ii) Union Grievances: To be addressed in CBA assumption negotiations
+    (iii) OEM Warranty Dispute: Binding arbitration, hearing scheduled March 2026
+
+(c) Escrow Disbursement:
+    - If liability resolved in favor of Sellers: Escrow returned to Sellers
+    - If liability resolved against Sellers: Payment from escrow, balance to Sellers
+    - If liability exceeds escrow: Buyer's sole remedy is escrow; no recourse to Sellers [NOTE: BUYER OBJECTS TO THIS LIMITATION]
+
+ARTICLE 7: CLOSING CONDITIONS
+
+7.1 Mutual Conditions.
+(a) Bankruptcy Court approval and entry of 363 Sale Order
+(b) HSR waiting period expired or terminated [Filed but not yet cleared]
+(c) No injunction or order preventing Closing
+
+7.2 Buyer's Conditions.
+(a) Sellers' representations true and correct in all material respects
+(b) Material consents obtained (see Schedule 5.2)
+(c) No Material Adverse Change
+(d) CBA assumption resolved
+(e) [FINANCING CONDITION - BUYER REQUESTS; SELLERS OBJECT]
+
+7.3 Sellers' Conditions.
+(a) Buyer's representations true and correct
+(b) Buyer ready to pay Purchase Price
+
+ARTICLE 8: INDEMNIFICATION
+
+8.1 Seller Indemnification. Sellers shall indemnify Buyer for:
+(a) Breach of representations and warranties
+(b) Excluded Liabilities
+(c) Pre-Closing taxes
+
+8.2 Buyer Indemnification. Buyer shall indemnify Sellers for:
+(a) Breach of representations and warranties
+(b) Assumed Liabilities
+(c) Post-Closing operation of the Business
+
+8.3 Limitations.
+
+(a) Basket: $500,000 (tipping basket)
+(b) Cap: $8,500,000 (10% of Base Price)
+(c) Survival: 18 months for general reps; 6 years for Fundamental Representations; no survival limit for fraud
+
+(d) [CRITICAL NOTE: Due to the bankruptcy proceeding, Buyer's sole recourse for Seller indemnification claims may be limited to the Escrow Funds and any allowed claim in the Bankruptcy Case. BUYER CONDUCTING FURTHER ANALYSIS OF RECOVERY RISK.]
+
+8.4 Exclusive Remedy. Except for fraud, the indemnification provisions of this Article 8 are the exclusive remedy for any claims.
+
+ARTICLE 9: TERMINATION
+
+9.1 Termination Events.
+(a) Mutual written agreement
+(b) Closing does not occur by March 31, 2026 (the "Outside Date")
+(c) Bankruptcy Court denies approval
+(d) Material breach by other party
+
+9.2 Break-Up Fee. If Sellers accept a Superior Proposal, Sellers shall pay Buyer a break-up fee of $3,400,000 (4% of Base Price).
+
+9.3 Expense Reimbursement. If Closing does not occur due to Sellers' material breach, Sellers shall reimburse Buyer's transaction expenses up to $1,500,000.
+
+ARTICLE 10: MISCELLANEOUS
+
+10.1 Governing Law. Delaware law (or Mexican law for the Mexico Facility matters).
+
+10.2 Dispute Resolution. Arbitration under AAA Commercial Rules in Wilmington, Delaware.
+
+10.3 Assignment. Buyer may assign to its financing sources as collateral.
+
+10.4 Entire Agreement. This Agreement constitutes the entire agreement.
+
+[SIGNATURE PAGES FOLLOW]
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+SELLERS:
+
+DIVERSIFIED INDUSTRIAL HOLDINGS, INC.
+
+By: ______________________________
+Name: [Pending - requires DIP Lender consent]
+Title: Chief Restructuring Officer
+
+PRECISION MANUFACTURING DIVISION LLC
+
+By: ______________________________
+Name: [Pending]
+Title: Authorized Person
+
+
+BUYER:
+
+STRATEGIC MANUFACTURING PARTNERS LP
+
+By: Strategic Manufacturing GP LLC, its General Partner
+
+By: ______________________________
+Name: [Pending LP approval]
+Title: Authorized Person
+
+
+SCHEDULES:
+Schedule 2.1(b) - Tangible Personal Property [ATTACHED]
+Schedule 2.1(c) - Contracts and IP [ATTACHED]
+Schedule 2.2(g) - Excluded Contracts [ATTACHED]
+Schedule 2.3(d) - Assumed Warranty Obligations [ATTACHED]
+Schedule 2.4(b) - Product Liability Claims [ATTACHED]
+Schedule 2.4(c) - Environmental Liabilities [ATTACHED - SUBJECT TO PHASE II UPDATE]
+Schedule 3.3 - Working Capital Methodology [TO BE AGREED]
+Schedule 4.1(c) - Equipment Liens [ATTACHED]
+Schedule 4.1(d) - Contract Defaults [ATTACHED]
+Schedule 4.1(e) - Litigation [ATTACHED]
+Schedule 4.1(f) - Environmental Disclosures [ATTACHED]
+Schedule 5.2 - Required Consents [ATTACHED]
+Schedule 6.3 - License-Back IP [ATTACHED]
+
+EXHIBITS:
+Exhibit A - Transition Services Agreement [TO BE FINALIZED]

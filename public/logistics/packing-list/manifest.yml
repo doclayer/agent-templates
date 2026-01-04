@@ -1,0 +1,288 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.packing-list
+  displayName: Packing List Extractor
+  version: 1.0.0
+  description: 'Extract package and cargo details from packing lists. Captures item quantities, weights, dimensions, and package contents for shipping and customs verification.'
+  tags:
+  - logistics
+  - shipping
+  - packing-list
+  - cargo
+  - customs
+  - freight
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Packing List data for shipping and customs documentation.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PACKING LIST OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A Packing List provides detailed breakdown of:
+    - Contents of each package/carton
+    - Individual package weights and dimensions
+    - Shipping marks and case numbers
+    - Total shipment summary
+
+    Used for:
+    - Customs inspection and clearance
+    - Cargo handling and loading
+    - Inventory verification
+    - Insurance claims
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "packing_list",
+      "packing_list_number": "Document number",
+      "date": "YYYY-MM-DD",
+
+      "seller": {
+        "name": "Seller/Shipper name",
+        "address": "Full address",
+        "country": "Country",
+        "contact": "Contact person"
+      },
+
+      "buyer": {
+        "name": "Buyer/Consignee name",
+        "address": "Full address",
+        "country": "Country",
+        "contact": "Contact person"
+      },
+
+      "references": {
+        "invoice_number": "Related commercial invoice",
+        "invoice_date": "YYYY-MM-DD",
+        "po_number": "Purchase order",
+        "so_number": "Sales order",
+        "bl_awb_number": "B/L or AWB number",
+        "container_number": "Container number(s)"
+      },
+
+      "shipping_marks": {
+        "main_marks": "Primary shipping marks",
+        "case_marks": "Case/Carton marking format",
+        "destination_marks": "Destination marks",
+        "handling_marks": "Handling instructions marks"
+      },
+
+      "packages": [
+        {
+          "package_number": "Carton/Case number (e.g., 1/50)",
+          "package_type": "Carton/Pallet/Crate/Drum/Bundle",
+          "marks": "Individual package marks",
+          "contents": [
+            {
+              "item_number": "SKU/Part number",
+              "description": "Item description",
+              "quantity": "Quantity in this package",
+              "unit": "PCS/KG/M/etc."
+            }
+          ],
+          "net_weight": "Net weight",
+          "gross_weight": "Gross weight",
+          "weight_unit": "KG/LBS",
+          "dimensions": {
+            "length": "Length",
+            "width": "Width",
+            "height": "Height",
+            "unit": "CM/IN"
+          },
+          "volume": "Cubic measurement",
+          "volume_unit": "CBM/CFT"
+        }
+      ],
+
+      "item_summary": [
+        {
+          "item_number": "SKU/Part number",
+          "description": "Item description",
+          "total_quantity": "Total quantity across all packages",
+          "unit": "Unit of measure",
+          "country_of_origin": "COO",
+          "hs_code": "HS code if shown"
+        }
+      ],
+
+      "totals": {
+        "total_packages": "Total number of packages",
+        "package_breakdown": {
+          "cartons": "Number of cartons",
+          "pallets": "Number of pallets",
+          "crates": "Number of crates",
+          "other": "Other package types"
+        },
+        "total_net_weight": "Total net weight",
+        "total_gross_weight": "Total gross weight",
+        "weight_unit": "KG/LBS",
+        "total_volume": "Total cubic volume",
+        "volume_unit": "CBM/CFT",
+        "total_items": "Total item count"
+      },
+
+      "container_info": [
+        {
+          "container_number": "Container ID",
+          "container_type": "20GP/40HC/etc.",
+          "seal_number": "Seal number",
+          "packages_in_container": "Number of packages",
+          "gross_weight": "Container gross weight",
+          "volume_utilized": "Volume used"
+        }
+      ],
+
+      "pallet_info": [
+        {
+          "pallet_number": "Pallet ID/Number",
+          "pallet_type": "Standard/Euro/etc.",
+          "packages_on_pallet": "Cartons per pallet",
+          "pallet_gross_weight": "Total pallet weight",
+          "pallet_dimensions": {
+            "length": "Length",
+            "width": "Width",
+            "height": "Height including goods",
+            "unit": "CM/IN"
+          }
+        }
+      ],
+
+      "special_packing": {
+        "fragile_items": true/false,
+        "hazardous_goods": true/false,
+        "temperature_controlled": true/false,
+        "special_handling_notes": "Special instructions"
+      },
+
+      "weight_certificate": {
+        "certified": true/false,
+        "certification_body": "Certifying organization",
+        "certificate_number": "Certificate number",
+        "weighing_date": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "weights_sum_correctly": true/false,
+        "package_numbers_sequential": true/false,
+        "items_match_invoice": true/false,
+        "all_packages_listed": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PACKAGE TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Common Package Types:
+    - CTN: Carton (cardboard box)
+    - PLT: Pallet
+    - CRT: Crate (wooden)
+    - CS: Case
+    - DRM: Drum
+    - BAG: Bag
+    - BDL: Bundle
+    - BX: Box
+    - PK: Package
+    - RL: Roll
+    - SKD: Skid
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SHIPPING MARKS FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Standard shipping mark includes:
+    - Consignee name or code
+    - Destination port/city
+    - Order/PO number
+    - Country of origin
+    - Case number (e.g., C/NO. 1-50)
+    - Gross/Net weight
+    - Dimensions
+
+    Example:
+    ┌─────────────────────────┐
+    │   ABC COMPANY           │
+    │   NEW YORK              │
+    │   PO# 12345             │
+    │   MADE IN CHINA         │
+    │   C/NO. 1/50            │
+    │   G.W.: 25 KG           │
+    │   N.W.: 22 KG           │
+    │   MEAS: 50x40x30 CM     │
+    └─────────────────────────┘
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    WEIGHT CALCULATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Net Weight: Weight of goods only
+    Gross Weight: Weight of goods + packaging
+    Tare Weight: Weight of packaging only
+    Chargeable Weight: Greater of actual or volumetric weight
+
+    Volumetric Weight Calculation:
+    - Air: L x W x H (cm) / 6000 = kg
+    - Sea: L x W x H (cm) / 1,000,000 = CBM
+    - Courier: L x W x H (cm) / 5000 = kg
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract packing list data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - packing_list_processing
+  - cargo_verification
+  - weight_calculation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: ["package_number"]
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

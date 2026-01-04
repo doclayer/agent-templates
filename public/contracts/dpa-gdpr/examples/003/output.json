@@ -1,0 +1,35 @@
+{
+  "document_type": "dpa_gdpr",
+  "parties": [
+    "EuroPharma Research Group AG (Disclosing Controller - Switzerland)",
+    "National Health Registry Foundation (Receiving Controller - Netherlands)"
+  ],
+  "personal_data": [
+    "Clinical Data: medical history, diagnoses (ICD-10 coded), laboratory results, vital signs, medication history, adverse events, imaging summaries",
+    "Demographic Data: age range, gender, geographic region (NUTS-2 level), ethnicity (where consented)",
+    "Study-Related Data: trial participation dates, treatment arm assignment, completion/withdrawal status, follow-up outcomes",
+    "Special Categories: health data under Article 9 GDPR"
+  ],
+  "processing_purposes": [
+    "Post-market surveillance and pharmacovigilance studies",
+    "Epidemiological research on treatment outcomes",
+    "Comparative effectiveness research",
+    "Population health trend analysis",
+    "Health economic outcomes research",
+    "Publication of anonymized aggregate findings in peer-reviewed journals"
+  ],
+  "sub_processors": [
+    "N/A - Controller-to-Controller arrangement. Each Party acts as independent controller for its processing activities."
+  ],
+  "sub_processor_consent": "Not applicable to controller-to-controller relationship. Registry may not make onward transfers to third countries without EuroPharma's prior written approval and appropriate safeguards (SCCs, BCRs, or adequacy decision).",
+  "breach_notification": "EuroPharma: notify Registry within 48 hours of breach affecting data before transfer. Registry: notify EuroPharma within 24 hours, notify Dutch Autoriteit Persoonsgegevens within 72 hours. Joint assessment calls within 24 hours of discovery. Coordinated breach response with designated coordinators.",
+  "sccs_included": false,
+  "data_retention": "Research data: duration of project plus 10 years for scientific reproducibility. Audit data: 7 years. Anonymized data: may be retained indefinitely. Upon termination: cease processing within 30 days, delete pseudonymized data within 60 days, provide written certification.",
+  "article_28_compliance": true,
+  "dpo_appointed": true,
+  "pia_completed": true,
+  "right_to_be_forgotten": true,
+  "data_portability": true,
+  "cross_border_transfers": "Switzerland to Netherlands: permitted based on European Commission adequacy decision for Switzerland. Onward transfers to third countries require prior written approval and appropriate safeguards. All transfers via encrypted SFTP (AES-256) or secure research data platform with end-to-end encryption.",
+  "consent_mechanism": "Explicit informed consent obtained during clinical trial enrollment (consent form template in Schedule C). EuroPharma maintains master consent database. Consent withdrawal notification within 10 business days; Registry ceases processing and deletes/returns data within 30 days. Scientific research exemption under GDPR Article 89(1) and public health research under Article 9(2)(i) also applicable."
+}

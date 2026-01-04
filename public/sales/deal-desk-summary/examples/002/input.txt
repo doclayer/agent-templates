@@ -1,0 +1,144 @@
+DEAL EXCEPTION REQUEST
+
+Submitted: January 18, 2025
+Priority: URGENT - Customer decision deadline January 22, 2025
+
+ACCOUNT OVERVIEW
+================
+Customer: NovaTech Startup Solutions
+Account ID: ACC-00294
+Segment: SMB / Growth
+Industry: Technology / SaaS
+
+OPPORTUNITY
+===========
+Opportunity ID: OPP-2025-0294
+Type: Expansion
+Current ARR: $36,000
+Proposed New ARR: $84,000 (133% increase)
+
+Sales Rep: David Kim
+Manager: Lisa Wong
+
+CURRENT CONTRACT
+================
+Product: DocLayer Professional
+Users: 25
+Renewal Date: March 31, 2025
+Remaining Term: 2.5 months
+
+EXPANSION REQUEST
+=================
+Upgrade: Professional -> Enterprise
+New User Count: 75 (50 additional seats)
+New Features: Advanced Analytics, API Access, SSO
+
+Pricing Breakdown:
+- Standard Enterprise (75 users): $120,000/year
+- Requested Price: $84,000/year
+- Discount Requested: 30%
+
+EXCEPTIONS REQUESTED
+====================
+
+1. DISCOUNT ABOVE THRESHOLD
+   Standard Maximum: 20%
+   Requested: 30%
+   Variance: 10 percentage points above threshold
+
+   Justification:
+   - Multi-year commitment (signing 24-month term)
+   - Reference customer agreement (case study + logo rights)
+   - Startup pricing to grow with them
+
+   Approval Required: VP Sales
+
+2. MONTHLY BILLING
+   Standard: Annual prepayment
+   Requested: Monthly billing with annual commitment
+
+   Justification:
+   - Startup cash flow constraints
+   - Venture-backed, Series A stage
+
+   Financial Impact: Increased billing overhead, slight churn risk
+   Approval Required: Finance Director
+
+3. PRICING LOCK
+   Standard: Annual price increases up to 5%
+   Requested: Price lock for 36 months
+
+   Justification:
+   - Customer planning long-term budget
+   - Competitive offer from DataFlow Inc includes price lock
+
+   Financial Impact: Foregone revenue if costs increase
+   Approval Required: VP Sales
+
+COMPETITIVE SITUATION
+=====================
+Primary Competitor: DataFlow Inc
+Competitor Quote: $90,000/year with:
+- Price lock for 3 years
+- Monthly billing
+- 30-day cancellation
+
+Our Differentiation:
+- Better product-market fit for their use case
+- Existing integration with their tech stack
+- Proven relationship over 18 months
+
+Win Probability: 70% (if exceptions approved)
+Loss Risk: Customer will likely churn at renewal if we don't expand
+
+NO LEGAL MODIFICATIONS REQUESTED
+================================
+Customer accepts standard:
+- Terms of Service
+- Data Processing Agreement
+- Liability limitations
+- SLA (99.9%)
+
+BUSINESS CASE
+=============
+Strategic Value:
+- Growing startup in hot market segment
+- Strong logo for startup/tech vertical
+- Expansion shows product stickiness
+- NPS score: 72 (Promoter)
+
+Customer Health:
+- Usage: 95% of licensed features adopted
+- Active users: 24/25 (96%)
+- Support tickets: 2 in last 12 months (both resolved same day)
+- Executive sponsor: VP Engineering (strong advocate)
+
+Projected Growth:
+- Series B planned Q3 2025
+- Headcount doubling in next 12 months
+- Estimated ARR at renewal 2027: $150,000+
+
+RISK ASSESSMENT
+===============
+Deal Risk: LOW
+- Customer is healthy and engaged
+- No legal modifications
+- Financial exceptions only
+- Multi-year commitment reduces churn risk
+
+APPROVAL SUMMARY
+================
+Exception 1 (30% discount): Requires VP Sales
+Exception 2 (Monthly billing): Requires Finance Director
+Exception 3 (Price lock): Requires VP Sales
+
+Combined approval can be granted by: CRO or VP Sales + Finance Director
+
+RECOMMENDATION
+==============
+APPROVE - Strategic growth account with minimal risk and high expansion potential.
+Total incremental ARR: $48,000
+Lifetime value potential: $500,000+
+
+Submitted by: David Kim
+Deal Desk Review: Pending

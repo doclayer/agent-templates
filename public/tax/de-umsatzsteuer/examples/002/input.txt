@@ -1,0 +1,71 @@
+UMSATZSTEUER-VORANMELDUNG
+Finanzamt Hamburg-Nord
+
+Steuerpflichtiger: Weber Consulting e.K.
+Inhaber: Thomas Weber
+Straße: Alsterchaussee 12
+PLZ/Ort: 20149 Hamburg
+Bundesland: Hamburg
+
+Steuernummer: 48/234/56789
+USt-IdNr.: DE112233445
+Finanzamt: Hamburg-Nord
+
+Voranmeldungszeitraum: Q4 2023 (Oktober - Dezember)
+
+Hinweis: Dauerfristverlängerung erteilt gemäß § 46 UStDV
+Sondervorauszahlung 1/11: 850,00 EUR (bereits entrichtet)
+
+Besteuerungsart: Ist-Versteuerung (§ 20 UStG)
+
+STEUERPFLICHTIGE UMSÄTZE:
+
+Kz. 81 - Lieferungen und sonstige Leistungen zum Steuersatz von 19%
+Bemessungsgrundlage: 42.500,00 EUR
+Steuer: 8.075,00 EUR
+
+Kz. 86 - Lieferungen und sonstige Leistungen zum Steuersatz von 7%
+Bemessungsgrundlage: 3.200,00 EUR
+Steuer: 224,00 EUR
+
+LEISTUNGSEMPFÄNGER ALS STEUERSCHULDNER (§ 13b UStG):
+
+Kz. 46 - Sonstige Leistungen eines im Ausland ansässigen Unternehmers
+(§ 13b Abs. 1 UStG)
+Bemessungsgrundlage: 5.000,00 EUR
+
+Kz. 47 - Davon: Steuer 19%
+950,00 EUR
+
+STEUERFREIE UMSÄTZE:
+
+Kz. 41 - Innergemeinschaftliche Lieferungen (§ 4 Nr. 1 Buchst. b UStG)
+8.000,00 EUR
+
+ABZIEHBARE VORSTEUERBETRÄGE:
+
+Kz. 66 - Vorsteuerbeträge aus Rechnungen von anderen Unternehmern
+3.450,00 EUR
+
+Kz. 63 - Vorsteuerbeträge § 13b UStG
+950,00 EUR
+
+BERECHNUNG:
+
+Umsatzsteuer auf eigene Umsätze: 8.299,00 EUR
+Umsatzsteuer § 13b UStG (als Steuerschuldner): 950,00 EUR
+Umsatzsteuer gesamt: 9.249,00 EUR
+
+Vorsteuer gesamt: 4.400,00 EUR
+
+Zwischensumme: 4.849,00 EUR
+Abzüglich Sondervorauszahlung 1/11: -850,00 EUR
+
+Kz. 83 - Verbleibende Umsatzsteuer-Vorauszahlung: 3.999,00 EUR
+
+Übermittelt via ELSTER am 10.02.2024
+Transfer-Ticket: 2024-0210-HH-45678
+Telenummer: 98765432101
+
+Hamburg, 08.02.2024
+Thomas Weber, Inhaber

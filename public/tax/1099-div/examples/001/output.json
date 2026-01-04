@@ -1,0 +1,70 @@
+{
+  "document_type": "1099-div",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "FIDELITY INVESTMENTS",
+    "address": {
+      "street": "PO BOX 770001",
+      "city": "CINCINNATI",
+      "state": "OH",
+      "zip": "45277"
+    },
+    "tin": "XX-XXX0000",
+    "phone": "(800) 555-3456"
+  },
+  "recipient": {
+    "name": "ROBERT J ANDERSON",
+    "address": {
+      "street": "567 INVESTMENT LANE",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02101"
+    },
+    "tin": "XXX-XX-1234",
+    "tin_type": "SSN",
+    "account_number": "****7890"
+  },
+  "dividend_amounts": {
+    "box_1a_total_ordinary_dividends": "4567.89",
+    "box_1b_qualified_dividends": "3890.00",
+    "box_2a_total_capital_gain": "1234.56",
+    "box_2b_unrecaptured_1250_gain": "0.00",
+    "box_2c_section_1202_gain": "0.00",
+    "box_2d_collectibles_28_rate_gain": "0.00",
+    "box_2e_section_897_ordinary_dividends": "0.00",
+    "box_2f_section_897_capital_gain": "0.00",
+    "box_3_nondividend_distributions": "0.00",
+    "box_4_federal_tax_withheld": "0.00",
+    "box_5_section_199a_dividends": "456.78",
+    "box_6_investment_expenses": "0.00",
+    "box_7_foreign_tax_paid": "67.89",
+    "box_8_foreign_country": "VARIOUS",
+    "box_9_cash_liquidation": "0.00",
+    "box_10_noncash_liquidation": "0.00",
+    "box_11_fatca_filing": false,
+    "box_12_exempt_interest_dividends": "234.56",
+    "box_13_private_activity_bond_dividends": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "MA",
+      "state_id": "00-0000000",
+      "state_tax_withheld": "0.00"
+    }
+  ],
+  "fund_specific": {
+    "fund_name": "",
+    "cusip": "",
+    "percentage_federal_obligation": ""
+  },
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "box_1b_le_box_1a": true,
+    "dividends_reported": true,
+    "year_valid": true
+  }
+}

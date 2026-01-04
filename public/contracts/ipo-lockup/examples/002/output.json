@@ -1,0 +1,35 @@
+{
+  "document_type": "lockup_agreement",
+  "company": "BioGenesis Therapeutics, Inc.",
+  "ipo_date": "June 4, 2025 (Pricing Date), June 7, 2025 (Expected Closing)",
+  "lockup_period": "180 days from Pricing Date (standard), 90 days for crossover investors",
+  "restricted_parties": [
+    "All executive officers",
+    "All members of the Board of Directors",
+    "All employees with equity holdings",
+    "Venture Health Partners VI, L.P. (Series A Lead Investor)",
+    "OrbiMed Private Investments VII, LP (Series B Lead Investor)",
+    "RA Capital Healthcare Fund, L.P. (Series C Investor)",
+    "Fidelity Select Biotechnology Portfolio (IPO/Crossover Investor)"
+  ],
+  "exceptions": [
+    "Bona fide gifts (transferee must execute lock-up)",
+    "Distributions to limited partners, members, or shareholders of institutional holder",
+    "Transfers to affiliates or related funds under common management",
+    "Transfers pursuant to domestic relations order",
+    "Transfers to Company for tax withholding purposes",
+    "Sales to cover tax obligations via pre-existing 10b5-1 plans",
+    "Participation in tender offer, merger, or change of control (with underwriter approval)"
+  ],
+  "penalties": "Automatic 90-day extension, disgorgement of trading profits, potential exclusion from future offerings, entitlement to specific performance and injunctive relief",
+  "shareholder": "Multiple institutional and insider shareholders",
+  "shares_locked": "65,000,000 total shares (80.2% of post-IPO outstanding): 53,500,000 shares 180-day lock-up, 11,500,000 shares 90-day lock-up",
+  "lockup_expiration": "December 1, 2025 (180-day), September 2, 2025 (90-day crossover investors)",
+  "early_release_conditions": "33% automatic release if stock trades at 133%+ of IPO price for 10 consecutive days after 90th day. 25% release 30 days after positive Phase 3 clinical trial announcement for lead drug BGT-401. Underwriter discretionary release with 3 business days notice and press release for insiders.",
+  "transfer_restrictions": [
+    "No offers, sales, contracts to sell, pledges, or dispositions",
+    "No hedging transactions (swaps, collars, forward sale contracts)",
+    "No requests or demands for registration",
+    "No public announcements of intention to do any of the above"
+  ]
+}

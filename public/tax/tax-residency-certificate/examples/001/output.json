@@ -1,0 +1,76 @@
+{
+  "document_type": "tax_residency_certificate",
+  "certificate_type": "corporate",
+  "certificate_details": {
+    "certificate_number": "HMRC-COR-2024-456789",
+    "issue_date": "2024-01-15",
+    "valid_from": "2023-04-06",
+    "valid_to": "2024-04-05",
+    "tax_year": "2023/24",
+    "purpose": "Treaty claim"
+  },
+  "issuing_authority": {
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "authority_name": "HM Revenue & Customs",
+    "authority_address": "HMRC Charities, Savings and International 1, Benton Park View, Newcastle upon Tyne NE98 1ZZ, United Kingdom",
+    "contact": "+44 300 200 3300",
+    "signatory_name": "",
+    "signatory_title": "Authorized Officer"
+  },
+  "taxpayer_individual": {},
+  "taxpayer_entity": {
+    "legal_name": "PHOENIX INVESTMENTS LTD",
+    "trading_name": "",
+    "registration_number": "12345678",
+    "tax_id": "1234567890",
+    "tax_id_type": "UTR",
+    "legal_form": "Ltd",
+    "date_of_incorporation": "",
+    "place_of_incorporation": "United Kingdom",
+    "registered_address": {
+      "street": "45 Canary Wharf",
+      "city": "London",
+      "state_province": "",
+      "postal_code": "E14 5AB",
+      "country": "United Kingdom"
+    }
+  },
+  "residency_status": {
+    "is_resident": true,
+    "residency_basis": "Incorporated in the United Kingdom and having its place of effective management in the United Kingdom",
+    "residency_start_date": "",
+    "residency_articles": ""
+  },
+  "treaty_information": {
+    "treaty_country": "Germany",
+    "treaty_reference": "Double Taxation Agreement between the United Kingdom and the Federal Republic of Germany",
+    "treaty_articles": "Article 10 (Dividends), Article 11 (Interest), Article 12 (Royalties)",
+    "income_types_covered": ["dividends", "interest", "royalties"],
+    "reduced_rate_claimed": ""
+  },
+  "certification_text": {
+    "full_text": "Is resident in the United Kingdom for tax purposes within the meaning of the Double Taxation Agreement between the United Kingdom and the Federal Republic of Germany for the fiscal year 2024 (6 April 2023 to 5 April 2024).",
+    "key_statements": [
+      "Resident in the United Kingdom for tax purposes",
+      "Subject to UK Corporation Tax",
+      "For claiming relief under DTA with Germany",
+      "Valid for UK tax year 2023/24"
+    ]
+  },
+  "authentication": {
+    "signature_present": true,
+    "official_stamp_present": true,
+    "apostille": false,
+    "apostille_details": "",
+    "notarization": false,
+    "embassy_attestation": false
+  },
+  "validation": {
+    "certificate_valid": true,
+    "within_validity_period": true,
+    "all_required_fields_present": true,
+    "tax_id_format_valid": true,
+    "notes": []
+  }
+}

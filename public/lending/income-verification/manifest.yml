@@ -1,0 +1,235 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.income-verification
+  displayName: Income Verification Document Extractor
+  version: 1.0.0
+  description: 'Extract income data from paystubs, tax returns, and other income verification documents for mortgage underwriting and affordability assessment.'
+  tags:
+  - lending
+  - mortgage
+  - income
+  - paystub
+  - verification
+  - underwriting
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract income verification data from various income documentation.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INCOME DOCUMENT TYPES
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Common income verification documents:
+    - Paystubs (most recent 30 days)
+    - W-2s (1-2 years)
+    - Tax returns (1-2 years)
+    - 1099s for self-employed/contractors
+    - Pension/retirement statements
+    - Social Security award letters
+    - Rental income documentation
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "paystub/w2/tax_return/1099/pension/social_security/rental",
+      "document_date": "YYYY-MM-DD",
+      "pay_period": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD",
+        "pay_date": "YYYY-MM-DD",
+        "frequency": "weekly/biweekly/semi_monthly/monthly"
+      },
+
+      "employee_info": {
+        "name": "Employee name",
+        "ssn": "XXX-XX-NNNN (masked)",
+        "address": "Address",
+        "employee_id": "Employee ID"
+      },
+
+      "employer_info": {
+        "name": "Employer name",
+        "address": "Employer address",
+        "ein": "XX-XXXXXXX (masked)",
+        "phone": "Phone number"
+      },
+
+      "current_period_earnings": {
+        "regular_hours": "Hours worked",
+        "regular_rate": "Hourly rate",
+        "regular_earnings": "Regular pay",
+        "overtime_hours": "OT hours",
+        "overtime_rate": "OT rate",
+        "overtime_earnings": "OT pay",
+        "bonus": "Bonus amount",
+        "commission": "Commission",
+        "tips": "Tips",
+        "other_earnings": [
+          {
+            "type": "Description",
+            "amount": "Amount"
+          }
+        ],
+        "gross_pay": "Total gross pay"
+      },
+
+      "year_to_date": {
+        "regular_earnings": "YTD regular",
+        "overtime_earnings": "YTD overtime",
+        "bonus": "YTD bonus",
+        "commission": "YTD commission",
+        "tips": "YTD tips",
+        "other_earnings": "YTD other",
+        "gross_pay": "YTD gross",
+        "federal_tax": "YTD federal tax",
+        "state_tax": "YTD state tax",
+        "local_tax": "YTD local tax",
+        "social_security": "YTD SS tax",
+        "medicare": "YTD Medicare tax",
+        "net_pay": "YTD net pay"
+      },
+
+      "deductions_current": {
+        "federal_tax": "Federal withholding",
+        "state_tax": "State withholding",
+        "local_tax": "Local tax",
+        "social_security": "Social Security",
+        "medicare": "Medicare",
+        "health_insurance": "Health insurance",
+        "dental_insurance": "Dental",
+        "vision_insurance": "Vision",
+        "life_insurance": "Life insurance",
+        "disability": "Disability insurance",
+        "retirement_401k": "401(k) contribution",
+        "retirement_ira": "IRA contribution",
+        "hsa": "HSA contribution",
+        "fsa": "FSA contribution",
+        "union_dues": "Union dues",
+        "garnishments": "Garnishments",
+        "child_support": "Child support",
+        "other_deductions": [
+          {
+            "type": "Description",
+            "amount": "Amount"
+          }
+        ],
+        "total_deductions": "Total deductions",
+        "net_pay": "Net pay"
+      },
+
+      "leave_balances": {
+        "vacation_hours": "Vacation balance",
+        "sick_hours": "Sick balance",
+        "pto_hours": "PTO balance",
+        "personal_hours": "Personal time"
+      },
+
+      "calculated_income": {
+        "monthly_gross": "Monthly gross income",
+        "annual_gross": "Annualized gross",
+        "monthly_base": "Monthly base pay",
+        "monthly_overtime_avg": "Average monthly OT",
+        "monthly_bonus_avg": "Average monthly bonus",
+        "monthly_commission_avg": "Average monthly commission",
+        "total_monthly_qualifying": "Total monthly qualifying income"
+      },
+
+      "income_analysis": {
+        "pay_periods_in_year": "Number of pay periods/year",
+        "is_consistent": true/false,
+        "variance_from_prior": "Percentage change",
+        "notes": ["Any income analysis notes"]
+      },
+
+      "validation": {
+        "employer_verified": true/false,
+        "dates_consistent": true/false,
+        "math_verified": true/false,
+        "ytd_reconciles": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    INCOME CALCULATION METHODS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Base Income Conversion:
+    - Hourly: Rate × 40 hours × 52 ÷ 12
+    - Weekly: Amount × 52 ÷ 12
+    - Bi-weekly: Amount × 26 ÷ 12
+    - Semi-monthly: Amount × 2
+    - Monthly: As stated
+    - Annual: Amount ÷ 12
+
+    Variable Income (OT, Bonus, Commission):
+    - Generally use 2-year average
+    - Must show history/trend
+    - Declining trend may require explanation
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PAYSTUB REQUIREMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Minimum requirements:
+    - Most recent 30 days (typically 1-4 paystubs)
+    - Must show: employer name, employee name, pay period, earnings, YTD
+    - Should reconcile with W-2 or VOE
+
+  tools:
+  - name: langextract_tool
+    description: Extract income data from verification documents
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - income_verification
+  - paystub_processing
+  - underwriting_support
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

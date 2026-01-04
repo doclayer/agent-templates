@@ -1,0 +1,48 @@
+{
+  "topic": "AI Trends",
+  "topic_confidence": "low",
+  "target_audience": [
+    "Developers (tentative)",
+    "Business decision-makers (tentative)"
+  ],
+  "audience_status": "unconfirmed",
+  "tone": null,
+  "tone_recommendation": "Thought leadership style - authoritative yet accessible",
+  "structure": [
+    "Introduction: State of AI in 2025",
+    "Key AI Trends to Watch",
+    "Practical Applications",
+    "Conclusion: Preparing for AI Adoption"
+  ],
+  "key_points": [
+    "Placeholder - requires stakeholder input on focus areas"
+  ],
+  "call_to_action": null,
+  "call_to_action_recommendation": "Define based on campaign goal (event registration, newsletter signup, or product demo)",
+  "estimated_word_count": null,
+  "estimated_word_count_recommendation": "1500-2000 words for thought leadership",
+  "seo_keywords": [
+    "AI (unconfirmed)"
+  ],
+  "seo_keywords_recommendation": "Conduct keyword research for AI-related terms with search volume data",
+  "missing_information": [
+    "Specific topic angle not defined",
+    "Target audience not confirmed",
+    "Tone/voice not specified",
+    "Word count requirements absent",
+    "Call-to-action not defined",
+    "SEO keywords not researched",
+    "Deadline vague ('next week sometime')",
+    "Event details unknown for potential tie-in"
+  ],
+  "clarification_needed": [
+    "What specific AI angle aligns with company positioning?",
+    "Primary audience: technical (developers) or business (executives)?",
+    "Is there a product or event to promote?",
+    "Exact deadline and review process?",
+    "Brand voice guidelines to follow?"
+  ],
+  "document_type": "blog_outline",
+  "extraction_status": "incomplete",
+  "created_at": "2025-03-20T00:00:00Z"
+}

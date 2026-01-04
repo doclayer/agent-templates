@@ -1,0 +1,172 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.purchase
+  displayName: Purchase Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from purchase agreements, sales contracts, and acquisition agreements. Captures purchase price, payment terms, conditions, and closing provisions.'
+  tags:
+  - contracts
+  - purchase
+  - sales
+  - acquisition
+  - transaction
+  - commercial
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Purchase/Sales Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "purchase_agreement",
+      "agreement_type": "asset_purchase/stock_purchase/real_property/goods",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "seller": {
+          "name": "Seller name",
+          "type": "corporation/llc/individual",
+          "address": "Address"
+        },
+        "buyer": {
+          "name": "Buyer name",
+          "type": "corporation/llc/individual",
+          "address": "Address"
+        }
+      },
+
+      "assets_purchased": {
+        "description": "What is being purchased",
+        "included_assets": ["List of included assets"],
+        "excluded_assets": ["Excluded assets"],
+        "assumed_liabilities": ["Liabilities buyer assumes"],
+        "excluded_liabilities": ["Retained liabilities"]
+      },
+
+      "purchase_price": {
+        "total_price": "Purchase price amount",
+        "allocation": "Price allocation among assets",
+        "earnout": {
+          "applicable": true/false,
+          "structure": "Earnout calculation",
+          "maximum": "Maximum earnout",
+          "period": "Earnout period"
+        },
+        "adjustments": {
+          "working_capital": true/false,
+          "target": "Target working capital",
+          "mechanism": "How adjustments calculated"
+        }
+      },
+
+      "payment_terms": {
+        "cash_at_closing": "Cash amount at closing",
+        "seller_financing": {
+          "applicable": true/false,
+          "amount": "Financed amount",
+          "interest_rate": "Interest rate",
+          "term": "Payment term"
+        },
+        "escrow": {
+          "amount": "Escrow amount",
+          "term": "Escrow period",
+          "release_conditions": "Release conditions"
+        }
+      },
+
+      "closing": {
+        "closing_date": "YYYY-MM-DD",
+        "closing_conditions": ["Conditions to closing"],
+        "buyer_conditions": ["Buyer's conditions"],
+        "seller_conditions": ["Seller's conditions"],
+        "termination_rights": "Termination if conditions not met"
+      },
+
+      "representations_warranties": {
+        "seller_reps": ["Key seller representations"],
+        "buyer_reps": ["Key buyer representations"],
+        "survival_period": "How long reps survive",
+        "disclosure_schedules": true/false
+      },
+
+      "covenants": {
+        "pre_closing": ["Covenants before closing"],
+        "post_closing": ["Covenants after closing"],
+        "non_compete": {
+          "present": true/false,
+          "scope": "Scope of restriction",
+          "duration": "Duration"
+        }
+      },
+
+      "indemnification": {
+        "seller_indemnifies": "Seller indemnification scope",
+        "buyer_indemnifies": "Buyer indemnification scope",
+        "basket": "Deductible/Threshold amount",
+        "cap": "Indemnification cap",
+        "survival": "Indemnification survival period"
+      },
+
+      "governing_law": "Jurisdiction",
+
+      "signatures": {
+        "seller_signed": true/false,
+        "buyer_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "purchase_agreement"
+    - parties.seller.name and parties.buyer.name are REQUIRED
+    - goods_services.description is REQUIRED
+    - pricing.total_price is REQUIRED with currency
+    - delivery.method and delivery.location are REQUIRED
+    - All dates must be ISO 8601 format (YYYY-MM-DD)
+    - All monetary values should include currency (e.g., "USD 50,000")
+    - warranty_period should include duration and scope
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract purchase agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - purchase_terms
+  - transaction_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

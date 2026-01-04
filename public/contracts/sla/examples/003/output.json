@@ -1,0 +1,258 @@
+{
+  "document_type": "sla",
+  "sla_title": "Service Level Agreement - Exhibit A (Multi-Tier Hybrid Cloud Environment)",
+  "effective_date": "Per Master Agreement",
+  "version": "Draft v2.4",
+  "related_agreement": "Master Cloud Services Agreement",
+  "customer_type": "Healthcare Organization",
+
+  "service_description": {
+    "services_covered": [
+      "Tier 1: Mission Critical Healthcare Systems (EMR, PACS, Lab)",
+      "Tier 2: Business Critical Systems (HR, Finance, Supply Chain)",
+      "Tier 3: Standard Business Systems (Email, Collaboration)",
+      "Tier 4: Development/Test Environments"
+    ],
+    "services_excluded": [
+      "Third-party integrations not managed by Provider",
+      "Customer-managed VMs",
+      "Beta/preview features",
+      "Scheduled DR tests"
+    ],
+    "pending_scope": "Customer requests Epic EMR integration - under review",
+    "environments": ["Production (Tier 1-3)", "Dev/Test (Tier 4)"]
+  },
+
+  "availability_sla": {
+    "target_uptime": {
+      "tier_1": "99.99% (52.56 min downtime/year) - Customer disputes, requests 99.999% for EMR",
+      "tier_2": "99.95% (4.38 hours/year)",
+      "tier_3": "99.9% (8.76 hours/year)",
+      "tier_4": "99.5% (43.8 hours/year)"
+    },
+    "measurement_period": "Monthly",
+    "measurement_intervals": {
+      "tier_1": "5 minutes",
+      "tier_2": "5 minutes",
+      "tier_3": "15 minutes",
+      "tier_4": "Hourly"
+    },
+    "calculation_method": "((Total Minutes - Downtime) / Total Minutes) x 100",
+    "downtime_definition": "Service unavailable per polling",
+    "planned_maintenance": {
+      "excluded": true,
+      "tier_1_window": "Sunday 2:00-4:00 AM ET (monthly, 48-hour notice)",
+      "tier_2_4_window": "Saturday 10:00 PM - Sunday 6:00 AM ET (weekly)",
+      "disputed": "Customer requested no Tier 1 maintenance Nov-Feb (flu season) - declined"
+    },
+    "exclusions": [
+      "Scheduled maintenance",
+      "Emergency maintenance with notification",
+      "Customer-caused outages",
+      "Force majeure",
+      "Customer network/equipment failures"
+    ]
+  },
+
+  "performance_sla": [
+    {
+      "tier": "1",
+      "metric_name": "API Response Time",
+      "target": "< 200ms (95th percentile)",
+      "current_baseline": "280ms - improvement required",
+      "status": "GAP"
+    },
+    {
+      "tier": "1",
+      "metric_name": "Page Load",
+      "target": "< 2 seconds"
+    },
+    {
+      "tier": "1",
+      "metric_name": "Database Query",
+      "target": "< 100ms"
+    },
+    {
+      "tier": "2",
+      "metric_name": "API Response Time",
+      "target": "< 500ms (95th percentile)"
+    },
+    {
+      "metric_name": "Throughput",
+      "target": "10 Gbps sustained, 40 Gbps burst",
+      "customer_requirement": "25 Gbps for PACS imaging - capacity upgrade pending",
+      "status": "GAP"
+    }
+  ],
+
+  "support_sla": {
+    "support_hours": {
+      "tier_1": "24x7x365",
+      "tier_2": "24x7 (reduced weekend staffing)",
+      "tier_3_4": "Business hours 8 AM - 8 PM ET M-F"
+    },
+    "support_channels": null,
+    "severity_levels": [
+      {
+        "level": "Severity 1 (Critical)",
+        "definition": "Complete service outage affecting patient care systems",
+        "examples": "EMR down, PACS unavailable, Lab system failure, PHI access issues",
+        "response_time": "15 minutes (Customer requests 10 min - not capable)",
+        "update_frequency": "Every 30 minutes",
+        "resolution_target": "4 hours"
+      },
+      {
+        "level": "Severity 2 (High)",
+        "definition": "Major functionality impaired, no workaround",
+        "response_time": "1 hour",
+        "update_frequency": "Every 2 hours",
+        "resolution_target": "8 hours"
+      },
+      {
+        "level": "Severity 3 (Medium)",
+        "definition": "Functionality impaired, workaround available",
+        "response_time": "4 hours",
+        "update_frequency": "Daily",
+        "resolution_target": "3 business days"
+      },
+      {
+        "level": "Severity 4 (Low)",
+        "definition": "Minor issue, cosmetic, or enhancement",
+        "response_time": "1 business day",
+        "update_frequency": "Weekly",
+        "resolution_target": "Next release"
+      }
+    ],
+    "escalation_path": [
+      {"level": 1, "timeframe": "0-30 min", "contact": "On-call engineer"},
+      {"level": 2, "timeframe": "30-60 min", "contact": "Senior engineer + shift supervisor"},
+      {"level": 3, "timeframe": "1-2 hours", "contact": "Engineering manager + CSM"},
+      {"level": 4, "timeframe": "2+ hours", "contact": "VP Operations + Customer exec"}
+    ]
+  },
+
+  "service_credits": {
+    "credits_available": true,
+    "credit_calculation": {
+      "tier_1": [
+        {"availability_range": "99.9% - 99.99%", "credit_percentage": "10%"},
+        {"availability_range": "99.0% - 99.9%", "credit_percentage": "25%"},
+        {"availability_range": "95.0% - 99.0%", "credit_percentage": "50%"},
+        {"availability_range": "Below 95.0%", "credit_percentage": "100% + Termination Right"}
+      ],
+      "tier_2": [
+        {"availability_range": "99.5% - 99.95%", "credit_percentage": "10%"},
+        {"availability_range": "99.0% - 99.5%", "credit_percentage": "25%"},
+        {"availability_range": "Below 99.0%", "credit_percentage": "50%"}
+      ]
+    },
+    "response_time_credits": {
+      "s1_first_miss": "Warning",
+      "s1_second_miss": "5%",
+      "s1_third_plus": "10% per occurrence",
+      "disputed": "Customer wants credits from first S1 miss"
+    },
+    "credit_cap": {
+      "per_month": "100% of monthly fees for affected tier",
+      "per_year": "200% of annual fees for affected tier",
+      "disputed": "Customer wants 300% annual cap"
+    },
+    "credit_request_process": {
+      "request_required": true,
+      "request_deadline_days": 30,
+      "documentation_required": "Incident ticket number and documentation",
+      "validation_period": "15 business days",
+      "application": "Applied to future invoices, no cash refunds",
+      "disputed": "Customer wants auto-credit without request - declined"
+    },
+    "exclusive_remedy": null
+  },
+
+  "termination_rights": {
+    "chronic_failure_termination": true,
+    "chronic_failure_definition": [
+      "Tier 1 below 99.9% for 3 consecutive months",
+      "Tier 1 below 99.0% for any single month",
+      "S1 response SLA missed 5+ times in any quarter"
+    ],
+    "termination_notice": "30 days following chronic failure",
+    "cure_period": "30 days",
+    "additional_remedies": "6 months transition assistance at no cost; data export within 30 days"
+  },
+
+  "operational_commitments": {
+    "backup_frequency": null,
+    "backup_retention": null,
+    "disaster_recovery": {
+      "tier_1_rto": "1 hour (current infrastructure: 2 hours - upgrade required)",
+      "tier_1_rpo": "15 minutes (continuous replication)",
+      "tier_2_rto": "4 hours",
+      "tier_2_rpo": "1 hour",
+      "tier_3_4_rto": "24 hours",
+      "tier_3_4_rpo": "24 hours",
+      "dr_testing": "Tier 1: Quarterly; Tier 2: Semi-annual; Tier 3-4: Annual",
+      "last_test_result": "Q4 2025 Tier 1 test: 3.5-hour RTO - remediation in progress",
+      "geographic_redundancy": "East Coast (Virginia) + West Coast (Oregon)",
+      "third_site": "Customer requires for regulatory compliance - cost under review"
+    },
+    "security_requirements": [
+      "Critical vuln: 24 hours",
+      "High: 7 days",
+      "Medium: 30 days",
+      "Low: 90 days"
+    ],
+    "security_incident_notification": {
+      "potential_phi_breach": "1 hour",
+      "confirmed_phi_breach": "Immediate + 24-hour written report",
+      "non_phi_incident": "24 hours"
+    },
+    "penetration_testing": {
+      "frequency": "Annual third-party",
+      "results_sharing": "Within 30 days",
+      "current_status": "2025: 3 high findings, 2 remediated, 1 pending"
+    }
+  },
+
+  "measurement_reporting": {
+    "measurement_tools": "Datadog, PagerDuty",
+    "data_source": "Provider monitoring",
+    "customer_visibility": "Independent monitoring permitted",
+    "reporting_frequency": "Monthly within 10 business days",
+    "report_contents": [
+      "Availability metrics by tier",
+      "Incident summary with RCA",
+      "Performance metrics",
+      "Credit calculations",
+      "Capacity utilization"
+    ],
+    "real_time_dashboard": "In development - expected Q1 2026",
+    "dispute_process": "Joint technical review; third-party arbiter if needed (cost split)"
+  },
+
+  "definitions": [],
+
+  "open_issues": [
+    {"issue": "99.999% uptime for EMR", "status": "Disputed"},
+    {"issue": "Epic integration scope", "status": "Under review"},
+    {"issue": "API latency gap (280ms vs 200ms)", "status": "Improvement plan needed"},
+    {"issue": "PACS 25 Gbps throughput", "status": "Capacity upgrade pending"},
+    {"issue": "10-minute S1 response", "status": "Infrastructure gap"},
+    {"issue": "No maintenance during flu season", "status": "Declined"},
+    {"issue": "Auto-credit application", "status": "Declined"},
+    {"issue": "300% annual credit cap", "status": "Disputed"},
+    {"issue": "1-hour Tier 1 RTO", "status": "Upgrade required"},
+    {"issue": "Third DR site", "status": "Cost review"},
+    {"issue": "Real-time dashboard", "status": "Q1 2026"},
+    {"issue": "2025 pentest finding #3", "status": "Pending remediation"}
+  ],
+
+  "validation": {
+    "metrics_defined": true,
+    "targets_specified": true,
+    "credits_structure_clear": true,
+    "measurement_method_defined": true,
+    "exclusions_documented": true,
+    "performance_gaps_identified": true,
+    "document_status": "Draft v2.4 with 12 open issues and multiple performance gaps"
+  }
+}

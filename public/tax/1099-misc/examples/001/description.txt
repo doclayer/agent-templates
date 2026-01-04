@@ -1,0 +1,1 @@
+Example demonstrating extraction of miscellaneous income from Form 1099-MISC. Captures rental income, royalties, prizes, and other non-employment compensation for tax reporting.

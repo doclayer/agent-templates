@@ -1,0 +1,58 @@
+{
+  "document_type": "1099-int",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "VANGUARD BROKERAGE SERVICES",
+    "address": {
+      "street": "PO BOX 982901",
+      "city": "EL PASO",
+      "state": "TX",
+      "zip": "79998"
+    },
+    "tin": "XX-XXX4924",
+    "phone": "(877) 662-7447",
+    "rtq": ""
+  },
+  "recipient": {
+    "name": "SARAH E WILLIAMS",
+    "address": {
+      "street": "892 LAKEWOOD TERRACE, APT 4B",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98101"
+    },
+    "tin": "XXX-XX-9012",
+    "tin_type": "SSN",
+    "account_number": "85934721"
+  },
+  "interest_amounts": {
+    "box_1_interest_income": "1523.45",
+    "box_2_early_withdrawal_penalty": "125.00",
+    "box_3_us_savings_bonds": "892.34",
+    "box_4_federal_tax_withheld": "380.86",
+    "box_5_investment_expenses": "45.00",
+    "box_6_foreign_tax_paid": "28.50",
+    "box_7_foreign_country": "UNITED KINGDOM",
+    "box_8_tax_exempt_interest": "567.89",
+    "box_9_private_activity_bond": "123.45",
+    "box_10_market_discount": "0.00",
+    "box_11_bond_premium": "78.25",
+    "box_12_treasury_bond_premium": "34.50",
+    "box_13_tax_exempt_bond_premium": "22.15",
+    "box_14_tin_code": "912828YK0",
+    "box_15_state": "WA",
+    "box_16_state_id": "23-2834924",
+    "box_17_state_tax_withheld": "0.00"
+  },
+  "fatca_filing": true,
+  "cusip_numbers": ["912828YK0"],
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "interest_reported": true,
+    "year_valid": true
+  }
+}

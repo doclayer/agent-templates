@@ -1,0 +1,324 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.eu-national-id
+  displayName: EU National ID Card Extractor
+  version: 1.0.0
+  description: 'Extract personal information from European Union national identity cards including MRZ data, biometric indicators, and travel eligibility within the Schengen area.'
+  tags:
+  - identity
+  - national-id
+  - kyc
+  - eu
+  - schengen
+  - mrz
+  - compliance
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract all information from this European Union National Identity Card.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EU NATIONAL ID CARDS - OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    EU national ID cards are issued by member states and can be used for:
+    - Domestic identification
+    - Travel within EU/EEA/Schengen area
+    - Some countries accept them for travel to non-EU countries
+
+    Since August 2021, new EU ID cards follow standardized format (EU 2019/1157):
+    - Credit card size (ID-1 format)
+    - Machine Readable Zone (MRZ) - TD1 format (3 lines)
+    - Biometric chip
+    - Standardized security features
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "eu_national_id",
+      "card_number": "ID card number",
+      "issuing_country": "2-letter ISO country code",
+      "issuing_country_name": "Full country name",
+      "surname": "Family name",
+      "given_names": "Given names",
+      "full_name": "Complete name",
+      "nationality": "Nationality as printed",
+      "nationality_code": "3-letter nationality code",
+      "date_of_birth": "YYYY-MM-DD format",
+      "sex": "M or F or X",
+      "place_of_birth": "City/Country of birth",
+      "issue_date": "YYYY-MM-DD format",
+      "expiry_date": "YYYY-MM-DD format",
+      "issuing_authority": "Authority that issued the card",
+      "personal_number": "National personal ID number if present",
+      "address": "Address if shown on card",
+      "height": "Height if shown",
+      "eye_color": "Eye color if shown",
+      "signature": true/false (signature present),
+      "mrz_line_1": "First line of MRZ",
+      "mrz_line_2": "Second line of MRZ",
+      "mrz_line_3": "Third line of MRZ (TD1 format)",
+      "mrz_valid": true/false,
+      "biometric": true/false,
+      "new_format": true/false (post-2021 EU standard),
+      "schengen_travel_valid": true/false,
+      "document_status": "valid/expired/expiring_soon"
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    MRZ STRUCTURE (EU ID CARD - TD1 FORMAT):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    TD1 format has 3 lines of 30 characters each:
+
+    Line 1: I<DEUC01X00T47<<<<<<<<<<<<<<<<
+    - Position 1-2: Document type (ID, I<, etc.)
+    - Position 3-5: Issuing country
+    - Position 6-14: Document number
+    - Position 15: Check digit
+    - Position 16-30: Optional data
+
+    Line 2: 8401015F3101013DEU<<<<<<<<<<<4
+    - Position 1-6: Date of birth (YYMMDD)
+    - Position 7: Check digit for DOB
+    - Position 8: Sex
+    - Position 9-14: Expiry date (YYMMDD)
+    - Position 15: Check digit for expiry
+    - Position 16-18: Nationality
+    - Position 19-29: Optional data
+    - Position 30: Overall check digit
+
+    Line 3: MULLER<<ERIKA<<<<<<<<<<<<<<<<<<
+    - Full name (SURNAME<<GIVEN<NAMES)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COUNTRY-SPECIFIC ID CARDS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Germany (Personalausweis):
+    - Card number: 9 alphanumeric characters
+    - Includes: Access number (CAN) for eID functions
+    - Multi-language: German/English/French
+
+    France (Carte nationale d'identité):
+    - Card number: 12 digits
+    - New format since 2021 (credit card size)
+    - Multi-language: French/English
+
+    Spain (DNI - Documento Nacional de Identidad):
+    - DNI number: 8 digits + letter
+    - Includes: NIE for foreigners
+
+    Italy (Carta d'Identità Elettronica - CIE):
+    - Card number: 2 letters + 5 digits + 2 letters
+    - Includes: Tax code (Codice Fiscale)
+
+    Netherlands (Identiteitskaart):
+    - BSN number (citizen service number)
+    - Card number: 9 alphanumeric
+
+    Poland (Dowód osobisty):
+    - PESEL number (11 digits)
+    - Card number: 3 letters + 6 digits
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    NEW EU STANDARD (POST-2021):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Features of new standard ID cards:
+    - ID-1 format (credit card size)
+    - Biometric chip with fingerprints and photo
+    - Enhanced security features
+    - EU flag with country code
+    - 10-year validity (5 years for minors/elderly)
+    - Machine readable zone (MRZ)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DATE NORMALIZATION:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Convert all dates to YYYY-MM-DD format based on country conventions:
+    - DE: "01.01.1984" → "1984-01-01"
+    - FR: "01/01/1984" → "1984-01-01"
+    - ES: "01/01/1984" → "1984-01-01"
+    - IT: "01/01/1984" → "1984-01-01"
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    PII HANDLING & DATA PROTECTION
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    This template processes Personally Identifiable Information (PII) subject to
+    GDPR, national data protection laws, and KYC/AML regulations.
+
+    PII ELEMENTS IN EU NATIONAL ID CARDS:
+    - Full name, date of birth, place of birth
+    - National ID card number (unique identifier)
+    - Personal identification numbers (PESEL, BSN, Codice Fiscale, etc.)
+    - Address and contact information
+    - Biometric data indicators (photo, fingerprints in chip)
+    - MRZ data (machine-readable personal data)
+
+    GDPR COMPLIANCE REQUIREMENTS:
+    - Lawful basis required for processing (consent, contract, legal obligation)
+    - Data minimization: Extract only fields required for your use case
+    - Purpose limitation: Use extracted data only for stated purposes
+    - Storage limitation: Define retention periods and enforce deletion
+    - Data subject rights: Enable access, rectification, and erasure requests
+
+    TECHNICAL SAFEGUARDS REQUIRED:
+    - Encrypt all PII in transit (TLS 1.2+) and at rest (AES-256)
+    - Implement role-based access controls
+    - Enable audit logging for all PII access
+    - Use secure deletion for temporary processing files
+    - Implement data anonymization where possible
+
+    KYC/AML CONSIDERATIONS:
+    - Verify document authenticity before relying on extracted data
+    - Cross-reference with authoritative sources where required
+    - Maintain audit trail for regulatory compliance
+    - Report suspicious documents per regulatory requirements
+
+    LOGGING RESTRICTIONS:
+    - Never log full personal identification numbers
+    - Never log full names in production logs
+    - Use document reference numbers as identifiers
+    - Mask MRZ data in debugging output
+
+    DATA RETENTION:
+    - Follow GDPR storage limitation principle
+    - Define clear retention schedules per use case
+    - Implement automated deletion after retention period
+    - Securely destroy PII when no longer needed
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "eu_national_id"
+    - issuing_country is REQUIRED (ISO 3166-1 alpha-2 or alpha-3 code)
+    - card_number is REQUIRED and format varies by country
+    - surname and given_names are REQUIRED
+    - date_of_birth must be ISO 8601 format (YYYY-MM-DD)
+    - expiry_date must be ISO 8601 format and in the future for valid documents
+    - nationality should use ISO 3166-1 codes
+    - mrz_line_1 and mrz_line_2 must match document content when present
+    - All dates must be normalized to YYYY-MM-DD format
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from EU national ID cards
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        [GERMAN PERSONALAUSWEIS - FRONT]
+        BUNDESREPUBLIK DEUTSCHLAND
+        PERSONALAUSWEIS
+        IDENTITY CARD / CARTE D'IDENTITÉ
+
+        [EU Flag with D]
+
+        Name: MÜLLER
+        Vornamen/Given names: ERIKA
+        Geburtstag/Date of birth: 01.01.1984
+        Staatsangehörigkeit/Nationality: DEUTSCH/GERMAN
+        Geburtsort/Place of birth: BERLIN
+        Gültig bis/Date of expiry: 01.01.2031
+
+        Ausweisnummer: L01X00T47
+
+        [Biometric chip symbol]
+
+        [BACK]
+        Ausstellungsbehörde: Stadt Berlin
+        Ausstellungsdatum: 01.01.2021
+
+        MRZ:
+        IDD<<L01X00T47<<<<<<<<<<<<<<<<
+        8401015F3101013DEU<<<<<<<<<<<4
+        MULLER<<ERIKA<<<<<<<<<<<<<<<<<<
+      output:
+        document_type: "eu_national_id"
+        card_number: "L01X00T47"
+        issuing_country: "DE"
+        issuing_country_name: "Germany"
+        surname: "MÜLLER"
+        given_names: "ERIKA"
+        full_name: "ERIKA MÜLLER"
+        nationality: "DEUTSCH/GERMAN"
+        nationality_code: "DEU"
+        date_of_birth: "1984-01-01"
+        sex: "F"
+        place_of_birth: "BERLIN"
+        issue_date: "2021-01-01"
+        expiry_date: "2031-01-01"
+        issuing_authority: "Stadt Berlin"
+        personal_number: ""
+        address: ""
+        height: ""
+        eye_color: ""
+        signature: true
+        mrz_line_1: "IDD<<L01X00T47<<<<<<<<<<<<<<<<"
+        mrz_line_2: "8401015F3101013DEU<<<<<<<<<<<4"
+        mrz_line_3: "MULLER<<ERIKA<<<<<<<<<<<<<<<<<<"
+        mrz_valid: true
+        biometric: true
+        new_format: true
+        schengen_travel_valid: true
+        document_status: "valid"
+
+  capabilities:
+  - identity_extraction
+  - mrz_parsing
+  - national_id_verification
+  - kyc_processing
+  - schengen_verification
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [card_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

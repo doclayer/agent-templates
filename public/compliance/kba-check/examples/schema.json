@@ -1,0 +1,200 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KBA Verification Result",
+  "description": "Schema for Knowledge-Based Authentication verification results",
+  "type": "object",
+  "required": ["customer_name", "verification_date", "overall_result", "questions_total", "questions_correct"],
+  "properties": {
+    "customer_name": {
+      "type": "string",
+      "description": "Full legal name of the person being verified"
+    },
+    "customer_id": {
+      "type": ["string", "null"],
+      "description": "Internal customer or account identifier"
+    },
+    "date_of_birth": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Date of birth in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "ssn_last_four": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}$",
+      "description": "Last four digits of SSN (if provided)"
+    },
+    "verification_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Date and time of verification attempt (ISO 8601)"
+    },
+    "verification_provider": {
+      "type": ["string", "null"],
+      "description": "Name of KBA service provider"
+    },
+    "session_id": {
+      "type": ["string", "null"],
+      "description": "Unique session identifier for the verification attempt"
+    },
+    "attempt_number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Which attempt this is for this customer (1st, 2nd, etc.)"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question_id", "category", "question_text", "result"],
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "description": "Unique identifier for the question"
+          },
+          "category": {
+            "type": "string",
+            "enum": ["ADDRESS_HISTORY", "FINANCIAL", "PROPERTY", "EMPLOYMENT", "PERSONAL", "PUBLIC_RECORD"],
+            "description": "Category of the KBA question"
+          },
+          "question_text": {
+            "type": "string",
+            "description": "The question asked to the customer"
+          },
+          "answer_provided": {
+            "type": ["string", "null"],
+            "description": "Answer given by the customer"
+          },
+          "correct_answer": {
+            "type": ["string", "null"],
+            "description": "Expected correct answer (if available for review)"
+          },
+          "result": {
+            "type": "string",
+            "enum": ["MATCH", "NO_MATCH", "PARTIAL_MATCH", "TIMEOUT", "NO_DATA", "SKIPPED"],
+            "description": "Verification result for this question"
+          },
+          "data_source": {
+            "type": ["string", "null"],
+            "description": "Source of verification data (e.g., Credit Bureau, Public Records)"
+          },
+          "response_time_seconds": {
+            "type": ["integer", "null"],
+            "description": "Time taken to answer in seconds"
+          }
+        }
+      },
+      "description": "Array of KBA questions and results"
+    },
+    "questions_total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of questions asked"
+    },
+    "questions_correct": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of questions answered correctly"
+    },
+    "questions_incorrect": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of questions answered incorrectly"
+    },
+    "questions_timeout": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of questions that timed out"
+    },
+    "questions_no_data": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of questions where verification data was unavailable"
+    },
+    "pass_threshold": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum correct answers required to pass"
+    },
+    "overall_result": {
+      "type": "string",
+      "enum": ["PASS", "FAIL", "INCONCLUSIVE", "TIMEOUT", "ERROR"],
+      "description": "Overall verification result"
+    },
+    "confidence_score": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence score as decimal (0.00-1.00)"
+    },
+    "verification_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Data sources used for verification"
+    },
+    "risk_indicators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "indicator_type": {
+            "type": "string",
+            "description": "Type of risk indicator"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of the risk"
+          },
+          "severity": {
+            "type": "string",
+            "enum": ["LOW", "MEDIUM", "HIGH"],
+            "description": "Severity level of the indicator"
+          }
+        }
+      },
+      "description": "Risk indicators detected during verification"
+    },
+    "fraud_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Specific fraud indicators detected"
+    },
+    "session_duration_seconds": {
+      "type": ["integer", "null"],
+      "description": "Total time for the verification session in seconds"
+    },
+    "ip_address": {
+      "type": ["string", "null"],
+      "description": "IP address of the verification attempt"
+    },
+    "device_info": {
+      "type": ["string", "null"],
+      "description": "Device/browser information"
+    },
+    "geographic_location": {
+      "type": ["string", "null"],
+      "description": "Geographic location of the attempt"
+    },
+    "recommended_action": {
+      "type": "string",
+      "enum": ["APPROVE", "MANUAL_REVIEW", "ADDITIONAL_VERIFICATION", "REJECT", "RETRY_ALLOWED"],
+      "description": "Recommended next action based on results"
+    },
+    "action_taken": {
+      "type": ["string", "null"],
+      "description": "Action actually taken after verification"
+    },
+    "reviewer_notes": {
+      "type": ["string", "null"],
+      "description": "Notes from manual review if applicable"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of source document processed"
+    }
+  },
+  "additionalProperties": false
+}

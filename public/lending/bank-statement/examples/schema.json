@@ -1,0 +1,394 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bank Statement Extraction",
+  "description": "Schema for extracted bank statement data for mortgage underwriting",
+  "type": "object",
+  "required": [
+    "document_type",
+    "statement_period",
+    "account_info",
+    "balances"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "bank_statement",
+      "description": "Document type"
+    },
+    "statement_period": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        }
+      },
+      "description": "Statement period"
+    },
+    "bank_info": {
+      "type": "object",
+      "properties": {
+        "bank_name": {
+          "type": "string",
+          "description": "Bank name"
+        },
+        "branch": {
+          "type": "string",
+          "description": "Branch"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "routing_number": {
+          "type": "string",
+          "description": "Routing number"
+        }
+      },
+      "description": "Bank info"
+    },
+    "account_holder": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        }
+      },
+      "description": "Account holder"
+    },
+    "account_info": {
+      "type": "object",
+      "properties": {
+        "account_number": {
+          "type": "string",
+          "description": "Account number"
+        },
+        "account_number_last_4": {
+          "type": "string",
+          "description": "Account number last 4"
+        },
+        "account_type": {
+          "type": "string",
+          "enum": [
+            "checking",
+            "savings",
+            "money_market",
+            "cd"
+          ],
+          "description": "Account type"
+        },
+        "ownership_type": {
+          "type": "string",
+          "description": "Ownership type"
+        }
+      },
+      "description": "Account info"
+    },
+    "balances": {
+      "type": "object",
+      "properties": {
+        "beginning_balance": {
+          "type": "string",
+          "description": "Beginning balance"
+        },
+        "ending_balance": {
+          "type": "string",
+          "description": "Ending balance"
+        },
+        "average_balance": {
+          "type": "string",
+          "description": "Average balance"
+        },
+        "lowest_balance": {
+          "type": "string",
+          "description": "Lowest balance"
+        }
+      },
+      "description": "Balances"
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_deposits": {
+          "type": "string",
+          "description": "Total "
+        },
+        "deposit_count": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Deposit count"
+        },
+        "total_withdrawals": {
+          "type": "string",
+          "description": "Total "
+        },
+        "withdrawal_count": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Withdrawal count"
+        },
+        "total_fees": {
+          "type": "string",
+          "description": "Total "
+        },
+        "interest_earned": {
+          "type": "string",
+          "description": "Interest earned"
+        }
+      },
+      "description": "Summary"
+    },
+    "deposits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "source_identified": {
+            "type": "string",
+            "description": "Source identified"
+          },
+          "large_deposit": {
+            "type": "boolean",
+            "description": "Large deposit"
+          }
+        }
+      },
+      "description": "Deposits"
+    },
+    "recurring_transactions": {
+      "type": "object",
+      "properties": {
+        "deposits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "typical_amount": {
+                "type": "string",
+                "description": "Typical amount"
+              },
+              "frequency": {
+                "type": "string",
+                "description": "Frequency"
+              },
+              "source_type": {
+                "type": "string",
+                "description": "Source type"
+              }
+            }
+          },
+          "description": "Deposits"
+        },
+        "withdrawals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "typical_amount": {
+                "type": "string",
+                "description": "Typical amount"
+              },
+              "frequency": {
+                "type": "string",
+                "description": "Frequency"
+              },
+              "payment_type": {
+                "type": "string",
+                "description": "Payment type"
+              }
+            }
+          },
+          "description": "Withdrawals"
+        }
+      },
+      "description": "Recurring transactions"
+    },
+    "large_deposits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "source_verification_needed": {
+            "type": "boolean",
+            "description": "Source verification needed"
+          },
+          "potential_source": {
+            "type": "string",
+            "description": "Potential source"
+          }
+        }
+      },
+      "description": "Large deposits"
+    },
+    "nsf_overdrafts": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Count"
+        },
+        "total_fees": {
+          "type": "string",
+          "description": "Total "
+        },
+        "pattern": {
+          "type": "string",
+          "enum": [
+            "none",
+            "occasional",
+            "frequent"
+          ],
+          "description": "Pattern"
+        }
+      },
+      "description": "Nsf overdrafts"
+    },
+    "income_analysis": {
+      "type": "object",
+      "properties": {
+        "identifiable_income_deposits": {
+          "type": "string",
+          "description": "Identifiable income deposits"
+        },
+        "average_monthly_deposits": {
+          "type": "string",
+          "description": "Average monthly deposits"
+        },
+        "primary_income_source": {
+          "type": "string",
+          "description": "Primary income source"
+        },
+        "secondary_income_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Secondary income sources"
+        }
+      },
+      "description": "Income analysis"
+    },
+    "asset_verification": {
+      "type": "object",
+      "properties": {
+        "qualifying_balance": {
+          "type": "string",
+          "description": "Qualifying balance"
+        },
+        "seasoned": {
+          "type": "boolean",
+          "description": "Seasoned"
+        },
+        "large_deposits_requiring_source": {
+          "type": "string",
+          "description": "Large deposits requiring source"
+        }
+      },
+      "description": "Asset verification"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "statement_authentic": {
+          "type": "boolean",
+          "description": "Statement authentic"
+        },
+        "all_pages_present": {
+          "type": "boolean",
+          "description": "All pages present"
+        },
+        "account_holder_matches_borrower": {
+          "type": "boolean",
+          "description": "Account holder matches borrower"
+        },
+        "balances_reconcile": {
+          "type": "boolean",
+          "description": "Balances reconcile"
+        },
+        "dates_consecutive": {
+          "type": "boolean",
+          "description": "Dates consecutive"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

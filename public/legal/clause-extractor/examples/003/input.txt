@@ -1,0 +1,116 @@
+AMENDED AND RESTATED MASTER SERVICES AGREEMENT
+
+This Amended and Restated Master Services Agreement (the "Restated Agreement") is entered into as of September 1, 2024 (the "Restatement Date"), by and among:
+
+(1) ATLANTIC FINANCIAL SERVICES PLC, a public limited company incorporated under the laws of England and Wales with registered number 12345678 and having its registered office at 100 Bishopsgate, London, EC2N 4AG, United Kingdom ("AFS UK");
+
+(2) ATLANTIC FINANCIAL SERVICES (IRELAND) DAC, a designated activity company incorporated under the laws of Ireland with registration number 654321 and having its registered office at 25 St. Stephen's Green, Dublin 2, Ireland ("AFS Ireland"); and
+
+(3) ATLANTIC FINANCIAL SERVICES CORP., a corporation organized under the laws of Delaware, United States, with principal offices at 200 Park Avenue, New York, NY 10166 ("AFS US")
+
+(AFS UK, AFS Ireland, and AFS US collectively referred to as the "Service Providers" or individually as a "Service Provider")
+
+AND
+
+(4) GLOBAL ASSET MANAGERS LIMITED, a company incorporated under the laws of the Cayman Islands with registered number MC-987654 and having its registered office at PO Box 309, Ugland House, George Town, Grand Cayman, Cayman Islands ("Client")
+
+RECITALS
+
+A.    The parties entered into that certain Master Services Agreement dated January 15, 2019 (the "Original Agreement").
+
+B.    The parties entered into Amendment No. 1 to the Original Agreement dated March 20, 2020, which modified certain pricing terms and added disaster recovery services ("First Amendment").
+
+C.    The parties entered into Amendment No. 2 to the Original Agreement dated July 1, 2021, which added AFS Ireland as a party following Brexit and modified data protection provisions ("Second Amendment").
+
+D.    The parties entered into Amendment No. 3 to the Original Agreement dated December 15, 2022, which added cybersecurity requirements and incident response protocols ("Third Amendment").
+
+E.    The parties now wish to amend and restate the Original Agreement, as previously amended, to consolidate all amendments and incorporate additional terms regarding artificial intelligence services and updated regulatory requirements.
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements hereinafter set forth, the parties agree as follows:
+
+ARTICLE 6 - GOVERNING LAW AND DISPUTE RESOLUTION
+
+6.1 Tiered Governing Law. The following governing law provisions shall apply based on which Service Provider is performing the Services:
+
+(a) For Services performed by AFS UK: This Agreement shall be governed by and construed in accordance with the laws of England and Wales, without regard to its conflicts of law principles.
+
+(b) For Services performed by AFS Ireland: This Agreement shall be governed by and construed in accordance with the laws of Ireland, without regard to its conflicts of law principles.
+
+(c) For Services performed by AFS US: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflicts of law principles.
+
+(d) For joint or combined Services: The governing law shall be determined by which Service Provider has primary responsibility as designated in the applicable Statement of Work; absent such designation, English law shall apply.
+
+6.2 Dispute Resolution. The parties agree to resolve disputes through the following tiered process:
+
+(a) Escalation. Any dispute arising out of or relating to this Agreement shall first be referred to the designated relationship managers of each party for resolution within thirty (30) days.
+
+(b) Mediation. If the dispute is not resolved through escalation, the parties shall attempt to resolve the dispute through mediation administered by the Centre for Effective Dispute Resolution (CEDR) in London for disputes subject to English or Irish law, or JAMS in New York for disputes subject to New York law. Mediation shall be completed within sixty (60) days.
+
+(c) Arbitration. If mediation is unsuccessful, the dispute shall be finally resolved by arbitration:
+    (i) For disputes subject to English or Irish law: administered by the London Court of International Arbitration (LCIA) under the LCIA Rules then in force;
+    (ii) For disputes subject to New York law: administered by the International Centre for Dispute Resolution (ICDR) under the ICDR International Arbitration Rules then in force;
+
+    The arbitration shall be conducted by three arbitrators. The seat of arbitration shall be London (for LCIA arbitration) or New York (for ICDR arbitration). The language of the arbitration shall be English.
+
+(d) Injunctive Relief. Notwithstanding the foregoing, either party may seek injunctive or other equitable relief in any court of competent jurisdiction to protect its confidential information, intellectual property rights, or to enforce the non-compete provisions herein.
+
+ARTICLE 9 - LIMITATION OF LIABILITY (As Amended by Third Amendment)
+
+9.1 Exclusion of Consequential Damages. IN NO EVENT SHALL ANY SERVICE PROVIDER BE LIABLE TO CLIENT FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES, EVEN IF SUCH SERVICE PROVIDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+9.2 Aggregate Liability Cap. Subject to Section 9.4, the aggregate liability of each Service Provider under this Agreement (whether in contract, tort, negligence, strict liability, or otherwise) shall not exceed:
+
+(a) For AFS UK: the greater of (i) GBP 5,000,000 or (ii) the total fees paid by Client to AFS UK in the twelve (12) months preceding the claim;
+
+(b) For AFS Ireland: the greater of (i) EUR 5,000,000 or (ii) the total fees paid by Client to AFS Ireland in the twelve (12) months preceding the claim;
+
+(c) For AFS US: the greater of (i) USD 5,000,000 or (ii) the total fees paid by Client to AFS US in the twelve (12) months preceding the claim.
+
+9.3 Cross-Border Liability. In no event shall the aggregate liability of all Service Providers combined exceed USD 20,000,000 (or the equivalent in GBP or EUR at the prevailing exchange rate at the time of claim) for all claims arising out of or related to this Agreement during any consecutive twelve (12) month period.
+
+9.4 Carve-Outs from Liability Caps. The limitations set forth in Sections 9.1 and 9.2 shall not apply to:
+
+(a) A Service Provider's indemnification obligations under Article 10;
+(b) A Service Provider's gross negligence, willful misconduct, or fraud;
+(c) Breach of confidentiality obligations under Article 12;
+(d) Breach of data protection obligations under Article 13;
+(e) Infringement of the other party's intellectual property rights;
+(f) [Added by Third Amendment] Liability arising from a cybersecurity incident caused by a Service Provider's failure to maintain the security standards set forth in Schedule C.
+
+9.5 Time Limitation. [Added by Second Amendment] Any claim under this Agreement must be brought within:
+
+(a) For claims subject to English law: six (6) years from the date the cause of action arose;
+(b) For claims subject to Irish law: six (6) years from the date the cause of action arose;
+(c) For claims subject to New York law: the earlier of (i) six (6) years from the date of breach or (ii) four (4) years from the date the cause of action accrued under the applicable statute of limitations.
+
+ARTICLE 15 - ANTI-BRIBERY AND SANCTIONS COMPLIANCE
+
+15.1 Anti-Bribery Compliance. Each party represents, warrants, and covenants that it shall comply with:
+
+(a) The UK Bribery Act 2010 and any regulations thereunder;
+(b) The US Foreign Corrupt Practices Act of 1977 (FCPA);
+(c) The Irish Criminal Justice (Corruption Offences) Act 2018;
+(d) The Cayman Islands Anti-Corruption Law (2019 Revision);
+(e) Any other applicable anti-bribery or anti-corruption laws.
+
+15.2 Sanctions Compliance. Each party represents, warrants, and covenants that:
+
+(a) Neither it nor any of its directors, officers, employees, agents, or affiliates is a Sanctioned Person or is owned or controlled by a Sanctioned Person;
+
+(b) It shall not use any funds received under this Agreement, directly or indirectly, in connection with any activities involving a Sanctioned Person or Sanctioned Country;
+
+(c) For purposes of this Section:
+    (i) "Sanctioned Person" means any person or entity that is the subject of sanctions administered or enforced by the U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC), the U.S. Department of State, the United Nations Security Council, the European Union, Her Majesty's Treasury of the United Kingdom, or any other relevant governmental authority;
+    (ii) "Sanctioned Country" means any country or territory that is, or whose government is, the subject of comprehensive territorial sanctions.
+
+ARTICLE 18 - SUCCESSOR PROVISIONS FROM PRIOR AMENDMENTS
+
+18.1 Preservation of Amendment Rights. Notwithstanding the restatement of the Original Agreement, the following provisions from prior amendments shall remain in full force and effect and are hereby incorporated by reference:
+
+(a) From First Amendment: The pricing adjustment mechanism set forth in Exhibit A-1 of the First Amendment shall continue to apply for the remainder of the initial term;
+
+(b) From Second Amendment: The enhanced data subject rights procedures in Schedule D of the Second Amendment (now incorporated as Schedule D to this Restated Agreement);
+
+(c) From Third Amendment: The cybersecurity incident response plan and notification timelines in Appendix I (now incorporated as Appendix I to this Restated Agreement).
+
+18.2 Conflict Resolution. In the event of any conflict between the terms of this Restated Agreement and any provision incorporated from a prior amendment, the terms of this Restated Agreement shall prevail, except where the prior amendment expressly states that its terms are intended to supersede any future amendments.

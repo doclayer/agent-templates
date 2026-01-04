@@ -1,0 +1,1 @@
+Edge case: Cash-out refinance closing disclosure with subordinate lien (HELOC) payoff. Demonstrates extraction of multiple lien payoffs, cash-out proceeds calculation, rescission rights disclosure, and lien release documentation for TRID compliance.

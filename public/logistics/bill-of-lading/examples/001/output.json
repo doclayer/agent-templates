@@ -1,0 +1,167 @@
+{
+  "document_type": "bill_of_lading",
+  "bl_type": "master",
+  "bl_number": "MSCU24031567890",
+  "booking_number": "BK789456123",
+  "document_date": "2024-03-18",
+  "carrier_info": {
+    "carrier_name": "MSC Mediterranean Shipping Company S.A.",
+    "carrier_code": "MSCU",
+    "vessel_name": "MSC ISABELLA",
+    "voyage_number": "IA412W",
+    "flag_state": "Panama",
+    "imo_number": "9839430"
+  },
+  "shipper": {
+    "name": "SHANGHAI SUNRISE MANUFACTURING CO., LTD",
+    "address": {
+      "street": "No. 888 Pudong Avenue, Building C, Pudong New District",
+      "city": "Shanghai",
+      "state_province": null,
+      "postal_code": "200120",
+      "country": "China",
+      "country_code": "CN"
+    },
+    "contact": null,
+    "phone": "+86 21 5888 9999",
+    "email": "export@shanghaisunrise.cn"
+  },
+  "consignee": {
+    "name": "EUROPARTS DISTRIBUTION B.V.",
+    "to_order": false,
+    "to_order_of": null,
+    "address": {
+      "street": "Waalhaven Zuid 58",
+      "city": "Rotterdam",
+      "state_province": null,
+      "postal_code": "3089 JH",
+      "country": "Netherlands",
+      "country_code": "NL"
+    },
+    "contact": null,
+    "phone": "+31 10 495 8800"
+  },
+  "notify_party": {
+    "name": "DUTCH LOGISTICS PARTNERS",
+    "address": "Westblaak 100, 3012 KM Rotterdam, Netherlands",
+    "phone": "+31 10 411 2233"
+  },
+  "routing": {
+    "port_of_loading": "Shanghai, China",
+    "port_of_loading_code": "CNSHA",
+    "port_of_discharge": "Rotterdam, Netherlands",
+    "port_of_discharge_code": "NLRTM",
+    "place_of_receipt": "Shanghai CFS",
+    "place_of_delivery": "Rotterdam",
+    "transshipment_port": null,
+    "on_board_date": "2024-03-18",
+    "estimated_arrival": null
+  },
+  "containers": [
+    {
+      "container_number": "MSCU4567891",
+      "container_type": "40HC",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "SH2024789",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28450,
+      "vgm_method": null,
+      "temperature": null,
+      "humidity": null
+    },
+    {
+      "container_number": "MSCU4567892",
+      "container_type": "40HC",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "SH2024790",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 27890,
+      "vgm_method": null,
+      "temperature": null,
+      "humidity": null
+    },
+    {
+      "container_number": "MSCU4567893",
+      "container_type": "40HC",
+      "container_size": "40",
+      "container_status": "FCL",
+      "seal_number": "SH2024791",
+      "tare_weight": null,
+      "tare_weight_unit": "KG",
+      "vgm": 28120,
+      "vgm_method": null,
+      "temperature": null,
+      "humidity": null
+    }
+  ],
+  "cargo_details": [
+    {
+      "marks_numbers": "EUROPARTS ROTTERDAM PO# EP-2024-0892 C/NO. 1-450 MADE IN CHINA",
+      "description": "AUTOMOTIVE SPARE PARTS - BRAKE PADS AND ROTORS, SUSPENSION COMPONENTS, ENGINE PARTS",
+      "hs_code": "8708.30.5000, 8708.80.9000",
+      "package_count": 450,
+      "package_type": "CARTONS",
+      "gross_weight": 25460,
+      "gross_weight_unit": "KG",
+      "net_weight": null,
+      "net_weight_unit": null,
+      "volume": 95.5,
+      "volume_unit": "CBM"
+    }
+  ],
+  "cargo_totals": {
+    "total_packages": 450,
+    "total_gross_weight": 25460,
+    "total_gross_weight_unit": "KG",
+    "total_volume": 95.5,
+    "total_volume_unit": "CBM",
+    "total_containers": 3
+  },
+  "freight_charges": {
+    "freight_terms": "Prepaid",
+    "freight_payable_at": "Shanghai",
+    "freight_amount": null,
+    "currency": null,
+    "incoterms": "FOB",
+    "incoterms_place": "Shanghai"
+  },
+  "bl_terms": {
+    "shipped_on_board": true,
+    "clean_bl": true,
+    "clauses": [],
+    "number_of_originals": 3,
+    "negotiable": false,
+    "liner_terms": null
+  },
+  "documentary_credit": {
+    "lc_number": null,
+    "lc_issuing_bank": null,
+    "lc_date": null
+  },
+  "references": {
+    "shipper_reference": null,
+    "forwarder_reference": null,
+    "po_number": "EP-2024-0892",
+    "export_reference": null
+  },
+  "agent_info": {
+    "agent_name": null,
+    "agent_address": null
+  },
+  "issue_info": {
+    "place_of_issue": "Shanghai, China",
+    "date_of_issue": "2024-03-18",
+    "signatory": "As Agent for the Carrier"
+  },
+  "validation": {
+    "bl_number_present": true,
+    "parties_complete": true,
+    "container_numbers_valid": true,
+    "weights_provided": true,
+    "on_board_notation": true
+  }
+}

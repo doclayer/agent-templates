@@ -1,0 +1,1 @@
+Edge case: 1099 contractor income verification with variable income across multiple clients. Demonstrates extraction of 1099-NEC forms from multiple payers, Schedule C profit/loss analysis, client concentration assessment, 2-year income averaging for self-employment, and CPA attestation letter for mortgage underwriting.

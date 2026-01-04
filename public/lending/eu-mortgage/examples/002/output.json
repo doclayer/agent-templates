@@ -1,0 +1,116 @@
+{
+  "document_type": "eu_mortgage",
+  "document_subtype": "esis",
+  "country": "FR",
+  "language": "French",
+  "currency": "EUR",
+  "lender_info": {
+    "name": "Credit Immobilier de France",
+    "address": "45 Avenue des Champs-Elysees, 75008 Paris, France",
+    "registration_number": "FR-789456123",
+    "supervisory_authority": "Autorite de Controle Prudentiel et de Resolution (ACPR)",
+    "contact": "+33 1 44 55 66 77"
+  },
+  "borrower_info": {
+    "name": "Jean-Pierre MARTIN",
+    "address": "23 Rue du Faubourg Saint-Honore, 75008 Paris, France",
+    "co_borrower": {
+      "present": false
+    }
+  },
+  "property_info": {
+    "address": {
+      "street": "23 Rue du Faubourg Saint-Honore",
+      "postal_code": "75008",
+      "city": "Paris",
+      "country": "France"
+    },
+    "property_type": "apartment",
+    "size_sqm": 72,
+    "rooms": 3,
+    "year_built": 1920,
+    "land_registry_reference": "Section AB, Parcelle 456"
+  },
+  "valuation": {
+    "market_value": "380000.00",
+    "valuation_date": "2024-10-20",
+    "valuation_method": "sales_comparison"
+  },
+  "loan_terms": {
+    "loan_amount": "280000.00",
+    "loan_purpose": "purchase",
+    "interest_rate": {
+      "type": "fixed",
+      "initial_rate": "3.45",
+      "fixed_period_years": 20
+    },
+    "aprc": "3.78",
+    "term_months": 240,
+    "start_date": "2024-11-01",
+    "maturity_date": "2044-11-01",
+    "repayment_type": "annuity"
+  },
+  "monthly_payment": {
+    "principal_interest": "1615.23",
+    "property_insurance": "45.00",
+    "life_insurance": "65.00",
+    "total": "1725.23"
+  },
+  "costs_and_fees": {
+    "arrangement_fee": "1400.00",
+    "valuation_fee": "350.00",
+    "notary_fees": "0.00",
+    "land_registry_fees": "0.00",
+    "brokerage_fee": "2800.00",
+    "total_upfront_costs": "6790.00"
+  },
+  "esis_specific": {
+    "product_description": "Pret Immobilier avec garantie hypothecaire - Taux fixe sur 20 ans",
+    "early_repayment": {
+      "allowed": true,
+      "penalty": "Maximum 3% du capital restant ou 6 mois d'interets (le plus faible)",
+      "notice_period": "None specified"
+    },
+    "flexible_features": {
+      "overpayments_allowed": true,
+      "payment_holidays": true,
+      "portable": true
+    },
+    "total_amount_payable": "396456.00",
+    "cooling_off_period": "10 days",
+    "reflection_period": "10 calendar days minimum"
+  },
+  "security": {
+    "mortgage_type": "caution_bancaire",
+    "mortgage_rank": "first",
+    "mortgage_amount": "280000.00",
+    "additional_security": ["Credit Logement guarantee"]
+  },
+  "insurance_requirements": {
+    "building_insurance": true,
+    "life_insurance": true,
+    "unemployment_insurance": false,
+    "insurance_provider": "Delegation allowed (loi Lagarde)"
+  },
+  "country_specific": {
+    "fr_france": {
+      "hypotheque_conventionnelle": false,
+      "privilege_preteur_deniers": false,
+      "caution_bancaire": true,
+      "assurance_emprunteur": "Required - 100% coverage per borrower"
+    }
+  },
+  "regulatory_compliance": {
+    "mcd_compliant": true,
+    "esis_provided": true,
+    "affordability_assessed": true,
+    "reflection_period_observed": true,
+    "adequate_explanations": true
+  },
+  "validation": {
+    "all_mandatory_fields_present": true,
+    "aprc_calculated_correctly": true,
+    "terms_clear": true,
+    "signatures_present": false
+  }
+}

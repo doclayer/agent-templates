@@ -1,0 +1,1 @@
+Consolidated balance sheet showing current assets, liabilities, and equity as of specific dates. Demonstrates extraction of asset composition, working capital calculation, and year-over-year comparative analysis.

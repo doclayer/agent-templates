@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Salary Benchmark",
+  "description": "Salary Benchmark: Compare proposed salary to market data and output percentile.",
+  "type": "object",
+  "properties": {
+    "position": {
+      "type": "string",
+      "description": "Position"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location"
+    },
+    "industry": {
+      "type": "string",
+      "description": "Industry"
+    },
+    "proposed_salary": {
+      "type": "string",
+      "description": "Proposed salary"
+    },
+    "percentile_25": {
+      "type": "string",
+      "description": "Percentile 25"
+    },
+    "percentile_50": {
+      "type": "string",
+      "description": "Percentile 50"
+    },
+    "percentile_75": {
+      "type": "string",
+      "description": "Percentile 75"
+    },
+    "percentile_90": {
+      "type": "string",
+      "description": "Percentile 90"
+    },
+    "proposed_percentile": {
+      "type": "string",
+      "description": "Proposed percentile"
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "Recommendation"
+    },
+    "data_source": {
+      "type": "string",
+      "description": "Data source"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "employee_name": {
+      "type": "string",
+      "description": "Employee name"
+    },
+    "current_role": {
+      "type": "string",
+      "description": "Current role"
+    },
+    "tenure": {
+      "type": "string",
+      "description": "Tenure"
+    },
+    "current_salary": {
+      "type": "string",
+      "description": "Current salary"
+    },
+    "current_percentile": {
+      "type": "string",
+      "description": "Current percentile"
+    },
+    "gap_to_median": {
+      "type": "string",
+      "description": "Gap to median"
+    },
+    "proposed_increase": {
+      "type": "string",
+      "description": "Proposed increase"
+    },
+    "new_salary": {
+      "type": "string",
+      "description": "New salary"
+    },
+    "new_percentile": {
+      "type": "string",
+      "description": "New percentile"
+    },
+    "effective_date": {
+      "type": "string",
+      "description": "Effective date"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

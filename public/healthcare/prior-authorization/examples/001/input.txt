@@ -1,0 +1,147 @@
+===============================================================================
+                    PRIOR AUTHORIZATION REQUEST FORM
+===============================================================================
+
+                        SUMMIT HEALTH INSURANCE
+                     Prior Authorization Department
+                     P.O. Box 12345, Chicago, IL 60601
+                     Phone: 1-800-555-AUTH | Fax: 1-800-555-1234
+
+===============================================================================
+                           REQUEST INFORMATION
+===============================================================================
+
+Date of Request: November 15, 2024
+Authorization Request Number: PA-2024-1115-78234
+Request Type: [ ] Standard   [X] Urgent   [ ] Expedited
+Reason for Urgency: Patient experiencing severe pain limiting mobility
+
+===============================================================================
+                           MEMBER INFORMATION
+===============================================================================
+
+Member Name: Robert James Wilson
+Member ID: SHI-445566778
+Date of Birth: 04/18/1972
+Group Number: GRP-ACME-2024
+Plan Name: Summit Preferred PPO
+Phone: (312) 555-9876
+
+Address:
+1234 Maple Avenue
+Chicago, IL 60614
+
+===============================================================================
+                      REQUESTING PROVIDER INFORMATION
+===============================================================================
+
+Provider Name: Dr. Sarah Chen, MD
+NPI: 1234567890
+Specialty: Orthopedic Surgery
+Practice Name: Midwest Orthopedic Associates
+
+Address:
+500 Medical Center Drive, Suite 300
+Chicago, IL 60611
+
+Phone: (312) 555-4567
+Fax: (312) 555-4568
+Contact Person: Jennifer Martinez, PA Coordinator
+
+===============================================================================
+                       SERVICE REQUESTED
+===============================================================================
+
+Service Type: [X] Imaging   [ ] Procedure   [ ] Medication   [ ] DME   [ ] Admission
+
+Service Description: MRI of Lumbar Spine without contrast
+
+CPT Code(s): 72148
+
+ICD-10 Diagnosis Code(s):
+  Primary: M54.5 - Low back pain
+  Secondary: M51.16 - Intervertebral disc degeneration, lumbar region
+             G89.29 - Other chronic pain
+
+Place of Service: Midwest Imaging Center (NPI: 9876543210)
+Requested Start Date: November 20, 2024
+Requested End Date: December 20, 2024 (one-time service)
+
+===============================================================================
+                       CLINICAL INFORMATION
+===============================================================================
+
+Primary Diagnosis: Chronic low back pain with radiculopathy
+
+Clinical History:
+Patient is a 52-year-old male with 6-month history of progressive low back
+pain with radiation to left lower extremity. Pain rated 7-8/10, worse with
+prolonged standing or sitting. Numbness and tingling reported in L5
+dermatome distribution.
+
+Symptoms:
+- Persistent low back pain (6+ months)
+- Left leg radicular pain
+- Numbness/tingling left foot
+- Difficulty with ambulation
+- Sleep disturbance due to pain
+
+Prior Treatments Attempted:
+1. Physical therapy (12 sessions) - July-September 2024
+   Outcome: Minimal improvement, discontinued due to increased pain
+2. NSAIDs (Ibuprofen 800mg TID x 4 weeks) - August 2024
+   Outcome: Inadequate pain relief, GI side effects
+3. Muscle relaxants (Cyclobenzaprine 10mg) - September 2024
+   Outcome: Drowsiness, minimal benefit
+4. Chiropractic care (6 visits) - October 2024
+   Outcome: Temporary relief only
+
+Physical Examination Findings:
+- Positive straight leg raise at 45 degrees (left)
+- Decreased ankle reflex (left)
+- Weakness in left EHL (4/5)
+- Tenderness L4-L5, L5-S1 region
+- Antalgic gait
+
+Clinical Rationale/Medical Necessity:
+MRI is medically necessary to evaluate for disc herniation, spinal stenosis,
+or other structural abnormality causing radicular symptoms. Conservative
+treatment has failed over 6 months. Imaging is required to determine
+appropriate next steps which may include epidural steroid injection or
+surgical consultation if significant pathology identified.
+
+-------------------------------------------------------------------------------
+                         ATTACHMENTS INCLUDED
+-------------------------------------------------------------------------------
+
+[X] Clinical/Office Notes (last 3 visits)
+[X] Physical Therapy Records
+[ ] Lab Results
+[ ] Prior Imaging Reports
+[X] Consultation Notes
+[ ] Letter of Medical Necessity
+[ ] Prescription History
+
+===============================================================================
+                       PROVIDER ATTESTATION
+===============================================================================
+
+I certify that the information provided is accurate and complete to the best
+of my knowledge. The requested service is medically necessary for the
+diagnosis and/or treatment of the patient's condition.
+
+Provider Signature: [Electronic Signature - Dr. Sarah Chen, MD]
+Date: November 15, 2024
+NPI: 1234567890
+
+===============================================================================
+                         FOR HEALTH PLAN USE ONLY
+===============================================================================
+
+Date Received: _______________
+Assigned Reviewer: _______________
+Decision: [ ] Approved  [ ] Denied  [ ] Pend  [ ] Modified
+Decision Date: _______________
+Authorization Number: _______________
+
+===============================================================================

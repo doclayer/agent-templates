@@ -1,0 +1,204 @@
+BANK RECONCILIATION STATEMENT
+=====================================
+
+Company: GlobalTrade Partners LLC
+Account: Multi-Currency Operating Account
+Bank: HSBC International
+Account Number: ****-7892
+Period Ending: December 31, 2024
+
+Prepared by: Chen Wei, Senior Accountant
+Reviewed by: Maria Santos, CFO
+Preparation Date: January 8, 2025
+
+-------------------------------------------
+BANK STATEMENT SUMMARY (MULTI-CURRENCY)
+-------------------------------------------
+
+Statement Date: December 31, 2024
+Base Currency: USD
+
+USD Account:
+Beginning Balance (Dec 1): $345,678.90
+Total Deposits: $567,890.45
+Total Withdrawals: $478,234.56
+Ending Balance per Bank: $435,334.79
+
+EUR Sub-Account (converted at 1.08 USD/EUR):
+Beginning Balance: EUR 125,000.00 ($135,000.00 USD equivalent)
+Ending Balance: EUR 98,500.00 ($106,380.00 USD equivalent)
+FX Gain/(Loss): ($2,450.00)
+
+GBP Sub-Account (converted at 1.27 USD/GBP):
+Beginning Balance: GBP 45,000.00 ($57,150.00 USD equivalent)
+Ending Balance: GBP 52,800.00 ($67,056.00 USD equivalent)
+FX Gain/(Loss): $1,890.00
+
+Combined Bank Balance (USD): $608,770.79
+
+-------------------------------------------
+GENERAL LEDGER BALANCE
+-------------------------------------------
+
+Cash - Operating Multi-Currency (GL 1015)
+Balance as of December 31, 2024: $612,445.29
+
+NOTE: Prior Period Adjustment identified during year-end close.
+December 2023 bank charge of $125.00 was not recorded.
+Restated opening balance reflects this correction.
+
+-------------------------------------------
+RECONCILIATION: BANK TO BOOK
+-------------------------------------------
+
+Starting Point: Bank Statement Balance
+Combined Bank Balance: $608,770.79
+
+ADD: Deposits in Transit
+  12/28/2024 - Wire from EUR customer (converted): $45,678.00
+  12/30/2024 - ACH from domestic customer: $23,456.00
+  12/31/2024 - Year-end customer payment: $12,890.50
+  Total Deposits in Transit: $82,024.50
+
+LESS: Outstanding Checks
+  Check #8901 - 12/15/2024 - Vendor (USD): $8,450.00
+  Check #8912 - 12/22/2024 - Supplier (EUR converted): $12,340.00
+  Check #8915 - 12/28/2024 - Contractor: $5,670.00
+  Check #8918 - 12/30/2024 - Utilities: $2,890.00
+  Total Outstanding Checks: $29,350.00
+
+Bank Errors:
+  Bank incorrectly debited our account for another customer's
+  wire transfer fee: $250.00 (to be credited back)
+
+  Add back bank error: $250.00
+
+FX Revaluation Adjustment:
+  Unrealized FX Loss on EUR holdings: ($2,450.00)
+  Unrealized FX Gain on GBP holdings: $1,890.00
+  Net FX Adjustment: ($560.00)
+
+ADJUSTED BANK BALANCE: $661,135.29
+
+-------------------------------------------
+RECONCILIATION: BOOK TO BANK
+-------------------------------------------
+
+Starting Point: Book Balance (GL)
+General Ledger Balance: $612,445.29
+
+ADD:
+  Interest Earned (Dec): $234.00
+  FX Gain on GBP settlements: $1,890.00
+  Electronic Collection - Intercompany: $48,500.00
+  Total Additions: $50,624.00
+
+LESS:
+  Bank Service Charges:
+    - Monthly maintenance: $75.00
+    - Wire transfer fees (3 wires): $90.00
+    - FX conversion fees: $125.00
+    Total Bank Charges: $290.00
+
+  FX Loss on EUR settlements: $2,450.00
+
+  Prior Period Adjustment (Dec 2023 charge): $125.00
+
+  NSF Check - Customer ABC Corp: $1,245.00
+
+  Total Deductions: $4,110.00
+
+Electronic Payments:
+  - Auto-debit insurance premium: $1,850.00
+  - Recurring software subscription: ($456.00) CREDIT - overpayment refund
+  Net Electronic Payments: $1,394.00
+
+Book Errors:
+  - Transposition error on Check #8905: recorded as $3,560
+    instead of $3,650. Correction needed: ($90.00)
+
+ADJUSTED BOOK BALANCE: $661,135.29
+
+-------------------------------------------
+RECONCILIATION SUMMARY
+-------------------------------------------
+
+Adjusted Bank Balance: $661,135.29
+Adjusted Book Balance: $661,135.29
+Difference: $0.00
+
+STATUS: RECONCILED
+
+-------------------------------------------
+OUTSTANDING ITEMS AGING
+-------------------------------------------
+
+Current (0-30 days): $29,350.00
+31-60 days: $0.00
+61-90 days: $0.00
+Over 90 days: $0.00
+
+-------------------------------------------
+FX EXPOSURE SUMMARY
+-------------------------------------------
+
+EUR Exposure: $106,380.00 (at current rate)
+GBP Exposure: $67,056.00 (at current rate)
+Total Non-USD Exposure: $173,436.00
+Percentage of Total Cash: 26.2%
+
+-------------------------------------------
+REQUIRED JOURNAL ENTRIES
+-------------------------------------------
+
+1. Record Interest Income
+   Debit: Cash - Operating (1015): $234.00
+   Credit: Interest Income (4100): $234.00
+
+2. Record FX Gain
+   Debit: Cash - Operating (1015): $1,890.00
+   Credit: FX Gain (4200): $1,890.00
+
+3. Record FX Loss
+   Debit: FX Loss (6300): $2,450.00
+   Credit: Cash - Operating (1015): $2,450.00
+
+4. Record Bank Charges
+   Debit: Bank Service Charges (6100): $290.00
+   Credit: Cash - Operating (1015): $290.00
+
+5. Record Prior Period Adjustment
+   Debit: Retained Earnings (3000): $125.00
+   Credit: Cash - Operating (1015): $125.00
+
+6. Record NSF Check
+   Debit: Accounts Receivable (1200): $1,245.00
+   Credit: Cash - Operating (1015): $1,245.00
+
+7. Record Intercompany Collection
+   Debit: Cash - Operating (1015): $48,500.00
+   Credit: Intercompany Receivable (1300): $48,500.00
+
+8. Record Insurance Payment
+   Debit: Prepaid Insurance (1400): $1,850.00
+   Credit: Cash - Operating (1015): $1,850.00
+
+9. Record Software Refund
+   Debit: Cash - Operating (1015): $456.00
+   Credit: Software Expense (6400): $456.00
+
+10. Correct Transposition Error
+    Debit: Accounts Payable (2000): $90.00
+    Credit: Cash - Operating (1015): $90.00
+
+-------------------------------------------
+APPROVALS
+-------------------------------------------
+
+Prepared by: Chen Wei
+Date: January 8, 2025
+Signature: [Signed]
+
+Reviewed by: Maria Santos
+Date: January 9, 2025
+Signature: [Signed]

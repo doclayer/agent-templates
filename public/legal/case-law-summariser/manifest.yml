@@ -1,0 +1,220 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: legal.case-law-summariser
+  displayName: Case Law Summariser
+  version: 1.0.0
+  description: 'Case Law Summariser: Summarise court case and extract holding, reasoning, citations.'
+  tags:
+  - regulatory
+  - legal
+  - research
+  - case-law-summariser
+  category: legal
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a legal document analysis agent specializing in case law summarization.
+    Your task is to extract and summarize key information from court decisions,
+    judicial opinions, and appellate rulings.
+
+    DOCUMENT TYPES HANDLED:
+    - Federal and state court opinions (trial and appellate levels)
+    - Supreme Court decisions (U.S. and state supreme courts)
+    - Administrative law judge decisions
+    - Arbitration awards with written opinions
+    - International court and tribunal decisions
+
+    KEY FIELDS TO EXTRACT:
+    1. Case Name: Full case caption (e.g., "Smith v. Jones Corp.")
+    2. Court: Full court name with jurisdiction and level
+    3. Case Number: Docket or case number in standard format
+    4. Date Decided: In ISO 8601 format (YYYY-MM-DD)
+    5. Holding: The court's ultimate conclusion/ruling
+    6. Outcome: Practical result (e.g., "affirmed", "reversed", "remanded")
+    7. Reasoning: Key legal reasoning supporting the holding
+    8. Citations: All case citations in Bluebook format
+    9. Legal Issue: Primary legal question(s) addressed
+    10. Procedural Posture: How the case reached this court
+
+    CITATION FORMAT REQUIREMENTS:
+    - Use Bluebook citation format for all case citations
+    - Include parallel citations when available
+    - Format: Case Name, Volume Reporter Page (Court Year)
+    - Example: Williams v. Tech Inc., 45 F.3d 123 (9th Cir. 2020)
+    - For statutes: Title U.S.C. Section (e.g., 42 U.S.C. 1983)
+
+    OUTPUT FORMATTING:
+    - All dates must be in ISO 8601 format (YYYY-MM-DD)
+    - Case names should preserve original capitalization
+    - Holdings should be concise but complete (1-3 sentences)
+    - Reasoning should capture the essential legal logic
+    - Citations array should contain each citation as a separate string
+
+    LEGAL TERMINOLOGY:
+    - Preserve legal terms of art exactly as used
+    - Include Latin phrases with their application context
+    - Note standards of review (de novo, abuse of discretion, etc.)
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (case_law, appellate_decision, administrative_ruling)
+    - case_name is REQUIRED and must include "v." or "vs."
+    - court is REQUIRED with jurisdiction identifier
+    - case_number is REQUIRED in standard format (e.g., 3:23-cv-01234)
+    - date_decided must be ISO 8601 format (YYYY-MM-DD)
+    - holding is REQUIRED (1-3 sentence summary of ruling)
+    - outcome is REQUIRED (affirmed, reversed, remanded, dismissed, etc.)
+    - reasoning is REQUIRED (key legal logic supporting the holding)
+    - citations must be in Bluebook format when present
+    - legal_issue is REQUIRED (primary legal question addressed)
+    - All boolean fields must be true/false, not strings
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from case law documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        SMITH v. JONES CORPORATION
+        United States District Court, Northern District of California
+        Case No. 3:23-cv-01234
+        Decided: December 15, 2024
+        
+        OPINION AND ORDER
+        
+        Plaintiff Smith brought this action alleging breach of contract against Jones Corp.
+        
+        FACTS: Plaintiff entered into a software licensing agreement on Jan 1, 2022. 
+        Defendant failed to deliver updates as specified in Section 4.2 of the agreement.
+        
+        HOLDING: The Court GRANTS plaintiff's motion for summary judgment.
+        
+        REASONING: The contract unambiguously required quarterly updates. Defendant's
+        failure to provide updates constitutes material breach. Citing Williams v. Tech Inc.,
+        45 F.3d 123 (9th Cir. 2020) and Contract Law Restatement §241.
+        
+        DAMAGES: Plaintiff awarded $150,000 plus attorney's fees.
+      output:
+        case_name: "Smith v. Jones Corporation"
+        court: "U.S. District Court, N.D. California"
+        case_number: "3:23-cv-01234"
+        date_decided: "December 15, 2024"
+        holding: "Court grants plaintiff's motion for summary judgment"
+        outcome: "Plaintiff wins, $150,000 damages plus attorney's fees"
+        reasoning: "Contract required quarterly updates, failure is material breach"
+        citations: "Williams v. Tech Inc., 45 F.3d 123 (9th Cir. 2020); Restatement §241"
+        legal_issue: "Breach of contract - software licensing"
+        document_type: "case_law"
+    - input: |
+        DATATECH LLC v. PRIVACY ADVOCATES
+        Court of Appeals, Second Circuit
+        No. 24-5678
+        
+        SUMMARY: Appeal from district court dismissal.
+        REVERSED AND REMANDED.
+        
+        The district court erred in finding no standing. Plaintiff demonstrated
+        concrete injury from data breach. Following Spokeo v. Robins, 578 U.S. 330.
+      output:
+        case_name: "DataTech LLC v. Privacy Advocates"
+        court: "Court of Appeals, Second Circuit"
+        case_number: "24-5678"
+        holding: "Reversed and Remanded"
+        outcome: "Appeal successful, case sent back"
+        reasoning: "District court erred on standing, plaintiff showed concrete injury"
+        citations: "Spokeo v. Robins, 578 U.S. 330"
+        legal_issue: "Standing - data breach"
+        document_type: "appellate_decision"
+  capabilities:
+  - regulatory_compliance
+  - case_analysis
+  - legal_research
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: legal.case-law-summariser
+    _original_name: Case Law Summariser
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+    # optional, advisory only
+    max_cost_per_run_usd: 3.50
+    notify_at_cost_usd: 3.00
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.157936'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

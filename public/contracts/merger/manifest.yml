@@ -1,0 +1,210 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.merger
+  displayName: M&A Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from merger agreements, acquisition agreements, and definitive M&A documentation. Captures deal structure, consideration, conditions, and closing mechanics.'
+  tags:
+  - contracts
+  - merger
+  - acquisition
+  - ma
+  - transaction
+  - corporate
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract M&A Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "merger_agreement",
+      "transaction_type": "merger/stock_acquisition/asset_acquisition/tender_offer",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "acquirer": {
+          "name": "Acquirer/Buyer name",
+          "jurisdiction": "State of incorporation"
+        },
+        "target": {
+          "name": "Target company name",
+          "jurisdiction": "State of incorporation"
+        },
+        "merger_sub": {
+          "name": "Merger subsidiary if applicable",
+          "type": "Direct/Reverse triangular"
+        }
+      },
+
+      "transaction_structure": {
+        "structure": "Forward merger/Reverse merger/Stock purchase",
+        "surviving_entity": "Entity surviving the merger",
+        "effect_of_merger": "Legal effect description"
+      },
+
+      "consideration": {
+        "total_consideration": "Total deal value",
+        "per_share_price": "Price per share",
+        "consideration_type": "Cash/Stock/Mixed",
+        "stock_consideration": {
+          "exchange_ratio": "Stock exchange ratio",
+          "fixed_vs_floating": "Fixed or collar",
+          "collar": "Collar range if applicable"
+        },
+        "earnout": {
+          "applicable": true/false,
+          "structure": "Earnout calculation",
+          "maximum": "Maximum earnout",
+          "period": "Earnout period"
+        },
+        "adjustments": {
+          "working_capital": true/false,
+          "net_debt": true/false,
+          "calculation": "Adjustment mechanism"
+        }
+      },
+
+      "treatment_of_securities": {
+        "common_stock": "Treatment of common stock",
+        "preferred_stock": "Treatment of preferred",
+        "options": "Treatment of options",
+        "warrants": "Treatment of warrants",
+        "restricted_stock": "Treatment of RSUs/RSAs"
+      },
+
+      "representations_warranties": {
+        "target_reps": ["Key target representations"],
+        "acquirer_reps": ["Key acquirer representations"],
+        "survival": "Rep survival period",
+        "disclosure_schedules": "Disclosure schedule exceptions"
+      },
+
+      "covenants": {
+        "conduct_of_business": "Pre-closing operating covenants",
+        "no_shop": {
+          "present": true/false,
+          "exceptions": "Fiduciary out provisions"
+        },
+        "go_shop": {
+          "present": true/false,
+          "period_days": "Go-shop period"
+        },
+        "employee_matters": "Employee treatment covenants",
+        "access_to_information": "Due diligence access"
+      },
+
+      "conditions_to_closing": {
+        "mutual_conditions": ["Conditions both parties must satisfy"],
+        "acquirer_conditions": ["Conditions for acquirer benefit"],
+        "target_conditions": ["Conditions for target benefit"],
+        "regulatory_approvals": {
+          "hsr": true/false,
+          "other_antitrust": ["Other competition filings"],
+          "cfius": true/false,
+          "industry_specific": ["Industry approvals needed"]
+        },
+        "shareholder_approval": {
+          "target_approval": true/false,
+          "acquirer_approval": true/false,
+          "threshold": "Approval threshold"
+        },
+        "financing_condition": true/false,
+        "mac_out": true/false
+      },
+
+      "termination": {
+        "termination_rights": ["Termination triggers"],
+        "termination_fee": {
+          "target_fee": "Target break-up fee",
+          "acquirer_fee": "Reverse break-up fee",
+          "trigger_events": ["When fees are payable"]
+        },
+        "expense_reimbursement": "Expense reimbursement provisions",
+        "specific_performance": true/false
+      },
+
+      "closing": {
+        "closing_date": "YYYY-MM-DD or conditions",
+        "outside_date": "YYYY-MM-DD",
+        "extension_rights": "Ability to extend outside date"
+      },
+
+      "indemnification": {
+        "survival_period": "Rep survival for indemnity",
+        "indemnification_cap": "Liability cap",
+        "basket_deductible": "Deductible/Threshold",
+        "escrow": {
+          "amount": "Escrow amount",
+          "term": "Escrow period",
+          "release": "Release conditions"
+        },
+        "rw_insurance": true/false
+      },
+
+      "governing_law": "Jurisdiction",
+      "dispute_resolution": "Litigation/Arbitration",
+
+      "signatures": {
+        "acquirer_signed": true/false,
+        "target_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED: merger_agreement, stock_purchase, or asset_purchase
+    - transaction_type is REQUIRED: merger, stock_purchase, asset_purchase, or tender_offer
+    - parties.acquirer.name and parties.target.name are REQUIRED
+    - consideration.total_value is REQUIRED with currency
+    - consideration.form is REQUIRED: cash, stock, or mixed
+    - closing.expected_date must be ISO 8601 format (YYYY-MM-DD)
+    - regulatory_approvals array should list all required approvals
+    - All boolean fields must be true/false, not strings
+    - All monetary values should include currency
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract M&A agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - ma_analysis
+  - transaction_terms
+  - deal_structure
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 10
+    max_tokens: 8000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 12000
+    extraction_passes: 3
+    max_workers: 5
+
+  limits:
+    max_tools_per_run: 25
+    max_llm_calls_per_run: 50
+    max_tokens_per_run: 150000
+    timeout_seconds: 720
+    max_cost_per_run_usd: 10.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,167 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.partnership
+  displayName: Partnership Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from partnership agreements, joint venture agreements, and LLC operating agreements. Captures ownership, governance, profit sharing, and exit provisions.'
+  tags:
+  - contracts
+  - partnership
+  - joint-venture
+  - llc
+  - ownership
+  - governance
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Partnership/JV/Operating Agreement terms.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "partnership_agreement",
+      "entity_type": "general_partnership/limited_partnership/llc/joint_venture",
+      "effective_date": "YYYY-MM-DD",
+      "entity_name": "Partnership/Entity name",
+
+      "partners": [
+        {
+          "name": "Partner name",
+          "type": "general/limited/managing_member/member",
+          "ownership_percentage": "Ownership %",
+          "capital_contribution": "Initial contribution",
+          "voting_percentage": "Voting %"
+        }
+      ],
+
+      "purpose": {
+        "business_purpose": "Partnership purpose",
+        "scope": "Scope of activities"
+      },
+
+      "capital": {
+        "initial_capital": "Total initial capital",
+        "additional_contributions": "How additional capital is raised",
+        "failure_to_contribute": "Consequences of failure",
+        "capital_accounts": "Capital account maintenance",
+        "interest_on_capital": "Interest on capital contributions"
+      },
+
+      "governance": {
+        "management": "Partner-managed/Manager-managed",
+        "managing_partner": "Managing partner if applicable",
+        "voting_requirements": {
+          "ordinary_matters": "Majority/Unanimous",
+          "major_decisions": "Supermajority/Unanimous"
+        },
+        "major_decisions": ["Decisions requiring special approval"],
+        "meetings": "Meeting requirements",
+        "deadlock_resolution": "How deadlocks are resolved"
+      },
+
+      "profit_loss": {
+        "allocation": "How profits/losses allocated",
+        "distributions": {
+          "timing": "When distributions made",
+          "priority": "Distribution waterfall",
+          "tax_distributions": true/false
+        },
+        "draws": "Partner draw provisions"
+      },
+
+      "transfer_restrictions": {
+        "transfer_prohibited": true/false,
+        "right_of_first_refusal": true/false,
+        "tag_along": true/false,
+        "drag_along": true/false,
+        "permitted_transfers": ["Transfers allowed without consent"]
+      },
+
+      "withdrawal_exit": {
+        "voluntary_withdrawal": "Withdrawal rights and notice",
+        "expulsion": "Grounds for expulsion",
+        "buyout": {
+          "trigger_events": ["Death", "Disability", "Retirement"],
+          "valuation_method": "How interest is valued",
+          "payment_terms": "Buyout payment terms"
+        },
+        "non_compete_on_exit": true/false
+      },
+
+      "dissolution": {
+        "dissolution_events": ["Events causing dissolution"],
+        "winding_up": "Wind-up process",
+        "liquidation_priority": "Order of distribution on liquidation"
+      },
+
+      "fiduciary_duties": {
+        "duty_of_loyalty": true/false,
+        "duty_of_care": true/false,
+        "competing_activities": "Permitted competing activities"
+      },
+
+      "dispute_resolution": {
+        "mediation": true/false,
+        "arbitration": true/false,
+        "governing_law": "Jurisdiction"
+      },
+
+      "signatures": {
+        "all_partners_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "partnership_agreement"
+    - partnership_type is REQUIRED: general_partnership, limited_partnership, LLP, or joint_venture
+    - partners array must have at least 2 entries
+    - Each partner must have name and ownership_percentage
+    - Sum of all ownership_percentage values should equal 100 (or close to it)
+    - capital_contributions for each partner should include amount and type
+    - profit_loss_allocation should be clearly defined
+    - All dates must be ISO 8601 format (YYYY-MM-DD)
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract partnership agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - partnership_terms
+  - governance_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

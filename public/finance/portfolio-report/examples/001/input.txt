@@ -1,0 +1,362 @@
+================================================================================
+              NORTHERN TRUST ASSET MANAGEMENT
+         QUARTERLY INVESTMENT PERFORMANCE REPORT
+================================================================================
+
+Client: MIDWEST STATE EMPLOYEES PENSION FUND
+Portfolio: Balanced Growth Portfolio
+Account ID: NT-PF-2024-8756
+Report Date: January 15, 2025
+Reporting Period: Q4 2024 (October 1 - December 31, 2024)
+
+Investment Manager: Northern Trust Asset Management
+Portfolio Manager: Jennifer M. Richardson, CFA
+Investment Strategy: Balanced Growth - 60/40 Equity/Fixed Income
+Benchmark: 60% S&P 500 / 40% Bloomberg US Aggregate Bond Index
+Base Currency: USD
+Inception Date: January 1, 2018
+
+================================================================================
+                      PORTFOLIO VALUE SUMMARY
+================================================================================
+
+Beginning Value (Oct 1, 2024):                      $485,670,000
+  Contributions:                                     $12,500,000
+  Withdrawals:                                      ($8,750,000)
+  Net Contributions:                                  $3,750,000
+  Investment Income:                                  $4,125,000
+  Market Value Change:                               $28,955,000
+
+Ending Value (Dec 31, 2024):                        $522,500,000
+
+Net Asset Value per Unit:                               $142.87
+Units Outstanding:                                  3,657,890.45
+
+================================================================================
+                      PERFORMANCE SUMMARY
+================================================================================
+
+PERIOD RETURNS
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Excess Return
+                              (Gross)      Return       (Alpha)
+--------------------------------------------------------------------------------
+Q4 2024                        +6.82%       +6.15%        +0.67%
+Q4 2024 (Net of Fees)          +6.70%       +6.15%        +0.55%
+
+ANNUALIZED RETURNS
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Excess Return
+                              (Net)        Return       (Alpha)
+--------------------------------------------------------------------------------
+1 Year (2024)                 +14.25%      +13.42%        +0.83%
+3 Year                        +10.85%      +10.12%        +0.73%
+5 Year                        +11.92%      +11.05%        +0.87%
+Since Inception (7 years)     +10.45%       +9.78%        +0.67%
+
+CALENDAR YEAR RETURNS
+--------------------------------------------------------------------------------
+Year        Portfolio (Net)    Benchmark    Excess
+--------------------------------------------------------------------------------
+2024           +14.25%          +13.42%      +0.83%
+2023           +18.92%          +17.85%      +1.07%
+2022           -12.45%          -13.28%      +0.83%
+2021           +16.78%          +15.92%      +0.86%
+2020           +12.34%          +11.67%      +0.67%
+
+================================================================================
+                        RISK METRICS
+================================================================================
+
+VOLATILITY (3-Year Annualized)
+--------------------------------------------------------------------------------
+Portfolio Standard Deviation:                           12.45%
+Benchmark Standard Deviation:                           13.12%
+Tracking Error:                                          2.15%
+
+RISK-ADJUSTED RETURNS (3-Year)
+--------------------------------------------------------------------------------
+Sharpe Ratio (Portfolio):                                0.87
+Sharpe Ratio (Benchmark):                                0.77
+Information Ratio:                                       0.34
+Sortino Ratio:                                           1.12
+Treynor Ratio:                                           0.092
+
+DOWNSIDE METRICS
+--------------------------------------------------------------------------------
+Maximum Drawdown:                                      -18.45%
+Max Drawdown Period:                            Jan 2022 - Oct 2022
+Downside Deviation:                                      8.92%
+Beta (vs Benchmark):                                     0.94
+Value at Risk (95%, 1-month):                           -4.25%
+Conditional VaR (95%):                                  -5.89%
+
+CORRELATION
+--------------------------------------------------------------------------------
+R-Squared:                                               0.92
+Correlation to Benchmark:                                0.96
+
+================================================================================
+                       ASSET ALLOCATION
+================================================================================
+
+BY ASSET CLASS
+--------------------------------------------------------------------------------
+Asset Class           Market Value      %        Target    Deviation
+--------------------------------------------------------------------------------
+US Equities          $219,450,000     42.0%      40.0%      +2.0%
+International Equity  $94,050,000     18.0%      20.0%      -2.0%
+US Fixed Income      $156,750,000     30.0%      30.0%       0.0%
+International Bonds   $26,125,000      5.0%       5.0%       0.0%
+Cash & Equivalents    $26,125,000      5.0%       5.0%       0.0%
+TOTAL                $522,500,000    100.0%     100.0%
+
+BY GEOGRAPHY
+--------------------------------------------------------------------------------
+Region                Market Value      %
+--------------------------------------------------------------------------------
+United States        $402,125,000     77.0%
+Europe               $52,250,000      10.0%
+Asia Pacific         $36,575,000       7.0%
+Emerging Markets     $26,125,000       5.0%
+Other                 $5,425,000       1.0%
+TOTAL                $522,500,000    100.0%
+
+BY SECTOR (Equity Holdings)
+--------------------------------------------------------------------------------
+Sector                Market Value      %      Benchmark %
+--------------------------------------------------------------------------------
+Information Technology $75,264,000    24.0%       28.5%
+Healthcare            $47,055,000     15.0%       13.2%
+Financials            $43,984,500     14.0%       12.8%
+Consumer Discretionary $34,441,500    11.0%       10.5%
+Industrials           $31,350,000     10.0%       8.5%
+Communication Services $25,102,500     8.0%       8.8%
+Consumer Staples      $18,819,000      6.0%       6.2%
+Energy                $15,727,500      5.0%       4.5%
+Utilities              $9,409,500      3.0%       2.8%
+Materials              $6,273,000      2.0%       2.5%
+Real Estate            $6,273,000      2.0%       2.7%
+TOTAL                $313,500,000    100.0%     100.0%
+
+BY MARKET CAP (Equity)
+--------------------------------------------------------------------------------
+Category              Percentage
+--------------------------------------------------------------------------------
+Large Cap (>$10B)        72.5%
+Mid Cap ($2B-$10B)       18.5%
+Small Cap (<$2B)          9.0%
+TOTAL                   100.0%
+
+================================================================================
+                         TOP HOLDINGS
+================================================================================
+
+TOP 10 EQUITY HOLDINGS
+--------------------------------------------------------------------------------
+Rank | Security Name              | Ticker | Mkt Value    | % Port | Cost Basis  | Gain/Loss
+-----|----------------------------|--------|--------------|--------|-------------|----------
+1    | Apple Inc.                 | AAPL   | $18,787,500  | 3.60%  | $12,450,000 | +$6,337,500
+2    | Microsoft Corporation      | MSFT   | $17,742,000  | 3.40%  | $11,890,000 | +$5,852,000
+3    | NVIDIA Corporation         | NVDA   | $15,675,000  | 3.00%  | $8,950,000  | +$6,725,000
+4    | Amazon.com Inc.            | AMZN   | $13,062,500  | 2.50%  | $9,750,000  | +$3,312,500
+5    | Alphabet Inc. Class A      | GOOGL  | $11,495,000  | 2.20%  | $8,560,000  | +$2,935,000
+6    | Meta Platforms Inc.        | META   | $10,450,000  | 2.00%  | $6,890,000  | +$3,560,000
+7    | Berkshire Hathaway B       | BRK.B  | $9,405,000   | 1.80%  | $7,250,000  | +$2,155,000
+8    | UnitedHealth Group         | UNH    | $8,882,500   | 1.70%  | $6,780,000  | +$2,102,500
+9    | JPMorgan Chase & Co.       | JPM    | $8,360,000   | 1.60%  | $6,125,000  | +$2,235,000
+10   | Eli Lilly and Company      | LLY    | $7,837,500   | 1.50%  | $4,890,000  | +$2,947,500
+
+TOP 10 FIXED INCOME HOLDINGS
+--------------------------------------------------------------------------------
+Rank | Security Name                    | Coupon | Maturity   | Mkt Value    | % Port
+-----|----------------------------------|--------|------------|--------------|--------
+1    | US Treasury Note                 | 4.25%  | 2029-11-15 | $15,675,000  | 3.00%
+2    | US Treasury Bond                 | 4.50%  | 2034-05-15 | $12,540,000  | 2.40%
+3    | Apple Inc. Corporate Bond        | 4.15%  | 2028-08-01 | $8,360,000   | 1.60%
+4    | Microsoft Corp Bond              | 3.95%  | 2030-02-15 | $7,315,000   | 1.40%
+5    | US Treasury TIPS                 | 1.75%  | 2029-01-15 | $6,792,500   | 1.30%
+6    | JP Morgan Chase Bond             | 4.45%  | 2027-09-01 | $6,270,000   | 1.20%
+7    | Verizon Communications           | 4.35%  | 2031-03-15 | $5,225,000   | 1.00%
+8    | Johnson & Johnson Bond           | 3.85%  | 2028-11-01 | $5,225,000   | 1.00%
+9    | Procter & Gamble Bond            | 3.65%  | 2029-04-15 | $4,702,500   | 0.90%
+10   | Home Depot Bond                  | 4.20%  | 2032-06-01 | $4,180,000   | 0.80%
+
+NEW POSITIONS (Q4 2024)
+--------------------------------------------------------------------------------
+Security                    | Date Acquired | Investment Thesis
+----------------------------|---------------|----------------------------------
+Eli Lilly and Company       | 2024-10-15    | Strong pipeline in obesity/diabetes drugs
+ServiceNow Inc.             | 2024-11-01    | AI-driven enterprise software growth
+Broadcom Inc.               | 2024-11-20    | Data center/AI chip demand expansion
+
+CLOSED POSITIONS (Q4 2024)
+--------------------------------------------------------------------------------
+Security                    | Date Sold   | Realized Gain/Loss
+----------------------------|-------------|--------------------
+Intel Corporation           | 2024-10-08  | -$1,245,000
+Walgreens Boots Alliance    | 2024-11-15  | -$890,000
+3M Company                  | 2024-12-10  | +$567,000
+
+================================================================================
+                    FIXED INCOME DETAILS
+================================================================================
+
+Duration:                                               5.8 years
+Modified Duration:                                      5.5 years
+Convexity:                                              0.45
+Yield to Maturity:                                      4.85%
+Current Yield:                                          4.25%
+Average Credit Quality:                                 A+
+
+CREDIT DISTRIBUTION
+--------------------------------------------------------------------------------
+Rating                Percentage
+--------------------------------------------------------------------------------
+AAA/Aaa                   35.0%
+AA/Aa                     25.0%
+A                         22.0%
+BBB/Baa                   15.0%
+Below Investment Grade     3.0%
+TOTAL                    100.0%
+
+MATURITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Bucket                Percentage
+--------------------------------------------------------------------------------
+0-1 years                  8.0%
+1-3 years                 20.0%
+3-5 years                 28.0%
+5-10 years                32.0%
+10+ years                 12.0%
+TOTAL                    100.0%
+
+================================================================================
+                    ATTRIBUTION ANALYSIS (Q4 2024)
+================================================================================
+
+TOTAL EXCESS RETURN:                                    +0.67%
+
+Attribution Breakdown:
+  Allocation Effect:                                    +0.28%
+  Selection Effect:                                     +0.35%
+  Interaction Effect:                                   +0.04%
+
+BY SECTOR ATTRIBUTION
+--------------------------------------------------------------------------------
+Sector                    Allocation   Selection    Total Effect
+--------------------------------------------------------------------------------
+Information Technology       -0.12%      +0.25%        +0.13%
+Healthcare                   +0.08%      +0.15%        +0.23%
+Financials                   +0.06%      +0.12%        +0.18%
+Industrials                  +0.05%      +0.08%        +0.13%
+Energy                       +0.03%      -0.05%        -0.02%
+Other Sectors                +0.18%      -0.20%        -0.02%
+
+TOP CONTRIBUTORS
+--------------------------------------------------------------------------------
+Security                    Contribution
+--------------------------------------------------------------------------------
+NVIDIA Corporation              +0.18%
+Eli Lilly and Company           +0.12%
+Meta Platforms Inc.             +0.09%
+Broadcom Inc.                   +0.07%
+ServiceNow Inc.                 +0.05%
+
+TOP DETRACTORS
+--------------------------------------------------------------------------------
+Security                    Contribution
+--------------------------------------------------------------------------------
+Intel Corporation (sold)        -0.08%
+Walgreens Boots (sold)          -0.05%
+Boeing Company                  -0.04%
+Nike Inc.                       -0.03%
+Disney Company                  -0.02%
+
+================================================================================
+                       FEES & EXPENSES
+================================================================================
+
+Management Fee (Annual):                    0.45% of AUM
+Performance Fee:                            None
+Total Expense Ratio:                        0.52%
+Trading Costs (Q4):                         $125,000
+Custody Fees (Q4):                          $45,000
+Other Administrative:                       $18,500
+
+Total Fees Charged (Q4):                    $775,625
+Annualized Fee Impact:                      0.59%
+
+================================================================================
+                     MANAGER COMMENTARY
+================================================================================
+
+MARKET OUTLOOK:
+We maintain a constructive outlook for 2025 despite elevated valuations in
+certain market segments. The Federal Reserve's pivot toward rate cuts, combined
+with resilient corporate earnings, supports continued equity market strength.
+However, we remain vigilant about geopolitical risks and potential inflation
+resurgence.
+
+PORTFOLIO POSITIONING:
+The portfolio is positioned with a slight overweight to US equities, reflecting
+our conviction in domestic growth. Within equities, we favor quality companies
+with strong balance sheets and pricing power. Fixed income allocation emphasizes
+intermediate duration to balance yield and interest rate sensitivity.
+
+KEY CHANGES:
+During Q4, we initiated positions in healthcare (Eli Lilly) and technology
+(ServiceNow, Broadcom) to capture AI-driven growth opportunities. We exited
+Intel due to continued competitive pressures and Walgreens given structural
+challenges in retail pharmacy.
+
+RISK ASSESSMENT:
+Key risks include: (1) Valuations in mega-cap tech remain stretched, (2)
+Geopolitical tensions could impact global trade, (3) Sticky inflation may
+delay Fed rate cuts. We maintain diversification and quality bias to manage
+these risks.
+
+================================================================================
+                     COMPLIANCE METRICS
+================================================================================
+
+GUIDELINE STATUS: IN COMPLIANCE
+
+Investment Guidelines Monitoring:
+--------------------------------------------------------------------------------
+Guideline                        Current    Limit       Status
+--------------------------------------------------------------------------------
+Single Issuer (Equity)            3.60%     5.00%      Compliant
+Single Issuer (Fixed Income)      3.00%     5.00%      Compliant
+Below Investment Grade Bonds      3.00%    10.00%      Compliant
+Cash Holdings                     5.00%    10.00%      Compliant
+International Equity             18.00%    25.00%      Compliant
+Emerging Markets                  5.00%    10.00%      Compliant
+
+No exceptions or breaches during the reporting period.
+
+================================================================================
+                        ESG METRICS
+================================================================================
+
+Overall ESG Score:                          72/100 (Above Average)
+Environmental Score:                        68/100
+Social Score:                               75/100
+Governance Score:                           74/100
+
+Portfolio Carbon Footprint:                 125 tons CO2e / $1M invested
+Benchmark Carbon Footprint:                 156 tons CO2e / $1M invested
+Carbon Intensity Reduction:                 -19.9% vs benchmark
+
+Exclusions Applied:
+- Controversial weapons manufacturers
+- Tobacco producers (>5% revenue)
+- Thermal coal producers (>25% revenue)
+- Companies with severe ESG controversies
+
+================================================================================
+Prepared by: Northern Trust Asset Management
+Contact: Jennifer Richardson, CFA - Portfolio Manager
+Phone: (312) 555-8900
+Email: jennifer.richardson@ntam.com
+================================================================================

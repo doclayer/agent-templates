@@ -1,0 +1,410 @@
+{
+  "document_type": "financial_ratios",
+  "analysis_date": "2025-01-10",
+  "period_end": "2024-12-31",
+  "fiscal_year": "2024",
+  "entity_info": {
+    "company_name": "Midwest Manufacturing Solutions, Inc.",
+    "ticker_symbol": "N/A - Private Company",
+    "industry": "Industrial Machinery & Equipment",
+    "sector": "Industrials",
+    "market_cap": "N/A",
+    "enterprise_value": "N/A"
+  },
+  "liquidity_ratios": {
+    "current_ratio": {
+      "value": "2.41",
+      "formula": "Current Assets / Current Liabilities",
+      "interpretation": "Strong liquidity - well above 1.0 threshold",
+      "trend": "Improving",
+      "industry_benchmark": "1.85"
+    },
+    "quick_ratio": {
+      "value": "1.31",
+      "formula": "(Current Assets - Inventory) / Current Liabilities",
+      "interpretation": "Adequate quick ratio excluding inventory",
+      "trend": "Stable"
+    },
+    "cash_ratio": {
+      "value": "0.32",
+      "formula": "Cash & Equivalents / Current Liabilities",
+      "interpretation": "Moderate cash coverage - typical for manufacturing"
+    },
+    "working_capital": {
+      "value": "$20,170,000",
+      "formula": "Current Assets - Current Liabilities"
+    },
+    "operating_cash_flow_ratio": {
+      "value": "0.41",
+      "formula": "Operating Cash Flow / Current Liabilities"
+    }
+  },
+  "profitability_ratios": {
+    "gross_margin": {
+      "value": "33.7%",
+      "formula": "(Revenue - COGS) / Revenue",
+      "trend": "Improving",
+      "industry_benchmark": "30.2%"
+    },
+    "operating_margin": {
+      "value": "6.2%",
+      "formula": "Operating Income / Revenue",
+      "also_known_as": "EBIT Margin",
+      "trend": "Improving"
+    },
+    "ebitda_margin": {
+      "value": "10.6%",
+      "formula": "EBITDA / Revenue"
+    },
+    "net_profit_margin": {
+      "value": "3.9%",
+      "formula": "Net Income / Revenue",
+      "trend": "Improving"
+    },
+    "return_on_assets": {
+      "value": "5.7%",
+      "formula": "Net Income / Average Total Assets",
+      "interpretation": "Above industry average asset efficiency",
+      "trend": "Improving"
+    },
+    "return_on_equity": {
+      "value": "12.3%",
+      "formula": "Net Income / Average Shareholders Equity",
+      "interpretation": "Solid return for shareholders",
+      "trend": "Improving",
+      "industry_benchmark": "10.5%"
+    },
+    "return_on_invested_capital": {
+      "value": "9.8%",
+      "formula": "NOPAT / Invested Capital",
+      "interpretation": "Return on all capital employed"
+    },
+    "return_on_capital_employed": {
+      "value": "13.0%",
+      "formula": "EBIT / Capital Employed"
+    }
+  },
+  "leverage_ratios": {
+    "debt_to_equity": {
+      "value": "0.56",
+      "formula": "Total Debt / Total Equity",
+      "interpretation": "Moderate leverage below industry average",
+      "trend": "Improving",
+      "industry_benchmark": "0.65"
+    },
+    "debt_to_assets": {
+      "value": "0.26",
+      "formula": "Total Debt / Total Assets"
+    },
+    "debt_to_capital": {
+      "value": "0.36",
+      "formula": "Total Debt / (Total Debt + Equity)"
+    },
+    "net_debt_to_ebitda": {
+      "value": "1.13",
+      "formula": "(Total Debt - Cash) / EBITDA",
+      "interpretation": "Low leverage - debt repayable in just over 1 year from EBITDA"
+    },
+    "interest_coverage": {
+      "value": "5.49",
+      "formula": "EBIT / Interest Expense",
+      "interpretation": "Strong ability to service interest payments",
+      "trend": "Improving"
+    },
+    "fixed_charge_coverage": {
+      "value": "3.85",
+      "formula": "(EBIT + Lease Payments) / (Interest + Lease Payments)"
+    },
+    "equity_multiplier": {
+      "value": "2.14",
+      "formula": "Total Assets / Shareholders Equity"
+    },
+    "long_term_debt_to_equity": {
+      "value": "0.50",
+      "formula": "Long-term Debt / Total Equity"
+    }
+  },
+  "efficiency_ratios": {
+    "asset_turnover": {
+      "value": "1.46",
+      "formula": "Revenue / Average Total Assets",
+      "interpretation": "Above industry average revenue generation",
+      "trend": "Stable"
+    },
+    "fixed_asset_turnover": {
+      "value": "5.22",
+      "formula": "Revenue / Average Fixed Assets"
+    },
+    "inventory_turnover": {
+      "value": "3.29",
+      "formula": "COGS / Average Inventory",
+      "days_inventory_outstanding": "111 days"
+    },
+    "receivables_turnover": {
+      "value": "6.09",
+      "formula": "Revenue / Average Accounts Receivable",
+      "days_sales_outstanding": "60 days"
+    },
+    "payables_turnover": {
+      "value": "6.00",
+      "formula": "COGS / Average Accounts Payable",
+      "days_payables_outstanding": "61 days"
+    },
+    "cash_conversion_cycle": {
+      "value": "110 days",
+      "formula": "DIO + DSO - DPO",
+      "interpretation": "Extended cycle due to inventory and receivables"
+    },
+    "working_capital_turnover": {
+      "value": "3.89",
+      "formula": "Revenue / Average Working Capital"
+    }
+  },
+  "valuation_ratios": {
+    "price_to_earnings": {
+      "value": "N/A",
+      "formula": "Stock Price / EPS",
+      "ttm_value": "N/A",
+      "forward_value": "N/A",
+      "industry_benchmark": "15.2"
+    },
+    "peg_ratio": {
+      "value": "N/A",
+      "formula": "P/E / Earnings Growth Rate"
+    },
+    "price_to_book": {
+      "value": "N/A",
+      "formula": "Market Cap / Book Value",
+      "industry_benchmark": "2.1"
+    },
+    "price_to_sales": {
+      "value": "N/A",
+      "formula": "Market Cap / Revenue"
+    },
+    "price_to_cash_flow": {
+      "value": "N/A",
+      "formula": "Market Cap / Operating Cash Flow"
+    },
+    "ev_to_ebitda": {
+      "value": "N/A",
+      "formula": "Enterprise Value / EBITDA",
+      "industry_benchmark": "8.5"
+    },
+    "ev_to_revenue": {
+      "value": "N/A",
+      "formula": "Enterprise Value / Revenue"
+    },
+    "ev_to_ebit": {
+      "value": "N/A",
+      "formula": "Enterprise Value / EBIT"
+    },
+    "dividend_yield": {
+      "value": "N/A",
+      "formula": "Annual Dividend / Stock Price"
+    },
+    "earnings_yield": {
+      "value": "N/A",
+      "formula": "EPS / Stock Price (inverse of P/E)"
+    }
+  },
+  "cash_flow_ratios": {
+    "operating_cash_flow_margin": {
+      "value": "7.5%",
+      "formula": "Operating Cash Flow / Revenue"
+    },
+    "free_cash_flow_margin": {
+      "value": "4.5%",
+      "formula": "Free Cash Flow / Revenue"
+    },
+    "cash_flow_to_debt": {
+      "value": "0.42",
+      "formula": "Operating Cash Flow / Total Debt"
+    },
+    "free_cash_flow_to_equity": {
+      "value": "$3,550,000",
+      "formula": "FCF - Interest x (1-Tax Rate) + Net Borrowing"
+    },
+    "capex_to_operating_cash_flow": {
+      "value": "39.7%",
+      "formula": "Capital Expenditures / Operating Cash Flow"
+    },
+    "cash_return_on_assets": {
+      "value": "10.9%",
+      "formula": "Operating Cash Flow / Total Assets"
+    }
+  },
+  "dupont_analysis": {
+    "roe_decomposition": {
+      "return_on_equity": "12.3%",
+      "net_profit_margin": "3.9%",
+      "asset_turnover": "1.46",
+      "equity_multiplier": "2.14",
+      "formula": "ROE = NPM x Asset Turnover x Equity Multiplier"
+    },
+    "five_factor_dupont": {
+      "tax_burden": "0.75",
+      "interest_burden": "0.85",
+      "operating_margin": "6.2%",
+      "asset_turnover": "1.46",
+      "financial_leverage": "2.14"
+    }
+  },
+  "per_share_metrics": {
+    "earnings_per_share": {
+      "basic_eps": "N/A - Private Company",
+      "diluted_eps": "N/A - Private Company"
+    },
+    "book_value_per_share": "N/A - Private Company",
+    "tangible_book_value_per_share": "N/A - Private Company",
+    "cash_per_share": "N/A - Private Company",
+    "free_cash_flow_per_share": "N/A - Private Company",
+    "revenue_per_share": "N/A - Private Company",
+    "dividends_per_share": "N/A - Private Company"
+  },
+  "growth_metrics": {
+    "revenue_growth": {
+      "yoy": "8.7%",
+      "cagr_3yr": "9.1%",
+      "cagr_5yr": "N/A"
+    },
+    "earnings_growth": {
+      "yoy": "36.4%",
+      "cagr_3yr": "28.0%",
+      "cagr_5yr": "N/A"
+    },
+    "book_value_growth": {
+      "yoy": "9.3%"
+    },
+    "dividend_growth": {
+      "yoy": "N/A",
+      "cagr_5yr": "N/A"
+    }
+  },
+  "dividend_metrics": {
+    "dividend_yield": "N/A",
+    "dividend_payout_ratio": {
+      "value": "N/A",
+      "formula": "Dividends / Net Income"
+    },
+    "dividend_coverage_ratio": {
+      "value": "N/A",
+      "formula": "EPS / DPS"
+    },
+    "free_cash_flow_payout": {
+      "value": "21.1%",
+      "formula": "Distributions / Free Cash Flow"
+    },
+    "consecutive_dividend_years": "N/A"
+  },
+  "trend_analysis": {
+    "periods_compared": ["2024", "2023", "2022"],
+    "key_ratio_trends": [
+      {
+        "ratio": "Gross Margin",
+        "values": ["33.7%", "33.0%", "31.8%"],
+        "trend_direction": "Improving",
+        "significance": "190 bps improvement over 2 years due to operational efficiency gains"
+      },
+      {
+        "ratio": "Operating Margin",
+        "values": ["6.2%", "5.4%", "4.8%"],
+        "trend_direction": "Improving",
+        "significance": "Operating leverage improving as revenue scales"
+      },
+      {
+        "ratio": "Return on Equity",
+        "values": ["12.3%", "10.2%", "8.9%"],
+        "trend_direction": "Improving",
+        "significance": "Consistent improvement in shareholder returns"
+      },
+      {
+        "ratio": "Debt to Equity",
+        "values": ["0.56", "0.62", "0.68"],
+        "trend_direction": "Improving",
+        "significance": "Successful deleveraging strategy using free cash flow"
+      }
+    ]
+  },
+  "peer_comparison": {
+    "peer_group": ["Industrial Machinery Sector Average", "Top Quartile"],
+    "metrics_compared": [
+      {
+        "metric": "Gross Margin",
+        "company_value": "33.7%",
+        "peer_average": "30.2%",
+        "peer_median": "N/A",
+        "percentile_rank": "Above Average"
+      },
+      {
+        "metric": "Operating Margin",
+        "company_value": "6.2%",
+        "peer_average": "5.8%",
+        "peer_median": "N/A",
+        "percentile_rank": "Above Average"
+      },
+      {
+        "metric": "ROE",
+        "company_value": "12.3%",
+        "peer_average": "10.5%",
+        "peer_median": "N/A",
+        "percentile_rank": "Above Average"
+      },
+      {
+        "metric": "Current Ratio",
+        "company_value": "2.41",
+        "peer_average": "1.85",
+        "peer_median": "N/A",
+        "percentile_rank": "Top Quartile"
+      },
+      {
+        "metric": "Inventory Turnover",
+        "company_value": "3.29",
+        "peer_average": "4.20",
+        "peer_median": "N/A",
+        "percentile_rank": "Below Average"
+      }
+    ]
+  },
+  "quality_indicators": {
+    "altman_z_score": {
+      "value": "3.42",
+      "interpretation": "Safe - above 2.99 safe zone threshold"
+    },
+    "piotroski_f_score": {
+      "value": "7",
+      "interpretation": "Strong financial strength (score 0-9)"
+    },
+    "beneish_m_score": {
+      "value": "N/A",
+      "interpretation": "Not applicable - private company"
+    },
+    "accruals_ratio": {
+      "value": "-5.2%",
+      "interpretation": "Good earnings quality - cash flow exceeds accrual income"
+    }
+  },
+  "calculation_inputs": {
+    "revenue": "$78,450,000",
+    "cost_of_goods_sold": "$51,990,000",
+    "gross_profit": "$26,460,000",
+    "operating_income": "$4,890,000",
+    "ebitda": "$8,340,000",
+    "net_income": "$3,095,000",
+    "total_assets": "$53,830,000",
+    "current_assets": "$34,460,000",
+    "total_liabilities": "$28,680,000",
+    "current_liabilities": "$14,290,000",
+    "total_equity": "$25,150,000",
+    "total_debt": "$14,000,000",
+    "cash_and_equivalents": "$4,560,000",
+    "operating_cash_flow": "$5,890,000",
+    "capital_expenditures": "$2,340,000",
+    "shares_outstanding": "N/A"
+  },
+  "validation": {
+    "all_inputs_present": true,
+    "ratios_calculated_correctly": true,
+    "trends_identified": true,
+    "benchmarks_available": true
+  }
+}

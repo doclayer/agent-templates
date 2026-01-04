@@ -1,0 +1,50 @@
+{
+  "employee_name": "Jennifer Martinez",
+  "employee_id": "EMP-2847",
+  "department": "Marketing",
+  "manager": "David Chen",
+  "hire_date": "2019-06-15",
+  "leave_balances": {
+    "annual_leave": 37,
+    "sick_leave": 12,
+    "personal_leave": 3,
+    "floating_holiday": 2,
+    "comp_time": 16
+  },
+  "total_balance": 54,
+  "balance_unit": "days",
+  "accrual_details": {
+    "rate_per_period": 1.75,
+    "period_type": "monthly",
+    "accrued_ytd": 21,
+    "used_ytd": 3
+  },
+  "carryover": {
+    "amount": 19,
+    "expiration_date": "2026-03-31"
+  },
+  "pending_leave": {
+    "total_days": 0,
+    "requests": []
+  },
+  "audit_flags": {
+    "is_negative": false,
+    "exceeds_cap": true,
+    "no_leave_taken": true,
+    "high_pending": false,
+    "carryover_risk": true,
+    "discrepancy": false
+  },
+  "status": "FLAGGED",
+  "flag_reason": "Exceeds maximum accrual limit; carryover at risk of expiration",
+  "action_required": "Manager must schedule mandatory leave usage before Q1 2026 end",
+  "amount_over_limit": 7,
+  "last_leave_date": "2025-05-20",
+  "leave_liability": {
+    "amount": 22846.32,
+    "currency": "USD"
+  },
+  "report_date": "2025-12-15",
+  "report_period": "Q4 2025",
+  "document_type": "leave_balance_report"
+}

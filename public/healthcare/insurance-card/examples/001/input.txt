@@ -1,0 +1,90 @@
+===============================================================================
+                    BLUECROSS BLUESHIELD OF ILLINOIS
+                         MEMBER IDENTIFICATION CARD
+===============================================================================
+
+                              [BCBS LOGO]
+                         BlueCard PPO Nationwide
+
+-------------------------------------------------------------------------------
+                              FRONT OF CARD
+-------------------------------------------------------------------------------
+
+Member Name:        SARAH M JOHNSON
+Member ID:          XEA987654321-01
+Group Number:       GRP-00125847
+Group Name:         MIDWEST TECH SOLUTIONS INC
+
+Plan Type:          PPO
+Network:            BlueCard PPO
+Effective Date:     01/01/2024
+
+-------------------------------------------------------------------------------
+
+IN-NETWORK COPAYS:
+  PCP Office Visit:       $25
+  Specialist:             $50
+  Urgent Care:            $75
+  Emergency Room:         $250
+
+PRESCRIPTION COPAYS:
+  Generic:                $10
+  Preferred Brand:        $35
+  Non-Preferred Brand:    $70
+  Specialty:              20%
+
+-------------------------------------------------------------------------------
+
+IMPORTANT: Present this card to your healthcare provider
+For coverage to apply, services must be medically necessary
+
+===============================================================================
+                              BACK OF CARD
+===============================================================================
+
+PHARMACY BENEFITS (CVS Caremark)
+--------------------------------
+RxBIN:      004336
+RxPCN:      ADV
+RxGrp:      RX1234
+RxID:       XEA987654321
+
+CLAIMS INFORMATION
+------------------
+Medical Claims Address:
+BlueCross BlueShield of Illinois
+P.O. Box 805107
+Chicago, IL 60680-5107
+
+Payer ID: 00060
+
+CONTACT INFORMATION
+-------------------
+Member Services:        1-800-538-8833
+Provider Services:      1-800-972-8088
+24/7 Nurse Line:        1-800-299-0274
+Behavioral Health:      1-800-851-7498
+Prior Authorization:    1-800-635-4837
+
+Website: www.bcbsil.com
+Mobile App: Blue Access for Members
+
+PREAUTHORIZATION REQUIRED FOR:
+- Inpatient hospital admissions
+- Outpatient surgery
+- Advanced imaging (MRI, CT, PET)
+- Durable medical equipment over $500
+- Home health services
+
+Referral Required: No (PPO plan)
+
+-------------------------------------------------------------------------------
+For emergency care, go to nearest emergency room.
+If you are outside the service area, call 1-800-810-BLUE
+-------------------------------------------------------------------------------
+
+BlueCard Program: This card provides access to participating healthcare
+providers through the BlueCard program in all 50 states.
+[SUITCASE LOGO]
+
+===============================================================================

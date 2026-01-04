@@ -1,0 +1,198 @@
+{
+  "document_type": "w9",
+  "form_revision_date": "Rev. October 2024",
+  "submission_method": "electronic",
+  "submission_id": "SUB-2024-W9-789456123",
+  "submission_timestamp": "2024-12-15T14:32:45Z",
+
+  "taxpayer_info": {
+    "name": "PACIFIC RIM HOLDINGS TRUST",
+    "legal_entity_type": "Delaware Statutory Trust",
+    "business_name": "PACIFIC RIM CAPITAL PARTNERS",
+    "dba": "PRCP FUND I",
+    "tax_classification": {
+      "type": "trust_estate",
+      "llc_tax_classification": "",
+      "other_description": "",
+      "trust_details": {
+        "trust_type": "Delaware Statutory Trust (DST)",
+        "formation_statute": "12 Del. C. Chapter 38",
+        "tax_treatment": "Grantor trust",
+        "multiple_grantors": true,
+        "trust_agreement_date": "2024-03-15",
+        "ein_obtained_date": "2024-04-02"
+      }
+    },
+    "exempt_payee_code": "13",
+    "exempt_payee_description": "Trust exempt from tax under section 664 or described in section 4947",
+    "fatca_exemption_code": "L",
+    "fatca_exemption_description": "Trust exempt from tax under section 664 or described in section 4947(a)(1)"
+  },
+
+  "qualified_intermediary": {
+    "is_qi": true,
+    "qi_ein": "98-0123456",
+    "qi_agreement_reference": "Rev. Proc. 2022-43",
+    "chapter_4_compliant": true
+  },
+
+  "address": {
+    "care_of": "PACIFIC RIM FUND ADMINISTRATORS LLC",
+    "care_of_role": "Delaware Statutory Trust Servicer",
+    "street": "500 NORTH BRAND BOULEVARD, SUITE 2000",
+    "city": "GLENDALE",
+    "state": "CA",
+    "zip": "91203-2349",
+    "requester_name_address": "FIDELITY INSTITUTIONAL ASSET MANAGEMENT TRUST COMPANY, 245 SUMMER STREET, BOSTON, MA 02210"
+  },
+
+  "requester_reference": "FIAM-TRU-2024-456789",
+
+  "account_numbers": [
+    {
+      "type": "CUSTODY ACCOUNT",
+      "number": "PCT-2024-78901234"
+    },
+    {
+      "type": "BROKERAGE ACCOUNT",
+      "number": "PRCP-567890123"
+    },
+    {
+      "type": "INTEREST ACCOUNT",
+      "number": "INT-2024-345678"
+    }
+  ],
+
+  "tin": {
+    "type": "EIN",
+    "number": "XX-XXX7890",
+    "last_4": "7890",
+    "full_ein": "88-4567890",
+    "format_valid": true,
+    "tin_matching": {
+      "performed": true,
+      "date": "2024-12-15",
+      "result": "SUCCESSFUL",
+      "reference": "TIN-MATCH-2024-789456"
+    }
+  },
+
+  "certification": {
+    "signed": true,
+    "signature_type": "electronic",
+    "signature_date": "2024-12-15",
+    "backup_withholding_exempt": true,
+    "certifications": [
+      "TIN is correct",
+      "Not subject to backup withholding",
+      "US person",
+      "FATCA codes are correct",
+      "Qualified Intermediary certification",
+      "Chapter 4 (FATCA) compliance",
+      "Not a conduit entity"
+    ],
+    "signatories": [
+      {
+        "name": "JONATHAN R. MORRISON",
+        "title": "Trustee, Pacific Rim Holdings Trust",
+        "date": "2024-12-15"
+      },
+      {
+        "name": "MARGARET L. CHEN",
+        "title": "Co-Trustee, Pacific Rim Holdings Trust",
+        "date": "2024-12-15"
+      }
+    ]
+  },
+
+  "trust_documentation": {
+    "trust_agreement_reference": "PRHT-2024-001",
+    "date_of_trust": "2024-03-15",
+    "state_of_formation": "Delaware",
+    "governing_law": "Delaware Statutory Trust Act (12 Del. C. Ch. 38)",
+    "trustees": [
+      {
+        "name": "Jonathan R. Morrison",
+        "type": "individual",
+        "citizenship": "U.S. Citizen"
+      },
+      {
+        "name": "Margaret L. Chen",
+        "type": "individual",
+        "citizenship": "U.S. Citizen"
+      },
+      {
+        "name": "Pacific Rim Trust Services Inc.",
+        "type": "corporate",
+        "state_of_incorporation": "Delaware",
+        "ein": "84-1234567"
+      }
+    ],
+    "beneficiaries": {
+      "type": "Multiple accredited investors",
+      "all_us_persons": true,
+      "schedule_reference": "Schedule A"
+    },
+    "trust_property": [
+      "Real estate holdings (DST properties)",
+      "Securities portfolio",
+      "Cash equivalents"
+    ],
+    "tax_filing": {
+      "form": "Form 1041",
+      "with_grantor_statement": true,
+      "flow_through_to_grantors": true
+    }
+  },
+
+  "beneficial_ownership": {
+    "boi_report_filed": true,
+    "fincen_id": "456-789-0123",
+    "is_reporting_company": true,
+    "cfr_reference": "31 CFR 1010.380",
+    "control_persons": [
+      {
+        "name": "Jonathan R. Morrison",
+        "role": "Trustee",
+        "control_type": "substantial control"
+      },
+      {
+        "name": "Margaret L. Chen",
+        "role": "Trustee",
+        "control_type": "substantial control"
+      }
+    ],
+    "25_percent_owners": "See Schedule A (withheld for privacy)"
+  },
+
+  "foreign_account_status": {
+    "maintains_foreign_accounts": false,
+    "is_foreign_trust": false,
+    "has_foreign_grantors_beneficiaries": false,
+    "fbar_required": false,
+    "form_3520_required": false
+  },
+
+  "internal_processing": {
+    "received_by": "Fidelity Institutional Asset Management Trust Company",
+    "date_received": "2024-12-15",
+    "verified_by": "M. Williams",
+    "account_setup_completed": "2024-12-16",
+    "annual_review_date": "2025-12-15"
+  },
+
+  "validation": {
+    "name_present": true,
+    "tin_present": true,
+    "classification_selected": true,
+    "signature_present": true,
+    "date_present": true,
+    "form_complete": true,
+    "exempt_payee_code_valid": true,
+    "fatca_code_valid": true,
+    "qi_documentation_complete": true,
+    "trust_documentation_complete": true,
+    "boi_compliance": true,
+    "multiple_signatories_verified": true
+  }
+}

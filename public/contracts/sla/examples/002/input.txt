@@ -1,0 +1,301 @@
+SERVICE LEVEL AGREEMENT
+MANAGED IT SERVICES
+
+Agreement Reference: SLA-MIT-2025-0456
+Effective: March 1, 2025
+
+This Service Level Agreement ("SLA") supplements the Managed Services Agreement dated February 15, 2025 between TechManage Solutions, Inc. ("Provider") and Riverside Healthcare System ("Customer").
+
+SECTION 1: SERVICE SCOPE
+
+1.1 Covered Services
+
+This SLA applies to:
+- Help Desk Support Services
+- Network Infrastructure Management
+- Server Administration
+- Security Monitoring and Response
+- Backup and Recovery Services
+- Cloud Infrastructure (Azure/AWS)
+
+1.2 Out of Scope
+
+- End-user training
+- Hardware procurement
+- Third-party software licensing
+- Physical security
+- Facilities management
+
+SECTION 2: AVAILABILITY COMMITMENTS
+
+2.1 Infrastructure Availability
+
+Core Infrastructure (Servers, Network, Storage):
+Target: 99.95% monthly availability
+Measurement: 24x7x365 monitoring
+Calculation: Actual uptime minutes / Total minutes in month
+
+Healthcare Application Hosting:
+Target: 99.99% monthly availability (HIPAA-critical systems)
+Measurement: Application-level health checks every 60 seconds
+Calculation: Successful health checks / Total health checks
+
+2.2 Maintenance Windows
+
+Scheduled Maintenance:
+- Window: Sundays 2:00 AM - 6:00 AM Eastern Time
+- Notice: Minimum 5 business days
+- Maximum: 4 hours per occurrence, 8 hours per month
+
+Emergency Maintenance:
+- Notice: Minimum 2 hours when possible
+- Notification: Phone call to designated contacts plus email
+- Post-incident report required within 24 hours
+
+SECTION 3: HELP DESK SERVICE LEVELS
+
+3.1 Support Availability
+
+Help Desk Hours:
+- Standard: Monday-Friday, 7:00 AM - 7:00 PM Eastern
+- After-hours: On-call support for Priority 1 issues only
+- Holiday coverage: On-call for Priority 1; standard hours resume next business day
+
+3.2 Response and Resolution Targets
+
+PRIORITY 1 - EMERGENCY
+Definition: System-wide outage affecting patient care; no workaround
+Response: 15 minutes
+Resolution Target: 2 hours
+Escalation: Immediate to Service Delivery Manager
+Example: EMR system down, network outage
+
+PRIORITY 2 - URGENT
+Definition: Critical system degraded; significant user impact; workaround exists
+Response: 30 minutes during business hours
+Resolution Target: 4 hours
+Escalation: After 2 hours to Team Lead
+Example: Slow EMR performance, email server issues
+
+PRIORITY 3 - STANDARD
+Definition: Single user or small group affected; business continues normally
+Response: 2 hours during business hours
+Resolution Target: 8 business hours
+Escalation: Standard queue management
+Example: Password reset, printer issue, software installation
+
+PRIORITY 4 - SCHEDULED
+Definition: Planned work, enhancement requests, or non-urgent inquiries
+Response: 1 business day
+Resolution Target: Per scheduled date
+Escalation: N/A
+Example: New user setup, move requests
+
+3.3 First Call Resolution
+
+Target: 70% of Priority 3 and 4 tickets resolved on first contact
+Measurement: Monthly, rolling average
+
+SECTION 4: BACKUP AND RECOVERY
+
+4.1 Backup SLAs
+
+Data Backup Schedule:
+- Critical databases: Every 15 minutes (transaction logs)
+- Server images: Daily at 11:00 PM
+- File servers: Hourly incremental, daily full
+- Cloud workloads: Continuous replication
+
+Retention:
+- Daily backups: 30 days
+- Weekly backups: 12 weeks
+- Monthly backups: 12 months
+- Annual backups: 7 years (regulatory requirement)
+
+4.2 Recovery Objectives
+
+Tier 1 (Patient Care Systems):
+- RPO: 15 minutes
+- RTO: 1 hour
+
+Tier 2 (Business Critical):
+- RPO: 1 hour
+- RTO: 4 hours
+
+Tier 3 (Standard Business):
+- RPO: 24 hours
+- RTO: 24 hours
+
+4.3 Recovery Testing
+
+- Full disaster recovery test: Semi-annually
+- Application recovery test: Quarterly
+- Backup verification: Daily (automated)
+- Results reported to Customer within 5 business days
+
+SECTION 5: SECURITY SERVICES
+
+5.1 Security Monitoring
+
+Coverage: 24x7x365 Security Operations Center (SOC)
+Log retention: 12 months online, 7 years archive
+
+Alert Response Times:
+- Critical (active breach): 15 minutes
+- High (potential breach): 1 hour
+- Medium (suspicious activity): 4 hours
+- Low (informational): 24 hours
+
+5.2 Vulnerability Management
+
+Scanning frequency: Weekly external, monthly internal
+Patch deployment:
+- Critical/Emergency (CVSS 9.0+): 24 hours
+- High (CVSS 7.0-8.9): 7 days
+- Medium (CVSS 4.0-6.9): 30 days
+- Low (CVSS < 4.0): Next maintenance window
+
+5.3 Incident Response
+
+Security incident notification: 1 hour of confirmed breach
+Preliminary report: 24 hours
+Full incident report: 5 business days
+
+SECTION 6: SERVICE CREDITS
+
+6.1 Availability Credits
+
+Infrastructure Availability (99.95% target):
+- 99.95% - 99.9%: 5% of monthly infrastructure fees
+- 99.9% - 99.5%: 10% of monthly infrastructure fees
+- 99.5% - 99.0%: 20% of monthly infrastructure fees
+- Below 99.0%: 30% of monthly infrastructure fees
+
+Healthcare Application Availability (99.99% target):
+- 99.99% - 99.95%: 10% of monthly application fees
+- 99.95% - 99.9%: 25% of monthly application fees
+- Below 99.9%: 50% of monthly application fees
+
+6.2 Help Desk Credits
+
+Response Time SLA misses:
+- 3-5 misses per month: 5% of monthly help desk fees
+- 6-10 misses per month: 10% of monthly help desk fees
+- More than 10 misses: 15% of monthly help desk fees
+
+6.3 Credit Limitations
+
+Maximum monthly credit: 30% of total monthly service fees
+Annual credit cap: 100% of one month's service fees
+Minimum claim: $100
+
+6.4 Credit Process
+
+Claim submission: Within 15 days of incident
+Supporting documentation: Ticket numbers, timestamps, impact description
+Provider review: 5 business days
+Credit application: Next billing cycle
+
+SECTION 7: EXCLUSIONS
+
+7.1 General Exclusions
+
+SLA commitments do not apply when failures are caused by:
+
+(a) Customer Actions:
+- Unauthorized changes to systems
+- Failure to follow documented procedures
+- Insufficient user training
+- Customer-provided hardware or software failures
+
+(b) Third-Party Issues:
+- Internet service provider outages
+- Carrier or telecommunications failures
+- Third-party software bugs
+- Cloud provider outages (beyond contractual credits received)
+
+(c) External Factors:
+- Power outages not covered by UPS/generator
+- Natural disasters, acts of war, terrorism
+- Government actions or court orders
+- Pandemic-related facility closures
+
+(d) Scope Limitations:
+- Systems not covered by this agreement
+- Issues during approved maintenance windows
+- Test and development environments
+
+7.2 Customer Obligations
+
+For SLA commitments to apply, Customer must:
+- Maintain current contact information
+- Respond to Provider inquiries within 4 hours for Priority 1
+- Provide reasonable access to facilities and systems
+- Approve emergency changes within 30 minutes when required
+
+SECTION 8: REPORTING AND GOVERNANCE
+
+8.1 Monthly Reports
+
+Delivered by: 10th business day of following month
+Contents:
+- Availability statistics by service
+- Ticket volume and resolution metrics
+- SLA compliance summary
+- Security incident summary
+- Capacity utilization trends
+
+8.2 Quarterly Business Reviews
+
+Participants: Customer IT leadership, Provider Account Team
+Agenda:
+- SLA performance review
+- Incident analysis
+- Improvement initiatives
+- Roadmap planning
+- Budget review
+
+8.3 Annual SLA Review
+
+Timing: 60 days before contract anniversary
+Purpose: Adjust SLAs based on evolving needs
+Changes: Mutually agreed in writing
+
+SECTION 9: CONTACTS AND ESCALATION
+
+9.1 Provider Contacts
+
+Help Desk: helpdesk@techmanage.example.com / 1-800-555-0199
+NOC (24x7): noc@techmanage.example.com / 1-800-555-0200
+Security: security@techmanage.example.com / 1-800-555-0201
+
+Account Manager: Sarah Chen, sarah.chen@techmanage.example.com
+Service Delivery Manager: Michael Park, michael.park@techmanage.example.com
+
+9.2 Escalation Matrix
+
+Level 1: Help Desk Supervisor (30 min P1, 2 hr P2)
+Level 2: Service Delivery Manager (1 hr P1, 4 hr P2)
+Level 3: Director of Operations (2 hr P1, 8 hr P2)
+Level 4: VP Client Services (4 hr P1, upon request)
+Level 5: CEO (Major incident or executive request)
+
+---
+
+This SLA is effective as of the date first written above.
+
+ACKNOWLEDGED AND AGREED:
+
+TechManage Solutions, Inc.
+
+Signature: ________________________
+Name: David Rodriguez
+Title: VP Client Services
+Date: March 1, 2025
+
+Riverside Healthcare System
+
+Signature: ________________________
+Name: Jennifer Walsh
+Title: Chief Information Officer
+Date: March 1, 2025

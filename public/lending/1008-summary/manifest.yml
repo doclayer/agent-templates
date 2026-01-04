@@ -1,0 +1,241 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.1008-summary
+  displayName: Transmittal Summary (Form 1008)
+  version: 1.0.0
+  description: 'Extract loan summary data from Fannie Mae Form 1008 (Transmittal Summary). Captures loan terms, borrower qualification ratios, and underwriting recommendations.'
+  tags:
+  - lending
+  - mortgage
+  - '1008'
+  - transmittal
+  - underwriting
+  - fannie-mae
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract all information from Transmittal Summary (Form 1008).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1008 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The Transmittal Summary is used to transmit the loan file to the secondary
+    market (Fannie Mae/Freddie Mac). It summarizes key loan data for underwriting.
+
+    Key data points:
+    - Loan terms and program
+    - Borrower qualification ratios
+    - Property and collateral information
+    - Underwriter decision
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1008_transmittal",
+
+      "lender_info": {
+        "lender_name": "Lender name",
+        "seller_number": "Seller/servicer number",
+        "loan_number": "Loan number",
+        "investor_loan_number": "Investor loan number"
+      },
+
+      "borrower_info": {
+        "borrower_name": "Borrower name",
+        "co_borrower_name": "Co-borrower name",
+        "borrower_ssn": "XXX-XX-NNNN",
+        "co_borrower_ssn": "XXX-XX-NNNN"
+      },
+
+      "property_info": {
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "county": "County"
+        },
+        "property_type": "single_family/condo/pud/co_op/manufactured",
+        "occupancy": "primary/second_home/investment",
+        "number_of_units": "Number of units",
+        "year_built": "Year built"
+      },
+
+      "loan_terms": {
+        "loan_type": "conventional/fha/va/usda",
+        "loan_purpose": "purchase/cash_out_refi/rate_term_refi/construction",
+        "loan_amount": "Loan amount",
+        "interest_rate": "Interest rate",
+        "loan_term_months": "Term in months",
+        "amortization_type": "fixed_rate/arm/balloon/gpm",
+        "arm_details": {
+          "index": "Index type",
+          "margin": "Margin",
+          "initial_cap": "Initial cap",
+          "periodic_cap": "Periodic cap",
+          "lifetime_cap": "Lifetime cap",
+          "first_adjustment": "First adjustment period"
+        },
+        "payment_frequency": "monthly/biweekly",
+        "first_payment_date": "YYYY-MM-DD",
+        "maturity_date": "YYYY-MM-DD"
+      },
+
+      "property_valuation": {
+        "sales_price": "Purchase price",
+        "appraised_value": "Appraised value",
+        "lower_of_sale_appraised": "Lower value used",
+        "appraisal_type": "full/exterior_only/desktop",
+        "appraisal_date": "YYYY-MM-DD"
+      },
+
+      "loan_to_value": {
+        "ltv": "Loan-to-value ratio",
+        "cltv": "Combined LTV",
+        "hcltv": "High-cost/HELOC CLTV",
+        "subordinate_financing": "Amount of subordinate financing"
+      },
+
+      "qualifying_ratios": {
+        "housing_expense_ratio": "Front-end DTI (housing/income)",
+        "total_debt_ratio": "Back-end DTI (total debt/income)",
+        "monthly_housing_expense": {
+          "first_mortgage_pi": "P&I payment",
+          "other_financing_pi": "Subordinate P&I",
+          "hazard_insurance": "Hazard insurance",
+          "real_estate_taxes": "Property taxes",
+          "mortgage_insurance": "PMI/MIP",
+          "hoa_dues": "HOA/condo fees",
+          "other": "Other housing expense",
+          "total": "Total housing expense"
+        },
+        "total_monthly_income": "Total qualifying income",
+        "total_monthly_debt": "Total monthly obligations"
+      },
+
+      "funds_required": {
+        "sales_price_or_payoffs": "Purchase price or payoffs",
+        "closing_costs": "Closing costs",
+        "prepaid_items": "Prepaids and escrows",
+        "discount_points": "Discount points",
+        "other_credits": "Other credits",
+        "total_funds_required": "Total funds needed",
+        "borrower_funds": "Borrower contribution",
+        "seller_credits": "Seller credits",
+        "other_credits": "Other credits/gifts"
+      },
+
+      "mortgage_insurance": {
+        "required": true/false,
+        "type": "pmi/fha_mip/va_funding_fee/usda_guarantee",
+        "coverage_percent": "Coverage percentage",
+        "monthly_premium": "Monthly premium",
+        "upfront_premium": "Upfront premium"
+      },
+
+      "credit_info": {
+        "credit_score_borrower": "Borrower credit score",
+        "credit_score_co_borrower": "Co-borrower credit score",
+        "representative_score": "Score used for pricing",
+        "credit_report_date": "YYYY-MM-DD"
+      },
+
+      "underwriting": {
+        "underwriting_method": "du/lp/manual",
+        "du_lp_findings": "Approve/Eligible/Refer/Caution",
+        "finding_case_id": "DU/LP case ID",
+        "underwriter_name": "Underwriter name",
+        "underwriter_id": "Underwriter ID",
+        "approval_date": "YYYY-MM-DD",
+        "conditions": ["List of conditions"],
+        "stipulations": ["List of stipulations"]
+      },
+
+      "special_features": {
+        "buydown": true/false,
+        "buydown_type": "2-1/3-2-1/other",
+        "escrow_waiver": true/false,
+        "interest_only": true/false,
+        "interest_only_period": "Months of I/O",
+        "prepayment_penalty": true/false,
+        "prepayment_term": "Penalty term"
+      },
+
+      "validation": {
+        "ratios_within_guidelines": true/false,
+        "ltv_within_guidelines": true/false,
+        "credit_score_eligible": true/false,
+        "documentation_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CONVENTIONAL LOAN GUIDELINES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Standard limits (may vary by program):
+    - LTV: Up to 97% (primary residence)
+    - DTI: Generally ≤ 45% (can go higher with compensating factors)
+    - Credit Score: Typically 620+ (740+ for best pricing)
+    - Reserves: 2-6 months PITIA (varies by property type)
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1008 Transmittal Summary
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - loan_summary_processing
+  - underwriting_analysis
+  - ratio_calculation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 3000
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 4000
+    extraction_passes: 1
+
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 35000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.50
+
+  integration:
+    a2a_enabled: true

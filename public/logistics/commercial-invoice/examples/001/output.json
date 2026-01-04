@@ -1,0 +1,185 @@
+{
+  "document_type": "commercial_invoice",
+  "invoice_number": "MS-2024-INV-00892",
+  "invoice_date": "2024-03-28",
+  "seller": {
+    "name": "MASCHINENBAU SCHMIDT GMBH",
+    "address": {
+      "street": "Industriestrasse 125",
+      "city": "Stuttgart",
+      "state_province": null,
+      "postal_code": "D-70565",
+      "country": "Germany",
+      "country_code": "DE"
+    },
+    "tax_id": "DE123456789",
+    "eori_number": "DE123456789012345",
+    "contact": null,
+    "phone": "+49 711 123 4567",
+    "email": "export@schmidt-maschinen.de"
+  },
+  "buyer": {
+    "name": "AMERICAN MANUFACTURING SOLUTIONS INC.",
+    "address": {
+      "street": "2500 Industrial Parkway",
+      "city": "Detroit",
+      "state_province": "MI",
+      "postal_code": "48201",
+      "country": "United States",
+      "country_code": "US"
+    },
+    "tax_id": "38-4567890",
+    "eori_number": null,
+    "contact": "Robert Johnson",
+    "phone": "+1 313 555 8900",
+    "email": "rjohnson@amsmfg.com"
+  },
+  "ship_to": {
+    "name": "AMERICAN MANUFACTURING SOLUTIONS INC.",
+    "address": "2500 Industrial Parkway, Detroit, MI 48201, United States",
+    "country_code": "US"
+  },
+  "references": {
+    "purchase_order": "AMS-PO-2024-0156",
+    "sales_order": "MS-SO-2024-0789",
+    "contract_number": null,
+    "lc_number": null,
+    "proforma_invoice": "MS-PI-2024-0654",
+    "customer_reference": null
+  },
+  "shipping_info": {
+    "ship_date": "2024-03-30",
+    "ship_via": "Ocean Freight (FCL)",
+    "vessel_flight": "HAMBURG SUD EXPRESS V.025W",
+    "port_of_loading": "Hamburg, Germany",
+    "port_of_discharge": "Detroit, MI (via New York)",
+    "final_destination": "Detroit, MI",
+    "country_of_origin": "Germany",
+    "country_of_export": "Germany"
+  },
+  "terms": {
+    "incoterms": "FOB",
+    "incoterms_place": "Hamburg",
+    "payment_terms": "Net 60 Days",
+    "payment_method": "Wire Transfer",
+    "currency": "EUR"
+  },
+  "line_items": [
+    {
+      "line_number": 1,
+      "item_number": "SM-CNC-500",
+      "description": "CNC Milling Machine Model SM-500X 5-Axis Vertical Made in Germany",
+      "hs_code": "8459.61.0040",
+      "country_of_origin": "Germany",
+      "quantity": 2,
+      "unit_of_measure": "PCS",
+      "unit_price": 45000.00,
+      "total_price": 90000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 2,
+      "item_number": "SM-CTRL-200",
+      "description": "Control Panel Assembly Siemens SINUMERIK 840D Made in Germany",
+      "hs_code": "8537.10.9070",
+      "country_of_origin": "Germany",
+      "quantity": 2,
+      "unit_of_measure": "PCS",
+      "unit_price": 8500.00,
+      "total_price": 17000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 3,
+      "item_number": "SM-TOOL-KIT",
+      "description": "Precision Tool Set HSS & Carbide Made in Germany",
+      "hs_code": "8207.70.0045",
+      "country_of_origin": "Germany",
+      "quantity": 4,
+      "unit_of_measure": "SET",
+      "unit_price": 2250.00,
+      "total_price": 9000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 4,
+      "item_number": "SM-SPARE-01",
+      "description": "Spare Parts Package Spindle bearings, belts Made in Germany",
+      "hs_code": "8466.93.9885",
+      "country_of_origin": "Germany",
+      "quantity": 2,
+      "unit_of_measure": "PKG",
+      "unit_price": 3500.00,
+      "total_price": 7000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    }
+  ],
+  "totals": {
+    "subtotal": 123000.00,
+    "discount": 6150.00,
+    "discount_reason": "5% Volume Discount",
+    "freight_charges": 2450.00,
+    "insurance": 0,
+    "other_charges": 0,
+    "other_charges_description": null,
+    "total_invoice_value": 119300.00,
+    "currency": "EUR"
+  },
+  "weight_summary": {
+    "total_packages": 8,
+    "package_type": "Wooden Crates",
+    "total_net_weight": 4250,
+    "total_gross_weight": 4890,
+    "weight_unit": "KG",
+    "total_volume": 28.5,
+    "volume_unit": "CBM"
+  },
+  "customs_info": {
+    "export_license_required": false,
+    "export_license_number": null,
+    "eccn": "EAR99",
+    "schedule_b": null,
+    "aes_itn": "X20240328123456",
+    "reason_for_export": "SALE",
+    "ultimate_consignee": null
+  },
+  "declarations": {
+    "country_of_origin_statement": "We hereby certify that the goods described above are of German origin and the invoice value shown represents the true and correct value of the goods.",
+    "value_declaration": "The invoice value shown represents the true and correct value of the goods.",
+    "authorized_signature": true,
+    "signature_name": "Hans Mueller",
+    "signature_title": "Export Manager",
+    "signature_date": "2024-03-28"
+  },
+  "banking_info": {
+    "bank_name": "Deutsche Bank AG",
+    "bank_address": "Theodor-Heuss-Allee 70, 60486 Frankfurt, Germany",
+    "account_number": "1234567890",
+    "swift_code": "DEUTDEDB",
+    "iban": "DE89370400440532013000",
+    "routing_number": null
+  },
+  "marks_numbers": {
+    "shipping_marks": "AMS DETROIT PO# AMS-PO-2024-0156 CRATE 1/8 TO 8/8 MADE IN GERMANY FRAGILE - HANDLE WITH CARE",
+    "case_numbers": "1/8 TO 8/8"
+  },
+  "validation": {
+    "invoice_complete": true,
+    "hs_codes_present": true,
+    "values_consistent": true,
+    "origin_declared": true,
+    "signature_present": true
+  }
+}

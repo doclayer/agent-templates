@@ -1,0 +1,1 @@
+Mid-level offer letter with structured salary, performance bonus, and benefits. Tests extraction of compensation structure, reporting relationships, and employment type details for role-specific offers.

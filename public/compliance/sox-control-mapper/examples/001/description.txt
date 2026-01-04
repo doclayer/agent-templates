@@ -1,0 +1,1 @@
+Single revenue recognition detective control (FIN-REV-001) with high-risk classification. Demonstrates control documentation mapping to COSO framework with testing procedures, quarterly effectiveness assessment marked as strong, and related control linkages.

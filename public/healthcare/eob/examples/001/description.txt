@@ -1,0 +1,1 @@
+Example EOB for in-network primary care physician visit with PPO plan. Demonstrates standard claim payment processing, member cost-sharing, and benefit utilization information.

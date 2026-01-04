@@ -1,0 +1,1 @@
+Transmittal summary for single borrower condo purchase transaction. Shows extraction of loan identification, property location, and transaction type for loan sale or servicing transfer.

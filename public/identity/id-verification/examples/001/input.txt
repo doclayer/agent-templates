@@ -1,0 +1,30 @@
+[GERMAN PASSPORT IMAGE - GOOD QUALITY]
+
+BUNDESREPUBLIK DEUTSCHLAND
+FEDERAL REPUBLIC OF GERMANY
+REISEPASS / PASSPORT
+
+Type: P
+Code: D
+Pass-Nr: C1AB2CD34
+
+Name/Surname: WEBER
+Vornamen/Given names: ANNA KATHARINA
+
+Staatsangehorigkeit/Nationality: DEUTSCH/GERMAN
+Geburtsdatum/Date of birth: 15.06.1989
+Geschlecht/Sex: F
+Geburtsort/Place of birth: MUNICH
+
+Ausstellungsdatum/Date of issue: 01.03.2024
+Gultig bis/Date of expiry: 28.02.2034
+Behorde/Authority: Stadt Munchen
+
+[Photo of holder - clear and consistent]
+[Biometric chip symbol visible]
+[Hologram visible]
+[All security features appear present]
+
+MRZ:
+P<DEUWEBER<<ANNA<KATHARINA<<<<<<<<<<<<<<<<<<
+C1AB2CD345DEU8906151F3402286<<<<<<<<<<<<<<02

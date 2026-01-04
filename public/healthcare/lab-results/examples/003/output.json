@@ -1,0 +1,363 @@
+{
+  "document_type": "lab_results",
+  "report_date": "2024-01-16",
+  "report_time": "10:15",
+  "report_status": "Preliminary",
+  "laboratory_info": {
+    "lab_name": "Citywide Reference Laboratory",
+    "lab_address": "456 Diagnostic Way, Phoenix, AZ 85001",
+    "clia_number": "03D1122334",
+    "npi": "5544332211",
+    "phone": "(602) 555-0200",
+    "medical_director": "Angela Martinez, MD"
+  },
+  "patient_info": {
+    "name": "DOE, BABY BOY (NEWBORN)",
+    "date_of_birth": "2024-01-15",
+    "gender": "M",
+    "mrn": "NB-2024-00147",
+    "account_number": "NICU-2024-0089",
+    "location": "NICU Bed 4"
+  },
+  "ordering_info": {
+    "ordering_provider": "Dr. Rebecca Nguyen, MD",
+    "ordering_provider_npi": "7788990011",
+    "ordering_facility": "Neonatology",
+    "order_date": "2024-01-16",
+    "order_number": "NB-20240116-003"
+  },
+  "specimen_info": {
+    "specimen_type": "Blood",
+    "collection_date": "2024-01-16",
+    "collection_time": "06:30",
+    "received_date": "2024-01-16",
+    "received_time": "06:45",
+    "specimen_source": "Capillary heel stick",
+    "fasting": "unknown",
+    "specimen_id": "NB-2024-334455"
+  },
+  "test_panels": [
+    {
+      "panel_name": "Newborn Metabolic Screen",
+      "panel_code": null,
+      "tests": [
+        {
+          "test_name": "Phenylalanine",
+          "test_code": null,
+          "result": "PENDING",
+          "result_unit": null,
+          "reference_range": null,
+          "flag": null,
+          "result_status": "Pending",
+          "comment": "Insufficient sample for testing - recollection required"
+        },
+        {
+          "test_name": "Thyroid (TSH)",
+          "test_code": null,
+          "result": 145.8,
+          "result_unit": "uIU/mL",
+          "reference_range": "<20.0",
+          "reference_range_high": 20.0,
+          "flag": "HH",
+          "flag_meaning": "Critical High",
+          "result_status": "Preliminary"
+        },
+        {
+          "test_name": "Free T4",
+          "test_code": null,
+          "result": 0.4,
+          "result_unit": "ng/dL",
+          "reference_range": "0.8-2.0",
+          "reference_range_low": 0.8,
+          "reference_range_high": 2.0,
+          "flag": "L",
+          "flag_meaning": "Low",
+          "result_status": "Preliminary"
+        },
+        {
+          "test_name": "17-OH Progesterone",
+          "test_code": null,
+          "result": "QNS",
+          "result_unit": null,
+          "reference_range": null,
+          "flag": null,
+          "result_status": "QNS",
+          "comment": "Quantity Not Sufficient - recollection needed"
+        },
+        {
+          "test_name": "Galactose",
+          "test_code": null,
+          "result": "PENDING",
+          "result_unit": null,
+          "reference_range": null,
+          "flag": null,
+          "result_status": "Pending"
+        },
+        {
+          "test_name": "Biotinidase",
+          "test_code": null,
+          "result": "PENDING",
+          "result_unit": null,
+          "reference_range": null,
+          "flag": null,
+          "result_status": "Pending"
+        },
+        {
+          "test_name": "Hemoglobinopathy Screen",
+          "test_code": null,
+          "result": "Normal",
+          "result_unit": null,
+          "reference_range": null,
+          "flag": "Normal",
+          "result_status": "Final",
+          "comment": "Hgb A: 15%  Hgb F: 85%"
+        }
+      ]
+    },
+    {
+      "panel_name": "Basic Metabolic Panel (Pediatric)",
+      "panel_code": null,
+      "tests": [
+        {
+          "test_name": "Glucose",
+          "test_code": null,
+          "result": 45,
+          "result_unit": "mg/dL",
+          "reference_range": "40-60 (0-24h), 50-80 (>24h)",
+          "flag": "Normal",
+          "result_status": "Final",
+          "comment": "Borderline - recheck in 2 hours recommended"
+        },
+        {
+          "test_name": "BUN",
+          "test_code": null,
+          "result": 8,
+          "result_unit": "mg/dL",
+          "reference_range": "3-12",
+          "reference_range_low": 3,
+          "reference_range_high": 12,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Creatinine",
+          "test_code": null,
+          "result": 0.4,
+          "result_unit": "mg/dL",
+          "reference_range": "0.2-0.9",
+          "reference_range_low": 0.2,
+          "reference_range_high": 0.9,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Sodium",
+          "test_code": null,
+          "result": 138,
+          "result_unit": "mEq/L",
+          "reference_range": "133-146",
+          "reference_range_low": 133,
+          "reference_range_high": 146,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Potassium",
+          "test_code": null,
+          "result": 5.8,
+          "result_unit": "mEq/L",
+          "reference_range": "3.7-5.9",
+          "reference_range_low": 3.7,
+          "reference_range_high": 5.9,
+          "flag": "Normal",
+          "result_status": "Final",
+          "comment": "Possible hemolysis during collection - verify if clinically significant"
+        },
+        {
+          "test_name": "Chloride",
+          "test_code": null,
+          "result": 106,
+          "result_unit": "mEq/L",
+          "reference_range": "98-113",
+          "reference_range_low": 98,
+          "reference_range_high": 113,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "CO2 (Bicarbonate)",
+          "test_code": null,
+          "result": 19,
+          "result_unit": "mEq/L",
+          "reference_range": "17-24",
+          "reference_range_low": 17,
+          "reference_range_high": 24,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Calcium",
+          "test_code": null,
+          "result": 8.9,
+          "result_unit": "mg/dL",
+          "reference_range": "7.0-12.0",
+          "reference_range_low": 7.0,
+          "reference_range_high": 12.0,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Total Bilirubin",
+          "test_code": null,
+          "result": 14.2,
+          "result_unit": "mg/dL",
+          "reference_range": "<12.0 (48h)",
+          "reference_range_high": 12.0,
+          "flag": "H",
+          "flag_meaning": "High",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Direct Bilirubin",
+          "test_code": null,
+          "result": 0.3,
+          "result_unit": "mg/dL",
+          "reference_range": "<0.5",
+          "reference_range_high": 0.5,
+          "flag": "Normal",
+          "result_status": "Final"
+        }
+      ]
+    },
+    {
+      "panel_name": "Complete Blood Count (Neonatal)",
+      "panel_code": null,
+      "tests": [
+        {
+          "test_name": "WBC",
+          "test_code": null,
+          "result": 18.5,
+          "result_unit": "x10^3/uL",
+          "reference_range": "9.0-30.0",
+          "reference_range_low": 9.0,
+          "reference_range_high": 30.0,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "RBC",
+          "test_code": null,
+          "result": 4.8,
+          "result_unit": "x10^6/uL",
+          "reference_range": "3.9-5.9",
+          "reference_range_low": 3.9,
+          "reference_range_high": 5.9,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Hemoglobin",
+          "test_code": null,
+          "result": 17.2,
+          "result_unit": "g/dL",
+          "reference_range": "14.0-20.0",
+          "reference_range_low": 14.0,
+          "reference_range_high": 20.0,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Hematocrit",
+          "test_code": null,
+          "result": 52.0,
+          "result_unit": "%",
+          "reference_range": "42-60",
+          "reference_range_low": 42,
+          "reference_range_high": 60,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Platelets",
+          "test_code": null,
+          "result": 185,
+          "result_unit": "x10^3/uL",
+          "reference_range": "150-400",
+          "reference_range_low": 150,
+          "reference_range_high": 400,
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Nucleated RBC",
+          "test_code": null,
+          "result": 3,
+          "result_unit": "/100 WBC",
+          "reference_range": "0-10",
+          "reference_range_low": 0,
+          "reference_range_high": 10,
+          "flag": "Normal",
+          "result_status": "Final"
+        }
+      ]
+    },
+    {
+      "panel_name": "Blood Typing",
+      "panel_code": null,
+      "tests": [
+        {
+          "test_name": "ABO Group",
+          "test_code": null,
+          "result": "O",
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Rh Type",
+          "test_code": null,
+          "result": "Positive",
+          "flag": "Normal",
+          "result_status": "Final"
+        },
+        {
+          "test_name": "Direct Coombs",
+          "test_code": null,
+          "result": "NEGATIVE",
+          "flag": "Normal",
+          "result_status": "Final"
+        }
+      ]
+    }
+  ],
+  "individual_tests": [],
+  "microbiology_results": null,
+  "pathology_info": null,
+  "critical_values": [
+    {
+      "test_name": "Thyroid (TSH)",
+      "result": 145.8,
+      "notified_to": "Dr. Rebecca Nguyen, MD",
+      "notification_time": "2024-01-16 10:20",
+      "read_back_confirmed": true
+    }
+  ],
+  "calculated_values": null,
+  "interpretation": {
+    "overall_interpretation": "CRITICAL: Markedly elevated TSH with low Free T4 consistent with possible congenital hypothyroidism. Urgent confirmatory testing and pediatric endocrinology consultation recommended. Several metabolic screen tests could not be completed due to insufficient sample volume. Mild indirect hyperbilirubinemia. CBC within normal limits for age.",
+    "clinical_comments": [
+      "CRITICAL: Elevated TSH requiring immediate follow-up for congenital hypothyroidism evaluation",
+      "Several metabolic screen tests could not be completed due to insufficient sample volume - recollection recommended within 24-48 hours",
+      "Mild indirect hyperbilirubinemia - continue monitoring",
+      "CBC within normal limits for age",
+      "Blood type O Positive, Direct Coombs negative"
+    ],
+    "follow_up_recommended": "Recollection for Phenylalanine, 17-OH Progesterone, Galactose, Biotinidase within 24-48 hours. Pediatric endocrinology consultation for elevated TSH."
+  },
+  "previous_results": [],
+  "validation": {
+    "all_results_final": false,
+    "critical_values_flagged": true,
+    "reference_ranges_included": true,
+    "patient_info_complete": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MSA Risk Checker",
+  "description": "MSA Risk Checker: List risk clauses (limitation of liability, termination, indemnity) in a Master Services Agreement.",
+  "type": "object",
+  "properties": {
+    "parties": {
+      "type": "string",
+      "description": "Parties"
+    },
+    "liability_cap": {
+      "type": "string",
+      "description": "Liability cap"
+    },
+    "termination_notice": {
+      "type": "string",
+      "description": "Termination notice"
+    },
+    "termination_for_cause": {
+      "type": "string",
+      "description": "Termination for cause"
+    },
+    "indemnification": {
+      "type": "string",
+      "description": "Indemnification"
+    },
+    "force_majeure_period": {
+      "type": "string",
+      "description": "Force majeure period"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "contract_type": {
+      "type": "string",
+      "description": "Contract type"
+    },
+    "high_risk_clauses": {
+      "type": "string",
+      "description": "High risk clauses"
+    },
+    "medium_risk_clauses": {
+      "type": "string",
+      "description": "Medium risk clauses"
+    },
+    "low_risk_clauses": {
+      "type": "string",
+      "description": "Low risk clauses"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

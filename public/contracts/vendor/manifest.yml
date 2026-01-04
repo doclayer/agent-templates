@@ -1,0 +1,162 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.vendor
+  displayName: Vendor Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from vendor agreements, supplier contracts, and procurement contracts. Captures pricing, delivery terms, quality requirements, and supplier obligations.'
+  tags:
+  - contracts
+  - vendor
+  - supplier
+  - procurement
+  - supply-chain
+  - commercial
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Vendor/Supplier Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "vendor_agreement",
+      "effective_date": "YYYY-MM-DD",
+
+      "parties": {
+        "buyer": {
+          "name": "Buyer/Customer name",
+          "address": "Address"
+        },
+        "vendor": {
+          "name": "Vendor/Supplier name",
+          "address": "Address"
+        }
+      },
+
+      "products_services": {
+        "description": "Products/Services description",
+        "specifications": "Product specifications reference",
+        "approved_substitutions": "Substitution policy"
+      },
+
+      "pricing": {
+        "price_list": "Price list reference",
+        "pricing_model": "Fixed/Cost-plus/Volume-based",
+        "price_protection": "Price guarantee period",
+        "price_changes": "Notice for price changes",
+        "most_favored_customer": true/false
+      },
+
+      "ordering_delivery": {
+        "ordering_process": "How orders are placed",
+        "lead_time": "Standard lead time",
+        "delivery_terms": "Incoterms",
+        "shipping_method": "Shipping requirements",
+        "title_transfer": "When title passes",
+        "risk_of_loss": "When risk transfers"
+      },
+
+      "quality_acceptance": {
+        "quality_standards": "Quality requirements",
+        "inspection_rights": "Buyer inspection rights",
+        "acceptance_period": "Days to accept/reject",
+        "rejection_process": "How rejections are handled",
+        "warranty": {
+          "period": "Warranty duration",
+          "coverage": "What's covered",
+          "remedy": "Repair/Replace/Refund"
+        }
+      },
+
+      "term_termination": {
+        "initial_term": "Contract duration",
+        "renewal": "Renewal provisions",
+        "termination_for_convenience": "Notice period",
+        "termination_for_cause": "Cause provisions"
+      },
+
+      "payment": {
+        "payment_terms": "Net 30/60/etc.",
+        "invoicing": "Invoice requirements",
+        "disputed_invoices": "Dispute process"
+      },
+
+      "compliance": {
+        "regulatory_compliance": true/false,
+        "code_of_conduct": true/false,
+        "audit_rights": true/false,
+        "sustainability": "ESG requirements"
+      },
+
+      "insurance_indemnity": {
+        "insurance_requirements": ["Required coverages"],
+        "indemnification": "Vendor indemnifies for",
+        "liability_cap": "Liability limitation"
+      },
+
+      "confidentiality": {
+        "present": true/false,
+        "scope": "What's confidential"
+      },
+
+      "governing_law": "Jurisdiction",
+
+      "signatures": {
+        "buyer_signed": true/false,
+        "vendor_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      }
+    }
+
+    VALIDATION RULES:
+    - document_type is REQUIRED and must be "vendor_agreement"
+    - parties.buyer.name and parties.vendor.name are REQUIRED
+    - scope.products_services is REQUIRED
+    - pricing.structure is REQUIRED (fixed, time_materials, unit_based, etc.)
+    - term.start_date must be ISO 8601 format (YYYY-MM-DD)
+    - All monetary values should include currency
+    - service_levels should define measurable performance criteria
+    - All boolean fields must be true/false, not strings
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract vendor agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - vendor_terms
+  - procurement_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,67 @@
+Form W-9                                                    (Rev. March 2024)
+Request for Taxpayer Identification Number and Certification
+Department of the Treasury
+Internal Revenue Service
+
+1  Name (as shown on your income tax return). Name is required on this line;
+   do not leave this line blank.
+
+   PACIFIC COAST ENGINEERING LLC
+
+2  Business name/disregarded entity name, if different from above
+
+   PCE CONSULTING
+
+3  Check appropriate box for federal tax classification of the person whose
+   name is entered on line 1. Check only one of the following seven boxes.
+
+   [ ] Individual/sole proprietor or single-member LLC
+
+   [ ] C Corporation    [X] S Corporation    [ ] Partnership    [ ] Trust/estate
+
+   [ ] Limited liability company. Enter the tax classification (C=C corporation,
+       S=S corporation, P=Partnership) > ____
+
+   [ ] Other (see instructions) >
+
+4  Exemptions (codes apply only to certain entities, not individuals;
+   see instructions on page 3):
+
+   Exempt payee code (if any) 5
+   Exemption from FATCA reporting code (if any) D
+   (Applies to accounts maintained outside the U.S.)
+
+5  Address (number, street, and apt. or suite no.)
+   8900 INNOVATION BOULEVARD, SUITE 450
+
+   City, state, and ZIP code
+   SAN FRANCISCO, CA 94105
+
+6  Requester's name and address (optional)
+   GOLDEN STATE CONSTRUCTION INC
+   500 MISSION STREET
+   SAN FRANCISCO, CA 94103
+
+7  List account number(s) here (optional)
+   SUBCON-2024-5678, PROJECT-ALPHA-001
+
+Part I    Taxpayer Identification Number (TIN)
+
+Enter your TIN in the appropriate box.
+
+Social security number: __ __ __-__ __-__ __ __ __
+
+-OR-
+
+Employer identification number: 94-3456789
+
+Part II   Certification
+
+Under penalties of perjury, I certify that:
+1. The number shown on this form is my correct taxpayer identification number
+2. I am not subject to backup withholding
+3. I am a U.S. citizen or other U.S. person
+4. The FATCA code(s) entered on this form (if any) are correct
+
+Signature: [Signed] Michael R Chen, Managing Partner
+Date: 03/22/2024

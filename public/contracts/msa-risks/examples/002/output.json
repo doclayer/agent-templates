@@ -1,0 +1,13 @@
+{
+  "parties": null,
+  "liability_cap": null,
+  "termination_notice": null,
+  "termination_for_cause": null,
+  "indemnification": null,
+  "force_majeure_period": null,
+  "document_type": "risk_assessment",
+  "contract_type": "Professional Services MSA - TechVenture Partners and GlobalOps Consulting LLC",
+  "high_risk_clauses": "Unlimited liability for IP infringement, No limitation on consequential damages for data breach, Termination without cause penalty: 6 months fees, Automatic price increases of 10% annually, Client audit rights with no cost recovery",
+  "medium_risk_clauses": "Data breach notification: 24 hours, Liability cap: 12 months fees, Service level credits: 10% of monthly fee maximum, Exclusive remedy clause for service failures, Non-solicitation: 2 years",
+  "low_risk_clauses": "Standard warranty terms (90 days), Standard confidentiality provisions (5-year survival), Insurance requirements ($5M professional, $2M general, $3M cyber), Governing law: Delaware, Force majeure with 60-day termination trigger"
+}

@@ -1,0 +1,1 @@
+Example of critical lab results with abnormal findings including hyperkalemia, acute kidney injury, and urinary tract infection. Demonstrates STAT urgent care lab processing with critical value notifications.

@@ -1,0 +1,131 @@
+{
+  "dataset_name": "Unknown (Legacy Internal Dataset)",
+  "dataset_filename": "dataset_v3_final_FINAL_v2_USE_THIS_ONE.csv",
+  "version": "Unknown (multiple versions referenced)",
+  "authors": ["Dr. James Chen's research group (departed)"],
+  "authors_status": "unavailable",
+  "created_date": "2017-2019 (approximate)",
+  "last_modified": "2019-08-15",
+  "documentation_status": "severely_incomplete",
+  "motivation": null,
+  "motivation_note": "Original purpose not documented",
+  "composition": {
+    "rows": "~50,000 (approximate)",
+    "columns": 47,
+    "file_size": "2.3 GB",
+    "data_types": ["text", "numeric"],
+    "issues": [
+      "Duplicate columns with variant names (id/ID/Id, age/Age/AGE)",
+      "Empty columns present",
+      "Unnamed columns from export artifacts"
+    ]
+  },
+  "source": null,
+  "source_note": "Unknown - could be hospital, survey, or synthetic data",
+  "collection_method": null,
+  "preprocessing": null,
+  "preprocessing_note": "Steps not documented, multiple file versions suggest iterations",
+  "intended_uses": null,
+  "current_allowed_uses": ["Internal exploratory analysis only"],
+  "prohibited_uses": [
+    "External sharing",
+    "Model training",
+    "Publication (without legal review)"
+  ],
+  "license": null,
+  "license_note": "No license assigned - internal use only",
+  "data_quality_issues": [
+    {
+      "issue": "Inconsistent date formats",
+      "details": "MM/DD/YYYY, YYYY-MM-DD, and DD-Mon-YY all present",
+      "severity": "high"
+    },
+    {
+      "issue": "Multiple missing value encodings",
+      "details": "Empty string, NA, N/A, null, NULL, -999, 999999",
+      "severity": "high"
+    },
+    {
+      "issue": "Invalid age values",
+      "details": "Range -5 to 150 includes impossible values",
+      "severity": "high"
+    },
+    {
+      "issue": "Test data contamination",
+      "details": "Diagnosis codes include TEST, XXXX, DELETE_ME",
+      "severity": "high"
+    },
+    {
+      "issue": "Duplicate/redundant columns",
+      "details": "Multiple columns for same concepts with varying names",
+      "severity": "medium"
+    }
+  ],
+  "ethics_and_privacy": {
+    "pii_present": "likely",
+    "pii_details": "patient_id column exists, de-identification status unknown",
+    "irb_status": "unknown",
+    "consent_documentation": "not_located",
+    "hipaa_compliance": "unverified",
+    "review_required": true,
+    "review_contact": "legal-review@university.edu"
+  },
+  "bias_considerations": null,
+  "bias_note": "Cannot assess bias without understanding data source and collection methodology",
+  "citation": null,
+  "citation_note": "Dataset should not be cited until governance issues resolved",
+  "prior_usage": {
+    "internal_papers": 2,
+    "theses": 3,
+    "availability_of_prior_work": "not_publicly_available"
+  },
+  "governance_gaps": [
+    "No data dictionary",
+    "Unknown provenance",
+    "Missing IRB documentation",
+    "No de-identification audit",
+    "No established retention policy",
+    "Original authors unavailable",
+    "Multiple file versions without versioning"
+  ],
+  "recommended_actions": [
+    {
+      "action": "Conduct de-identification audit before any further use",
+      "priority": "critical",
+      "owner": "TBD"
+    },
+    {
+      "action": "Attempt to locate original data source documentation",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "action": "Contact IRB to determine if retrospective approval possible",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "action": "Create data dictionary from column analysis",
+      "priority": "medium",
+      "owner": "TBD"
+    },
+    {
+      "action": "Clean data quality issues if dataset is to be retained",
+      "priority": "medium",
+      "owner": "TBD"
+    },
+    {
+      "action": "Establish formal retention or deletion decision",
+      "priority": "high",
+      "owner": "TBD"
+    }
+  ],
+  "dataset_status": "restricted_pending_review",
+  "usability_score": "not_recommended",
+  "document_type": "dataset_card",
+  "extraction_warnings": [
+    "This dataset card is incomplete due to missing source documentation",
+    "Dataset should not be used for research until governance issues are resolved",
+    "Privacy and compliance status is unknown - proceed with extreme caution"
+  ]
+}

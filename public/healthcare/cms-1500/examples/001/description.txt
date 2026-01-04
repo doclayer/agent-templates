@@ -1,0 +1,1 @@
+Example of a CMS-1500 claim for a routine office visit with basic diagnostic procedures. Demonstrates extraction from a standard group health plan claim with multiple procedure codes and normal billing scenario.

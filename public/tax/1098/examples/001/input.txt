@@ -1,0 +1,48 @@
+Form 1098                                                    2024
+Mortgage Interest Statement                                  Copy B
+                                                            For Payer
+
+RECIPIENT'S/LENDER'S name, street address, city, state, ZIP code:
+HOMETOWN MORTGAGE COMPANY
+PO BOX 55555
+PHOENIX, AZ 85001
+
+RECIPIENT'S telephone number: (800) 555-0100
+RECIPIENT'S TIN: 00-0000000
+
+PAYER'S/BORROWER'S TIN: 000-00-1234
+
+PAYER'S/BORROWER'S name, street address, city, state, ZIP code:
+JENNIFER A WILSON
+123 SUNSET DRIVE
+SCOTTSDALE, AZ 85251
+
+Account number: 9876543210
+
+1  Mortgage interest received from payer(s)/borrower(s) ...... $15,234.67
+
+2  Outstanding mortgage principal as of 1/1/2024 ............ $285,000.00
+
+3  Mortgage origination date ................................ 03/15/2021
+
+4  Refund of overpaid interest .............................. $0.00
+
+5  Mortgage insurance premiums .............................. $1,440.00
+
+6  Points paid on purchase of principal residence ........... $0.00
+
+7  [X] If checked, the address of the property securing the
+       mortgage is the same as the PAYER'S/BORROWER'S address
+
+8  Address or description of property securing mortgage
+   (if different from payer's/borrower's address):
+   N/A
+
+9  Number of properties securing the mortgage ............... 1
+
+10 Other: Property taxes paid from escrow: $3,850.00
+         Homeowner's insurance paid from escrow: $1,200.00
+
+11 Mortgage acquisition date ................................ 03/15/2021
+
+Form 1098                       www.irs.gov/Form1098       Department of the Treasury - Internal Revenue Service

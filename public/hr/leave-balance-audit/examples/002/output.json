@@ -1,0 +1,53 @@
+{
+  "employee_name": "Robert Thompson",
+  "employee_id": "EMP-5193",
+  "department": "Engineering - Platform Team",
+  "manager": "Lisa Park",
+  "hire_date": "2023-02-01",
+  "leave_balances": {
+    "annual_leave": -4.5,
+    "sick_leave": 8,
+    "personal_leave": 1,
+    "floating_holiday": 0
+  },
+  "total_balance": 4.5,
+  "balance_unit": "days",
+  "accrual_details": {
+    "rate_per_period": 1.25,
+    "period_type": "monthly",
+    "accrued_ytd": 15,
+    "used_ytd": 22
+  },
+  "carryover": {
+    "amount": 0,
+    "expiration_date": null
+  },
+  "pending_leave": {
+    "total_days": 3,
+    "requests": [
+      {
+        "start_date": "2025-12-23",
+        "end_date": "2025-12-27",
+        "days": 3,
+        "type": "Annual Leave"
+      }
+    ]
+  },
+  "audit_flags": {
+    "is_negative": true,
+    "exceeds_cap": false,
+    "no_leave_taken": false,
+    "high_pending": true,
+    "carryover_risk": false,
+    "discrepancy": false
+  },
+  "status": "ACTION_REQUIRED",
+  "flag_reason": "Negative PTO balance due to unapproved leave advance",
+  "action_required": "Obtain formal manager approval for leave advance and process Leave Advance Form HR-204 within 5 business days",
+  "amount_over_limit": null,
+  "last_leave_date": "2025-10-18",
+  "leave_liability": null,
+  "report_date": "2025-11-28",
+  "report_period": "YTD 2025",
+  "document_type": "leave_audit_summary"
+}

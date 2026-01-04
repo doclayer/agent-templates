@@ -1,0 +1,1 @@
+Monthly SLO report for API service showing 99.966% uptime against 99.95% target. Includes incident breakdown, error budget calculation, and remaining margin analysis for capacity and reliability planning.

@@ -1,0 +1,309 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "effective_date",
+    "parties"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "vendor_agreement",
+      "description": "Document type"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "parties": {
+      "type": "object",
+      "required": [
+        "buyer",
+        "vendor"
+      ],
+      "properties": {
+        "buyer": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Buyer"
+        },
+        "vendor": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Vendor"
+        }
+      },
+      "description": "Parties"
+    },
+    "products_services": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Description"
+        },
+        "specifications": {
+          "type": "string",
+          "description": "Specifications"
+        },
+        "approved_substitutions": {
+          "type": "string",
+          "description": "Approved substitutions"
+        }
+      },
+      "description": "Products services"
+    },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "price_list": {
+          "type": "string",
+          "description": "Price list"
+        },
+        "pricing_model": {
+          "type": "string",
+          "enum": [
+            "Fixed",
+            "Cost-plus",
+            "Volume-based"
+          ],
+          "description": "Pricing model"
+        },
+        "price_protection": {
+          "type": "string",
+          "description": "Price protection"
+        },
+        "price_changes": {
+          "type": "string",
+          "description": "Price changes"
+        },
+        "most_favored_customer": {
+          "type": "boolean",
+          "description": "Most favored customer"
+        }
+      },
+      "description": "Pricing"
+    },
+    "ordering_delivery": {
+      "type": "object",
+      "properties": {
+        "ordering_process": {
+          "type": "string",
+          "description": "Ordering process"
+        },
+        "lead_time": {
+          "type": "string",
+          "description": "Lead time"
+        },
+        "delivery_terms": {
+          "type": "string",
+          "description": "Delivery terms"
+        },
+        "shipping_method": {
+          "type": "string",
+          "description": "Shipping method"
+        },
+        "title_transfer": {
+          "type": "string",
+          "description": "Title transfer"
+        },
+        "risk_of_loss": {
+          "type": "string",
+          "description": "Risk of loss"
+        }
+      },
+      "description": "Ordering delivery"
+    },
+    "quality_acceptance": {
+      "type": "object",
+      "properties": {
+        "quality_standards": {
+          "type": "string",
+          "description": "Quality standards"
+        },
+        "inspection_rights": {
+          "type": "string",
+          "description": "Inspection rights"
+        },
+        "acceptance_period": {
+          "type": "string",
+          "description": "Acceptance period"
+        },
+        "rejection_process": {
+          "type": "string",
+          "description": "Rejection process"
+        },
+        "warranty": {
+          "type": "object",
+          "properties": {
+            "period": {
+              "type": "string",
+              "description": "Period"
+            },
+            "coverage": {
+              "type": "string",
+              "description": "Coverage"
+            },
+            "remedy": {
+              "type": "string",
+              "enum": [
+                "Repair",
+                "Replace",
+                "Refund"
+              ],
+              "description": "Remedy"
+            }
+          },
+          "description": "Warranty"
+        }
+      },
+      "description": "Quality acceptance"
+    },
+    "term_termination": {
+      "type": "object",
+      "properties": {
+        "initial_term": {
+          "type": "string",
+          "description": "Initial term"
+        },
+        "renewal": {
+          "type": "string",
+          "description": "Renewal"
+        },
+        "termination_for_convenience": {
+          "type": "string",
+          "description": "Termination for convenience"
+        },
+        "termination_for_cause": {
+          "type": "string",
+          "description": "Termination for cause"
+        }
+      },
+      "description": "Term termination"
+    },
+    "payment": {
+      "type": "object",
+      "properties": {
+        "payment_terms": {
+          "type": "string",
+          "description": "Payment terms"
+        },
+        "invoicing": {
+          "type": "string",
+          "description": "Invoicing"
+        },
+        "disputed_invoices": {
+          "type": "string",
+          "description": "Disputed invoices"
+        }
+      },
+      "description": "Payment"
+    },
+    "compliance": {
+      "type": "object",
+      "properties": {
+        "regulatory_compliance": {
+          "type": "boolean",
+          "description": "Regulatory compliance"
+        },
+        "code_of_conduct": {
+          "type": "boolean",
+          "description": "Code of conduct"
+        },
+        "audit_rights": {
+          "type": "boolean",
+          "description": "Audit rights"
+        },
+        "sustainability": {
+          "type": "string",
+          "description": "Sustainability"
+        }
+      },
+      "description": "Compliance"
+    },
+    "insurance_indemnity": {
+      "type": "object",
+      "properties": {
+        "insurance_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Insurance requirements"
+        },
+        "indemnification": {
+          "type": "string",
+          "description": "Indemnification"
+        },
+        "liability_cap": {
+          "type": "string",
+          "description": "Liability cap"
+        }
+      },
+      "description": "Insurance indemnity"
+    },
+    "confidentiality": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        }
+      },
+      "description": "Confidentiality"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "buyer_signed": {
+          "type": "boolean",
+          "description": "Buyer signed"
+        },
+        "vendor_signed": {
+          "type": "boolean",
+          "description": "Vendor signed"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "German Umsatzsteuer (VAT) Extraction Schema",
+  "description": "JSON Schema for extracted German VAT (Umsatzsteuer) declaration data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "form_type",
+    "period",
+    "business"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "de_umsatzsteuer",
+      "description": "Document type identifier"
+    },
+    "form_type": {
+      "type": "string",
+      "enum": [
+        "UStVA",
+        "UStE",
+        "Invoice"
+      ],
+      "description": "Type of VAT form"
+    },
+    "period": {
+      "type": "object",
+      "required": [
+        "year"
+      ],
+      "properties": {
+        "year": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$",
+          "description": "Tax year"
+        },
+        "period_type": {
+          "type": "string",
+          "enum": [
+            "monthly",
+            "quarterly",
+            "annual"
+          ],
+          "description": "Filing period type"
+        },
+        "period_number": {
+          "type": "string",
+          "description": "Month (1-12) or Quarter (1-4)"
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Period end date"
+        }
+      },
+      "description": "Period"
+    },
+    "business": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Company name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Strasse und Hausnummer"
+            },
+            "plz": {
+              "type": "string",
+              "pattern": "^[0-9]{5}$",
+              "description": "Postleitzahl (5 digits)"
+            },
+            "city": {
+              "type": "string",
+              "description": "Stadt"
+            },
+            "country": {
+              "type": "string",
+              "description": "Country"
+            }
+          },
+          "description": "Address"
+        },
+        "steuernummer": {
+          "type": "string",
+          "description": "Steuernummer (format varies by Bundesland)"
+        },
+        "ust_id": {
+          "type": "string",
+          "pattern": "^DE[0-9]{9}$",
+          "description": "USt-IdNr. (DE + 9 digits)"
+        },
+        "finanzamt": {
+          "type": "string",
+          "description": "Zustandiges Finanzamt"
+        }
+      },
+      "description": "Business"
+    },
+    "umsatzsteuer_voranmeldung": {
+      "type": "object",
+      "properties": {
+        "kz_81_steuerpflichtige_umsaetze_19": {
+          "type": "string",
+          "description": "Steuerpflichtige Umsatze 19%"
+        },
+        "kz_86_steuerpflichtige_umsaetze_7": {
+          "type": "string",
+          "description": "Steuerpflichtige Umsatze 7%"
+        },
+        "kz_35_steuerpflichtige_umsaetze_andere": {
+          "type": "string",
+          "description": "Andere Steuersatze"
+        },
+        "kz_77_steuerfreie_umsaetze_inland": {
+          "type": "string",
+          "description": "Steuerfreie Umsatze Inland"
+        },
+        "kz_41_innergemeinschaftliche_lieferungen": {
+          "type": "string",
+          "description": "Innergemeinschaftliche Lieferungen"
+        },
+        "kz_44_innergemeinschaftlicher_dreiecksgeschaeft": {
+          "type": "string",
+          "description": "Dreiecksgeschafte"
+        },
+        "kz_49_nicht_steuerbare_ausfuhrlieferungen": {
+          "type": "string",
+          "description": "Ausfuhrlieferungen"
+        },
+        "kz_43_lieferungen_neuer_fahrzeuge": {
+          "type": "string",
+          "description": "Lieferungen neuer Fahrzeuge"
+        },
+        "kz_89_innergemeinschaftliche_erwerbe_19": {
+          "type": "string",
+          "description": "Innergemeinschaftliche Erwerbe 19%"
+        },
+        "kz_93_innergemeinschaftliche_erwerbe_7": {
+          "type": "string",
+          "description": "Innergemeinschaftliche Erwerbe 7%"
+        },
+        "kz_91_innergemeinschaftliche_erwerbe_neue_fahrzeuge": {
+          "type": "string",
+          "description": "Erwerbe neuer Fahrzeuge"
+        },
+        "kz_66_vorsteuer_abziehbar": {
+          "type": "string",
+          "description": "Vorsteuer aus Rechnungen"
+        },
+        "kz_61_vorsteuer_einfuhr": {
+          "type": "string",
+          "description": "Einfuhrumsatzsteuer"
+        },
+        "kz_62_vorsteuer_innergemeinschaftlich": {
+          "type": "string",
+          "description": "Vorsteuer innergemeinschaftlicher Erwerb"
+        },
+        "kz_63_vorsteuer_13b": {
+          "type": "string",
+          "description": "Vorsteuer 13b UStG"
+        },
+        "kz_64_vorsteuer_berichtigung": {
+          "type": "string",
+          "description": "Vorsteuerberichtigung"
+        },
+        "kz_65_vorsteuer_gesamt": {
+          "type": "string",
+          "description": "Vorsteuer gesamt"
+        },
+        "kz_66_umsatzsteuer_vorauszahlung": {
+          "type": "string",
+          "description": "Umsatzsteuer-Vorauszahlung"
+        },
+        "kz_83_verbleibende_umsatzsteuer": {
+          "type": "string",
+          "description": "Verbleibende Umsatzsteuer"
+        }
+      },
+      "description": "Umsatzsteuer voranmeldung"
+    },
+    "calculated_tax": {
+      "type": "object",
+      "properties": {
+        "output_tax_19": {
+          "type": "string",
+          "description": "Umsatzsteuer 19%"
+        },
+        "output_tax_7": {
+          "type": "string",
+          "description": "Umsatzsteuer 7%"
+        },
+        "output_tax_other": {
+          "type": "string",
+          "description": "Sonstige Umsatzsteuer"
+        },
+        "total_output_tax": {
+          "type": "string",
+          "description": "Gesamte Umsatzsteuer"
+        },
+        "input_tax_deductible": {
+          "type": "string",
+          "description": "Abziehbare Vorsteuer"
+        },
+        "input_tax_import": {
+          "type": "string",
+          "description": "Einfuhrumsatzsteuer"
+        },
+        "total_input_tax": {
+          "type": "string",
+          "description": "Gesamte Vorsteuer"
+        },
+        "net_vat_payable": {
+          "type": "string",
+          "description": "Zahllast/Erstattung"
+        }
+      },
+      "description": "Calculated tax"
+    },
+    "reverse_charge": {
+      "type": "object",
+      "properties": {
+        "kz_46_leistungsempfaenger_steuerschuldner": {
+          "type": "string",
+          "description": "13b - Leistungsempfanger als Steuerschuldner"
+        },
+        "kz_47_leistungsempfaenger_19": {
+          "type": "string",
+          "description": "Steuerpflichtige Umsatze 13b 19%"
+        },
+        "kz_73_leistungsempfaenger_7": {
+          "type": "string",
+          "description": "Steuerpflichtige Umsatze 13b 7%"
+        }
+      },
+      "description": "Reverse charge"
+    },
+    "special_cases": {
+      "type": "object",
+      "properties": {
+        "kleinunternehmer": {
+          "type": "boolean",
+          "description": "Small business exemption"
+        },
+        "kleinunternehmer_reference": {
+          "type": "string",
+          "description": "19 UStG if applicable"
+        },
+        "ist_versteuerung": {
+          "type": "boolean",
+          "description": "Cash basis accounting"
+        },
+        "dauerfristverlaengerung": {
+          "type": "boolean",
+          "description": "Filing extension"
+        },
+        "dauerfristverlaengerung_1_11": {
+          "type": "string",
+          "description": "1/11 Sondervorauszahlung"
+        }
+      },
+      "description": "Special cases"
+    },
+    "elster_info": {
+      "type": "object",
+      "properties": {
+        "transfer_ticket": {
+          "type": "string",
+          "description": "ELSTER transfer ticket"
+        },
+        "submission_timestamp": {
+          "type": "string",
+          "description": "Ubermittlungszeitpunkt"
+        },
+        "telenummer": {
+          "type": "string",
+          "description": "Telenummer"
+        }
+      },
+      "description": "Elster info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "ust_id_format_valid": {
+          "type": "boolean",
+          "description": "Ust id format valid"
+        },
+        "steuernummer_format_valid": {
+          "type": "boolean",
+          "description": "Steuernummer format valid"
+        },
+        "calculations_correct": {
+          "type": "boolean",
+          "description": "Calculations correct"
+        },
+        "all_required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields present"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

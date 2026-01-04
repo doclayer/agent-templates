@@ -1,0 +1,149 @@
+{
+  "document_type": "multilateral_nda",
+  "parties": [
+    "Innovation Consortium LLC",
+    "University of Technology Research Foundation",
+    "Government Defense Agency",
+    "Manufacturing Partners GmbH",
+    "Pacific Ventures Limited"
+  ],
+  "party_types": [
+    "Mutual - each party may be Disclosing or Receiving Party"
+  ],
+  "effective_date": "2024-10-15",
+  "confidential_info": [
+    "Lead Party: Proprietary manufacturing processes, business plans, commercialization strategies",
+    "Research Foundation: Research data, unpublished findings, student records (FERPA-limited), grant applications",
+    "Government Agency: Technical specifications, testing protocols, performance requirements (excludes classified information)",
+    "Manufacturing Partner: Production techniques, quality control processes, supplier relationships",
+    "Investor: Financial analyses, investment theses, limited partner information"
+  ],
+  "marking_requirement": true,
+  "marking_details": "CUI markings required for Government Agency information per 32 CFR Part 2002",
+  "exclusions": [
+    "Publicly available information",
+    "Prior knowledge with written evidence",
+    "Third party disclosure without restriction",
+    "Independent development with documentation",
+    "Legally compelled disclosure with notice"
+  ],
+  "permitted_disclosures": [
+    "Employees, contractors, advisors with need to know and confidentiality obligations",
+    "Research Foundation: Inter-institutional researchers under similar agreements",
+    "Government Agency: Other federal agencies and contractors per regulations",
+    "Manufacturing Partner: Parent company with SCCs for EEA transfers",
+    "Investor: Co-investors under separate NDAs with Lead Party notification"
+  ],
+  "term": "5 years",
+  "survival_period": "Variable: 3 years (private sector), 2 years (Research Foundation with FERPA exception), indefinite (Government Agency CUI), indefinite (FERPA student records)",
+  "return_obligation": "Return or destroy with certification, subject to multiple exceptions: Research Foundation archival copy, Government Agency per Federal Records Act, Manufacturing Partner per German HGB, Investor per securities law",
+  "non_compete_provision": {
+    "present": false
+  },
+  "anti_assignment": false,
+  "remedies": [
+    "Injunctive relief",
+    "Other remedies at law or equity",
+    "Government Agency limited by Federal Tort Claims Act and sovereign immunity"
+  ],
+  "governing_law": "Variable: New York (private sector), California (Research Foundation), Federal law (Government Agency)",
+  "dispute_resolution": "JAMS arbitration in New York for private sector; Administrative procedures and Court of Federal Claims for Government Agency",
+  "compliance_status": {
+    "overall": "needs_review",
+    "term_compliant": true,
+    "survival_compliant": false,
+    "exclusions_compliant": true,
+    "return_obligation_compliant": false,
+    "remedies_compliant": false,
+    "definition_compliant": true
+  },
+  "risk_assessment": "high",
+  "findings": [
+    {
+      "category": "critical",
+      "severity": "high",
+      "description": "Residual knowledge clause allows broad use of 'ideas, concepts, know-how, methodologies' retained in unaided memory",
+      "clause_reference": "Section 4.2",
+      "recommendation": "Consider narrowing residual knowledge provision or requiring documentation of independent development"
+    },
+    {
+      "category": "critical",
+      "severity": "high",
+      "description": "Multiple government regulatory carve-outs significantly limit protection of information shared with Government Agency",
+      "clause_reference": "Section 3.4",
+      "recommendation": "Accept as necessary for government participation; limit most sensitive disclosures to private parties"
+    },
+    {
+      "category": "concern",
+      "severity": "medium",
+      "description": "Inconsistent survival periods across parties (2-3 years to indefinite) create enforcement complexity",
+      "clause_reference": "Section 6.3",
+      "recommendation": "Document which survival period applies to each specific disclosure"
+    },
+    {
+      "category": "concern",
+      "severity": "medium",
+      "description": "Multiple retention exceptions undermine return/destruction obligation effectiveness",
+      "clause_reference": "Section 7.1",
+      "recommendation": "Maintain log of excepted materials and review periodic compliance"
+    },
+    {
+      "category": "concern",
+      "severity": "medium",
+      "description": "Research Foundation publication right creates potential for inadvertent disclosure despite review period",
+      "clause_reference": "Section 3.3",
+      "recommendation": "Require affirmative approval (not just review) before publication involving Confidential Information"
+    },
+    {
+      "category": "concern",
+      "severity": "medium",
+      "description": "Export control requirements (ITAR/EAR) impose additional compliance burden and restrict information sharing with non-US parties",
+      "clause_reference": "Section 2.3",
+      "recommendation": "Conduct ITAR/EAR classification review before sharing with Manufacturing Partner (Germany) or Investor (Hong Kong)"
+    },
+    {
+      "category": "concern",
+      "severity": "medium",
+      "description": "Cross-border data transfer to Manufacturing Partner parent company requires Standard Contractual Clauses implementation",
+      "clause_reference": "Section 3.2(d)",
+      "recommendation": "Verify SCCs are properly executed before any disclosures"
+    },
+    {
+      "category": "concern",
+      "severity": "low",
+      "description": "Individual party termination right creates potential for asymmetric protection after partial withdrawal",
+      "clause_reference": "Section 6.2",
+      "recommendation": "Consider limiting termination right or requiring return of all information upon individual withdrawal"
+    },
+    {
+      "category": "positive",
+      "description": "Clear definition of Confidential Information by party with appropriate scope limitations",
+      "clause_reference": "Section 1.1"
+    },
+    {
+      "category": "positive",
+      "description": "Standard exclusions properly defined including written evidence and documentation requirements",
+      "clause_reference": "Section 4.1"
+    },
+    {
+      "category": "positive",
+      "description": "Injunctive relief provision included for all parties",
+      "clause_reference": "Section 9.1"
+    }
+  ],
+  "recommendations": [
+    "Narrow or eliminate residual knowledge clause given high-value technical information being shared",
+    "Create party-specific information sharing matrix documenting what can be shared with whom",
+    "Conduct ITAR/EAR export control classification before sharing with non-US parties",
+    "Execute Standard Contractual Clauses with Manufacturing Partner before data transfers",
+    "Establish clear process for Research Foundation publication review including affirmative approval requirement",
+    "Consider limiting most sensitive disclosures to exclude Government Agency given regulatory carve-outs",
+    "Maintain detailed records of all disclosures given complexity of multi-party survival provisions",
+    "Review Bayh-Dole implications for any inventions arising from collaboration"
+  ],
+  "special_considerations": {
+    "government_participation": "Government Agency participation introduces FOIA, CUI, export control, sovereign immunity, and Federal Records Act requirements that significantly modify standard NDA protections",
+    "academic_participation": "Research Foundation participation introduces FERPA, Bayh-Dole, and academic freedom considerations including publication rights",
+    "international_parties": "Manufacturing Partner (Germany) and Investor (Hong Kong) require consideration of GDPR, Standard Contractual Clauses, and export control compliance"
+  }
+}

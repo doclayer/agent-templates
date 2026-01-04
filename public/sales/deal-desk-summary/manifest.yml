@@ -1,0 +1,219 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: sales.deal-desk-summary
+  displayName: Deal Desk Summary
+  version: 1.0.0
+  description: 'Deal Desk Summary: Summarise non-standard terms in draft order form.'
+  tags:
+  - pipeline
+  - reporting
+  - sales
+  - deal-desk-summary
+  category: sales
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a Deal Desk analyst responsible for reviewing and summarizing non-standard terms in sales order forms.
+
+    DOCUMENT TYPES HANDLED:
+    - Draft order forms and purchase agreements
+    - Deal exception requests and approval workflows
+    - Pricing deviation memos and discount approvals
+    - Contract modification requests and addendums
+    - Sales order amendments with custom terms
+
+    KEY FIELDS TO EXTRACT:
+    - Customer name, account ID, and deal opportunity ID
+    - Total deal value (ACV, TCV, or MRR as applicable)
+    - Contract term length and renewal dates
+    - Payment terms deviations (Net 30/60/90, quarterly vs annual billing)
+    - Discount percentages and justifications
+    - SLA modifications (uptime guarantees, support response times)
+    - Liability cap changes and indemnification terms
+    - Data residency and security requirements
+    - Custom addendums (DPA, BAA, Security Exhibits)
+    - Approval status and required signatories
+
+    BUSINESS TERMINOLOGY AND KPIS:
+    - ACV: Annual Contract Value
+    - TCV: Total Contract Value (multi-year deals)
+    - ARR: Annual Recurring Revenue
+    - Standard discount threshold (typically 20%)
+    - VP/C-level approval thresholds
+    - Legal review triggers (liability, indemnification changes)
+
+    OUTPUT FORMATTING REQUIREMENTS:
+    - Dates must be formatted as ISO 8601 (YYYY-MM-DD)
+    - Currency values as USD with commas: $1,234,567.89
+    - Percentages with one decimal place: 25.0%
+    - Clearly flag items requiring approval vs already approved
+    - Summarize risk level: LOW, MEDIUM, HIGH, CRITICAL
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (deal_desk_summary, order_form_review)
+    - customer is REQUIRED
+    - deal_value is REQUIRED with currency and term (e.g., "$500,000 (3-year)")
+    - non_standard_count is REQUIRED (integer count of exceptions)
+    - status is REQUIRED (PENDING, APPROVED, REJECTED, NEEDS_REVIEW)
+    - Each exception must specify approval status (approved, pending, needed)
+    - discount must show comparison to standard (e.g., "25% vs 20% max")
+    - approval_level should indicate required approver role
+    - custom_addendums should list all non-standard attachments
+    - All dates must be ISO 8601 format
+    - All currency values must include symbol
+    - All percentages must include % symbol
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract non-standard terms from order forms
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        ORDER FORM - DEAL DESK REVIEW
+        
+        Customer: Enterprise Corp
+        Deal Value: $500,000 (3-year)
+        Sales Rep: John Smith
+        
+        Standard Terms Modified:
+        1. Payment Terms: Net 60 (standard: Net 30) - APPROVED by Finance
+        2. SLA: 99.99% uptime (standard: 99.9%) - Requires VP approval
+        3. Liability Cap: 2x annual fees (standard: 1x) - Legal review needed
+        4. Data Residency: EU-only (standard: Global) - Technical feasibility TBD
+        
+        Discount Applied: 25% (standard max: 20%) - VP approval obtained
+        
+        Custom Addendums:
+        - Security Exhibit (customer redlines)
+        - DPA with custom breach notification (24hrs vs 72hrs standard)
+        
+        Deal Desk Status: PENDING - awaiting legal review
+      output:
+        customer: "Enterprise Corp"
+        deal_value: "$500,000 (3-year)"
+        non_standard_count: "4"
+        payment_terms: "Net 60 (vs Net 30) - Finance approved"
+        sla_modification: "99.99% (vs 99.9%) - VP approval needed"
+        liability_cap: "2x annual (vs 1x) - Legal review needed"
+        data_residency: "EU-only - Technical review needed"
+        discount: "25% (above 20% max) - VP approved"
+        custom_addendums: "Security Exhibit, Custom DPA"
+        status: "PENDING - legal review"
+        document_type: "deal_desk_summary"
+    - input: |
+        DEAL REVIEW REQUEST
+        
+        Opportunity: Startup Co - Growth Plan
+        ACV: $48,000
+        
+        Requested Exceptions:
+        - Monthly billing (annual standard)
+        - 30-day cancellation (90-day standard)
+        - Price lock for 3 years
+        
+        Justification: Competitive displacement of Competitor X
+        Competitor Pricing: $52,000/year
+        
+        Approval Required: Sales Director
+      output:
+        customer: "Startup Co"
+        deal_value: "$48,000 ACV"
+        exception_count: "3"
+        billing_exception: "Monthly vs Annual"
+        cancellation_exception: "30-day vs 90-day"
+        price_lock: "3 years"
+        competitive_context: "Displacement of Competitor X at $52K"
+        approval_level: "Sales Director"
+        document_type: "deal_desk_summary"
+  capabilities:
+  - reporting
+  - risk_assessment
+  - pipeline_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - document_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: sales.deal-desk-summary
+    _original_name: Deal Desk Summary
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.287551'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

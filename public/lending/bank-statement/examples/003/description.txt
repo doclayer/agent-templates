@@ -1,0 +1,1 @@
+Edge case: Business bank statement for self-employed borrower (LLC single member). Demonstrates extraction of variable income from multiple clients, owner draws/distributions, contractor payments, and tax payment tracking for self-employment income verification in mortgage underwriting.

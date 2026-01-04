@@ -1,0 +1,1 @@
+Proof of delivery document with recipient acknowledgment and condition assessment. Captures delivery timestamp, recipient signature, any damage notes, and items received versus items shipped variance tracking.

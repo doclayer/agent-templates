@@ -1,0 +1,136 @@
+CRM PIPELINE EXPORT - INDIVIDUAL REP SUMMARY
+=============================================
+
+Export Date: January 19, 2025
+Sales Representative: Marcus Thompson
+Territory: Southwest Region
+Manager: Diana Reyes
+
+QUOTA INFORMATION
+-----------------
+Q1 2025 Quota: $750,000
+YTD Closed: $0 (Month 1 of quarter)
+Quota Attainment: 0%
+
+PIPELINE OVERVIEW
+-----------------
+Total Open Opportunities: 18
+Total Pipeline Value: $1,420,000
+Coverage: 1.89x quota
+
+WARNING: Coverage below 3x target
+
+OPPORTUNITY BREAKDOWN
+---------------------
+ID         | Account               | Stage        | Value    | Close Date  | Days Open | Last Activity
+-----------|----------------------|--------------|----------|-------------|-----------|---------------
+OPP-4521   | Southwest Medical    | Negotiation  | $185,000 | 2025-01-31  | 89        | 2025-01-18
+OPP-4498   | Desert Sun Energy    | Proposal     | $145,000 | 2025-02-15  | 67        | 2025-01-15
+OPP-4612   | Cactus Industries    | Negotiation  | $125,000 | 2025-02-28  | 45        | 2025-01-19
+OPP-4401   | Phoenix Tech Hub     | Qualified    | $98,000  | 2025-03-15  | 102       | 2024-12-20 *
+OPP-4534   | Mesa Manufacturing   | Proposal     | $92,000  | 2025-02-20  | 55        | 2025-01-10
+OPP-4589   | Copper State Bank    | Proposal     | $88,000  | 2025-03-01  | 38        | 2025-01-17
+OPP-4623   | Arizona Logistics    | Qualified    | $85,000  | 2025-03-20  | 28        | 2025-01-12
+OPP-4388   | Rio Verde Solutions  | Discovery    | $78,000  | 2025-04-15  | 118       | 2024-12-05 *
+OPP-4567   | Sonoran Healthcare   | Qualified    | $75,000  | 2025-03-10  | 42        | 2025-01-08
+OPP-4634   | Tucson Analytics     | Discovery    | $72,000  | 2025-04-01  | 21        | 2025-01-18
+OPP-4645   | Valley Insurance     | Discovery    | $68,000  | 2025-04-10  | 15        | 2025-01-15
+OPP-4387   | Scottsdale Ventures  | Qualified    | $65,000  | 2025-03-25  | 120       | 2024-11-28 *
+OPP-4598   | Flagstaff Systems    | Discovery    | $58,000  | 2025-04-20  | 35        | 2025-01-05
+OPP-4656   | Yuma Distributors    | Discovery    | $52,000  | 2025-05-01  | 8         | 2025-01-17
+OPP-4412   | Sedona Software      | Proposal     | $48,000  | 2025-02-10  | 95        | 2025-01-02 *
+OPP-4667   | Tempe Cloud Co       | Discovery    | $45,000  | 2025-05-15  | 5         | 2025-01-19
+OPP-4445   | Glendale Corp        | Qualified    | $42,000  | 2025-03-30  | 85        | 2024-12-15 *
+OPP-4678   | Chandler Tech        | Discovery    | $38,000  | 2025-05-20  | 3         | 2025-01-19
+
+* Stale - No activity in 30+ days
+
+STAGE SUMMARY
+-------------
+Discovery:    7 deals  |  $411,000  |  29%
+Qualified:    5 deals  |  $365,000  |  26%
+Proposal:     4 deals  |  $373,000  |  26%
+Negotiation:  2 deals  |  $310,000  |  22%
+TOTAL:       18 deals  |  $1,420,000 | 100%
+
+WEIGHTED PIPELINE
+-----------------
+Stage Probabilities:
+- Discovery (20%): $82,200
+- Qualified (40%): $146,000
+- Proposal (60%): $223,800
+- Negotiation (80%): $248,000
+
+Total Weighted: $700,000 (93% of quota)
+
+VELOCITY METRICS
+----------------
+Average Days in Pipeline: 58 days
+Average Days by Stage:
+- Discovery: 18 days (target: 14)
+- Qualified: 25 days (target: 21)
+- Proposal: 20 days (target: 14)
+- Negotiation: 15 days (target: 10)
+
+All stages running behind target velocity
+
+SLIPPING DEALS
+--------------
+Past Close Date: 0 (none currently slipping)
+Approaching Close Date (next 14 days):
+- Southwest Medical: $185,000 (Jan 31)
+- Sedona Software: $48,000 (Feb 10)
+
+STALE OPPORTUNITIES
+-------------------
+No Activity 30+ Days: 5 deals
+Total Value: $331,000
+Percentage of Pipeline: 23.3%
+
+Stale Deals:
+1. Scottsdale Ventures - 52 days since activity - $65,000
+2. Rio Verde Solutions - 45 days since activity - $78,000
+3. Phoenix Tech Hub - 30 days since activity - $98,000
+4. Glendale Corp - 35 days since activity - $42,000
+5. Sedona Software - 17 days since activity - $48,000
+
+ACTIVITY METRICS (Last 30 Days)
+-------------------------------
+Calls Made: 45
+Emails Sent: 78
+Meetings Held: 12
+Proposals Sent: 3
+Demos Delivered: 5
+
+HISTORICAL PERFORMANCE
+----------------------
+Q4 2024 Results:
+- Quota: $725,000
+- Closed: $548,000
+- Attainment: 75.6%
+- Win Rate: 22%
+
+Rolling 6-Month Win Rate: 24%
+Average Deal Size: $78,000
+
+RISK ASSESSMENT
+---------------
+Pipeline Health: AT RISK
+
+Critical Issues:
+1. Coverage at 1.89x (target 3x) - significant gap
+2. 5 stale deals (23% of pipeline) need immediate attention
+3. All stages running behind velocity targets
+4. Weighted pipeline at 93% of quota leaves little buffer
+
+RECOMMENDED ACTIONS
+-------------------
+1. URGENT: Re-engage 5 stale opportunities or move to closed-lost
+2. Prioritize Southwest Medical close - largest near-term deal
+3. Generate 8-10 new qualified opportunities to reach 3x coverage
+4. Accelerate deals in Proposal stage - running 6 days behind
+5. Weekly pipeline review with manager to track progress
+
+---
+Generated by: CRM Analytics
+Next Auto-Refresh: January 26, 2025

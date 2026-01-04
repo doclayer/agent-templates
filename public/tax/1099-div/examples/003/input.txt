@@ -1,0 +1,140 @@
+1099-DIV                                                    2024
+Dividends and Distributions                                 Copy B
+                                                           For Recipient
+
+PAYER'S name, street address, city, state, ZIP code:
+VANGUARD INTERNATIONAL GROWTH FUND
+ADMIRAL SHARES
+PO BOX 2600
+VALLEY FORGE, PA 19482-2600
+
+PAYER'S TIN: 23-2834924
+PAYER'S telephone number: (800) 662-7447
+
+RECIPIENT'S TIN: 000-00-5678
+
+RECIPIENT'S name, street address, city, state, ZIP code:
+ELIZABETH M THORNTON REVOCABLE TRUST
+U/A DATED 04/15/2018
+C/O THORNTON FAMILY OFFICE
+2400 WEALTH MANAGEMENT PLAZA
+GREENWICH, CT 06830
+
+Account number: ****3456
+
+CUSIP: 922908504                                           OMB No. 1545-0110
+
+FUND-SPECIFIC INFORMATION:
+Fund Name: Vanguard International Growth Fund Admiral Shares (VWIGX)
+Percentage from U.S. Government Obligations: 0.00%
+Percentage Qualified Dividends: 84.7%
+Percentage Section 199A Dividends: 0.00%
+
+                                                           CORRECTED
+
+1a  Total ordinary dividends ................................. $47,892.34
+1b  Qualified dividends ...................................... $40,560.81
+2a  Total capital gain distr. ................................ $12,456.78
+2b  Unrecap. Sec. 1250 gain .................................. $0.00
+2c  Section 1202 gain ........................................ $0.00
+2d  Collectibles (28%) gain .................................. $0.00
+2e  Section 897 ordinary dividends ........................... $892.45
+2f  Section 897 capital gain ................................. $456.23
+3   Nondividend distributions (Return of Capital) ............ $3,456.78
+4   Federal income tax withheld .............................. $4,789.23
+5   Section 199A dividends ................................... $0.00
+6   Investment expenses ...................................... $234.56
+7   Foreign tax paid ......................................... $2,847.91
+8   Foreign country or U.S. possession ....................... VARIOUS (SEE STMT)
+9   Cash liquidation distributions ........................... $0.00
+10  Noncash liquidation distributions ........................ $0.00
+11  FATCA filing requirement ................................. [X]
+12  Exempt-interest dividends ................................ $0.00
+13  Specified private activity bond interest dividends ....... $0.00
+
+14  State   15 State identification no.   16 State tax withheld
+    CT          00-0000000                    $1,234.56
+    NY          00-0000000                    $567.89
+
+===================================================================
+SUPPLEMENTAL FOREIGN TAX INFORMATION (FORM 1116)
+===================================================================
+
+Country-by-Country Breakdown of Box 7 Foreign Tax Paid:
+
+PASSIVE CATEGORY INCOME:
+United Kingdom ................ $487.23
+Germany ....................... $312.45
+France ........................ $289.67
+Switzerland ................... $445.89
+Japan ......................... $523.41
+Australia ..................... $178.34
+Canada ........................ $234.56
+Netherlands ................... $145.67
+Sweden ........................ $112.34
+Other Countries ............... $118.35
+                                --------
+Total Passive Category ........ $2,847.91
+
+GENERAL CATEGORY INCOME:
+(None reported)
+
+FOREIGN SOURCE INCOME BREAKDOWN:
+Gross Foreign Source Income ... $28,456.78
+Foreign Taxes Paid ............ $2,847.91
+Net Foreign Source Income ..... $25,608.87
+
+===================================================================
+COST BASIS INFORMATION
+===================================================================
+
+RETURN OF CAPITAL IMPACT (Box 3):
+
+Your cost basis in this fund has been reduced by $3,456.78
+due to return of capital distributions during 2024.
+
+Beginning Cost Basis (01/01/2024): $892,456.78
+Return of Capital Adjustment:      -$3,456.78
+Adjusted Cost Basis (12/31/2024):  $889,000.00
+
+Note: If your cost basis is reduced to zero, any additional
+return of capital is taxable as capital gain.
+
+===================================================================
+ADDITIONAL DISCLOSURES
+===================================================================
+
+SECTION 897 (FIRPTA) INFORMATION:
+Ordinary dividends attributable to USRPI dispositions: $892.45
+Capital gains attributable to USRPI dispositions: $456.23
+
+This information is required for non-resident alien shareholders
+to determine withholding obligations under FIRPTA.
+
+FOREIGN TAX CREDIT ELECTION:
+You may elect to claim the foreign taxes paid (Box 7) as either:
+- A credit on Form 1116 (generally more beneficial), or
+- An itemized deduction on Schedule A
+
+If total foreign taxes from all sources do not exceed $300
+($600 MFJ) and other conditions are met, you may claim the
+credit without filing Form 1116.
+
+PASSIVE FOREIGN INVESTMENT COMPANY (PFIC) NOTICE:
+This fund held interests in certain foreign corporations that may
+be classified as PFICs. Consult your tax advisor regarding
+potential implications under IRC Sections 1291-1298.
+
+FATCA REPORTING:
+The FATCA box is checked because this account meets the
+reporting thresholds for foreign financial account reporting.
+You may have additional reporting obligations on Form 8938.
+
+===================================================================
+
+Form 1099-DIV              www.irs.gov/Form1099DIV      Department of the Treasury - IRS
+
+This is important tax information and is being furnished to the IRS.
+If you are required to file a return, a negligence penalty or other
+sanction may be imposed on you if this income is taxable and the IRS
+determines that it has not been reported.

@@ -1,0 +1,100 @@
+VERIFICATION OF EMPLOYMENT
+Fannie Mae Form 1005 / Freddie Mac Form 90
+
+================================================================================
+PART I - REQUEST
+================================================================================
+
+LENDER INFORMATION:
+Lender: Coastal Home Loans, Inc.
+Address: 2500 Financial Center Drive, Suite 400, San Diego, CA 92101
+Loan Number: CHL-2024-789456
+
+APPLICANT INFORMATION:
+Name: Michael David Rodriguez
+SSN: XXX-XX-5678
+Address: 456 Sunset Boulevard, Apt 12, Los Angeles, CA 90028
+
+AUTHORIZATION:
+I hereby authorize the release of verification information.
+Signature: Michael David Rodriguez
+Date: 09/15/2024
+
+================================================================================
+PART II - VERIFICATION OF PRESENT EMPLOYMENT
+================================================================================
+
+EMPLOYER INFORMATION:
+Employer Name: Pacific Technology Solutions Inc.
+Address: 8800 Innovation Way, Suite 500
+         San Jose, CA 95134
+Phone: (408) 555-7890
+Fax: (408) 555-7891
+
+PERSONNEL DEPARTMENT CONTACT:
+Name: Jennifer Martinez
+Title: HR Manager
+Email: jmartinez@pacifictech.com
+
+EMPLOYMENT DATA:
+Date of Employment: 04/10/2019
+Present Position: Senior Network Engineer
+Employment Type: [X] Full-time  [ ] Part-time  [ ] Seasonal  [ ] Contract
+
+Current Status:
+[X] Currently employed
+[ ] On leave (expected return: _________)
+[ ] Employment terminated on: _________
+
+================================================================================
+PART III - INCOME DATA
+================================================================================
+
+PAY INFORMATION:
+Current Pay Rate: $125,000.00 per year
+Pay Frequency: [X] Semi-Monthly  [ ] Monthly  [ ] Bi-weekly  [ ] Weekly
+
+YEAR-TO-DATE EARNINGS (through 09/15/2024):
+Base Earnings:     $93,750.00
+Overtime:          $2,340.00
+Commissions:       $0.00
+Bonus:             $10,000.00
+Total YTD:         $106,090.00
+
+PRIOR YEAR EARNINGS (2023):
+Base Earnings:     $120,000.00
+Overtime:          $4,200.00
+Commissions:       $0.00
+Bonus:             $15,000.00
+Total:             $139,200.00
+
+PRIOR YEAR EARNINGS (2022):
+Total:             $128,500.00
+
+================================================================================
+PART IV - PROBABILITY OF CONTINUED EMPLOYMENT
+================================================================================
+
+Probability of Continued Employment:
+[X] Good
+[ ] Undetermined
+[ ] Unlikely
+
+Comments: Employee is a valued team member with excellent performance reviews.
+          Recently promoted to senior position. No anticipated changes in
+          employment status.
+
+================================================================================
+PART V - EMPLOYER CERTIFICATION
+================================================================================
+
+The information provided above is true and accurate to the best of my knowledge.
+
+Completed by: Jennifer Martinez
+Title: HR Manager
+Signature: Jennifer Martinez
+Date: 09/20/2024
+Phone: (408) 555-7890 ext 234
+Email: jmartinez@pacifictech.com
+
+================================================================================

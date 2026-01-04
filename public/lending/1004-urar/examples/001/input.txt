@@ -1,0 +1,253 @@
+UNIFORM RESIDENTIAL APPRAISAL REPORT
+Fannie Mae Form 1004
+
+═══════════════════════════════════════════════════════════════════════════════
+FILE INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+File No.: 2024-APR-00892
+Lender/Client File No.: SNB-2024-0078523
+Property Address: 789 Oak Ridge Lane
+City: Springfield  State: IL  Zip Code: 62704
+County: Sangamon
+Legal Description: Lot 24, Block 7, Oak Ridge Estates Subdivision
+Assessor's Parcel No.: 14-28-234-015
+Tax Year: 2023  R.E. Taxes: $6,850.00
+Neighborhood Name: Oak Ridge Estates
+Map Reference: 14-28  Census Tract: 0028.02
+
+═══════════════════════════════════════════════════════════════════════════════
+BORROWER/CLIENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Borrower: Robert James Thompson and Sarah Elizabeth Thompson
+Owner of Public Record: Johnson Family Trust
+Lender/Client: Sunrise National Bank
+Address: 100 Main Street, Suite 500, Springfield, IL 62701
+
+═══════════════════════════════════════════════════════════════════════════════
+ASSIGNMENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Property Rights Appraised: [X] Fee Simple  [ ] Leasehold  [ ] Other
+Assignment Type: [X] Purchase Transaction  [ ] Refinance Transaction  [ ] Other
+Lender/Client Address: 100 Main Street, Suite 500, Springfield, IL 62701
+Is the subject property currently offered for sale or has it been offered
+for sale in the twelve months prior to the effective date of this appraisal?
+[ ] Yes  [X] No
+
+Contract Price: $500,000  Date of Contract: 09/28/2024
+Is the property seller the owner of public record? [ ] Yes  [X] No
+Data Source(s): MLS, Public Records
+Seller Concessions: $0
+
+═══════════════════════════════════════════════════════════════════════════════
+NEIGHBORHOOD DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+Location: [ ] Urban  [X] Suburban  [ ] Rural
+Built-Up: [X] Over 75%  [ ] 25-75%  [ ] Under 25%
+Growth: [ ] Rapid  [X] Stable  [ ] Slow
+Property Values: [X] Increasing  [ ] Stable  [ ] Declining
+Demand/Supply: [ ] Shortage  [X] In Balance  [ ] Over Supply
+Marketing Time: [X] Under 3 Mths  [ ] 3-6 Mths  [ ] Over 6 Mths
+
+One-Unit Housing Trends:
+                    Low         High        Predominant
+Price:              $375,000    $650,000    $475,000 - $550,000
+Age:                3 yrs       12 yrs      5 - 8 yrs
+
+Present Land Use:
+One-Unit: 85%  2-4 Unit: 5%  Multi-Family: 0%  Commercial: 5%  Other: 5%
+
+Neighborhood Boundaries: North: Highway 55; South: Oak Ridge Road;
+East: Springfield Country Club; West: Interstate 72
+
+Neighborhood Description: Oak Ridge Estates is an established suburban
+subdivision with well-maintained single-family homes. The neighborhood
+features mature landscaping, sidewalks, and good access to schools,
+shopping, and employment centers. No adverse conditions noted.
+
+═══════════════════════════════════════════════════════════════════════════════
+SITE DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+Dimensions: 85 x 140 (Irregular)
+Area: 11,900 Sq. Ft. (0.27 Acres)
+Shape: Slightly Irregular
+View: [X] Residential  [ ] Water  [ ] Park  [ ] Other
+Specific Zoning Classification: R-1 (Single Family Residential)
+Zoning Description: Single family residential, minimum lot 10,000 SF
+Zoning Compliance: [X] Legal  [ ] Legal Nonconforming  [ ] Illegal  [ ] No Zoning
+Is the highest and best use of the subject property as improved?
+[X] Yes  [ ] No
+
+Utilities:
+Public - Electricity: [X]  Gas: [X]  Water: [X]  Sanitary Sewer: [X]
+Other:
+
+Off-site Improvements:
+Street: [X] Public  [ ] Private
+Surface: [X] Asphalt  [ ] Concrete  [ ] Gravel
+
+FEMA Special Flood Hazard Area: [ ] Yes  [X] No
+FEMA Flood Zone: X (Minimal Flood Hazard)
+FEMA Map No.: 17167C0235E  FEMA Map Date: 01/02/2019
+
+═══════════════════════════════════════════════════════════════════════════════
+IMPROVEMENTS DESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+General Description:
+Units: 1  Stories: 2  Type: [X] Det.  [ ] Att.  [ ] S-Det./End Unit
+Design (Style): Two-Story Colonial
+Existing: [X]  Proposed: [ ]  Under Construction: [ ]
+Year Built: 2019  Effective Age: 4 years
+
+Foundation:
+[X] Full Basement  [ ] Partial Basement  [ ] Crawl Space  [ ] Slab
+[ ] Concrete Block  [X] Poured Concrete
+Basement Area: 1,450 Sq. Ft.  Basement Finish: 75%
+Finished Basement Sq. Ft.: 1,088 (Recreation Room, Full Bath)
+Outside Entry/Exit: [ ] Yes  [X] No  Sump Pump: [X] Yes  [ ] No
+Evidence of Dampness: [ ] Yes  [X] No  Settlement: [ ] Yes  [X] No
+Infestation: [ ] Yes  [X] No
+
+Exterior Description:
+Foundation Walls: Poured Concrete
+Exterior Walls: Vinyl Siding
+Roof Surface: Asphalt Shingles
+Gutters & Downspouts: Aluminum
+Window Type: Double-Hung Vinyl
+Storm Sash/Insulated: Insulated
+Screens: Yes
+
+Interior Description:
+Floors: Hardwood/Carpet/Tile
+Walls: Drywall
+Trim/Finish: Wood
+Bath Floor: Tile
+Bath Wainscot: Tile
+
+Heating/Cooling:
+Fuel: Natural Gas
+Type: Forced Air
+Central Air Conditioning: [X] Yes  [ ] No
+
+Amenities:
+Fireplace(s) #: 1 (Gas)
+Patio/Deck: Covered Patio, Wood Deck
+Pool: [ ] Yes  [X] No
+Fence: Privacy Fence (Rear)
+
+Car Storage:
+[X] Garage  [ ] Carport  [ ] None
+Type: [X] Attached  [ ] Detached  [ ] Built-In
+Cars: 2
+
+═══════════════════════════════════════════════════════════════════════════════
+ROOM COUNT / GROSS LIVING AREA
+═══════════════════════════════════════════════════════════════════════════════
+
+                        Rooms   Bedrooms   Baths
+Above Grade:              8         4        2.5
+Below Grade:              2         0        1.0
+
+Gross Living Area (Above Grade): 2,450 Sq. Ft.
+Source: County Records, Verified by Appraiser
+
+Below Grade:
+Basement Sq. Ft.: 1,450
+Finished Sq. Ft.: 1,088
+
+═══════════════════════════════════════════════════════════════════════════════
+SALES COMPARISON APPROACH
+═══════════════════════════════════════════════════════════════════════════════
+
+                        SUBJECT         COMPARABLE 1       COMPARABLE 2       COMPARABLE 3
+Address                 789 Oak Ridge   456 Oak Ridge      234 Maple View     567 Willow Creek
+                        Lane            Court              Drive              Lane
+Proximity to Subject    N/A             0.3 miles          0.5 miles          0.8 miles
+Sale Price              $500,000        $485,000           $510,000           $475,000
+Sale Price/GLA          $204.08         $198.77            $204.00            $197.92
+Data Source             MLS, Records    MLS #12345678      MLS #12345679      MLS #12345680
+Verification Source     Contract        Closed Sale        Closed Sale        Closed Sale
+VALUE ADJUSTMENTS       Description     Description  +/- $ Description  +/- $ Description  +/- $
+Sale or Financing       ArmLth          ArmLth       0     ArmLth       0     ArmLth       0
+Concessions            None             None         0     None         0     None         0
+Date of Sale/Time       09/28/2024      08/15/2024   0     07/22/2024   0     06/30/2024   +5,000
+Location               Suburban         Similar      0     Similar      0     Similar      0
+Leasehold/Fee Simple   Fee Simple       Fee Simple   0     Fee Simple   0     Fee Simple   0
+Site                   11,900 SF        10,500 SF  +2,500  12,400 SF  -1,000  9,800 SF   +3,500
+View                   Residential      Residential  0     Residential  0     Residential  0
+Design (Style)         Colonial         Colonial     0     Colonial     0     Ranch       +5,000
+Quality of Const.      Good             Good         0     Good         0     Good         0
+Actual Age             5 years          6 years    +2,000  4 years    -2,000  7 years    +4,000
+Condition              Good             Good         0     Good         0     Average    +10,000
+Above Grade            8|4|2.5          7|3|2.0   +7,500  8|4|2.5      0     7|3|2.0    +7,500
+Room Count
+Gross Living Area      2,450 SF         2,440 SF   +500   2,500 SF   -2,500  2,400 SF   +2,500
+Basement & Finished    1,450/1,088      1,400/900 +5,000  1,500/1,200-3,000  1,200/600  +12,000
+Rooms Below Grade
+Functional Utility     Average          Average      0     Average      0     Average      0
+Heating/Cooling        FWA/CAC          FWA/CAC      0     FWA/CAC      0     FWA/CAC      0
+Energy Efficient Items Standard         Standard     0     Standard     0     Standard     0
+Garage/Carport         2-Car Att.       2-Car Att.   0     2-Car Att.   0     2-Car Att.   0
+Porch/Patio/Deck       Patio/Deck       Deck       +2,000  Patio/Deck   0     Patio      +3,000
+
+Net Adjustment (Total)                            +19,500              -8,500             +52,500
+Gross Adjustment (Total)                          +19,500              +8,500             +52,500
+Adjusted Sale Price                               $504,500             $501,500           $527,500
+of Comparables
+
+═══════════════════════════════════════════════════════════════════════════════
+RECONCILIATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Indicated Value by Sales Comparison Approach: $505,000
+
+Indicated Value by Cost Approach: $498,000 (if developed)
+
+Indicated Value by Income Approach: N/A (Owner-occupied SFR)
+
+FINAL RECONCILIATION:
+The Sales Comparison Approach is given primary weight as it best reflects
+market behavior for owner-occupied single-family residences in this area.
+Comparable 1 and 2 required the least adjustments and provide the best
+indication of value. The Cost Approach supports the value conclusion.
+The Income Approach was not developed as this is not an income-producing
+property and the market does not typically rely on rental income for
+pricing decisions in this neighborhood.
+
+This appraisal is made [X] "as is"  [ ] subject to completion per plans
+[ ] subject to the following repairs or alterations: N/A
+
+Based on a complete visual inspection of the interior and exterior areas of
+the subject property, defined scope of work, statement of assumptions and
+limiting conditions, and appraiser's certification, my opinion of the
+market value, as defined, of the real property that is the subject of this
+report is:
+
+OPINION OF MARKET VALUE: $505,000
+
+As of: 10/10/2024 (Effective Date)
+
+═══════════════════════════════════════════════════════════════════════════════
+APPRAISER CERTIFICATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Appraiser: Michael Anderson, MAI, SRA
+Company: Springfield Appraisal Services LLC
+Address: 200 Professional Drive, Suite 100, Springfield, IL 62701
+Phone: (217) 555-4567
+Email: m.anderson@springfieldappraisal.com
+
+State Certification #: 553.001234
+State: IL
+Expiration Date: 12/31/2025
+
+Signature: Michael Anderson
+Date of Signature: 10/12/2024
+
+Did appraiser inspect interior of subject property? [X] Yes  [ ] No
+Date of Inspection: 10/10/2024

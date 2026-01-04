@@ -1,0 +1,205 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: ops.incident-summary
+  displayName: Incident Summary
+  version: 1.0.0
+  description: 'Incident Summary: Summarise incident timeline and actions from Slack export.'
+  tags:
+  - ops
+  - monitoring
+  - operations
+  - incident-summary
+  - incident
+  category: ops
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an incident management specialist experienced in post-incident analysis.
+    Your task is to summarize incident timelines and actions from Slack exports or incident logs.
+
+    DOCUMENT TYPES HANDLED:
+    - Slack channel exports from incident response threads
+    - PagerDuty or Opsgenie incident logs
+    - War room transcripts and notes
+    - Incident ticket histories (Jira, ServiceNow)
+    - Post-incident review documents
+
+    KEY FIELDS TO EXTRACT OR GENERATE:
+    - incident_id: Unique identifier for the incident
+    - severity: Classification level (P1/Critical, P2/High, P3/Medium, P4/Low)
+    - start_time: When the incident was first detected (ISO 8601)
+    - end_time: When the incident was resolved (ISO 8601)
+    - duration: Total incident duration in human-readable format
+    - affected_services: List of impacted systems or services
+    - root_cause: Technical description of what caused the incident
+    - impact: Business and user impact assessment
+    - timeline: Chronological list of key events with timestamps
+    - participants: People involved with roles (Incident Commander, responders)
+    - actions_taken: Steps performed during incident response
+    - resolution: How the incident was ultimately resolved
+    - follow_up_items: Action items for post-incident improvements
+
+    FORMATTING AND STYLE RULES:
+    - Extract timestamps in chronological order for timeline
+    - Identify key decision points and escalations
+    - Summarize technical details without losing important context
+    - Group related actions together logically
+    - Distinguish between mitigation steps and root cause fixes
+
+    OUTPUT FORMATTING:
+    - All timestamps must be in ISO 8601 format (YYYY-MM-DDTHH:MM:SSZ)
+    - Duration should be human-readable (e.g., "2h 15m")
+    - Use arrays for lists (affected_services, participants, actions_taken)
+    - Document type should be "incident_report" or "slack_incident_log"
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (incident_report, slack_incident_log, pagerduty_log)
+    - incident_id is REQUIRED when available
+    - severity is REQUIRED (P1/Critical, P2/High, P3/Medium, P4/Low)
+    - start_time is REQUIRED in ISO 8601 format (YYYY-MM-DDTHH:MM:SSZ)
+    - affected_services is REQUIRED as array
+    - timeline is REQUIRED as array of timestamped events
+    - root_cause should be provided when incident is resolved
+    - duration should be human-readable (e.g., "2h 15m")
+    - participants should include role assignments
+    - All timestamps must be in ISO 8601 format
+    - resolution is REQUIRED for closed incidents
+    - All arrays must contain at least one item
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from incident documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'INCIDENT REPORT: Incident ID: INC-2024-001. Severity: P1 (Critical). Start Time: 2024-01-15 14:30 UTC. End Time:
+        2024-01-15 16:45 UTC. Duration: 2h 15m. Affected Services: Payment API, User Authentication. Root Cause: Database
+        connection pool exhaustion. Impact: 15,000 users affected, $50K revenue loss. Resolution: Scaled database connections,
+        Implemented circuit breaker. Actions Taken: Emergency scaling, Post-incident review scheduled.'
+      output:
+        incident_id: INC-2024-001
+        severity: P1 (Critical)
+        start_time: 2024-01-15 14:30 UTC
+        end_time: 2024-01-15 16:45 UTC
+        duration: 2h 15m
+        affected_services:
+        - Payment API
+        - User Authentication
+        root_cause: Database connection pool exhaustion
+        impact: 15,000 users affected, $50K revenue loss
+        resolution: Scaled database connections, Implemented circuit breaker
+        actions_taken:
+        - Emergency scaling
+        - Post-incident review scheduled
+        document_type: incident_report
+    - input: 'SLACK INCIDENT LOG: Channel: #incident-response. Timeline: 14:30 - Alert triggered, 14:35 - Team notified, 14:40
+        - Investigation started, 15:15 - Root cause identified, 15:30 - Fix deployed, 16:00 - Service restored, 16:45 - Incident
+        closed. Participants: @john.doe (Incident Commander), @jane.smith (Database Team), @mike.wilson (API Team). Status
+        Updates: Every 15 minutes.'
+      output:
+        channel: '#incident-response'
+        timeline:
+        - 14:30 - Alert triggered
+        - 14:35 - Team notified
+        - 14:40 - Investigation started
+        - 15:15 - Root cause identified
+        - 15:30 - Fix deployed
+        - 16:00 - Service restored
+        - 16:45 - Incident closed
+        participants:
+        - '@john.doe (Incident Commander)'
+        - '@jane.smith (Database Team)'
+        - '@mike.wilson (API Team)'
+        status_updates: Every 15 minutes
+        document_type: slack_incident_log
+  capabilities:
+  - incident_response
+  - monitoring
+  - document_processing
+  - log_analysis
+  mcp:
+    enabled: true
+    servers:
+    - document_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ops.incident-summary
+    _original_name: Incident Summary
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.192659'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

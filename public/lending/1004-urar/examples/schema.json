@@ -1,0 +1,909 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Form 1004 URAR Extraction Schema",
+  "description": "JSON Schema for Uniform Residential Appraisal Report (Form 1004) data extraction",
+  "type": "object",
+  "required": [
+    "document_type",
+    "subject_property",
+    "reconciliation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1004_urar",
+      "description": "Document type identifier"
+    },
+    "appraisal_info": {
+      "type": "object",
+      "properties": {
+        "file_number": {
+          "type": "string",
+          "description": "File number"
+        },
+        "appraiser_file_number": {
+          "type": "string",
+          "description": "Appraiser file number"
+        },
+        "effective_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Effective date"
+        },
+        "report_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Report date"
+        }
+      },
+      "description": "Appraisal info"
+    },
+    "subject_property": {
+      "type": "object",
+      "required": [
+        "address"
+      ],
+      "properties": {
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "county": {
+              "type": "string",
+              "description": "County"
+            }
+          },
+          "description": "Address"
+        },
+        "legal_description": {
+          "type": "string",
+          "description": "Legal description"
+        },
+        "assessor_parcel": {
+          "type": "string",
+          "description": "Assessor parcel"
+        },
+        "tax_year": {
+          "type": "string",
+          "description": "Tax year"
+        },
+        "real_estate_taxes": {
+          "type": "string",
+          "description": "Real estate taxes"
+        },
+        "neighborhood_name": {
+          "type": "string",
+          "description": "Neighborhood name"
+        },
+        "map_reference": {
+          "type": "string",
+          "description": "Map reference"
+        },
+        "census_tract": {
+          "type": "string",
+          "description": "Census tract"
+        }
+      },
+      "description": "Subject property"
+    },
+    "borrower_lender": {
+      "type": "object",
+      "properties": {
+        "borrower": {
+          "type": "string",
+          "description": "Borrower"
+        },
+        "owner_of_public_record": {
+          "type": "string",
+          "description": "Owner of public record"
+        },
+        "lender_client": {
+          "type": "string",
+          "description": "Lender client"
+        },
+        "lender_address": {
+          "type": "string",
+          "description": "Lender address"
+        }
+      },
+      "description": "Borrower lender"
+    },
+    "assignment_info": {
+      "type": "object",
+      "properties": {
+        "property_rights_appraised": {
+          "type": "string",
+          "enum": [
+            "fee_simple",
+            "leasehold",
+            "other"
+          ],
+          "description": "Property rights appraised"
+        },
+        "assignment_type": {
+          "type": "string",
+          "enum": [
+            "purchase",
+            "refinance",
+            "other"
+          ],
+          "description": "Assignment type"
+        },
+        "is_subject_to": {
+          "type": "string",
+          "description": "Whether "
+        },
+        "contract_price": {
+          "type": "string",
+          "description": "Contract price"
+        },
+        "contract_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Contract date"
+        },
+        "seller_concessions": {
+          "type": "string",
+          "description": "Seller concessions"
+        }
+      },
+      "description": "Assignment info"
+    },
+    "prior_sale_history": {
+      "type": "object",
+      "properties": {
+        "sale_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Sale date"
+        },
+        "sale_price": {
+          "type": "string",
+          "description": "Sale price"
+        },
+        "transaction_type": {
+          "type": "string",
+          "description": "Transaction type"
+        }
+      },
+      "description": "Prior sale history"
+    },
+    "neighborhood": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "urban",
+            "suburban",
+            "rural"
+          ],
+          "description": "Location"
+        },
+        "built_up": {
+          "type": "string",
+          "enum": [
+            "over_75",
+            "25_75",
+            "under_25"
+          ],
+          "description": "Built up"
+        },
+        "growth": {
+          "type": "string",
+          "enum": [
+            "rapid",
+            "stable",
+            "slow"
+          ],
+          "description": "Growth"
+        },
+        "property_values": {
+          "type": "string",
+          "enum": [
+            "increasing",
+            "stable",
+            "declining"
+          ],
+          "description": "Property values"
+        },
+        "demand_supply": {
+          "type": "string",
+          "enum": [
+            "shortage",
+            "in_balance",
+            "over_supply"
+          ],
+          "description": "Demand supply"
+        },
+        "marketing_time": {
+          "type": "string",
+          "enum": [
+            "under_3_months",
+            "3_6_months",
+            "over_6_months"
+          ],
+          "description": "Marketing time"
+        },
+        "one_unit_housing_trends": {
+          "type": "object",
+          "properties": {
+            "price_low": {
+              "type": "string",
+              "description": "Price low"
+            },
+            "price_high": {
+              "type": "string",
+              "description": "Price high"
+            },
+            "price_predominant": {
+              "type": "string",
+              "description": "Price predominant"
+            },
+            "age_low": {
+              "type": "string",
+              "description": "Age low"
+            },
+            "age_high": {
+              "type": "string",
+              "description": "Age high"
+            },
+            "age_predominant": {
+              "type": "string",
+              "description": "Age predominant"
+            }
+          },
+          "description": "One unit housing trends"
+        },
+        "present_land_use": {
+          "type": "object",
+          "properties": {
+            "one_unit": {
+              "type": "string",
+              "description": "One unit"
+            },
+            "two_four_unit": {
+              "type": "string",
+              "description": "Two four unit"
+            },
+            "multi_family": {
+              "type": "string",
+              "description": "Multi family"
+            },
+            "commercial": {
+              "type": "string",
+              "description": "Commercial"
+            },
+            "other": {
+              "type": "string",
+              "description": "Other"
+            }
+          },
+          "description": "Present land use"
+        },
+        "neighborhood_boundaries": {
+          "type": "string",
+          "description": "Neighborhood boundaries"
+        },
+        "neighborhood_description": {
+          "type": "string",
+          "description": "Neighborhood description"
+        }
+      },
+      "description": "Neighborhood"
+    },
+    "site": {
+      "type": "object",
+      "properties": {
+        "dimensions": {
+          "type": "string",
+          "description": "Dimensions"
+        },
+        "area_sq_ft": {
+          "type": "string",
+          "description": "Area sq ft"
+        },
+        "area_acres": {
+          "type": "string",
+          "description": "Area acres"
+        },
+        "shape": {
+          "type": "string",
+          "description": "Shape"
+        },
+        "view": {
+          "type": "string",
+          "description": "View"
+        },
+        "zoning": {
+          "type": "string",
+          "description": "Zoning"
+        },
+        "zoning_description": {
+          "type": "string",
+          "description": "Zoning description"
+        },
+        "zoning_compliance": {
+          "type": "string",
+          "enum": [
+            "legal",
+            "legal_nonconforming",
+            "illegal"
+          ],
+          "description": "Zoning compliance"
+        },
+        "highest_best_use": {
+          "type": "string",
+          "description": "Highest best use"
+        },
+        "utilities": {
+          "type": "object",
+          "properties": {
+            "electricity": {
+              "type": "string",
+              "description": "Electricity"
+            },
+            "gas": {
+              "type": "string",
+              "description": "Gas"
+            },
+            "water": {
+              "type": "string",
+              "description": "Water"
+            },
+            "sewer": {
+              "type": "string",
+              "description": "Sewer"
+            }
+          },
+          "description": "Utilities"
+        },
+        "off_site_improvements": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "surface": {
+              "type": "string",
+              "description": "Surface"
+            },
+            "alley": {
+              "type": "string",
+              "description": "Alley"
+            }
+          },
+          "description": "Off site improvements"
+        },
+        "fema_flood": {
+          "type": "object",
+          "properties": {
+            "zone": {
+              "type": "string",
+              "description": "Zone"
+            },
+            "panel_number": {
+              "type": "string",
+              "description": "Panel number"
+            },
+            "map_date": {
+              "type": "string",
+              "description": "Map date"
+            }
+          },
+          "description": "Fema flood"
+        }
+      },
+      "description": "Site"
+    },
+    "improvements": {
+      "type": "object",
+      "properties": {
+        "general": {
+          "type": "object",
+          "properties": {
+            "units": {
+              "type": "string",
+              "description": "Units"
+            },
+            "stories": {
+              "type": "string",
+              "description": "Stories"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "detached",
+                "attached",
+                "semi_detached"
+              ],
+              "description": "Type"
+            },
+            "design_style": {
+              "type": "string",
+              "description": "Design style"
+            },
+            "existing_proposed": {
+              "type": "string",
+              "enum": [
+                "existing",
+                "proposed",
+                "under_construction"
+              ],
+              "description": "Existing proposed"
+            },
+            "age_years": {
+              "type": "string",
+              "description": "Age years"
+            },
+            "effective_age": {
+              "type": "string",
+              "description": "Effective age"
+            }
+          },
+          "description": "General"
+        },
+        "foundation": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "basement_sqft": {
+              "type": "string",
+              "description": "Basement sqft"
+            },
+            "basement_finished": {
+              "type": "string",
+              "description": "Basement finished"
+            },
+            "basement_ceiling": {
+              "type": "string",
+              "description": "Basement ceiling"
+            },
+            "sump_pump": {
+              "type": "boolean",
+              "description": "Sump pump"
+            },
+            "dampness": {
+              "type": "boolean",
+              "description": "Dampness"
+            },
+            "settlement": {
+              "type": "boolean",
+              "description": "Settlement"
+            },
+            "infestation": {
+              "type": "boolean",
+              "description": "Infestation"
+            }
+          },
+          "description": "Foundation"
+        },
+        "exterior": {
+          "type": "object",
+          "properties": {
+            "walls": {
+              "type": "string",
+              "description": "Walls"
+            },
+            "roof_surface": {
+              "type": "string",
+              "description": "Roof surface"
+            },
+            "gutters": {
+              "type": "string",
+              "description": "Gutters"
+            },
+            "windows": {
+              "type": "string",
+              "description": "Windows"
+            },
+            "screens": {
+              "type": "boolean",
+              "description": "Screens"
+            },
+            "storm_sash": {
+              "type": "boolean",
+              "description": "Storm sash"
+            },
+            "manufactured_house": {
+              "type": "boolean",
+              "description": "Manufactured house"
+            }
+          },
+          "description": "Exterior"
+        },
+        "interior": {
+          "type": "object",
+          "properties": {
+            "floors": {
+              "type": "string",
+              "description": "Floors"
+            },
+            "walls": {
+              "type": "string",
+              "description": "Walls"
+            },
+            "trim_finish": {
+              "type": "string",
+              "description": "Trim finish"
+            },
+            "bath_floor": {
+              "type": "string",
+              "description": "Bath floor"
+            },
+            "bath_wainscot": {
+              "type": "string",
+              "description": "Bath wainscot"
+            }
+          },
+          "description": "Interior"
+        },
+        "heating_cooling": {
+          "type": "object",
+          "properties": {
+            "fuel": {
+              "type": "string",
+              "description": "Fuel"
+            },
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "central_ac": {
+              "type": "boolean",
+              "description": "Central ac"
+            },
+            "ac_type": {
+              "type": "string",
+              "description": "Ac type"
+            }
+          },
+          "description": "Heating cooling"
+        },
+        "amenities": {
+          "type": "object",
+          "properties": {
+            "fireplace_count": {
+              "type": "string",
+              "description": "Fireplace count"
+            },
+            "patio_deck": {
+              "type": "string",
+              "description": "Patio deck"
+            },
+            "pool": {
+              "type": "boolean",
+              "description": "Pool"
+            },
+            "fence": {
+              "type": "string",
+              "description": "Fence"
+            }
+          },
+          "description": "Amenities"
+        },
+        "car_storage": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "description": "Type"
+            },
+            "count": {
+              "type": "string",
+              "description": "Count"
+            },
+            "attached_detached": {
+              "type": "string",
+              "description": "Attached detached"
+            }
+          },
+          "description": "Car storage"
+        },
+        "recent_updates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Recent updates"
+        },
+        "room_count": {
+          "type": "object",
+          "properties": {
+            "above_grade": {
+              "type": "object",
+              "properties": {
+                "total_rooms": {
+                  "type": "string",
+                  "description": "Total "
+                },
+                "bedrooms": {
+                  "type": "string",
+                  "description": "Bedrooms"
+                },
+                "bathrooms": {
+                  "type": "string",
+                  "description": "Bathrooms"
+                },
+                "half_baths": {
+                  "type": "string",
+                  "description": "Half baths"
+                },
+                "gross_living_area": {
+                  "type": "string",
+                  "description": "Gross living area"
+                }
+              },
+              "description": "Above grade"
+            },
+            "below_grade": {
+              "type": "object",
+              "properties": {
+                "total_rooms": {
+                  "type": "string",
+                  "description": "Total "
+                },
+                "bedrooms": {
+                  "type": "string",
+                  "description": "Bedrooms"
+                },
+                "bathrooms": {
+                  "type": "string",
+                  "description": "Bathrooms"
+                },
+                "finished_sqft": {
+                  "type": "string",
+                  "description": "Finished sqft"
+                }
+              },
+              "description": "Below grade"
+            }
+          },
+          "description": "Room count"
+        }
+      },
+      "description": "Improvements"
+    },
+    "sales_comparison": {
+      "type": "object",
+      "properties": {
+        "comparable_1": {
+          "$ref": "#/$defs/comparable",
+          "description": "Comparable 1"
+        },
+        "comparable_2": {
+          "$ref": "#/$defs/comparable",
+          "description": "Comparable 2"
+        },
+        "comparable_3": {
+          "$ref": "#/$defs/comparable",
+          "description": "Comparable 3"
+        }
+      },
+      "description": "Sales comparison"
+    },
+    "reconciliation": {
+      "type": "object",
+      "required": [
+        "final_opinion_of_value"
+      ],
+      "properties": {
+        "indicated_value_sales_comparison": {
+          "type": "string",
+          "description": "Indicated value sales comparison"
+        },
+        "indicated_value_cost_approach": {
+          "type": "string",
+          "description": "Indicated value cost approach"
+        },
+        "indicated_value_income_approach": {
+          "type": "string",
+          "description": "Indicated value income approach"
+        },
+        "final_opinion_of_value": {
+          "type": "string",
+          "description": "Final opinion of value"
+        },
+        "reconciliation_comments": {
+          "type": "string",
+          "description": "Reconciliation comments"
+        }
+      },
+      "description": "Reconciliation"
+    },
+    "appraiser": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "company": {
+          "type": "string",
+          "description": "Company"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email"
+        },
+        "state_license": {
+          "type": "string",
+          "description": "State license"
+        },
+        "state": {
+          "type": "string",
+          "description": "State"
+        },
+        "expiration": {
+          "type": "string",
+          "format": "date",
+          "description": "Expiration"
+        },
+        "signature_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Signature date"
+        },
+        "supervisory_appraiser": {
+          "type": "string",
+          "description": "Supervisory appraiser"
+        }
+      },
+      "description": "Appraiser"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_sections_complete": {
+          "type": "boolean",
+          "description": "All sections complete"
+        },
+        "comps_within_guidelines": {
+          "type": "boolean",
+          "description": "Comps within guidelines"
+        },
+        "adjustments_supported": {
+          "type": "boolean",
+          "description": "Adjustments supported"
+        },
+        "value_conclusion_supported": {
+          "type": "boolean",
+          "description": "Value conclusion supported"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "$defs": {
+    "comparable": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "proximity": {
+          "type": "string"
+        },
+        "sale_price": {
+          "type": "string"
+        },
+        "price_per_sqft": {
+          "type": "string"
+        },
+        "data_source": {
+          "type": "string"
+        },
+        "verification_source": {
+          "type": "string"
+        },
+        "sale_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "adjustments": {
+          "type": "object",
+          "properties": {
+            "sale_concessions": {
+              "type": "string"
+            },
+            "financing_concessions": {
+              "type": "string"
+            },
+            "date_of_sale": {
+              "type": "string"
+            },
+            "location": {
+              "type": "string"
+            },
+            "site": {
+              "type": "string"
+            },
+            "view": {
+              "type": "string"
+            },
+            "design_style": {
+              "type": "string"
+            },
+            "quality": {
+              "type": "string"
+            },
+            "age": {
+              "type": "string"
+            },
+            "condition": {
+              "type": "string"
+            },
+            "above_grade_room_count": {
+              "type": "string"
+            },
+            "gross_living_area": {
+              "type": "string"
+            },
+            "basement_finished": {
+              "type": "string"
+            },
+            "functional_utility": {
+              "type": "string"
+            },
+            "heating_cooling": {
+              "type": "string"
+            },
+            "energy_efficient": {
+              "type": "string"
+            },
+            "garage_carport": {
+              "type": "string"
+            },
+            "porch_patio_deck": {
+              "type": "string"
+            },
+            "net_adjustment": {
+              "type": "string"
+            },
+            "gross_adjustment": {
+              "type": "string"
+            }
+          }
+        },
+        "adjusted_sale_price": {
+          "type": "string"
+        },
+        "net_adjustment_percent": {
+          "type": "string"
+        },
+        "gross_adjustment_percent": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

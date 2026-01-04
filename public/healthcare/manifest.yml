@@ -1,0 +1,143 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare
+  displayName: Healthcare Document Extractors
+  version: 1.0.0
+  description: 'Healthcare document extraction templates for insurance claims, medical records, and health administration. Designed with HIPAA compliance considerations and PHI protection.'
+  tags:
+  - healthcare
+  - medical
+  - insurance
+  - hipaa
+  - phi
+  - claims
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gpt-4o
+  extraction_mode: text
+  instructions: |
+    Healthcare Document Extraction Category
+
+    This category contains specialized extractors for healthcare and medical documents:
+
+    DOCUMENT TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Insurance & Benefits:
+    - insurance-card: Health insurance cards (vision mode)
+    - eob: Explanation of Benefits statements
+    - prior-authorization: Prior auth requests and determinations
+
+    Medical Claims (US):
+    - cms-1500: Professional/physician claims (HCFA-1500)
+    - ub-04: Institutional/hospital claims (CMS-1450)
+
+    Clinical Documents:
+    - prescription: Prescription orders and Rx documentation
+    - lab-results: Laboratory test results and panels
+    - medical-summary: Clinical summaries, discharge summaries
+
+    International:
+    - eu-ehic: European Health Insurance Card
+    - vaccination: Vaccination records (WHO, CDC, national formats)
+
+    COMPLIANCE FRAMEWORK:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    US Regulations:
+    - HIPAA Privacy Rule (45 CFR Part 160 and Part 164)
+    - HIPAA Security Rule
+    - HITECH Act requirements
+    - State privacy laws (varies by state)
+
+    Data Categories:
+    - PHI: Protected Health Information
+    - PII: Personally Identifiable Information
+    - Clinical data: Diagnoses, procedures, medications
+    - Financial data: Claims, payments, adjustments
+
+    PHI ELEMENTS (18 HIPAA Identifiers):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1. Names
+    2. Geographic data smaller than state
+    3. Dates (except year) related to individual
+    4. Phone numbers
+    5. Fax numbers
+    6. Email addresses
+    7. Social Security numbers
+    8. Medical record numbers
+    9. Health plan beneficiary numbers
+    10. Account numbers
+    11. Certificate/license numbers
+    12. Vehicle identifiers and serial numbers
+    13. Device identifiers and serial numbers
+    14. Web URLs
+    15. IP addresses
+    16. Biometric identifiers
+    17. Full-face photographs
+    18. Any other unique identifying number
+
+    EXTRACTION PRINCIPLES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    1. Accuracy is paramount for healthcare data
+    2. Mask sensitive identifiers appropriately
+    3. Preserve clinical terminology exactly
+    4. Validate medical codes (ICD-10, CPT, HCPCS, NDC)
+    5. Flag incomplete or unclear information
+    6. Maintain chain of custody awareness
+
+  tools:
+  - name: langextract_tool
+    description: Extract healthcare document data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - hipaa_compliance
+  - medical_coding
+  - claims_processing
+
+  models:
+    llm:
+      provider: openai
+      model: gpt-4o
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

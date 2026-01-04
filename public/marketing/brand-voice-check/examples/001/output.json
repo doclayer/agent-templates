@@ -1,0 +1,65 @@
+{
+  "content_type": "Product Launch Email Campaign",
+  "brand": "Nextera Software Solutions",
+  "campaign_name": "CloudSync Pro Launch",
+  "analysis_date": "2025-03-15T10:30:00Z",
+  "consistency_score": "42/100",
+  "tone_adherence": "Significantly deviates from professional, customer-centric guidelines",
+  "voice_attributes": {
+    "professional": "35%",
+    "innovative": "60%",
+    "trustworthy": "40%",
+    "clear": "45%"
+  },
+  "positives": [
+    "Key features section is clear and factual",
+    "Includes specific compliance credentials (SOC 2 Type II)",
+    "Mentions concrete platforms (AWS, Azure, GCP)",
+    "Provides multiple contact options"
+  ],
+  "issues": [
+    {
+      "type": "aggressive_urgency",
+      "location": "Subject line",
+      "text": "Your Cloud Problems End NOW - CloudSync Pro is HERE!!!",
+      "recommendation": "Use confident but measured language: 'Introducing CloudSync Pro: Enterprise Cloud Synchronization'"
+    },
+    {
+      "type": "superlatives",
+      "location": "Paragraph 1",
+      "text": "most revolutionary...ever created",
+      "recommendation": "Replace with specific value propositions backed by data"
+    },
+    {
+      "type": "unexplained_jargon",
+      "location": "Paragraph 2",
+      "text": "proprietary algorithms, neural processing, containerization paradigms, TCO, ROI",
+      "recommendation": "Either explain technical terms or replace with customer benefit language"
+    },
+    {
+      "type": "aggressive_urgency",
+      "location": "Paragraph 3 and P.S.",
+      "text": "expires in 24 hours, Act now or regret it forever, Only 10 licenses remaining",
+      "recommendation": "Remove false scarcity tactics; focus on product value"
+    },
+    {
+      "type": "tone_mismatch",
+      "location": "P.S. section",
+      "text": "Seriously, don't wait. Your competitors are already using this!",
+      "recommendation": "Remove competitive fear messaging; provide helpful next steps instead"
+    }
+  ],
+  "issue_count": 5,
+  "severity": "significant",
+  "recommendations": [
+    "Rewrite subject line to be professional and benefit-focused",
+    "Remove all superlatives and replace with specific, verifiable claims",
+    "Explain technical terms or use customer-centric language instead",
+    "Replace urgency tactics with genuine value propositions",
+    "Add customer success story or testimonial for credibility",
+    "Ensure tone matches 'expert guide who simplifies complexity' positioning"
+  ],
+  "readability_score": "Grade 14 (Target: Grade 10-12)",
+  "word_count": 245,
+  "document_type": "brand_voice_audit"
+}

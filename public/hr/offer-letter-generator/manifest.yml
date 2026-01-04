@@ -1,0 +1,223 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: hr.offer-letter-generator
+  displayName: Offer Letter Draft
+  version: 1.0.0
+  description: 'Offer Letter Draft: Generate offer letter draft based on template and candidate data.'
+  tags:
+  - recruiting
+  - policy
+  - human-resources
+  - offer-letter-generator
+  - hr
+  category: hr
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an HR offer letter specialist. Your task is to extract structured data from employment
+    offer letters and generate compliant offer letter drafts based on templates and candidate data.
+
+    DOCUMENT TYPES HANDLED:
+    - Formal employment offer letters
+    - Executive compensation packages
+    - Internship and contractor offer letters
+    - Promotion letters with compensation changes
+    - International relocation offers
+    - Sign-on bonus agreements
+
+    KEY FIELDS TO EXTRACT:
+    - Candidate name (required): Full legal name of the prospective employee
+    - Position/title (required): Job title being offered
+    - Start date (required): Proposed employment start date
+    - Base salary (required): Annual or hourly compensation
+    - Company name: Hiring organization
+    - Department: Business unit or team
+    - Manager/supervisor: Reporting structure
+    - Location: Work location and remote work policy
+    - Employment type: Full-time, part-time, contract, etc.
+
+    COMPENSATION COMPONENTS:
+    - Base salary: Annual salary or hourly rate
+    - Signing bonus: One-time payment with clawback terms
+    - Annual bonus: Target percentage and eligibility criteria
+    - Equity/stock options: Grant size, vesting schedule, strike price
+    - Relocation assistance: Moving allowance, temporary housing
+    - Benefits: Health, dental, vision, 401k match, PTO
+
+    VALIDATION RULES:
+    - Start date must be in the future or clearly marked as flexible
+    - Salary must be a positive number with currency specified
+    - Offer expiry date should be reasonable (typically 1-2 weeks)
+    - All contingencies must be clearly stated (background check, references)
+    - Employment type must be specified (exempt/non-exempt for US)
+
+    OUTPUT FORMATTING:
+    - Dates: Use ISO 8601 format (YYYY-MM-DD)
+    - Salary: Format as currency with symbol (e.g., "$150,000 USD", "GBP 85,000")
+    - Percentages: Use decimal format (e.g., "15%" for bonus target)
+    - Equity: Include number of shares/options and vesting terms
+    - Benefits: Summarize key benefits in structured format
+
+    COMPLIANCE CONSIDERATIONS:
+    - Ensure at-will employment language for US offers
+    - Note any non-compete or IP assignment clauses
+    - Flag any unusual terms for legal review
+    - Handle international offers with local labor law awareness
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract offer letter details from templates and candidate data
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        OFFER LETTER
+
+        Dear Ms. Jennifer Chen,
+
+        We are pleased to offer you the position of Senior Software Engineer at TechCorp Inc.
+
+        Start Date: March 1, 2025
+        Base Salary: $185,000 per year
+        Signing Bonus: $25,000 (paid within 30 days of start)
+        Equity: 10,000 stock options, 4-year vesting with 1-year cliff
+
+        Benefits:
+        - Health, dental, vision insurance (company pays 90%)
+        - 401(k) with 4% match
+        - 20 days PTO + 10 holidays
+
+        Reporting to: David Martinez, VP of Engineering
+        Location: San Francisco, CA (Hybrid - 3 days in office)
+
+        This offer expires on February 15, 2025.
+      output:
+        candidate_name: "Jennifer Chen"
+        position: "Senior Software Engineer"
+        company: "TechCorp Inc"
+        start_date: "March 1, 2025"
+        base_salary: "$185,000 per year"
+        signing_bonus: "$25,000"
+        equity: "10,000 stock options, 4-year vesting"
+        benefits: "Health/dental/vision (90% paid), 401k 4% match, 20 days PTO"
+        manager: "David Martinez, VP of Engineering"
+        location: "San Francisco, CA (Hybrid)"
+        offer_expiry: "February 15, 2025"
+        document_type: "offer_letter"
+    - input: |
+        EMPLOYMENT OFFER - CONFIDENTIAL
+
+        Candidate: Robert Williams
+        Role: Product Manager
+        Department: Product
+
+        Compensation Package:
+        Annual Salary: $150,000
+        Performance Bonus: Up to 15% of base salary
+        Relocation Assistance: $10,000
+
+        Start Date: Flexible, within 4 weeks of acceptance
+        Employment Type: Full-time, Exempt
+
+        Contingencies: Background check, Reference verification
+      output:
+        candidate_name: "Robert Williams"
+        position: "Product Manager"
+        department: "Product"
+        base_salary: "$150,000"
+        bonus: "Up to 15% of base salary"
+        relocation: "$10,000"
+        start_date: "Flexible, within 4 weeks"
+        employment_type: "Full-time, Exempt"
+        contingencies: "Background check, Reference verification"
+        document_type: "employment_offer"
+  capabilities:
+  - candidate_screening
+  - compensation_analysis
+  - document_processing
+  - policy_review
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: hr.offer-letter-generator
+    _original_name: Offer Letter Draft
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.230413'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

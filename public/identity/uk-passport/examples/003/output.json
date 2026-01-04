@@ -1,0 +1,111 @@
+{
+  "document_type": "uk_passport",
+  "passport_number": "987654321",
+  "surname": "CHAN",
+  "given_names": "WAI MING DAVID",
+  "full_name": "WAI MING DAVID CHAN",
+  "nationality": "BRITISH NATIONAL (OVERSEAS)",
+  "nationality_abbreviation": "BN(O)",
+  "nationality_code": "GBR",
+  "nationality_type": {
+    "category": "British National (Overseas)",
+    "is_full_citizen": false,
+    "right_of_abode_uk": false,
+    "subject_to_immigration_control": true
+  },
+  "date_of_birth": "1975-10-18",
+  "sex": "M",
+  "place_of_birth": "HONG KONG",
+  "place_of_birth_context": {
+    "at_birth": "British Dependent Territory (1975)",
+    "current": "Hong Kong SAR, China",
+    "handover_date": "1997-07-01"
+  },
+  "issue_date": "2024-03-05",
+  "expiry_date": "2034-03-05",
+  "issuing_authority": "HMPO",
+  "mrz_line_1": "P<GBRCHAN<<WAI<MING<DAVID<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line_2": "9876543210GBR7510181M3403050<<<<<<<<<<<<<<04",
+  "mrz_valid": true,
+  "biometric": true,
+  "passport_type": "P",
+  "observations": "THE HOLDER IS NOT ENTITLED TO THE RIGHT OF ABODE IN THE UNITED KINGDOM",
+  "endorsements": [
+    {
+      "type": "Immigration Status",
+      "text": "Not entitled to Right of Abode in UK",
+      "implication": "Subject to immigration control"
+    },
+    {
+      "type": "BN(O) Status",
+      "acquired_date": "1997-06-30",
+      "note": "Registered before Hong Kong handover"
+    }
+  ],
+  "document_format": "post_brexit",
+  "document_status": "valid",
+  "bno_status": {
+    "holder": true,
+    "acquired_date": "1997-06-30",
+    "registration_deadline": "1997-07-01",
+    "right_of_abode_uk": false,
+    "immigration_control": true,
+    "bno_visa_route_available": true,
+    "bno_visa_details": {
+      "live_and_work_uk": true,
+      "path_to_settlement_years": 5,
+      "path_to_citizenship_years": 6
+    }
+  },
+  "travel_privileges": {
+    "uk": {
+      "status": "Requires visa or BN(O) Visa",
+      "visa_free": false
+    },
+    "eu_schengen": {
+      "status": "Visa-free short stay",
+      "duration": "90 days in 180-day period",
+      "basis": "British national status"
+    },
+    "usa": {
+      "visa_waiver_program": false,
+      "requires": "B1/B2 visa",
+      "note": "BN(O) passports excluded from VWP"
+    },
+    "hong_kong": {
+      "status": "Right of abode",
+      "basis": "Hong Kong permanent resident"
+    }
+  },
+  "potential_dual_nationality": {
+    "common_additional": [
+      "Hong Kong SAR passport",
+      "PRC passport (if naturalized)"
+    ],
+    "note": "BN(O) status independent of other nationalities",
+    "document_indicates_other": false
+  },
+  "extraction_confidence": 0.94,
+  "special_considerations": [
+    "BN(O) is NOT the same as British Citizen",
+    "Holder subject to UK immigration control",
+    "Not eligible for US Visa Waiver Program",
+    "BN(O) Visa route now provides path to UK settlement",
+    "Standard observations endorsement for BN(O) passports",
+    "May hold other nationalities not shown on this document"
+  ],
+  "verification_recommendations": [
+    "Verify immigration status if UK entry/residence required",
+    "Check for valid BN(O) Visa if claiming UK residence rights",
+    "Do not assume US VWP eligibility - visa required",
+    "Consider checking for additional identity documents (HKSAR passport)"
+  ],
+  "pii_handling_notes": [
+    "Contains passport number (unique identifier)",
+    "Contains date and place of birth",
+    "Nationality status is sensitive (immigration implications)",
+    "Subject to UK GDPR",
+    "Hong Kong resident data subject to PDPO (Hong Kong)",
+    "BN(O) status itself is sensitive personal data"
+  ]
+}

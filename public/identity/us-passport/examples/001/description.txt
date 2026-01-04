@@ -1,0 +1,1 @@
+Valid US passport with 10-year validity period and clear biometric data. Tests extraction of standard US passport information with MRZ code and security features intact.

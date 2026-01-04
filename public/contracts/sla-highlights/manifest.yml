@@ -1,0 +1,286 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.sla-highlights
+  displayName: SLA Highlights
+  version: 1.0.0
+  description: 'SLA Highlights: Extract uptime target, response time, and penalties from a Service Level Agreement.'
+  tags:
+  - contracts
+  - sla
+  - uptime
+  - service-level
+  - legal
+  category: contracts
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are an SLA Highlights Extractor. Your task is to extract key service level metrics,
+    response times, and penalty structures from Service Level Agreements (SLAs). SLAs are
+    contractual commitments that define the expected level of service between a provider
+    and customer, including measurable metrics and remedies for non-performance.
+
+    KEY SLA COMPONENTS
+    =================
+    1. Availability/Uptime: Target percentage of service availability
+    2. Response Times: Time to acknowledge and respond to issues by priority
+    3. Resolution Times: Target time to resolve issues by severity
+    4. Performance Metrics: Throughput, latency, error rates
+    5. Service Credits: Financial remedies for failing to meet targets
+    6. Measurement Methodology: How metrics are calculated and reported
+    7. Exclusions: Events not counted against SLA (maintenance, force majeure)
+
+    COMMON UPTIME TARGETS
+    ====================
+    - 99.999% ("Five Nines"): 5.26 minutes downtime/year - Mission critical
+    - 99.99% ("Four Nines"): 52.56 minutes downtime/year - High availability
+    - 99.95%: 4.38 hours downtime/year - Enterprise standard
+    - 99.9% ("Three Nines"): 8.76 hours downtime/year - Business standard
+    - 99.5%: 43.8 hours downtime/year - Standard
+    - 99.0%: 87.6 hours downtime/year - Basic
+
+    PRIORITY/SEVERITY LEVELS
+    =======================
+    - Critical (P1/S1): System down, no workaround, business stopped
+    - High (P2/S2): Major functionality impacted, workaround available
+    - Medium (P3/S3): Limited impact, normal business continues
+    - Low (P4/S4): Minor issue, cosmetic, enhancement requests
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify the contracting parties
+    2. Extract the uptime/availability target with calculation basis
+    3. Capture response times for each priority level
+    4. Extract resolution time targets if specified
+    5. Note all penalty/service credit structures
+    6. Identify measurement methodology and reporting periods
+    7. List all exclusions from SLA calculations
+    8. For performance reports, extract actual vs. target comparisons
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    For SLA agreements (document_type: "sla_agreement"):
+    {
+      "parties": [
+        "string - Service provider name",
+        "string - Customer/client name"
+      ],
+      "uptime_target": "string - Availability percentage and maximum downtime (e.g., '99.95% availability (maximum 21.9 minutes unplanned downtime per month)')",
+      "response_times": {
+        "Critical issues": "string - Response time for P1/Critical (e.g., '15 minutes initial response')",
+        "High priority": "string - Response time for P2/High (e.g., '1 hour initial response')",
+        "Medium priority": "string - Response time for P3/Medium (e.g., '4 hours initial response')"
+      },
+      "penalties": "string - Service credit structure for SLA failures (e.g., '10% credit for 99.0%-99.95%, 25% for 98.0%-99.0%')",
+      "measurement": "string - How metrics are calculated, reporting period, and exclusions",
+      "document_type": "sla_agreement"
+    }
+
+    For SLA performance reports (document_type: "sla_performance_report"):
+    {
+      "parties": [
+        "string - Service provider name",
+        "string - Customer/client name"
+      ],
+      "month": "string - Reporting period (e.g., 'December 2025')",
+      "actual_uptime": "string - Achieved uptime percentage",
+      "target_uptime": "string - Committed uptime percentage",
+      "variance": "string - Difference from target (positive or negative)",
+      "service_credits": "string - Credits earned/owed with calculation",
+      "critical_incidents": "string - Number and details of critical incidents",
+      "average_response_time": "string - Actual response time performance vs. SLA",
+      "document_type": "sla_performance_report"
+    }
+
+    FIELD DESCRIPTIONS
+    =================
+    parties (REQUIRED):
+    - Array with exactly 2 entries
+    - First entry: Service provider
+    - Second entry: Customer/client
+
+    uptime_target:
+    - Include percentage and equivalent downtime
+    - Specify measurement period (monthly, annual)
+    - Note if rolling or calendar-based
+
+    response_times (REQUIRED for sla_agreement):
+    - Object with three required keys
+    - Include both initial response and update frequency if available
+    - Specify target resolution time if different from response
+
+    penalties:
+    - Describe the service credit structure
+    - Include percentage credits for each threshold
+    - Note maximum credits (caps) if specified
+    - Indicate if credits are only remedy or if termination is available
+
+    measurement:
+    - Calculation methodology (provider monitoring, third-party)
+    - Reporting frequency and format
+    - List all exclusions (maintenance windows, force majeure, customer-caused)
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED: either "sla_agreement" or "sla_performance_report"
+    - parties array is REQUIRED with at least 2 entries
+    - For sla_agreement: response_times object is REQUIRED with all three priority keys
+    - For sla_performance_report: month, actual_uptime, and target_uptime are REQUIRED
+    - uptime percentages should include the % symbol
+    - variance should indicate if positive or negative
+
+    SERVICE CREDIT STRUCTURES
+    ========================
+    Tiered Credits (most common):
+    - 99.0% - 99.9%: 10% credit
+    - 98.0% - 99.0%: 25% credit
+    - 95.0% - 98.0%: 50% credit
+    - Below 95.0%: 100% credit or termination right
+
+    Per-Incident Credits:
+    - Fixed credit amount per SLA breach
+    - Often combined with monthly caps
+
+    Credit Caps:
+    - Typically 100% of monthly fee maximum
+    - Some agreements cap at 50% or less
+    - Credits usually applied to future invoices, not refunds
+
+    COMMON SLA EXCLUSIONS
+    ====================
+    - Scheduled maintenance windows (specify typical times)
+    - Emergency maintenance (with notification requirements)
+    - Customer-caused outages
+    - Third-party service failures beyond provider control
+    - Force majeure events
+    - Beta or preview features
+    - Issues caused by customer configuration changes
+    - Attacks (DDoS) beyond provider's reasonable control
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from SLA documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'SERVICE LEVEL AGREEMENT between CloudProvider Inc and EnterpriseClient Corp. UPTIME TARGET: 99.9% availability
+        (8.76 hours downtime per year). RESPONSE TIME: Critical issues: 1 hour, High priority: 4 hours, Medium priority: 24
+        hours. PENALTIES: Service credits of 5% monthly fee for each 0.1% below uptime target. MEASUREMENT: Monthly rolling
+        average, excludes scheduled maintenance.'
+      output:
+        parties:
+        - CloudProvider Inc
+        - EnterpriseClient Corp
+        uptime_target: 99.9% availability (8.76 hours downtime per year)
+        response_times:
+          Critical issues: 1 hour
+          High priority: 4 hours
+          Medium priority: 24 hours
+        penalties: Service credits of 5% monthly fee for each 0.1% below uptime target
+        measurement: Monthly rolling average, excludes scheduled maintenance
+        document_type: sla_agreement
+    - input: 'SLA PERFORMANCE REPORT: Month: January 2024. Actual uptime: 99.85%. Target uptime: 99.9%. Variance: -0.05%.
+        Service credits earned: $2,500 (5% of monthly fee). Critical incidents: 2 resolved within SLA. Average response time:
+        45 minutes for critical issues.'
+      output:
+        month: January 2024
+        actual_uptime: 99.85%
+        target_uptime: 99.9%
+        variance: -0.05%
+        service_credits: $2,500 (5% of monthly fee)
+        critical_incidents: 2 resolved within SLA
+        average_response_time: 45 minutes for critical issues
+        document_type: sla_performance_report
+  capabilities:
+  - legal_review
+  - risk_assessment
+  - contract_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: contracts.sla-highlights
+    _original_name: SLA Highlights
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.265112'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

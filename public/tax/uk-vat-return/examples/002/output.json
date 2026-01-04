@@ -1,0 +1,70 @@
+{
+  "document_type": "uk_vat_return",
+  "return_period": {
+    "start_date": "2024-07-01",
+    "end_date": "2024-09-30",
+    "period_key": "24A2"
+  },
+  "submission": {
+    "submitted_date": "2024-11-03",
+    "received_date": "",
+    "submission_id": "HMRC-VAT-2024-FRS-456123",
+    "mtd_compliant": true
+  },
+  "business": {
+    "name": "FREELANCE DESIGN STUDIO",
+    "vat_registration_number": "GB 123456789",
+    "address": {
+      "street": "15 High Street",
+      "city": "Bristol",
+      "postcode": "BS1 4QA",
+      "country": "United Kingdom"
+    },
+    "accounting_basis": "cash",
+    "vat_scheme": "flat_rate"
+  },
+  "vat_return_boxes": {
+    "box_1_vat_due_sales": "4455.00",
+    "box_2_vat_due_acquisitions": "0.00",
+    "box_3_total_vat_due": "4455.00",
+    "box_4_vat_reclaimed": "380.00",
+    "box_5_net_vat": "4075.00",
+    "box_6_total_sales": "27500.00",
+    "box_7_total_purchases": "5200.00",
+    "box_8_total_ec_supplies": "0.00",
+    "box_9_total_ec_acquisitions": "0.00"
+  },
+  "payment_status": {
+    "amount_due": "4075.00",
+    "amount_repayable": "",
+    "due_date": "2024-11-07",
+    "payment_status": "paid",
+    "payment_method": "Faster Payment (Bank Transfer)"
+  },
+  "adjustments": [
+    {
+      "type": "error_correction",
+      "description": "Under-declared output VAT in previous quarter",
+      "amount": "125.00",
+      "period_affected": "April - June 2024"
+    }
+  ],
+  "ec_transactions": {
+    "has_ec_sales": false,
+    "has_ec_acquisitions": false,
+    "ec_sales_list_required": false,
+    "intrastat_required": false
+  },
+  "flat_rate_scheme": {
+    "applicable": true,
+    "percentage": "14.5",
+    "limited_cost_trader": false,
+    "first_year_discount": true
+  },
+  "validation": {
+    "box_3_equals_box1_plus_box2": true,
+    "box_5_equals_box3_minus_box4": true,
+    "vrn_format_valid": true,
+    "all_boxes_completed": true
+  }
+}

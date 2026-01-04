@@ -1,0 +1,403 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.1003-urla
+  displayName: Uniform Residential Loan Application (Form 1003)
+  version: 1.0.0
+  description: 'Extract borrower information, financial data, and property details from Fannie Mae/Freddie Mac Form 1003 (URLA). Supports both legacy and redesigned 2020 format.'
+  tags:
+  - lending
+  - mortgage
+  - '1003'
+  - urla
+  - loan-application
+  - fannie-mae
+  - freddie-mac
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract all information from Uniform Residential Loan Application (Form 1003/URLA).
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FORM 1003 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The Uniform Residential Loan Application (URLA) is the standard mortgage
+    application form used by Fannie Mae and Freddie Mac.
+
+    Redesigned version effective March 1, 2021:
+    - 9 sections vs 10 sections in legacy
+    - More detailed income/employment
+    - Enhanced demographic questions
+    - Digital-friendly format
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "1003_urla",
+      "form_version": "legacy/redesigned_2020",
+      "lender_info": {
+        "lender_name": "Lender name",
+        "lender_nmls": "NMLS ID",
+        "loan_originator": "Loan officer name",
+        "lo_nmls": "LO NMLS ID",
+        "loan_number": "Loan/case number"
+      },
+
+      "section_1_borrower_info": {
+        "borrower": {
+          "first_name": "First name",
+          "middle_name": "Middle name",
+          "last_name": "Last name",
+          "suffix": "Jr/Sr/III",
+          "ssn": "XXX-XX-NNNN (masked)",
+          "date_of_birth": "YYYY-MM-DD",
+          "citizenship": "us_citizen/permanent_resident/non_permanent_resident",
+          "marital_status": "married/separated/unmarried",
+          "dependents_count": "Number of dependents",
+          "dependents_ages": "Ages of dependents",
+          "contact": {
+            "home_phone": "Phone",
+            "cell_phone": "Cell",
+            "work_phone": "Work",
+            "email": "Email"
+          }
+        },
+        "co_borrower": {
+          "present": true/false,
+          "first_name": "First name",
+          "last_name": "Last name",
+          "ssn": "XXX-XX-NNNN (masked)",
+          "date_of_birth": "YYYY-MM-DD",
+          "citizenship": "Status",
+          "marital_status": "Status"
+        }
+      },
+
+      "section_2_financial_assets": {
+        "checking_savings": [
+          {
+            "institution": "Bank name",
+            "account_type": "checking/savings/money_market/cd",
+            "account_number": "Masked account number",
+            "balance": "Current balance"
+          }
+        ],
+        "other_assets": [
+          {
+            "type": "stocks/bonds/retirement/other",
+            "description": "Description",
+            "value": "Market value"
+          }
+        ],
+        "total_assets": "Total asset value"
+      },
+
+      "section_3_liabilities": {
+        "liabilities": [
+          {
+            "creditor": "Creditor name",
+            "account_type": "revolving/installment/mortgage/other",
+            "account_number": "Masked number",
+            "unpaid_balance": "Balance",
+            "monthly_payment": "Payment",
+            "to_be_paid_off": true/false
+          }
+        ],
+        "total_liabilities": "Total liability amount",
+        "total_monthly_payments": "Total monthly payments"
+      },
+
+      "section_4_employment_income": {
+        "current_employment": {
+          "employer_name": "Employer",
+          "employer_address": "Address",
+          "position_title": "Title",
+          "start_date": "YYYY-MM-DD",
+          "years_in_profession": "Years",
+          "employment_type": "employed/self_employed",
+          "ownership_share": "Percentage if self-employed"
+        },
+        "income": {
+          "base_monthly": "Base salary/month",
+          "overtime_monthly": "Overtime/month",
+          "bonus_monthly": "Bonus/month",
+          "commission_monthly": "Commission/month",
+          "other_monthly": "Other income/month",
+          "total_monthly": "Total monthly income"
+        },
+        "previous_employment": [
+          {
+            "employer_name": "Previous employer",
+            "dates": "From - To",
+            "position": "Title"
+          }
+        ]
+      },
+
+      "section_5_loan_property": {
+        "loan_info": {
+          "loan_purpose": "purchase/refinance/construction/other",
+          "loan_amount": "Requested loan amount",
+          "loan_term_months": "Term in months",
+          "interest_rate": "Rate if known",
+          "loan_type": "conventional/fha/va/usda",
+          "amortization_type": "fixed/arm/gpm/other",
+          "arm_type": "ARM type if applicable"
+        },
+        "property": {
+          "address": {
+            "street": "Street address",
+            "unit": "Unit/Apt",
+            "city": "City",
+            "state": "State",
+            "zip": "ZIP",
+            "county": "County"
+          },
+          "property_value": "Appraised/estimated value",
+          "property_type": "single_family/condo/multi_unit/manufactured",
+          "units": "Number of units",
+          "occupancy": "primary_residence/second_home/investment",
+          "year_built": "Year built",
+          "legal_description": "Legal description"
+        },
+        "title_info": {
+          "title_manner": "How title will be held",
+          "estate_type": "fee_simple/leasehold",
+          "source_of_down_payment": "Down payment source"
+        }
+      },
+
+      "section_6_declarations": {
+        "outstanding_judgments": true/false,
+        "bankruptcy_past_7_years": true/false,
+        "foreclosure_past_7_years": true/false,
+        "lawsuit_party": true/false,
+        "loan_default": true/false,
+        "alimony_child_support": true/false,
+        "borrowed_down_payment": true/false,
+        "co_maker_endorser": true/false,
+        "us_citizen": true/false,
+        "permanent_resident": true/false,
+        "primary_residence": true/false,
+        "ownership_interest_past_3_years": true/false
+      },
+
+      "section_7_demographic": {
+        "ethnicity": "hispanic_latino/not_hispanic/prefer_not_to_answer",
+        "race": ["american_indian", "asian", "black", "pacific_islander", "white"],
+        "sex": "female/male/prefer_not_to_answer",
+        "collection_method": "face_to_face/telephone/fax_mail/internet"
+      },
+
+      "section_8_loan_originator": {
+        "organization_name": "Lender/Broker name",
+        "organization_nmls": "NMLS ID",
+        "organization_address": "Address",
+        "originator_name": "LO name",
+        "originator_nmls": "LO NMLS ID",
+        "originator_email": "Email",
+        "originator_phone": "Phone"
+      },
+
+      "section_9_signatures": {
+        "borrower_signed": true/false,
+        "borrower_date": "YYYY-MM-DD",
+        "co_borrower_signed": true/false,
+        "co_borrower_date": "YYYY-MM-DD"
+      },
+
+      "calculated_ratios": {
+        "ltv": "Loan-to-Value ratio",
+        "dti_front": "Front-end DTI (housing)",
+        "dti_back": "Back-end DTI (total)"
+      },
+
+      "validation": {
+        "all_sections_complete": true/false,
+        "ssn_format_valid": true/false,
+        "income_documented": true/false,
+        "signatures_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    KEY FIELD LOCATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Section 1: Borrower Information
+    - Personal details, contact, citizenship, marital status
+
+    Section 2: Financial Information - Assets
+    - Bank accounts, retirement, stocks, other assets
+
+    Section 3: Financial Information - Liabilities
+    - Credit cards, loans, mortgages, child support/alimony
+
+    Section 4: Employment and Income
+    - Current/previous employers, all income sources
+
+    Section 5: Loan and Property Information
+    - Loan terms, property details, title information
+
+    Section 6: Declarations
+    - Yes/No questions about financial history
+
+    Section 7: Demographic Information
+    - HMDA required demographic data
+
+    Section 8: Loan Originator Information
+    - Lender/broker and LO details
+
+    Section 9: Acknowledgements and Agreements
+    - Borrower signatures and dates
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    LOAN TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Conventional: Non-government backed (Fannie/Freddie eligible)
+    - FHA: Federal Housing Administration insured
+    - VA: Veterans Affairs guaranteed
+    - USDA: USDA Rural Development guaranteed
+    - Other: Jumbo, portfolio, etc.
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from Form 1003 URLA
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        UNIFORM RESIDENTIAL LOAN APPLICATION
+        Freddie Mac Form 65 / Fannie Mae Form 1003
+
+        Lender: ABC Mortgage Company  NMLS: 123456
+        Loan Number: 2024-001234
+
+        SECTION 1: BORROWER INFORMATION
+        Borrower Name: JOHN MICHAEL SMITH
+        SSN: XXX-XX-6789  DOB: 03/15/1985
+        Citizenship: U.S. Citizen
+        Marital Status: Married
+        Dependents: 2 (ages 8, 5)
+        Email: john.smith@email.com
+        Cell: (555) 123-4567
+
+        SECTION 4: EMPLOYMENT
+        Employer: Tech Solutions Inc.
+        Address: 100 Corporate Drive, San Francisco, CA 94102
+        Position: Software Engineer
+        Start Date: 06/2018
+        Monthly Base Income: $12,500.00
+
+        SECTION 5: LOAN AND PROPERTY
+        Loan Purpose: Purchase
+        Loan Amount: $600,000
+        Property: 456 Oak Street, San Francisco, CA 94110
+        Property Type: Single Family
+        Occupancy: Primary Residence
+        Estimated Value: $750,000
+      output:
+        document_type: "1003_urla"
+        form_version: "redesigned_2020"
+        lender_info:
+          lender_name: "ABC Mortgage Company"
+          lender_nmls: "123456"
+          loan_number: "2024-001234"
+        section_1_borrower_info:
+          borrower:
+            first_name: "JOHN"
+            middle_name: "MICHAEL"
+            last_name: "SMITH"
+            ssn: "XXX-XX-6789"
+            date_of_birth: "1985-03-15"
+            citizenship: "us_citizen"
+            marital_status: "married"
+            dependents_count: "2"
+            dependents_ages: "8, 5"
+            contact:
+              cell_phone: "(555) 123-4567"
+              email: "john.smith@email.com"
+        section_4_employment_income:
+          current_employment:
+            employer_name: "Tech Solutions Inc."
+            employer_address: "100 Corporate Drive, San Francisco, CA 94102"
+            position_title: "Software Engineer"
+            start_date: "2018-06-01"
+            employment_type: "employed"
+          income:
+            base_monthly: "12500.00"
+            total_monthly: "12500.00"
+        section_5_loan_property:
+          loan_info:
+            loan_purpose: "purchase"
+            loan_amount: "600000.00"
+            loan_type: "conventional"
+          property:
+            address:
+              street: "456 Oak Street"
+              city: "San Francisco"
+              state: "CA"
+              zip: "94110"
+            property_value: "750000.00"
+            property_type: "single_family"
+            occupancy: "primary_residence"
+        calculated_ratios:
+          ltv: "80.0"
+
+  capabilities:
+  - lending_extraction
+  - mortgage_application_processing
+  - urla_parsing
+  - underwriting_support
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+    overlap_chars: 300
+    min_chunk_size: 200
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

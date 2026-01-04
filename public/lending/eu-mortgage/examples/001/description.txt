@@ -1,0 +1,1 @@
+European standardised mortgage information sheet in German showing lender details and borrower information. Demonstrates extraction of EU mortgage pre-contractual information for cross-border transactions.

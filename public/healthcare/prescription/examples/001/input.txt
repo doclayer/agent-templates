@@ -1,0 +1,89 @@
+═══════════════════════════════════════════════════════════════════════════════
+                              PRESCRIPTION
+═══════════════════════════════════════════════════════════════════════════════
+
+PRESCRIBER INFORMATION:
+-----------------------
+Dr. Amanda Richardson, MD
+Board Certified Internal Medicine
+Lakeside Medical Group
+789 Wellness Boulevard, Suite 200
+Portland, OR 97201
+
+Phone: (503) 555-1234
+Fax: (503) 555-1235
+NPI: 1122334455
+State License: MD-OR-445566
+DEA: AR1234563
+
+═══════════════════════════════════════════════════════════════════════════════
+
+PATIENT INFORMATION:
+--------------------
+Name: Emily Johnson
+Date of Birth: 07/22/1968
+Address: 456 Oak Street, Portland, OR 97202
+Phone: (503) 555-8899
+
+Known Allergies: Penicillin, Sulfa drugs
+
+═══════════════════════════════════════════════════════════════════════════════
+
+DATE: January 12, 2024
+
+Rx
+
+LISINOPRIL 10 MG TABLETS
+
+Sig: Take one (1) tablet by mouth once daily in the morning for blood pressure
+
+Dispense: #30 (Thirty tablets)
+Days Supply: 30
+
+Refills: 3 (Three)
+[ ] DAW (Dispense as Written) - Substitution Permitted
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Diagnosis: Essential Hypertension (I10)
+
+Special Instructions:
+- Monitor blood pressure weekly
+- Report any dizziness or persistent dry cough
+- Avoid potassium supplements without consulting physician
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    [SIGNATURE]
+                    Dr. Amanda Richardson, MD
+                    Date: 01/12/2024
+
+═══════════════════════════════════════════════════════════════════════════════
+                           FOR PHARMACY USE ONLY
+═══════════════════════════════════════════════════════════════════════════════
+
+Pharmacy: Wellness Pharmacy
+Address: 100 Main Street, Portland, OR 97201
+Phone: (503) 555-7777
+NPI: 9988776655
+
+Rx Number: RX-2024-112233
+Date Filled: 01/12/2024
+Pharmacist: Robert Chen, RPh
+
+Dispensed: 30 tablets
+Manufacturer: Lupin Pharmaceuticals
+NDC: 68180-0513-01
+Lot: L123456
+Exp: 12/2025
+
+Generic Substituted: Yes (Lisinopril generic for Prinivil/Zestril)
+
+Insurance: BlueCross BlueShield of Oregon
+BIN: 003858
+PCN: A4
+Group: BCBSOR001
+Member ID: XYZ123456789
+Copay: $10.00
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,1 @@
+Example showing extraction of Form 1099-NEC from multiple clients with various compensation amounts. Demonstrates aggregation of contractor income and validation of reporting requirements for self-employed individuals.

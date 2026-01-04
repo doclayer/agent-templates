@@ -1,0 +1,1 @@
+Contract law question answering demonstrating extraction of answers about breach of contract obligations from case law. Shows identification of relevant legal precedent and contractual provisions.

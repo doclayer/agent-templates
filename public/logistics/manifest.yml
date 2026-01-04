@@ -1,0 +1,161 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics
+  displayName: Logistics & Shipping Document Extractors
+  version: 1.0.0
+  description: 'Logistics and supply chain document extraction templates for shipping, customs, and trade compliance. Supports international shipping documents, customs declarations, and trade documentation.'
+  tags:
+  - logistics
+  - shipping
+  - customs
+  - trade
+  - supply-chain
+  - freight
+  - international
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gpt-4o
+  extraction_mode: text
+  instructions: |
+    Logistics & Shipping Document Extraction Category
+
+    This category contains specialized extractors for logistics and trade documents:
+
+    DOCUMENT TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Shipping Documents:
+    - bill-of-lading: Ocean/Sea Bills of Lading (B/L)
+    - air-waybill: Air Waybills (AWB)
+    - delivery-note: Proof of delivery, delivery receipts
+
+    Commercial Documents:
+    - commercial-invoice: Export/Import commercial invoices
+    - packing-list: Packing lists and weight certificates
+
+    Customs & Compliance:
+    - customs-declaration: Import/Export customs declarations
+    - certificate-origin: Certificates of origin (CO)
+    - dangerous-goods: DG declarations, MSDS shipping docs
+
+    REGULATORY FRAMEWORK:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    International Standards:
+    - Incoterms 2020 (International Commercial Terms)
+    - UCP 600 (Uniform Customs and Practice for Documentary Credits)
+    - Hague-Visby Rules (Ocean cargo)
+    - Montreal Convention (Air cargo)
+    - WCO (World Customs Organization) standards
+
+    US Regulations:
+    - CBP (Customs and Border Protection)
+    - FDA import requirements
+    - USDA/APHIS (agricultural products)
+    - BIS (Bureau of Industry and Security) - export controls
+    - OFAC sanctions compliance
+
+    EU Regulations:
+    - Union Customs Code (UCC)
+    - AEO (Authorized Economic Operator)
+    - EORI (Economic Operators Registration)
+    - ICS2 (Import Control System 2)
+
+    INCOTERMS 2020:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Any Mode of Transport:
+    - EXW: Ex Works
+    - FCA: Free Carrier
+    - CPT: Carriage Paid To
+    - CIP: Carriage and Insurance Paid To
+    - DAP: Delivered at Place
+    - DPU: Delivered at Place Unloaded
+    - DDP: Delivered Duty Paid
+
+    Sea and Inland Waterway Only:
+    - FAS: Free Alongside Ship
+    - FOB: Free On Board
+    - CFR: Cost and Freight
+    - CIF: Cost, Insurance, and Freight
+
+    KEY DATA ELEMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Party Information:
+    - Shipper/Exporter (consignor)
+    - Consignee (buyer/importer)
+    - Notify Party
+    - Freight Forwarder
+    - Customs Broker
+    - Carrier
+
+    Cargo Details:
+    - HS/HTS codes (Harmonized System)
+    - Weight (gross/net)
+    - Dimensions/Volume
+    - Packaging type
+    - Marks and numbers
+    - Container numbers
+    - Seal numbers
+
+    Financial:
+    - Invoice value
+    - Freight charges
+    - Insurance
+    - Duties and taxes
+    - Currency codes (ISO 4217)
+
+  tools:
+  - name: langextract_tool
+    description: Extract logistics document data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - trade_compliance
+  - customs_processing
+  - shipping_documentation
+
+  models:
+    llm:
+      provider: openai
+      model: gpt-4o
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

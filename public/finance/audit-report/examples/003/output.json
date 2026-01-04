@@ -1,0 +1,132 @@
+{
+  "document_type": "audit_report",
+  "report_type": "financial_audit",
+  "report_date": "2025-03-15",
+  "auditor_info": {
+    "firm_name": "Morrison & Whitfield LLP",
+    "firm_location": "Chicago, Illinois",
+    "pcaob_registered": true,
+    "auditor_id": "2341",
+    "auditor_tenure_since": "2021"
+  },
+  "client_info": {
+    "company_name": "Cascade Retail Holdings, Inc.",
+    "fiscal_year_end": "2024-12-31",
+    "public_company": true,
+    "sec_filer": true,
+    "industry": "Retail"
+  },
+  "audit_scope": {
+    "statements_audited": [
+      "Consolidated Balance Sheets",
+      "Consolidated Statements of Operations",
+      "Consolidated Statements of Comprehensive Loss",
+      "Consolidated Statements of Stockholders' Deficit",
+      "Consolidated Statements of Cash Flows"
+    ],
+    "periods_covered": [
+      "2023-01-01 to 2023-12-31",
+      "2024-01-01 to 2024-12-31"
+    ],
+    "comparative_periods": true,
+    "standards_applied": "PCAOB"
+  },
+  "opinion": {
+    "opinion_type": "Qualified",
+    "opinion_date": "2025-03-15",
+    "opinion_text": "In our opinion, except for the effects of the matter described in the Basis for Qualified Opinion section, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for each of the two years in the period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America.",
+    "going_concern": {
+      "present": true,
+      "emphasis_of_matter": true,
+      "language": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company has suffered recurring losses from operations, has a net capital deficiency, and has significant doubt about its ability to continue as a going concern."
+    }
+  },
+  "basis_for_opinion": {
+    "audit_standards": "PCAOB Standards",
+    "independence_statement": true,
+    "ethical_requirements": "U.S. federal securities laws, SEC rules, PCAOB rules",
+    "sufficient_evidence": true
+  },
+  "basis_for_qualified_opinion": {
+    "qualification_reason": "Unrecorded environmental remediation liability",
+    "description": "The Company has not recorded a liability for certain environmental remediation obligations related to legacy manufacturing sites acquired in the 2019 Apex Industries merger. Third-party environmental assessments indicated a range of $38 million to $56 million.",
+    "affected_accounts": "Accrued liabilities understated by $47.2 million, accumulated deficit understated by $47.2 million, loss from operations understated by $47.2 million",
+    "applicable_standard": "GAAP - contingent liability recognition when probable and reasonably estimable",
+    "effects_determined": true
+  },
+  "going_concern_details": {
+    "indicators": [
+      "Net losses of $127.4 million in 2024 and $89.2 million in 2023",
+      "Negative working capital of $234.8 million as of December 31, 2024",
+      "Accumulated deficit of $512.6 million",
+      "Breach of debt covenants on senior secured credit facility",
+      "Negative cash flows from operations of $45.7 million in 2024"
+    ],
+    "management_plans": [
+      "Negotiating amendment to senior secured credit facility with existing lenders",
+      "Pursuing potential sale-leaseback of owned real estate properties",
+      "Implementing store closure program affecting 85 underperforming locations",
+      "Reducing corporate overhead through workforce reduction of approximately 15%",
+      "Exploring strategic alternatives including potential sale of non-core business units"
+    ],
+    "dependency": "Company's ability to continue as a going concern is dependent upon successfully executing these plans within the next twelve months",
+    "note_reference": "Note 2"
+  },
+  "critical_audit_matters": [
+    {
+      "cam_title": "Inventory Valuation and Lower of Cost or Net Realizable Value",
+      "description": "Company's merchandise inventory totaled $312.5 million. Given financial challenges and planned store closures, significant judgment required to estimate net realizable value. Inventory write-downs of $28.3 million recorded in 2024.",
+      "principal_considerations": "Significant judgment in estimating net realizable value, markdowns for slow-moving and seasonal merchandise",
+      "audit_procedures": "Tested controls over inventory valuation, evaluated NRV methodology, tested aging reports, assessed historical markdown experience, analyzed sell-through rates, compared estimated to actual selling prices",
+      "financial_statement_accounts": "Merchandise Inventory - $312.5 million"
+    },
+    {
+      "cam_title": "Goodwill and Long-Lived Asset Impairment",
+      "description": "Company recorded impairment charges of $67.8 million for goodwill and $23.4 million for long-lived assets at underperforming store locations.",
+      "principal_considerations": "Significant judgment in determining fair value estimates, particularly in light of going concern uncertainty",
+      "audit_procedures": "Evaluated impairment analyses, assessed projected cash flows, discount rates, and market comparables, engaged valuation specialists, evaluated consistency with going concern assessment",
+      "financial_statement_accounts": "Goodwill impairment - $67.8 million, Long-lived asset impairment - $23.4 million"
+    }
+  ],
+  "emphasis_of_matter": [
+    {
+      "matter": "Going Concern - The Company has suffered recurring losses from operations, has a net capital deficiency, and has significant doubt about its ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty.",
+      "note_reference": "Note 2"
+    }
+  ],
+  "internal_control_opinion": {
+    "included": true,
+    "opinion_type": "Adverse",
+    "opinion_date": "2025-03-15",
+    "framework": "COSO Internal Control - Integrated Framework (2013)",
+    "material_weakness": {
+      "identified": true,
+      "description": "The Company did not maintain effective controls over the completeness and accuracy of environmental liability estimates, including management review controls over third-party environmental assessments and the application of accounting guidance for contingent liabilities."
+    },
+    "significant_deficiencies": {
+      "identified": false
+    }
+  },
+  "management_responsibilities": {
+    "fair_presentation": true,
+    "internal_control": true,
+    "going_concern_assessment": true
+  },
+  "auditor_responsibilities": {
+    "reasonable_assurance": true,
+    "material_misstatement": "Perform procedures to detect material misstatement due to error or fraud",
+    "internal_control_understanding": true
+  },
+  "signatures": {
+    "firm_signature": true,
+    "date": "2025-03-15"
+  },
+  "validation": {
+    "opinion_clearly_stated": true,
+    "periods_specified": true,
+    "signatures_present": true,
+    "standards_identified": true,
+    "qualification_basis_explained": true,
+    "going_concern_adequately_disclosed": true
+  }
+}

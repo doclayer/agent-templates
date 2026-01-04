@@ -1,0 +1,117 @@
+ORDER FORM - DEAL DESK REVIEW
+
+Document ID: ORD-2025-00847
+Date: January 15, 2025
+
+CUSTOMER INFORMATION
+--------------------
+Customer Name: Meridian Healthcare Systems
+Account ID: ACC-78392
+Industry: Healthcare
+Segment: Enterprise
+
+OPPORTUNITY DETAILS
+-------------------
+Opportunity ID: OPP-2025-1847
+Sales Representative: Jennifer Martinez
+Sales Manager: Robert Chen
+Region: Northeast
+
+DEAL SUMMARY
+------------
+Product: DocLayer Enterprise Platform
+Contract Type: New Business
+Contract Term: 36 months
+Start Date: February 1, 2025
+End Date: January 31, 2028
+
+Pricing:
+- Annual License Fee: $450,000
+- Total Contract Value (TCV): $1,350,000
+- Implementation Services: $75,000
+- Grand Total: $1,425,000
+
+DISCOUNT APPLIED
+----------------
+List Price: $540,000/year
+Discounted Price: $450,000/year
+Discount: 16.7%
+Justification: Competitive displacement of LegacyDocs Inc.
+Approval Status: Pre-approved (within 20% threshold)
+
+NON-STANDARD TERMS REQUESTED
+----------------------------
+
+1. PAYMENT TERMS
+   Standard: Net 30, Annual Prepayment
+   Requested: Net 60, Quarterly Billing
+   Justification: Customer's procurement cycle requires 60-day terms
+   Financial Impact: Delayed cash flow of ~$112,500/quarter
+   Approval Status: APPROVED by Finance Director (Sarah Thompson) on 01/10/2025
+
+2. SERVICE LEVEL AGREEMENT
+   Standard: 99.9% uptime guarantee
+   Requested: 99.99% uptime guarantee with service credits
+   Justification: Healthcare systems require higher availability for patient data access
+   Financial Impact: Potential service credits up to 25% monthly fee
+   Approval Status: PENDING - Requires VP Engineering approval
+
+3. LIABILITY CAP
+   Standard: 1x annual contract value
+   Requested: 3x annual contract value
+   Justification: Healthcare industry standard for PHI handling
+   Financial Impact: Increased exposure of $900,000
+   Approval Status: PENDING - Requires Legal review
+
+4. DATA RESIDENCY
+   Standard: Global (US-based with CDN)
+   Requested: US-only, HIPAA-compliant data centers
+   Justification: PHI data sovereignty requirements
+   Technical Impact: Dedicated infrastructure required
+   Approval Status: APPROVED by Infrastructure Team on 01/12/2025
+
+5. TERMINATION FOR CONVENIENCE
+   Standard: 90-day notice with 12-month minimum
+   Requested: 60-day notice with 6-month minimum
+   Justification: Healthcare budget cycle uncertainty
+   Financial Impact: Reduced commitment protection
+   Approval Status: PENDING - Requires Sales VP approval
+
+CUSTOM ADDENDUMS
+----------------
+1. Business Associate Agreement (BAA) - HIPAA compliance
+   Status: Customer redlines under Legal review
+
+2. Security Exhibit
+   Standard: SOC 2 Type II attestation
+   Requested: Additional HITRUST certification commitment
+   Status: Under review by Security team
+
+3. Data Processing Agreement (DPA)
+   Modification: 24-hour breach notification (vs standard 72-hour)
+   Status: Approved by Legal on 01/08/2025
+
+COMPETITIVE CONTEXT
+-------------------
+Competitor: LegacyDocs Inc
+Competitor Pricing: $520,000/year
+Our Advantage: Superior API, better uptime, modern architecture
+Risk if Lost: Reference account in healthcare vertical
+
+DEAL DESK SUMMARY
+-----------------
+Total Non-Standard Terms: 5
+Approved: 2
+Pending Approval: 3
+
+Required Approvals:
+1. VP Engineering - SLA modification
+2. Legal Counsel - Liability cap increase
+3. VP Sales - Termination clause modification
+
+Recommendation: Proceed with approvals - strategic account in healthcare vertical
+Risk Assessment: MEDIUM - Financial exposure within acceptable limits for deal size
+
+Submitted by: Jennifer Martinez
+Submitted on: January 15, 2025
+Deal Desk Reviewer: Michael Park

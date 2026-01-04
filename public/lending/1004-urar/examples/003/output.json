@@ -1,0 +1,363 @@
+{
+  "document_type": "1004_urar",
+  "appraisal_info": {
+    "file_number": "2024-APR-03789",
+    "appraiser_file_number": "2024-APR-03789",
+    "lender_file_number": "ACME-2024-INV-00567",
+    "effective_date": "2024-10-25",
+    "report_date": "2024-10-28"
+  },
+  "subject_property": {
+    "address": {
+      "street": "1245 Coastal Highway",
+      "city": "Long Beach",
+      "state": "CA",
+      "zip": "90802",
+      "county": "Los Angeles"
+    },
+    "legal_description": "Lots 7 and 8, Block 12, Belmont Shore Subdivision",
+    "assessor_parcel": "7245-012-034",
+    "tax_year": "2023",
+    "real_estate_taxes": "18450.00",
+    "neighborhood_name": "Belmont Shore",
+    "map_reference": "7245",
+    "census_tract": "5765.02"
+  },
+  "borrower_lender": {
+    "borrower": "Pacific Coast Investment Group LLC",
+    "owner_of_public_record": "Estate of Margaret A. Sullivan (Deceased)",
+    "lender_client": "Capital Investment Mortgage Corp.",
+    "lender_address": "3500 Wilshire Boulevard, Suite 800, Los Angeles, CA 90010"
+  },
+  "assignment_info": {
+    "property_rights_appraised": "fee_simple",
+    "assignment_type": "purchase",
+    "is_subject_to": "",
+    "contract_price": "1750000.00",
+    "contract_date": "2024-09-15",
+    "seller_concessions": "25000.00",
+    "seller_concessions_description": "Roof credit for deferred maintenance",
+    "currently_listed": true,
+    "listing_price": "1850000.00",
+    "prior_sale_history": "No arms-length sale - Property held in same family ownership since 1972"
+  },
+  "neighborhood": {
+    "location": "urban",
+    "built_up": "over_75",
+    "growth": "stable",
+    "property_values": "increasing",
+    "demand_supply": "shortage",
+    "marketing_time": "under_3_months",
+    "one_unit_housing_trends": {
+      "price_low": "850000",
+      "price_high": "2500000",
+      "price_predominant": "1200000-1800000",
+      "age_low": "50",
+      "age_high": "95",
+      "age_predominant": "60-75"
+    },
+    "present_land_use": {
+      "one_unit": "35",
+      "two_four_unit": "40",
+      "multi_family": "10",
+      "commercial": "12",
+      "other": "3"
+    },
+    "neighborhood_boundaries": "North: Ocean Boulevard; South: 2nd Street; East: Termino Avenue; West: Livingston Drive",
+    "neighborhood_description": "Belmont Shore is a highly desirable coastal neighborhood with a mix of single-family homes and 2-4 unit properties. Properties are in high demand due to beach proximity and walkability. This is an investor-heavy market with strong rental demand. Many older properties require significant updates. Rent control applies to buildings built before 02/01/1995.",
+    "rent_control_applicable": true
+  },
+  "site": {
+    "dimensions": "60 x 150 (Irregular - Corner Lot)",
+    "area_sq_ft": "9000",
+    "area_acres": "0.21",
+    "shape": "irregular",
+    "corner_lot": true,
+    "view": "Partial Ocean View from Unit 2",
+    "zoning": "R-2",
+    "zoning_description": "Two-family residential, duplex allowed",
+    "zoning_compliance": "legal",
+    "highest_best_use": "present_use",
+    "utilities": {
+      "electricity": "public",
+      "gas": "public",
+      "water": "public",
+      "sewer": "public"
+    },
+    "off_site_improvements": {
+      "street": "public",
+      "surface": "concrete",
+      "alley": "public"
+    },
+    "fema_flood": {
+      "in_flood_zone": true,
+      "zone": "AE",
+      "panel_number": "06037C1970F",
+      "map_date": "2018-09-26",
+      "flood_insurance_required": true,
+      "estimated_annual_premium": "3200.00"
+    }
+  },
+  "improvements": {
+    "general": {
+      "units": "2",
+      "stories": "2",
+      "type": "detached",
+      "design_style": "California Craftsman Bungalow (Duplex Conversion)",
+      "existing_proposed": "existing",
+      "age_years": "96",
+      "effective_age": "35"
+    },
+    "foundation": {
+      "type": "crawl_space",
+      "foundation_material": "Concrete Perimeter",
+      "basement_sqft": "0",
+      "basement_finished": "0",
+      "sump_pump": false,
+      "dampness": false,
+      "settlement": true,
+      "settlement_notes": "Minor settling observed on south side. Structural engineer report provided - repairs estimated at $15,000",
+      "infestation": false
+    },
+    "exterior": {
+      "walls": "Original Wood Shingle (needs repair/paint)",
+      "roof_surface": "Composition Shingle (15 years old - near end of life)",
+      "gutters": "Partial - needs replacement",
+      "windows": "Mix of Original Wood and Vinyl Replacement",
+      "screens": true,
+      "storm_sash": false,
+      "manufactured_house": false
+    },
+    "interior": {
+      "unit_1": {
+        "floors": "Original Hardwood (needs refinishing)/Dated Tile",
+        "walls": "Plaster (some cracks)",
+        "trim_finish": "Original Wood",
+        "bath_floor": "Ceramic Tile",
+        "kitchen_condition": "Dated (original 1970s cabinets)"
+      },
+      "unit_2": {
+        "floors": "Carpet over Hardwood/Vinyl",
+        "walls": "Drywall (newer)",
+        "trim_finish": "Painted Wood",
+        "bath_floor": "Vinyl (dated)",
+        "kitchen_condition": "Updated 2015"
+      }
+    },
+    "heating_cooling": {
+      "fuel": "gas",
+      "type": "Wall Furnace (Unit 1), Forced Air (Unit 2)",
+      "central_ac": false
+    },
+    "amenities": {
+      "fireplace_count": "2",
+      "fireplace_notes": "1 per unit - decorative only",
+      "patio_deck": "Small rear patios for each unit",
+      "pool": false,
+      "fence": "Wood (needs repair)"
+    },
+    "car_storage": {
+      "type": "garage",
+      "count": "4",
+      "attached_detached": "detached",
+      "notes": "Detached two-car garage converted to 4 tandem spaces. Non-conforming - permits not verified"
+    },
+    "room_count": {
+      "unit_1": {
+        "total_rooms": "5",
+        "bedrooms": "2",
+        "bathrooms": "1.0",
+        "gross_living_area": "1180"
+      },
+      "unit_2": {
+        "total_rooms": "5",
+        "bedrooms": "2",
+        "bathrooms": "1.0",
+        "gross_living_area": "1300"
+      },
+      "total_above_grade": {
+        "total_rooms": "10",
+        "bedrooms": "4",
+        "bathrooms": "2.0",
+        "gross_living_area": "2480"
+      }
+    }
+  },
+  "income_analysis": {
+    "is_investment_property": true,
+    "current_rents": {
+      "unit_1": {
+        "monthly_rent": "1850.00",
+        "tenant_since": "2015",
+        "rent_controlled": true
+      },
+      "unit_2": {
+        "monthly_rent": "2450.00",
+        "tenant_since": "2021",
+        "rent_controlled": true
+      },
+      "other_income": {
+        "garage": "200.00"
+      }
+    },
+    "total_gross_monthly_income": "4500.00",
+    "annual_gross_income": "54000.00",
+    "market_rent_analysis": {
+      "unit_1_market_rent": "2800.00",
+      "unit_2_market_rent": "3200.00",
+      "potential_gross_monthly": "6000.00",
+      "potential_gross_annual": "72000.00"
+    },
+    "vacancy_collection_loss_percent": "5",
+    "effective_gross_income": "68400.00",
+    "operating_expenses": {
+      "property_taxes": "18450.00",
+      "insurance": "4200.00",
+      "flood_insurance": "3200.00",
+      "repairs_maintenance": "6000.00",
+      "utilities_owner_paid": "1800.00",
+      "management": "5472.00",
+      "reserves": "3600.00",
+      "total": "42722.00"
+    },
+    "net_operating_income": "25678.00",
+    "capitalization_rate": "4.5",
+    "value_by_income_approach": "570622.00"
+  },
+  "sales_comparison": {
+    "comparable_1": {
+      "address": "978 Bay Shore Drive",
+      "proximity": "0.4 miles",
+      "sale_price": "1625000.00",
+      "data_source": "MLS #24-567890",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-07-20",
+      "adjustments": {
+        "sale_concessions": "0",
+        "financing_concessions": "0",
+        "date_of_sale": "15000",
+        "location": "0",
+        "site": "35000",
+        "view": "75000",
+        "condition": "-50000",
+        "age": "-10000",
+        "gross_living_area": "13000",
+        "heating_cooling": "5000",
+        "garage_carport": "10000",
+        "flood_zone": "-25000",
+        "seller_concessions_adj": "-25000",
+        "net_adjustment": "43000",
+        "gross_adjustment": "263000"
+      },
+      "adjusted_sale_price": "1668000.00"
+    },
+    "comparable_2": {
+      "address": "1567 Granada Avenue",
+      "proximity": "0.6 miles",
+      "sale_price": "1875000.00",
+      "data_source": "MLS #24-567891",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-08-05",
+      "adjustments": {
+        "date_of_sale": "10000",
+        "location": "35000",
+        "site": "20000",
+        "view": "75000",
+        "quality": "-25000",
+        "age": "-25000",
+        "condition": "-50000",
+        "gross_living_area": "-20000",
+        "basement_finished": "-15000",
+        "heating_cooling": "-20000",
+        "garage_carport": "10000",
+        "rental_status": "-50000",
+        "seller_concessions_adj": "-10000",
+        "net_adjustment": "-65000",
+        "gross_adjustment": "365000"
+      },
+      "adjusted_sale_price": "1810000.00"
+    },
+    "comparable_3": {
+      "address": "890 Prospect Place",
+      "proximity": "0.3 miles",
+      "sale_price": "1580000.00",
+      "data_source": "MLS #24-567892",
+      "verification_source": "Closed Sale",
+      "sale_date": "2024-05-15",
+      "adjustments": {
+        "sale_concessions": "25000",
+        "financing_concessions": "25000",
+        "date_of_sale": "30000",
+        "site": "50000",
+        "view": "0",
+        "age": "-5000",
+        "condition": "-25000",
+        "gross_living_area": "28000",
+        "heating_cooling": "10000",
+        "garage_carport": "10000",
+        "flood_zone": "-25000",
+        "net_adjustment": "123000",
+        "gross_adjustment": "233000"
+      },
+      "adjusted_sale_price": "1703000.00"
+    }
+  },
+  "reconciliation": {
+    "indicated_value_sales_comparison": "1725000.00",
+    "indicated_value_cost_approach": "1650000.00",
+    "indicated_value_income_approach": "570622.00",
+    "final_opinion_of_value": "1725000.00",
+    "reconciliation_comments": "The Sales Comparison Approach is given greatest weight as it best reflects market behavior for 2-4 unit properties in this coastal location. The Income Approach indicates significantly lower value due to rent-controlled tenants at below-market rates - a buyer purchasing for investment would factor this into their offer. The contract price of $1,750,000 is at the higher end of the indicated range but is supported given the partial ocean view from Unit 2, corner lot premium, and potential for future rent increases upon turnover."
+  },
+  "condition_issues": [
+    {
+      "issue": "Roof replacement needed",
+      "timeframe": "1-2 years",
+      "estimated_cost": "35000.00"
+    },
+    {
+      "issue": "Foundation settling requires monitoring/repair",
+      "estimated_cost": "15000.00"
+    },
+    {
+      "issue": "Exterior paint and siding repair needed",
+      "estimated_cost": "20000.00"
+    },
+    {
+      "issue": "Unit 1 kitchen/bath dated - functional obsolescence",
+      "estimated_cost": ""
+    },
+    {
+      "issue": "Property in FEMA AE flood zone - flood insurance required",
+      "estimated_cost": "3200.00"
+    }
+  ],
+  "appraiser": {
+    "name": "David Kim, MAI, AI-GRS",
+    "company": "Pacific Appraisal Associates",
+    "address": "4500 Atlantic Avenue, Suite 200, Long Beach, CA 90807",
+    "phone": "(562) 555-9800",
+    "email": "d.kim@pacificappraisal.com",
+    "state_license": "AG045123",
+    "state": "CA",
+    "expiration": "2026-03-31",
+    "signature_date": "2024-10-28",
+    "supervisory_appraiser": ""
+  },
+  "additional_comments": {
+    "estate_sale": true,
+    "long_term_family_ownership": "Since 1972",
+    "rent_control_impact": "Current rents approximately 30-35% below market rates",
+    "buyer_type": "LLC purchasing for investment",
+    "deferred_maintenance_timeline": "Should be addressed within 12-24 months",
+    "garage_permit_status": "May not be fully permitted"
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "comps_within_guidelines": true,
+    "adjustments_supported": true,
+    "value_conclusion_supported": true,
+    "income_approach_developed": true,
+    "flood_zone_disclosed": true
+  }
+}

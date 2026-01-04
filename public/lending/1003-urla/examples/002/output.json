@@ -1,0 +1,208 @@
+{
+  "document_type": "1003_urla",
+  "form_version": "legacy",
+  "lender_info": {
+    "lender_name": "Pacific Coast Mortgage",
+    "lender_nmls": "789012",
+    "loan_originator": "",
+    "lo_nmls": "",
+    "loan_number": "PCM-2024-FHA-00456"
+  },
+  "section_1_borrower_info": {
+    "borrower": {
+      "first_name": "Maria",
+      "middle_name": "Elena",
+      "last_name": "Gonzalez",
+      "suffix": "",
+      "ssn": "XXX-XX-2187",
+      "date_of_birth": "1990-02-14",
+      "citizenship": "permanent_resident",
+      "marital_status": "unmarried",
+      "dependents_count": "1",
+      "dependents_ages": "4",
+      "contact": {
+        "home_phone": "",
+        "cell_phone": "",
+        "work_phone": "",
+        "email": ""
+      }
+    },
+    "co_borrower": {
+      "present": false,
+      "first_name": "",
+      "last_name": "",
+      "ssn": "",
+      "date_of_birth": "",
+      "citizenship": "",
+      "marital_status": ""
+    }
+  },
+  "section_2_financial_assets": {
+    "checking_savings": [
+      {
+        "institution": "Bank of America",
+        "account_type": "checking",
+        "account_number": "XXXX3456",
+        "balance": "12450.00"
+      },
+      {
+        "institution": "Wells Fargo",
+        "account_type": "savings",
+        "account_number": "XXXX7890",
+        "balance": "35200.00"
+      }
+    ],
+    "other_assets": [
+      {
+        "type": "retirement",
+        "description": "Vanguard 401(k)",
+        "value": "48750.00"
+      },
+      {
+        "type": "other",
+        "description": "Gift Funds from mother Maria Gonzalez Sr.",
+        "value": "10000.00"
+      }
+    ],
+    "total_assets": "106400.00"
+  },
+  "section_3_liabilities": {
+    "liabilities": [
+      {
+        "creditor": "Discover Card",
+        "account_type": "revolving",
+        "account_number": "XXXX1234",
+        "unpaid_balance": "2800.00",
+        "monthly_payment": "85.00",
+        "to_be_paid_off": false
+      },
+      {
+        "creditor": "Toyota Financial",
+        "account_type": "installment",
+        "account_number": "XXXX5678",
+        "unpaid_balance": "8450.00",
+        "monthly_payment": "295.00",
+        "to_be_paid_off": false
+      }
+    ],
+    "total_liabilities": "11250.00",
+    "total_monthly_payments": "380.00"
+  },
+  "section_4_employment_income": {
+    "current_employment": {
+      "employer_name": "Creative Design Agency LLC",
+      "employer_address": "5500 Wilshire Blvd, Floor 10, Los Angeles, CA 90036",
+      "position_title": "Senior Graphic Designer",
+      "start_date": "2019-09-01",
+      "years_in_profession": "5",
+      "employment_type": "employed",
+      "ownership_share": ""
+    },
+    "income": {
+      "base_monthly": "6250.00",
+      "overtime_monthly": "0.00",
+      "bonus_monthly": "416.67",
+      "commission_monthly": "0.00",
+      "other_monthly": "0.00",
+      "total_monthly": "6666.67"
+    },
+    "previous_employment": []
+  },
+  "section_5_loan_property": {
+    "loan_info": {
+      "loan_purpose": "purchase",
+      "loan_amount": "290000.00",
+      "loan_term_months": "360",
+      "interest_rate": "6.50",
+      "loan_type": "fha",
+      "amortization_type": "fixed",
+      "arm_type": "",
+      "fha_case_number": "123-4567890"
+    },
+    "property": {
+      "address": {
+        "street": "2456 Sunset Boulevard",
+        "unit": "Unit 12",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zip": "90028",
+        "county": "Los Angeles"
+      },
+      "property_value": "300000.00",
+      "property_type": "condo",
+      "units": "1",
+      "occupancy": "primary_residence",
+      "year_built": "2015",
+      "legal_description": "Unit 12, Sunset Towers Condominiums, as per Condominium Plan recorded in Book 1234, Page 56"
+    },
+    "title_info": {
+      "title_manner": "",
+      "estate_type": "fee_simple",
+      "source_of_down_payment": "Savings and Gift Funds"
+    }
+  },
+  "section_6_declarations": {
+    "outstanding_judgments": false,
+    "bankruptcy_past_7_years": false,
+    "foreclosure_past_7_years": false,
+    "lawsuit_party": false,
+    "loan_default": false,
+    "alimony_child_support": true,
+    "borrowed_down_payment": false,
+    "co_maker_endorser": false,
+    "us_citizen": false,
+    "permanent_resident": true,
+    "primary_residence": true,
+    "ownership_interest_past_3_years": false
+  },
+  "section_7_demographic": {
+    "ethnicity": "hispanic_latino",
+    "race": ["white"],
+    "sex": "female",
+    "collection_method": "face_to_face"
+  },
+  "section_8_loan_originator": {
+    "organization_name": "Pacific Coast Mortgage",
+    "organization_nmls": "789012",
+    "organization_address": "",
+    "originator_name": "",
+    "originator_nmls": "",
+    "originator_email": "",
+    "originator_phone": ""
+  },
+  "section_9_signatures": {
+    "borrower_signed": true,
+    "borrower_date": "2024-11-01",
+    "co_borrower_signed": false,
+    "co_borrower_date": ""
+  },
+  "transaction_details": {
+    "purchase_price": "300000.00",
+    "estimated_prepaid_items": "4500.00",
+    "estimated_closing_costs": "8500.00",
+    "upfront_mip": "5075.00",
+    "seller_concessions": "6000.00",
+    "cash_from_borrower": "17000.00",
+    "down_payment": "10000.00",
+    "down_payment_percentage": "3.33"
+  },
+  "proposed_housing_expense": {
+    "first_mortgage_pi": "1832.77",
+    "hazard_insurance": "125.00",
+    "real_estate_taxes": "312.50",
+    "mortgage_insurance": "241.33",
+    "hoa_dues": "350.00",
+    "total": "2861.60"
+  },
+  "calculated_ratios": {
+    "ltv": "96.67",
+    "dti_front": "42.9",
+    "dti_back": "48.6"
+  },
+  "validation": {
+    "all_sections_complete": true,
+    "ssn_format_valid": true,
+    "income_documented": true,
+    "signatures_present": true
+  }
+}

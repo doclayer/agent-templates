@@ -1,0 +1,337 @@
+{
+  "document_type": "portfolio_report",
+  "report_type": "quarterly_review",
+  "report_date": "2025-01-20",
+  "reporting_period": {
+    "start_date": "2024-10-01",
+    "end_date": "2024-12-31",
+    "period_type": "QTD"
+  },
+  "preliminary_valuation": true,
+  "valuation_notes": [
+    "Final valuations for private investments available 90 days after quarter-end",
+    "Approximately 45% of portfolio in Level 3 assets (fair value estimates)"
+  ],
+  "portfolio_info": {
+    "portfolio_name": "Alternative Investment Allocation",
+    "portfolio_id": "BAAM-PCE-2024-4521",
+    "manager_name": "Robert K. Chen, CFA, CAIA",
+    "investment_strategy": "Alternatives-Focused with Illiquidity Premium",
+    "inception_date": "2019-07-01",
+    "benchmark": "HFRI Fund Weighted Composite Index + 200 bps",
+    "base_currency": "USD"
+  },
+  "portfolio_value": {
+    "beginning_value": "$287,450,000",
+    "contributions": "$15,000,000",
+    "withdrawals": "$5,000,000",
+    "capital_calls": "$8,750,000",
+    "distributions_received": "$6,890,000",
+    "income": "$2,345,000",
+    "market_change": "-$12,456,000",
+    "ending_value": "$285,479,000",
+    "net_asset_value": "$187.45"
+  },
+  "performance_summary": {
+    "period_return": {
+      "gross_return": "-4.12%",
+      "net_return": "-4.58%",
+      "benchmark_return": "+1.85%",
+      "excess_return": "-6.43%"
+    },
+    "negative_quarter": true,
+    "annualized_returns": {
+      "one_year": "+5.67%",
+      "three_year": "+8.23%",
+      "five_year": "+9.45%",
+      "ten_year": "N/A",
+      "since_inception": "+10.12%"
+    },
+    "calendar_year_returns": [
+      {
+        "year": "2024",
+        "portfolio_return": "+5.67%",
+        "benchmark_return": "+8.45%",
+        "excess": "-2.78%"
+      },
+      {
+        "year": "2023",
+        "portfolio_return": "+12.34%",
+        "benchmark_return": "+10.23%",
+        "excess": "+2.11%"
+      },
+      {
+        "year": "2022",
+        "portfolio_return": "-8.90%",
+        "benchmark_return": "-4.56%",
+        "excess": "-4.34%"
+      },
+      {
+        "year": "2021",
+        "portfolio_return": "+18.45%",
+        "benchmark_return": "+10.12%",
+        "excess": "+8.33%"
+      },
+      {
+        "year": "2020",
+        "portfolio_return": "+2.34%",
+        "benchmark_return": "+5.67%",
+        "excess": "-3.33%"
+      }
+    ],
+    "j_curve_note": "Private equity and venture commitments still in investment period"
+  },
+  "risk_metrics": {
+    "volatility": {
+      "portfolio_std_dev": "14.56%",
+      "benchmark_std_dev": "8.23%",
+      "tracking_error": "9.78%"
+    },
+    "risk_adjusted_returns": {
+      "sharpe_ratio": "0.56",
+      "sortino_ratio": "0.72",
+      "information_ratio": "0.11",
+      "treynor_ratio": "0.078"
+    },
+    "downside_metrics": {
+      "max_drawdown": "-21.45%",
+      "max_drawdown_period": "Sep 2024 - Present",
+      "drawdown_ongoing": true,
+      "current_drawdown": "-15.67%",
+      "time_in_drawdown": "4 months",
+      "downside_deviation": "10.89%",
+      "beta": "1.45",
+      "var_95": "-6.78%",
+      "cvar": "-9.34%"
+    },
+    "correlation": {
+      "r_squared_sp500": "0.35",
+      "correlation_to_sp500": "0.59",
+      "correlation_to_bonds": "0.12",
+      "correlation_to_hfri": "0.78"
+    }
+  },
+  "asset_allocation": {
+    "by_asset_class": [
+      {
+        "asset_class": "Hedge Funds",
+        "market_value": "$71,369,750",
+        "percentage": "25.0%",
+        "target_allocation": "25.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "Private Equity",
+        "market_value": "$62,805,380",
+        "percentage": "22.0%",
+        "target_allocation": "20.0%",
+        "deviation_from_target": "+2.0%"
+      },
+      {
+        "asset_class": "Private Credit",
+        "market_value": "$42,822,180",
+        "percentage": "15.0%",
+        "target_allocation": "15.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "Real Assets",
+        "market_value": "$34,257,480",
+        "percentage": "12.0%",
+        "target_allocation": "15.0%",
+        "deviation_from_target": "-3.0%"
+      },
+      {
+        "asset_class": "Venture Capital",
+        "market_value": "$28,547,900",
+        "percentage": "10.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "+5.0%",
+        "guideline_exception": true
+      },
+      {
+        "asset_class": "Public Equities",
+        "market_value": "$22,838,320",
+        "percentage": "8.0%",
+        "target_allocation": "10.0%",
+        "deviation_from_target": "-2.0%"
+      },
+      {
+        "asset_class": "Fixed Income",
+        "market_value": "$14,273,950",
+        "percentage": "5.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "Cash & Equivalents",
+        "market_value": "$8,564,042",
+        "percentage": "3.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "-2.0%",
+        "guideline_exception": true
+      }
+    ],
+    "liquidity_profile": {
+      "daily_liquid": {
+        "value": "$45,676,640",
+        "percentage": "16.0%"
+      },
+      "monthly_quarterly_liquid": {
+        "value": "$57,095,800",
+        "percentage": "20.0%"
+      },
+      "annual_redemption": {
+        "value": "$42,822,180",
+        "percentage": "15.0%"
+      },
+      "locked_2_3_years": {
+        "value": "$71,369,750",
+        "percentage": "25.0%"
+      },
+      "locked_5_plus_years": {
+        "value": "$68,514,630",
+        "percentage": "24.0%"
+      },
+      "illiquidity_warning": "49% of portfolio in lockup periods > 2 years"
+    }
+  },
+  "private_investments": {
+    "commitments_summary": {
+      "total_committed": "$230,000,000",
+      "total_funded": "$159,250,000",
+      "unfunded_commitments": "$70,750,000",
+      "unfunded_to_nav_ratio": "24.8%"
+    },
+    "by_vintage_year": [
+      {"vintage": "2019", "committed": "$45,000,000", "funded": "$42,750,000", "unfunded": "$2,250,000", "nav": "$52,340,000"},
+      {"vintage": "2020", "committed": "$35,000,000", "funded": "$31,500,000", "unfunded": "$3,500,000", "nav": "$38,450,000"},
+      {"vintage": "2021", "committed": "$55,000,000", "funded": "$44,000,000", "unfunded": "$11,000,000", "nav": "$48,670,000"},
+      {"vintage": "2022", "committed": "$40,000,000", "funded": "$24,000,000", "unfunded": "$16,000,000", "nav": "$21,890,000"},
+      {"vintage": "2023", "committed": "$30,000,000", "funded": "$12,000,000", "unfunded": "$18,000,000", "nav": "$10,450,000"},
+      {"vintage": "2024", "committed": "$25,000,000", "funded": "$5,000,000", "unfunded": "$20,000,000", "nav": "$4,560,000"}
+    ],
+    "venture_capital_markdowns": {
+      "q3_nav": "$29,910,000",
+      "q4_change": "-$9,570,000",
+      "q4_nav": "$20,340,000",
+      "markdown_drivers": [
+        "Public market comparable compression",
+        "Down rounds in portfolio companies",
+        "Longer path to liquidity"
+      ]
+    }
+  },
+  "hedge_funds": {
+    "total_value": "$71,369,750",
+    "q4_return": "-3.12%",
+    "benchmark_return": "+1.28%",
+    "strategies": [
+      {"strategy": "Long/Short Equity", "value": "$21,410,925", "percentage": "30.0%", "q4_return": "-6.78%"},
+      {"strategy": "Event Driven", "value": "$14,273,950", "percentage": "20.0%", "q4_return": "-3.45%"},
+      {"strategy": "Credit", "value": "$10,705,463", "percentage": "15.0%", "q4_return": "+1.23%"},
+      {"strategy": "Macro", "value": "$10,705,463", "percentage": "15.0%", "q4_return": "-2.34%"},
+      {"strategy": "Multi-Strategy", "value": "$7,136,975", "percentage": "10.0%", "q4_return": "-1.12%"},
+      {"strategy": "Relative Value", "value": "$7,136,975", "percentage": "10.0%", "q4_return": "+0.45%"}
+    ]
+  },
+  "attribution_analysis": {
+    "total_excess_return": "-5.97%",
+    "allocation_effect": "-1.23%",
+    "selection_effect": "-4.12%",
+    "interaction_effect": "-0.62%",
+    "by_asset_class": [
+      {"asset_class": "Hedge Funds", "allocation_effect": "-0.34%", "selection_effect": "-1.56%", "total_effect": "-1.90%"},
+      {"asset_class": "Private Equity", "allocation_effect": "+0.12%", "selection_effect": "-0.89%", "total_effect": "-0.77%"},
+      {"asset_class": "Venture Capital", "allocation_effect": "-0.78%", "selection_effect": "-1.45%", "total_effect": "-2.23%"},
+      {"asset_class": "Private Credit", "allocation_effect": "+0.05%", "selection_effect": "+0.23%", "total_effect": "+0.28%"},
+      {"asset_class": "Real Assets", "allocation_effect": "-0.28%", "selection_effect": "-0.45%", "total_effect": "-0.73%"}
+    ],
+    "top_detractors": [
+      {"investment": "Andreessen Horowitz Growth", "contribution": "-1.60%"},
+      {"investment": "Blackstone Capital Partners", "contribution": "-0.86%"},
+      {"investment": "Apollo Investment Fund IX", "contribution": "-0.66%"},
+      {"investment": "Long/Short Equity (aggregate)", "contribution": "-0.52%"},
+      {"investment": "Sequoia Capital Fund XVIII", "contribution": "-0.41%"}
+    ],
+    "top_contributors": [
+      {"investment": "KKR Global Infrastructure", "contribution": "+0.31%"},
+      {"investment": "Private Credit Sleeve", "contribution": "+0.23%"},
+      {"investment": "Relative Value HFs", "contribution": "+0.08%"}
+    ]
+  },
+  "fees_expenses": {
+    "management_fee": "0.75%",
+    "performance_fee": "10% above 8% hurdle",
+    "total_expense_ratio": "2.45%",
+    "q4_fees": {
+      "base_management": "$536,523",
+      "underlying_fund_fees": "$1,245,890",
+      "performance_fee": "$0",
+      "custody_admin": "$45,000",
+      "legal_audit": "$12,500",
+      "other": "$8,950",
+      "total": "$1,848,863"
+    },
+    "performance_fee_note": "No performance fee - below 8% hurdle",
+    "high_water_mark": "$301,234,000"
+  },
+  "manager_commentary": {
+    "market_outlook": "Q4 2024 presented significant challenges. Rising interest rates and geopolitical tensions created headwinds. Venture capital experienced substantial markdowns as public comparables contracted.",
+    "portfolio_positioning": "Overweight to venture capital and growth-oriented hedge funds proved detrimental. Private equity also experienced negative marks as exit multiples compressed.",
+    "key_changes": "Reduced new venture commitments for 2025. Increased allocation to private credit. Initiated hedge fund redemption requests. Maintaining elevated cash reserves.",
+    "risk_assessment": "Key risks: venture markdowns, capital call timing mismatch, extended holding periods, rising rates impact on leverage."
+  },
+  "compliance_metrics": {
+    "guideline_status": "Exceptions Noted",
+    "exceptions": [
+      {
+        "guideline": "Venture Capital Allocation",
+        "current_value": "10.0%",
+        "limit": "7.5%",
+        "status": "EXCEPTION",
+        "action": "No new commitments; natural reduction expected"
+      },
+      {
+        "guideline": "Cash Minimum",
+        "current_value": "3.0%",
+        "limit": "5.0% minimum",
+        "status": "EXCEPTION",
+        "action": "Building reserves from Q1 distributions"
+      },
+      {
+        "guideline": "Illiquid Investments",
+        "current_value": "49.0%",
+        "limit": "50.0%",
+        "status": "At Limit"
+      },
+      {
+        "guideline": "Unfunded/NAV Ratio",
+        "current_value": "24.8%",
+        "limit": "25.0%",
+        "status": "At Limit"
+      }
+    ]
+  },
+  "esg_metrics": {
+    "esg_score": "68/100",
+    "environmental_score": "65/100",
+    "social_score": "70/100",
+    "governance_score": "69/100",
+    "carbon_footprint": "Not Applicable - Limited Data",
+    "exclusions_applied": [
+      "Controversial weapons manufacturers",
+      "Private prisons",
+      "Thermal coal producers (>25% revenue)"
+    ],
+    "esg_integration_note": "35% of private investments have completed ESG due diligence"
+  },
+  "validation": {
+    "performance_calculated": true,
+    "allocations_sum_to_100": true,
+    "benchmark_comparison_present": true,
+    "risk_metrics_complete": true,
+    "preliminary_valuation_noted": true,
+    "compliance_exceptions_documented": true
+  }
+}

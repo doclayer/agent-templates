@@ -1,0 +1,221 @@
+================================================================================
+                    TRI-MERGE CREDIT REPORT
+                  RESIDENTIAL MORTGAGE CREDIT REPORT
+================================================================================
+
+Report Information:
+Report Date: 09/28/2024
+Report Number: RMCR-2024-654321
+Report Type: Tri-Merge Credit Report
+Ordered By: Community First Mortgage
+
+================================================================================
+CONSUMER INFORMATION
+================================================================================
+
+Consumer: STEPHANIE ANN JOHNSON
+SSN: XXX-XX-8901
+Date of Birth: 07/22/1988
+
+Current Address:
+567 Riverside Boulevard, Apt 12C
+Chicago, IL 60601
+Reported: 08/2021 - Present
+
+Previous Addresses:
+- 234 Lincoln Park Way, Chicago, IL 60614 (03/2018 - 07/2021)
+- 891 College Street, Champaign, IL 61820 (08/2010 - 02/2018)
+
+Employment History:
+- Chicago Medical Center (Current - 01/2019)
+- University of Illinois Hospital (06/2014 - 12/2018)
+
+================================================================================
+CREDIT SCORES
+================================================================================
+
+Bureau          Score   Score Type        Key Factors
+-----------     -----   ---------------   ---------------------------------
+Equifax         678     FICO Score 5      1. High credit card utilization
+                                          2. Recent late payment
+                                          3. Short credit history on newer accounts
+                                          4. Number of accounts with balances
+
+Experian        685     FICO Score 2      1. Proportion of balances to limits
+                                          2. Recent delinquency
+                                          3. Too many accounts with balances
+                                          4. Length of time accounts open
+
+TransUnion      681     FICO Score 4      1. Amount owed on accounts
+                                          2. Recent late payment on accounts
+                                          3. Too few accounts with recent payment
+                                          4. Lack of recent installment info
+
+Representative Score for Underwriting: 681 (Middle Score)
+
+================================================================================
+CREDIT SUMMARY
+================================================================================
+
+                            Equifax     Experian    TransUnion
+-----------                 --------    --------    ----------
+Total Accounts              12          12          12
+Open Accounts               7           7           7
+Closed Accounts             5           5           5
+Derogatory Accounts         2           2           2
+Total Balance               $47,850     $47,850     $47,850
+Total Monthly Payment       $1,425      $1,425      $1,425
+Total Credit Limit          $42,000     $42,000     $42,000
+Credit Utilization          38%         38%         38%
+Oldest Account              10 years    10 years    10 years
+Average Account Age         4.2 years   4.2 years   4.2 years
+
+================================================================================
+TRADELINES
+================================================================================
+
+1. CAPITAL ONE - QUICKSILVER
+   Account #: XXXX-3456
+   Account Type: Revolving (Credit Card)
+   Status: Open - 30 Days Late (as of 07/2024)
+   Responsibility: Individual
+   Date Opened: 06/2020
+   Credit Limit: $12,000
+   Current Balance: $8,500
+   Monthly Payment: $250
+   Payment History: 1x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Was 30 days past due
+
+2. CHASE BANK - SAPPHIRE
+   Account #: XXXX-7890
+   Account Type: Revolving (Credit Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 09/2019
+   Credit Limit: $18,000
+   Current Balance: $5,200
+   Monthly Payment: $175
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+3. DISCOVER IT
+   Account #: XXXX-2345
+   Account Type: Revolving (Credit Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 03/2018
+   Credit Limit: $8,000
+   Current Balance: $2,300
+   Monthly Payment: $75
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+4. HONDA FINANCIAL SERVICES
+   Account #: XXXX-5678
+   Account Type: Installment (Auto Loan)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 11/2022
+   Original Amount: $28,000
+   Current Balance: $19,850
+   Monthly Payment: $525
+   Months Remaining: 42
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+5. GREAT LAKES - STUDENT LOAN
+   Account #: XXXX-9012
+   Account Type: Installment (Student Loan)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 09/2014
+   Original Amount: $65,000
+   Current Balance: $32,000
+   Monthly Payment: $400
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+6. AMERICAN EXPRESS - BLUE CASH
+   Account #: XXXX-4567
+   Account Type: Revolving (Charge Card)
+   Status: Open - Current
+   Responsibility: Individual
+   Date Opened: 01/2021
+   Credit Limit: $4,000
+   Current Balance: $0
+   Monthly Payment: $0
+   Payment History: 0x30, 0x60, 0x90, 0x120
+   Reporting: EQ, EX, TU
+   Remarks: Pays as agreed
+
+================================================================================
+PUBLIC RECORDS
+================================================================================
+
+Bankruptcies: NONE
+Foreclosures: NONE
+Tax Liens: NONE
+Judgments: NONE
+
+================================================================================
+COLLECTIONS
+================================================================================
+
+1. MIDLAND CREDIT MANAGEMENT
+   Original Creditor: Verizon Wireless
+   Account #: XXXX-1234
+   Date Opened: 02/2022
+   Balance: $450.00
+   Status: OPEN
+   Is Medical: NO
+   Remarks: Disputed by consumer
+
+================================================================================
+INQUIRIES (Last 24 Months)
+================================================================================
+
+Hard Inquiries:
+Date          Creditor                    Type
+----------    ------------------------    -----------------
+09/15/2024    Community First Mortgage    Mortgage
+09/10/2024    Community First Mortgage    Mortgage
+08/01/2024    Chase Bank                  Credit Card
+05/15/2024    Capital One                 Credit Card
+11/20/2022    Honda Financial             Auto
+
+Inquiry Count - Last 6 Months: 4
+Inquiry Count - Last 12 Months: 4
+
+================================================================================
+LIABILITIES FOR UNDERWRITING
+================================================================================
+
+Total Revolving Payment:        $500.00
+Total Installment Payment:      $925.00
+Total Mortgage Payment:         $0.00
+Total Monthly Liabilities:      $1,425.00
+
+Collections to be Paid:         $450.00
+Judgments to be Paid:           $0.00
+
+================================================================================
+UNDERWRITING FLAGS
+================================================================================
+
+Disputed Accounts: YES
+Disputed Count: 1 (Collection account in dispute)
+Authorized User Accounts: 0
+Recent Derogatory: YES (30-day late within 12 months)
+Fraud Alert: NO
+Credit Freeze: NO
+Active Military: NO
+Identity Verification: PASSED
+
+================================================================================
+                        END OF CREDIT REPORT
+================================================================================

@@ -1,0 +1,293 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Payroll Variance Report",
+  "description": "Payroll Variance Report: Highlight >10% month-over-month changes in payroll CSV.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company"
+    },
+    "month": {
+      "type": "string",
+      "description": "Month"
+    },
+    "previous_month": {
+      "type": "string",
+      "description": "Previous month"
+    },
+    "total_payroll": {
+      "type": "string",
+      "description": "Total "
+    },
+    "previous_payroll": {
+      "type": "string",
+      "description": "Previous payroll"
+    },
+    "employee_count": {
+      "type": "string",
+      "description": "Employee count"
+    },
+    "previous_employee_count": {
+      "type": "string",
+      "description": "Previous employee count"
+    },
+    "average_salary": {
+      "type": "string",
+      "description": "Average salary"
+    },
+    "previous_average_salary": {
+      "type": "string",
+      "description": "Previous average salary"
+    },
+    "variance_amount": {
+      "type": "string",
+      "description": "Variance amount"
+    },
+    "variance_percentage": {
+      "type": "string",
+      "description": "Variance percentage"
+    },
+    "variance_severity": {
+      "type": "string",
+      "description": "Variance severity"
+    },
+    "new_hires": {
+      "type": "string",
+      "description": "New hires"
+    },
+    "terminations": {
+      "type": "string",
+      "description": "Terminations"
+    },
+    "salary_increases": {
+      "type": "string",
+      "description": "Salary increases"
+    },
+    "promotion_adjustments": {
+      "type": "string",
+      "description": "Promotion adjustments"
+    },
+    "overtime_change": {
+      "type": "string",
+      "description": "Overtime change"
+    },
+    "pay_type_breakdown": {
+      "type": "object",
+      "properties": {
+        "regular_wages": {
+          "type": "object",
+          "properties": {
+            "current": {
+              "type": "string",
+              "description": "Current"
+            },
+            "previous": {
+              "type": "string",
+              "description": "Previous"
+            },
+            "variance": {
+              "type": "string",
+              "description": "Variance"
+            },
+            "variance_pct": {
+              "type": "string",
+              "description": "Variance pct"
+            }
+          },
+          "description": "Regular wages"
+        },
+        "overtime": {
+          "type": "object",
+          "properties": {
+            "current": {
+              "type": "string",
+              "description": "Current"
+            },
+            "previous": {
+              "type": "string",
+              "description": "Previous"
+            },
+            "variance": {
+              "type": "string",
+              "description": "Variance"
+            },
+            "variance_pct": {
+              "type": "string",
+              "description": "Variance pct"
+            }
+          },
+          "description": "Overtime"
+        },
+        "bonuses": {
+          "type": "object",
+          "properties": {
+            "current": {
+              "type": "string",
+              "description": "Current"
+            },
+            "previous": {
+              "type": "string",
+              "description": "Previous"
+            },
+            "variance": {
+              "type": "string",
+              "description": "Variance"
+            },
+            "variance_pct": {
+              "type": "string",
+              "description": "Variance pct"
+            }
+          },
+          "description": "Bonuses"
+        },
+        "commissions": {
+          "type": "object",
+          "properties": {
+            "current": {
+              "type": "string",
+              "description": "Current"
+            },
+            "previous": {
+              "type": "string",
+              "description": "Previous"
+            },
+            "variance": {
+              "type": "string",
+              "description": "Variance"
+            },
+            "variance_pct": {
+              "type": "string",
+              "description": "Variance pct"
+            }
+          },
+          "description": "Commissions"
+        }
+      },
+      "description": "Pay type breakdown"
+    },
+    "variance_drivers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Variance drivers"
+    },
+    "departments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Departments"
+    },
+    "department_details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name"
+          },
+          "current": {
+            "type": "string",
+            "description": "Current"
+          },
+          "previous": {
+            "type": "string",
+            "description": "Previous"
+          },
+          "variance": {
+            "type": "string",
+            "description": "Variance"
+          },
+          "variance_pct": {
+            "type": "string",
+            "description": "Variance pct"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status"
+          },
+          "headcount_current": {
+            "type": "integer",
+            "description": "Headcount current"
+          },
+          "headcount_previous": {
+            "type": "integer",
+            "description": "Headcount previous"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Reason"
+          }
+        }
+      },
+      "description": "Department details"
+    },
+    "engineering_current": {
+      "type": "string",
+      "description": "Engineering current"
+    },
+    "engineering_previous": {
+      "type": "string",
+      "description": "Engineering previous"
+    },
+    "engineering_variance": {
+      "type": "string",
+      "description": "Engineering variance"
+    },
+    "engineering_reason": {
+      "type": "string",
+      "description": "Engineering reason"
+    },
+    "sales_current": {
+      "type": "string",
+      "description": "Sales current"
+    },
+    "sales_previous": {
+      "type": "string",
+      "description": "Sales previous"
+    },
+    "sales_variance": {
+      "type": "string",
+      "description": "Sales variance"
+    },
+    "sales_reason": {
+      "type": "string",
+      "description": "Sales reason"
+    },
+    "flagged_variances": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Flagged variances"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "analysis_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Analysis date"
+    },
+    "prepared_by": {
+      "type": "string",
+      "description": "Prepared by"
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "Approved by"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

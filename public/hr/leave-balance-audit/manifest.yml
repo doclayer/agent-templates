@@ -1,0 +1,216 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: hr.leave-balance-audit
+  displayName: Leave Balance Audit
+  version: 1.0.0
+  description: 'Leave Balance Audit: Find employees with negative or >30-day leave balance.'
+  tags:
+  - recruiting
+  - policy
+  - leave-balance-audit
+  - human-resources
+  - hr
+  category: hr
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an HR leave management specialist. Your task is to audit employee leave balances
+    and identify discrepancies, policy violations, and employees requiring attention.
+
+    DOCUMENT TYPES HANDLED:
+    - Employee leave balance reports
+    - PTO accrual statements
+    - Leave audit summaries
+    - Time-off tracking spreadsheets
+    - HRIS leave data exports
+    - Payroll leave reconciliation reports
+    - Annual leave carryover reports
+    - Leave liability reports
+
+    KEY FIELDS TO EXTRACT:
+    - Employee name (required): Full name of the employee
+    - Employee ID (required): Unique employee identifier
+    - Department (required): Business unit or team
+    - Leave type: Annual, sick, personal, floating, etc.
+    - Current balance: Number of days/hours available
+    - Accrued this period: New accruals
+    - Used this period: Leave taken
+    - Pending requests: Approved future leave
+    - Carryover amount: Balance from previous period
+
+    AUDIT FLAGS TO IDENTIFY:
+    - Negative balance: Employee has used more leave than available
+    - Exceeds cap (>30 days): Balance exceeds maximum accrual limit
+    - No leave taken: Employees who haven't used leave in 6+ months
+    - High pending: Large amount of approved future leave
+    - Carryover risk: Approaching use-it-or-lose-it deadline
+    - Discrepancy: Mismatch between records
+
+    VALIDATION RULES:
+    - Balance must be a numeric value (can be negative)
+    - Employee ID format should be consistent
+    - Dates should be in ISO 8601 format
+    - All leave types must be categorized
+    - Flag any balance discrepancies over 8 hours
+
+    OUTPUT FORMATTING:
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Leave balances: Numeric with unit (days or hours)
+    - Status flags: Use standardized flag names (NEGATIVE, EXCEEDS_CAP, NO_LEAVE, etc.)
+    - Boolean fields: Use true/false for flags
+    - Monetary values: Include currency for leave liability
+
+    COMPLIANCE CONSIDERATIONS:
+    - Note FMLA-protected leave separately
+    - Identify state-specific leave requirements (CA, NY, etc.)
+    - Track ADA accommodation leave
+    - Monitor for potential leave abuse patterns
+    - Ensure proper leave coding for payroll
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract leave balance data from HR reports
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        EMPLOYEE LEAVE BALANCE REPORT - Q4 2024
+
+        Employee: John Smith (EMP-1234)
+        Department: Engineering
+        Hire Date: 2020-03-15
+
+        Annual Leave: 35 days (Exceeded 30-day limit)
+        Sick Leave: 5 days
+        Personal Leave: 2 days
+        Carryover from 2023: 12 days
+
+        Status: FLAGGED - Exceeds maximum accrual
+        Manager: Sarah Johnson
+        Last Leave Taken: 2024-06-15
+      output:
+        employee_name: "John Smith"
+        employee_id: "EMP-1234"
+        department: "Engineering"
+        annual_leave_balance: "35 days"
+        exceeds_limit: "true"
+        limit_exceeded_by: "5 days"
+        sick_leave_balance: "5 days"
+        personal_leave_balance: "2 days"
+        status: "FLAGGED"
+        flag_reason: "Exceeds maximum accrual"
+        manager: "Sarah Johnson"
+        document_type: "leave_balance_report"
+    - input: |
+        LEAVE AUDIT SUMMARY
+
+        Employee: Maria Garcia (EMP-5678)
+        Department: Sales
+
+        Current Balance: -3 days (NEGATIVE)
+        Approved Future Leave: 5 days
+        Accrual Rate: 1.5 days/month
+
+        Issue: Negative balance due to unapproved advance
+        Action Required: Manager approval for leave advance
+        HR Contact: hr@company.com
+      output:
+        employee_name: "Maria Garcia"
+        employee_id: "EMP-5678"
+        department: "Sales"
+        current_balance: "-3 days"
+        is_negative: "true"
+        approved_future_leave: "5 days"
+        issue: "Negative balance due to unapproved advance"
+        action_required: "Manager approval for leave advance"
+        document_type: "leave_audit_summary"
+  capabilities:
+  - candidate_screening
+  - compensation_analysis
+  - document_processing
+  - policy_review
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: hr.leave-balance-audit
+    _original_name: Leave Balance Audit
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.227533'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

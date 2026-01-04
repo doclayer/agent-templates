@@ -1,0 +1,1 @@
+Example showing extraction of Form W-9 for business entities with EIN verification and foreign account certifications. Handles various entity types and validates tax information accuracy.

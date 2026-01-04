@@ -1,0 +1,239 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HR Policy Summary Output Schema",
+  "description": "Structured output schema for HR policy document summarization",
+  "type": "object",
+  "required": [
+    "policy_name",
+    "document_type"
+  ],
+  "properties": {
+    "policy_name": {
+      "type": "string",
+      "description": "Official name of the HR policy"
+    },
+    "section": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Section or chapter number in the handbook"
+    },
+    "policy_number": {
+      "type": "string",
+      "description": "Policy reference number if available"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when policy took effect (ISO 8601)"
+    },
+    "last_updated": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "Date of most recent revision (ISO 8601)"
+    },
+    "version": {
+      "type": "string",
+      "description": "Policy version number"
+    },
+    "purpose": {
+      "type": "string",
+      "description": "Brief description of why this policy exists"
+    },
+    "scope": {
+      "type": "string",
+      "description": "Who and what the policy covers"
+    },
+    "eligibility": {
+      "type": "string",
+      "description": "Criteria for who can use/access this policy"
+    },
+    "key_provisions": {
+      "type": "array",
+      "description": "Main rules and requirements",
+      "items": {
+        "type": "string"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Steps to follow for compliance or requests",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step": {
+            "type": "number",
+            "description": "Step"
+          },
+          "action": {
+            "type": "string",
+            "description": "Action"
+          },
+          "responsible_party": {
+            "type": "string",
+            "description": "Responsible party"
+          }
+        }
+      }
+    },
+    "approval_process": {
+      "type": "string",
+      "description": "How to request approval if applicable"
+    },
+    "time_limits": {
+      "type": "object",
+      "description": "Important deadlines and time periods",
+      "properties": {
+        "notice_required": {
+          "type": "string",
+          "description": "Notice required"
+        },
+        "processing_time": {
+          "type": "string",
+          "description": "Processing time"
+        },
+        "duration_limits": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Duration limits"
+        }
+      }
+    },
+    "benefits_details": {
+      "type": "object",
+      "description": "Specific benefit amounts or allocations",
+      "properties": {
+        "paid_leave_days": {
+          "type": "number",
+          "description": "Paid leave days"
+        },
+        "coverage_percentage": {
+          "type": "string",
+          "description": "Coverage percentage"
+        },
+        "monetary_allowance": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Monetary allowance"
+        }
+      }
+    },
+    "accrual_schedule": {
+      "type": "object",
+      "description": "PTO or benefit accrual schedule by tenure",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "reporting_channels": {
+      "type": "array",
+      "description": "Available channels for reporting issues",
+      "items": {
+        "type": "object",
+        "properties": {
+          "option": {
+            "type": "string",
+            "description": "Option"
+          },
+          "contact": {
+            "type": "string",
+            "description": "Contact"
+          },
+          "email": {
+            "type": "string",
+            "description": "Email"
+          },
+          "phone": {
+            "type": "string",
+            "description": "Phone"
+          },
+          "web": {
+            "type": "string",
+            "description": "Web"
+          },
+          "use_case": {
+            "type": "string",
+            "description": "Use case"
+          }
+        }
+      }
+    },
+    "training_requirements": {
+      "type": "object",
+      "description": "Required training for policy compliance",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "disciplinary_actions": {
+      "type": "array",
+      "description": "Possible disciplinary actions for violations",
+      "items": {
+        "type": "string"
+      }
+    },
+    "compliance_requirements": {
+      "type": "array",
+      "description": "Regulatory compliance (FMLA, ADA, etc.)",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "description": "Special circumstances or exemptions",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_policies": {
+      "type": "array",
+      "description": "Cross-references to other policies",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contact_info": {
+      "type": "object",
+      "description": "Where to get more information",
+      "properties": {
+        "department": {
+          "type": "string",
+          "description": "Department"
+        },
+        "email": {
+          "type": "string",
+          "description": "Email"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      }
+    },
+    "geographic_scope": {
+      "type": "string",
+      "description": "Where this policy applies (US, specific states, global)"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "hr_policy",
+        "employee_handbook",
+        "benefits_guide",
+        "code_of_conduct",
+        "compliance_policy"
+      ],
+      "description": "Type of policy document"
+    }
+  },
+  "additionalProperties": false
+}

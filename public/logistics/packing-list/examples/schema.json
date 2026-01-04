@@ -1,0 +1,489 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Packing List Extraction Schema",
+  "description": "JSON Schema for Packing List document extraction output for shipping and customs documentation",
+  "type": "object",
+  "required": [
+    "document_type",
+    "packing_list_number"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "packing_list",
+      "description": "Document type identifier"
+    },
+    "packing_list_number": {
+      "type": "string",
+      "description": "Packing list document number"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date in ISO 8601 format"
+    },
+    "seller": {
+      "type": "object",
+      "description": "Seller/Shipper details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Seller/Shipper name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact person"
+        }
+      }
+    },
+    "buyer": {
+      "type": "object",
+      "description": "Buyer/Consignee details",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Buyer/Consignee name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Full address"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country"
+        },
+        "contact": {
+          "type": "string",
+          "description": "Contact person"
+        }
+      }
+    },
+    "references": {
+      "type": "object",
+      "description": "Reference numbers",
+      "properties": {
+        "invoice_number": {
+          "type": "string",
+          "description": "Related commercial invoice number"
+        },
+        "invoice_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Invoice date"
+        },
+        "po_number": {
+          "type": "string",
+          "description": "Purchase order number"
+        },
+        "so_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Sales order number"
+        },
+        "bl_awb_number": {
+          "type": "string",
+          "description": "B/L or AWB number"
+        },
+        "container_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Container number(s)"
+        }
+      }
+    },
+    "shipping_marks": {
+      "type": "object",
+      "description": "Shipping marks information",
+      "properties": {
+        "main_marks": {
+          "type": "string",
+          "description": "Primary shipping marks"
+        },
+        "case_marks": {
+          "type": "string",
+          "description": "Case/Carton marking format"
+        },
+        "destination_marks": {
+          "type": "string",
+          "description": "Destination marks"
+        },
+        "handling_marks": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Handling instructions marks"
+        }
+      }
+    },
+    "packages": {
+      "type": "array",
+      "description": "Package details",
+      "items": {
+        "type": "object",
+        "properties": {
+          "package_number": {
+            "type": "string",
+            "description": "Carton/Case number (e.g., 1/50)"
+          },
+          "package_type": {
+            "type": "string",
+            "description": "Carton/Pallet/Crate/Drum/Bundle"
+          },
+          "marks": {
+            "type": "string",
+            "description": "Individual package marks"
+          },
+          "contents": {
+            "type": "array",
+            "description": "Contents of the package",
+            "items": {
+              "type": "object",
+              "properties": {
+                "item_number": {
+                  "type": "string",
+                  "description": "SKU/Part number"
+                },
+                "description": {
+                  "type": "string",
+                  "description": "Item description"
+                },
+                "quantity": {
+                  "type": "integer",
+                  "description": "Quantity in this package"
+                },
+                "unit": {
+                  "type": "string",
+                  "description": "Unit (PCS/KG/M/SET/etc.)"
+                }
+              }
+            }
+          },
+          "net_weight": {
+            "type": "number",
+            "description": "Net weight"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Gross weight"
+          },
+          "weight_unit": {
+            "type": "string",
+            "enum": [
+              "KG",
+              "LBS"
+            ],
+            "description": "Weight unit"
+          },
+          "dimensions": {
+            "type": "object",
+            "properties": {
+              "length": {
+                "type": "number",
+                "description": "Length"
+              },
+              "width": {
+                "type": "number",
+                "description": "Width"
+              },
+              "height": {
+                "type": "number",
+                "description": "Height"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "CM",
+                  "IN"
+                ],
+                "description": "Dimension unit"
+              }
+            },
+            "description": "Dimensions"
+          },
+          "volume": {
+            "type": "number",
+            "description": "Cubic measurement"
+          },
+          "volume_unit": {
+            "type": "string",
+            "enum": [
+              "CBM",
+              "CFT"
+            ],
+            "description": "Volume unit"
+          }
+        }
+      }
+    },
+    "item_summary": {
+      "type": "array",
+      "description": "Summary of all items across packages",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item_number": {
+            "type": "string",
+            "description": "SKU/Part number"
+          },
+          "description": {
+            "type": "string",
+            "description": "Item description"
+          },
+          "total_quantity": {
+            "type": "integer",
+            "description": "Total quantity across all packages"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit of measure"
+          },
+          "country_of_origin": {
+            "type": "string",
+            "description": "Country of origin code"
+          },
+          "hs_code": {
+            "type": "string",
+            "description": "HS code if shown"
+          }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "description": "Shipment totals",
+      "properties": {
+        "total_packages": {
+          "type": "integer",
+          "description": "Total number of packages"
+        },
+        "package_breakdown": {
+          "type": "object",
+          "properties": {
+            "cartons": {
+              "type": "integer",
+              "description": "Number of cartons"
+            },
+            "pallets": {
+              "type": "integer",
+              "description": "Number of pallets"
+            },
+            "crates": {
+              "type": "integer",
+              "description": "Number of crates"
+            },
+            "other": {
+              "type": "integer",
+              "description": "Other package types"
+            }
+          },
+          "description": "Package breakdown"
+        },
+        "total_net_weight": {
+          "type": "number",
+          "description": "Total net weight"
+        },
+        "total_gross_weight": {
+          "type": "number",
+          "description": "Total gross weight"
+        },
+        "weight_unit": {
+          "type": "string",
+          "enum": [
+            "KG",
+            "LBS"
+          ],
+          "description": "Weight unit"
+        },
+        "total_volume": {
+          "type": "number",
+          "description": "Total cubic volume"
+        },
+        "volume_unit": {
+          "type": "string",
+          "enum": [
+            "CBM",
+            "CFT"
+          ],
+          "description": "Volume unit"
+        },
+        "total_items": {
+          "type": "integer",
+          "description": "Total item count"
+        }
+      }
+    },
+    "container_info": {
+      "type": "array",
+      "description": "Container information",
+      "items": {
+        "type": "object",
+        "properties": {
+          "container_number": {
+            "type": "string",
+            "description": "Container ID"
+          },
+          "container_type": {
+            "type": "string",
+            "description": "Container type (20GP/40HC/etc.)"
+          },
+          "seal_number": {
+            "type": "string",
+            "description": "Seal number"
+          },
+          "packages_in_container": {
+            "type": "integer",
+            "description": "Number of packages"
+          },
+          "gross_weight": {
+            "type": "number",
+            "description": "Container gross weight"
+          },
+          "volume_utilized": {
+            "type": "number",
+            "description": "Volume used"
+          }
+        }
+      }
+    },
+    "pallet_info": {
+      "type": "array",
+      "description": "Pallet information",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pallet_number": {
+            "type": "string",
+            "description": "Pallet ID/Number"
+          },
+          "pallet_type": {
+            "type": "string",
+            "description": "Standard/Euro/etc."
+          },
+          "packages_on_pallet": {
+            "type": "integer",
+            "description": "Cartons per pallet"
+          },
+          "pallet_gross_weight": {
+            "type": "number",
+            "description": "Total pallet weight"
+          },
+          "pallet_dimensions": {
+            "type": "object",
+            "properties": {
+              "length": {
+                "type": "number",
+                "description": "Length"
+              },
+              "width": {
+                "type": "number",
+                "description": "Width"
+              },
+              "height": {
+                "type": "number",
+                "description": "Height including goods"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "CM",
+                  "IN"
+                ],
+                "description": "Unit"
+              }
+            },
+            "description": "Pallet dimensions"
+          }
+        }
+      }
+    },
+    "special_packing": {
+      "type": "object",
+      "description": "Special packing information",
+      "properties": {
+        "fragile_items": {
+          "type": "boolean",
+          "description": "Fragile items"
+        },
+        "hazardous_goods": {
+          "type": "boolean",
+          "description": "Hazardous goods"
+        },
+        "temperature_controlled": {
+          "type": "boolean",
+          "description": "Temperature controlled"
+        },
+        "special_handling_notes": {
+          "type": "string",
+          "description": "Special instructions"
+        }
+      }
+    },
+    "weight_certificate": {
+      "type": "object",
+      "description": "Weight certificate information",
+      "properties": {
+        "certified": {
+          "type": "boolean",
+          "description": "Certified"
+        },
+        "certification_body": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Certifying organization"
+        },
+        "certificate_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Certificate number"
+        },
+        "weighing_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Weighing date"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation flags",
+      "properties": {
+        "weights_sum_correctly": {
+          "type": "boolean",
+          "description": "Weights sum correctly"
+        },
+        "package_numbers_sequential": {
+          "type": "boolean",
+          "description": "Package numbers sequential"
+        },
+        "items_match_invoice": {
+          "type": "boolean",
+          "description": "Items match invoice"
+        },
+        "all_packages_listed": {
+          "type": "boolean",
+          "description": "All packages listed"
+        }
+      }
+    }
+  }
+}

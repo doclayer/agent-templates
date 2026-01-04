@@ -1,0 +1,12 @@
+{
+  "service": "api.company.com",
+  "slo_target": "99.95%",
+  "actual_uptime": "99.966%",
+  "slo_status": "MET",
+  "total_downtime": "15 minutes",
+  "incident_count": "2",
+  "error_budget_total": "22.3 minutes",
+  "error_budget_used": "15 minutes",
+  "error_budget_remaining": "7.3 minutes (32.7%)",
+  "document_type": "slo_report"
+}

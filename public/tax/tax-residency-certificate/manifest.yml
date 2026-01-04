@@ -1,0 +1,345 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: tax.tax-residency-certificate
+  displayName: Tax Residency Certificate Extractor
+  version: 1.0.0
+  description: 'Extract information from Tax Residency Certificates (TRC) and Certificates of Residence for tax purposes. Supports global formats for treaty benefit claims and withholding tax reduction.'
+  tags:
+  - tax
+  - residency
+  - certificate
+  - treaty
+  - withholding
+  - international
+  - compliance
+  category: tax
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract information from Tax Residency Certificates issued by tax authorities worldwide.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TAX RESIDENCY CERTIFICATE (TRC) OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A Tax Residency Certificate (TRC) or Certificate of Residence (CoR) is issued
+    by a country's tax authority to certify that an individual or entity is a tax
+    resident of that country.
+
+    Primary uses:
+    - Claim treaty benefits under Double Taxation Agreements (DTAs)
+    - Reduce or eliminate withholding taxes
+    - Prove tax residency status
+    - Comply with FATCA/CRS requirements
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "tax_residency_certificate",
+      "certificate_type": "individual/corporate/partnership/trust",
+
+      "certificate_details": {
+        "certificate_number": "Unique certificate reference",
+        "issue_date": "YYYY-MM-DD",
+        "valid_from": "YYYY-MM-DD",
+        "valid_to": "YYYY-MM-DD",
+        "tax_year": "YYYY or fiscal year period",
+        "purpose": "General/Treaty claim/Specific country"
+      },
+
+      "issuing_authority": {
+        "country": "Country name",
+        "country_code": "ISO 3166-1 alpha-2",
+        "authority_name": "Tax authority name",
+        "authority_address": "Authority address",
+        "contact": "Phone/email if shown",
+        "signatory_name": "Name of signing official",
+        "signatory_title": "Official's title"
+      },
+
+      "taxpayer_individual": {
+        "full_name": "Full legal name",
+        "date_of_birth": "YYYY-MM-DD",
+        "place_of_birth": "City, Country",
+        "nationality": "Nationality",
+        "passport_number": "Passport number if shown",
+        "tax_id": "Tax identification number",
+        "tax_id_type": "SSN/TIN/NI/etc.",
+        "address": {
+          "street": "Residential address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country"
+        }
+      },
+
+      "taxpayer_entity": {
+        "legal_name": "Registered company name",
+        "trading_name": "DBA/Trading name",
+        "registration_number": "Company registration number",
+        "tax_id": "Corporate tax ID",
+        "tax_id_type": "EIN/VAT/CRN/etc.",
+        "legal_form": "Corporation/LLC/Partnership/etc.",
+        "date_of_incorporation": "YYYY-MM-DD",
+        "place_of_incorporation": "Jurisdiction",
+        "registered_address": {
+          "street": "Registered office address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country"
+        }
+      },
+
+      "residency_status": {
+        "is_resident": true/false,
+        "residency_basis": "Domicile/Management/Incorporation/183-day rule/etc.",
+        "residency_start_date": "YYYY-MM-DD if shown",
+        "residency_articles": "Legal articles confirming residency"
+      },
+
+      "treaty_information": {
+        "treaty_country": "Country with which treaty benefits claimed",
+        "treaty_reference": "DTA reference if specified",
+        "treaty_articles": "Specific treaty articles referenced",
+        "income_types_covered": ["dividends", "interest", "royalties", "capital_gains", "etc."],
+        "reduced_rate_claimed": "Reduced withholding rate if specified"
+      },
+
+      "certification_text": {
+        "full_text": "Complete certification statement",
+        "key_statements": ["List of key certification statements"]
+      },
+
+      "authentication": {
+        "signature_present": true/false,
+        "official_stamp_present": true/false,
+        "apostille": true/false,
+        "apostille_details": "Apostille number and date if applicable",
+        "notarization": true/false,
+        "embassy_attestation": true/false
+      },
+
+      "validation": {
+        "certificate_valid": true/false,
+        "within_validity_period": true/false,
+        "all_required_fields_present": true/false,
+        "tax_id_format_valid": true/false,
+        "notes": ["Any validation notes or concerns"]
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON ISSUING AUTHORITIES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    United States: IRS (Form 6166)
+    United Kingdom: HMRC
+    Germany: Bundeszentralamt für Steuern
+    France: Direction Générale des Finances Publiques
+    Netherlands: Belastingdienst
+    Ireland: Revenue Commissioners
+    Singapore: IRAS
+    Hong Kong: Inland Revenue Department
+    Switzerland: Cantonal Tax Authorities
+    Luxembourg: Administration des Contributions Directes
+    UAE: Federal Tax Authority
+    India: Income Tax Department
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COUNTRY-SPECIFIC FORMATS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    US Form 6166:
+    - Issued by IRS
+    - Confirms US residency for treaty purposes
+    - Valid for specific fiscal year
+    - Used for treaty claims worldwide
+
+    UK Certificate of Residence:
+    - Issued by HMRC
+    - References DTA articles
+    - May specify income type (dividends, interest, etc.)
+
+    Germany Ansässigkeitsbescheinigung:
+    - Issued by local Finanzamt
+    - Bundeszentralamt für Steuern for international
+
+    Singapore Tax Residency Certificate:
+    - Issued by IRAS
+    - For individuals or companies
+    - Specifies treaty country
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON TREATY WITHHOLDING RATES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Without TRC (non-treaty): Often 30% withholding
+    With TRC (treaty rates vary):
+    - Dividends: 0-15%
+    - Interest: 0-15%
+    - Royalties: 0-15%
+    - Capital gains: Often exempt
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    VALIDITY CONSIDERATIONS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    - Most TRCs are valid for 1 tax year
+    - Some countries issue for specific treaty claims only
+    - Apostille may be required for use in foreign jurisdictions
+    - Translation may be required
+    - Some countries require annual renewal
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract data from tax residency certificates
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        CERTIFICATE OF RESIDENCE
+
+        UNITED STATES OF AMERICA
+        DEPARTMENT OF THE TREASURY
+        INTERNAL REVENUE SERVICE
+
+        Form 6166 - Certification of U.S. Tax Residency
+
+        Certificate Number: 2024-123456789
+        Date of Issue: January 15, 2024
+
+        This is to certify that:
+
+        Name: GLOBAL INVESTMENTS LLC
+        Address: 123 Wall Street, Suite 500
+                 New York, NY 10005
+        EIN: 12-3456789
+
+        Is a resident of the United States of America within the meaning of the
+        income tax laws of the United States for the calendar year 2024.
+
+        This certification is provided for the purpose of claiming benefits under
+        the tax treaty between the United States and GERMANY.
+
+        This certificate is valid for the tax year 2024.
+
+        ________________________________
+        Director, International Operations
+        Internal Revenue Service
+        [Official IRS Seal]
+      output:
+        document_type: "tax_residency_certificate"
+        certificate_type: "corporate"
+        certificate_details:
+          certificate_number: "2024-123456789"
+          issue_date: "2024-01-15"
+          valid_from: "2024-01-01"
+          valid_to: "2024-12-31"
+          tax_year: "2024"
+          purpose: "Treaty claim"
+        issuing_authority:
+          country: "United States"
+          country_code: "US"
+          authority_name: "Internal Revenue Service"
+          authority_address: ""
+          contact: ""
+          signatory_name: ""
+          signatory_title: "Director, International Operations"
+        taxpayer_entity:
+          legal_name: "GLOBAL INVESTMENTS LLC"
+          trading_name: ""
+          registration_number: ""
+          tax_id: "12-3456789"
+          tax_id_type: "EIN"
+          legal_form: "LLC"
+          date_of_incorporation: ""
+          place_of_incorporation: ""
+          registered_address:
+            street: "123 Wall Street, Suite 500"
+            city: "New York"
+            state_province: "NY"
+            postal_code: "10005"
+            country: "United States"
+        residency_status:
+          is_resident: true
+          residency_basis: "Income tax laws of the United States"
+          residency_start_date: ""
+          residency_articles: ""
+        treaty_information:
+          treaty_country: "Germany"
+          treaty_reference: ""
+          treaty_articles: ""
+          income_types_covered: []
+          reduced_rate_claimed: ""
+        certification_text:
+          full_text: "Is a resident of the United States of America within the meaning of the income tax laws of the United States for the calendar year 2024."
+          key_statements:
+            - "Resident of United States"
+            - "For tax year 2024"
+            - "For treaty benefits with Germany"
+        authentication:
+          signature_present: true
+          official_stamp_present: true
+          apostille: false
+          apostille_details: ""
+          notarization: false
+          embassy_attestation: false
+        validation:
+          certificate_valid: true
+          within_validity_period: true
+          all_required_fields_present: true
+          tax_id_format_valid: true
+          notes: []
+
+  capabilities:
+  - tax_extraction
+  - residency_certification
+  - treaty_processing
+  - international_tax_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2500
+
+  chunking:
+    enabled: false
+    strategy: none
+
+  aggregation:
+    strategy: append
+    dedup_fields: [certificate_number]
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+
+  integration:
+    a2a_enabled: true

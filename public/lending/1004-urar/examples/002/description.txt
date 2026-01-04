@@ -1,0 +1,1 @@
+Refinance appraisal report for single borrower refinancing existing mortgage. Demonstrates extraction of reappraisal values and property information for loan modification scenarios.

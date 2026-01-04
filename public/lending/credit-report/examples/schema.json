@@ -1,0 +1,623 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Credit Report Extraction",
+  "description": "Schema for extracted tri-merge credit report data for mortgage underwriting",
+  "type": "object",
+  "required": [
+    "document_type",
+    "consumer_info",
+    "credit_scores"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "credit_report",
+      "description": "Document type"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "report_type": {
+      "type": "string",
+      "enum": [
+        "tri_merge",
+        "single_bureau"
+      ],
+      "description": "Report type"
+    },
+    "report_number": {
+      "type": "string",
+      "description": "Report number"
+    },
+    "consumer_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Aliases"
+        },
+        "ssn": {
+          "type": "string",
+          "description": "Ssn"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth"
+        },
+        "current_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "reported_date": {
+              "type": "string",
+              "description": "Reported date"
+            }
+          },
+          "description": "Current address"
+        },
+        "previous_addresses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "address": {
+                "type": "string",
+                "description": "Address"
+              },
+              "dates": {
+                "type": "string",
+                "description": "Dates"
+              }
+            }
+          },
+          "description": "Previous addresses"
+        },
+        "employers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name"
+              },
+              "dates": {
+                "type": "string",
+                "description": "Dates"
+              }
+            }
+          },
+          "description": "Employers"
+        }
+      },
+      "description": "Consumer info"
+    },
+    "credit_scores": {
+      "type": "object",
+      "properties": {
+        "equifax": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Score"
+            },
+            "score_type": {
+              "type": "string",
+              "description": "Score type"
+            },
+            "model": {
+              "type": "string",
+              "description": "Model"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Equifax"
+        },
+        "experian": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Score"
+            },
+            "score_type": {
+              "type": "string",
+              "description": "Score type"
+            },
+            "model": {
+              "type": "string",
+              "description": "Model"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Experian"
+        },
+        "transunion": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": [
+                "string",
+                "number"
+              ],
+              "description": "Score"
+            },
+            "score_type": {
+              "type": "string",
+              "description": "Score type"
+            },
+            "model": {
+              "type": "string",
+              "description": "Model"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Factors"
+            }
+          },
+          "description": "Transunion"
+        },
+        "representative_score": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Representative score"
+        }
+      },
+      "description": "Credit scores"
+    },
+    "credit_summary": {
+      "type": "object",
+      "properties": {
+        "total_accounts": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Total "
+        },
+        "open_accounts": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Open accounts"
+        },
+        "closed_accounts": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Closed accounts"
+        },
+        "derogatory_accounts": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Derogatory accounts"
+        },
+        "total_balance": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_monthly_payments": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_credit_limit": {
+          "type": "string",
+          "description": "Total "
+        },
+        "credit_utilization": {
+          "type": "string",
+          "description": "Credit utilization"
+        },
+        "oldest_account_age": {
+          "type": "string",
+          "description": "Oldest account age"
+        },
+        "average_account_age": {
+          "type": "string",
+          "description": "Average account age"
+        }
+      },
+      "description": "Credit summary"
+    },
+    "tradelines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "creditor": {
+            "type": "string",
+            "description": "Creditor"
+          },
+          "account_number": {
+            "type": "string",
+            "description": "Account number"
+          },
+          "account_type": {
+            "type": "string",
+            "description": "Account type"
+          },
+          "account_status": {
+            "type": "string",
+            "description": "Account status"
+          },
+          "responsibility": {
+            "type": "string",
+            "description": "Responsibility"
+          },
+          "date_opened": {
+            "type": "string",
+            "description": "Date opened"
+          },
+          "high_credit": {
+            "type": "string",
+            "description": "High credit"
+          },
+          "current_balance": {
+            "type": "string",
+            "description": "Current balance"
+          },
+          "monthly_payment": {
+            "type": "string",
+            "description": "Monthly payment"
+          },
+          "payment_history": {
+            "type": "object",
+            "properties": {
+              "late_30": {
+                "type": [
+                  "string",
+                  "number"
+                ],
+                "description": "Late 30"
+              },
+              "late_60": {
+                "type": [
+                  "string",
+                  "number"
+                ],
+                "description": "Late 60"
+              },
+              "late_90": {
+                "type": [
+                  "string",
+                  "number"
+                ],
+                "description": "Late 90"
+              },
+              "late_120_plus": {
+                "type": [
+                  "string",
+                  "number"
+                ],
+                "description": "Late 120 plus"
+              }
+            },
+            "description": "Payment history"
+          },
+          "bureaus_reporting": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Bureaus reporting"
+          },
+          "remarks": {
+            "type": "string",
+            "description": "Remarks"
+          }
+        }
+      },
+      "description": "Tradelines"
+    },
+    "mortgage_tradelines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "creditor": {
+            "type": "string",
+            "description": "Creditor"
+          },
+          "original_lender": {
+            "type": "string",
+            "description": "Original lender"
+          },
+          "account_type": {
+            "type": "string",
+            "description": "Account type"
+          },
+          "property_address": {
+            "type": "string",
+            "description": "Property address"
+          },
+          "original_amount": {
+            "type": "string",
+            "description": "Original amount"
+          },
+          "current_balance": {
+            "type": "string",
+            "description": "Current balance"
+          },
+          "monthly_payment": {
+            "type": "string",
+            "description": "Monthly payment"
+          },
+          "payment_status": {
+            "type": "string",
+            "description": "Payment status"
+          },
+          "date_opened": {
+            "type": "string",
+            "description": "Date opened"
+          },
+          "loan_type": {
+            "type": "string",
+            "description": "Loan type"
+          }
+        }
+      },
+      "description": "Mortgage tradelines"
+    },
+    "public_records": {
+      "type": "object",
+      "properties": {
+        "bankruptcies": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Bankruptcies"
+        },
+        "foreclosures": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Foreclosures"
+        },
+        "tax_liens": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Tax liens"
+        },
+        "judgments": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Judgments"
+        }
+      },
+      "description": "Public records"
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "collection_agency": {
+            "type": "string",
+            "description": "Collection agency"
+          },
+          "original_creditor": {
+            "type": "string",
+            "description": "Original creditor"
+          },
+          "date_opened": {
+            "type": "string",
+            "description": "Date opened"
+          },
+          "balance": {
+            "type": "string",
+            "description": "Balance"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status"
+          },
+          "is_medical": {
+            "type": "boolean",
+            "description": "Whether "
+          }
+        }
+      },
+      "description": "Collections"
+    },
+    "inquiries": {
+      "type": "object",
+      "properties": {
+        "hard_inquiries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "creditor": {
+                "type": "string",
+                "description": "Creditor"
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "Date"
+              },
+              "type": {
+                "type": "string",
+                "description": "Type"
+              }
+            }
+          },
+          "description": "Hard inquiries"
+        },
+        "inquiry_count_last_6_months": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Inquiry count last 6 months"
+        },
+        "inquiry_count_last_12_months": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Inquiry count last 12 months"
+        }
+      },
+      "description": "Inquiries"
+    },
+    "liabilities_for_underwriting": {
+      "type": "object",
+      "properties": {
+        "total_revolving_payment": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_installment_payment": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_mortgage_payment": {
+          "type": "string",
+          "description": "Total "
+        },
+        "total_monthly_liabilities": {
+          "type": "string",
+          "description": "Total "
+        },
+        "collections_to_be_paid": {
+          "type": "string",
+          "description": "Collections to be paid"
+        },
+        "judgments_to_be_paid": {
+          "type": "string",
+          "description": "Judgments to be paid"
+        }
+      },
+      "description": "Liabilities for underwriting"
+    },
+    "underwriting_flags": {
+      "type": "object",
+      "properties": {
+        "disputed_accounts": {
+          "type": "boolean",
+          "description": "Disputed accounts"
+        },
+        "disputed_count": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Disputed count"
+        },
+        "authorized_user_accounts": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Authorized user accounts"
+        },
+        "recent_derogatory": {
+          "type": "boolean",
+          "description": "Recent derogatory"
+        },
+        "fraud_alert": {
+          "type": "boolean",
+          "description": "Fraud alert"
+        },
+        "credit_freeze": {
+          "type": "boolean",
+          "description": "Credit freeze"
+        },
+        "active_military": {
+          "type": "boolean",
+          "description": "Active military"
+        },
+        "identity_verification_needed": {
+          "type": "boolean",
+          "description": "Identity verification needed"
+        }
+      },
+      "description": "Underwriting flags"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "all_bureaus_reporting": {
+          "type": "boolean",
+          "description": "All bureaus reporting"
+        },
+        "ssn_variations": {
+          "type": "boolean",
+          "description": "Ssn variations"
+        },
+        "address_consistent": {
+          "type": "boolean",
+          "description": "Address consistent"
+        },
+        "scores_available": {
+          "type": "boolean",
+          "description": "Scores available"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

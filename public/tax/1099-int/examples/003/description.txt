@@ -1,0 +1,1 @@
+Edge case: Form 1099-INT for foreign bank account with FATCA reporting, tax-exempt interest from private activity bonds subject to AMT, and backup withholding due to missing TIN. Tests extraction of foreign account indicators, AMT interest, and withholding scenarios.

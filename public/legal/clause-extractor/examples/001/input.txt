@@ -1,0 +1,25 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into as of January 15, 2024 (the "Effective Date"), by and between Pinnacle Consulting Group, Inc., a Delaware corporation ("Provider"), and Meridian Healthcare Systems, LLC, a California limited liability company ("Client").
+
+ARTICLE 5 - CONFIDENTIALITY
+
+5.1 Definition of Confidential Information. "Confidential Information" means any non-public information disclosed by one party (the "Disclosing Party") to the other party (the "Receiving Party"), whether orally, in writing, or by inspection of tangible objects, that is designated as confidential or that reasonably should be understood to be confidential given the nature of the information and circumstances of disclosure. Confidential Information includes, without limitation, business plans, financial data, customer lists, technical specifications, software code, algorithms, trade secrets, and personally identifiable information.
+
+5.2 Obligations. The Receiving Party agrees to: (a) hold the Confidential Information in strict confidence using at least the same degree of care it uses to protect its own confidential information, but in no event less than reasonable care; (b) not disclose Confidential Information to any third party without the prior written consent of the Disclosing Party, except to employees, contractors, and advisors who have a need to know and are bound by confidentiality obligations at least as protective as those contained herein; (c) use the Confidential Information solely for the purpose of performing its obligations or exercising its rights under this Agreement; and (d) promptly notify the Disclosing Party of any unauthorized disclosure or use of Confidential Information.
+
+5.3 Exceptions. The obligations in Section 5.2 shall not apply to information that: (a) is or becomes publicly available through no fault of the Receiving Party; (b) was rightfully in the Receiving Party's possession prior to disclosure; (c) is rightfully obtained from a third party without restriction; or (d) is independently developed by the Receiving Party without use of or reference to the Confidential Information.
+
+5.4 Required Disclosure. If the Receiving Party is required by law, regulation, or court order to disclose Confidential Information, it shall provide the Disclosing Party with prompt written notice to enable the Disclosing Party to seek a protective order or other appropriate remedy.
+
+5.5 Duration. The obligations under this Article 5 shall survive termination or expiration of this Agreement for a period of five (5) years; provided, however, that obligations with respect to trade secrets shall continue for so long as such information remains a trade secret under applicable law.
+
+ARTICLE 8 - INDEMNIFICATION
+
+8.1 Indemnification by Provider. Provider shall indemnify, defend, and hold harmless Client and its officers, directors, employees, agents, successors, and assigns (collectively, "Client Indemnitees") from and against any and all claims, demands, actions, suits, proceedings, losses, damages, liabilities, costs, and expenses (including reasonable attorneys' fees and court costs) (collectively, "Losses") arising out of or relating to: (a) any breach of Provider's representations, warranties, or obligations under this Agreement; (b) any negligent or wrongful act or omission of Provider or its personnel in connection with the performance of the Services; (c) any claim that the Services or any deliverable infringes or misappropriates any third party's intellectual property rights; or (d) any violation of applicable law by Provider in connection with this Agreement.
+
+8.2 Indemnification by Client. Client shall indemnify, defend, and hold harmless Provider and its officers, directors, employees, agents, successors, and assigns (collectively, "Provider Indemnitees") from and against any and all Losses arising out of or relating to: (a) any breach of Client's representations, warranties, or obligations under this Agreement; (b) any negligent or wrongful act or omission of Client or its personnel; (c) any claim arising from Client's use of the Services in violation of this Agreement or applicable law; or (d) any materials, data, or content provided by Client that infringes any third party's rights.
+
+8.3 Indemnification Procedures. The indemnified party shall: (a) provide prompt written notice of any claim for which indemnification is sought; (b) grant the indemnifying party sole control of the defense and settlement of such claim; and (c) provide reasonable cooperation and assistance in the defense. The indemnifying party shall not settle any claim in a manner that imposes any obligation or liability on the indemnified party without the indemnified party's prior written consent.
+
+8.4 Exclusive Remedy. The indemnification provisions of this Article 8 constitute the exclusive remedy of the parties for any third-party claims arising out of or related to this Agreement.

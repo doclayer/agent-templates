@@ -1,0 +1,383 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.closing-disclosure
+  displayName: Closing Disclosure (TRID) Extractor
+  version: 1.0.0
+  description: 'Extract loan closing information from CFPB Closing Disclosure form. Captures final loan terms, closing costs, cash to close, and summaries of transactions for TRID compliance.'
+  tags:
+  - lending
+  - mortgage
+  - closing-disclosure
+  - trid
+  - cfpb
+  - settlement
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract all information from Closing Disclosure (CD) form.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CLOSING DISCLOSURE OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The Closing Disclosure is a 5-page form required by TRID (TILA-RESPA
+    Integrated Disclosure) rule. It must be provided at least 3 business days
+    before closing.
+
+    Key sections:
+    - Page 1: Loan Terms, Projected Payments, Costs at Closing
+    - Page 2: Loan Costs (Origination, Services)
+    - Page 3: Other Costs, Calculating Cash to Close
+    - Page 4: Loan Disclosures, Contact Information
+    - Page 5: Loan Calculations, Other Disclosures
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "closing_disclosure",
+      "form_date": "YYYY-MM-DD",
+      "closing_date": "YYYY-MM-DD",
+      "disbursement_date": "YYYY-MM-DD",
+
+      "transaction_info": {
+        "transaction_type": "purchase/refinance/construction",
+        "product": "Fixed Rate/Adjustable Rate",
+        "loan_type": "conventional/fha/va/usda",
+        "loan_id": "Loan ID number",
+        "mic": "Mortgage insurance case number"
+      },
+
+      "parties": {
+        "borrower": {
+          "name": "Borrower name(s)",
+          "address": "Borrower address"
+        },
+        "seller": {
+          "name": "Seller name(s)",
+          "address": "Seller address"
+        },
+        "lender": {
+          "name": "Lender name",
+          "nmls": "NMLS ID",
+          "address": "Lender address"
+        }
+      },
+
+      "property": {
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "sale_price": "Sale price"
+      },
+
+      "loan_terms": {
+        "loan_amount": "Loan amount",
+        "interest_rate": "Interest rate",
+        "monthly_pi": "Monthly principal & interest",
+        "prepayment_penalty": true/false,
+        "prepayment_penalty_amount": "Max penalty amount",
+        "balloon_payment": true/false,
+        "balloon_amount": "Balloon amount"
+      },
+
+      "projected_payments": {
+        "year_1_5": {
+          "principal_interest": "P&I payment",
+          "mortgage_insurance": "MI payment",
+          "escrow": "Escrow payment",
+          "total_monthly": "Total payment"
+        },
+        "year_6_onwards": {
+          "principal_interest": "P&I payment",
+          "mortgage_insurance": "MI payment",
+          "escrow": "Escrow payment",
+          "total_monthly": "Total payment"
+        },
+        "escrow_includes": {
+          "property_taxes": true/false,
+          "homeowners_insurance": true/false,
+          "flood_insurance": true/false,
+          "other": "Other escrowed items"
+        }
+      },
+
+      "costs_at_closing": {
+        "closing_costs": "Total closing costs",
+        "cash_to_close": "Cash to close"
+      },
+
+      "loan_costs_section_a": {
+        "origination_charges": {
+          "origination_fee": "Origination fee",
+          "points": "Discount points",
+          "points_percent": "Points percentage",
+          "application_fee": "Application fee",
+          "underwriting_fee": "Underwriting fee",
+          "other_origination": "Other origination charges",
+          "total": "Total origination"
+        }
+      },
+
+      "loan_costs_section_b": {
+        "services_borrower_did_not_shop": {
+          "appraisal_fee": "Appraisal fee",
+          "credit_report": "Credit report fee",
+          "flood_determination": "Flood determination",
+          "flood_monitoring": "Flood monitoring",
+          "tax_monitoring": "Tax monitoring",
+          "tax_status_research": "Tax status research",
+          "other": "Other fees",
+          "total": "Total Section B"
+        }
+      },
+
+      "loan_costs_section_c": {
+        "services_borrower_did_shop": {
+          "pest_inspection": "Pest inspection",
+          "survey": "Survey",
+          "title_search": "Title search",
+          "title_insurance_lender": "Lender's title insurance",
+          "settlement_agent": "Settlement/closing fee",
+          "other": "Other fees",
+          "total": "Total Section C"
+        }
+      },
+
+      "total_loan_costs": "Total loan costs (A + B + C)",
+
+      "other_costs_section_e": {
+        "taxes_government_fees": {
+          "recording_fees": "Recording fees",
+          "transfer_taxes": "Transfer taxes",
+          "total": "Total taxes and fees"
+        }
+      },
+
+      "other_costs_section_f": {
+        "prepaids": {
+          "homeowners_insurance_premium": "Insurance premium",
+          "insurance_months": "Months prepaid",
+          "mortgage_insurance_premium": "MI premium",
+          "prepaid_interest": "Prepaid interest",
+          "prepaid_interest_per_day": "Per diem",
+          "prepaid_interest_days": "Number of days",
+          "property_taxes": "Property taxes",
+          "total": "Total prepaids"
+        }
+      },
+
+      "other_costs_section_g": {
+        "initial_escrow": {
+          "homeowners_insurance": "Insurance escrow",
+          "insurance_months_escrow": "Months",
+          "mortgage_insurance": "MI escrow",
+          "mi_months_escrow": "Months",
+          "property_taxes": "Tax escrow",
+          "tax_months_escrow": "Months",
+          "aggregate_adjustment": "Aggregate adjustment",
+          "total": "Total initial escrow"
+        }
+      },
+
+      "other_costs_section_h": {
+        "other": {
+          "items": [
+            {
+              "description": "Description",
+              "amount": "Amount",
+              "paid_to": "Paid to"
+            }
+          ],
+          "total": "Total other costs"
+        }
+      },
+
+      "total_other_costs": "Total other costs (E + F + G + H)",
+      "total_closing_costs": "Total closing costs",
+
+      "lender_credits": "Lender credits",
+      "closing_costs_less_credits": "Closing costs after credits",
+
+      "calculating_cash_to_close": {
+        "total_closing_costs": "Total closing costs",
+        "closing_costs_paid_before_closing": "Already paid",
+        "closing_costs_financed": "Financed amount",
+        "down_payment_funds": "Down payment",
+        "deposit": "Earnest money deposit",
+        "funds_for_borrower": "Funds to borrower",
+        "seller_credits": "Seller credits",
+        "adjustments_and_other_credits": "Other adjustments",
+        "cash_to_close": "Final cash to close"
+      },
+
+      "summaries_of_transactions": {
+        "borrower_transaction": {
+          "sale_price": "Sale price of property",
+          "sale_price_adjustments": "Adjustments",
+          "closing_costs_paid_at_closing": "Closing costs",
+          "total_due_from_borrower": "Total due from borrower",
+          "adjustments_paid_already": "Already paid",
+          "loan_amount": "Loan amount",
+          "existing_loan_assumed": "Assumed loan",
+          "deposit": "Deposit",
+          "total_paid_by_others": "Total paid by/for borrower",
+          "cash_to_close_from_borrower": "Cash to close"
+        },
+        "seller_transaction": {
+          "sale_price": "Sale price",
+          "seller_credits": "Seller credits",
+          "total_due_to_seller": "Total due to seller",
+          "payoffs": "Payoffs of first/second mortgages",
+          "seller_closing_costs": "Seller closing costs",
+          "total_due_from_seller": "Total due from seller",
+          "cash_to_seller": "Cash to seller"
+        }
+      },
+
+      "loan_disclosures": {
+        "assumption": "allowed/not_allowed",
+        "demand_feature": true/false,
+        "late_payment_grace_period": "Days",
+        "late_payment_fee": "Fee amount or percentage",
+        "negative_amortization": true/false,
+        "partial_payments": "allowed/applied/rejected",
+        "escrow_account": true/false,
+        "escrow_monthly": "Monthly escrow amount"
+      },
+
+      "apr": "Annual Percentage Rate",
+      "total_interest_percent": "Total Interest Percentage (TIP)",
+      "total_of_payments": "Total of all payments",
+      "finance_charge": "Total finance charge",
+      "amount_financed": "Amount financed",
+
+      "contact_information": {
+        "lender": {
+          "name": "Lender name",
+          "address": "Address",
+          "nmls": "NMLS ID",
+          "contact_name": "Contact name",
+          "contact_nmls": "Contact NMLS",
+          "email": "Email",
+          "phone": "Phone"
+        },
+        "mortgage_broker": {
+          "name": "Broker name",
+          "address": "Address",
+          "nmls": "NMLS ID",
+          "contact_name": "Contact name",
+          "contact_nmls": "Contact NMLS"
+        },
+        "real_estate_broker_buyer": {
+          "name": "Buyer's agent",
+          "license": "License number"
+        },
+        "real_estate_broker_seller": {
+          "name": "Seller's agent",
+          "license": "License number"
+        },
+        "settlement_agent": {
+          "name": "Settlement agent",
+          "address": "Address",
+          "license": "License number"
+        }
+      },
+
+      "signatures": {
+        "borrower_signed": true/false,
+        "borrower_date": "YYYY-MM-DD",
+        "co_borrower_signed": true/false,
+        "co_borrower_date": "YYYY-MM-DD",
+        "seller_signed": true/false,
+        "seller_date": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "cd_le_comparison_complete": true/false,
+        "tolerances_met": true/false,
+        "dates_valid": true/false,
+        "calculations_correct": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TRID TOLERANCE RULES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Zero Tolerance (cannot increase):
+    - Fees paid to lender or mortgage broker
+    - Transfer taxes
+
+    10% Tolerance (aggregate increase ≤ 10%):
+    - Recording fees
+    - Third-party services borrower cannot shop for
+    - Third-party services borrower can shop for (if lender's list used)
+
+    No Tolerance (can increase):
+    - Prepaid interest
+    - Property insurance
+    - Services borrower shopped for (if not from lender's list)
+
+  tools:
+  - name: langextract_tool
+    description: Extract data from Closing Disclosure forms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - closing_disclosure_processing
+  - trid_compliance
+  - settlement_analysis
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

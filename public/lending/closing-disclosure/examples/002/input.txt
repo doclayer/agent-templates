@@ -1,0 +1,201 @@
+================================================================================
+                           CLOSING DISCLOSURE
+================================================================================
+This form is a statement of final loan terms and closing costs. Compare this
+document with your Loan Estimate.
+
+Closing Information                    Transaction Information
+--------------------------------------------------------------------------------
+Date Issued: 11/01/2024               Borrower: Emily Rose Chen
+Closing Date: 11/08/2024                         892 Apartment Way, Unit 4B
+Disbursement Date: 11/08/2024                    Seattle, WA 98101
+Settlement Agent: Puget Sound Title
+File #: PST-2024-456123
+Property: 2847 Lakewood Drive          Seller: N/A (Refinance)
+          Bellevue, WA 98004
+          Appraised Value: $825,000
+
+                                       Lender: Northwest Mortgage Bank
+                                               NMLS ID: 789012
+                                               1200 Lake Union Way
+                                               Seattle, WA 98109
+
+================================================================================
+LOAN TERMS
+================================================================================
+
+Loan Amount                             $580,000.00
+Interest Rate                           5.875%
+Monthly Principal & Interest            $3,432.64
+                                        See Projected Payments below for your
+                                        Estimated Total Monthly Payment
+
+Prepayment Penalty                      [ ] YES  [X] NO
+Balloon Payment                         [ ] YES  [X] NO
+
+================================================================================
+PROJECTED PAYMENTS
+================================================================================
+
+                                Years 1-30
+--------------------------------------------------------------------------------
+Principal & Interest            $3,432.64
+Mortgage Insurance              $0.00
+Estimated Escrow                $856.25
+  Property Taxes                ($631.25)
+  Homeowners Insurance          ($225.00)
+--------------------------------------------------------------------------------
+Estimated Total Monthly Payment $4,288.89
+
+Estimated Taxes, Insurance & Assessments: $856.25/month
+
+This estimate includes:
+[X] Property Taxes [X] Homeowners Insurance [ ] Other: _______________
+
+================================================================================
+COSTS AT CLOSING
+================================================================================
+
+Closing Costs                           $11,234.00
+  Includes $5,680.00 in Loan Costs
+           $8,054.00 in Other Costs
+           ($2,500.00) in Lender Credits
+
+Cash to Close                           $8,456.00
+  (Amount from Borrower)
+
+================================================================================
+LOAN COSTS
+================================================================================
+
+A. Origination Charges                                           $3,480.00
+   01 0.25% of Loan Amount (Points)                  $1,450.00
+   02 Application Fee                                $450.00
+   03 Underwriting Fee                               $995.00
+   04 Processing Fee                                 $585.00
+
+B. Services Borrower Did Not Shop For                            $1,350.00
+   01 Appraisal Fee                     to Cascade Appraisals    $650.00
+   02 Credit Report                     to Credco                $65.00
+   03 Flood Determination               to CoreLogic             $20.00
+   04 Tax Monitoring Fee                to CoreLogic             $75.00
+   05 Title - Lender's Title Insurance  to Puget Sound Title     $540.00
+
+C. Services Borrower Did Shop For                                $850.00
+   01 Title - Owner's Title Insurance   to Puget Sound Title     $425.00
+   02 Title - Settlement Agent Fee      to Puget Sound Title     $275.00
+   03 Title - Notary Fee                to Mobile Notary NW      $150.00
+
+D. TOTAL LOAN COSTS (A + B + C)                                  $5,680.00
+
+================================================================================
+OTHER COSTS
+================================================================================
+
+E. Taxes and Other Government Fees                               $285.00
+   01 Recording Fees            Deed: $0.00  Mortgage: $185.00   $185.00
+   02 Transfer Taxes                                             $100.00
+
+F. Prepaids                                                      $4,569.00
+   01 Homeowners Insurance Premium (12 mo.) to Safeco            $2,700.00
+   02 Prepaid Interest ($93.54/day for 8 days)                   $748.32
+   03 Property Taxes (2 mo.)                                     $1,120.68
+
+G. Initial Escrow Payment at Closing                             $3,200.00
+   01 Homeowners Insurance ($225.00/mo. for 4 mo.)               $900.00
+   02 Property Taxes ($631.25/mo. for 3 mo.)                     $1,893.75
+   03 Aggregate Adjustment                                       $406.25
+
+H. Other                                                         $0.00
+
+I. TOTAL OTHER COSTS (E + F + G + H)                             $8,054.00
+
+J. TOTAL CLOSING COSTS (D + I)                                   $13,734.00
+   Lender Credits                                                ($2,500.00)
+--------------------------------------------------------------------------------
+   Closing Costs Subtotal                                        $11,234.00
+
+================================================================================
+PAYOFFS AND PAYMENTS
+================================================================================
+
+Payoff to Current Lender (First Mortgage):
+  Bank of America Mortgage             Loan #: XXXX5678          $572,778.00
+
+================================================================================
+CALCULATING CASH TO CLOSE
+================================================================================
+
+Total Closing Costs (J)                                          $11,234.00
+Closing Costs Financed                                           $0.00
+Payoff of First Mortgage                                         $572,778.00
+Payoff of Second Mortgage                                        $0.00
+--------------------------------------------------------------------------------
+Total Payoffs and Payments                                       $572,778.00
+
+Loan Amount                                                      $580,000.00
+Existing Loan(s) Assumed                                         $0.00
+--------------------------------------------------------------------------------
+Cash to Close (From Borrower)                                    $8,456.00
+
+================================================================================
+LOAN DISCLOSURES
+================================================================================
+
+Assumption: If you sell or transfer this property to another person, your
+lender [X] will not allow, under certain conditions, this person to assume
+this loan on the original terms. [ ] will allow
+
+Demand Feature: Your loan [ ] has [X] does not have a demand feature
+
+Late Payment: If your payment is more than 15 days late, you will be charged
+a late fee of 4% of the monthly principal and interest payment.
+
+Negative Amortization: Under your loan terms, you [ ] are [X] are not
+scheduled to make monthly payments that do not pay all of the interest due.
+
+Partial Payments: Your lender [X] may accept, [ ] may not accept payments
+that are less than the full amount due and apply them to your loan.
+
+Escrow Account: [X] Yes, your loan will have an escrow account
+Monthly Amount: $856.25
+
+================================================================================
+LOAN CALCULATIONS
+================================================================================
+
+Total of Payments: $1,235,750.40
+Finance Charge: $658,528.40
+Amount Financed: $577,222.00
+Annual Percentage Rate (APR): 5.981%
+Total Interest Percentage (TIP): 113.21%
+
+================================================================================
+CONTACT INFORMATION
+================================================================================
+
+Lender: Northwest Mortgage Bank
+NMLS ID: 789012
+Address: 1200 Lake Union Way, Seattle, WA 98109
+Contact: David Park
+Phone: (206) 555-2345
+Email: dpark@nwmortgagebank.com
+
+Settlement Agent: Puget Sound Title
+License #: WA-T-78901
+Address: 500 First Avenue, Seattle, WA 98104
+Contact: Michelle Wong
+Phone: (206) 555-6789
+Email: mwong@pugetsoundtitle.com
+
+================================================================================
+CONFIRM RECEIPT
+================================================================================
+
+By signing, you are only confirming that you have received this form.
+You are not required to accept this loan.
+
+Borrower Signature: _________________________ Date: __________
+                    Emily Rose Chen
+
+================================================================================

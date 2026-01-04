@@ -1,0 +1,281 @@
+{
+  "document_type": "sla",
+  "sla_title": "Managed IT Services Service Level Agreement",
+  "effective_date": "2025-03-01",
+  "version": null,
+  "related_agreement": "Managed Services Agreement dated February 15, 2025",
+
+  "service_description": {
+    "services_covered": [
+      "Help Desk Support Services",
+      "Network Infrastructure Management",
+      "Server Administration",
+      "Security Monitoring and Response",
+      "Backup and Recovery Services",
+      "Cloud Infrastructure (Azure/AWS)"
+    ],
+    "services_excluded": [
+      "End-user training",
+      "Hardware procurement",
+      "Third-party software licensing",
+      "Physical security",
+      "Facilities management",
+      "Test and development environments"
+    ],
+    "environments": [
+      "Production"
+    ]
+  },
+
+  "availability_sla": {
+    "target_uptime": "99.95% (infrastructure) / 99.99% (healthcare applications)",
+    "measurement_period": "Monthly",
+    "calculation_method": "Actual uptime minutes / Total minutes in month",
+    "downtime_definition": null,
+    "planned_maintenance": {
+      "excluded": true,
+      "notification_hours": 120,
+      "maintenance_window": "Sundays 2:00 AM - 6:00 AM Eastern Time",
+      "maximum_per_month": "8 hours cumulative",
+      "max_per_occurrence": "4 hours",
+      "emergency_notice": "Minimum 2 hours when possible"
+    },
+    "availability_tiers": [
+      {
+        "tier": "Core Infrastructure",
+        "target": "99.95%",
+        "services": ["Servers", "Network", "Storage"],
+        "measurement": "24x7x365 monitoring"
+      },
+      {
+        "tier": "Healthcare Application Hosting",
+        "target": "99.99%",
+        "services": ["HIPAA-critical systems"],
+        "measurement": "Application-level health checks every 60 seconds"
+      }
+    ]
+  },
+
+  "performance_sla": [],
+
+  "support_sla": {
+    "support_hours": "Monday-Friday 7:00 AM - 7:00 PM Eastern (Standard); On-call for Priority 1 after hours",
+    "support_channels": [
+      "Email (helpdesk@techmanage.example.com)",
+      "Phone (1-800-555-0199)"
+    ],
+    "severity_levels": [
+      {
+        "level": "Priority 1 - Emergency",
+        "definition": "System-wide outage affecting patient care; no workaround",
+        "response_time": "15 minutes",
+        "update_frequency": null,
+        "resolution_target": "2 hours",
+        "escalation_trigger": "Immediate to Service Delivery Manager",
+        "examples": ["EMR system down", "Network outage"]
+      },
+      {
+        "level": "Priority 2 - Urgent",
+        "definition": "Critical system degraded; significant user impact; workaround exists",
+        "response_time": "30 minutes during business hours",
+        "update_frequency": null,
+        "resolution_target": "4 hours",
+        "escalation_trigger": "After 2 hours to Team Lead",
+        "examples": ["Slow EMR performance", "Email server issues"]
+      },
+      {
+        "level": "Priority 3 - Standard",
+        "definition": "Single user or small group affected; business continues normally",
+        "response_time": "2 hours during business hours",
+        "update_frequency": null,
+        "resolution_target": "8 business hours",
+        "escalation_trigger": "Standard queue management",
+        "examples": ["Password reset", "Printer issue", "Software installation"]
+      },
+      {
+        "level": "Priority 4 - Scheduled",
+        "definition": "Planned work, enhancement requests, or non-urgent inquiries",
+        "response_time": "1 business day",
+        "update_frequency": null,
+        "resolution_target": "Per scheduled date",
+        "escalation_trigger": "N/A",
+        "examples": ["New user setup", "Move requests"]
+      }
+    ],
+    "escalation_path": [
+      {
+        "level": "Level 1",
+        "contact": "Help Desk Supervisor",
+        "timeframe": "30 min P1, 2 hr P2"
+      },
+      {
+        "level": "Level 2",
+        "contact": "Service Delivery Manager",
+        "timeframe": "1 hr P1, 4 hr P2"
+      },
+      {
+        "level": "Level 3",
+        "contact": "Director of Operations",
+        "timeframe": "2 hr P1, 8 hr P2"
+      },
+      {
+        "level": "Level 4",
+        "contact": "VP Client Services",
+        "timeframe": "4 hr P1, upon request"
+      },
+      {
+        "level": "Level 5",
+        "contact": "CEO",
+        "timeframe": "Major incident or executive request"
+      }
+    ],
+    "first_call_resolution_target": "70% of Priority 3 and 4 tickets"
+  },
+
+  "service_credits": {
+    "credits_available": true,
+    "credit_calculation": {
+      "method": "Percentage of monthly fees for affected service category",
+      "tiers": [
+        {
+          "tier": "Infrastructure Availability (99.95% target)",
+          "levels": [
+            { "availability_range": "99.95% - 99.9%", "credit_percentage": "5%" },
+            { "availability_range": "99.9% - 99.5%", "credit_percentage": "10%" },
+            { "availability_range": "99.5% - 99.0%", "credit_percentage": "20%" },
+            { "availability_range": "Below 99.0%", "credit_percentage": "30%" }
+          ]
+        },
+        {
+          "tier": "Healthcare Application Availability (99.99% target)",
+          "levels": [
+            { "availability_range": "99.99% - 99.95%", "credit_percentage": "10%" },
+            { "availability_range": "99.95% - 99.9%", "credit_percentage": "25%" },
+            { "availability_range": "Below 99.9%", "credit_percentage": "50%" }
+          ]
+        },
+        {
+          "tier": "Help Desk Response Time",
+          "levels": [
+            { "misses": "3-5 per month", "credit_percentage": "5%" },
+            { "misses": "6-10 per month", "credit_percentage": "10%" },
+            { "misses": "More than 10", "credit_percentage": "15%" }
+          ]
+        }
+      ]
+    },
+    "credit_cap": {
+      "per_month": "30% of total monthly service fees",
+      "per_year": "100% of one month's service fees"
+    },
+    "minimum_claim": "$100",
+    "credit_request_process": {
+      "request_required": true,
+      "request_deadline_days": 15,
+      "documentation_required": "Ticket numbers, timestamps, impact description",
+      "response_time": "5 business days"
+    },
+    "credit_application": "Next billing cycle",
+    "exclusive_remedy": false
+  },
+
+  "termination_rights": {
+    "chronic_failure_termination": false,
+    "chronic_failure_definition": null,
+    "termination_notice": null,
+    "additional_remedies": null
+  },
+
+  "exclusions": {
+    "sla_exclusions": [
+      "Unauthorized changes to systems by Customer",
+      "Failure to follow documented procedures",
+      "Insufficient user training",
+      "Customer-provided hardware or software failures",
+      "Internet service provider outages",
+      "Carrier or telecommunications failures",
+      "Third-party software bugs",
+      "Cloud provider outages (beyond contractual credits received)",
+      "Power outages not covered by UPS/generator",
+      "Natural disasters, acts of war, terrorism",
+      "Government actions or court orders",
+      "Pandemic-related facility closures",
+      "Systems not covered by this agreement",
+      "Issues during approved maintenance windows",
+      "Test and development environments"
+    ],
+    "customer_responsibilities": [
+      "Maintain current contact information",
+      "Respond to Provider inquiries within 4 hours for Priority 1",
+      "Provide reasonable access to facilities and systems",
+      "Approve emergency changes within 30 minutes when required"
+    ],
+    "dependencies": []
+  },
+
+  "measurement_reporting": {
+    "measurement_tools": null,
+    "data_source": null,
+    "customer_visibility": null,
+    "reporting_frequency": "Monthly",
+    "report_contents": [
+      "Availability statistics by service",
+      "Ticket volume and resolution metrics",
+      "SLA compliance summary",
+      "Security incident summary",
+      "Capacity utilization trends"
+    ],
+    "report_delivery": "10th business day of following month",
+    "dispute_process": null
+  },
+
+  "review_governance": {
+    "review_frequency": "Quarterly (business reviews), Annual (SLA review 60 days before anniversary)",
+    "review_participants": "Customer IT leadership, Provider Account Team",
+    "sla_modification": "Mutually agreed in writing at annual review",
+    "quarterly_review_agenda": [
+      "SLA performance review",
+      "Incident analysis",
+      "Improvement initiatives",
+      "Roadmap planning",
+      "Budget review"
+    ]
+  },
+
+  "definitions": [],
+
+  "operational_commitments": {
+    "backup_frequency": "Critical databases every 15 minutes; Server images daily; File servers hourly incremental/daily full; Cloud continuous replication",
+    "backup_retention": "Daily: 30 days; Weekly: 12 weeks; Monthly: 12 months; Annual: 7 years (regulatory)",
+    "disaster_recovery": {
+      "rto": "1 hour (Tier 1), 4 hours (Tier 2), 24 hours (Tier 3)",
+      "rpo": "15 minutes (Tier 1), 1 hour (Tier 2), 24 hours (Tier 3)",
+      "dr_testing": "Full test semi-annually; Application recovery quarterly; Backup verification daily (automated)"
+    },
+    "security_requirements": [
+      "24x7x365 Security Operations Center monitoring",
+      "Critical breach response: 15 minutes",
+      "Security incident notification: 1 hour of confirmed breach",
+      "Critical vulnerability patch (CVSS 9.0+): 24 hours",
+      "High vulnerability patch (CVSS 7.0-8.9): 7 days",
+      "Log retention: 12 months online, 7 years archive"
+    ],
+    "compliance_requirements": []
+  },
+
+  "signatures": {
+    "provider_signed": true,
+    "provider_signatory": "David Rodriguez, VP Client Services",
+    "customer_signed": true,
+    "customer_signatory": "Jennifer Walsh, Chief Information Officer",
+    "date_signed": "2025-03-01"
+  },
+
+  "validation": {
+    "metrics_defined": true,
+    "targets_specified": true,
+    "credits_structure_clear": true,
+    "measurement_method_defined": true,
+    "exclusions_documented": true
+  }
+}

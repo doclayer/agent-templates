@@ -1,0 +1,1 @@
+Standard business invoice with line items, totals, and payment terms. Demonstrates extraction of invoice metadata, itemized charges, tax calculations, and payment terms for accounts receivable processing.

@@ -1,0 +1,356 @@
+================================================================================
+           BLACKSTONE ALTERNATIVE ASSET MANAGEMENT
+      QUARTERLY INVESTMENT PERFORMANCE REPORT - Q4 2024
+================================================================================
+
+Client: PACIFIC COAST ENDOWMENT FOUNDATION
+Portfolio: Alternative Investment Allocation
+Account ID: BAAM-PCE-2024-4521
+Report Date: January 20, 2025
+Reporting Period: Q4 2024 (October 1 - December 31, 2024)
+
+Investment Manager: Blackstone Alternative Asset Management
+Portfolio Manager: Robert K. Chen, CFA, CAIA
+Investment Strategy: Alternatives-Focused with Illiquidity Premium
+Benchmark: HFRI Fund Weighted Composite Index + 200 bps
+Base Currency: USD
+Inception Date: July 1, 2019
+
+NOTICE: This report contains estimates. Final valuations for private investments
+will be available 90 days after quarter-end. Preliminary NAV subject to revision.
+
+================================================================================
+                    PORTFOLIO VALUE SUMMARY
+================================================================================
+
+Beginning Value (Oct 1, 2024):                    $287,450,000
+  Contributions:                                   $15,000,000
+  Withdrawals:                                    ($5,000,000)
+  Net Capital Calls (Private Investments):        ($8,750,000)
+  Distributions Received:                          $6,890,000
+  Investment Income:                               $2,345,000
+  Market Value Change:                            ($12,456,000)
+
+Ending Value (Dec 31, 2024) - PRELIMINARY:        $285,479,000
+
+Net Asset Value per Unit:                              $187.45
+Units Outstanding:                                1,522,895.76
+
+VALUATION NOTE: Approximately 45% of portfolio in Level 3 assets
+                (fair value estimates - less observable inputs)
+
+================================================================================
+                   PERFORMANCE SUMMARY
+================================================================================
+
+PERIOD RETURNS - NEGATIVE QUARTER
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Excess Return
+                              (Gross)      Return       (Alpha)
+--------------------------------------------------------------------------------
+Q4 2024                        -4.12%       +1.85%        -5.97%
+Q4 2024 (Net of Fees)          -4.58%       +1.85%        -6.43%
+
+ANNUALIZED RETURNS
+--------------------------------------------------------------------------------
+                              Portfolio    Benchmark    Excess Return
+                              (Net)        Return       (Alpha)
+--------------------------------------------------------------------------------
+1 Year (2024)                  +5.67%       +8.45%        -2.78%
+3 Year                         +8.23%       +7.12%        +1.11%
+5 Year                         +9.45%       +6.89%        +2.56%
+Since Inception (5.5 years)    +10.12%      +7.34%        +2.78%
+
+CALENDAR YEAR RETURNS (VOLATILE PATTERN)
+--------------------------------------------------------------------------------
+Year        Portfolio (Net)    Benchmark    Excess
+--------------------------------------------------------------------------------
+2024           +5.67%          +8.45%       -2.78%
+2023          +12.34%         +10.23%       +2.11%
+2022           -8.90%          -4.56%       -4.34%
+2021          +18.45%         +10.12%       +8.33%
+2020           +2.34%          +5.67%       -3.33%
+
+J-CURVE EFFECT NOTE: Private equity and venture commitments still in
+investment period. Performance expected to improve as investments mature.
+
+================================================================================
+                      RISK METRICS
+================================================================================
+
+VOLATILITY (3-Year Annualized)
+--------------------------------------------------------------------------------
+Portfolio Standard Deviation:                          14.56%
+Benchmark Standard Deviation:                           8.23%
+Tracking Error:                                         9.78%
+
+RISK-ADJUSTED RETURNS (3-Year)
+--------------------------------------------------------------------------------
+Sharpe Ratio (Portfolio):                               0.56
+Sharpe Ratio (Benchmark):                               0.86
+Information Ratio:                                      0.11
+Sortino Ratio:                                          0.72
+Treynor Ratio:                                          0.078
+
+DOWNSIDE METRICS - SIGNIFICANT DRAWDOWN IN PROGRESS
+--------------------------------------------------------------------------------
+Maximum Drawdown:                                     -21.45%
+Max Drawdown Period:                          Sep 2024 - Present (ONGOING)
+Current Drawdown from Peak:                           -15.67%
+Time in Drawdown:                                     4 months
+Downside Deviation:                                   10.89%
+Beta (vs Benchmark):                                    1.45
+Value at Risk (95%, 1-month):                          -6.78%
+Conditional VaR (95%):                                 -9.34%
+
+CORRELATION - LOW CORRELATION TO TRADITIONAL MARKETS
+--------------------------------------------------------------------------------
+R-Squared (to S&P 500):                                 0.35
+Correlation to S&P 500:                                 0.59
+Correlation to Bond Index:                              0.12
+Correlation to HFRI:                                    0.78
+
+================================================================================
+                    ASSET ALLOCATION
+================================================================================
+
+BY ASSET CLASS - ALTERNATIVES FOCUSED
+--------------------------------------------------------------------------------
+Asset Class              Market Value       %        Target    Deviation
+--------------------------------------------------------------------------------
+Hedge Funds             $71,369,750      25.0%       25.0%       0.0%
+Private Equity          $62,805,380      22.0%       20.0%      +2.0%
+Private Credit          $42,822,180      15.0%       15.0%       0.0%
+Real Assets             $34,257,480      12.0%       15.0%      -3.0%
+Venture Capital         $28,547,900      10.0%        5.0%      +5.0%
+Public Equities         $22,838,320       8.0%       10.0%      -2.0%
+Fixed Income            $14,273,950       5.0%        5.0%       0.0%
+Cash & Equivalents       $8,564,042       3.0%        5.0%      -2.0%
+TOTAL                  $285,479,000     100.0%      100.0%
+
+LIQUIDITY PROFILE - SIGNIFICANT ILLIQUIDITY
+--------------------------------------------------------------------------------
+Liquidity Bucket              Value          %       Concern Level
+--------------------------------------------------------------------------------
+Daily Liquid                $45,676,640    16.0%     Adequate
+Monthly/Quarterly Liquid    $57,095,800    20.0%     Adequate
+Annual Redemption           $42,822,180    15.0%     Monitor
+Locked 2-3 Years            $71,369,750    25.0%     Illiquid
+Locked 5+ Years             $68,514,630    24.0%     Highly Illiquid
+TOTAL                      $285,479,000   100.0%
+
+WARNING: 49% of portfolio in lockup periods > 2 years
+         Cash position at 3% below 5% minimum target
+
+BY VINTAGE YEAR (Private Investments Only)
+--------------------------------------------------------------------------------
+Vintage         Committed     Funded      Unfunded    NAV
+--------------------------------------------------------------------------------
+2019            $45,000,000   $42,750,000  $2,250,000  $52,340,000
+2020            $35,000,000   $31,500,000  $3,500,000  $38,450,000
+2021            $55,000,000   $44,000,000  $11,000,000 $48,670,000
+2022            $40,000,000   $24,000,000  $16,000,000 $21,890,000
+2023            $30,000,000   $12,000,000  $18,000,000 $10,450,000
+2024            $25,000,000   $5,000,000   $20,000,000 $4,560,000
+--------------------------------------------------------------------------------
+TOTAL          $230,000,000  $159,250,000 $70,750,000 $176,360,000
+
+UNFUNDED COMMITMENT WARNING: $70.75M in unfunded commitments (24.8% of NAV)
+                             May require additional liquidity planning
+
+================================================================================
+                       PRIVATE INVESTMENTS DETAIL
+================================================================================
+
+PRIVATE EQUITY - QUARTERLY VALUATION CHANGES
+--------------------------------------------------------------------------------
+Fund Name                    | Vintage | NAV Q3     | Change    | NAV Q4
+-----------------------------|---------|------------|-----------|------------
+Apollo Investment Fund IX    | 2020    | $18,450,000| -$1,890,000| $16,560,000
+KKR Global Infrastructure    | 2021    | $15,670,000| +$890,000 | $16,560,000
+Blackstone Capital Partners  | 2019    | $12,340,000| -$2,450,000| $9,890,000
+Carlyle Partners VII         | 2021    | $10,890,000| -$1,230,000| $9,660,000
+TPG Capital VIII             | 2022    | $8,450,000 | -$560,000 | $7,890,000
+Warburg Pincus XIV           | 2023    | $3,890,000 | -$345,000 | $3,545,000
+
+VENTURE CAPITAL - HIGH VOLATILITY
+--------------------------------------------------------------------------------
+Fund Name                    | Vintage | NAV Q3     | Change    | NAV Q4
+-----------------------------|---------|------------|-----------|------------
+Andreessen Horowitz Growth   | 2021    | $12,340,000| -$4,560,000| $7,780,000
+Sequoia Capital Fund XVIII   | 2022    | $8,450,000 | -$2,890,000| $5,560,000
+Founders Fund VII            | 2023    | $5,670,000 | -$1,230,000| $4,440,000
+General Catalyst Partners    | 2024    | $3,450,000 | -$890,000 | $2,560,000
+TOTAL VC                     |         | $29,910,000| -$9,570,000| $20,340,000
+
+NOTE: Venture capital markdowns driven by:
+- Public market comparable compression
+- Down rounds in portfolio companies
+- Longer path to liquidity
+
+================================================================================
+                    HEDGE FUND ALLOCATION
+================================================================================
+
+Strategy Breakdown:
+--------------------------------------------------------------------------------
+Strategy                 | Value       | %      | Q4 Return | Benchmark
+-------------------------|-------------|--------|-----------|----------
+Long/Short Equity        | $21,410,925 | 30.0%  | -6.78%    | +2.34%
+Event Driven             | $14,273,950 | 20.0%  | -3.45%    | +1.12%
+Credit                   | $10,705,463 | 15.0%  | +1.23%    | +1.89%
+Macro                    | $10,705,463 | 15.0%  | -2.34%    | +0.56%
+Multi-Strategy           | $7,136,975  | 10.0%  | -1.12%    | +0.78%
+Relative Value           | $7,136,975  | 10.0%  | +0.45%    | +0.89%
+--------------------------------------------------------------------------------
+TOTAL HEDGE FUNDS        | $71,369,750 | 100.0% | -3.12%    | +1.28%
+
+UNDERPERFORMANCE NOTE: Long/short equity managers faced headwinds from
+factor reversals and growth stock volatility in Q4.
+
+================================================================================
+                  ATTRIBUTION ANALYSIS (Q4 2024)
+================================================================================
+
+TOTAL EXCESS RETURN:                                   -5.97%
+
+Attribution Breakdown:
+  Allocation Effect:                                   -1.23%
+  Selection Effect:                                    -4.12%
+  Interaction Effect:                                  -0.62%
+
+BY ASSET CLASS ATTRIBUTION
+--------------------------------------------------------------------------------
+Asset Class              | Allocation | Selection | Total Effect
+-------------------------|------------|-----------|-------------
+Hedge Funds              | -0.34%     | -1.56%    | -1.90%
+Private Equity           | +0.12%     | -0.89%    | -0.77%
+Venture Capital          | -0.78%     | -1.45%    | -2.23%
+Private Credit           | +0.05%     | +0.23%    | +0.28%
+Real Assets              | -0.28%     | -0.45%    | -0.73%
+Public Equities          | +0.00%     | +0.00%    | +0.00%
+
+TOP DETRACTORS
+--------------------------------------------------------------------------------
+Investment                    Contribution
+--------------------------------------------------------------------------------
+Andreessen Horowitz Growth        -1.60%
+Blackstone Capital Partners       -0.86%
+Apollo Investment Fund IX         -0.66%
+Long/Short Equity (aggregate)     -0.52%
+Sequoia Capital Fund XVIII        -0.41%
+
+TOP CONTRIBUTORS
+--------------------------------------------------------------------------------
+Investment                    Contribution
+--------------------------------------------------------------------------------
+KKR Global Infrastructure         +0.31%
+Private Credit Sleeve             +0.23%
+Relative Value HFs                +0.08%
+
+================================================================================
+                    FEES & EXPENSES
+================================================================================
+
+Management Fee (Annual):                    0.75% of NAV
+Incentive Fee:                              10% of profits above hurdle (8%)
+Total Expense Ratio (including underlying): 2.45%
+
+Fee Breakdown (Q4):
+  Base Management Fee:                      $536,523
+  Underlying Fund Fees (estimated):         $1,245,890
+  Performance Fee:                          $0 (below hurdle)
+  Custody & Administration:                 $45,000
+  Legal & Audit:                            $12,500
+  Other Expenses:                           $8,950
+  TOTAL Q4 FEES:                            $1,848,863
+
+PERFORMANCE FEE NOTE: No performance fee accrued due to underperformance
+                      vs 8% annualized hurdle rate.
+                      High water mark: $301,234,000 (reached Sep 2024)
+
+================================================================================
+                   MANAGER COMMENTARY
+================================================================================
+
+MARKET OUTLOOK:
+Q4 2024 presented significant challenges for alternative investments. Rising
+interest rates and geopolitical tensions created headwinds across most
+strategies. The venture capital ecosystem experienced substantial markdowns
+as public market comparables contracted and IPO activity remained muted.
+
+PORTFOLIO POSITIONING:
+We acknowledge the disappointing quarterly results. The portfolio's overweight
+to venture capital and growth-oriented hedge funds proved detrimental as
+factor rotations favored value over growth. Our private equity holdings also
+experienced negative marks as exit multiples compressed.
+
+KEY CONCERNS:
+1. Venture capital exposure (10% vs 5% target) remains elevated
+2. Unfunded commitments ($70.75M) require careful liquidity management
+3. Hedge fund long/short strategies underperformed significantly
+4. Private equity exit environment remains challenged
+
+ACTIONS TAKEN:
+- Reduced new venture commitments for 2025
+- Increased allocation to private credit for yield and stability
+- Initiated redemption requests from underperforming hedge funds
+- Maintaining elevated cash reserves for capital calls
+
+RISK ASSESSMENT:
+Key risks: (1) Continued venture capital markdowns, (2) Capital call timing
+mismatch with liquidity needs, (3) Extended holding periods for private
+investments, (4) Rising rates impact on leveraged strategies.
+
+================================================================================
+                   COMPLIANCE METRICS
+================================================================================
+
+GUIDELINE STATUS: EXCEPTIONS NOTED
+
+Investment Guidelines Monitoring:
+--------------------------------------------------------------------------------
+Guideline                        Current    Limit       Status
+--------------------------------------------------------------------------------
+Single Manager Exposure          8.2%       10.0%       Compliant
+Venture Capital Allocation       10.0%      7.5%        EXCEPTION
+Illiquid Investments             49.0%      50.0%       At Limit
+Cash Minimum                     3.0%       5.0%        EXCEPTION
+Unfunded/NAV Ratio              24.8%      25.0%       At Limit
+--------------------------------------------------------------------------------
+
+EXCEPTIONS DETAIL:
+1. Venture Capital Allocation: 10.0% vs 7.5% maximum
+   Cause: Market markdowns increased relative weight
+   Action: No new commitments; natural reduction expected
+
+2. Cash Minimum: 3.0% vs 5.0% minimum
+   Cause: Capital calls and market losses
+   Action: Building reserves from Q1 distributions
+
+================================================================================
+                      ESG METRICS
+================================================================================
+
+Overall ESG Score:                          68/100 (Average)
+Environmental Score:                        65/100
+Social Score:                               70/100
+Governance Score:                           69/100
+
+Portfolio Carbon Footprint:                 Not Applicable (Limited Data)
+Note: Private investments generally have limited ESG data availability
+
+Exclusions Applied:
+- Controversial weapons manufacturers
+- Private prisons
+- Thermal coal producers (>25% revenue)
+
+ESG INTEGRATION NOTE: 35% of private investments have completed
+                      ESG due diligence per ILPA template
+
+================================================================================
+Prepared by: Blackstone Alternative Asset Management
+Contact: Robert K. Chen, CFA, CAIA - Portfolio Manager
+Phone: (212) 555-7800
+Email: robert.chen@blackstone.com
+================================================================================

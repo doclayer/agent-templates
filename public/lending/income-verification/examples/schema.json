@@ -1,0 +1,332 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Income Verification Document Extraction",
+  "description": "Schema for extracted income data from paystubs and verification documents",
+  "type": "object",
+  "required": [
+    "document_type",
+    "employee_info",
+    "employer_info"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "paystub",
+        "w2",
+        "tax_return",
+        "1099",
+        "pension",
+        "social_security",
+        "rental"
+      ],
+      "description": "Document type"
+    },
+    "document_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Document date"
+    },
+    "pay_period": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "End date"
+        },
+        "pay_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Pay date"
+        },
+        "frequency": {
+          "type": "string",
+          "enum": [
+            "weekly",
+            "biweekly",
+            "semi_monthly",
+            "monthly"
+          ],
+          "description": "Frequency"
+        }
+      },
+      "description": "Pay period"
+    },
+    "employee_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "ssn": {
+          "type": "string",
+          "description": "Ssn"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "employee_id": {
+          "type": "string",
+          "description": "Employee id"
+        }
+      },
+      "description": "Employee info"
+    },
+    "employer_info": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address"
+        },
+        "ein": {
+          "type": "string",
+          "description": "Ein"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone"
+        }
+      },
+      "description": "Employer info"
+    },
+    "current_period_earnings": {
+      "type": "object",
+      "properties": {
+        "regular_hours": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Regular hours"
+        },
+        "regular_rate": {
+          "type": "string",
+          "description": "Regular rate"
+        },
+        "regular_earnings": {
+          "type": "string",
+          "description": "Regular earnings"
+        },
+        "overtime_hours": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Overtime hours"
+        },
+        "overtime_earnings": {
+          "type": "string",
+          "description": "Overtime earnings"
+        },
+        "bonus": {
+          "type": "string",
+          "description": "Bonus"
+        },
+        "commission": {
+          "type": "string",
+          "description": "Commission"
+        },
+        "gross_pay": {
+          "type": "string",
+          "description": "Gross pay"
+        }
+      },
+      "description": "Current period earnings"
+    },
+    "year_to_date": {
+      "type": "object",
+      "properties": {
+        "regular_earnings": {
+          "type": "string",
+          "description": "Regular earnings"
+        },
+        "overtime_earnings": {
+          "type": "string",
+          "description": "Overtime earnings"
+        },
+        "bonus": {
+          "type": "string",
+          "description": "Bonus"
+        },
+        "commission": {
+          "type": "string",
+          "description": "Commission"
+        },
+        "gross_pay": {
+          "type": "string",
+          "description": "Gross pay"
+        },
+        "federal_tax": {
+          "type": "string",
+          "description": "Federal tax"
+        },
+        "state_tax": {
+          "type": "string",
+          "description": "State tax"
+        },
+        "social_security": {
+          "type": "string",
+          "description": "Social security"
+        },
+        "medicare": {
+          "type": "string",
+          "description": "Medicare"
+        },
+        "net_pay": {
+          "type": "string",
+          "description": "Net pay"
+        }
+      },
+      "description": "Year to date"
+    },
+    "deductions_current": {
+      "type": "object",
+      "properties": {
+        "federal_tax": {
+          "type": "string",
+          "description": "Federal tax"
+        },
+        "state_tax": {
+          "type": "string",
+          "description": "State tax"
+        },
+        "social_security": {
+          "type": "string",
+          "description": "Social security"
+        },
+        "medicare": {
+          "type": "string",
+          "description": "Medicare"
+        },
+        "health_insurance": {
+          "type": "string",
+          "description": "Health insurance"
+        },
+        "retirement_401k": {
+          "type": "string",
+          "description": "Retirement 401k"
+        },
+        "total_deductions": {
+          "type": "string",
+          "description": "Total "
+        },
+        "net_pay": {
+          "type": "string",
+          "description": "Net pay"
+        }
+      },
+      "description": "Deductions current"
+    },
+    "leave_balances": {
+      "type": "object",
+      "properties": {
+        "vacation_hours": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Vacation hours"
+        },
+        "sick_hours": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Sick hours"
+        },
+        "pto_hours": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Pto hours"
+        }
+      },
+      "description": "Leave balances"
+    },
+    "calculated_income": {
+      "type": "object",
+      "properties": {
+        "monthly_gross": {
+          "type": "string",
+          "description": "Monthly gross"
+        },
+        "annual_gross": {
+          "type": "string",
+          "description": "Annual gross"
+        },
+        "monthly_base": {
+          "type": "string",
+          "description": "Monthly base"
+        },
+        "total_monthly_qualifying": {
+          "type": "string",
+          "description": "Total "
+        }
+      },
+      "description": "Calculated income"
+    },
+    "income_analysis": {
+      "type": "object",
+      "properties": {
+        "pay_periods_in_year": {
+          "type": [
+            "string",
+            "number"
+          ],
+          "description": "Pay periods in year"
+        },
+        "is_consistent": {
+          "type": "boolean",
+          "description": "Whether "
+        },
+        "variance_from_prior": {
+          "type": "string",
+          "description": "Variance from prior"
+        }
+      },
+      "description": "Income analysis"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "employer_verified": {
+          "type": "boolean",
+          "description": "Employer verified"
+        },
+        "dates_consistent": {
+          "type": "boolean",
+          "description": "Dates consistent"
+        },
+        "math_verified": {
+          "type": "boolean",
+          "description": "Math verified"
+        },
+        "ytd_reconciles": {
+          "type": "boolean",
+          "description": "Ytd reconciles"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

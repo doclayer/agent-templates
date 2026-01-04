@@ -1,0 +1,97 @@
+{
+  "document_type": "cap_table",
+  "as_of_date": "2024-12-31",
+  "company_name": "Acme Robotics Inc.",
+  "restated": true,
+  "restatement_reason": "Correcting rounding errors identified during Series B due diligence",
+  "authorized_shares": "50,000,000",
+  "total_shares": "25,000,000",
+  "fully_diluted_shares": "30,000,000",
+  "common_shares": "12,500,000",
+  "common_percentage": "50.00%",
+  "common_percentage_fully_diluted": "41.6667%",
+  "preferred_shares": {
+    "series_a": "5,000,000",
+    "series_b": "7,500,000",
+    "total": "12,500,000"
+  },
+  "preferred_percentage": "50.00%",
+  "preferred_percentage_fully_diluted": "41.6667%",
+  "option_pool": "5,000,000",
+  "option_pool_percentage": "16.6666%",
+  "options_granted": "3,750,000",
+  "options_exercised": "250,000",
+  "options_outstanding": "3,500,000",
+  "options_cancelled": "125,000",
+  "options_available": "1,000,000",
+  "founders": [
+    "David Chen (Founder/CEO) - 4,999,999.67 shares (16.6667% FD)",
+    "Lisa Wong (Founder/CTO) - 4,999,999.67 shares (16.6667% FD)"
+  ],
+  "investors": [
+    "Velocity Ventures Fund II - 3,000,000 Series A + 1,500,000 Series B (15.0000% FD)",
+    "Tech Angels Syndicate - 1,500,000 Series A (5.0000% FD)",
+    "Strategic Partner Corp. - 500,000 Series A (1.6667% FD)",
+    "Growth Capital Partners - 4,500,000 Series B (15.0000% FD)",
+    "International Tech Fund - 1,500,000 Series B (5.0000% FD)"
+  ],
+  "employees": [
+    "Early Employees Pool - 2,500,000.66 shares (8.3333% FD)"
+  ],
+  "fractional_shares": {
+    "present": true,
+    "reason": "Anti-dilution adjustments following Series A down round",
+    "resolution": "To be rounded to nearest whole share at next financing event"
+  },
+  "series_terms": {
+    "series_a": {
+      "original_issue_price": "$2.00",
+      "current_conversion_price": "$1.85",
+      "liquidation_preference": "1x non-participating",
+      "conversion_ratio": "1.081",
+      "anti_dilution_adjustment": "Weighted-average"
+    },
+    "series_b": {
+      "issue_price": "$4.00",
+      "liquidation_preference": "1x participating (capped at 2x)",
+      "anti_dilution": "Broad-based weighted average"
+    }
+  },
+  "convertible_securities": {
+    "safe_1": {
+      "amount": "$500,000",
+      "valuation_cap": "$8,000,000"
+    },
+    "safe_2": {
+      "amount": "$250,000",
+      "valuation_cap": "$10,000,000"
+    },
+    "convertible_note": {
+      "amount": "$1,000,000",
+      "discount": "20%",
+      "valuation_cap": "$12,000,000"
+    },
+    "potential_dilution": "5-8%"
+  },
+  "pro_forma": {
+    "total_shares_with_notes": "32,500,000",
+    "common_percentage": "38.46%",
+    "series_a_percentage": "15.38%",
+    "series_b_percentage": "23.08%",
+    "note_conversion_percentage": "7.69%",
+    "option_pool_percentage": "15.38%"
+  },
+  "validation_status": "WARNING",
+  "validation_issues": [
+    "Fractional shares present - requires cleanup at next financing",
+    "Option pool exceeds typical range: 16.67% vs 10-15% threshold",
+    "Outstanding convertible securities not reflected in primary cap table",
+    "Rounding discrepancy of 0.0001% in fully diluted calculation",
+    "Cap table marked as restated due to prior rounding errors"
+  ],
+  "rounding_discrepancy": {
+    "fully_diluted_total": "100.0000%",
+    "calculated_total": "99.9999%",
+    "difference": "0.0001%"
+  }
+}

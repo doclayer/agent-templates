@@ -1,0 +1,165 @@
+{
+  "document_type": "1040-X",
+  "tax_year": "2023",
+  "form_variant": "1040-X",
+  "is_amended": true,
+  "taxpayer": {
+    "first_name": "ALEXANDER",
+    "middle_initial": "J",
+    "last_name": "KOWALSKI",
+    "ssn": "XXX-XX-4567",
+    "occupation": "Software Engineer",
+    "phone": "(415) 555-1234",
+    "email": ""
+  },
+  "spouse": {
+    "first_name": "MARIA",
+    "middle_initial": "E",
+    "last_name": "KOWALSKI",
+    "ssn": "XXX-XX-8901",
+    "occupation": "Financial Analyst"
+  },
+  "address": {
+    "street": "1847 BLOCKCHAIN AVENUE",
+    "apt": "UNIT 12A",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "zip": "94105",
+    "foreign_country": "",
+    "foreign_province": "",
+    "foreign_postal": ""
+  },
+  "filing_status": {
+    "status": "married_filing_jointly",
+    "spouse_name_mfs": ""
+  },
+  "dependents": [],
+  "amendment_reasons": [
+    "Net Operating Loss Carryback",
+    "Foreign Tax Credit Adjustment",
+    "Additional Income Not Previously Reported"
+  ],
+  "original_amounts": {
+    "adjusted_gross_income": "425780.00",
+    "itemized_deductions": "58450.00",
+    "taxable_income": "367330.00",
+    "tax": "85456.00",
+    "total_tax": "89331.00",
+    "total_payments": "107450.00",
+    "overpayment": "18119.00"
+  },
+  "net_changes": {
+    "adjusted_gross_income_change": "+187450.00",
+    "itemized_deductions_change": "+12890.00",
+    "taxable_income_change": "+174560.00",
+    "tax_change": "+42789.00",
+    "total_tax_change": "+44045.00",
+    "total_payments_change": "+8450.00"
+  },
+  "corrected_amounts": {
+    "adjusted_gross_income": "613230.00",
+    "itemized_deductions": "71340.00",
+    "taxable_income": "541890.00",
+    "tax": "128245.00",
+    "total_tax": "133376.00",
+    "total_payments": "115900.00"
+  },
+  "income_changes": {
+    "cryptocurrency_gains": 156200.00,
+    "cryptocurrency_gains_source": "BTC, ETH sales - corrected 1099-DA from Coinbase",
+    "foreign_dividend_adjustment": 31250.00,
+    "foreign_dividend_source": "MSCI EAFE Fund, Vanguard International"
+  },
+  "deduction_changes": {
+    "additional_state_taxes": 8450.00,
+    "additional_charitable_contributions": 4440.00
+  },
+  "credits": {
+    "foreign_tax_credit": 8450.00,
+    "foreign_tax_credit_type": "Carryback from 2024",
+    "ftc_generated_2024": 14700.00,
+    "ftc_used_2024": 6250.00,
+    "ftc_carryback": 8450.00
+  },
+  "other_taxes": {
+    "net_investment_income_tax": 5131.00,
+    "niit_change": 1256.00
+  },
+  "payments": {
+    "federal_withholding": "92450.00",
+    "estimated_payments": "15000.00",
+    "foreign_tax_credit": "8450.00",
+    "total_payments": "115900.00"
+  },
+  "refund_or_owed": {
+    "original_overpayment": "18119.00",
+    "refund_received": "18119.00",
+    "net_change_tax_due": "35595.00",
+    "amount_owed": "17476.00",
+    "interest_calculated": "1456.78",
+    "penalty": "0.00",
+    "total_due_with_return": "18932.78"
+  },
+  "explanation_of_changes": [
+    {
+      "item": "Cryptocurrency Gains",
+      "amount": "+156200.00",
+      "description": "Originally failed to report cryptocurrency transactions. Received corrected Form 1099-DA from Coinbase. Bitcoin sales: $136,250 gain, Ethereum sales: $19,950 gain. All long-term capital gains."
+    },
+    {
+      "item": "Foreign Dividend Income",
+      "amount": "+31250.00",
+      "description": "Received corrected brokerage statement showing additional qualified dividends from foreign sources. MSCI EAFE Fund: $18,750, Vanguard International: $12,500."
+    },
+    {
+      "item": "Foreign Tax Credit Carryback",
+      "amount": "+8450.00",
+      "description": "Electing to carry back unused 2024 foreign tax credits under IRC 904(c). 2024 FTC generated: $14,700, used: $6,250, available for carryback: $8,450."
+    },
+    {
+      "item": "Additional Itemized Deductions",
+      "amount": "+12890.00",
+      "description": "State income tax adjustment: $8,450, Charitable contributions: $4,440 (donor-advised fund documentation received)."
+    }
+  ],
+  "third_party": {
+    "designee_name": "Jennifer Walsh, CPA",
+    "designee_phone": "(415) 555-8900",
+    "designee_pin": "45678"
+  },
+  "signature": {
+    "taxpayer_signed": true,
+    "spouse_signed": true,
+    "date": "2024-11-15",
+    "occupation_taxpayer": "Software Engineer",
+    "occupation_spouse": "Financial Analyst"
+  },
+  "preparer": {
+    "name": "Jennifer Walsh, CPA",
+    "firm_name": "Walsh Tax Advisory LLC",
+    "ptin": "P01234567",
+    "firm_ein": "94-1234567",
+    "firm_address": "500 Montgomery Street, Suite 800, San Francisco, CA 94111",
+    "firm_phone": "(415) 555-8900",
+    "self_employed": true
+  },
+  "schedules_attached": [
+    "Schedule 1 (Additional Income)",
+    "Schedule A (Itemized Deductions)",
+    "Schedule B (Interest and Dividends)",
+    "Schedule D (Capital Gains and Losses)",
+    "Form 8949 (Sales and Dispositions)",
+    "Form 1116 (Foreign Tax Credit)",
+    "Form 8960 (Net Investment Income Tax)",
+    "Qualified Dividends and Capital Gain Tax Worksheet",
+    "Supporting documentation for cryptocurrency transactions"
+  ],
+  "validation": {
+    "ssn_format_valid": true,
+    "math_correct": true,
+    "filing_status_selected": true,
+    "signature_present": true,
+    "amendment_explanation_provided": true,
+    "schedules_attached": true
+  }
+}

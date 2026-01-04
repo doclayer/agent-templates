@@ -1,0 +1,304 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form W-2 Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form W-2 (Wage and Tax Statement) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "employee",
+    "employer",
+    "wages_and_compensation"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "w2",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_variant": {
+      "type": "string",
+      "enum": [
+        "W-2",
+        "W-2C",
+        "W-2G"
+      ],
+      "description": "Form variant (W-2/W-2C corrected/W-2G gambling)"
+    },
+    "employee": {
+      "type": "object",
+      "required": [
+        "full_name",
+        "ssn"
+      ],
+      "properties": {
+        "ssn": {
+          "type": "string",
+          "description": "SSN (masked, last 4 visible)"
+        },
+        "ssn_last_4": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$",
+          "description": "Last 4 digits only"
+        },
+        "first_name": {
+          "type": "string",
+          "description": "First name"
+        },
+        "middle_initial": {
+          "type": "string",
+          "description": "Middle initial"
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Last name"
+        },
+        "suffix": {
+          "type": "string",
+          "description": "Jr, Sr, etc."
+        },
+        "full_name": {
+          "type": "string",
+          "description": "Complete name as printed"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        }
+      },
+      "description": "Employee"
+    },
+    "employer": {
+      "type": "object",
+      "required": [
+        "ein",
+        "name"
+      ],
+      "properties": {
+        "ein": {
+          "type": "string",
+          "pattern": "^[0-9]{2}-[0-9]{7}$",
+          "description": "Employer Identification Number"
+        },
+        "name": {
+          "type": "string",
+          "description": "Employer legal name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "control_number": {
+          "type": "string",
+          "description": "Control number if present (Box d)"
+        }
+      },
+      "description": "Employer"
+    },
+    "wages_and_compensation": {
+      "type": "object",
+      "properties": {
+        "box_1_wages_tips": {
+          "type": "string",
+          "description": "Wages, tips, other compensation"
+        },
+        "box_2_federal_tax": {
+          "type": "string",
+          "description": "Federal income tax withheld"
+        },
+        "box_3_ss_wages": {
+          "type": "string",
+          "description": "Social security wages"
+        },
+        "box_4_ss_tax": {
+          "type": "string",
+          "description": "Social security tax withheld"
+        },
+        "box_5_medicare_wages": {
+          "type": "string",
+          "description": "Medicare wages and tips"
+        },
+        "box_6_medicare_tax": {
+          "type": "string",
+          "description": "Medicare tax withheld"
+        },
+        "box_7_ss_tips": {
+          "type": "string",
+          "description": "Social security tips"
+        },
+        "box_8_allocated_tips": {
+          "type": "string",
+          "description": "Allocated tips"
+        },
+        "box_10_dependent_care": {
+          "type": "string",
+          "description": "Dependent care benefits"
+        },
+        "box_11_nonqualified_plans": {
+          "type": "string",
+          "description": "Nonqualified plans"
+        }
+      },
+      "description": "Wages and compensation"
+    },
+    "box_12_codes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Letter code (A-HH)"
+          },
+          "description": {
+            "type": "string",
+            "description": "Code description"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Dollar amount"
+          }
+        }
+      },
+      "description": "Box 12 codes"
+    },
+    "box_13_checkboxes": {
+      "type": "object",
+      "properties": {
+        "statutory_employee": {
+          "type": "boolean",
+          "description": "Statutory employee"
+        },
+        "retirement_plan": {
+          "type": "boolean",
+          "description": "Retirement plan"
+        },
+        "third_party_sick_pay": {
+          "type": "boolean",
+          "description": "Third party sick pay"
+        }
+      },
+      "description": "Box 13 checkboxes"
+    },
+    "box_14_other": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          }
+        }
+      },
+      "description": "Box 14 other"
+    },
+    "state_local_info": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "State code"
+          },
+          "state_id": {
+            "type": "string",
+            "description": "Employer state ID"
+          },
+          "state_wages": {
+            "type": "string",
+            "description": "Box 16 - State wages"
+          },
+          "state_tax": {
+            "type": "string",
+            "description": "Box 17 - State tax withheld"
+          },
+          "local_wages": {
+            "type": "string",
+            "description": "Box 18 - Local wages"
+          },
+          "local_tax": {
+            "type": "string",
+            "description": "Box 19 - Local tax withheld"
+          },
+          "locality_name": {
+            "type": "string",
+            "description": "Box 20 - Locality name"
+          }
+        }
+      },
+      "description": "State local info"
+    },
+    "verification": {
+      "type": "object",
+      "properties": {
+        "all_boxes_extracted": {
+          "type": "boolean",
+          "description": "All boxes extracted"
+        },
+        "amounts_valid": {
+          "type": "boolean",
+          "description": "Amounts valid"
+        },
+        "ssn_format_valid": {
+          "type": "boolean",
+          "description": "Ssn format valid"
+        },
+        "ein_format_valid": {
+          "type": "boolean",
+          "description": "Ein format valid"
+        }
+      },
+      "description": "Verification"
+    }
+  }
+}

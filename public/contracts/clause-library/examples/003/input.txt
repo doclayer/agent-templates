@@ -1,0 +1,122 @@
+AMENDMENT NO. 3 TO MASTER AGREEMENT
+
+This Amendment No. 3 ("Amendment") is entered into as of December 15, 2025, by and between:
+
+MULTIPLE PARTIES:
+- ALPHA HOLDINGS PLC, a company incorporated in England and Wales (Company No. 12345678), with registered office at 100 City Tower, London EC2V 8BH ("Alpha")
+- BETA SYSTEMS GMBH, a German limited liability company (HRB 987654), with registered office at Friedrichstrasse 50, 10117 Berlin, Germany ("Beta")
+- GAMMA TECHNOLOGIES S.A., a French public limited company (RCS Paris 456 789 012), with registered office at 75 Avenue des Champs-Elysees, 75008 Paris, France ("Gamma")
+- DELTA INNOVATIONS PTY LTD, an Australian proprietary company (ACN 123 456 789), with registered office at 200 Collins Street, Melbourne VIC 3000, Australia ("Delta")
+
+(collectively, the "Parties" and each, a "Party")
+
+BACKGROUND
+
+A. The Parties are parties to a Master Collaboration Agreement dated April 1, 2023 (the "Original Agreement"), as amended by Amendment No. 1 dated October 1, 2023 and Amendment No. 2 dated June 1, 2024 (collectively, as amended, the "Agreement").
+
+B. The Parties wish to amend certain terms of the Agreement as set forth herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the Parties agree as follows:
+
+1. AMENDMENTS TO SECTION 4 (INTELLECTUAL PROPERTY)
+
+1.1 Section 4.2 of the Agreement is hereby deleted in its entirety and replaced with the following:
+
+"4.2 Joint Development IP. All intellectual property developed jointly by two or more Parties during the Term ('Joint IP') shall be owned as follows:
+(a) Alpha shall own 40% of all Joint IP;
+(b) Beta shall own 30% of all Joint IP;
+(c) Gamma shall own 20% of all Joint IP;
+(d) Delta shall own 10% of all Joint IP.
+
+Each Party may independently exploit Joint IP for its own commercial purposes without accounting to the other Parties, provided that any sublicensing or assignment of Joint IP requires the unanimous written consent of all Parties."
+
+1.2 A new Section 4.7 is hereby added as follows:
+
+"4.7 Background IP. Each Party retains exclusive ownership of its Background IP. 'Background IP' means all intellectual property owned or controlled by a Party prior to the Effective Date of the Original Agreement, or developed independently outside the scope of this Agreement. Each Party grants to the other Parties a non-exclusive, royalty-free license to use its Background IP solely as necessary to exercise rights in Joint IP, subject to the restrictions set forth in Exhibit F."
+
+2. AMENDMENTS TO SECTION 8 (LIABILITY AND INDEMNIFICATION)
+
+2.1 Section 8.1 (Limitation of Liability) is amended to add the following proviso:
+
+"Notwithstanding the foregoing, the aggregate liability of all Parties (taken together) under this Agreement shall not exceed EUR 50,000,000 (Fifty Million Euros). The liability of each individual Party shall be limited to its Proportionate Share, calculated as:
+- Alpha: 40%
+- Beta: 30%
+- Gamma: 20%
+- Delta: 10%"
+
+2.2 Section 8.3 (Cross-Indemnification) is hereby added:
+
+"8.3 Cross-Indemnification. Each Party ('Indemnifying Party') shall indemnify and hold harmless each other Party ('Indemnified Party') from and against:
+(a) Third-party claims arising from the Indemnifying Party's breach of this Agreement;
+(b) Third-party IP infringement claims arising from the Indemnifying Party's Background IP;
+(c) Regulatory penalties imposed on the Indemnified Party due to the Indemnifying Party's non-compliance.
+
+[PROVISION INTENTIONALLY LEFT BLANK - To be negotiated]
+
+The indemnification obligations shall be subject to the limitations set forth in Section 8.1."
+
+3. AMENDMENT TO SECTION 12 (GOVERNING LAW AND DISPUTES)
+
+Section 12.1 is hereby deleted in its entirety and replaced with the following:
+
+"12.1 Governing Law and Jurisdiction.
+(a) This Agreement shall be governed by and construed in accordance with the UNIDROIT Principles of International Commercial Contracts 2016.
+(b) Any dispute arising out of or in connection with this Agreement, including any question regarding its existence, validity or termination, shall be referred to and finally resolved by arbitration under the ICC Rules of Arbitration, which Rules are deemed to be incorporated by reference into this clause.
+(c) The number of arbitrators shall be three. Each side shall nominate one arbitrator, and the third arbitrator, who shall serve as chair, shall be appointed by the two party-nominated arbitrators.
+(d) The seat of arbitration shall be Singapore.
+(e) The language of the arbitration shall be English.
+(f) Nothing in this clause shall prevent any Party from seeking interim or conservatory measures from any court of competent jurisdiction."
+
+4. NEW SECTION 15 (ANTI-CORRUPTION AND SANCTIONS)
+
+A new Section 15 is hereby added as follows:
+
+"15. ANTI-CORRUPTION AND SANCTIONS
+
+15.1 Each Party represents, warrants, and covenants that it shall comply with all applicable anti-corruption laws, including but not limited to the UK Bribery Act 2010, the U.S. Foreign Corrupt Practices Act, the German Act Against Corruption, and the French Sapin II Law.
+
+15.2 Each Party represents that neither it nor any of its Affiliates, directors, officers, or employees is:
+(a) Currently designated on any sanctions list maintained by the United Nations, the European Union, the United Kingdom, or the United States (OFAC);
+(b) Located, organized, or resident in a sanctioned country or territory; or
+(c) Owned or controlled by any person described in (a) or (b).
+
+15.3 Each Party shall maintain accurate books and records in compliance with applicable accounting standards. [Note: Specific accounting standards to be confirmed based on each Party's jurisdiction - GAAP, IFRS, or local GAAP as applicable]"
+
+5. EFFECT OF AMENDMENT
+
+5.1 Except as expressly amended hereby, all terms and conditions of the Agreement remain in full force and effect.
+
+5.2 In the event of any conflict between this Amendment and the Agreement, this Amendment shall prevail.
+
+5.3 This Amendment may be executed in counterparts, each of which shall be deemed an original.
+
+5.4 Electronic signatures compliant with eIDAS (for Alpha, Beta, and Gamma) or the Electronic Transactions Act (for Delta) shall be valid and binding.
+
+IN WITNESS WHEREOF, the Parties have executed this Amendment as of the date first written above.
+
+ALPHA HOLDINGS PLC
+
+By: ____________________________
+Name: [Signature pending]
+Title: Group General Counsel
+
+
+BETA SYSTEMS GMBH
+
+By: ____________________________
+Name: Dr. Friedrich Weber
+Title: Geschaftsfuhrer (Managing Director)
+
+
+GAMMA TECHNOLOGIES S.A.
+
+By: ____________________________
+Name: Marie-Claire Dubois
+Title: Directrice Generale (CEO)
+
+
+DELTA INNOVATIONS PTY LTD
+
+By: ____________________________
+Name: [Signature pending]
+Title: Chief Executive Officer

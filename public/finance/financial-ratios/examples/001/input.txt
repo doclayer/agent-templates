@@ -1,0 +1,119 @@
+FINANCIAL RATIO ANALYSIS REPORT
+================================================================================
+
+Company: TechGrowth Corporation (TGCO)
+Industry: Software - Application
+Sector: Information Technology
+Analysis Date: December 15, 2024
+Fiscal Year End: September 30, 2024
+
+================================================================================
+COMPANY OVERVIEW
+================================================================================
+
+TechGrowth Corporation is a leading provider of enterprise software solutions.
+Market Capitalization: $45.8 billion
+Enterprise Value: $42.3 billion
+Shares Outstanding: 485.2 million
+Current Stock Price: $94.38
+
+================================================================================
+INCOME STATEMENT DATA (FY 2024, in millions)
+================================================================================
+
+Revenue: $12,450
+Cost of Goods Sold: $4,105
+Gross Profit: $8,345
+Operating Expenses: $5,890
+Operating Income (EBIT): $2,455
+Interest Expense: $125
+Earnings Before Tax: $2,330
+Income Tax Expense: $489
+Net Income: $1,841
+EBITDA: $3,280
+Depreciation & Amortization: $825
+
+================================================================================
+BALANCE SHEET DATA (as of September 30, 2024, in millions)
+================================================================================
+
+ASSETS
+Cash and Cash Equivalents: $5,670
+Short-term Investments: $1,890
+Accounts Receivable: $2,145
+Inventory: $485
+Other Current Assets: $560
+Total Current Assets: $10,750
+
+Property, Plant & Equipment (net): $3,890
+Intangible Assets: $4,560
+Goodwill: $8,920
+Other Long-term Assets: $1,230
+Total Assets: $29,350
+
+LIABILITIES
+Accounts Payable: $1,245
+Short-term Debt: $500
+Accrued Expenses: $1,890
+Deferred Revenue: $2,120
+Other Current Liabilities: $645
+Total Current Liabilities: $6,400
+
+Long-term Debt: $3,450
+Deferred Tax Liabilities: $890
+Other Long-term Liabilities: $1,120
+Total Liabilities: $11,860
+
+EQUITY
+Common Stock: $485
+Additional Paid-in Capital: $8,920
+Retained Earnings: $9,245
+Treasury Stock: ($1,160)
+Total Shareholders' Equity: $17,490
+Total Liabilities & Equity: $29,350
+
+================================================================================
+CASH FLOW DATA (FY 2024, in millions)
+================================================================================
+
+Operating Cash Flow: $3,125
+Capital Expenditures: $780
+Free Cash Flow: $2,345
+Dividends Paid: $436
+Share Repurchases: $890
+
+================================================================================
+HISTORICAL COMPARISON (3-Year Trend)
+================================================================================
+
+                          FY 2024    FY 2023    FY 2022
+Revenue                   $12,450    $10,890    $9,450
+Net Income                $1,841     $1,567     $1,289
+Operating Cash Flow       $3,125     $2,678     $2,234
+Total Assets              $29,350    $26,780    $24,120
+Shareholders' Equity      $17,490    $15,890    $14,230
+
+================================================================================
+PEER COMPARISON DATA
+================================================================================
+
+Industry Peer Group: Enterprise Software (5 companies)
+
+                    TGCO      Peer Avg    Peer Median
+Revenue Growth      14.3%     12.1%       11.5%
+Gross Margin        67.0%     65.2%       64.8%
+Operating Margin    19.7%     17.5%       18.2%
+ROE                 10.5%     12.8%       11.9%
+P/E Ratio           24.9      28.5        26.2
+EV/EBITDA           12.9      14.2        13.5
+
+================================================================================
+ANALYST NOTES
+================================================================================
+
+- Strong liquidity position with cash exceeding short-term debt
+- Gross margin improvement of 120 bps year-over-year
+- Revenue growth of 14.3% YoY exceeds industry average
+- Moderate leverage with debt-to-equity at 0.23
+- Dividend payout ratio increased to 23.7%
+- Management guidance projects 12-15% revenue growth for FY 2025

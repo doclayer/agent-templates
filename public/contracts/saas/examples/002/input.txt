@@ -1,0 +1,305 @@
+MASTER SUBSCRIPTION AGREEMENT
+
+This Master Subscription Agreement ("MSA" or "Agreement") is entered into as of June 15, 2025 (the "Effective Date"), by and between:
+
+PROVIDER:
+QuickSign Document Solutions, a Texas limited liability company, with principal offices at 3300 Capital Boulevard, Austin, Texas 78701 ("QuickSign" or "Provider"),
+
+and
+
+CUSTOMER:
+Meridian Law Group LLP, a limited liability partnership organized under the laws of New York, with offices at 1 Liberty Plaza, 40th Floor, New York, New York 10006 ("Customer" or "Meridian").
+
+ORDER FORM: MSA-2025-LG-0089
+
+1. SERVICES OVERVIEW
+
+1.1 Description. Provider offers a cloud-based electronic signature and document management platform ("QuickSign Pro") enabling secure document signing, workflow automation, and document storage.
+
+1.2 Service Name. QuickSign Pro, Legal Edition.
+
+1.3 Included Features:
+- Electronic signature capture (legally binding under ESIGN Act and UETA)
+- Document templates and clause library
+- Signing workflow automation
+- Real-time tracking and notifications
+- Audit trail and tamper-evident sealing
+- Document storage and archiving
+- Integration connectors
+
+1.4 Modules:
+- Core E-Signature
+- Advanced Workflows
+- Document Management
+- Client Portal
+
+1.5 API Access. API access included. Rate limit: 50,000 calls per month. Documentation at api.quicksign.com.
+
+1.6 Integrations: Microsoft 365, Salesforce, DocuSign (migration), iManage, NetDocuments, Clio.
+
+1.7 Mobile Access. Native iOS and Android apps included.
+
+1.8 Offline Access. Not available - internet connection required.
+
+2. SUBSCRIPTION TERMS
+
+2.1 Term.
+- Initial Term: One (1) year
+- Start Date: July 1, 2025
+- End Date: June 30, 2026
+- Auto-Renewal: Yes, for successive one-year terms
+- Renewal Term: One (1) year
+- Cancellation Notice: Thirty (30) days before term end
+
+2.2 Licenses.
+- Type: Concurrent User
+- Quantity: Fifty (50) Concurrent User licenses
+- Minimum: Not applicable
+- Additional: $50 per concurrent user per month
+
+2.3 Usage Limits.
+- Storage: 500 GB
+- API Calls: 50,000 per month
+- Envelopes/Signatures: Unlimited
+- Other: Maximum 500 templates
+
+2.4 Overages.
+- Applicable: Yes
+- Rates: Storage $0.25/GB/month; API $0.002/call
+- Notification: Email alert at 90% usage
+
+3. PRICING AND PAYMENT
+
+3.1 Fee Structure. Monthly subscription.
+
+3.2 Subscription Fee.
+- Amount: $2,500 per month ($30,000 annually)
+- Billing: Monthly in arrears
+- Per User: $50 per concurrent user per month
+
+3.3 Implementation.
+- Fee: Waived (standard implementation)
+- Included: Account setup, basic configuration, 4 hours training
+
+3.4 Professional Services.
+- Rate: $175 per hour
+- Prepaid: None included
+
+3.5 Price Changes.
+- Permitted: Yes, on renewal
+- Cap: None specified
+- Notice: 30 days
+
+3.6 Payment Terms. Net 15 days from invoice date.
+
+3.7 Invoice Timing. First business day of each month for prior month's usage.
+
+3.8 Payment Methods. Credit card (Visa, Mastercard, Amex), ACH.
+
+3.9 Late Payment.
+- Interest: 1% per month
+- Suspension: After 15 days past due
+
+4. SERVICE LEVELS
+
+4.1 Uptime.
+- Target: 99.5% monthly availability
+- Measurement: Monthly
+- Exclusions: Scheduled maintenance (Saturdays 12AM-4AM CT), beta features, third-party integrations
+
+4.2 Service Credits.
+- Available: No service credits offered
+- Credit Structure: N/A
+- Cap: N/A
+- Request: N/A
+
+4.3 Support.
+- Hours: Business hours 9AM-6PM CT, Monday-Friday
+- Response Times: All issues - 1 business day
+- Channels: Email, online ticket system
+- Dedicated Support: No
+
+4.4 Maintenance.
+- Scheduled: Saturdays 12AM-4AM CT
+- Notice: 48 hours
+- Emergency: Best efforts notice via email
+
+5. DATA TERMS
+
+5.1 Customer Data.
+- Ownership: Customer owns all Customer Data
+- License: Provider has right to process for service delivery only
+- Data Mining: Provider will not data mine
+- Aggregated: No use of aggregated data for external purposes
+
+5.2 Data Location.
+- Region: United States (AWS us-central-1)
+- Customer Choice: No
+- Residency: US only
+
+5.3 Portability.
+- Export Formats: PDF, JSON
+- Frequency: Unlimited via self-service
+- Assistance: Available at $175/hour
+- Post-Termination: 30 days to export
+
+5.4 Deletion.
+- Timeline: 60 days post-termination
+- Certificate: Available upon request
+- Backups: 90 days
+
+6. SECURITY
+
+6.1 Measures.
+- Encryption at Rest: Yes (AES-256)
+- Encryption in Transit: Yes (TLS 1.2+)
+- Access Controls: Username/password, optional MFA
+- Audit Logging: Yes, 2-year retention
+
+6.2 Certifications: SOC 2 Type II.
+
+6.3 Attestations. SOC 2 report available under NDA.
+
+6.4 Penetration Testing.
+- Frequency: Annual
+- Customer Access: Summary upon request
+
+6.5 Security Incidents.
+- Notification: 72 hours
+- Content: Incident summary and affected data
+- Cooperation: Reasonable cooperation
+
+6.6 Subprocessors.
+- List: Available at quicksign.com/legal/subprocessors
+- Notice: Email notification of changes
+- Objection: No objection right
+
+7. DATA PROCESSING
+
+7.1 DPA: Not included (available upon request).
+
+7.2 GDPR: Limited GDPR compliance (US-focused service).
+
+7.3 CCPA: Provider acts as Service Provider.
+
+7.4 Controller/Processor: Customer is Controller; Provider is Processor.
+
+7.5 SCCs: Not applicable.
+
+7.6 International Transfers: No international data transfers.
+
+8. INTELLECTUAL PROPERTY
+
+8.1 Service IP. Provider retains all IP in the Service.
+
+8.2 Customer Data. Customer retains ownership.
+
+8.3 Customizations. Not applicable - no custom development.
+
+8.4 Feedback. Provider may use without obligation.
+
+9. RESTRICTIONS
+
+9.1 Use Restrictions:
+- No illegal content
+- No circumvention of security features
+- No abuse or excessive usage impacting other customers
+
+9.2 Reverse Engineering. Prohibited.
+
+9.3 Resale. Prohibited.
+
+9.4 Benchmarking. Not restricted.
+
+9.5 Competitive Use. Not restricted.
+
+10. WARRANTIES
+
+10.1 Service Warranty. Provider warrants material conformance with documentation for 90 days.
+
+10.2 Malware. No warranty regarding malware.
+
+10.3 Compliance. Provider warrants ESIGN Act and UETA compliance.
+
+10.4 Disclaimers. ALL OTHER WARRANTIES DISCLAIMED, INCLUDING MERCHANTABILITY, FITNESS FOR PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ACCURACY OF RESULTS.
+
+11. INDEMNIFICATION
+
+11.1 Provider Indemnification.
+- IP Claims: Yes, Provider indemnifies for IP infringement
+- Cap: 12 months of fees paid
+
+11.2 Customer Indemnification.
+- Customer Data: Yes
+- Misuse: Yes
+
+12. LIABILITY
+
+12.1 Cap. Lesser of (a) fees paid in prior 12 months or (b) $50,000.
+
+12.2 Basis. 12 months fees or fixed cap.
+
+12.3 Consequential Damages. EXCLUDED FOR BOTH PARTIES.
+
+12.4 Uncapped Items. Gross negligence, willful misconduct only.
+
+13. TERMINATION
+
+13.1 For Breach.
+- Cure Period: 15 days
+- Notice: Written notice of breach
+
+13.2 For Convenience.
+- Permitted: Yes, by either party
+- Notice: 30 days
+- Refund: No refund for monthly subscription
+
+13.3 Effect.
+- Cessation: Immediate upon termination date
+- Data Retrieval: 30 days
+- Survival: Sections 8, 10.4, 11, 12, 14
+
+14. GENERAL TERMS
+
+14.1 Governing Law. State of Texas.
+
+14.2 Disputes. State courts in Travis County, Texas.
+
+14.3 Assignment. Either party may assign with 30 days notice.
+
+14.4 Entire Agreement. Yes.
+
+14.5 Amendments. Provider may modify terms with 30 days notice; continued use constitutes acceptance.
+
+15. ORDER FORM DETAILS
+
+Products:
+- QuickSign Pro, Legal Edition
+- Core E-Signature Module
+- Advanced Workflows Module
+- Document Management Module
+- Client Portal Module
+
+Quantity: 50 Concurrent User Licenses
+
+Term: 1 year (July 1, 2025 - June 30, 2026)
+
+Pricing: $2,500/month ($30,000/year)
+
+Special Terms: First month free promotional credit ($2,500 value). Customer may add up to 25 additional users at contract rate during term.
+
+AGREED AND ACCEPTED:
+
+QUICKSIGN DOCUMENT SOLUTIONS, LLC
+
+_________________________
+Name: Lisa Rodriguez
+Title: VP of Sales
+Date: June 15, 2025
+
+MERIDIAN LAW GROUP LLP
+
+_________________________
+Name: Robert Chen, Esq.
+Title: Managing Partner
+Date: June 15, 2025

@@ -1,0 +1,183 @@
+{
+  "candidate_name": "Jean-Pierre Lefebvre-Martin",
+  "candidate_title": "M.",
+  "position": "Vice President, EMEA Operations",
+  "company": "Global Dynamics SARL",
+  "parent_company": "Global Dynamics Inc. (USA)",
+  "department": "EMEA Operations",
+  "contract_type": {
+    "french_classification": "CDI (Contrat a Duree Indeterminee)",
+    "english_equivalent": "Permanent contract",
+    "employee_classification": "Cadre (Executive)"
+  },
+  "dual_employment": {
+    "enabled": true,
+    "primary_entity": "Global Dynamics SARL (France)",
+    "secondary_entity": "Global Dynamics Inc. (USA)",
+    "purpose": "Equity/benefits administration on US payroll"
+  },
+  "start_date": null,
+  "start_date_note": "Subject to French work visa approval (estimated April 2025)",
+  "location": {
+    "primary": "Paris, France",
+    "travel_requirement": "40% travel across EMEA"
+  },
+  "compensation": {
+    "base_salary": {
+      "amount": 285000,
+      "currency": "EUR",
+      "usd_equivalent": 310000,
+      "exchange_rate_note": "Approximate at current rate",
+      "payment_frequency": "12x annually per French convention"
+    },
+    "signing_bonus": {
+      "amount": 50000,
+      "currency": "USD",
+      "paying_entity": "US entity",
+      "payment_timing": "Within 30 days of French start date",
+      "clawback": "24 months if voluntary termination"
+    },
+    "annual_bonus": {
+      "target_percentage": 40,
+      "target_amount": 114000,
+      "maximum_percentage": 60,
+      "maximum_amount": 171000,
+      "currency": "EUR",
+      "criteria": "50% individual objectives, 50% EMEA region performance",
+      "prorated_first_year": true
+    }
+  },
+  "equity": {
+    "existing_unvested_rsus": 15000,
+    "existing_rsus_note": "Continue vesting on US schedule",
+    "new_grant": {
+      "type": "RSU",
+      "quantity": 5000,
+      "vesting_schedule": "4-year vest, 1-year cliff"
+    },
+    "tax_note": "French taxation of equity is complex - consult tax advisor"
+  },
+  "benefits": {
+    "statutory_french": {
+      "health_insurance": {
+        "type": "Mutuelle",
+        "employer_contribution": "60%"
+      },
+      "disability_life": "Prevoyance - Standard executive coverage",
+      "pension": "AGIRC-ARRCO contributions",
+      "annual_leave": "25 days (RTT days may apply per 35-hour week rules)",
+      "meal_vouchers": {
+        "amount_per_day": 11.50,
+        "currency": "EUR",
+        "employer_contribution": "60%"
+      }
+    },
+    "supplementary_expat": {
+      "international_health": "Full family coverage (worldwide except USA)",
+      "tax_equalization": true,
+      "tax_equalization_note": "Company will gross-up to ensure net pay equivalency with US role",
+      "housing_allowance": {
+        "amount_monthly": 4000,
+        "currency": "EUR",
+        "duration_months": 24
+      },
+      "school_fees": {
+        "maximum_annual": 35000,
+        "currency": "EUR",
+        "note": "For dependent children (international schools)"
+      },
+      "home_leave": "2 round-trip flights to USA annually for family",
+      "relocation_package": {
+        "maximum": 50000,
+        "currency": "EUR",
+        "provider": "Global Mobility Services"
+      }
+    }
+  },
+  "manager": "Chief Operating Officer, Global Dynamics Inc. (USA)",
+  "offer_expiry": "2025-01-31T23:59:00+01:00",
+  "offer_expiry_note": "Paris time",
+  "contingencies": [
+    {
+      "type": "Visa",
+      "requirement": "Passeport Talent visa (company sponsored)",
+      "estimated_processing": "6-8 weeks",
+      "if_denied": "Offer void or alternative location discussed"
+    },
+    {
+      "type": "Medical",
+      "requirement": "Visite d'information et de prevention",
+      "deadline": "Within 3 months of start"
+    },
+    {
+      "type": "Background Check",
+      "requirements": [
+        "Casier Judiciaire n3 (French criminal record)",
+        "Education verification",
+        "Employment verification"
+      ],
+      "us_check_status": "Completed"
+    },
+    {
+      "type": "Collective Bargaining Agreement",
+      "convention": "SYNTEC",
+      "note": "Additional benefits/terms may apply"
+    },
+    {
+      "type": "Works Council",
+      "requirement": "CSE notification required",
+      "approval_needed": false
+    }
+  ],
+  "termination_terms": {
+    "notice_period": "3 months",
+    "notice_period_note": "Executive cadre classification",
+    "severance": "Per French legal requirements and SYNTEC convention",
+    "non_compete": {
+      "duration_months": 12,
+      "geographic_scope": "Western Europe",
+      "compensation": "40% of base salary during non-compete period"
+    },
+    "gardening_leave": "At company discretion"
+  },
+  "governing_law": "French law",
+  "jurisdiction": "Conseil de Prud'hommes (French labor courts) of Paris",
+  "document_language": {
+    "bilingual": true,
+    "primary_for_labor_law": "French"
+  },
+  "signatories": [
+    {
+      "name": "Marie-Claire Dubois",
+      "title": "Directrice des Ressources Humaines",
+      "entity": "Global Dynamics SARL"
+    },
+    {
+      "name": "Robert Thompson",
+      "title": "Chief Operating Officer",
+      "entity": "Global Dynamics Inc.",
+      "note": "Dual signature for international transfer"
+    }
+  ],
+  "gdpr_notice": {
+    "data_controller": "Global Dynamics SARL",
+    "processing_purposes": ["Employment", "Visa", "Tax", "Benefits administration"]
+  },
+  "document_type": "international_transfer_offer",
+  "extraction_confidence": 0.91,
+  "complexity_factors": [
+    "International transfer package",
+    "Dual employment arrangement",
+    "Multi-currency compensation",
+    "French labor law requirements",
+    "Tax equalization clause",
+    "Visa-contingent start date",
+    "Collective bargaining agreement applicability"
+  ],
+  "pii_handling_notes": [
+    "Candidate address withheld pending visa approval",
+    "Contains salary and compensation details",
+    "Subject to EU GDPR",
+    "Cross-border data transfer (US-France) considerations"
+  ]
+}

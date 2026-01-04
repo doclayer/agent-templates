@@ -1,0 +1,210 @@
+{
+  "document_type": "employment_agreement",
+  "document_subtype": "employment_contract",
+  "effective_date": "2025-07-01",
+  "parties": {
+    "employer": {
+      "name": "Velocity Labs, Inc.",
+      "address": "2200 Innovation Parkway, Suite 500, Austin, TX 78759",
+      "state_of_incorporation": "Delaware"
+    },
+    "employee": {
+      "name": "David Park",
+      "address": "3847 Riverside Drive, Apt 1402, Austin, TX 78704"
+    }
+  },
+  "position": {
+    "title": "Director of Engineering Partnerships",
+    "department": "Engineering Partnerships (Technology Division)",
+    "reports_to": "Dual reporting to Chief Technology Officer (Dr. Amanda Richards) and VP of Business Development (Robert Torres)",
+    "location": "Austin, Texas",
+    "remote_work": "Hybrid",
+    "start_date": "2025-07-01",
+    "employment_type": "Part-time transitioning to Full-time",
+    "exempt_status": "Exempt",
+    "duties": "Leading technical partnership evaluations and integrations, managing relationships with technology partners and vendors, overseeing engineering collaboration projects, contributing to product roadmap decisions, building and managing the engineering partnerships team upon full-time transition."
+  },
+  "compensation": {
+    "base_salary": {
+      "amount": "$195,000.00 annually (full-time rate); Part-time Phase 1: $93.75/hour (24 hrs/week, ~$117K annualized); Phase 2: 32 hrs/week (~$156K annualized)",
+      "pay_frequency": "Bi-weekly (26 pay periods)",
+      "effective_date": "2025-07-01"
+    },
+    "bonus": {
+      "target_bonus": "20% of base salary ($39,000 at target); Maximum 30% ($58,500)",
+      "bonus_plan": "Company Executive Bonus Plan",
+      "discretionary": true,
+      "payment_timing": "Q1 following performance year, typically by March 15",
+      "proration": "2025 bonus prorated based on full-time equivalent hours worked: (Total hours / 2,080) x Target Bonus"
+    },
+    "commission": {
+      "applicable": false,
+      "structure": null,
+      "plan_reference": null
+    },
+    "signing_bonus": {
+      "amount": "$15,000.00 Contractor Transition Bonus",
+      "payment_date": "Within 30 days of Effective Date",
+      "clawback": "Not subject to clawback"
+    }
+  },
+  "equity": {
+    "stock_options": {
+      "granted": true,
+      "shares": "25,000 shares",
+      "grant_type": "ISO",
+      "vesting_schedule": "4 years with 1-year cliff. 25% vests on first anniversary (July 1, 2026), remaining 75% vests monthly over 36 months.",
+      "vesting_start": "2025-07-01",
+      "exercise_price": "Fair market value on grant date, to be determined by Board",
+      "plan_reference": "Velocity Labs, Inc. 2023 Equity Incentive Plan"
+    },
+    "acceleration": {
+      "single_trigger": false,
+      "double_trigger": true,
+      "acceleration_percentage": "100% upon Change of Control followed by termination without Cause or resignation for Good Reason within 12 months"
+    }
+  },
+  "benefits": {
+    "health_insurance": true,
+    "dental_vision": true,
+    "life_insurance": true,
+    "disability": true,
+    "retirement_401k": {
+      "offered": true,
+      "match": "50% of employee contributions up to 6% of salary (max 3% employer contribution)",
+      "vesting": "100% after 1 year of service"
+    },
+    "paid_time_off": {
+      "vacation_days": 20,
+      "sick_days": 10,
+      "personal_days": 3,
+      "unlimited_pto": false
+    },
+    "other_benefits": [
+      "10 paid holidays plus office closure between Christmas and New Year",
+      "Remote work stipend: $100/month",
+      "Gym/wellness reimbursement: $75/month",
+      "Commuter benefits: Pre-tax up to IRS limits",
+      "Parental leave: 12 weeks paid (after 1 year of service)",
+      "Sabbatical: 4 weeks paid after 5 years of service",
+      "Professional development budget: $2,500/year (prorated during part-time)",
+      "Part-time benefits limited: 401(k) participation (no match), EAP, equipment, no health insurance until full-time"
+    ]
+  },
+  "term": {
+    "at_will": true,
+    "fixed_term": false,
+    "term_length": null,
+    "term_end": null,
+    "renewal": null
+  },
+  "termination": {
+    "termination_by_employer": {
+      "for_cause": {
+        "notice_days": 0,
+        "cause_definition": "Material breach of Agreement or policies, felony conviction, gross negligence or willful misconduct, fraud/embezzlement/dishonesty, failure to perform after written notice and 15-day cure, violation of confidentiality/non-solicitation/IP obligations"
+      },
+      "without_cause": {
+        "notice_days": 30,
+        "severance": "Full-time: 4 months base salary, 4 months COBRA subsidy, prorated bonus at target, 3 months accelerated vesting. Part-time (Phases 1-2): 2 weeks pay at then-current rate."
+      }
+    },
+    "termination_by_employee": {
+      "voluntary_resignation": {
+        "notice_days": 30
+      },
+      "good_reason": {
+        "available": true,
+        "definition": "Material diminution in duties/title/reporting, salary reduction >10%, required relocation >50 miles, material breach by Company",
+        "cure_period_days": 15
+      }
+    },
+    "severance": {
+      "for_cause": "None",
+      "without_cause": "4 months base salary, 4 months COBRA, prorated bonus, 3 months accelerated vesting (full-time); 2 weeks pay (part-time)",
+      "resignation": "Accrued but unpaid salary and unused vacation only",
+      "severance_formula": "4 months base salary continuation",
+      "cobra_continuation": "4 months",
+      "benefits_continuation": "4 months COBRA subsidy"
+    },
+    "release_required": true,
+    "garden_leave": false
+  },
+  "restrictive_covenants": {
+    "non_compete": {
+      "present": false,
+      "duration_months": null,
+      "geographic_scope": null,
+      "industry_scope": null,
+      "consideration": "Not applicable - consistent with Texas law limiting enforcement; acknowledges FTC guidance"
+    },
+    "non_solicitation_employees": {
+      "present": true,
+      "duration_months": 12,
+      "scope": "Employees with whom Employee worked or had supervisory responsibility; passive responses to unsolicited inquiries not a violation"
+    },
+    "non_solicitation_customers": {
+      "present": true,
+      "duration_months": 12,
+      "scope": "Customers or partners with whom Employee had material contact, for competitive services"
+    },
+    "non_disparagement": true,
+    "confidentiality": {
+      "present": true,
+      "perpetual": true,
+      "duration_years": "Perpetual for trade secrets; 5 years for other confidential information; includes contractor period information"
+    }
+  },
+  "intellectual_property": {
+    "invention_assignment": true,
+    "work_for_hire": true,
+    "prior_inventions": "Disclosed on Exhibit B; if no exhibit, no exclusions exist. Contractor work product confirmed assigned under Prior Agreement.",
+    "disclosure_obligations": "Promptly disclose all inventions created during employment and assist Company in obtaining IP protection",
+    "moral_rights_waiver": true
+  },
+  "other_provisions": {
+    "arbitration": true,
+    "arbitration_rules": "JAMS Employment Arbitration Rules, Austin, Texas",
+    "class_action_waiver": true,
+    "governing_law": "State of Texas",
+    "entire_agreement": true,
+    "amendment": "Written instrument signed by both parties"
+  },
+  "change_of_control": {
+    "applicable": true,
+    "coc_definition": "Acquisition of >50% voting securities, sale of substantially all assets, merger where Company shareholders own <50% of surviving entity, or complete liquidation",
+    "acceleration": "Double-trigger: 100% acceleration if terminated without Cause or resignation for Good Reason within 12 months of Change of Control",
+    "severance_enhancement": "Severance increases from 4 to 6 months salary and COBRA; full acceleration of all unvested equity"
+  },
+  "signatures": {
+    "employer_signed": true,
+    "employer_signatory": "Dr. Amanda Richards, Chief Technology Officer",
+    "employee_signed": true,
+    "date_signed": "2025-07-01",
+    "acceptance_deadline": null
+  },
+  "exhibits": [
+    {
+      "exhibit_id": "Exhibit A",
+      "title": "Transition Plan",
+      "description": "Contractor project handoff schedule and deliverables"
+    },
+    {
+      "exhibit_id": "Exhibit B",
+      "title": "Prior Inventions",
+      "description": "List of excluded prior inventions, if any"
+    },
+    {
+      "exhibit_id": "Exhibit C",
+      "title": "CIIA",
+      "description": "Confidentiality, Invention Assignment, and Non-Solicitation Agreement"
+    }
+  ],
+  "validation": {
+    "position_defined": true,
+    "compensation_clear": true,
+    "start_date_specified": true,
+    "at_will_or_term_specified": true,
+    "restrictive_covenants_enforceable": "Likely - non-compete excluded per Texas law; non-solicitation and confidentiality enforceable"
+  }
+}

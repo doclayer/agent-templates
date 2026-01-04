@@ -1,0 +1,157 @@
+JOINT VENTURE AGREEMENT
+
+This Joint Venture Agreement (the "Agreement") is entered into as of March 15, 2024 (the "Effective Date"), by and between:
+
+PARTY A: Meridian Technologies Corporation, a Delaware corporation with its principal place of business at 4500 Technology Boulevard, San Jose, CA 95134 ("Meridian")
+
+PARTY B: Quantum Dynamics Holdings Ltd., a company incorporated under the laws of the United Kingdom with its registered office at 25 Canary Wharf, London E14 5AB ("Quantum")
+
+(Meridian and Quantum collectively referred to as the "Parties" and individually as a "Party")
+
+RECITALS
+
+WHEREAS, Meridian is a leading provider of semiconductor design services and owns valuable intellectual property related to advanced chip architectures; and
+
+WHEREAS, Quantum possesses proprietary quantum computing technologies and manufacturing capabilities; and
+
+WHEREAS, the Parties desire to establish a joint venture entity ("JV Company") for the purpose of developing and commercializing next-generation quantum semiconductor products;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein, the Parties agree as follows:
+
+ARTICLE 1 - FORMATION AND OWNERSHIP
+
+1.1 Formation. The Parties shall form a new Delaware limited liability company to be known as "QuantumChip Innovations LLC" (the "JV Company").
+
+1.2 Capital Contributions. Meridian shall contribute $75,000,000 in cash and license its semiconductor IP portfolio valued at $125,000,000. Quantum shall contribute $100,000,000 in cash and license its quantum computing technology valued at $100,000,000. The total JV value shall be $400,000,000.
+
+1.3 Ownership Interests. Based on the above contributions:
+   - Meridian: 50% membership interest
+   - Quantum: 50% membership interest
+
+ARTICLE 2 - GOVERNANCE
+
+2.1 Board of Managers. The JV Company shall be managed by a Board of Managers (the "Board") consisting of six (6) Managers. Each Party shall have the right to appoint three (3) Managers.
+
+2.2 Chairman. The Chairman of the Board shall rotate annually between a Meridian appointee and a Quantum appointee, with Meridian's appointee serving as the initial Chairman.
+
+2.3 Supermajority Matters. The following matters shall require the affirmative vote of at least five (5) Managers (including at least two (2) Managers appointed by each Party):
+
+(a) Approval of annual business plans and budgets exceeding $25,000,000;
+(b) Entry into any contract or commitment exceeding $10,000,000;
+(c) Acquisition or disposition of assets exceeding $15,000,000;
+(d) Incurrence of indebtedness exceeding $20,000,000;
+(e) Amendment of the JV Company's operating agreement;
+(f) Appointment or removal of the CEO or CFO;
+(g) Initiation or settlement of litigation exceeding $5,000,000;
+(h) Entry into any exclusive arrangement with a third party;
+(i) Issuance of additional membership interests;
+(j) Any merger, consolidation, or sale of substantially all assets;
+(k) Dissolution or liquidation of the JV Company.
+
+2.4 Deadlock Resolution. In the event the Board is unable to reach a decision on any Supermajority Matter after three (3) successive Board meetings over a period of not less than sixty (60) days, the matter shall be escalated to the CEOs of Meridian and Quantum for resolution. If the CEOs cannot resolve the deadlock within thirty (30) days, either Party may initiate the buy-sell procedure set forth in Section 5.5.
+
+ARTICLE 3 - CHANGE OF CONTROL AND TRANSFER RESTRICTIONS
+
+3.1 Definition of Change of Control. For purposes of this Agreement, a "Change of Control" of a Party means:
+
+(a) the acquisition by any person or group (other than a Permitted Holder) of beneficial ownership of more than 35% of the outstanding voting securities of such Party;
+(b) a merger, consolidation, or similar business combination of such Party with or into another entity, unless such Party's shareholders immediately prior to such transaction retain more than 50% of the voting power of the surviving entity;
+(c) the sale, lease, transfer, or other disposition of all or substantially all of such Party's assets;
+(d) a change in the composition of such Party's board of directors such that individuals who were directors on the Effective Date (or their approved successors) cease to constitute a majority of the board; or
+(e) any other transaction or series of related transactions that results in a change of the ultimate controlling person(s) of such Party.
+
+3.2 "Permitted Holder" means: (i) with respect to Meridian, The Meridian Family Trust and its affiliated entities; (ii) with respect to Quantum, HM Government acting through the Department for Science, Innovation and Technology.
+
+3.3 Change of Control Notice. A Party that becomes aware that a Change of Control may occur shall provide written notice to the other Party (the "Non-Affected Party") at least one hundred twenty (120) days prior to the anticipated consummation of such Change of Control (the "CoC Notice").
+
+3.4 Non-Affected Party Rights Upon Change of Control. Upon receipt of a CoC Notice, or upon a Change of Control occurring without proper notice, the Non-Affected Party shall have the following rights:
+
+(a) Consent Right: The right to consent to or withhold consent from the continuation of this Agreement following the Change of Control. Such consent may be withheld in the Non-Affected Party's sole and absolute discretion if the acquiring entity:
+    (i) is a Restricted Entity (as defined in Section 3.8);
+    (ii) is a direct competitor of the Non-Affected Party in any material product line;
+    (iii) has been subject to any government enforcement action relating to technology export controls, sanctions, or national security matters within the preceding five (5) years;
+    (iv) does not provide adequate assurances regarding the protection of the Non-Affected Party's contributed intellectual property.
+
+(b) Put Right: The right to require the Party undergoing the Change of Control (or its successor) to purchase the Non-Affected Party's entire membership interest at Fair Market Value plus a twenty percent (20%) premium, payable in cash within ninety (90) days.
+
+(c) Call Right: The right to purchase the membership interest of the Party undergoing the Change of Control at Fair Market Value minus a ten percent (10%) discount.
+
+(d) IP Reversion Right: The right to terminate all licenses of intellectual property contributed by the Non-Affected Party to the JV Company, with such termination effective one hundred eighty (180) days following the Change of Control closing.
+
+3.5 Automatic Termination Events. This Agreement shall automatically terminate, and the JV Company shall be dissolved and liquidated, upon:
+
+(a) A Change of Control of either Party to a Restricted Entity;
+(b) A Change of Control of either Party that occurs without delivery of a CoC Notice at least ninety (90) days prior to closing;
+(c) A bankruptcy, insolvency, or receivership of either Party;
+(d) The failure of a Party undergoing a Change of Control to obtain consent from the Non-Affected Party within sixty (60) days following the CoC Notice.
+
+3.6 Termination Consequences. Upon any termination pursuant to Section 3.5:
+
+(a) All contributed IP shall immediately revert to the contributing Party;
+(b) The Party causing the termination event shall pay to the other Party liquidated damages equal to $50,000,000 plus the present value of the non-breaching Party's projected distributions for the lesser of (i) five (5) years or (ii) the remaining term of the Agreement;
+(c) The Party causing the termination event shall forfeit twenty-five percent (25%) of its membership interest to the other Party;
+(d) All ongoing projects shall be wound down pursuant to a transition plan, with the non-breaching Party having first right to continue any projects using its contributed IP.
+
+3.7 Transfer Restrictions. Neither Party may Transfer (as defined below) all or any portion of its membership interest without the prior written consent of the other Party, which consent may be withheld in such Party's sole discretion. "Transfer" means any sale, assignment, pledge, encumbrance, gift, or other disposition, whether voluntary or by operation of law.
+
+3.8 Restricted Entity Definition. A "Restricted Entity" means:
+
+(a) Any entity organized under the laws of, or having its principal place of business in, the People's Republic of China, Russia, Iran, North Korea, or any other country subject to comprehensive U.S. sanctions;
+(b) Any entity appearing on the U.S. Commerce Department's Entity List, Denied Persons List, or Unverified List;
+(c) Any entity appearing on the OFAC Specially Designated Nationals List;
+(d) Any entity in which any of the foregoing has a direct or indirect ownership interest of 25% or more;
+(e) Any entity designated by either Party in writing as a strategic competitor, which designation requires approval of both Parties and may include up to ten (10) named entities per Party.
+
+ARTICLE 4 - INTELLECTUAL PROPERTY
+
+4.1 Background IP. Each Party shall retain ownership of all intellectual property that it owned prior to the Effective Date or that it develops independently of the JV Company ("Background IP"). Each Party hereby grants to the JV Company a non-exclusive, royalty-free license to use its Background IP solely for purposes of the JV Company's business.
+
+4.2 Foreground IP. All intellectual property developed by or on behalf of the JV Company using resources contributed by both Parties ("Foreground IP") shall be owned by the JV Company. Upon termination of this Agreement, Foreground IP shall be licensed to both Parties on a non-exclusive, royalty-bearing basis, with royalty terms to be negotiated in good faith.
+
+4.3 IP Protection. Neither Party may sublicense, assign, or otherwise transfer any Background IP or Foreground IP without the prior written consent of both Parties. Violation of this Section 4.3 shall constitute a material breach entitling the non-breaching Party to terminate this Agreement.
+
+ARTICLE 5 - NON-COMPETE AND EXCLUSIVITY
+
+5.1 Non-Compete. During the term of this Agreement and for a period of three (3) years following its termination, each Party agrees not to, directly or indirectly:
+
+(a) Engage in the development, manufacture, or commercialization of quantum semiconductor products in competition with the JV Company;
+(b) Solicit or hire any employee of the JV Company or of the other Party;
+(c) Solicit any customer of the JV Company.
+
+5.2 Exclusivity. Each Party agrees that the JV Company shall be the exclusive vehicle through which it pursues opportunities in the quantum semiconductor market. Neither Party shall pursue such opportunities independently or through any other joint venture or partnership.
+
+5.3 Carve-Outs. The restrictions in Sections 5.1 and 5.2 shall not apply to:
+
+(a) Activities that a Party was engaged in as of the Effective Date, as listed in Exhibit A;
+(b) Investments of less than 5% in any publicly traded company;
+(c) Activities expressly authorized by the Board.
+
+5.4 Non-Compete Breach Damages. Any breach of Section 5.1 shall entitle the non-breaching Party to: (i) injunctive relief; (ii) liquidated damages of $25,000,000; and (iii) an option to acquire the breaching Party's membership interest at a 30% discount to Fair Market Value.
+
+5.5 Buy-Sell Procedure. If the CEOs are unable to resolve a deadlock pursuant to Section 2.4, either Party may initiate the buy-sell procedure by delivering written notice to the other Party specifying a price per percentage point of membership interest (the "Offering Price"). Within sixty (60) days, the receiving Party must elect either to: (i) sell its entire membership interest at the Offering Price; or (ii) purchase the initiating Party's entire membership interest at the Offering Price.
+
+ARTICLE 6 - REPRESENTATIONS AND WARRANTIES
+
+6.1 Each Party represents and warrants that:
+
+(a) It has full power and authority to enter into this Agreement;
+(b) The execution of this Agreement does not violate any other agreement to which it is a party;
+(c) It is not currently subject to any Change of Control transaction;
+(d) It has no knowledge of any pending or threatened government investigation relating to export controls or sanctions;
+(e) Its contributed intellectual property does not infringe the rights of any third party.
+
+ARTICLE 7 - TERM
+
+7.1 Initial Term. This Agreement shall commence on the Effective Date and continue for an initial term of ten (10) years.
+
+7.2 Renewal. Following the Initial Term, this Agreement shall automatically renew for successive five (5) year periods unless either Party provides written notice of non-renewal at least twenty-four (24) months prior to the end of the then-current term.
+
+ARTICLE 8 - GOVERNMENT APPROVALS
+
+8.1 CFIUS. The formation of the JV Company and any Change of Control of either Party shall be subject to review and approval by the Committee on Foreign Investment in the United States (CFIUS). Each Party agrees to cooperate fully with any CFIUS review process.
+
+8.2 Export Controls. The Parties acknowledge that certain technologies contributed to or developed by the JV Company may be subject to U.S. Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR). The JV Company shall implement compliance programs satisfactory to both Parties.
+
+8.3 Foreign Subsidies. Quantum represents that it has disclosed all foreign subsidies received within the past three (3) years that could be relevant under the EU Foreign Subsidies Regulation or similar laws.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.

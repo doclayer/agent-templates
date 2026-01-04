@@ -1,0 +1,28 @@
+{
+  "case_name": "DataStream Analytics, Inc. v. Nexus Financial Services, Inc.",
+  "court": "United States Court of Appeals for the Ninth Circuit",
+  "case_number": "24-15892",
+  "date_decided": "2024-11-22",
+  "holding": "The district court erred in granting summary judgment to defendant on trade secret misappropriation claims. Genuine disputes of material fact exist regarding whether plaintiff's machine learning algorithm constitutes a protectable trade secret and whether defendant misappropriated it.",
+  "outcome": "reversed_and_remanded",
+  "reasoning": "Under both DTSA and CUTSA, plaintiff demonstrated reasonable efforts to maintain secrecy through: (1) employee confidentiality agreements, (2) role-based access controls, (3) NDA during negotiations, and (4) document classification. Reasonable efforts do not require perfection. Additionally, defendant's access to technical specifications during negotiations, expert testimony showing substantial similarity in detection methodology, and temporal proximity between failed negotiations and defendant's product launch create triable issues of fact on misappropriation.",
+  "citations": [
+    "18 U.S.C. 1836 et seq.",
+    "Cal. Civ. Code 3426 et seq.",
+    "28 U.S.C. 1291",
+    "18 U.S.C. 1839(3)",
+    "Cal. Civ. Code 3426.1(d)",
+    "Fed. R. Civ. P. 56(a)",
+    "Husain v. Olympic Airways, 316 F.3d 829, 835 (9th Cir. 2002)",
+    "MAI Sys. Corp. v. Peak Computer, Inc., 991 F.2d 511, 521 (9th Cir. 1993)",
+    "Penalty Kick Mgmt. Ltd. v. Coca Cola Co., 318 F.3d 1284, 1292 (11th Cir. 2003)",
+    "Rockwell Graphic Sys., Inc. v. DEV Indus., Inc., 925 F.2d 174, 179 (7th Cir. 1991)",
+    "Cytodyn, Inc. v. Amerimmune Pharms., Inc., 160 Cal. App. 4th 288, 297 (2008)",
+    "DVD Copy Control Ass'n, Inc. v. Bunner, 116 Cal. App. 4th 241, 251 (2004)"
+  ],
+  "legal_issue": "Trade secret misappropriation - whether plaintiff took reasonable measures to protect algorithm's secrecy and whether defendant misappropriated trade secret through improper means or NDA breach",
+  "procedural_posture": "Appeal from district court's grant of summary judgment in favor of defendant",
+  "facts_summary": "Plaintiff developed a proprietary machine learning algorithm for fraud detection. During 2019 licensing negotiations under an NDA, plaintiff disclosed technical specifications to defendant. Negotiations failed, and defendant subsequently launched a competing product that plaintiff alleges incorporates key elements of the algorithm.",
+  "dissent_summary": "Judge Bumatay dissented, arguing that plaintiff failed to take reasonable measures because it stored the algorithm on a shared server accessible to 40+ employees and ignored its own IT security audit's warnings about significant security vulnerabilities.",
+  "document_type": "appellate_decision"
+}

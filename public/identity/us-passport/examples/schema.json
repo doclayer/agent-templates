@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "US Passport Extraction Schema",
+  "description": "JSON Schema for extracted data from United States passports",
+  "type": "object",
+  "required": [
+    "document_type",
+    "passport_number",
+    "surname",
+    "given_names",
+    "nationality",
+    "date_of_birth",
+    "sex",
+    "expiry_date"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "us_passport",
+      "description": "Document type identifier"
+    },
+    "passport_number": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]{9}$",
+      "description": "9-character alphanumeric passport number"
+    },
+    "book_number": {
+      "type": "string",
+      "description": "Passport book number from page 1 (if visible)"
+    },
+    "surname": {
+      "type": "string",
+      "description": "Family name / Last name"
+    },
+    "given_names": {
+      "type": "string",
+      "description": "First and middle names"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Complete name as printed"
+    },
+    "nationality": {
+      "type": "string",
+      "description": "Nationality (typically UNITED STATES)"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of birth in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "sex": {
+      "type": "string",
+      "enum": ["M", "F"],
+      "description": "Sex as shown on passport"
+    },
+    "place_of_birth": {
+      "type": "string",
+      "description": "City and State/Country of birth"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of issue in ISO 8601 format"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of expiration in ISO 8601 format"
+    },
+    "issuing_authority": {
+      "type": "string",
+      "description": "Issuing authority (United States Department of State)"
+    },
+    "mrz_line_1": {
+      "type": "string",
+      "pattern": "^P<USA[A-Z<]{39}$",
+      "minLength": 44,
+      "maxLength": 44,
+      "description": "First line of Machine Readable Zone"
+    },
+    "mrz_line_2": {
+      "type": "string",
+      "minLength": 44,
+      "maxLength": 44,
+      "description": "Second line of Machine Readable Zone"
+    },
+    "mrz_valid": {
+      "type": "boolean",
+      "description": "Whether MRZ check digits are valid"
+    },
+    "endorsements": {
+      "type": "string",
+      "description": "Any endorsements or annotations"
+    },
+    "document_status": {
+      "type": "string",
+      "enum": ["valid", "expired", "expiring_soon"],
+      "description": "Current validity status of the document"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,9 @@
+{
+  "service_name": "User Authentication",
+  "tech_stack": "Node.js, MongoDB, Redis",
+  "criticality": "P0 - Business Critical",
+  "health_check": "/health, /health/deep",
+  "key_alerts": "login failures >100/min, latency >2s, low DB connections",
+  "runbooks_url": "wiki.company.com/auth-runbooks",
+  "document_type": "playbook_draft"
+}

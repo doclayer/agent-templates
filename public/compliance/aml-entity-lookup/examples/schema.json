@@ -1,0 +1,197 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AML Entity Lookup Result",
+  "description": "Schema for Anti-Money Laundering entity screening results including OFAC, PEP, and adverse media checks",
+  "type": "object",
+  "required": ["entity_name", "entity_type", "screening_date", "risk_level", "recommended_action"],
+  "properties": {
+    "entity_name": {
+      "type": "string",
+      "description": "Full legal name of the screened individual or organization"
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": ["individual", "organization"],
+      "description": "Type of entity being screened"
+    },
+    "aliases": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "string"
+      },
+      "description": "Known aliases or alternate names (AKAs)"
+    },
+    "date_of_birth": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Date of birth in ISO 8601 format (YYYY-MM-DD) for individuals"
+    },
+    "nationality": {
+      "type": ["string", "null"],
+      "description": "Country of nationality (full name or ISO 3166-1 alpha-2 code)"
+    },
+    "jurisdiction": {
+      "type": ["string", "null"],
+      "description": "Jurisdiction of incorporation for organizations"
+    },
+    "registration_number": {
+      "type": ["string", "null"],
+      "description": "Company registration number for organizations"
+    },
+    "screening_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the screening was performed in ISO 8601 format"
+    },
+    "ofac_match": {
+      "type": "string",
+      "enum": ["POSITIVE", "NEGATIVE", "POTENTIAL"],
+      "description": "OFAC SDN list match status"
+    },
+    "ofac_details": {
+      "type": ["object", "null"],
+      "properties": {
+        "sdn_id": {
+          "type": "string",
+          "description": "SDN List entry identifier"
+        },
+        "program": {
+          "type": "string",
+          "description": "Sanctions program (e.g., UKRAINE-EO14024)"
+        },
+        "listing_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date entity was added to the list"
+        },
+        "reason": {
+          "type": "string",
+          "description": "Reason for listing"
+        }
+      },
+      "description": "Details of OFAC match if positive"
+    },
+    "eu_sanctions_match": {
+      "type": ["string", "null"],
+      "enum": ["POSITIVE", "NEGATIVE", "POTENTIAL", null],
+      "description": "EU Consolidated sanctions list match status"
+    },
+    "un_sanctions_match": {
+      "type": ["string", "null"],
+      "enum": ["POSITIVE", "NEGATIVE", "POTENTIAL", null],
+      "description": "UN Security Council sanctions list match status"
+    },
+    "match_confidence": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence score as decimal (0.00-1.00)"
+    },
+    "match_type": {
+      "type": ["string", "null"],
+      "enum": ["EXACT", "PHONETIC", "FUZZY", null],
+      "description": "Type of name matching algorithm that triggered the hit"
+    },
+    "pep_status": {
+      "type": "string",
+      "enum": ["CONFIRMED", "POTENTIAL", "NEGATIVE"],
+      "description": "Politically Exposed Person status"
+    },
+    "pep_details": {
+      "type": ["object", "null"],
+      "properties": {
+        "position": {
+          "type": "string",
+          "description": "Official title or position"
+        },
+        "country": {
+          "type": "string",
+          "description": "Country of political exposure"
+        },
+        "relationship": {
+          "type": "string",
+          "enum": ["DIRECT", "ASSOCIATED"],
+          "description": "Direct PEP or associated person (family/close associate)"
+        },
+        "tenure_start": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "Start date of political position"
+        },
+        "tenure_end": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "End date of political position (null if current)"
+        }
+      },
+      "description": "Details of PEP match if confirmed or potential"
+    },
+    "adverse_media": {
+      "type": ["object", "null"],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of adverse media items found"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Categories of adverse media (e.g., fraud, corruption, tax evasion)"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "source": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              }
+            }
+          },
+          "description": "Individual adverse media items"
+        }
+      },
+      "description": "Adverse media screening results"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Overall risk assessment level"
+    },
+    "risk_factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of factors contributing to the risk level"
+    },
+    "recommended_action": {
+      "type": "string",
+      "enum": ["CLEAR", "ENHANCED_DUE_DILIGENCE", "ESCALATE", "REJECT"],
+      "description": "Recommended next action based on screening results"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of source document processed"
+    },
+    "screening_provider": {
+      "type": ["string", "null"],
+      "description": "Name of the screening service provider"
+    },
+    "reference_id": {
+      "type": ["string", "null"],
+      "description": "Unique reference identifier for this screening"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,120 @@
+===============================================================================
+                     OFFICIAL IMMUNIZATION RECORD
+                   State Immunization Information System
+===============================================================================
+
+Patient Information
+-------------------
+Name: Michael Anthony Rodriguez
+Date of Birth: 03/15/1985
+Patient ID: IIS-2024-78456123
+Gender: Male
+Address: 2847 Maple Grove Lane, Austin, TX 78704
+
+Record Generated: January 8, 2024
+
+===============================================================================
+                        VACCINATION HISTORY
+===============================================================================
+
+VACCINE                  DATE         LOT #        SITE      PROVIDER/FACILITY
+-------------------------------------------------------------------------------
+
+INFLUENZA (2023-2024)
+Fluzone Quadrivalent    10/15/2023   UH789456     Left Arm   CVS Pharmacy #4521
+Manufacturer: Sanofi Pasteur                                  (IM, 0.5 mL)
+NDC: 49281-0418-50
+CVX: 197
+
+-------------------------------------------------------------------------------
+
+TDAP (Tetanus, Diphtheria, Pertussis)
+Boostrix                08/22/2019   AC3F1097B    Right Arm  Austin Family Medicine
+Manufacturer: GlaxoSmithKline                                 (IM, 0.5 mL)
+NDC: 58160-0842-11
+CVX: 115
+
+-------------------------------------------------------------------------------
+
+HEPATITIS B - SERIES COMPLETE (3 of 3 doses)
+
+Dose 1 - Engerix-B      01/10/2018   AHBVB1254    Left Arm   University Health Center
+Manufacturer: GlaxoSmithKline                                 (IM, 1.0 mL)
+NDC: 58160-0820-01
+CVX: 08
+
+Dose 2 - Engerix-B      02/12/2018   AHBVB1298    Left Arm   University Health Center
+Manufacturer: GlaxoSmithKline                                 (IM, 1.0 mL)
+NDC: 58160-0820-01
+CVX: 08
+
+Dose 3 - Engerix-B      07/15/2018   AHBVB1456    Right Arm  University Health Center
+Manufacturer: GlaxoSmithKline                                 (IM, 1.0 mL)
+NDC: 58160-0820-01
+CVX: 08
+
+-------------------------------------------------------------------------------
+
+PNEUMOCOCCAL (PPSV23)
+Pneumovax 23            11/03/2022   P23N4521     Left Arm   Austin Regional Medical
+Manufacturer: Merck                                           (IM, 0.5 mL)
+NDC: 00006-4739-00
+CVX: 33
+
+-------------------------------------------------------------------------------
+
+SHINGLES (Herpes Zoster) - SERIES COMPLETE (2 of 2 doses)
+
+Dose 1 - Shingrix       03/10/2023   8HZ2N1       Right Arm  HEB Pharmacy #127
+Manufacturer: GlaxoSmithKline                                 (IM, 0.5 mL)
+NDC: 58160-0823-01
+CVX: 187
+
+Dose 2 - Shingrix       05/15/2023   8HZ2P3       Right Arm  HEB Pharmacy #127
+Manufacturer: GlaxoSmithKline                                 (IM, 0.5 mL)
+NDC: 58160-0823-01
+CVX: 187
+
+===============================================================================
+                     UPCOMING VACCINATIONS DUE
+===============================================================================
+
+- Influenza (2024-2025): Due October 2024
+- Tdap Booster: Due August 2029 (10-year interval)
+
+===============================================================================
+                     ADMINISTERING ORGANIZATIONS
+===============================================================================
+
+CVS Pharmacy #4521
+1200 Congress Avenue, Austin, TX 78701
+Phone: (512) 555-0147
+NPI: 1234567890
+
+Austin Family Medicine
+3500 Medical Parkway, Suite 200, Austin, TX 78756
+Phone: (512) 555-2200
+NPI: 0987654321
+
+University Health Center
+2100 University Ave, Austin, TX 78712
+Phone: (512) 555-3300
+NPI: 1122334455
+
+Austin Regional Medical Center
+1818 Hospital Blvd, Austin, TX 78723
+Phone: (512) 555-4400
+NPI: 5566778899
+
+HEB Pharmacy #127
+6001 Burnet Road, Austin, TX 78757
+Phone: (512) 555-5500
+NPI: 6677889900
+
+===============================================================================
+
+This record was generated from the Texas Immunization Registry (ImmTrac2).
+For questions, contact: Texas DSHS Immunization Unit (800) 252-9152
+
+Record is current as of: 01/08/2024
+===============================================================================

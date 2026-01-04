@@ -1,0 +1,1 @@
+Employment verification form for primary borrower from mortgage lender. Shows extraction of job title, salary, and employment status confirmation for income verification.

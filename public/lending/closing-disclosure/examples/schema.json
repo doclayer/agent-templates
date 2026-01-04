@@ -1,0 +1,722 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Closing Disclosure (TRID)",
+  "description": "Schema for extracted Closing Disclosure data for TRID compliance",
+  "type": "object",
+  "required": [
+    "document_type",
+    "closing_date",
+    "parties",
+    "property",
+    "loan_terms"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "closing_disclosure",
+      "description": "Document type"
+    },
+    "form_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Form date"
+    },
+    "closing_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Closing date"
+    },
+    "disbursement_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Disbursement date"
+    },
+    "transaction_info": {
+      "type": "object",
+      "properties": {
+        "transaction_type": {
+          "type": "string",
+          "description": "Transaction type"
+        },
+        "product": {
+          "type": "string",
+          "description": "Product"
+        },
+        "loan_type": {
+          "type": "string",
+          "description": "Loan type"
+        },
+        "loan_id": {
+          "type": "string",
+          "description": "Loan id"
+        }
+      },
+      "description": "Transaction info"
+    },
+    "parties": {
+      "type": "object",
+      "properties": {
+        "borrower": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Borrower"
+        },
+        "seller": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Seller"
+        },
+        "lender": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "nmls": {
+              "type": "string",
+              "description": "Nmls"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Lender"
+        }
+      },
+      "description": "Parties"
+    },
+    "property": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "sale_price": {
+          "type": "string",
+          "description": "Sale price"
+        }
+      },
+      "description": "Property"
+    },
+    "loan_terms": {
+      "type": "object",
+      "properties": {
+        "loan_amount": {
+          "type": "string",
+          "description": "Loan amount"
+        },
+        "interest_rate": {
+          "type": "string",
+          "description": "Interest rate"
+        },
+        "monthly_pi": {
+          "type": "string",
+          "description": "Monthly pi"
+        },
+        "prepayment_penalty": {
+          "type": "boolean",
+          "description": "Prepayment penalty"
+        },
+        "balloon_payment": {
+          "type": "boolean",
+          "description": "Balloon payment"
+        }
+      },
+      "description": "Loan terms"
+    },
+    "projected_payments": {
+      "type": "object",
+      "properties": {
+        "year_1_5": {
+          "type": "object",
+          "properties": {
+            "principal_interest": {
+              "type": "string",
+              "description": "Principal interest"
+            },
+            "mortgage_insurance": {
+              "type": "string",
+              "description": "Mortgage insurance"
+            },
+            "escrow": {
+              "type": "string",
+              "description": "Escrow"
+            },
+            "total_monthly": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Year 1 5"
+        },
+        "year_6_onwards": {
+          "type": "object",
+          "properties": {
+            "principal_interest": {
+              "type": "string",
+              "description": "Principal interest"
+            },
+            "mortgage_insurance": {
+              "type": "string",
+              "description": "Mortgage insurance"
+            },
+            "escrow": {
+              "type": "string",
+              "description": "Escrow"
+            },
+            "total_monthly": {
+              "type": "string",
+              "description": "Total "
+            }
+          },
+          "description": "Year 6 onwards"
+        },
+        "escrow_includes": {
+          "type": "object",
+          "properties": {
+            "property_taxes": {
+              "type": "boolean",
+              "description": "Property taxes"
+            },
+            "homeowners_insurance": {
+              "type": "boolean",
+              "description": "Homeowners insurance"
+            },
+            "flood_insurance": {
+              "type": "boolean",
+              "description": "Flood insurance"
+            }
+          },
+          "description": "Escrow includes"
+        }
+      },
+      "description": "Projected payments"
+    },
+    "costs_at_closing": {
+      "type": "object",
+      "properties": {
+        "closing_costs": {
+          "type": "string",
+          "description": "Closing costs"
+        },
+        "cash_to_close": {
+          "type": "string",
+          "description": "Cash to close"
+        }
+      },
+      "description": "Costs at closing"
+    },
+    "loan_costs_section_a": {
+      "type": "object",
+      "properties": {
+        "origination_charges": {
+          "type": "object",
+          "properties": {
+            "points": {
+              "type": "string",
+              "description": "Points"
+            },
+            "points_percent": {
+              "type": "string",
+              "description": "Points percent"
+            },
+            "application_fee": {
+              "type": "string",
+              "description": "Application fee"
+            },
+            "underwriting_fee": {
+              "type": "string",
+              "description": "Underwriting fee"
+            },
+            "other_origination": {
+              "type": "string",
+              "description": "Other origination"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Origination charges"
+        }
+      },
+      "description": "Loan costs section a"
+    },
+    "loan_costs_section_b": {
+      "type": "object",
+      "properties": {
+        "services_borrower_did_not_shop": {
+          "type": "object",
+          "properties": {
+            "appraisal_fee": {
+              "type": "string",
+              "description": "Appraisal fee"
+            },
+            "credit_report": {
+              "type": "string",
+              "description": "Credit report"
+            },
+            "flood_determination": {
+              "type": "string",
+              "description": "Flood determination"
+            },
+            "flood_monitoring": {
+              "type": "string",
+              "description": "Flood monitoring"
+            },
+            "tax_monitoring": {
+              "type": "string",
+              "description": "Tax monitoring"
+            },
+            "tax_status_research": {
+              "type": "string",
+              "description": "Tax status research"
+            },
+            "title_insurance_lender": {
+              "type": "string",
+              "description": "Title insurance lender"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Services borrower did not shop"
+        }
+      },
+      "description": "Loan costs section b"
+    },
+    "loan_costs_section_c": {
+      "type": "object",
+      "properties": {
+        "services_borrower_did_shop": {
+          "type": "object",
+          "properties": {
+            "pest_inspection": {
+              "type": "string",
+              "description": "Pest inspection"
+            },
+            "survey": {
+              "type": "string",
+              "description": "Survey"
+            },
+            "title_insurance": {
+              "type": "string",
+              "description": "Title insurance"
+            },
+            "settlement_agent": {
+              "type": "string",
+              "description": "Settlement agent"
+            },
+            "other": {
+              "type": "string",
+              "description": "Other"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Services borrower did shop"
+        }
+      },
+      "description": "Loan costs section c"
+    },
+    "total_loan_costs": {
+      "type": "string",
+      "description": "Total "
+    },
+    "other_costs_section_e": {
+      "type": "object",
+      "properties": {
+        "taxes_government_fees": {
+          "type": "object",
+          "properties": {
+            "recording_fees": {
+              "type": "string",
+              "description": "Recording fees"
+            },
+            "transfer_taxes": {
+              "type": "string",
+              "description": "Transfer taxes"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Taxes government fees"
+        }
+      },
+      "description": "Other costs section e"
+    },
+    "other_costs_section_f": {
+      "type": "object",
+      "properties": {
+        "prepaids": {
+          "type": "object",
+          "properties": {
+            "homeowners_insurance_premium": {
+              "type": "string",
+              "description": "Homeowners insurance premium"
+            },
+            "insurance_months": {
+              "type": "string",
+              "description": "Insurance months"
+            },
+            "prepaid_interest": {
+              "type": "string",
+              "description": "Prepaid interest"
+            },
+            "prepaid_interest_per_day": {
+              "type": "string",
+              "description": "Prepaid interest per day"
+            },
+            "prepaid_interest_days": {
+              "type": "string",
+              "description": "Prepaid interest days"
+            },
+            "property_taxes": {
+              "type": "string",
+              "description": "Property taxes"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Prepaids"
+        }
+      },
+      "description": "Other costs section f"
+    },
+    "other_costs_section_g": {
+      "type": "object",
+      "properties": {
+        "initial_escrow": {
+          "type": "object",
+          "properties": {
+            "homeowners_insurance": {
+              "type": "string",
+              "description": "Homeowners insurance"
+            },
+            "insurance_months_escrow": {
+              "type": "string",
+              "description": "Insurance months escrow"
+            },
+            "mortgage_insurance": {
+              "type": "string",
+              "description": "Mortgage insurance"
+            },
+            "mi_months_escrow": {
+              "type": "string",
+              "description": "Mi months escrow"
+            },
+            "property_taxes": {
+              "type": "string",
+              "description": "Property taxes"
+            },
+            "tax_months_escrow": {
+              "type": "string",
+              "description": "Tax months escrow"
+            },
+            "aggregate_adjustment": {
+              "type": "string",
+              "description": "Aggregate adjustment"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Initial escrow"
+        }
+      },
+      "description": "Other costs section g"
+    },
+    "other_costs_section_h": {
+      "type": "object",
+      "properties": {
+        "other": {
+          "type": "object",
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "description": "Description"
+                  },
+                  "amount": {
+                    "type": "string",
+                    "description": "Amount"
+                  },
+                  "paid_to": {
+                    "type": "string",
+                    "description": "Paid to"
+                  }
+                }
+              },
+              "description": "Items"
+            },
+            "total": {
+              "type": "string",
+              "description": "Total"
+            }
+          },
+          "description": "Other"
+        }
+      },
+      "description": "Other costs section h"
+    },
+    "total_other_costs": {
+      "type": "string",
+      "description": "Total "
+    },
+    "total_closing_costs": {
+      "type": "string",
+      "description": "Total "
+    },
+    "lender_credits": {
+      "type": "string",
+      "description": "Lender credits"
+    },
+    "closing_costs_less_credits": {
+      "type": "string",
+      "description": "Closing costs less credits"
+    },
+    "calculating_cash_to_close": {
+      "type": "object",
+      "properties": {
+        "total_closing_costs": {
+          "type": "string",
+          "description": "Total "
+        },
+        "closing_costs_paid_before_closing": {
+          "type": "string",
+          "description": "Closing costs paid before closing"
+        },
+        "closing_costs_financed": {
+          "type": "string",
+          "description": "Closing costs financed"
+        },
+        "down_payment_funds": {
+          "type": "string",
+          "description": "Down payment funds"
+        },
+        "deposit": {
+          "type": "string",
+          "description": "Deposit"
+        },
+        "funds_for_borrower": {
+          "type": "string",
+          "description": "Funds for borrower"
+        },
+        "seller_credits": {
+          "type": "string",
+          "description": "Seller credits"
+        },
+        "cash_to_close": {
+          "type": "string",
+          "description": "Cash to close"
+        }
+      },
+      "description": "Calculating cash to close"
+    },
+    "summaries_of_transactions": {
+      "type": "object",
+      "properties": {
+        "borrower_transaction": {
+          "type": "object",
+          "properties": {
+            "loan_amount": {
+              "type": "string",
+              "description": "Loan amount"
+            },
+            "payoffs": {
+              "type": "string",
+              "description": "Payoffs"
+            },
+            "cash_to_close_from_borrower": {
+              "type": "string",
+              "description": "Cash to close from borrower"
+            }
+          },
+          "description": "Borrower transaction"
+        }
+      },
+      "description": "Summaries of transactions"
+    },
+    "loan_disclosures": {
+      "type": "object",
+      "properties": {
+        "assumption": {
+          "type": "string",
+          "description": "Assumption"
+        },
+        "demand_feature": {
+          "type": "boolean",
+          "description": "Demand feature"
+        },
+        "late_payment_grace_period": {
+          "type": "string",
+          "description": "Late payment grace period"
+        },
+        "late_payment_fee": {
+          "type": "string",
+          "description": "Late payment fee"
+        },
+        "negative_amortization": {
+          "type": "boolean",
+          "description": "Negative amortization"
+        },
+        "escrow_account": {
+          "type": "boolean",
+          "description": "Escrow account"
+        },
+        "escrow_monthly": {
+          "type": "string",
+          "description": "Escrow monthly"
+        }
+      },
+      "description": "Loan disclosures"
+    },
+    "apr": {
+      "type": "string",
+      "description": "Apr"
+    },
+    "total_interest_percent": {
+      "type": "string",
+      "description": "Total "
+    },
+    "total_of_payments": {
+      "type": "string",
+      "description": "Total "
+    },
+    "finance_charge": {
+      "type": "string",
+      "description": "Finance charge"
+    },
+    "amount_financed": {
+      "type": "string",
+      "description": "Amount financed"
+    },
+    "contact_information": {
+      "type": "object",
+      "properties": {
+        "lender": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "nmls": {
+              "type": "string",
+              "description": "Nmls"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            },
+            "contact_name": {
+              "type": "string",
+              "description": "Contact name"
+            },
+            "phone": {
+              "type": "string",
+              "description": "Phone"
+            },
+            "email": {
+              "type": "string",
+              "description": "Email"
+            }
+          },
+          "description": "Lender"
+        },
+        "settlement_agent": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Name"
+            },
+            "license": {
+              "type": "string",
+              "description": "License"
+            },
+            "address": {
+              "type": "string",
+              "description": "Address"
+            }
+          },
+          "description": "Settlement agent"
+        }
+      },
+      "description": "Contact information"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "cd_le_comparison_complete": {
+          "type": "boolean",
+          "description": "Cd le comparison complete"
+        },
+        "tolerances_met": {
+          "type": "boolean",
+          "description": "Tolerances met"
+        },
+        "dates_valid": {
+          "type": "boolean",
+          "description": "Dates valid"
+        },
+        "calculations_correct": {
+          "type": "boolean",
+          "description": "Calculations correct"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

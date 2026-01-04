@@ -1,0 +1,163 @@
+CITYWIDE REFERENCE LABORATORY
+456 Diagnostic Way
+Phoenix, AZ 85001
+Phone: (602) 555-0200  Fax: (602) 555-0201
+CLIA: 03D1122334  NPI: 5544332211
+Medical Director: Angela Martinez, MD
+
+===============================================================================
+                        LABORATORY REPORT
+===============================================================================
+
+PATIENT INFORMATION
+-------------------
+Name: DOE, BABY BOY (NEWBORN)
+DOB: 01/15/2024
+Gender: Male
+MRN: NB-2024-00147
+Account #: NICU-2024-0089
+Location: NICU Bed 4
+
+Mother's Name: DOE, JENNIFER L
+Mother's MRN: MRN-998877
+
+ORDERING PROVIDER
+-----------------
+Dr. Rebecca Nguyen, MD
+Neonatology
+NPI: 7788990011
+Order Date: 01/16/2024
+Order #: NB-20240116-003
+
+SPECIMEN INFORMATION
+--------------------
+Specimen Type: Blood (Capillary heel stick)
+Collection Date: 01/16/2024
+Collection Time: 06:30
+Received Date: 01/16/2024
+Received Time: 06:45
+Fasting: N/A (Newborn)
+Specimen ID: NB-2024-334455
+Collection Note: Difficult collection - small sample volume
+
+===============================================================================
+                    ** PRELIMINARY RESULTS **
+===============================================================================
+Report Date: 01/16/2024  Time: 10:15  Status: Preliminary
+Note: Some tests pending due to insufficient sample volume
+
+NEWBORN METABOLIC SCREEN
+===============================================================================
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+Phenylalanine           [PENDING]   -           -                   -
+  Note: Insufficient sample for testing - recollection required
+Thyroid (TSH)           145.8       uIU/mL      <20.0               HH **CRITICAL**
+Free T4                 0.4         ng/dL       0.8-2.0             L
+17-OH Progesterone      [QNS]       -           -                   -
+  Note: Quantity Not Sufficient - recollection needed
+Galactose               [PENDING]   -           -                   -
+Biotinidase             [PENDING]   -           -                   -
+Hemoglobinopathy Screen Normal      -           -                   -
+  Hgb A: 15%  Hgb F: 85%
+
+CRITICAL VALUE NOTIFICATION
+===============================================================================
+CRITICAL VALUE: TSH 145.8 uIU/mL (Reference: <20.0)
+Notification Time: 10:20 on 01/16/2024
+Notified: Dr. Rebecca Nguyen, MD via direct call
+Read-back confirmed: YES
+Documented by: Lab Tech Maria Santos, MT(ASCP)
+
+INTERPRETATION:
+Markedly elevated TSH with low Free T4 consistent with possible congenital
+hypothyroidism. URGENT confirmatory testing and pediatric endocrinology
+consultation recommended.
+
+===============================================================================
+                    BASIC METABOLIC PANEL (Pediatric)
+===============================================================================
+Report Date: 01/16/2024  Time: 09:30  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+Glucose                 45          mg/dL       40-60 (0-24h)
+                                                50-80 (>24h)
+Note: Borderline - recheck in 2 hours recommended
+BUN                     8           mg/dL       3-12
+Creatinine              0.4         mg/dL       0.2-0.9
+Sodium                  138         mEq/L       133-146
+Potassium               5.8         mEq/L       3.7-5.9
+  Note: Possible hemolysis during collection - verify if clinically significant
+Chloride                106         mEq/L       98-113
+CO2 (Bicarbonate)       19          mEq/L       17-24
+Calcium                 8.9         mg/dL       7.0-12.0
+Total Bilirubin         14.2        mg/dL       <12.0 (48h)         H
+Direct Bilirubin        0.3         mg/dL       <0.5
+
+INTERPRETATION:
+Mild hyperbilirubinemia - continue phototherapy monitoring per AAP guidelines.
+Borderline glucose noted - recommend close monitoring.
+
+===============================================================================
+                    COMPLETE BLOOD COUNT (Neonatal)
+===============================================================================
+Report Date: 01/16/2024  Time: 09:15  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+WBC                     18.5        x10^3/uL    9.0-30.0
+RBC                     4.8         x10^6/uL    3.9-5.9
+Hemoglobin              17.2        g/dL        14.0-20.0
+Hematocrit              52.0        %           42-60
+MCV                     108.3       fL          95-115
+MCH                     35.8        pg          31-37
+MCHC                    33.1        g/dL        30-36
+RDW                     16.5        %           14.5-20.0
+Platelets               185         x10^3/uL    150-400
+Nucleated RBC           3           /100 WBC    0-10
+
+Differential:
+Neutrophils (segs)      55          %           30-60
+Neutrophils (bands)     10          %           3-15
+Lymphocytes             25          %           20-40
+Monocytes               8           %           3-10
+Eosinophils             2           %           0-5
+Basophils               0           %           0-1
+
+BLOOD TYPING
+===============================================================================
+Report Date: 01/16/2024  Time: 08:00  Status: Final
+
+ABO Group:              O
+Rh Type:                Positive
+Direct Coombs:          NEGATIVE
+
+Mother's Blood Type:    O Positive
+Father's Blood Type:    Unknown
+
+===============================================================================
+
+OVERALL COMMENTS:
+- CRITICAL: Elevated TSH requiring immediate follow-up for congenital
+  hypothyroidism evaluation
+- Several metabolic screen tests could not be completed due to insufficient
+  sample volume - recollection recommended within 24-48 hours
+- Mild indirect hyperbilirubinemia - continue monitoring
+- CBC within normal limits for age
+- Blood type O Positive, Direct Coombs negative
+
+PENDING TESTS REQUIRING RECOLLECTION:
+1. Phenylalanine (PKU screen)
+2. 17-OH Progesterone (CAH screen)
+3. Galactose
+4. Biotinidase
+
+Report Status: PRELIMINARY - Pending recollection for complete metabolic panel
+
+Report electronically signed by:
+Angela Martinez, MD - Laboratory Director
+01/16/2024 11:00
+
+--- END OF REPORT ---

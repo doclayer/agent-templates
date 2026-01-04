@@ -1,0 +1,1 @@
+Example of routine prescription for blood pressure medication from primary care physician. Demonstrates standard prescription processing with generic substitution and insurance coverage details.

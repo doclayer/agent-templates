@@ -1,0 +1,330 @@
+{
+  "document_type": "lease_agreement",
+  "lease_type": "commercial_sublease",
+  "lease_structure": "modified_gross",
+  "effective_date": "2025-10-15",
+  "agreement_status": "partially_executed",
+
+  "parties": {
+    "landlord": null,
+    "sublandlord": {
+      "name": "Prime Tenant Holdings LLC",
+      "type": "llc",
+      "jurisdiction": "Delaware",
+      "address": "500 Park Avenue, Suite 3200, New York, NY 10022",
+      "contact": null,
+      "signed": true
+    },
+    "tenant": null,
+    "subtenant": {
+      "name": "Startup Innovations Inc.",
+      "type": "corporation",
+      "jurisdiction": "Delaware",
+      "address": "42 Innovation Way, San Francisco, CA 94107",
+      "contact": null,
+      "signed": false,
+      "signature_status": "Pending - Board Approval Required"
+    },
+    "master_landlord": {
+      "name": "Metropolitan Property Partners REIT",
+      "type": "reit",
+      "jurisdiction": "Maryland",
+      "address": "1 Financial Plaza, Boston, MA 02110",
+      "consent_status": "Pending",
+      "additional_conditions": "To be specified"
+    },
+    "guarantor": {
+      "present": false,
+      "name": null,
+      "guarantee_type": null
+    }
+  },
+
+  "master_lease_details": {
+    "master_lease_date": "2018-01-01",
+    "amendments": [
+      "First Amendment (March 15, 2020)",
+      "Second Amendment (July 1, 2022)",
+      "Third Amendment (February 28, 2024)"
+    ],
+    "master_lease_expiration": "2033-12-31",
+    "renewal_options": "Two (2) five-year options",
+    "existing_default": {
+      "present": true,
+      "description": "Unpaid CAM charges",
+      "amount": "$127,450",
+      "cure_deadline": "60 days from Effective Date",
+      "forbearance": "Pending - date TBD"
+    },
+    "sublandlord_security_with_master_landlord": "$1,250,000"
+  },
+
+  "premises": {
+    "property_address": {
+      "street": "500 Park Avenue",
+      "suite_unit": "Suite 3215-3218",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10022"
+    },
+    "building_name": null,
+    "rentable_sqft": 15450,
+    "usable_sqft": 13200,
+    "load_factor": "17.05%",
+    "floor": "32 (partial)",
+    "parking_spaces": "None included - may purchase from garage operator",
+    "storage": null,
+    "permitted_use": "General office use for technology company operations, including software development, administrative functions, and ancillary uses customary for a technology company headquarters",
+    "exclusive_use": "None",
+    "common_areas": [
+      "Building lobby and elevators",
+      "Restrooms on Floor 32",
+      "Shared conference center on Floor 30 (reservation required, additional fees)",
+      "Rooftop terrace (shared, 7am-10pm only)"
+    ],
+    "floor_plan_status": "Pending architectural review - demising wall location TBD"
+  },
+
+  "term": {
+    "commencement_date": "2026-01-01 or Substantial Completion of Sublandlord's Work",
+    "rent_commencement": "2026-01-01",
+    "expiration_date": "2030-12-31",
+    "term_months": 60,
+    "remaining_master_lease_term": "3 years beyond sublease expiration",
+    "early_access": null,
+    "holdover": {
+      "rate_first_60_days": "150% of applicable Base Rent",
+      "rate_thereafter": "200% of applicable Base Rent",
+      "indemnification": "Subtenant indemnifies Sublandlord for Master Landlord claims"
+    }
+  },
+
+  "rent": {
+    "base_rent": {
+      "monthly_amount": "$96,562.50 (Year 1)",
+      "annual_amount": "$1,158,750 (Year 1)",
+      "per_sqft_rate": "$75.00/RSF (Year 1)",
+      "payment_due": null
+    },
+    "rent_schedule": [
+      {"period": "Year 1 (2026)", "monthly_rent": "$96,562.50", "annual_rent": "$1,158,750", "psf": "$75.00"},
+      {"period": "Year 2 (2027)", "monthly_rent": "$99,459.38", "annual_rent": "$1,193,512.50", "psf": "$77.25"},
+      {"period": "Year 3 (2028)", "monthly_rent": "$102,446.38", "annual_rent": "$1,229,356.50", "psf": "$79.57"},
+      {"period": "Year 4 (2029)", "monthly_rent": "$105,510.63", "annual_rent": "$1,266,127.50", "psf": "$81.95"},
+      {"period": "Year 5 (2030)", "monthly_rent": "$108,677.88", "annual_rent": "$1,304,134.50", "psf": "$84.41"}
+    ],
+    "escalations": {
+      "type": "Fixed",
+      "annual_increase": "3.0%",
+      "cpi_floor": null,
+      "cpi_ceiling": null
+    },
+    "free_rent": {
+      "months": 3,
+      "conditions": "Months 1-3 (January-March 2026), no default, does not apply to Additional Rent"
+    }
+  },
+
+  "additional_rent": {
+    "estimated_year_1": "$285,825/year ($23,818.75/month, $18.50/RSF)",
+    "cam_charges": {
+      "estimated_monthly": "$23,818.75 (included in Additional Rent estimate)",
+      "cap": "Controllable expenses capped at 5% annual increase",
+      "base_year": "2025 (not yet finalized by Master Landlord)",
+      "tenant_share": "4.2% of Building (estimated)"
+    },
+    "property_taxes": {
+      "included": false,
+      "tenant_pays": true,
+      "base_year": "2025"
+    },
+    "insurance": {
+      "included": false,
+      "tenant_pays": true
+    },
+    "utilities": {
+      "included": null,
+      "tenant_pays": null,
+      "submeter": null
+    },
+    "gross_up": "Operating Expenses grossed up to 95% occupancy if Building below 95%",
+    "management_fee": "3% of operating expenses"
+  },
+
+  "security_deposit": {
+    "cash_amount": "$325,687.50",
+    "letter_of_credit_amount": "$500,000",
+    "total_security": "$825,687.50",
+    "months_rent": "3 months Year 1 Base Rent + Additional Rent (for cash)",
+    "letter_of_credit": true,
+    "lc_requirements": [
+      "Irrevocable and unconditional",
+      "Sublandlord as beneficiary",
+      "Drawable on sight draft",
+      "Auto-renew annually",
+      "Bank rated A or better"
+    ],
+    "lc_form_status": "Subject to Sublandlord's bank approval",
+    "reduction_schedule": "Cash reduced 50% after Year 2; LC reduced to $250,000 after Year 3",
+    "interest": false,
+    "return_timing": null
+  },
+
+  "renewal_options": {
+    "available": true,
+    "number_of_options": 1,
+    "term_per_option": "2 years",
+    "notice_required": "12 months prior to Initial Term Expiration",
+    "rent_determination": "95% of then-prevailing market rate, minimum of final year rent",
+    "fair_market_value": true,
+    "fixed_increase": null,
+    "conditions": "No uncured default at notice and commencement"
+  },
+
+  "early_termination": {
+    "right": true,
+    "effective_date": "2028-12-31",
+    "notice_required": "12 months",
+    "termination_fee": "6 months Base Rent plus unamortized TI Costs"
+  },
+
+  "expansion_rights": {
+    "right_of_first_refusal": false,
+    "right_of_first_offer": false,
+    "expansion_space": null,
+    "exercise_notice": null
+  },
+
+  "tenant_improvements": {
+    "sublandlord_work": {
+      "description": "Demising walls, HVAC zoning, ceiling grid and lighting, fire/life safety",
+      "estimated_cost": "$150,000 - $200,000",
+      "completion_deadline": "2025-12-15"
+    },
+    "tenant_improvement_allowance": "$772,500",
+    "ti_per_sqft": "$50.00/RSF",
+    "subtenant_work": [
+      "Interior build-out per approved plans",
+      "All permits and approvals",
+      "Low-voltage cabling and IT",
+      "FF&E"
+    ],
+    "plan_approval": "Required from both Sublandlord and Master Landlord (4-6 week process)",
+    "unused_allowance": "Not refunded or credited",
+    "removal_at_termination": "Required unless Sublandlord elects to retain"
+  },
+
+  "maintenance_repairs": {
+    "landlord_responsible": null,
+    "tenant_responsible": null,
+    "hvac": "Additional HVAC beyond Building standard at $75/hour",
+    "structural": null,
+    "roof": null,
+    "common_areas": "Per Master Lease (excerpted in Exhibit C)"
+  },
+
+  "insurance_requirements": {
+    "tenant_insurance": {
+      "general_liability": "$2,000,000 per occurrence / $5,000,000 aggregate",
+      "property_insurance": "Full replacement cost of Subtenant's property",
+      "workers_comp": "Statutory limits",
+      "business_interruption": "12 months coverage",
+      "additional_insured": true,
+      "waiver_of_subrogation": true
+    },
+    "additional_insureds": [
+      "Sublandlord and its managing members",
+      "Master Landlord",
+      "Building manager",
+      "Any mortgagee identified by Master Landlord"
+    ]
+  },
+
+  "assignment_subletting": {
+    "permitted": false,
+    "landlord_consent": "Required from both Sublandlord (not unreasonably withheld) and Master Landlord",
+    "recapture_right": true,
+    "profit_sharing": "50% of Excess Rent (net of transaction costs) to Sublandlord",
+    "affiliate_transfers": null
+  },
+
+  "subordination_provisions": {
+    "sublease_subordinate_to_master_lease": true,
+    "master_lease_termination_effect": "Sublease simultaneously terminates",
+    "recognition_agreement": {
+      "available": true,
+      "conditions": "If Master Lease terminates due to Sublandlord default (not casualty, condemnation, or Subtenant acts)",
+      "direct_lease_offer": "Master Landlord will offer direct lease on standard form at market rates",
+      "acceptance_period": "30 days"
+    }
+  },
+
+  "default_remedies": {
+    "monetary_default_cure": "5 days (no grace period)",
+    "non_monetary_cure": "30 days (up to 60 days if diligently pursuing cure)",
+    "landlord_remedies": [
+      "Terminate Sublease",
+      "Terminate possession without terminating Sublease",
+      "Self-help and charge costs",
+      "Any remedy at law or equity"
+    ],
+    "master_landlord_cure_right": true
+  },
+
+  "existing_conditions": {
+    "as_is": true,
+    "representations_disclaimed": [
+      "Condition of MEP systems",
+      "Hazardous materials",
+      "Suitability for intended use",
+      "ADA compliance"
+    ],
+    "environmental": "Phase I ESA completed 2017 - no known issues, but outdated",
+    "building_conditions": [
+      "48-hour advance notice for after-hours access",
+      "Freight elevator scheduling required",
+      "Elevator modernization project 2026-2027 may affect Building systems"
+    ]
+  },
+
+  "miscellaneous": {
+    "quiet_enjoyment": null,
+    "subordination": true,
+    "estoppel_certificates": null,
+    "relocation_right": false,
+    "force_majeure": null,
+    "governing_law": "New York",
+    "jurisdiction": "New York County, New York (exclusive)",
+    "jury_waiver": true,
+    "attorneys_fees": null
+  },
+
+  "exhibits": [
+    {"exhibit_id": "Exhibit A", "title": "Floor Plan", "status": "Pending architectural review"},
+    {"exhibit_id": "Exhibit B", "title": "Sublandlord's Work", "status": "Attached"},
+    {"exhibit_id": "Exhibit C", "title": "Master Lease Excerpts", "status": "Attached"},
+    {"exhibit_id": "Exhibit D", "title": "Form of Letter of Credit", "status": "Subject to bank approval"}
+  ],
+
+  "signatures": {
+    "sublandlord_signed": true,
+    "sublandlord_signatory": "David Chen, Managing Member",
+    "subtenant_signed": false,
+    "subtenant_signatory": "Pending - Board Approval Required",
+    "master_landlord_consent_signed": false,
+    "master_landlord_signatory": "Awaiting Signature",
+    "guarantor_signed": false,
+    "date_signed": "2025-10-15"
+  },
+
+  "validation": {
+    "premises_identified": true,
+    "term_specified": true,
+    "rent_clear": true,
+    "use_defined": true,
+    "maintenance_allocated": false,
+    "master_landlord_consent": "Pending",
+    "existing_default_disclosed": true,
+    "document_status": "Partially executed - Subtenant and Master Landlord signatures pending"
+  }
+}

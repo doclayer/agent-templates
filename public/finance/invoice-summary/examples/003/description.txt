@@ -1,0 +1,1 @@
+Edge case with missing fields, redacted information, and non-standard formatting. Tests handling of missing invoice number, redacted client name, "Net 30" payment terms instead of specific due date, USD prefix currency format, and missing optional address fields.

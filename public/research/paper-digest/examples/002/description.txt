@@ -1,0 +1,1 @@
+Example showing extraction of technical paper summary with evaluation metrics, datasets used, and comparison to related work. Creates executive summary highlighting novel contributions and reproducibility information.

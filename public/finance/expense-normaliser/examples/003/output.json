@@ -1,0 +1,212 @@
+{
+  "document_type": "expense_report",
+  "date": "2024-11-28",
+  "employee": "Alexandra Petrov",
+  "employee_id": "EMP-2024-0892",
+  "department": "Business Development - EMEA",
+  "report_period": {
+    "start_date": "2024-11-15",
+    "end_date": "2024-11-22"
+  },
+  "trip_purpose": "TechCon Europe 2024 - Berlin, Germany + Client meetings in London, UK",
+  "currencies_used": ["EUR", "GBP", "USD"],
+  "exchange_rates": {
+    "eur_usd": 1.0892,
+    "gbp_usd": 1.2645,
+    "rate_date": "2024-11-25"
+  },
+  "line_items": [
+    {
+      "item": "Round-trip JFK to Berlin (via London) - British Airways",
+      "date": "2024-11-15",
+      "vendor": "British Airways",
+      "receipt_number": "BA-2024-8876543",
+      "original_amount": "GBP 892.00",
+      "amount": "$1,127.69",
+      "category": "Airfare",
+      "gl_code": "6100-Travel-Airfare"
+    },
+    {
+      "item": "Hotel accommodation - Berlin Marriott (3 nights)",
+      "date": "2024-11-16",
+      "vendor": "Marriott Hotels",
+      "receipt_number": "MAR-DE-987654",
+      "original_amount": "EUR 899.64 (incl. 19% VAT)",
+      "amount": "$979.74",
+      "category": "Lodging",
+      "gl_code": "6110-Travel-Lodging",
+      "vat_amount": "EUR 143.64"
+    },
+    {
+      "item": "Hotel accommodation - The Goring London (2 nights)",
+      "date": "2024-11-19",
+      "vendor": "The Goring Hotel",
+      "receipt_number": "GOR-UK-2024-5432",
+      "original_amount": "GBP 294.00 (incl. 20% VAT)",
+      "amount": "$371.76",
+      "category": "Lodging",
+      "gl_code": "6110-Travel-Lodging",
+      "vat_amount": "GBP 49.00",
+      "policy_exception": "Per diem exceeded - manager approved"
+    },
+    {
+      "item": "TechCon Europe 2024 - Full Access Pass",
+      "date": "2024-11-10",
+      "vendor": "TechCon Events GmbH",
+      "receipt_number": "TC-2024-EU-00892",
+      "original_amount": "EUR 1,487.50 (incl. 19% VAT)",
+      "amount": "$1,620.19",
+      "category": "Conferences",
+      "gl_code": "6400-Professional Development",
+      "vat_amount": "EUR 237.50"
+    },
+    {
+      "item": "Client dinner - The Ivy, London",
+      "date": "2024-11-20",
+      "vendor": "The Ivy",
+      "receipt_number": "IVY-2024-9821",
+      "original_amount": "GBP 217.93 (incl. 15% tip)",
+      "amount": "$275.56",
+      "category": "Client Entertainment",
+      "gl_code": "6200-Client Entertainment",
+      "attendees": ["A. Petrov", "J. Smith (Acme Corp)", "M. Jones (Acme Corp)"],
+      "business_purpose": "Q1 2025 partnership discussion",
+      "receipt_note": "Receipt damaged - amount from credit card statement"
+    },
+    {
+      "item": "Team lunch - Restaurant Fischers Fritz, Berlin",
+      "date": "2024-11-17",
+      "vendor": "Restaurant Fischers Fritz",
+      "receipt_number": "FF-DE-34521",
+      "original_amount": "EUR 186.59 (incl. 19% VAT)",
+      "amount": "$203.25",
+      "category": "Team Meals",
+      "gl_code": "6210-Employee Meals",
+      "vat_amount": "EUR 29.79"
+    },
+    {
+      "item": "Taxi - Berlin Airport to Hotel",
+      "date": "2024-11-16",
+      "vendor": "Berlin Taxi",
+      "receipt_number": "BT-112233",
+      "original_amount": "EUR 48.50",
+      "amount": "$52.83",
+      "category": "Ground Transportation"
+    },
+    {
+      "item": "Uber - London Heathrow to Hotel",
+      "date": "2024-11-19",
+      "vendor": "Uber",
+      "receipt_number": "UBER-2024-UK-8765",
+      "original_amount": "GBP 67.50",
+      "amount": "$85.35",
+      "category": "Ground Transportation"
+    },
+    {
+      "item": "Eurostar - Berlin to London",
+      "date": "2024-11-19",
+      "vendor": "Eurostar",
+      "receipt_number": "ES-2024-00892341",
+      "original_amount": "EUR 189.00",
+      "amount": "$205.86",
+      "category": "Ground Transportation"
+    },
+    {
+      "item": "Metro passes - Berlin and London (consolidated)",
+      "date": "2024-11-16",
+      "vendor": "Multiple",
+      "receipt_number": "Various",
+      "original_amount": "EUR 28.50 + GBP 15.00",
+      "amount": "$50.00",
+      "category": "Ground Transportation",
+      "note": "Consolidated from multiple small receipts"
+    },
+    {
+      "item": "Hotel bellman tip - Berlin",
+      "date": "2024-11-16",
+      "vendor": "Cash tip",
+      "receipt_number": "N/A",
+      "original_amount": "EUR 10.00",
+      "amount": "$10.89",
+      "category": "Miscellaneous",
+      "missing_receipt": true,
+      "note": "Signed declaration attached per expense policy"
+    },
+    {
+      "item": "Business center printing - conference materials",
+      "date": "2024-11-17",
+      "vendor": "Hotel Marriott Berlin",
+      "receipt_number": "MAR-BC-4521",
+      "original_amount": "EUR 45.00",
+      "amount": "$49.01",
+      "category": "Office Supplies"
+    },
+    {
+      "item": "Emergency supplies - luggage delay",
+      "date": "2024-11-16",
+      "vendor": "Kaufhaus des Westens (KaDeWe)",
+      "receipt_number": "KDW-2024-87654",
+      "original_amount": "EUR 124.50",
+      "amount": "$135.60",
+      "category": "Miscellaneous - Emergency Expense",
+      "emergency_expense": true,
+      "note": "Luggage delayed 36 hours - HR pre-approved"
+    },
+    {
+      "item": "Pre-trip supplies",
+      "date": "2024-11-14",
+      "vendor": "Various",
+      "original_amount": "$345.00",
+      "amount": "$345.00",
+      "category": "Miscellaneous"
+    }
+  ],
+  "currency_summary": {
+    "eur_total": "EUR 3,019.23",
+    "eur_converted": "$3,288.55",
+    "gbp_total": "GBP 1,486.43",
+    "gbp_converted": "$1,879.39",
+    "usd_total": "$345.00"
+  },
+  "category_totals": {
+    "airfare": "$1,127.69",
+    "lodging": "$1,351.50",
+    "conferences": "$1,620.19",
+    "client_entertainment": "$275.56",
+    "team_meals": "$203.25",
+    "ground_transportation": "$394.04",
+    "office_supplies": "$49.01",
+    "miscellaneous": "$491.49"
+  },
+  "vat_summary": {
+    "german_vat_19_percent": "EUR 410.93",
+    "uk_vat_20_percent": "GBP 49.00",
+    "total_vat_usd": "$509.57"
+  },
+  "total": "$5,512.94",
+  "currency": "USD",
+  "policy_exceptions": [
+    {
+      "type": "Per diem exceeded",
+      "location": "London",
+      "details": "GBP 122.50/night vs GBP 100 limit",
+      "approval": "M. Thompson, Nov 19, 2024"
+    },
+    {
+      "type": "Missing receipt",
+      "item": "Hotel bellman tip",
+      "amount": "EUR 10.00",
+      "resolution": "Signed declaration attached"
+    },
+    {
+      "type": "Emergency expense",
+      "item": "Lost luggage supplies",
+      "amount": "EUR 124.50",
+      "approval": "HR pre-approved"
+    }
+  ],
+  "manager_approval": {
+    "name": "Marcus Thompson",
+    "date": "2024-11-29"
+  }
+}

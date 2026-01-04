@@ -1,0 +1,64 @@
+SANCTIONS SCREENING - INCOMPLETE REPORT
+========================================
+
+Ref: PARTIAL-2024-????
+Date: 15/03/24 (date format unclear - could be March 15 or 15 March)
+
+ENTITY INFORMATION
+------------------
+Name: [DATA CORRUPTED] Zhang Wei / Zhang Wei (partial OCR failure)
+Type: ???
+DOB: N/A - NOT PROVIDED
+Nationality: Chinese (PRC) / Taiwanese? (conflicting records)
+ID Documents: MISSING
+
+SCREENING STATUS: PARTIAL FAILURE
+---------------------------------
+
+OFAC CHECK: ERROR - CONNECTION TIMEOUT
+Database response: HTTP 504 Gateway Timeout
+Retry attempts: 3
+Status: INCONCLUSIVE
+
+EU SANCTIONS: NEGATIVE (completed)
+
+UN SANCTIONS: [PENDING] - Manual review queue
+
+PEP CHECK:
+Status: UNABLE TO DETERMINE
+Notes: Common name variant. Potential matches found:
+  - Zhang Wei (DOB unknown) - Former official, Ministry of Commerce
+  - ZHANG WEI (b. 1970) - State Council member
+  - zhang, wei - Local government, Guangdong Province
+  Cannot confirm identity without additional documentation.
+
+ADVERSE MEDIA:
+Search Status: PARTIAL
+Results in Mandarin Chinese:
+
+"Zhang Wei, GH2024-01-15, ..."
+"..."
+
+English translation unavailable. Results not reviewed.
+
+RISK ASSESSMENT
+---------------
+Risk Level: CANNOT DETERMINE
+Risk Score: --/100 (scoring system offline)
+
+Issues Identified:
+- Multiple data quality problems
+- Identity verification incomplete
+- Screening provider systems partially unavailable
+- Multilingual content requires manual translation
+
+RECOMMENDED ACTION: PENDING_REVIEW
+This case has been placed in manual review queue.
+Required: Additional identity documentation, system retry, translator review
+
+Analyst Notes: System outage affected screening completeness.
+Case auto-escalated due to inconclusive results.
+
+---
+WARNING: This report contains incomplete data and should not be used
+for final compliance decisions without resolution of open issues.

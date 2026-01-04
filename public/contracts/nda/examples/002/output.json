@@ -1,0 +1,175 @@
+{
+  "document_type": "nda",
+  "nda_type": "unilateral",
+  "document_title": "Confidentiality Agreement",
+  "effective_date": "2025-01-08",
+
+  "parties": {
+    "disclosing_party": {
+      "name": "Startup Innovations LLC",
+      "type": "llc",
+      "jurisdiction": null,
+      "address": "789 Startup Lane, San Jose, CA 95131",
+      "defined_term": "Company"
+    },
+    "receiving_party": {
+      "name": "Michael Chen",
+      "type": "individual",
+      "jurisdiction": null,
+      "address": null,
+      "defined_term": "Consultant"
+    },
+    "additional_parties": []
+  },
+
+  "purpose": {
+    "stated_purpose": "Consultant engagement with Startup Innovations LLC",
+    "permitted_use": "Performing consulting services",
+    "project_name": null
+  },
+
+  "confidential_information": {
+    "definition": "Confidential and proprietary information of the Company",
+    "includes": [
+      "Product designs and prototypes",
+      "Source code and technical documentation",
+      "Business strategies and roadmaps",
+      "Customer information and sales data",
+      "Financial projections"
+    ],
+    "marking_required": false,
+    "oral_disclosure_requirements": null,
+    "confirmation_period": null
+  },
+
+  "exclusions": {
+    "standard_exclusions": [],
+    "custom_exclusions": [],
+    "exclusion_burden": null
+  },
+
+  "obligations": {
+    "confidentiality_standard": null,
+    "non_disclosure": "Not disclose to any third party without Company's prior written consent",
+    "non_use": "Use solely for performing consulting services",
+    "protection_measures": null,
+    "need_to_know": false,
+    "notification_of_breach": null
+  },
+
+  "permitted_disclosures": {
+    "employees": false,
+    "contractors": false,
+    "advisors": false,
+    "affiliates": false,
+    "written_consent": "Required for any third party disclosure",
+    "legal_requirement": null,
+    "prior_notice_required": false
+  },
+
+  "representatives": {
+    "may_disclose_to": [],
+    "binding_requirements": null,
+    "liability_for_representatives": null
+  },
+
+  "term": {
+    "agreement_term": null,
+    "term_years": null,
+    "term_start": null,
+    "term_end": null,
+    "confidentiality_survival": "2 years following end of engagement",
+    "survival_period_years": 2,
+    "perpetual_for_trade_secrets": false
+  },
+
+  "return_destruction": {
+    "trigger": "Termination of engagement or Company's request",
+    "return_required": true,
+    "destruction_permitted": false,
+    "certification_required": false,
+    "retention_exceptions": null,
+    "electronic_copies": null,
+    "timeframe_days": null
+  },
+
+  "remedies": {
+    "injunctive_relief": true,
+    "specific_performance": false,
+    "monetary_damages": false,
+    "attorneys_fees": null,
+    "liquidated_damages": null
+  },
+
+  "intellectual_property": {
+    "no_license_granted": false,
+    "ownership_retained": null,
+    "no_implied_rights": false,
+    "feedback_ownership": null
+  },
+
+  "non_solicitation": {
+    "present": false,
+    "scope": null,
+    "duration": null,
+    "trigger": null
+  },
+
+  "non_compete": {
+    "present": false,
+    "scope": null,
+    "duration": null
+  },
+
+  "warranties": {
+    "accuracy_warranty": false,
+    "authority_warranty": false,
+    "as_is_disclaimer": false,
+    "no_obligation_to_disclose": false
+  },
+
+  "governing_law": {
+    "jurisdiction": "California",
+    "venue": null,
+    "jury_waiver": false,
+    "arbitration": false
+  },
+
+  "general_provisions": {
+    "entire_agreement": false,
+    "amendments": null,
+    "assignment": null,
+    "severability": false,
+    "waiver": null,
+    "notices": null
+  },
+
+  "signatures": {
+    "disclosing_party_signed": false,
+    "disclosing_party_signatory": null,
+    "receiving_party_signed": true,
+    "receiving_party_signatory": "Michael Chen",
+    "date_signed": "2025-01-08"
+  },
+
+  "risk_analysis": {
+    "risk_level": "medium",
+    "risk_factors": [
+      "No standard exclusions defined",
+      "Unilateral obligation on consultant"
+    ],
+    "missing_protections": [
+      "Standard exclusions for public information",
+      "Independent development protection"
+    ],
+    "unusual_terms": []
+  },
+
+  "validation": {
+    "parties_identified": true,
+    "term_specified": true,
+    "confidential_info_defined": true,
+    "obligations_clear": true,
+    "signatures_present": true
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Identity Document Verification Schema",
+  "description": "JSON Schema for identity document verification with fraud detection",
+  "type": "object",
+  "required": [
+    "verification_result",
+    "confidence_score",
+    "risk_level",
+    "document_classification",
+    "extracted_data",
+    "consistency_checks",
+    "fraud_indicators"
+  ],
+  "properties": {
+    "verification_result": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "FAIL",
+        "REVIEW"
+      ],
+      "description": "Overall verification result"
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence score (0.0-1.0)"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ],
+      "description": "Risk assessment level"
+    },
+    "document_classification": {
+      "type": "object",
+      "required": [
+        "document_type",
+        "issuing_country"
+      ],
+      "properties": {
+        "document_type": {
+          "type": "string",
+          "enum": [
+            "passport",
+            "drivers_license",
+            "national_id",
+            "residence_permit"
+          ],
+          "description": "Type of document"
+        },
+        "issuing_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        "issuing_country_name": {
+          "type": "string",
+          "description": "Full country name"
+        },
+        "document_subtype": {
+          "type": "string",
+          "description": "Subtype (ordinary, diplomatic, service, etc.)"
+        },
+        "format_version": {
+          "type": "string",
+          "description": "Format description"
+        }
+      },
+      "description": "Document classification"
+    },
+    "extracted_data": {
+      "type": "object",
+      "properties": {
+        "document_number": {
+          "type": "string",
+          "description": "Primary document identifier"
+        },
+        "full_name": {
+          "type": "string",
+          "description": "Complete name"
+        },
+        "surname": {
+          "type": "string",
+          "description": "Family name"
+        },
+        "given_names": {
+          "type": "string",
+          "description": "First/middle names"
+        },
+        "date_of_birth": {
+          "type": "string",
+          "format": "date",
+          "description": "DOB in YYYY-MM-DD"
+        },
+        "sex": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F",
+            "X"
+          ],
+          "description": "Sex"
+        },
+        "nationality": {
+          "type": "string",
+          "description": "Nationality"
+        },
+        "expiry_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Expiry in YYYY-MM-DD"
+        },
+        "issue_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Issue date in YYYY-MM-DD"
+        },
+        "place_of_birth": {
+          "type": "string",
+          "description": "Birth location"
+        },
+        "address": {
+          "type": "string",
+          "description": "Address if present"
+        },
+        "mrz_data": {
+          "type": "string",
+          "description": "Full MRZ if present"
+        }
+      },
+      "description": "Extracted data"
+    },
+    "consistency_checks": {
+      "type": "object",
+      "properties": {
+        "mrz_visual_match": {
+          "type": "boolean",
+          "description": "MRZ matches visual zone"
+        },
+        "mrz_checksum_valid": {
+          "type": "boolean",
+          "description": "MRZ check digits valid"
+        },
+        "dates_logical": {
+          "type": "boolean",
+          "description": "Dates are logical"
+        },
+        "name_format_valid": {
+          "type": "boolean",
+          "description": "Name format is valid"
+        },
+        "document_number_format": {
+          "type": "boolean",
+          "description": "Document number format valid"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Specific check results"
+        }
+      },
+      "description": "Consistency checks"
+    },
+    "fraud_indicators": {
+      "type": "object",
+      "properties": {
+        "tampering_detected": {
+          "type": "boolean",
+          "description": "Evidence of tampering"
+        },
+        "font_inconsistencies": {
+          "type": "boolean",
+          "description": "Font issues detected"
+        },
+        "photo_manipulation": {
+          "type": "boolean",
+          "description": "Photo manipulation detected"
+        },
+        "security_features_present": {
+          "type": "boolean",
+          "description": "Expected security features present"
+        },
+        "unusual_wear_pattern": {
+          "type": "boolean",
+          "description": "Unusual wear pattern"
+        },
+        "mrz_alterations": {
+          "type": "boolean",
+          "description": "MRZ shows alterations"
+        },
+        "indicators_found": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of specific indicators"
+        },
+        "fraud_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Fraud likelihood (0.0-1.0)"
+        }
+      },
+      "description": "Fraud indicators"
+    },
+    "security_features": {
+      "type": "object",
+      "properties": {
+        "hologram_visible": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "Hologram visible (true/false/unknown)"
+        },
+        "uv_features": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "UV features (true/false/unknown)"
+        },
+        "microprinting": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "Microprinting (true/false/unknown)"
+        },
+        "biometric_chip_symbol": {
+          "type": "boolean",
+          "description": "Biometric chip symbol present"
+        },
+        "watermark": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "Watermark (true/false/unknown)"
+        },
+        "security_thread": {
+          "type": [
+            "boolean",
+            "string"
+          ],
+          "description": "Security thread (true/false/unknown)"
+        },
+        "features_expected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Expected features for document type"
+        },
+        "features_verified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Verified features"
+        }
+      },
+      "description": "Security features"
+    },
+    "compliance_assessment": {
+      "type": "object",
+      "properties": {
+        "kyc_acceptable": {
+          "type": "boolean",
+          "description": "Acceptable for KYC"
+        },
+        "document_expired": {
+          "type": "boolean",
+          "description": "Document is expired"
+        },
+        "document_expiring_soon": {
+          "type": "boolean",
+          "description": "Expiring within 6 months"
+        },
+        "age_verified": {
+          "type": "boolean",
+          "description": "Age could be verified"
+        },
+        "minimum_age_check": {
+          "type": "object",
+          "properties": {
+            "required_age": {
+              "type": "integer",
+              "description": "Required age"
+            },
+            "actual_age": {
+              "type": "integer",
+              "description": "Actual age"
+            },
+            "passes": {
+              "type": "boolean",
+              "description": "Passes"
+            }
+          },
+          "description": "Minimum age check"
+        },
+        "pep_screening_recommended": {
+          "type": "boolean",
+          "description": "PEP screening recommended"
+        },
+        "sanctions_screening_recommended": {
+          "type": "boolean",
+          "description": "Sanctions screening recommended"
+        },
+        "additional_verification_needed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Additional checks recommended"
+        }
+      },
+      "description": "Compliance assessment"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "severity": {
+            "type": "string",
+            "enum": [
+              "CRITICAL",
+              "HIGH",
+              "MEDIUM",
+              "LOW",
+              "INFO"
+            ],
+            "description": "Severity"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "FRAUD",
+              "CONSISTENCY",
+              "EXPIRY",
+              "FORMAT",
+              "DATA_QUALITY"
+            ],
+            "description": "Category"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "field_affected": {
+            "type": "string",
+            "description": "Field affected"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommendation"
+          }
+        }
+      },
+      "description": "Issues"
+    },
+    "audit_trail": {
+      "type": "object",
+      "properties": {
+        "verification_timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp"
+        },
+        "model_used": {
+          "type": "string",
+          "description": "Model identifier"
+        },
+        "extraction_confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Extraction confidence"
+        },
+        "verification_version": {
+          "type": "string",
+          "description": "Verification version"
+        }
+      },
+      "description": "Audit trail"
+    }
+  },
+  "additionalProperties": false
+}

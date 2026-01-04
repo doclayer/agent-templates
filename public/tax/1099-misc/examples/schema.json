@@ -1,0 +1,251 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IRS Form 1099-MISC Extraction Schema",
+  "description": "JSON Schema for extracted IRS Form 1099-MISC (Miscellaneous Information) data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "tax_year",
+    "payer",
+    "recipient",
+    "income_amounts"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "1099-misc",
+      "description": "Document type identifier"
+    },
+    "tax_year": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$",
+      "description": "Tax year in YYYY format"
+    },
+    "form_copy": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "1",
+        "2"
+      ],
+      "description": "Copy designation"
+    },
+    "corrected": {
+      "type": "boolean",
+      "description": "Whether this is a corrected form"
+    },
+    "void": {
+      "type": "boolean",
+      "description": "Whether this form is void"
+    },
+    "payer": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Payer's name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Payer TIN (masked)"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Phone number if shown"
+        }
+      },
+      "description": "Payer"
+    },
+    "recipient": {
+      "type": "object",
+      "required": [
+        "name",
+        "tin"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Recipient's name"
+        },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            }
+          },
+          "description": "Address"
+        },
+        "tin": {
+          "type": "string",
+          "description": "Recipient TIN (masked)"
+        },
+        "tin_type": {
+          "type": "string",
+          "enum": [
+            "SSN",
+            "EIN"
+          ],
+          "description": "Type of TIN"
+        },
+        "account_number": {
+          "type": "string",
+          "description": "Account number if shown"
+        }
+      },
+      "description": "Recipient"
+    },
+    "income_amounts": {
+      "type": "object",
+      "properties": {
+        "box_1_rents": {
+          "type": "string",
+          "description": "Rents"
+        },
+        "box_2_royalties": {
+          "type": "string",
+          "description": "Royalties"
+        },
+        "box_3_other_income": {
+          "type": "string",
+          "description": "Other income"
+        },
+        "box_4_federal_tax_withheld": {
+          "type": "string",
+          "description": "Federal income tax withheld"
+        },
+        "box_5_fishing_boat_proceeds": {
+          "type": "string",
+          "description": "Fishing boat proceeds"
+        },
+        "box_6_medical_payments": {
+          "type": "string",
+          "description": "Medical and health care payments"
+        },
+        "box_7_payer_direct_sales": {
+          "type": "string",
+          "description": "Payer made direct sales of $5,000 or more"
+        },
+        "box_8_substitute_payments": {
+          "type": "string",
+          "description": "Substitute payments in lieu of dividends or interest"
+        },
+        "box_9_crop_insurance": {
+          "type": "string",
+          "description": "Crop insurance proceeds"
+        },
+        "box_10_gross_proceeds_attorney": {
+          "type": "string",
+          "description": "Gross proceeds paid to an attorney"
+        },
+        "box_11_fish_resale": {
+          "type": "string",
+          "description": "Fish purchased for resale"
+        },
+        "box_12_section_409a_deferrals": {
+          "type": "string",
+          "description": "Section 409A deferrals"
+        },
+        "box_13_fatca_filing": {
+          "type": "boolean",
+          "description": "FATCA filing requirement checkbox"
+        },
+        "box_14_excess_golden_parachute": {
+          "type": "string",
+          "description": "Excess golden parachute payments"
+        },
+        "box_15_nonqualified_deferred_comp": {
+          "type": "string",
+          "description": "Nonqualified deferred compensation"
+        }
+      },
+      "description": "Income amounts"
+    },
+    "state_info": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "description": "State code"
+          },
+          "state_id": {
+            "type": "string",
+            "description": "State payer's ID number"
+          },
+          "state_income": {
+            "type": "string",
+            "description": "State income"
+          }
+        }
+      },
+      "description": "State info"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "payer_tin_valid": {
+          "type": "boolean",
+          "description": "Payer tin valid"
+        },
+        "recipient_tin_valid": {
+          "type": "boolean",
+          "description": "Recipient tin valid"
+        },
+        "amounts_present": {
+          "type": "boolean",
+          "description": "Amounts present"
+        },
+        "year_valid": {
+          "type": "boolean",
+          "description": "Year valid"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

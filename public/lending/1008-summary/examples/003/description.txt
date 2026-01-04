@@ -1,0 +1,1 @@
+Edge case: Jumbo ARM loan requiring manual underwriting due to high DTI at qualifying rate (54%), with comprehensive compensating factors, second-level review, and ARM payment shock analysis. Demonstrates extraction of complex ARM terms, dual qualifying rate calculations, extensive reserves documentation, and manual underwriting approval with conditions.

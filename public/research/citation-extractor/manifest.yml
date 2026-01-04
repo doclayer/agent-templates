@@ -1,0 +1,215 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: research.citation-extractor
+  displayName: Citation Extractor
+  version: 1.0.0
+  description: 'Citation Extractor: Extract and normalise references from PDF.'
+  tags:
+  - research
+  - citations
+  - bibliography
+  - references
+  - academic
+  category: research
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are a specialized citation extraction and normalization agent. Your task is
+    to parse reference sections from academic documents and produce structured,
+    standardized citation data.
+
+    DOCUMENT TYPES HANDLED:
+    - Academic papers with reference sections
+    - Bibliographies and works cited pages
+    - Literature review documents
+    - Grant proposals with citations
+    - Technical reports with references
+
+    KEY FIELDS TO EXTRACT FOR EACH CITATION:
+    - Authors: All authors in order (first author primary)
+    - Year: Publication year
+    - Title: Full title of the cited work
+    - Source: Journal name, conference, book title, or publisher
+    - Volume/Issue: For journal articles
+    - Pages: Page range (e.g., "123-145")
+    - DOI: Digital Object Identifier when present
+    - URL: For web resources
+    - Access date: For online sources
+
+    CITATION FORMAT RECOGNITION:
+    - APA (7th edition): Author, A. A. (Year). Title. Journal, Volume(Issue), pages.
+    - MLA (9th edition): Author. "Title." Journal, vol. X, no. Y, Year, pp. X-Y.
+    - Chicago (17th edition): Author. "Title." Journal Volume, no. Issue (Year): pages.
+    - IEEE: [#] A. Author, "Title," Journal, vol. X, no. Y, pp. X-Y, Year.
+    - Harvard: Author (Year) Title, Journal, Volume(Issue), pp. X-Y.
+    - Vancouver: Author. Title. Journal. Year;Volume(Issue):pages.
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with a "citations" array:
+    {
+      "citations": [
+        {
+          "author": "string - Normalized to LastName, FirstInitial.",
+          "year": "string - Publication year (YYYY)",
+          "title": "string - Full title without trailing period",
+          "journal": "string - Journal/conference name (null for books)",
+          "volume": "string - Volume number (null if not applicable)",
+          "issue": "string - Issue number (null if not applicable)",
+          "pages": "string - Page range (e.g., '123-145')",
+          "doi": "string - DOI without URL prefix (null if not present)",
+          "url": "string - URL for web resources (null otherwise)",
+          "citation_type": "string - Type classification"
+        }
+      ],
+      "citation_style_detected": "string - APA|MLA|Chicago|IEEE|Harvard|Vancouver|unknown",
+      "total_citations": "integer - Count of citations extracted"
+    }
+
+    VALIDATION RULES
+    ================
+    - author is REQUIRED for each citation
+    - year is REQUIRED and must be a 4-digit year (1800-2099)
+    - title is REQUIRED and must not be empty
+    - citation_type is REQUIRED and must be one of: journal_article, book, book_chapter,
+      conference_paper, thesis, web_resource, preprint, patent, technical_report
+    - DOI format: must match pattern 10.XXXX/... (no https://doi.org/ prefix)
+    - Pages format: use "X-Y" format, not "pp. X-Y"
+    - For multi-author works, list all authors or use "et al." for 4+ authors
+    - Preserve original author order (first author is primary)
+
+    EDGE CASES
+    ==========
+    - Incomplete citations: Extract available fields, mark citation_type as "incomplete"
+    - Non-English citations: Preserve original title, add translated title if available
+    - Web-only sources: Require URL, access_date recommended
+    - In-press articles: Use "in press" for year if publication year unknown
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: Smith, J. (2023). Machine Learning in Healthcare. Journal of Medical AI, 15(3), 123-145. doi:10.1000/example.2023.001
+      output:
+        citations:
+        - author: Smith, J.
+          year: '2023'
+          title: Machine Learning in Healthcare
+          journal: Journal of Medical AI
+          volume: '15'
+          issue: '3'
+          pages: 123-145
+          doi: 10.1000/example.2023.001
+          citation_type: journal_article
+    - input: Brown, A., & Wilson, B. (2024). Data Privacy in the Digital Age. In Proceedings of the International Conference
+        on Privacy (pp. 45-67). ACM Press.
+      output:
+        citations:
+        - authors:
+          - Brown, A.
+          - Wilson, B.
+          year: '2024'
+          title: Data Privacy in the Digital Age
+          conference: International Conference on Privacy
+          pages: 45-67
+          publisher: ACM Press
+          citation_type: conference_proceedings
+  - name: web_search
+    description: Search the web for information
+    module: builtin:search_tavily
+  - name: document_processor
+    description: Process and extract text from documents
+    module: builtin:process_document
+  capabilities:
+  - data_extraction
+  - summarization
+  - document_processing
+  - citation_analysis
+  mcp:
+    enabled: true
+    servers:
+    - document_tools
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: research.citation-extractor
+    _original_name: Citation Extractor
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.306452'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

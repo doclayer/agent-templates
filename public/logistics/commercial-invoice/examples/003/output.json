@@ -1,0 +1,228 @@
+{
+  "document_type": "commercial_invoice",
+  "invoice_number": "OSI-INV-2024-CR-00456",
+  "invoice_date": "2024-11-15",
+  "invoice_type": "credit_note_replacement",
+  "seller": {
+    "name": "OPTRONIX SYSTEMS INC.",
+    "address": {
+      "street": "2800 Technology Drive, Suite 500",
+      "city": "San Jose",
+      "state_province": "CA",
+      "postal_code": "95134",
+      "country": "United States",
+      "country_code": "US"
+    },
+    "tax_id": "77-4567890",
+    "eori_number": null,
+    "contact": null,
+    "phone": "+1 408 555 9800",
+    "email": "exports@optronix-systems.com"
+  },
+  "buyer": {
+    "name": "TSINGHUA UNIVERSITY, Department of Physics",
+    "address": {
+      "street": "Haidian District",
+      "city": "Beijing",
+      "state_province": null,
+      "postal_code": "100084",
+      "country": "People's Republic of China",
+      "country_code": "CN"
+    },
+    "tax_id": null,
+    "eori_number": null,
+    "contact": "Prof. Wang Xiaoming",
+    "phone": "+86 10 6278 9012",
+    "email": "wang.xm@tsinghua.edu.cn"
+  },
+  "ship_to": {
+    "name": "TSINGHUA UNIVERSITY, Department of Physics",
+    "address": "Haidian District, Beijing 100084, People's Republic of China",
+    "country_code": "CN"
+  },
+  "references": {
+    "purchase_order": "THU-PO-2024-PHY-0892",
+    "sales_order": "OSI-SO-2024-0389-R1",
+    "contract_number": null,
+    "lc_number": null,
+    "proforma_invoice": "OSI-PI-2024-0389",
+    "customer_reference": null,
+    "original_invoice": "OSI-INV-2024-00389",
+    "rma_number": "RMA-2024-08956"
+  },
+  "shipping_info": {
+    "ship_date": "2024-11-18",
+    "ship_via": "Air Freight (DHL Express)",
+    "vessel_flight": "AWB 123-45678901",
+    "port_of_loading": "San Francisco (SFO)",
+    "port_of_discharge": "Beijing Capital (PEK)",
+    "final_destination": "Beijing, China",
+    "country_of_origin": "Mixed (United States, Japan)",
+    "country_of_export": "United States"
+  },
+  "terms": {
+    "incoterms": "DAP",
+    "incoterms_place": "Beijing",
+    "payment_terms": "N/A - Warranty Replacement",
+    "payment_method": null,
+    "currency": "USD"
+  },
+  "line_items": [
+    {
+      "line_number": 1,
+      "item_number": "OSI-LASER-500",
+      "description": "High-Power Pulsed Laser System Model LP-500X (REPLACEMENT) - Replaces S/N: LP500-2024-0892 due to manufacturing defect, NEW S/N: LP500-2024-1456",
+      "hs_code": null,
+      "eccn": "3A001.a.2",
+      "country_of_origin": "US",
+      "quantity": 1,
+      "unit_of_measure": "EA",
+      "unit_price": 45000.00,
+      "total_price": 45000.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 2,
+      "item_number": "OSI-OPTIC-200",
+      "description": "Precision Optical Assembly Model POA-200 (REPLACEMENT) - Replaces S/N: POA-2024-0567 due to calibration failure, NEW S/N: POA-2024-0891",
+      "hs_code": null,
+      "eccn": "3A001.a.5",
+      "country_of_origin": "US",
+      "quantity": 1,
+      "unit_of_measure": "EA",
+      "unit_price": 12500.00,
+      "total_price": 12500.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 3,
+      "item_number": "OSI-CTRL-100",
+      "description": "Digital Control Module Model DCM-100 Rev.C (REPLACEMENT) - Replaces units damaged in original shipment, Made in Japan",
+      "hs_code": null,
+      "eccn": "EAR99",
+      "country_of_origin": "JP",
+      "quantity": 2,
+      "unit_of_measure": "EA",
+      "unit_price": 3200.00,
+      "total_price": 6400.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 4,
+      "item_number": "OSI-CAL-KIT",
+      "description": "Calibration Kit Standard (NEW) - Included as goodwill gesture",
+      "hs_code": null,
+      "eccn": "EAR99",
+      "country_of_origin": "US",
+      "quantity": 1,
+      "unit_of_measure": "SET",
+      "unit_price": 1500.00,
+      "total_price": 1500.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    },
+    {
+      "line_number": 5,
+      "item_number": "OSI-DOC-PKG",
+      "description": "Technical Documentation Package (CD-ROM)",
+      "hs_code": null,
+      "eccn": "EAR99",
+      "country_of_origin": "US",
+      "quantity": 1,
+      "unit_of_measure": "SET",
+      "unit_price": 0.00,
+      "total_price": 0.00,
+      "net_weight": null,
+      "net_weight_unit": "KG",
+      "gross_weight": null,
+      "gross_weight_unit": "KG"
+    }
+  ],
+  "totals": {
+    "subtotal": 65400.00,
+    "discount": 0,
+    "discount_reason": null,
+    "credit_adjustment": -57500.00,
+    "credit_reason": "Credit for Returned Items (Line 1: -$45,000, Line 2: -$12,500)",
+    "freight_charges": 0,
+    "insurance": 0,
+    "other_charges": 0,
+    "other_charges_description": null,
+    "net_invoice_value": 7900.00,
+    "total_invoice_value": 65400.00,
+    "declared_customs_value": 65400.00,
+    "currency": "USD"
+  },
+  "weight_summary": {
+    "total_packages": 3,
+    "package_type": "Wooden Crates",
+    "total_net_weight": 185,
+    "total_gross_weight": 245,
+    "weight_unit": "KG",
+    "total_volume": 2.8,
+    "volume_unit": "CBM"
+  },
+  "customs_info": {
+    "export_license_required": true,
+    "export_license_number": "BIS-LIC-2024-78901234",
+    "license_type": "BIS Individual Validated License",
+    "license_expiry": "2025-12-31",
+    "eccn": "3A001.a.2, 3A001.a.5, EAR99",
+    "schedule_b": null,
+    "aes_itn": "X20241115789012",
+    "reason_for_export": "Warranty Replacement",
+    "reason_for_control": "NS (National Security), AT (Anti-Terrorism)",
+    "ultimate_consignee": "Tsinghua University, Department of Physics",
+    "end_user_certificate": "EUC-2024-CN-00234"
+  },
+  "declarations": {
+    "country_of_origin_statement": "Mixed origin shipment: Lines 1, 2, 4, 5: United States; Line 3: Japan",
+    "value_declaration": "The values stated are for customs purposes only",
+    "export_compliance_statement": "These commodities, technology, or software were exported from the United States in accordance with the Export Administration Regulations (EAR). Diversion contrary to U.S. law is prohibited.",
+    "end_use_statement": "The items in this shipment will be used exclusively for fundamental research in quantum optics at Tsinghua University. No military, nuclear, or missile technology applications.",
+    "authorized_signature": true,
+    "signature_name": "Jennifer Chen",
+    "signature_title": "Export Compliance Officer",
+    "signature_date": "2024-11-15"
+  },
+  "banking_info": {
+    "bank_name": null,
+    "bank_address": null,
+    "account_number": null,
+    "swift_code": null,
+    "iban": null,
+    "routing_number": null
+  },
+  "marks_numbers": {
+    "shipping_marks": "TSINGHUA UNIVERSITY BEIJING, CHINA HANDLE WITH CARE - PRECISION INSTRUMENTS NO CUSTOMS DECLARATION VALUE WARRANTY REPLACEMENT CRATE 1/3 - 3/3",
+    "case_numbers": "1/3 - 3/3"
+  },
+  "return_shipment": {
+    "return_awb": "123-98765432",
+    "items_returned": [
+      "LP500-2024-0892 (Defective laser system)",
+      "POA-2024-0567 (Defective optical assembly)",
+      "2x DCM-100 Rev.B (Damaged in transit)"
+    ]
+  },
+  "validation": {
+    "invoice_complete": true,
+    "hs_codes_present": false,
+    "eccn_codes_present": true,
+    "values_consistent": true,
+    "origin_declared": true,
+    "signature_present": true,
+    "export_license_valid": true
+  }
+}

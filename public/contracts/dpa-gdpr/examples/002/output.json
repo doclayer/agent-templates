@@ -1,0 +1,40 @@
+{
+  "document_type": "gdpr_compliance_check",
+  "parties": [
+    "Nordic Health Technologies AB (Organization)",
+    "DataGuard Consulting GmbH (Assessor)"
+  ],
+  "personal_data": [
+    "Patient health records",
+    "Employee data",
+    "Contact information",
+    "AI diagnostic data",
+    "Research participation data",
+    "Marketing preference data"
+  ],
+  "processing_purposes": [
+    "Essential healthcare services",
+    "Health research participation",
+    "Marketing communications",
+    "AI model training",
+    "Patient management",
+    "Cross-border data exchange"
+  ],
+  "sub_processors": [
+    "Amazon Web Services (cloud hosting)",
+    "Microsoft Corporation (Office 365, Azure)",
+    "Salesforce, Inc. (CRM)",
+    "Zendesk (customer support)"
+  ],
+  "sub_processor_consent": "Prior approval required for new sub-processors with 30 days notice. Sub-processor register maintained and published. Quarterly sub-processor change reviews conducted.",
+  "breach_notification": "1 breach in assessment period (phishing attack). Detection: 4 hours. Containment: 2 hours. DPA notification: Within 72 hours. Data subject notification: Within 7 days. Breach response procedure documented and tested.",
+  "sccs_included": true,
+  "data_retention": "Soft delete with 30-day recovery period. Hard delete with cryptographic erasure. Backup systems purged within 90 days (recommendation to reduce to 60 days).",
+  "article_28_compliance": true,
+  "dpo_appointed": true,
+  "pia_completed": true,
+  "right_to_be_forgotten": true,
+  "data_portability": true,
+  "cross_border_transfers": "EU-US Data Privacy Framework certification, Standard Contractual Clauses (2021 version) for India and Philippines, Transfer Impact Assessments completed, Supplementary measures: encryption, pseudonymization, contractual commitments",
+  "consent_mechanism": "Explicit opt-in required with granular consent for each processing purpose, clear plain language notices, single-click withdrawal via portal, complete audit trail with timestamps, parental consent for under-16"
+}

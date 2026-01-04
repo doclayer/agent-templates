@@ -1,0 +1,132 @@
+1099-NEC                                   2024
+Nonemployee Compensation                  Copy B
+                                          For Recipient
+
+PAYER'S name, street address, city, state, and ZIP code:
+DELIVEROO CONNECT PLATFORM INC.
+(A SUBSIDIARY OF UBER TECHNOLOGIES)
+1455 MARKET STREET, 4TH FLOOR
+SAN FRANCISCO, CA 94103
+
+PAYER'S federal identification number: 46-5678901
+
+PAYER'S telephone number: 1-800-253-6882
+
+RECIPIENT'S identification number: 000-00-2345
+
+RECIPIENT'S name:
+JACKSON, MARCUS A
+
+Street address (including apt. no.):
+4521 DELIVERY DRIVER LANE APT 7
+
+City or town, state or province, country, and ZIP or foreign postal code:
+CHICAGO, IL 60614
+
+Account number: RIDER-2024-CHI-78901
+
+1  Nonemployee compensation .................................... $78,456.89
+
+2  [  ] Payer made direct sales totaling $5,000 or more of
+       consumer products to recipient for resale
+
+4  Federal income tax withheld ................................. $0.00
+
+5  State tax withheld ......... 6 State/Payer's state no. .... 7 State income
+   $1,569.14                    IL / 46-5678901              $42,156.00
+   $1,256.73                    IN / 46-5678901              $18,234.00
+   $628.45                      WI / 46-5678901              $9,456.89
+   $543.21                      MI / 46-5678901              $8,610.00
+
+ADDITIONAL STATE INFORMATION:
+This form reports income earned in multiple states based on
+pickup/delivery locations tracked by the Deliveroo Connect app.
+
+STATE BREAKDOWN BY DELIVERY LOCATION:
+
+ILLINOIS:
+Deliveries Completed: 2,847
+Gross Earnings: $42,156.00
+State Tax Withheld: $1,569.14 (3.73%)
+- Chicago Metro: $35,245.00
+- Suburbs: $6,911.00
+
+INDIANA:
+Deliveries Completed: 1,234
+Gross Earnings: $18,234.00
+State Tax Withheld: $1,256.73 (6.89%)
+- Northwest Indiana: $12,456.00
+- South Bend Area: $5,778.00
+Note: IN requires withholding on all nonresident income
+
+WISCONSIN:
+Deliveries Completed: 678
+Gross Earnings: $9,456.89
+State Tax Withheld: $628.45 (6.64%)
+- Milwaukee Metro: $7,234.00
+- Kenosha-Racine: $2,222.89
+
+MICHIGAN:
+Deliveries Completed: 589
+Gross Earnings: $8,610.00
+State Tax Withheld: $543.21 (6.31%)
+- Detroit Metro: $8,610.00
+
+TOTAL EARNINGS: $78,456.89
+
+INCOME COMPONENTS:
+Base Fare Earnings: $52,345.00
+Surge/Boost Payments: $12,456.00
+Tips (included in NEC): $11,234.89
+Quest Bonuses: $2,421.00
+TOTAL: $78,456.89
+
+MILEAGE INFORMATION (for your records):
+Total Miles Tracked: 34,567 miles
+Deductible Business Miles: 32,890 miles
+Personal Miles: 1,677 miles
+Standard Mileage Rate (2024): $0.67/mile
+Potential Mileage Deduction: $22,036.30
+
+PLATFORM USAGE STATISTICS:
+Total Active Days: 287
+Average Earnings Per Day: $273.40
+Peak Hours Worked: 1,845 hours (estimated)
+Platform Fee Rate: 25% (already deducted from gross)
+
+ADDITIONAL TAX INFORMATION:
+
+SELF-EMPLOYMENT TAX:
+You are considered self-employed and should file Schedule SE.
+Estimated SE Tax (15.3% on 92.35% of net): To be calculated
+after deducting business expenses.
+
+QUARTERLY ESTIMATED TAXES:
+If you have not made estimated tax payments, you may owe
+underpayment penalties. Consider making Q1 2025 payment
+by January 15, 2025.
+
+BUSINESS EXPENSES (Common for gig workers):
+- Vehicle expenses (mileage or actual)
+- Cell phone (business use percentage)
+- Insulated bags and equipment
+- Parking and tolls
+- Health insurance (if self-employed)
+
+Keep records to support deductions on Schedule C.
+
+1099-K COORDINATION:
+This 1099-NEC reports all nonemployee compensation.
+You may also receive Form 1099-K if tips were processed
+through the platform's payment system. Do not double-count
+tip income reported on both forms.
+
+QUESTIONS OR DISPUTES:
+Tax Support: 1-800-253-6882
+Online: help.deliverooconnect.com/tax
+Email: tax-support@deliverooconnect.com
+
+File Form 1040 Schedule C to report this income and
+deduct related business expenses.
+
+Form 1099-NEC               www.irs.gov/Form1099NEC    Cat. No. 72590N

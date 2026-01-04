@@ -1,0 +1,228 @@
+{
+  "document_type": "eob",
+  "statement_date": "2024-12-03",
+
+  "insurance_info": {
+    "payer_name": "Aetna Health Insurance",
+    "payer_address": "151 Farmington Avenue, Hartford, CT 06156",
+    "payer_phone": "1-800-872-3862",
+    "payer_website": "www.aetna.com/members",
+    "plan_name": "Aetna Choice POS II"
+  },
+
+  "member_info": {
+    "member_name": "Jennifer A. Martinez",
+    "member_id": "W291847563",
+    "group_number": "00847293-CORP",
+    "patient_name": "Sofia Martinez",
+    "patient_relationship": "Dependent",
+    "address": "892 Maple Drive, Stamford, CT 06902"
+  },
+
+  "claim_info": {
+    "claim_number": "2024-CT-99281746",
+    "date_received": "2024-11-22",
+    "date_processed": "2024-12-01",
+    "status": "Partially Paid"
+  },
+
+  "provider_info": {
+    "provider_name": "Connecticut Children's Urgent Care",
+    "provider_address": "282 Washington Blvd, Stamford, CT 06902",
+    "provider_npi": "9876543210",
+    "provider_type": "Urgent Care Facility",
+    "network_status": "In-Network"
+  },
+
+  "service_info": {
+    "date_of_service": "2024-11-18",
+    "place_of_service": "Urgent Care Center",
+    "type_of_service": "Urgent Care Visit"
+  },
+
+  "claim_lines": [
+    {
+      "service_date": "2024-11-18",
+      "procedure_code": "99203",
+      "description": "Office visit, new patient, moderate complexity",
+      "billed_amount": "$275.00",
+      "allowed_amount": "$165.00",
+      "plan_discount": "$110.00",
+      "deductible_applied": "$52.50",
+      "copay": "$75.00",
+      "coinsurance": "$7.50",
+      "not_covered": "$0.00",
+      "plan_paid": "$30.00",
+      "patient_responsibility": "$135.00",
+      "remark_codes": ["1", "2", "3"],
+      "remark_messages": [
+        "Deductible amount applies",
+        "Copay for urgent care visit",
+        "Coinsurance applies after deductible"
+      ]
+    },
+    {
+      "service_date": "2024-11-18",
+      "procedure_code": "87880",
+      "description": "Strep test, rapid (Strep A)",
+      "billed_amount": "$65.00",
+      "allowed_amount": "$42.00",
+      "plan_discount": "$23.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$8.40",
+      "not_covered": "$0.00",
+      "plan_paid": "$33.60",
+      "patient_responsibility": "$8.40",
+      "remark_codes": ["2"],
+      "remark_messages": ["Diagnostic lab - coinsurance applies"]
+    },
+    {
+      "service_date": "2024-11-18",
+      "procedure_code": "87081",
+      "description": "Culture, bacterial screening",
+      "billed_amount": "$95.00",
+      "allowed_amount": "$58.00",
+      "plan_discount": "$37.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$11.60",
+      "not_covered": "$0.00",
+      "plan_paid": "$46.40",
+      "patient_responsibility": "$11.60",
+      "remark_codes": ["2"],
+      "remark_messages": ["Diagnostic lab - coinsurance applies"]
+    },
+    {
+      "service_date": "2024-11-18",
+      "procedure_code": "99050",
+      "description": "Services provided outside regular office hours",
+      "billed_amount": "$45.00",
+      "allowed_amount": "$0.00",
+      "plan_discount": "$0.00",
+      "deductible_applied": "$0.00",
+      "copay": "$0.00",
+      "coinsurance": "$0.00",
+      "not_covered": "$45.00",
+      "plan_paid": "$0.00",
+      "patient_responsibility": "$45.00",
+      "remark_codes": ["50", "97"],
+      "remark_messages": [
+        "DENIED - Service not covered under your plan",
+        "After-hours surcharge is not a covered benefit",
+        "This charge is bundled into the facility fee for urgent care services"
+      ]
+    }
+  ],
+
+  "summary_totals": {
+    "total_billed": "$480.00",
+    "total_allowed": "$265.00",
+    "total_plan_discount": "$170.00",
+    "total_deductible": "$52.50",
+    "total_copay": "$75.00",
+    "total_coinsurance": "$27.50",
+    "total_not_covered": "$45.00",
+    "total_plan_paid": "$110.00",
+    "total_patient_responsibility": "$200.00"
+  },
+
+  "benefit_information": {
+    "deductible_info": {
+      "individual_deductible": "$500.00",
+      "family_deductible": "$1,500.00",
+      "deductible_met_ytd": "$500.00",
+      "deductible_remaining": "$0.00"
+    },
+    "out_of_pocket_info": {
+      "individual_oop_max": "$3,000.00",
+      "family_oop_max": "$8,000.00",
+      "oop_met_ytd": "$1,002.50",
+      "oop_remaining": "$1,997.50"
+    }
+  },
+
+  "adjustment_reasons": [
+    {
+      "code": "1",
+      "description": "Deductible Amount - A portion of the allowed amount was applied to your annual deductible",
+      "amount": "$52.50"
+    },
+    {
+      "code": "2",
+      "description": "Coinsurance Amount - After deductible, you pay 20% of the allowed amount",
+      "amount": "$27.50"
+    },
+    {
+      "code": "3",
+      "description": "Co-payment Amount - Fixed copay for urgent care facility visit",
+      "amount": "$75.00"
+    },
+    {
+      "code": "50",
+      "description": "Non-covered Service - This service is not covered by your benefit plan",
+      "amount": "$45.00"
+    },
+    {
+      "code": "97",
+      "description": "Benefit for this service is included in payment for another service - After-hours fee is bundled with urgent care visit",
+      "amount": "$0.00"
+    }
+  ],
+
+  "denial_info": {
+    "denied": true,
+    "denial_reason_code": "50",
+    "denial_reason": "Service not covered under your benefit plan. After-hours surcharge (99050) is considered bundled with the urgent care facility fee and is not separately payable.",
+    "appeal_deadline": "2025-06-01",
+    "appeal_instructions": "Mail appeal to Aetna Appeals, P.O. Box 14079, Lexington, KY 40512-4079 or fax to 1-860-754-5283. Include claim number, reason for appeal, and supporting documentation."
+  },
+
+  "coordination_of_benefits": {
+    "cob_applicable": false,
+    "primary_payer": null,
+    "primary_paid": null,
+    "this_plan_is": "Primary"
+  },
+
+  "payment_info": {
+    "payment_date": "2024-12-02",
+    "payment_method": "EFT",
+    "check_number": null,
+    "paid_to": "Connecticut Children's Urgent Care"
+  },
+
+  "messages": [
+    {
+      "code": "MSG-101",
+      "message": "Sofia's individual deductible has been met for 2024. Future covered services will be subject only to copays and coinsurance."
+    },
+    {
+      "code": "MSG-102",
+      "message": "This is not a bill. Your provider may send you a bill for the amount shown as 'You Owe' ($200.00)."
+    },
+    {
+      "code": "MSG-103",
+      "message": "Keep this document for your tax records."
+    },
+    {
+      "code": "MSG-104",
+      "message": "Part of this claim was denied. See Denial Information above for details and your appeal rights."
+    }
+  ],
+
+  "appeal_rights": {
+    "appeal_available": true,
+    "appeal_deadline": "2025-06-01",
+    "appeal_address": "Aetna Appeals, P.O. Box 14079, Lexington, KY 40512-4079",
+    "appeal_phone": "1-800-872-3862",
+    "external_review_available": true
+  },
+
+  "validation": {
+    "amounts_balance": true,
+    "all_lines_have_disposition": true,
+    "dates_logical": true,
+    "member_id_matches": true
+  }
+}

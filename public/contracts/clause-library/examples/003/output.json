@@ -1,0 +1,375 @@
+{
+  "document_type": "clause_extraction",
+  "source_document": "Amendment No. 3 to Master Agreement - Multi-Party International Collaboration",
+  "extraction_date": "2025-12-15",
+  "total_clauses_found": 12,
+  "clauses": [
+    {
+      "clause_id": "CL-001",
+      "clause_type": "Joint IP Ownership",
+      "clause_category": "intellectual_property",
+      "section_reference": "Section 1.1 (Amendment to Section 4.2)",
+      "clause_title": "Joint Development IP",
+      "exact_language": "All intellectual property developed jointly by two or more Parties during the Term ('Joint IP') shall be owned as follows: (a) Alpha shall own 40% of all Joint IP; (b) Beta shall own 30% of all Joint IP; (c) Gamma shall own 20% of all Joint IP; (d) Delta shall own 10% of all Joint IP. Each Party may independently exploit Joint IP for its own commercial purposes without accounting to the other Parties, provided that any sublicensing or assignment of Joint IP requires the unanimous written consent of all Parties.",
+      "summary": "Establishes fractional ownership of jointly developed IP among four parties with percentages 40/30/20/10. Allows independent exploitation but requires unanimous consent for sublicensing or assignment.",
+      "key_terms": {
+        "parties_affected": ["Alpha Holdings PLC", "Beta Systems GmbH", "Gamma Technologies S.A.", "Delta Innovations Pty Ltd"],
+        "trigger_events": ["Joint development during Term"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": ["40%", "30%", "20%", "10%"]
+      },
+      "risk_assessment": {
+        "risk_level": "high",
+        "risk_factors": ["Unanimous consent requirement creates potential deadlock", "Unequal ownership may lead to disputes", "No valuation mechanism for buyout"],
+        "one_sided": true,
+        "market_standard": false,
+        "missing_protections": ["Deadlock resolution mechanism", "Buyout provisions", "Audit rights for joint IP exploitation"]
+      },
+      "negotiation_notes": "Unusual multi-party fractional IP ownership. Consider adding deadlock resolution and buyout mechanisms. Unanimous consent requirement is highly restrictive.",
+      "related_clauses": ["CL-002"]
+    },
+    {
+      "clause_id": "CL-002",
+      "clause_type": "Background IP",
+      "clause_category": "intellectual_property",
+      "section_reference": "Section 1.2 (New Section 4.7)",
+      "clause_title": "Background IP",
+      "exact_language": "Each Party retains exclusive ownership of its Background IP. 'Background IP' means all intellectual property owned or controlled by a Party prior to the Effective Date of the Original Agreement, or developed independently outside the scope of this Agreement. Each Party grants to the other Parties a non-exclusive, royalty-free license to use its Background IP solely as necessary to exercise rights in Joint IP, subject to the restrictions set forth in Exhibit F.",
+      "summary": "Parties retain ownership of pre-existing IP but grant royalty-free cross-licenses to each other for use with Joint IP, subject to Exhibit F restrictions.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Exhibit F restrictions not included in this document", "Scope of 'necessary to exercise rights' is ambiguous"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["Definition of scope limitations", "Exhibit F content unknown"]
+      },
+      "negotiation_notes": "Review Exhibit F to understand license restrictions. Clarify scope of 'necessary to exercise rights' language.",
+      "related_clauses": ["CL-001"]
+    },
+    {
+      "clause_id": "CL-003",
+      "clause_type": "Cap on damages",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Section 2.1 (Amendment to Section 8.1)",
+      "clause_title": "Limitation of Liability",
+      "exact_language": "Notwithstanding the foregoing, the aggregate liability of all Parties (taken together) under this Agreement shall not exceed EUR 50,000,000 (Fifty Million Euros). The liability of each individual Party shall be limited to its Proportionate Share, calculated as: Alpha: 40%; Beta: 30%; Gamma: 20%; Delta: 10%",
+      "summary": "Aggregate liability capped at EUR 50M with proportionate allocation matching IP ownership percentages.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": ["EUR 50,000,000"],
+        "percentages": ["40%", "30%", "20%", "10%"]
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Proportionate liability may not reflect actual fault", "EUR 50M cap may be insufficient for major IP or data breaches"],
+        "one_sided": false,
+        "market_standard": false,
+        "missing_protections": ["Carve-outs for gross negligence or willful misconduct", "Insurance requirements"]
+      },
+      "negotiation_notes": "Liability allocation mirrors IP ownership, which may not reflect actual risk exposure. Consider fault-based allocation for indemnification claims.",
+      "related_clauses": ["CL-004"]
+    },
+    {
+      "clause_id": "CL-004",
+      "clause_type": "Indemnification (general)",
+      "clause_category": "liability_indemnity",
+      "section_reference": "Section 2.2 (New Section 8.3)",
+      "clause_title": "Cross-Indemnification",
+      "exact_language": "Each Party ('Indemnifying Party') shall indemnify and hold harmless each other Party ('Indemnified Party') from and against: (a) Third-party claims arising from the Indemnifying Party's breach of this Agreement; (b) Third-party IP infringement claims arising from the Indemnifying Party's Background IP; (c) Regulatory penalties imposed on the Indemnified Party due to the Indemnifying Party's non-compliance. [PROVISION INTENTIONALLY LEFT BLANK - To be negotiated] The indemnification obligations shall be subject to the limitations set forth in Section 8.1.",
+      "summary": "Mutual cross-indemnification for breach, IP infringement, and regulatory penalties. Incomplete provision marked for negotiation.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": ["Breach", "IP infringement claims", "Regulatory penalties"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "high",
+        "risk_factors": ["Incomplete provision with blank section", "Regulatory indemnification scope unclear", "Multi-jurisdiction regulatory exposure"],
+        "one_sided": false,
+        "market_standard": false,
+        "missing_protections": ["Complete indemnification procedures", "Notice and cooperation requirements", "Control of defense provisions"]
+      },
+      "negotiation_notes": "CRITICAL: Provision is incomplete with blank section to be negotiated. Regulatory indemnification across UK, Germany, France, and Australia creates significant exposure.",
+      "related_clauses": ["CL-003"]
+    },
+    {
+      "clause_id": "CL-005",
+      "clause_type": "Governing law",
+      "clause_category": "dispute_resolution",
+      "section_reference": "Section 3 (Amendment to Section 12.1)",
+      "clause_title": "Governing Law and Jurisdiction",
+      "exact_language": "This Agreement shall be governed by and construed in accordance with the UNIDROIT Principles of International Commercial Contracts 2016.",
+      "summary": "Agreement governed by UNIDROIT Principles 2016 rather than national law - a neutral international framework for multi-party international contracts.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["UNIDROIT Principles less predictable than established national law", "Limited precedent compared to English or NY law", "May not cover all contract issues"],
+        "one_sided": false,
+        "market_standard": false,
+        "missing_protections": ["Fallback to specific national law for matters not covered"]
+      },
+      "negotiation_notes": "Unusual choice of UNIDROIT Principles as governing law. Consider whether this provides sufficient certainty for a EUR 50M+ exposure agreement.",
+      "related_clauses": ["CL-006"]
+    },
+    {
+      "clause_id": "CL-006",
+      "clause_type": "Arbitration",
+      "clause_category": "dispute_resolution",
+      "section_reference": "Section 3 (Amendment to Section 12.1)",
+      "clause_title": "ICC Arbitration",
+      "exact_language": "Any dispute arising out of or in connection with this Agreement, including any question regarding its existence, validity or termination, shall be referred to and finally resolved by arbitration under the ICC Rules of Arbitration... The number of arbitrators shall be three. Each side shall nominate one arbitrator, and the third arbitrator, who shall serve as chair, shall be appointed by the two party-nominated arbitrators. The seat of arbitration shall be Singapore. The language of the arbitration shall be English.",
+      "summary": "ICC arbitration with three arbitrators, seated in Singapore, conducted in English. Preserves right to seek interim measures from courts.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": ["Dispute"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": ["Multi-party arbitration complexity with 4 parties", "'Each side' language unclear for 4-party disputes"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["Mechanism for arbitrator selection when parties cannot agree on 'sides'"]
+      },
+      "negotiation_notes": "Singapore seat is neutral for UK/EU/Australian parties. 'Each side' arbitrator selection may be problematic if parties do not naturally divide into two sides.",
+      "related_clauses": ["CL-005"]
+    },
+    {
+      "clause_id": "CL-007",
+      "clause_type": "Injunctive relief",
+      "clause_category": "dispute_resolution",
+      "section_reference": "Section 3 (Amendment to Section 12.1(f))",
+      "clause_title": "Interim Measures",
+      "exact_language": "Nothing in this clause shall prevent any Party from seeking interim or conservatory measures from any court of competent jurisdiction.",
+      "summary": "Preserves right to seek injunctive relief from courts despite arbitration clause.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard carve-out for interim relief.",
+      "related_clauses": ["CL-006"]
+    },
+    {
+      "clause_id": "CL-008",
+      "clause_type": "Anti-corruption/FCPA",
+      "clause_category": "compliance",
+      "section_reference": "Section 4 (New Section 15.1)",
+      "clause_title": "Anti-Corruption Compliance",
+      "exact_language": "Each Party represents, warrants, and covenants that it shall comply with all applicable anti-corruption laws, including but not limited to the UK Bribery Act 2010, the U.S. Foreign Corrupt Practices Act, the German Act Against Corruption, and the French Sapin II Law.",
+      "summary": "Multi-jurisdictional anti-corruption warranty covering UK, US, German, and French anti-bribery laws.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["Australian anti-bribery law reference (should include Criminal Code Act 1995)"]
+      },
+      "negotiation_notes": "Should add Australian Criminal Code anti-bribery provisions given Delta's Australian incorporation.",
+      "related_clauses": ["CL-009"]
+    },
+    {
+      "clause_id": "CL-009",
+      "clause_type": "Sanctions",
+      "clause_category": "compliance",
+      "section_reference": "Section 4 (New Section 15.2)",
+      "clause_title": "Sanctions Compliance",
+      "exact_language": "Each Party represents that neither it nor any of its Affiliates, directors, officers, or employees is: (a) Currently designated on any sanctions list maintained by the United Nations, the European Union, the United Kingdom, or the United States (OFAC); (b) Located, organized, or resident in a sanctioned country or territory; or (c) Owned or controlled by any person described in (a) or (b).",
+      "summary": "Comprehensive sanctions representation covering UN, EU, UK, and US OFAC sanctions regimes.",
+      "key_terms": {
+        "parties_affected": ["All Parties", "Affiliates", "Directors", "Officers", "Employees"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["Australian DFAT sanctions reference"]
+      },
+      "negotiation_notes": "Add Australian DFAT sanctions for completeness. Representation is point-in-time; consider adding ongoing compliance covenant.",
+      "related_clauses": ["CL-008"]
+    },
+    {
+      "clause_id": "CL-010",
+      "clause_type": "Records retention",
+      "clause_category": "compliance",
+      "section_reference": "Section 4 (New Section 15.3)",
+      "clause_title": "Books and Records",
+      "exact_language": "Each Party shall maintain accurate books and records in compliance with applicable accounting standards. [Note: Specific accounting standards to be confirmed based on each Party's jurisdiction - GAAP, IFRS, or local GAAP as applicable]",
+      "summary": "Books and records obligation with incomplete specification of applicable accounting standards.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "medium",
+        "risk_factors": ["Accounting standards not finalized", "Different standards may create inconsistency"],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": ["Specific accounting standard requirements by Party"]
+      },
+      "negotiation_notes": "INCOMPLETE: Accounting standards need to be specified. UK and Australian entities likely IFRS; German may be HGB or IFRS; US presence would require GAAP consideration.",
+      "related_clauses": ["CL-008", "CL-009"]
+    },
+    {
+      "clause_id": "CL-011",
+      "clause_type": "Order of precedence",
+      "clause_category": "general_provisions",
+      "section_reference": "Section 5.2",
+      "clause_title": "Conflict Resolution",
+      "exact_language": "In the event of any conflict between this Amendment and the Agreement, this Amendment shall prevail.",
+      "summary": "Standard amendment precedence clause.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": ["Conflict between documents"],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Standard precedence clause.",
+      "related_clauses": []
+    },
+    {
+      "clause_id": "CL-012",
+      "clause_type": "Electronic signatures",
+      "clause_category": "general_provisions",
+      "section_reference": "Section 5.4",
+      "clause_title": "Electronic Signatures",
+      "exact_language": "Electronic signatures compliant with eIDAS (for Alpha, Beta, and Gamma) or the Electronic Transactions Act (for Delta) shall be valid and binding.",
+      "summary": "Multi-jurisdiction electronic signature validity under EU eIDAS and Australian Electronic Transactions Act.",
+      "key_terms": {
+        "parties_affected": ["All Parties"],
+        "trigger_events": [],
+        "time_periods": [],
+        "monetary_values": [],
+        "percentages": []
+      },
+      "risk_assessment": {
+        "risk_level": "low",
+        "risk_factors": [],
+        "one_sided": false,
+        "market_standard": true,
+        "missing_protections": []
+      },
+      "negotiation_notes": "Appropriately references jurisdiction-specific e-signature frameworks.",
+      "related_clauses": []
+    }
+  ],
+  "clause_summary": {
+    "by_category": {
+      "parties_definitions": 0,
+      "term_termination": 0,
+      "financial": 0,
+      "intellectual_property": 2,
+      "confidentiality": 0,
+      "liability_indemnity": 2,
+      "compliance": 3,
+      "dispute_resolution": 3,
+      "general_provisions": 2
+    },
+    "by_risk_level": {
+      "high_risk": 2,
+      "medium_risk": 4,
+      "low_risk": 6
+    }
+  },
+  "missing_clauses": [
+    {
+      "clause_type": "Confidentiality",
+      "importance": "Critical",
+      "recommendation": "No confidentiality provisions in this Amendment. Verify Original Agreement has adequate confidentiality terms covering Joint IP."
+    },
+    {
+      "clause_type": "Term and Termination",
+      "importance": "Important",
+      "recommendation": "No term provisions amended. Verify Original Agreement termination rights are still appropriate given new IP ownership structure."
+    },
+    {
+      "clause_type": "Audit Rights",
+      "importance": "Important",
+      "recommendation": "Add audit rights for Joint IP exploitation and anti-corruption/sanctions compliance verification."
+    },
+    {
+      "clause_type": "Insurance Requirements",
+      "importance": "Important",
+      "recommendation": "Add insurance requirements appropriate for EUR 50M liability cap and multi-jurisdiction operations."
+    }
+  ],
+  "non_standard_provisions": [
+    {
+      "clause_id": "CL-001",
+      "description": "Unusual fractional IP ownership among four parties with unanimous consent requirement for sublicensing - creates significant governance complexity and potential for deadlock",
+      "concern_level": "high"
+    },
+    {
+      "clause_id": "CL-004",
+      "description": "Incomplete indemnification provision with placeholder text '[PROVISION INTENTIONALLY LEFT BLANK - To be negotiated]' - agreement appears to be in draft form",
+      "concern_level": "high"
+    },
+    {
+      "clause_id": "CL-005",
+      "description": "UNIDROIT Principles chosen as governing law rather than established national law - unusual for commercial agreement of this scale",
+      "concern_level": "medium"
+    },
+    {
+      "clause_id": "CL-010",
+      "description": "Incomplete accounting standards specification with placeholder note requiring further negotiation",
+      "concern_level": "medium"
+    },
+    {
+      "clause_id": "Signatures",
+      "description": "Two of four parties (Alpha and Delta) have signature blocks marked as '[Signature pending]' - document not fully executed",
+      "concern_level": "high"
+    }
+  ]
+}

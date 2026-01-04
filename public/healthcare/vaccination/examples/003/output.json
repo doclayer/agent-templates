@@ -1,0 +1,406 @@
+{
+  "document_type": "vaccination_record",
+  "record_type": "pediatric_immunization_record",
+  "document_date": "2024-01-20",
+
+  "patient_info": {
+    "name": "Sofia Elena Martinez",
+    "date_of_birth": "2019-08-22",
+    "patient_id": "PED-2019-44782",
+    "gender": "F",
+    "address": "1234 Oak Lane, San Diego, CA 92103",
+    "age": "4 years, 5 months"
+  },
+
+  "vaccinations": [
+    {
+      "vaccine_type": "Hepatitis B",
+      "disease_target": ["Hepatitis B"],
+      "vaccine_name": "Recombivax HB",
+      "manufacturer": "Merck",
+      "lot_number": "V3145A",
+      "dose_number": 1,
+      "total_doses_in_series": 3,
+      "administration_date": "2019-08-22",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Hospital nursery",
+      "ndc": "00006-4094-02",
+      "cvx_code": "08"
+    },
+    {
+      "vaccine_type": "Hepatitis B",
+      "disease_target": ["Hepatitis B"],
+      "vaccine_name": "Recombivax HB",
+      "manufacturer": "Merck",
+      "lot_number": "V3298B",
+      "dose_number": 2,
+      "total_doses_in_series": 3,
+      "administration_date": "2019-10-24",
+      "site": "Left Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "00006-4094-02",
+      "cvx_code": "08"
+    },
+    {
+      "vaccine_type": "Hepatitis B",
+      "disease_target": ["Hepatitis B"],
+      "vaccine_name": "Recombivax HB",
+      "manufacturer": "Merck",
+      "lot_number": "V3501C",
+      "dose_number": 3,
+      "total_doses_in_series": 3,
+      "administration_date": "2020-03-15",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "00006-4094-02",
+      "cvx_code": "08"
+    },
+    {
+      "vaccine_type": "Rotavirus",
+      "disease_target": ["Rotavirus"],
+      "vaccine_name": "Rotarix",
+      "manufacturer": "GlaxoSmithKline",
+      "lot_number": "A21CC034A",
+      "dose_number": 1,
+      "total_doses_in_series": 2,
+      "administration_date": "2019-10-24",
+      "site": "Oral",
+      "route": "Oral",
+      "dose_amount": "1.0",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "58160-0854-01",
+      "cvx_code": "119"
+    },
+    {
+      "vaccine_type": "DTaP",
+      "disease_target": ["Diphtheria", "Tetanus", "Pertussis"],
+      "vaccine_name": "Infanrix",
+      "manufacturer": "GlaxoSmithKline",
+      "lot_number": "AC3F109DA",
+      "dose_number": 1,
+      "total_doses_in_series": 5,
+      "administration_date": "2019-10-24",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "58160-0810-11",
+      "cvx_code": "20"
+    },
+    {
+      "vaccine_type": "DTaP",
+      "disease_target": ["Diphtheria", "Tetanus", "Pertussis"],
+      "vaccine_name": "Infanrix",
+      "manufacturer": "GlaxoSmithKline",
+      "lot_number": "AC3G122DB",
+      "dose_number": 2,
+      "total_doses_in_series": 5,
+      "administration_date": "2020-01-15",
+      "site": "Left Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "58160-0810-11",
+      "cvx_code": "20",
+      "adverse_event": {
+        "reaction": "Encephalopathy within 7 days of DTaP administration. Seizure activity observed 5 days post-vaccination. Hospitalized 3 days.",
+        "vaers_report": "2020-0024456",
+        "outcome": "Permanent contraindication to pertussis-containing vaccines"
+      }
+    },
+    {
+      "vaccine_type": "Hib",
+      "disease_target": ["Haemophilus influenzae type b"],
+      "vaccine_name": "ActHIB",
+      "manufacturer": "Sanofi Pasteur",
+      "lot_number": "C4125AA",
+      "dose_number": 1,
+      "total_doses_in_series": 3,
+      "administration_date": "2019-10-24",
+      "site": "Left Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "49281-0545-05",
+      "cvx_code": "48"
+    },
+    {
+      "vaccine_type": "Hib",
+      "disease_target": ["Haemophilus influenzae type b"],
+      "vaccine_name": "ActHIB",
+      "manufacturer": "Sanofi Pasteur",
+      "lot_number": "C4198BB",
+      "dose_number": 2,
+      "total_doses_in_series": 3,
+      "administration_date": "2020-01-15",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "49281-0545-05",
+      "cvx_code": "48"
+    },
+    {
+      "vaccine_type": "Pneumococcal",
+      "disease_target": ["Pneumococcal disease"],
+      "vaccine_name": "Prevnar 13",
+      "manufacturer": "Pfizer",
+      "lot_number": "F12345",
+      "dose_number": 1,
+      "total_doses_in_series": 4,
+      "administration_date": "2019-10-24",
+      "site": "Left Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "00005-1971-02",
+      "cvx_code": "133"
+    },
+    {
+      "vaccine_type": "Pneumococcal",
+      "disease_target": ["Pneumococcal disease"],
+      "vaccine_name": "Prevnar 13",
+      "manufacturer": "Pfizer",
+      "lot_number": "F12789",
+      "dose_number": 2,
+      "total_doses_in_series": 4,
+      "administration_date": "2020-01-15",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "00005-1971-02",
+      "cvx_code": "133"
+    },
+    {
+      "vaccine_type": "Polio",
+      "disease_target": ["Polio"],
+      "vaccine_name": "IPOL",
+      "manufacturer": "Sanofi Pasteur",
+      "lot_number": "P789456",
+      "dose_number": 1,
+      "total_doses_in_series": 4,
+      "administration_date": "2019-10-24",
+      "site": "Right Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "49281-0860-10",
+      "cvx_code": "10"
+    },
+    {
+      "vaccine_type": "Polio",
+      "disease_target": ["Polio"],
+      "vaccine_name": "IPOL",
+      "manufacturer": "Sanofi Pasteur",
+      "lot_number": "P789789",
+      "dose_number": 2,
+      "total_doses_in_series": 4,
+      "administration_date": "2020-01-15",
+      "site": "Left Thigh",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "Dr. Walsh office",
+      "ndc": "49281-0860-10",
+      "cvx_code": "10"
+    },
+    {
+      "vaccine_type": "Influenza",
+      "disease_target": ["Influenza"],
+      "vaccine_name": "Fluzone Quad Ped",
+      "manufacturer": "Sanofi Pasteur",
+      "lot_number": "UL9876",
+      "dose_number": 1,
+      "total_doses_in_series": 1,
+      "administration_date": "2023-10-05",
+      "site": "Left Arm",
+      "route": "IM",
+      "dose_amount": "0.5",
+      "dose_unit": "mL",
+      "administering_facility": "CVS Pharmacy",
+      "facility_address": "9500 Mira Mesa Blvd, San Diego, CA 92126",
+      "ndc": "49281-0418-10",
+      "cvx_code": "197"
+    }
+  ],
+
+  "covid_specific": {
+    "is_covid_vaccine": false
+  },
+
+  "childhood_immunizations": {
+    "hepb_doses": 3,
+    "rotavirus_doses": 1,
+    "dtap_doses": 2,
+    "hib_doses": 2,
+    "pcv_doses": 2,
+    "polio_doses": 2,
+    "mmr_doses": 0,
+    "varicella_doses": 0
+  },
+
+  "incomplete_series": [
+    {
+      "vaccine": "Rotavirus",
+      "doses_received": 1,
+      "doses_required": 2,
+      "status": "Series expired - patient over age limit",
+      "reason": "Missed due to illness at scheduled appointment"
+    },
+    {
+      "vaccine": "DTaP",
+      "doses_received": 2,
+      "doses_required": 5,
+      "status": "CONTRAINDICATED",
+      "reason": "Encephalopathy following dose 2 - permanent contraindication to pertussis-containing vaccines"
+    },
+    {
+      "vaccine": "Hib",
+      "doses_received": 2,
+      "doses_required": 3,
+      "status": "Pending - deferred pending neurology clearance"
+    },
+    {
+      "vaccine": "PCV13",
+      "doses_received": 2,
+      "doses_required": 4,
+      "status": "Pending - may proceed with neurology clearance"
+    },
+    {
+      "vaccine": "IPV",
+      "doses_received": 2,
+      "doses_required": 4,
+      "status": "Pending - may proceed with neurology clearance"
+    },
+    {
+      "vaccine": "MMR",
+      "doses_received": 0,
+      "doses_required": 2,
+      "status": "Deferred - pending neurological evaluation"
+    },
+    {
+      "vaccine": "Varicella",
+      "doses_received": 0,
+      "doses_required": 2,
+      "status": "Deferred - pending neurological evaluation"
+    }
+  ],
+
+  "contraindications_exemptions": {
+    "medical_exemption": true,
+    "religious_exemption": false,
+    "exemption_details": {
+      "date_issued": "2020-02-28",
+      "issuing_physician": "Dr. Robert Chen, MD",
+      "issuing_facility": "Rady Children's Hospital - Pediatric Neurology",
+      "issuing_physician_npi": "1122334455"
+    },
+    "contraindicated_vaccines": [
+      {
+        "vaccine": "DTaP/Tdap",
+        "reason": "All pertussis-containing vaccines",
+        "status": "PERMANENT",
+        "alternative": "DT (diphtheria-tetanus without pertussis) when age-appropriate"
+      }
+    ],
+    "temporarily_deferred_vaccines": [
+      {
+        "vaccine": "MMR",
+        "reason": "Under evaluation - live vaccine",
+        "valid_until": "2024-08-31"
+      },
+      {
+        "vaccine": "Varicella",
+        "reason": "Under evaluation - live vaccine",
+        "valid_until": "2024-08-31"
+      }
+    ],
+    "state_exemption_filed": {
+      "state": "California",
+      "law_reference": "SB 277",
+      "school_notified": "San Diego Unified School District"
+    }
+  },
+
+  "adverse_event_history": {
+    "vaers_reports": [
+      {
+        "report_number": "2020-0024456",
+        "vaccine": "DTaP (Infanrix)",
+        "date_of_vaccination": "2020-01-15",
+        "reaction": "Encephalopathy with seizure activity",
+        "onset": "5 days post-vaccination",
+        "hospitalization": true,
+        "hospitalization_days": 3,
+        "outcome": "Permanent contraindication to pertussis-containing vaccines",
+        "consulting_physician": "Dr. Robert Chen, MD",
+        "consulting_specialty": "Pediatric Neurology"
+      }
+    ]
+  },
+
+  "next_due": [
+    {
+      "vaccine": "Hib (dose 3)",
+      "due_date": null,
+      "notes": "Approved to receive with 30-min observation - schedule when available"
+    },
+    {
+      "vaccine": "PCV13 (doses 3, 4)",
+      "due_date": null,
+      "notes": "Approved to receive with 30-min observation"
+    },
+    {
+      "vaccine": "IPV (doses 3, 4)",
+      "due_date": null,
+      "notes": "Approved to receive with 30-min observation"
+    },
+    {
+      "vaccine": "Hepatitis A series",
+      "due_date": null,
+      "notes": "May initiate with neurology clearance"
+    },
+    {
+      "vaccine": "Neurology re-evaluation for live vaccines",
+      "due_date": "2024-02-28",
+      "notes": "To determine MMR, Varicella eligibility"
+    }
+  ],
+
+  "administering_organization": {
+    "name": "Riverside Children's Hospital - Pediatric Primary Care",
+    "type": "Pediatric Clinic",
+    "address": "7890 Children's Way, San Diego, CA 92101",
+    "phone": "(619) 555-3200",
+    "npi": "1234567890",
+    "primary_care_provider": "Dr. Jennifer Walsh, MD"
+  },
+
+  "validation": {
+    "record_appears_authentic": true,
+    "lot_numbers_present": true,
+    "dates_reasonable": true,
+    "provider_info_complete": true,
+    "series_complete": false,
+    "medical_exemption_documented": true,
+    "adverse_event_documented": true
+  }
+}

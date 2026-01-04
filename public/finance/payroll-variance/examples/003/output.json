@@ -1,0 +1,227 @@
+{
+  "document_type": "payroll_variance_report",
+  "company": "NexGen Manufacturing Corp.",
+  "month": "November 2024",
+  "previous_month": "October 2024",
+  "total_payroll": "$4,892,340.00",
+  "previous_payroll": "$2,847,500.00",
+  "employee_count": "858",
+  "previous_employee_count": "1200",
+  "average_salary": "$5,702.03",
+  "previous_average_salary": "$2,372.92",
+  "variance_amount": "+$2,044,840.00",
+  "variance_percentage": "+71.82%",
+  "variance_severity": "CRITICAL ALERT",
+  "new_hires": "0 employees",
+  "terminations": "342 employees (28.5% of workforce)",
+  "salary_increases": "None",
+  "promotion_adjustments": "None",
+  "overtime_change": "-$55,160.00 (-38.7%)",
+  "pay_type_breakdown": {
+    "regular_wages": {
+      "current": "$1,842,500.00",
+      "previous": "$2,156,000.00",
+      "variance": "-$313,500.00",
+      "variance_pct": "-14.5%"
+    },
+    "overtime": {
+      "current": "$87,340.00",
+      "previous": "$142,500.00",
+      "variance": "-$55,160.00",
+      "variance_pct": "-38.7%"
+    },
+    "bonuses": {
+      "current": "$285,000.00 (retention only)",
+      "previous": "$204,000.00",
+      "variance": "+$81,000.00",
+      "variance_pct": "+39.7%"
+    },
+    "commissions": {
+      "current": "$178,500.00",
+      "previous": "$245,000.00",
+      "variance": "-$66,500.00",
+      "variance_pct": "-27.1%"
+    }
+  },
+  "restructuring_payments": {
+    "severance_lump_sum": "$2,438,000.00",
+    "severance_accrued": "$512,000.00",
+    "cobra_subsidy": "$247,500.00",
+    "outplacement_services": "$156,000.00",
+    "retention_bonuses": "$285,000.00",
+    "pto_payout": "$412,000.00",
+    "total_restructuring": "$4,050,500.00"
+  },
+  "severance_breakdown": {
+    "executive_level": {
+      "employees": 8,
+      "average_tenure_years": 12.3,
+      "formula": "2 weeks per year + 6 months base",
+      "total": "$1,456,000.00",
+      "average_per_person": "$182,000.00"
+    },
+    "management_level": {
+      "employees": 34,
+      "average_tenure_years": 7.8,
+      "formula": "2 weeks per year + 3 months base",
+      "total": "$1,632,000.00",
+      "average_per_person": "$48,000.00"
+    },
+    "individual_contributor": {
+      "employees": 300,
+      "average_tenure_years": 4.2,
+      "formula": "1 week per year + 2 weeks minimum",
+      "total": "$5,159,500.00",
+      "average_per_person": "$17,198.00"
+    }
+  },
+  "accrual_status": {
+    "total_accrued_q4": "$8,247,500.00",
+    "paid_november": "$2,438,000.00",
+    "remaining_accrual": "$5,809,500.00",
+    "future_outflows": {
+      "december_2024": "$2,845,000.00",
+      "january_2025": "$1,892,500.00",
+      "february_2025": "$1,072,000.00"
+    }
+  },
+  "variance_drivers": [
+    "Mass restructuring: 342 employees terminated (28.5% of workforce)",
+    "Severance payments: $2,950,000 cash outflow in November",
+    "COBRA subsidy: $247,500 for 3-month coverage",
+    "Outplacement services: $156,000 contracted",
+    "Retention bonuses: $285,000 to 15 key employees",
+    "PTO payout: $412,000 for accrued leave balances",
+    "Regular payroll decrease: -$382,160 due to reduced headcount"
+  ],
+  "departments": [
+    "Manufacturing",
+    "Engineering",
+    "Quality Control",
+    "Supply Chain",
+    "Finance",
+    "HR",
+    "IT",
+    "Sales"
+  ],
+  "department_details": [
+    {
+      "name": "Manufacturing",
+      "current": "$2,145,000.00",
+      "previous": "$1,425,000.00",
+      "variance": "+$720,000.00",
+      "variance_pct": "+50.5%",
+      "status": "ALERT",
+      "headcount_current": 412,
+      "headcount_previous": 623,
+      "reason": "211 terminations, $1,252,500 severance paid"
+    },
+    {
+      "name": "Engineering",
+      "current": "$485,000.00",
+      "previous": "$412,000.00",
+      "variance": "+$73,000.00",
+      "variance_pct": "+17.7%",
+      "status": "WARNING",
+      "headcount_current": 145,
+      "headcount_previous": 168,
+      "reason": "23 terminations, $107,000 severance paid"
+    },
+    {
+      "name": "Quality Control",
+      "current": "$312,500.00",
+      "previous": "$198,000.00",
+      "variance": "+$114,500.00",
+      "variance_pct": "+57.8%",
+      "status": "ALERT",
+      "headcount_current": 67,
+      "headcount_previous": 112,
+      "reason": "45 terminations, $178,000 severance paid"
+    },
+    {
+      "name": "Supply Chain",
+      "current": "$287,000.00",
+      "previous": "$185,000.00",
+      "variance": "+$102,000.00",
+      "variance_pct": "+55.1%",
+      "status": "ALERT",
+      "headcount_current": 52,
+      "headcount_previous": 89,
+      "reason": "37 terminations, $170,000 severance paid"
+    },
+    {
+      "name": "Finance",
+      "current": "$245,000.00",
+      "previous": "$187,500.00",
+      "variance": "+$57,500.00",
+      "variance_pct": "+30.7%",
+      "status": "WARNING",
+      "headcount_current": 48,
+      "headcount_previous": 62,
+      "reason": "14 terminations, $89,000 severance paid"
+    },
+    {
+      "name": "HR",
+      "current": "$198,500.00",
+      "previous": "$142,000.00",
+      "variance": "+$56,500.00",
+      "variance_pct": "+39.8%",
+      "status": "WARNING",
+      "headcount_current": 32,
+      "headcount_previous": 38,
+      "reason": "6 terminations, $86,000 severance; HR retained for transition"
+    },
+    {
+      "name": "IT",
+      "current": "$178,000.00",
+      "previous": "$156,000.00",
+      "variance": "+$22,000.00",
+      "variance_pct": "+14.1%",
+      "status": "WARNING",
+      "headcount_current": 42,
+      "headcount_previous": 48,
+      "reason": "6 terminations, $36,000 severance paid"
+    },
+    {
+      "name": "Sales",
+      "current": "$156,340.00",
+      "previous": "$142,000.00",
+      "variance": "+$14,340.00",
+      "variance_pct": "+10.1%",
+      "status": "INFO",
+      "headcount_current": 60,
+      "headcount_previous": 60,
+      "reason": "No terminations - sales team retained"
+    }
+  ],
+  "flagged_variances": [
+    "Total payroll variance +71.82% exceeds 20% threshold",
+    "Manufacturing severance +$1,252,500 (211 employees)",
+    "Quality Control headcount reduced 40.2%",
+    "Supply Chain headcount reduced 41.6%",
+    "Overtime reduction -38.7% due to reduced operations",
+    "PTO payout +$350,000 above normal"
+  ],
+  "compliance": {
+    "warn_act": {
+      "60_day_notice_provided": true,
+      "notice_date": "2024-10-15",
+      "states_notified": ["CA", "TX", "OH", "MI"],
+      "compliant": true
+    },
+    "erisa": {
+      "pension_notifications": "Completed",
+      "401k_distributions": "In progress",
+      "cobra_notices": "Sent to all terminated employees"
+    },
+    "sec_disclosure": {
+      "form_8k_filed": "2024-10-28",
+      "restructuring_charge": "$12,500,000.00",
+      "material_event": true
+    }
+  },
+  "report_date": "2024-12-05",
+  "prepared_by": "Payroll Department / Corporate Restructuring Team",
+  "approved_by": "CFO Michael Chen, CHRO Patricia Williams",
+  "external_review": "Deloitte Consulting LLP (Restructuring Advisory)"
+}

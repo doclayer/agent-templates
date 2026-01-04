@@ -1,0 +1,49 @@
+INDEPENDENT AUDITOR'S REPORT
+
+To the Board of Directors and Shareholders of
+Coastal Manufacturing Corporation
+
+Qualified Opinion
+
+We have audited the consolidated financial statements of Coastal Manufacturing Corporation and its subsidiaries (the "Company"), which comprise the consolidated balance sheet as of December 31, 2024, and the consolidated statements of income, comprehensive income, changes in equity, and cash flows for the year then ended, and notes to the consolidated financial statements, including a summary of significant accounting policies.
+
+In our opinion, except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report, the accompanying consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024, and its financial performance and its cash flows for the year then ended in accordance with International Financial Reporting Standards (IFRS).
+
+Basis for Qualified Opinion
+
+As described in Note 15 to the financial statements, the Company has not consolidated a subsidiary, Pacific Components Ltd., because it was unable to obtain financial information for this entity. The Company's investment in Pacific Components Ltd. is carried at $12.5 million in the consolidated balance sheet, which represents the Company's cost of the investment. Under IFRS 10, this subsidiary should have been consolidated. Had Pacific Components Ltd. been consolidated, many elements in the accompanying financial statements would have been materially affected. The effects on the consolidated financial statements of this departure from IFRS have not been determined.
+
+We conducted our audit in accordance with International Standards on Auditing (ISAs). Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Consolidated Financial Statements section of our report. We are independent of the Company in accordance with the International Ethics Standards Board for Accountants' Code of Ethics for Professional Accountants (IESBA Code) together with the ethical requirements that are relevant to our audit of the consolidated financial statements, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the IESBA Code.
+
+We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our qualified opinion.
+
+Material Uncertainty Related to Going Concern
+
+We draw attention to Note 3 in the financial statements, which indicates that the Company incurred a net loss of $28.5 million during the year ended December 31, 2024, and, as of that date, the Company's current liabilities exceeded its current assets by $45.2 million. As stated in Note 3, these events or conditions, along with other matters as set forth in Note 3, indicate that a material uncertainty exists that may cast significant doubt on the Company's ability to continue as a going concern. Our opinion is not modified in respect of this matter.
+
+Management has prepared projections showing that with the successful completion of the proposed refinancing and cost reduction initiatives, the Company will have adequate resources to continue as a going concern for at least twelve months from the date of these financial statements. The ability of the Company to continue as a going concern is dependent upon the successful completion of these actions.
+
+Key Audit Matters
+
+Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the consolidated financial statements of the current period. These matters were addressed in the context of our audit of the consolidated financial statements as a whole, and in forming our opinion thereon, and we do not provide a separate opinion on these matters. In addition to the matters described in the Basis for Qualified Opinion and Material Uncertainty Related to Going Concern sections, we have determined the matters described below to be the key audit matters to be communicated in our report.
+
+Inventory Valuation and Obsolescence
+
+The Company holds inventory of $67.8 million as at December 31, 2024. Determining the net realizable value of inventory requires management to make significant judgments and estimates regarding future demand and market conditions. Given the uncertainty in the current economic environment and the significant judgment involved, we identified inventory valuation as a key audit matter.
+
+Our audit procedures included evaluating management's process for identifying slow-moving and obsolete inventory, testing the accuracy of aging reports, and assessing the reasonableness of assumptions used in estimating net realizable value.
+
+Responsibilities of Management and Those Charged with Governance
+
+[Standard responsibilities section omitted for brevity]
+
+Auditor's Responsibilities for the Audit of the Consolidated Financial Statements
+
+[Standard responsibilities section omitted for brevity]
+
+BDK International LLP
+Chartered Professional Accountants
+Licensed Public Accountants
+
+Vancouver, British Columbia, Canada
+March 15, 2025

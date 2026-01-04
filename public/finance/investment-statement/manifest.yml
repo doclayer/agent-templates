@@ -1,0 +1,203 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.investment-statement
+  displayName: Investment Statement Extractor
+  version: 1.0.0
+  description: 'Extract data from brokerage statements, investment account statements, and retirement account statements. Captures holdings, transactions, and account values.'
+  tags:
+  - finance
+  - investment
+  - brokerage
+  - securities
+  - portfolio
+  - retirement
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Investment/Brokerage Statement data.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "investment_statement",
+      "statement_type": "brokerage/ira/401k/529/trust",
+      "statement_date": "YYYY-MM-DD",
+      "statement_period": {
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD"
+      },
+
+      "account_info": {
+        "institution_name": "Broker/Custodian name",
+        "account_number": "XXXX-NNNN (masked)",
+        "account_type": "Individual/Joint/IRA/Roth IRA/401k/Trust",
+        "account_holder": "Account holder name(s)",
+        "tax_id": "XXX-XX-NNNN (masked)",
+        "advisor": "Financial advisor if applicable"
+      },
+
+      "account_summary": {
+        "beginning_value": "Starting value",
+        "ending_value": "Ending value",
+        "net_change": "Change in value",
+        "net_change_percent": "Percentage change",
+        "cash_balance": "Cash/Money market",
+        "margin_balance": "Margin balance if applicable",
+        "margin_equity": "Margin equity percentage"
+      },
+
+      "activity_summary": {
+        "deposits": "Total deposits",
+        "withdrawals": "Total withdrawals",
+        "transfers_in": "Transfers in",
+        "transfers_out": "Transfers out",
+        "dividends": "Dividend income",
+        "interest": "Interest income",
+        "capital_gains": "Realized gains/losses",
+        "fees": "Total fees paid"
+      },
+
+      "holdings": [
+        {
+          "symbol": "Ticker symbol",
+          "cusip": "CUSIP number",
+          "security_name": "Security name",
+          "security_type": "Stock/Bond/Mutual Fund/ETF/Option",
+          "quantity": "Number of shares/units",
+          "price": "Current price",
+          "market_value": "Total market value",
+          "cost_basis": "Cost basis",
+          "unrealized_gain_loss": "Unrealized P&L",
+          "unrealized_gain_loss_percent": "Percentage gain/loss",
+          "yield": "Current yield",
+          "annual_income": "Estimated annual income",
+          "percent_of_portfolio": "% of total portfolio"
+        }
+      ],
+
+      "asset_allocation": {
+        "stocks": {
+          "value": "Amount",
+          "percentage": "Percentage"
+        },
+        "bonds": {
+          "value": "Amount",
+          "percentage": "Percentage"
+        },
+        "cash": {
+          "value": "Amount",
+          "percentage": "Percentage"
+        },
+        "alternatives": {
+          "value": "Amount",
+          "percentage": "Percentage"
+        }
+      },
+
+      "transactions": [
+        {
+          "date": "YYYY-MM-DD",
+          "settlement_date": "YYYY-MM-DD",
+          "type": "Buy/Sell/Dividend/Interest/Transfer",
+          "symbol": "Ticker",
+          "description": "Transaction description",
+          "quantity": "Shares/Units",
+          "price": "Price per share",
+          "amount": "Total amount",
+          "fees_commissions": "Fees"
+        }
+      ],
+
+      "dividends_interest": [
+        {
+          "date": "YYYY-MM-DD",
+          "symbol": "Ticker",
+          "description": "Description",
+          "type": "Qualified/Non-qualified/Interest",
+          "amount": "Amount received",
+          "reinvested": true/false
+        }
+      ],
+
+      "fees_charges": [
+        {
+          "date": "YYYY-MM-DD",
+          "description": "Fee description",
+          "amount": "Fee amount"
+        }
+      ],
+
+      "retirement_specific": {
+        "account_type": "Traditional IRA/Roth IRA/401k/403b",
+        "contributions_ytd": "Contributions year-to-date",
+        "employer_match_ytd": "Employer match YTD",
+        "contribution_limit": "Annual limit",
+        "remaining_contribution_room": "Room remaining",
+        "rmd_required": true/false,
+        "rmd_amount": "Required minimum distribution"
+      },
+
+      "tax_information": {
+        "taxable_dividends": "Taxable dividends",
+        "qualified_dividends": "Qualified dividends",
+        "tax_exempt_interest": "Tax-exempt interest",
+        "short_term_gains": "Short-term capital gains",
+        "long_term_gains": "Long-term capital gains",
+        "foreign_taxes_paid": "Foreign taxes paid"
+      },
+
+      "important_notices": [
+        "Any important account notices"
+      ],
+
+      "validation": {
+        "holdings_sum_to_total": true/false,
+        "transactions_reconcile": true/false,
+        "account_info_complete": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract investment statement data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - investment_analysis
+  - holdings_extraction
+  - transaction_processing
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  model_args:
+    temperature: 0.1
+    max_steps: 6
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 5
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

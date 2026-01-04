@@ -1,0 +1,178 @@
+BANK RECONCILIATION
+=============================================
+
+PACIFIC COAST DISTRIBUTORS, LLC
+BANK RECONCILIATION - PAYROLL ACCOUNT
+October 31, 2024
+
+Account Information:
+  Bank: Wells Fargo Business Banking
+  Account No: ****-7892
+  Account Type: Business Checking - Payroll
+  Currency: USD
+
+Prepared By: Jennifer Martinez, Payroll Manager
+Reviewed By: David Kim, CFO
+Date Prepared: November 8, 2024
+
+==============================================
+SECTION A: BANK STATEMENT DATA
+==============================================
+
+Period: October 1 - October 31, 2024
+Opening Balance: $45,890.23
+Deposits/Credits: $189,500.00
+Checks/Debits: $178,234.56
+Ending Balance (Bank): $57,155.67
+
+==============================================
+SECTION B: GENERAL LEDGER DATA
+==============================================
+
+GL Account: 1015 - Payroll Checking
+Book Balance as of 10/31/2024: $48,976.12
+
+==============================================
+SECTION C: RECONCILIATION - ADJUSTMENTS TO BANK BALANCE
+==============================================
+
+Bank Statement Ending Balance: $57,155.67
+
+Add: Deposits in Transit
+  10/30/2024 - Payroll funding transfer: $15,000.00
+  10/31/2024 - Payroll funding transfer: $22,500.00
+  Subtotal Deposits in Transit: $37,500.00
+
+Less: Outstanding Checks
+  #5421 - 10/10/2024 - Manual check - T. Williams: $892.34
+  #5425 - 10/15/2024 - Manual check - R. Garcia: $1,245.67
+  #5430 - 10/22/2024 - Manual check - Payroll correction: $456.00
+  #5432 - 10/25/2024 - Manual check - M. Johnson: $2,100.00
+  #5435 - 10/28/2024 - Manual check - S. Anderson: $678.90
+  #5436 - 10/29/2024 - Manual check - Benefits vendor: $4,500.00
+  #5438 - 10/30/2024 - Manual check - L. Thompson: $1,890.45
+  #5439 - 10/31/2024 - Manual check - K. Chen: $950.00
+  Subtotal Outstanding Checks: $12,713.36
+
+Add/Less: Bank Errors
+  10/25/2024 - Bank posted check to wrong account (correction pending): +$1,500.00
+  Bank Error Total: $1,500.00
+
+ADJUSTED BANK BALANCE: $83,442.31
+
+==============================================
+SECTION D: RECONCILIATION - ADJUSTMENTS TO BOOK BALANCE
+==============================================
+
+Book Balance per GL: $48,976.12
+
+Add:
+  Interest Earned (October): $23.45
+  EFT Collection - State tax refund: $2,456.78
+  Correction of posting error (duplicate debit reversed): $1,200.00
+  Subtotal Additions: $3,680.23
+
+Less:
+  Monthly maintenance fee: $35.00
+  Wire transfer fees (3 @ $25): $75.00
+  ACH return fee: $15.00
+  Subtotal Bank Charges: $125.00
+
+NSF/Returned Checks:
+  10/18/2024 - Employee advance repayment - J. Brown: $500.00
+  10/22/2024 - Garnishment refund check: $350.00
+  Subtotal NSF Checks: $850.00
+
+Electronic Payments Not in Books:
+  10/31/2024 - 401(k) contribution wire: $28,500.00
+  10/31/2024 - Health insurance premium: $4,125.00
+  10/31/2024 - State payroll taxes: $892.34
+  Subtotal Electronic Payments: $33,517.34
+
+Book Errors Identified:
+  Check #5420 recorded as $1,234.00, actual $1,243.00: -$9.00
+  Subtotal Book Errors: -$9.00
+
+ADJUSTED BOOK BALANCE: $18,154.01
+
+==============================================
+SECTION E: RECONCILIATION STATUS
+==============================================
+
+Adjusted Bank Balance: $83,442.31
+Adjusted Book Balance: $18,154.01
+Difference: $65,288.30
+
+STATUS: NOT RECONCILED
+
+Note: Significant variance due to timing of payroll funding transfers
+and electronic payments. Investigation required for remaining difference.
+
+==============================================
+SECTION F: AGING OF OUTSTANDING ITEMS
+==============================================
+
+0-30 days (Current): $10,569.35
+31-60 days: $2,137.67
+61-90 days: $6.34
+Over 90 days: $0.00
+
+Note: Check #5421 aged 21 days - follow up with employee
+
+==============================================
+SECTION G: REQUIRED JOURNAL ENTRIES
+==============================================
+
+Entry 1: Record Interest Income
+  Dr: Cash - Payroll (1015): $23.45
+  Cr: Interest Income (4200): $23.45
+
+Entry 2: Record State Tax Refund
+  Dr: Cash - Payroll (1015): $2,456.78
+  Cr: Payroll Tax Expense (6500): $2,456.78
+
+Entry 3: Record Bank Fees
+  Dr: Bank Charges (6100): $125.00
+  Cr: Cash - Payroll (1015): $125.00
+
+Entry 4: Record NSF Checks
+  Dr: Employee Advances Receivable (1300): $500.00
+  Dr: Other Receivables (1350): $350.00
+  Cr: Cash - Payroll (1015): $850.00
+
+Entry 5: Record 401(k) Contribution
+  Dr: 401(k) Payable (2100): $28,500.00
+  Cr: Cash - Payroll (1015): $28,500.00
+
+Entry 6: Record Health Insurance Payment
+  Dr: Benefits Payable (2150): $4,125.00
+  Cr: Cash - Payroll (1015): $4,125.00
+
+Entry 7: Record State Payroll Taxes
+  Dr: Payroll Tax Payable (2200): $892.34
+  Cr: Cash - Payroll (1015): $892.34
+
+Entry 8: Correct Check Recording Error
+  Dr: Payroll Expense (6000): $9.00
+  Cr: Cash - Payroll (1015): $9.00
+
+Entry 9: Reverse Duplicate Debit
+  Dr: Cash - Payroll (1015): $1,200.00
+  Cr: Payroll Expense (6000): $1,200.00
+
+==============================================
+SECTION H: APPROVALS
+==============================================
+
+Prepared By: Jennifer Martinez
+Title: Payroll Manager
+Date: November 8, 2024
+Signature: [Signed]
+
+Reviewed By: David Kim
+Title: Chief Financial Officer
+Date: November 10, 2024
+Signature: [Pending - awaiting variance resolution]
+
+Comments: Variance under investigation. Follow-up meeting
+scheduled for 11/12/2024 to resolve discrepancy.

@@ -1,0 +1,1 @@
+Complex invoice with recurring charges, volume discounts, and project allocations. Shows extraction of billable hours, service charges, discretionary discounts, and multi-project revenue allocation.

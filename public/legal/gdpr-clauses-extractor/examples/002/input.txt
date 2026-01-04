@@ -1,0 +1,71 @@
+TERMS OF SERVICE - QUICKSURVEY PLATFORM
+
+Last Updated: November 15, 2023
+
+Welcome to QuickSurvey! By using our services, you agree to these Terms of Service.
+
+1. ABOUT OUR SERVICE
+
+QuickSurvey provides an online survey creation and distribution platform. Users can create surveys, collect responses, and analyze results.
+
+2. ACCOUNT REGISTRATION
+
+To use QuickSurvey, you must create an account by providing your name, email address, and company information. You are responsible for maintaining the confidentiality of your account credentials.
+
+3. DATA COLLECTION AND USE
+
+3.1 What We Collect
+We collect information you provide when creating surveys and responses submitted through your surveys. This may include names, email addresses, and survey response data.
+
+3.2 How We Use Your Data
+We use your data to:
+- Provide and improve our services
+- Send you important updates about your account
+- Analyze usage patterns to enhance user experience
+- Share aggregated, anonymized data with third parties for research purposes
+
+3.3 Data Storage
+All data is stored on our servers located in the United States. By using our service, you consent to this transfer of data.
+
+4. YOUR RESPONSIBILITIES
+
+As a survey creator, you are responsible for:
+- Obtaining consent from survey respondents
+- Ensuring your surveys comply with applicable laws
+- Not collecting sensitive personal information without proper safeguards
+
+5. DATA RETENTION
+
+We retain your data for as long as your account is active. After account deletion, we may retain certain data for up to 5 years for legal and business purposes.
+
+6. SHARING YOUR DATA
+
+We may share your data with:
+- Our service providers who help operate our platform
+- Law enforcement when required by law
+- Third parties in connection with a merger or acquisition
+- Advertisers (in aggregated form only)
+
+7. SECURITY
+
+We implement reasonable security measures to protect your data. However, no method of transmission over the Internet is 100% secure.
+
+8. YOUR RIGHTS
+
+You may access, update, or delete your account information at any time by logging into your account settings.
+
+9. COOKIES
+
+We use cookies and similar technologies to enhance your experience. See our Cookie Policy for more details.
+
+10. CHANGES TO THESE TERMS
+
+We may update these Terms at any time. Continued use of the service after changes constitutes acceptance of the new Terms.
+
+11. CONTACT US
+
+For questions about these Terms, contact us at support@quicksurvey.example.com
+
+12. GOVERNING LAW
+
+These Terms are governed by the laws of the State of Delaware, USA.

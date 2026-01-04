@@ -1,0 +1,54 @@
+{
+  "document_type": "1099-nec",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": false,
+  "void": false,
+  "payer": {
+    "name": "INNOVATECH SOLUTIONS INC",
+    "address": {
+      "street": "2500 TECHNOLOGY PARKWAY, BUILDING A",
+      "city": "SAN JOSE",
+      "state": "CA",
+      "zip": "95134"
+    },
+    "tin": "XX-XXX4321",
+    "phone": "(408) 555-9876"
+  },
+  "recipient": {
+    "name": "JENNIFER M CHEN",
+    "address": {
+      "street": "1892 WILLOW CREEK DRIVE",
+      "city": "SUNNYVALE",
+      "state": "CA",
+      "zip": "94086"
+    },
+    "tin": "XXX-XX-0123",
+    "tin_type": "SSN",
+    "account_number": "CONSULT-2024-3847"
+  },
+  "compensation": {
+    "box_1_nonemployee_compensation": "89500.00",
+    "box_2_payer_direct_sales": false,
+    "box_4_federal_tax_withheld": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "CA",
+      "state_id": "94-7654321",
+      "state_income": "89500.00"
+    }
+  ],
+  "derived_calculations": {
+    "subject_to_se_tax": true,
+    "estimated_se_tax": "12647.55",
+    "estimated_income_tax": "14915.00",
+    "quarterly_estimate": "6890.64"
+  },
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "threshold_met": true,
+    "year_valid": true
+  }
+}

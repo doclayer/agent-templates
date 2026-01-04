@@ -1,0 +1,76 @@
+{
+  "document_type": "ehic",
+  "card_type": "EHIC",
+
+  "card_info": {
+    "issuing_country": "DE",
+    "issuing_country_name": "Germany",
+    "issuing_institution": "AOK Bayern - Die Gesundheitskasse",
+    "institution_code": "109034013",
+    "card_number": "80756099820123456789",
+    "issue_date": "2023-01-01",
+    "expiry_date": "2027-12-31"
+  },
+
+  "cardholder_info": {
+    "surname": "Muller",
+    "given_names": "Thomas Andreas",
+    "date_of_birth": "1985-03-15",
+    "personal_id": "DE-123456789012",
+    "card_number_personal": "80756099820123456789"
+  },
+
+  "institution_details": {
+    "field_3_1": "AOK Bayern - Die Gesundheitskasse",
+    "field_3_2": "109034013",
+    "field_3_3": "80756099820123456789"
+  },
+
+  "validity": {
+    "valid_from": "2023-01-01",
+    "valid_until": "2027-12-31",
+    "is_expired": false,
+    "days_until_expiry": 1094
+  },
+
+  "coverage_info": {
+    "coverage_type": "Comprehensive",
+    "covers_eu_eea": true,
+    "covers_switzerland": true,
+    "covers_uk": true,
+    "treatment_types": [
+      "Emergency medical treatment",
+      "Treatment of pre-existing chronic conditions",
+      "Routine medical care during temporary stay",
+      "Maternity care"
+    ]
+  },
+
+  "issuing_country_details": {
+    "country_code": "DE",
+    "eu_member": true,
+    "eea_member": true,
+    "efta_member": false
+  },
+
+  "card_visual": {
+    "has_eu_flag": true,
+    "has_chip": false,
+    "card_color": "Blue with EU stars",
+    "language_on_card": "German"
+  },
+
+  "ghic_specific": {
+    "is_ghic": false,
+    "uk_issued": false,
+    "nhs_number": null,
+    "post_brexit_card": false
+  },
+
+  "validation": {
+    "card_format_valid": true,
+    "expiry_date_valid": true,
+    "issuing_country_recognized": true,
+    "all_required_fields_present": true
+  }
+}

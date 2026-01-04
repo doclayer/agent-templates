@@ -1,0 +1,206 @@
+{
+  "document_type": "1099",
+  "document_date": "2024-11-01",
+  "employee_info": {
+    "name": "Amanda Nicole Chen",
+    "ssn": "XXX-XX-8847",
+    "address": "2156 Innovation Way, Apt 304, Austin, TX 78701",
+    "business_name": "Amanda Chen Consulting",
+    "business_type": "Sole Proprietor",
+    "industry": "Information Technology / Software Development",
+    "self_employment_start_date": "2020-01"
+  },
+  "employer_info": null,
+  "contractors_1099_nec_2023": [
+    {
+      "payer_name": "TechForward Solutions Inc.",
+      "payer_tin": "XX-XXX4521",
+      "payer_address": "500 Tech Boulevard, Suite 400, San Francisco, CA 94105",
+      "nonemployee_compensation": "78450.00",
+      "federal_tax_withheld": "0.00",
+      "percentage_of_total": "39.8"
+    },
+    {
+      "payer_name": "DataStream Analytics LLC",
+      "payer_tin": "XX-XXX7892",
+      "payer_address": "1200 Data Center Drive, Austin, TX 78758",
+      "nonemployee_compensation": "52300.00",
+      "federal_tax_withheld": "0.00",
+      "percentage_of_total": "26.5"
+    },
+    {
+      "payer_name": "CloudNine Enterprises",
+      "payer_tin": "XX-XXX3456",
+      "payer_address": "800 Cloud Avenue, Seattle, WA 98101",
+      "nonemployee_compensation": "34875.00",
+      "federal_tax_withheld": "0.00",
+      "percentage_of_total": "17.7"
+    },
+    {
+      "payer_name": "StartUp Ventures Corp.",
+      "payer_tin": "XX-XXX9012",
+      "payer_address": "250 Venture Lane, Austin, TX 78702",
+      "nonemployee_compensation": "18625.00",
+      "federal_tax_withheld": "0.00",
+      "percentage_of_total": "9.5"
+    },
+    {
+      "payer_name": "MobileFirst Technologies",
+      "payer_tin": "XX-XXX5678",
+      "payer_address": "75 App Development Way, San Jose, CA 95110",
+      "nonemployee_compensation": "12750.00",
+      "federal_tax_withheld": "0.00",
+      "percentage_of_total": "6.5"
+    }
+  ],
+  "contractors_1099_nec_2022": [
+    {
+      "payer_name": "TechForward Solutions Inc.",
+      "nonemployee_compensation": "68200.00"
+    },
+    {
+      "payer_name": "DataStream Analytics LLC",
+      "nonemployee_compensation": "45800.00"
+    },
+    {
+      "payer_name": "CloudNine Enterprises",
+      "nonemployee_compensation": "28500.00"
+    },
+    {
+      "payer_name": "Innovate Systems Inc.",
+      "nonemployee_compensation": "22400.00"
+    }
+  ],
+  "schedule_c_2023": {
+    "principal_business": "Software Development Consulting",
+    "business_code": "541511",
+    "gross_receipts": "197000.00",
+    "cost_of_goods_sold": "0.00",
+    "gross_profit": "197000.00",
+    "expenses": {
+      "advertising": "2450.00",
+      "car_truck": "4875.00",
+      "contract_labor": "8500.00",
+      "depreciation": "3200.00",
+      "insurance": "2400.00",
+      "legal_professional": "1850.00",
+      "office_expense": "1245.00",
+      "repairs_maintenance": "450.00",
+      "supplies": "2180.00",
+      "taxes_licenses": "1200.00",
+      "travel": "5875.00",
+      "meals": "1625.00",
+      "utilities": "1800.00",
+      "other_expenses": {
+        "software_subscriptions": "3450.00",
+        "professional_development": "2500.00",
+        "home_office": "1500.00",
+        "computer_equipment": "1875.00"
+      },
+      "total_expenses": "46975.00"
+    },
+    "net_profit": "150025.00"
+  },
+  "schedule_c_2022": {
+    "gross_receipts": "164900.00",
+    "total_expenses": "38420.00",
+    "net_profit": "126480.00"
+  },
+  "year_to_date_2024": {
+    "period": "January - October 2024",
+    "total_gross_income": "158300.00",
+    "number_of_clients": 5,
+    "monthly_breakdown": [
+      {"month": "January 2024", "gross_income": "12300.00", "client_count": 2},
+      {"month": "February 2024", "gross_income": "11000.00", "client_count": 2},
+      {"month": "March 2024", "gross_income": "15500.00", "client_count": 3},
+      {"month": "April 2024", "gross_income": "16200.00", "client_count": 3},
+      {"month": "May 2024", "gross_income": "16500.00", "client_count": 3},
+      {"month": "June 2024", "gross_income": "15500.00", "client_count": 3},
+      {"month": "July 2024", "gross_income": "17200.00", "client_count": 3},
+      {"month": "August 2024", "gross_income": "15500.00", "client_count": 3},
+      {"month": "September 2024", "gross_income": "17400.00", "client_count": 3},
+      {"month": "October 2024", "gross_income": "15900.00", "client_count": 3}
+    ],
+    "monthly_average": "15830.00"
+  },
+  "calculated_income": {
+    "gross_1099_income_2023": "197000.00",
+    "gross_1099_income_2022": "164900.00",
+    "net_schedule_c_2023": "150025.00",
+    "net_schedule_c_2022": "126480.00",
+    "two_year_average_gross": "180950.00",
+    "two_year_average_net": "138252.50",
+    "monthly_qualifying_income": "11521.04",
+    "annual_qualifying_income": "138252.50",
+    "ytd_2024_gross": "158300.00",
+    "projected_2024_gross": "189960.00",
+    "projected_2024_net": "142470.00"
+  },
+  "income_analysis": {
+    "pay_periods_in_year": null,
+    "is_consistent": true,
+    "variance_from_prior": "+18.6%",
+    "income_trend": "increasing",
+    "year_over_year_growth_2022_2023": "+19.5%",
+    "projected_2024_vs_2023": "-3.6%",
+    "notes": [
+      "Self-employed 1099 contractor since January 2020",
+      "5 active clients in 2023, diversified income sources",
+      "Primary client (TechForward) represents 39.8% of income - ongoing MSA",
+      "Consistent monthly income averaging $15,830 in 2024",
+      "Income trending upward over 2-year period",
+      "2024 projected slight decline vs 2023 but within normal variance"
+    ]
+  },
+  "client_concentration": {
+    "primary_client": {
+      "name": "TechForward Solutions Inc.",
+      "percentage": "39.8",
+      "relationship_start": "2021",
+      "contract_type": "Master Services Agreement (auto-renewing)",
+      "payment_terms": "Net 15",
+      "2024_ytd_revenue": "70100.00"
+    },
+    "client_diversity_score": "moderate",
+    "risk_assessment": "Primary client represents significant but not majority income; ongoing MSA provides stability"
+  },
+  "tax_information": {
+    "estimated_tax_payments_2024": {
+      "q1": "9500.00",
+      "q2": "9500.00",
+      "q3": "9500.00",
+      "q4": "pending",
+      "total_paid_ytd": "28500.00"
+    },
+    "self_employment_tax_2023": {
+      "net_se_income": "150025.00",
+      "social_security_portion": "18603.10",
+      "medicare_portion": "4350.73",
+      "total_se_tax": "22953.83",
+      "deductible_half": "11476.92"
+    },
+    "state_tax_status": "Texas - No state income tax"
+  },
+  "cpa_verification": {
+    "cpa_name": "Margaret L. Thompson, CPA",
+    "cpa_license": "TX-078456",
+    "firm_name": "Austin Tax & Accounting Partners",
+    "firm_address": "1500 Congress Avenue, Suite 800, Austin, TX 78701",
+    "attestation_date": "2024-11-01",
+    "client_since": "2020",
+    "confirms_income": true,
+    "projected_2024_net": "142470.00",
+    "tax_status": "Current on all federal estimated payments, no outstanding liabilities"
+  },
+  "validation": {
+    "employer_verified": false,
+    "self_employment_verified": true,
+    "dates_consistent": true,
+    "math_verified": true,
+    "ytd_reconciles": true,
+    "two_year_history_available": true,
+    "cpa_letter_included": true,
+    "schedule_c_matches_1099s": true
+  }
+}

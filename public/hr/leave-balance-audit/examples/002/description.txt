@@ -1,0 +1,1 @@
+Employee with negative leave balance due to unapproved advance and pending requests. Tests handling of complex scenarios with incomplete documentation, manager authorization, and system discrepancies requiring HR investigation.

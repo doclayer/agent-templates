@@ -1,0 +1,28 @@
+[JAPANESE PASSPORT DATA PAGE]
+
+JAPAN
+PASSPORT / PASSEPORT / RYOKEN
+
+Type: P
+Country Code: JPN
+Passport No: TK1234567
+
+Surname / Nom: TANAKA
+Given names / Prenoms: YUKI
+
+Nationality / Nationalite: JAPANESE / JAPONAISE
+Date of birth / Date de naissance: 12 AUG 1994
+Sex / Sexe: F
+Place of birth / Lieu de naissance: TOKYO
+
+Date of issue / Date de delivrance: 20 MAY 2023
+Date of expiry / Date d'expiration: 19 MAY 2033
+
+Issuing authority: MINISTRY OF FOREIGN AFFAIRS
+
+[Photo of holder]
+[Biometric chip symbol visible]
+
+MRZ:
+P<JPNTANAKA<<YUKI<<<<<<<<<<<<<<<<<<<<<<<<<<<
+TK12345678JPN9408121F3305196<<<<<<<<<<<<<<02

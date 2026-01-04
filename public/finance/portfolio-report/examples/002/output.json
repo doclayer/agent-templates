@@ -1,0 +1,418 @@
+{
+  "document_type": "portfolio_report",
+  "report_type": "quarterly_review",
+  "report_date": "2024-10-10",
+  "reporting_period": {
+    "start_date": "2024-07-01",
+    "end_date": "2024-09-30",
+    "period_type": "QTD"
+  },
+  "portfolio_info": {
+    "portfolio_name": "The Harrison Family Trust",
+    "portfolio_id": "MS-WM-2024-4521",
+    "manager_name": "David Chen, CIMA, CFP",
+    "investment_strategy": "Global Balanced - Conservative Growth",
+    "inception_date": "2010-03-15",
+    "benchmark": "50% MSCI World / 50% Bloomberg Global Aggregate",
+    "base_currency": "USD"
+  },
+  "portfolio_value": {
+    "beginning_value": "$8,456,780",
+    "contributions": "$0",
+    "withdrawals": "$125,000",
+    "income": "$78,450",
+    "market_change": "$389,770",
+    "ending_value": "$8,800,000",
+    "net_asset_value": "N/A"
+  },
+  "performance_summary": {
+    "period_return": {
+      "gross_return": "+4.18%",
+      "net_return": "+4.06%",
+      "benchmark_return": "+3.82%",
+      "excess_return": "+0.24%"
+    },
+    "annualized_returns": {
+      "one_year": "+12.45%",
+      "three_year": "+7.85%",
+      "five_year": "+8.92%",
+      "ten_year": "+7.25%",
+      "since_inception": "+7.45%"
+    },
+    "calendar_year_returns": [
+      {
+        "year": "2023",
+        "portfolio_return": "+12.85%",
+        "benchmark_return": "+11.92%"
+      },
+      {
+        "year": "2022",
+        "portfolio_return": "-8.45%",
+        "benchmark_return": "-9.23%"
+      },
+      {
+        "year": "2021",
+        "portfolio_return": "+11.25%",
+        "benchmark_return": "+10.45%"
+      },
+      {
+        "year": "2020",
+        "portfolio_return": "+8.92%",
+        "benchmark_return": "+8.12%"
+      },
+      {
+        "year": "2019",
+        "portfolio_return": "+14.56%",
+        "benchmark_return": "+13.78%"
+      }
+    ]
+  },
+  "risk_metrics": {
+    "volatility": {
+      "portfolio_std_dev": "8.45%",
+      "benchmark_std_dev": "9.12%",
+      "tracking_error": "1.85%"
+    },
+    "risk_adjusted_returns": {
+      "sharpe_ratio": "0.93",
+      "sortino_ratio": "1.38",
+      "information_ratio": "0.39",
+      "treynor_ratio": "N/A"
+    },
+    "downside_metrics": {
+      "max_drawdown": "-12.85%",
+      "max_drawdown_period": "Feb 2020 - Mar 2020",
+      "downside_deviation": "5.67%",
+      "beta": "0.92",
+      "var_95": "-2.85%",
+      "cvar": "N/A"
+    },
+    "correlation": {
+      "r_squared": "0.89",
+      "correlation_to_benchmark": "0.94"
+    }
+  },
+  "asset_allocation": {
+    "by_asset_class": [
+      {
+        "asset_class": "US Large Cap Equity",
+        "market_value": "$2,200,000",
+        "percentage": "25.0%",
+        "target_allocation": "25.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "US Small/Mid Cap",
+        "market_value": "$616,000",
+        "percentage": "7.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "+2.0%"
+      },
+      {
+        "asset_class": "International Developed",
+        "market_value": "$1,408,000",
+        "percentage": "16.0%",
+        "target_allocation": "15.0%",
+        "deviation_from_target": "+1.0%"
+      },
+      {
+        "asset_class": "Emerging Markets",
+        "market_value": "$352,000",
+        "percentage": "4.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "-1.0%"
+      },
+      {
+        "asset_class": "US Investment Grade",
+        "market_value": "$1,760,000",
+        "percentage": "20.0%",
+        "target_allocation": "22.0%",
+        "deviation_from_target": "-2.0%"
+      },
+      {
+        "asset_class": "US High Yield",
+        "market_value": "$264,000",
+        "percentage": "3.0%",
+        "target_allocation": "3.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "International Bonds",
+        "market_value": "$528,000",
+        "percentage": "6.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "+1.0%"
+      },
+      {
+        "asset_class": "Municipal Bonds",
+        "market_value": "$616,000",
+        "percentage": "7.0%",
+        "target_allocation": "8.0%",
+        "deviation_from_target": "-1.0%"
+      },
+      {
+        "asset_class": "Real Assets (REITs)",
+        "market_value": "$440,000",
+        "percentage": "5.0%",
+        "target_allocation": "5.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "Alternatives (Hedge)",
+        "market_value": "$352,000",
+        "percentage": "4.0%",
+        "target_allocation": "4.0%",
+        "deviation_from_target": "0.0%"
+      },
+      {
+        "asset_class": "Cash & Equivalents",
+        "market_value": "$264,000",
+        "percentage": "3.0%",
+        "target_allocation": "3.0%",
+        "deviation_from_target": "0.0%"
+      }
+    ],
+    "by_geography": [
+      {
+        "region": "United States",
+        "market_value": "$6,072,000",
+        "percentage": "69.0%"
+      },
+      {
+        "region": "Europe",
+        "market_value": "$1,144,000",
+        "percentage": "13.0%"
+      },
+      {
+        "region": "Asia Pacific",
+        "market_value": "$792,000",
+        "percentage": "9.0%"
+      },
+      {
+        "region": "Emerging Markets",
+        "market_value": "$440,000",
+        "percentage": "5.0%"
+      },
+      {
+        "region": "Other",
+        "market_value": "$352,000",
+        "percentage": "4.0%"
+      }
+    ],
+    "by_sector": [],
+    "by_market_cap": []
+  },
+  "holdings": {
+    "top_holdings": [
+      {
+        "rank": "1",
+        "security_name": "Vanguard Total Stock Market ETF",
+        "ticker": "VTI",
+        "asset_class": "ETF",
+        "market_value": "$880,000",
+        "percentage": "10.0%",
+        "quantity": "N/A",
+        "cost_basis": "$755,000",
+        "unrealized_gain_loss": "+$125,000"
+      },
+      {
+        "rank": "2",
+        "security_name": "iShares Core S&P 500 ETF",
+        "ticker": "IVV",
+        "asset_class": "ETF",
+        "market_value": "$704,000",
+        "percentage": "8.0%",
+        "quantity": "N/A",
+        "cost_basis": "$605,500",
+        "unrealized_gain_loss": "+$98,500"
+      },
+      {
+        "rank": "3",
+        "security_name": "Vanguard Total International Stock ETF",
+        "ticker": "VXUS",
+        "asset_class": "ETF",
+        "market_value": "$616,000",
+        "percentage": "7.0%",
+        "quantity": "N/A",
+        "cost_basis": "$570,800",
+        "unrealized_gain_loss": "+$45,200"
+      },
+      {
+        "rank": "4",
+        "security_name": "iShares Core US Aggregate Bond ETF",
+        "ticker": "AGG",
+        "asset_class": "ETF",
+        "market_value": "$528,000",
+        "percentage": "6.0%",
+        "quantity": "N/A",
+        "cost_basis": "$540,500",
+        "unrealized_gain_loss": "-$12,500"
+      },
+      {
+        "rank": "5",
+        "security_name": "Pimco Total Return Fund",
+        "ticker": "PTTAX",
+        "asset_class": "Mutual Fund",
+        "market_value": "$440,000",
+        "percentage": "5.0%",
+        "quantity": "N/A",
+        "cost_basis": "$431,100",
+        "unrealized_gain_loss": "+$8,900"
+      },
+      {
+        "rank": "6",
+        "security_name": "Vanguard REIT Index Fund",
+        "ticker": "VGSLX",
+        "asset_class": "Mutual Fund",
+        "market_value": "$352,000",
+        "percentage": "4.0%",
+        "quantity": "N/A",
+        "cost_basis": "$323,600",
+        "unrealized_gain_loss": "+$28,400"
+      },
+      {
+        "rank": "7",
+        "security_name": "Apple Inc.",
+        "ticker": "AAPL",
+        "asset_class": "Stock",
+        "market_value": "$264,000",
+        "percentage": "3.0%",
+        "quantity": "1,150",
+        "cost_basis": "$174,500",
+        "unrealized_gain_loss": "+$89,500"
+      },
+      {
+        "rank": "8",
+        "security_name": "Microsoft Corporation",
+        "ticker": "MSFT",
+        "asset_class": "Stock",
+        "market_value": "$246,400",
+        "percentage": "2.8%",
+        "quantity": "580",
+        "cost_basis": "$168,200",
+        "unrealized_gain_loss": "+$78,200"
+      },
+      {
+        "rank": "9",
+        "security_name": "Vanguard Emerging Markets ETF",
+        "ticker": "VWO",
+        "asset_class": "ETF",
+        "market_value": "$220,000",
+        "percentage": "2.5%",
+        "quantity": "N/A",
+        "cost_basis": "$228,900",
+        "unrealized_gain_loss": "-$8,900"
+      },
+      {
+        "rank": "10",
+        "security_name": "iShares iBoxx Investment Grade Corporate Bond ETF",
+        "ticker": "LQD",
+        "asset_class": "ETF",
+        "market_value": "$220,000",
+        "percentage": "2.5%",
+        "quantity": "N/A",
+        "cost_basis": "$214,400",
+        "unrealized_gain_loss": "+$5,600"
+      }
+    ],
+    "new_positions": [
+      {
+        "security_name": "Blackstone Alternative Alpha Fund",
+        "date_acquired": "2024-07-15",
+        "rationale": "Alternatives rebalancing"
+      },
+      {
+        "security_name": "CA Municipal Bond Fund",
+        "date_acquired": "2024-08-20",
+        "rationale": "Tax-efficient income generation"
+      }
+    ],
+    "closed_positions": [
+      {
+        "security_name": "Intel Corporation",
+        "date_sold": "2024-07-22",
+        "realized_gain_loss": "-$12,500"
+      },
+      {
+        "security_name": "3M Company",
+        "date_sold": "2024-08-15",
+        "realized_gain_loss": "+$4,200"
+      }
+    ]
+  },
+  "fixed_income_details": {
+    "duration": "5.2 years",
+    "modified_duration": "4.9 years",
+    "convexity": "N/A",
+    "yield_to_maturity": "4.65%",
+    "current_yield": "4.15%",
+    "average_credit_quality": "A",
+    "credit_distribution": [
+      {
+        "rating": "AAA/Govt",
+        "percentage": "32%"
+      },
+      {
+        "rating": "AA",
+        "percentage": "18%"
+      },
+      {
+        "rating": "A",
+        "percentage": "28%"
+      },
+      {
+        "rating": "BBB",
+        "percentage": "17%"
+      },
+      {
+        "rating": "Below Investment Grade",
+        "percentage": "5%"
+      }
+    ],
+    "maturity_distribution": []
+  },
+  "attribution_analysis": {
+    "total_excess_return": "+0.24%",
+    "allocation_effect": "N/A",
+    "selection_effect": "N/A",
+    "interaction_effect": "N/A",
+    "by_sector": [],
+    "top_contributors": [],
+    "top_detractors": []
+  },
+  "fees_expenses": {
+    "management_fee": "0.68% (blended)",
+    "performance_fee": "None",
+    "total_expense_ratio": "0.91%",
+    "trading_costs": "$450",
+    "other_expenses": "$4,650"
+  },
+  "manager_commentary": {
+    "market_outlook": "Strong market performance YTD with expectations for Fed rate cuts in 2025. Maintaining constructive but cautious positioning.",
+    "portfolio_positioning": "The portfolio is currently 2% overweight equities relative to target. Fixed income duration of 5.2 years is appropriate given rate cut expectations. Municipal bond holdings provide strong after-tax yield.",
+    "key_changes": "Recommend trimming US Small/Mid Cap by $176,000, adding to Emerging Markets and US Investment Grade bonds. Total recommended rebalancing of approximately $352,000 in trades.",
+    "risk_assessment": "Portfolio maintains moderate risk profile consistent with trust objectives. Current drawdown of -2.15% from peak. Continued focus on capital preservation with moderate growth."
+  },
+  "compliance_metrics": {
+    "guideline_status": "In compliance",
+    "exceptions": []
+  },
+  "esg_metrics": {
+    "esg_score": "68/100",
+    "environmental_score": "65/100",
+    "social_score": "70/100",
+    "governance_score": "69/100",
+    "carbon_footprint": "145 tCO2e/$M invested",
+    "exclusions_applied": [
+      "Tobacco manufacturers",
+      "Firearms manufacturers",
+      "Private prisons"
+    ]
+  },
+  "validation": {
+    "performance_calculated": true,
+    "allocations_sum_to_100": true,
+    "benchmark_comparison_present": true,
+    "risk_metrics_complete": true
+  }
+}

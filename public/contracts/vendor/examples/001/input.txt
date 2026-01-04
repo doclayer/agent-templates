@@ -1,0 +1,171 @@
+MASTER VENDOR AGREEMENT
+
+This Master Vendor Agreement ("Agreement") is made effective as of March 1, 2025 (the "Effective Date"), by and between:
+
+BUYER:
+Atlantic Manufacturing Corporation, a Delaware corporation, with principal offices at 2500 Industrial Parkway, Cleveland, Ohio 44114 ("Buyer" or "Atlantic"),
+
+and
+
+VENDOR:
+Precision Components Inc., a Michigan corporation, with its principal place of business at 4800 Automation Drive, Detroit, Michigan 48226 ("Vendor" or "Supplier").
+
+RECITALS
+
+WHEREAS, Buyer is engaged in the manufacture of industrial equipment and machinery; and
+
+WHEREAS, Vendor manufactures precision metal components, and Buyer desires to purchase such components from Vendor pursuant to the terms and conditions set forth herein;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+ARTICLE 1 - PRODUCTS AND SERVICES
+
+1.1 Products Description. Vendor agrees to manufacture and supply to Buyer precision-machined metal components, including but not limited to: hydraulic valve bodies, precision gears, bearing housings, and custom machined parts as specified in purchase orders issued hereunder.
+
+1.2 Specifications. All Products shall conform to Buyer's engineering drawings, specifications, and quality standards as set forth in Exhibit A ("Specifications"). Vendor shall not make any changes to the Specifications without Buyer's prior written approval.
+
+1.3 Approved Substitutions. Vendor may not substitute materials or components without Buyer's prior written approval. Any approved substitution shall be documented in writing and attached to this Agreement.
+
+ARTICLE 2 - PRICING
+
+2.1 Price List. Prices for Products are set forth in Exhibit B ("Price List"), which is incorporated herein by reference.
+
+2.2 Pricing Model. Prices are volume-based with the following tiers:
+
+(a) 1-500 units: Standard pricing per Exhibit B
+(b) 501-2,000 units: 5% discount from standard pricing
+(c) 2,001-5,000 units: 10% discount from standard pricing
+(d) Over 5,000 units: 15% discount from standard pricing
+
+2.3 Price Protection. Prices shall remain fixed for twelve (12) months from the Effective Date.
+
+2.4 Price Changes. Following the initial price protection period, Vendor may propose price changes with sixty (60) days' written notice. Buyer may reject any proposed increase exceeding 5% annually by providing written notice within thirty (30) days.
+
+2.5 Most Favored Customer. Vendor warrants that prices charged to Buyer shall be no higher than prices charged to any other customer for comparable quantities and delivery schedules. If Vendor offers lower prices to another customer, Vendor shall immediately extend such pricing to Buyer.
+
+ARTICLE 3 - ORDERING AND DELIVERY
+
+3.1 Ordering Process. Buyer shall issue purchase orders electronically via Buyer's supplier portal or via email. Each purchase order shall specify the product, quantity, required delivery date, and delivery location. Purchase orders are deemed accepted unless Vendor provides written objection within forty-eight (48) hours.
+
+3.2 Lead Time. Standard lead time for Products is four (4) weeks from acceptance of purchase order. For orders exceeding standard quantities, Vendor shall notify Buyer of extended lead times within forty-eight (48) hours.
+
+3.3 Delivery Terms. All shipments shall be DDP (Delivered Duty Paid) to Buyer's facility at 2500 Industrial Parkway, Cleveland, Ohio 44114 (Incoterms 2020).
+
+3.4 Shipping Method. Vendor shall use Buyer's designated carriers unless otherwise approved. All shipments shall be properly packaged to prevent damage during transit.
+
+3.5 Title Transfer. Title to Products shall transfer to Buyer upon delivery at Buyer's facility.
+
+3.6 Risk of Loss. Risk of loss shall transfer to Buyer upon delivery at Buyer's facility (consistent with DDP terms).
+
+3.7 On-Time Delivery. Vendor shall maintain an on-time delivery rate of at least 95%. Failure to meet this standard for three (3) consecutive months shall constitute a material breach.
+
+ARTICLE 4 - QUALITY AND ACCEPTANCE
+
+4.1 Quality Standards. All Products shall conform to ISO 9001:2015 quality management standards. Vendor shall maintain ISO 9001:2015 certification throughout the term of this Agreement.
+
+4.2 Inspection Rights. Buyer and its designated representatives shall have the right to inspect Products at Vendor's facility during normal business hours with forty-eight (48) hours' advance notice. Buyer may also conduct incoming inspections at Buyer's facility.
+
+4.3 Acceptance Period. Buyer shall have thirty (30) days from receipt to inspect and accept or reject Products ("Acceptance Period"). Products not rejected within the Acceptance Period shall be deemed accepted.
+
+4.4 Rejection Process. Buyer may reject Products that do not conform to Specifications. Upon rejection, Vendor shall, at Buyer's option: (a) repair or replace the nonconforming Products within ten (10) business days at Vendor's expense, or (b) provide a full refund. Vendor shall bear all costs of return shipment for rejected Products.
+
+4.5 Warranty.
+
+(a) Warranty Period: Vendor warrants that all Products shall be free from defects in materials and workmanship for a period of twenty-four (24) months from the date of delivery.
+
+(b) Coverage: This warranty covers defects in materials, workmanship, and failure to meet Specifications.
+
+(c) Remedy: During the warranty period, Vendor shall, at Buyer's option, repair or replace defective Products at no cost to Buyer, including shipping costs.
+
+ARTICLE 5 - TERM AND TERMINATION
+
+5.1 Initial Term. This Agreement shall commence on the Effective Date and continue for three (3) years ("Initial Term").
+
+5.2 Renewal. Following the Initial Term, this Agreement shall automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+5.3 Termination for Convenience. Buyer may terminate this Agreement for any reason upon ninety (90) days' written notice to Vendor. Upon such termination, Buyer shall pay for all conforming Products delivered prior to termination and all work-in-progress that cannot reasonably be repurposed.
+
+5.4 Termination for Cause. Either party may terminate this Agreement immediately upon written notice if the other party: (a) materially breaches this Agreement and fails to cure within thirty (30) days of written notice; (b) becomes insolvent or files for bankruptcy; or (c) ceases business operations.
+
+ARTICLE 6 - PAYMENT TERMS
+
+6.1 Payment Terms. Payment shall be due Net Forty-Five (45) days from date of invoice. Vendor may offer a 2% early payment discount for payment within ten (10) days.
+
+6.2 Invoicing. Vendor shall submit invoices within five (5) business days of shipment. Invoices must include purchase order number, part numbers, quantities, and pricing. Invoices not meeting these requirements may be returned for correction.
+
+6.3 Disputed Invoices. Buyer may dispute any invoice item in good faith. Buyer shall provide written notice of the dispute within thirty (30) days of invoice receipt. Undisputed amounts remain due per standard payment terms. The parties shall work in good faith to resolve disputes within sixty (60) days.
+
+ARTICLE 7 - COMPLIANCE
+
+7.1 Regulatory Compliance. Vendor shall comply with all applicable federal, state, and local laws, regulations, and ordinances, including but not limited to OSHA, EPA, and ITAR regulations (if applicable).
+
+7.2 Code of Conduct. Vendor shall adhere to Buyer's Supplier Code of Conduct (Exhibit C), which addresses ethical business practices, labor standards, environmental responsibility, and anti-corruption compliance.
+
+7.3 Audit Rights. Buyer and its designated representatives shall have the right to audit Vendor's facilities, records, and operations related to this Agreement upon reasonable notice (not less than five (5) business days). Audits may cover quality systems, regulatory compliance, financial records, and code of conduct adherence.
+
+7.4 Sustainability. Vendor shall:
+
+(a) Maintain environmental management practices consistent with ISO 14001;
+(b) Report annually on environmental impact and sustainability initiatives;
+(c) Work toward reducing carbon emissions in manufacturing and logistics;
+(d) Comply with RoHS and REACH regulations where applicable.
+
+ARTICLE 8 - INSURANCE AND INDEMNITY
+
+8.1 Insurance Requirements. Vendor shall maintain the following insurance coverage:
+
+(a) Commercial General Liability: $2,000,000 per occurrence, $5,000,000 aggregate;
+(b) Product Liability: $5,000,000 per occurrence;
+(c) Workers' Compensation: As required by law;
+(d) Automobile Liability: $1,000,000 combined single limit;
+(e) Umbrella/Excess Liability: $5,000,000.
+
+Vendor shall name Buyer as an additional insured and provide certificates of insurance upon request.
+
+8.2 Indemnification. Vendor shall indemnify, defend, and hold harmless Buyer from and against all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising from or related to:
+
+(a) Defects in Products;
+(b) Vendor's negligence or willful misconduct;
+(c) Infringement of third-party intellectual property rights;
+(d) Vendor's violation of applicable laws;
+(e) Personal injury or property damage caused by Products.
+
+8.3 Liability Cap. Notwithstanding the foregoing, Vendor's total aggregate liability under this Agreement (excluding indemnification for third-party claims and personal injury) shall not exceed Five Million Dollars ($5,000,000) or two (2) times the amounts paid by Buyer to Vendor in the twelve (12) months preceding the claim, whichever is greater.
+
+ARTICLE 9 - CONFIDENTIALITY
+
+9.1 Confidential Information. Each party may disclose confidential information to the other in connection with this Agreement.
+
+9.2 Scope. Confidential Information includes, without limitation: product designs, engineering drawings, pricing, business strategies, customer information, and manufacturing processes.
+
+9.3 Obligations. Each party shall: (a) protect Confidential Information with the same degree of care used for its own confidential information, but not less than reasonable care; (b) not disclose Confidential Information to third parties without prior written consent; (c) use Confidential Information solely for purposes of this Agreement.
+
+9.4 Survival. Confidentiality obligations shall survive termination of this Agreement for five (5) years.
+
+ARTICLE 10 - GENERAL PROVISIONS
+
+10.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Ohio, without regard to conflicts of law principles.
+
+10.2 Dispute Resolution. Any dispute arising under this Agreement shall be resolved through negotiation, followed by mediation if necessary. If mediation fails, disputes shall be submitted to binding arbitration in Cleveland, Ohio under AAA Commercial Arbitration Rules.
+
+10.3 Assignment. Neither party may assign this Agreement without the other's prior written consent, except that Buyer may assign to an affiliate or successor in interest.
+
+10.4 Entire Agreement. This Agreement constitutes the entire agreement between the parties regarding its subject matter and supersedes all prior agreements and understandings.
+
+10.5 Amendments. This Agreement may only be amended by written instrument signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+ATLANTIC MANUFACTURING CORPORATION
+
+By: _________________________
+Name: Thomas Reynolds
+Title: VP Supply Chain
+Date: March 1, 2025
+
+PRECISION COMPONENTS INC.
+
+By: _________________________
+Name: Margaret Chen
+Title: President
+Date: March 1, 2025

@@ -1,0 +1,1 @@
+IFRS-compliant consolidated financial statements with complex edge cases: hyperinflationary accounting (IAS 29), prior period restatement, discontinued operations (IFRS 5), assets held for sale, right-of-use assets (IFRS 16), contract assets/liabilities (IFRS 15), negative reserves (translation, hedging, merger), non-controlling interests, and other comprehensive income items.

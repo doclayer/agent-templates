@@ -1,0 +1,138 @@
+U.S. CUSTOMS AND BORDER PROTECTION
+ENTRY SUMMARY - CBP FORM 7501
+
+Entry Number: 123-4567890-1
+Entry Filer Code: ABC
+Entry Type: 03 - Consumption Entry
+Entry Date: September 15, 2024
+Entry Summary Date: September 18, 2024
+
+Port of Entry: 2704 - Los Angeles/Long Beach
+District/Port: Los Angeles, CA
+
+IMPORTER OF RECORD
+Advanced Tech Imports LLC
+8500 Wilshire Boulevard, Suite 300
+Beverly Hills, CA 90211
+EIN: 95-4567890
+Importer Number: 95-4567890
+Bond Number: STB-9876543
+Bond Type: Continuous
+
+CONSIGNEE
+Advanced Tech Imports LLC
+(Same as Importer)
+
+EXPORTER/MANUFACTURER
+Shenzhen Electronics Manufacturing Co., Ltd
+Building 12, Nanshan Technology Park
+Shenzhen, Guangdong 518057
+China
+MID: CNSZEMFG12345
+
+CUSTOMS BROKER
+Pacific Gateway Customs Brokers Inc.
+License No: 12345
+2100 E. Wardlow Road
+Long Beach, CA 90807
+Phone: (562) 555-8900
+Broker Reference: PGCB-2024-09-7821
+
+TRANSPORT INFORMATION
+Mode of Transport: 11 - Vessel (Ocean)
+Carrier Code: MSCU
+Vessel: MSC AURORA
+Voyage: AR428W
+Bill of Lading: MSCU2409LA456789
+Master B/L: MSCU2409LA456789
+Export Date: September 01, 2024
+Import Date: September 12, 2024
+
+COUNTRY OF ORIGIN: China (CN)
+COUNTRY OF EXPORT: China (CN)
+
+CONTAINER INFORMATION
+Container No.      Seal No.
+MSCU4521987       SZ2024-7891
+MSCU4521988       SZ2024-7892
+
+LINE ITEMS
+
+Line 001
+Description: LAPTOP COMPUTERS, PORTABLE
+HTS Number: 8471.30.0100
+Country of Origin: CN
+Quantity 1: 2,000 PCS
+Quantity 2: 1,500 KG
+Gross Weight: 1,650 KG
+Net Weight: 1,500 KG
+Entered Value: $1,200,000.00 USD
+Duty Rate: 0.0%
+Duty Amount: $0.00
+Preference: None (MFN)
+
+Line 002
+Description: TABLETS, PORTABLE DIGITAL
+HTS Number: 8471.30.0100
+Country of Origin: CN
+Quantity 1: 3,000 PCS
+Quantity 2: 900 KG
+Gross Weight: 1,020 KG
+Net Weight: 900 KG
+Entered Value: $600,000.00 USD
+Duty Rate: 0.0%
+Duty Amount: $0.00
+Preference: None (MFN)
+
+Line 003
+Description: LITHIUM-ION BATTERY PACKS FOR LAPTOPS
+HTS Number: 8507.60.0020
+Country of Origin: CN
+Quantity 1: 5,000 PCS
+Quantity 2: 250 KG
+Gross Weight: 300 KG
+Net Weight: 250 KG
+Entered Value: $125,000.00 USD
+Duty Rate: 3.4%
+Duty Amount: $4,250.00
+Preference: None (MFN)
+
+VALUATION INFORMATION
+Transaction Value (Invoice): $1,925,000.00 USD
+Currency: USD
+Exchange Rate: 1.0000
+Additions:
+  Packing Costs: $0.00
+  Selling Commission: $0.00
+  Assists: $0.00
+  Royalties: $0.00
+Deductions:
+  Inland Freight (after import): $0.00
+Total Customs Value: $1,925,000.00 USD
+
+DUTIES AND FEES SUMMARY
+Total Duty: $4,250.00
+Merchandise Processing Fee (MPF): $575.35
+Harbor Maintenance Fee (HMF): $2,406.25
+Other Government Agency Fees: $0.00
+AD/CVD Duties: $0.00
+Total Estimated Duties and Fees: $7,231.60
+
+PAYMENT INFORMATION
+Payment Method: Periodic Monthly Statement (PMS)
+Payer ID: 95-4567890
+
+CERTIFICATIONS
+Origin: MFN - Most Favored Nation
+Declarant: Robert Chen, Import Compliance Manager
+Date Signed: September 18, 2024
+
+I hereby certify that the statements in this entry summary are true and correct to the best of my knowledge.
+
+[SIGNATURE]
+Robert Chen
+Advanced Tech Imports LLC
+
+ENTRY STATUS: Released
+Release Date: September 16, 2024
+Liquidation: Pending

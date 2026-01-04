@@ -1,0 +1,40 @@
+1099-NEC                                                    2024
+Nonemployee Compensation                                   Copy B
+                                                          For Recipient
+
+PAYER'S name, street address, city, state, ZIP code:
+INNOVATECH SOLUTIONS INC
+2500 TECHNOLOGY PARKWAY, BUILDING A
+SAN JOSE, CA 95134
+
+PAYER'S TIN: 94-7654321
+PAYER'S telephone number: (408) 555-9876
+
+RECIPIENT'S TIN: 567-89-0123
+
+RECIPIENT'S name, street address, city, state, ZIP code:
+JENNIFER M CHEN
+1892 WILLOW CREEK DRIVE
+SUNNYVALE, CA 94086
+
+Account number: CONSULT-2024-3847
+
+                                                          OMB No. 1545-0116
+
+1   Nonemployee compensation .................................... $89,500.00
+2   [ ] Payer made direct sales totaling $5,000 or more of
+        consumer products to recipient for resale
+4   Federal income tax withheld ................................. $0.00
+
+5   State   6 State/Payer's state no.   7 State income
+    CA         94-7654321                  $89,500.00
+
+Form 1099-NEC                   www.irs.gov/Form1099NEC      Department of the Treasury - IRS
+
+This is important tax information and is being furnished to the IRS.
+If you are required to file a return, a negligence penalty or other
+sanction may be imposed on you if this income is taxable and the IRS
+determines that it has not been reported.
+
+IMPORTANT: This income is subject to self-employment tax. You may
+need to make quarterly estimated tax payments.

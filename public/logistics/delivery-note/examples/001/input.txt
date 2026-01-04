@@ -1,0 +1,149 @@
+DELIVERY NOTE / PROOF OF DELIVERY
+
+Document No: DN-2024-ATL-089234
+Date: October 22, 2024
+
+SENDER
+TechDistro Wholesale Inc.
+1200 Commerce Drive, Building C
+Atlanta, GA 30318
+United States
+Contact: Lisa Martinez
+Phone: (404) 555-7200
+Email: shipping@techdistro.com
+
+RECIPIENT
+MicroMart Electronics Retail
+5678 Peachtree Street NE, Suite 200
+Atlanta, GA 30326
+United States
+Contact: James Wilson, Store Manager
+Phone: (404) 555-3100
+Delivery Instructions: Use loading dock entrance. Notify store manager upon arrival.
+
+CARRIER INFORMATION
+Carrier: Swift Logistics LLC
+Driver: Robert Johnson
+Vehicle Number: SWF-7821
+Trailer Number: TRL-45892
+Tracking Number: SWL-2024-1022-89234
+
+SHIPMENT DETAILS
+Ship Date: October 22, 2024
+Ship Time: 08:30
+Expected Delivery Date: October 22, 2024
+Expected Delivery Time: 10:00 - 12:00
+Service Type: Same-Day Express
+Priority: High
+
+DELIVERY DETAILS
+Delivery Date: October 22, 2024
+Delivery Time: 11:15
+Delivery Status: Delivered
+Delivery Location: Loading Dock - Rear Entrance
+Delivery Attempt: 1
+
+ITEMS DELIVERED
+
+Line 1
+SKU: LAPTOP-HP-15-BLK
+Description: HP Laptop 15.6" Intel i7 16GB RAM 512GB SSD - Black
+Quantity Ordered: 25
+Quantity Shipped: 25
+Quantity Received: 25
+Unit: PCS
+Condition: Good
+Serial Numbers: HP15BLK-001 through HP15BLK-025
+
+Line 2
+SKU: MON-DELL-27-4K
+Description: Dell 27" 4K UHD Monitor S2722QC
+Quantity Ordered: 20
+Quantity Shipped: 20
+Quantity Received: 20
+Unit: PCS
+Condition: Good
+
+Line 3
+SKU: KBD-LOGI-MX
+Description: Logitech MX Keys Wireless Keyboard
+Quantity Ordered: 30
+Quantity Shipped: 30
+Quantity Received: 30
+Unit: PCS
+Condition: Good
+
+Line 4
+SKU: MOUSE-LOGI-MX3
+Description: Logitech MX Master 3S Wireless Mouse
+Quantity Ordered: 30
+Quantity Shipped: 30
+Quantity Received: 30
+Unit: PCS
+Condition: Good
+
+Line 5
+SKU: DOCK-USB-C-DUAL
+Description: USB-C Dual Monitor Docking Station
+Quantity Ordered: 15
+Quantity Shipped: 15
+Quantity Received: 15
+Unit: PCS
+Condition: Good
+
+PACKAGE INFORMATION
+Total Packages: 8 CARTONS
+Packages Received: 8 CARTONS
+Total Weight: 285 KG
+Weight Unit: KG
+Total Volume: 2.4 CBM
+
+REFERENCES
+Order Number: MM-PO-2024-5892
+Purchase Order: MM-PO-2024-5892
+Sales Order: TD-SO-2024-12458
+Invoice Number: TD-INV-2024-089234
+ASN Number: TD-ASN-2024-089234
+Shipment ID: SHP-2024-1022-001
+
+RECEIPT CONFIRMATION
+
+Goods Condition: Good
+Packaging Condition: Intact
+Damage Description: None
+Photos Taken: No
+Discrepancies: None
+Shortages: None
+Overages: None
+
+Received By: James Wilson
+Printed Name: James Wilson
+Title/Position: Store Manager
+Signature: [SIGNED]
+Date Signed: October 22, 2024
+Time Signed: 11:20
+
+SPECIAL SERVICES
+Signature Required: Yes
+Age Verification: No
+ID Checked: No
+Temperature Monitored: No
+White Glove Service: No
+Installation: No
+
+DRIVER NOTES
+Delivery completed successfully. All cartons in good condition.
+Recipient verified counts and signed for goods.
+
+---
+
+DRIVER SIGNATURE
+Driver Name: Robert Johnson
+Signature: [SIGNED]
+Date: October 22, 2024
+Time: 11:22
+
+For TechDistro Wholesale Inc.
+Swift Logistics LLC - Carrier
+
+DELIVERY STATUS: DELIVERED - POD OBTAINED

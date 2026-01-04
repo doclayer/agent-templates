@@ -1,0 +1,245 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Leave Balance Audit Output Schema",
+  "description": "Structured output schema for employee leave balance auditing",
+  "type": "object",
+  "required": [
+    "employee_name",
+    "employee_id",
+    "department",
+    "document_type"
+  ],
+  "properties": {
+    "employee_name": {
+      "type": "string",
+      "description": "Full name of the employee"
+    },
+    "employee_id": {
+      "type": "string",
+      "description": "Unique employee identifier"
+    },
+    "department": {
+      "type": "string",
+      "description": "Business unit or team"
+    },
+    "manager": {
+      "type": "string",
+      "description": "Direct supervisor name"
+    },
+    "hire_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Employee hire date (ISO 8601)"
+    },
+    "leave_balances": {
+      "type": "object",
+      "description": "Current leave balances by type",
+      "properties": {
+        "annual_leave": {
+          "type": "number",
+          "description": "Annual/vacation leave balance in days"
+        },
+        "sick_leave": {
+          "type": "number",
+          "description": "Sick leave balance in days"
+        },
+        "personal_leave": {
+          "type": "number",
+          "description": "Personal leave balance in days"
+        },
+        "floating_holiday": {
+          "type": "number",
+          "description": "Floating holiday balance in days"
+        },
+        "comp_time": {
+          "type": "number",
+          "description": "Compensatory time balance in hours"
+        }
+      }
+    },
+    "total_balance": {
+      "type": "number",
+      "description": "Combined leave balance across all types"
+    },
+    "balance_unit": {
+      "type": "string",
+      "enum": [
+        "days",
+        "hours"
+      ],
+      "description": "Unit of measurement for balances"
+    },
+    "accrual_details": {
+      "type": "object",
+      "description": "Accrual information",
+      "properties": {
+        "rate_per_period": {
+          "type": "number",
+          "description": "Leave accrued per pay period"
+        },
+        "period_type": {
+          "type": "string",
+          "enum": [
+            "weekly",
+            "bi-weekly",
+            "semi-monthly",
+            "monthly"
+          ],
+          "description": "Period type"
+        },
+        "accrued_ytd": {
+          "type": "number",
+          "description": "Total accrued year-to-date"
+        },
+        "used_ytd": {
+          "type": "number",
+          "description": "Total used year-to-date"
+        }
+      }
+    },
+    "carryover": {
+      "type": "object",
+      "description": "Carryover from previous period",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "Days/hours carried over"
+        },
+        "expiration_date": {
+          "type": "string",
+          "format": "date",
+          "description": "When carryover expires"
+        }
+      }
+    },
+    "pending_leave": {
+      "type": "object",
+      "description": "Approved future leave requests",
+      "properties": {
+        "total_days": {
+          "type": "number",
+          "description": "Total approved future leave days"
+        },
+        "requests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start_date": {
+                "type": "string",
+                "format": "date",
+                "description": "Start date"
+              },
+              "end_date": {
+                "type": "string",
+                "format": "date",
+                "description": "End date"
+              },
+              "days": {
+                "type": "number",
+                "description": "Days"
+              },
+              "type": {
+                "type": "string",
+                "description": "Type"
+              }
+            }
+          },
+          "description": "Requests"
+        }
+      }
+    },
+    "audit_flags": {
+      "type": "object",
+      "description": "Audit status flags",
+      "properties": {
+        "is_negative": {
+          "type": "boolean",
+          "description": "Balance is negative"
+        },
+        "exceeds_cap": {
+          "type": "boolean",
+          "description": "Exceeds maximum accrual limit"
+        },
+        "no_leave_taken": {
+          "type": "boolean",
+          "description": "No leave taken in 6+ months"
+        },
+        "high_pending": {
+          "type": "boolean",
+          "description": "Large pending leave amount"
+        },
+        "carryover_risk": {
+          "type": "boolean",
+          "description": "At risk of losing carryover"
+        },
+        "discrepancy": {
+          "type": "boolean",
+          "description": "Record mismatch detected"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "OK",
+        "FLAGGED",
+        "ACTION_REQUIRED",
+        "UNDER_REVIEW"
+      ],
+      "description": "Overall audit status"
+    },
+    "flag_reason": {
+      "type": "string",
+      "description": "Reason for flagged status"
+    },
+    "action_required": {
+      "type": "string",
+      "description": "Required follow-up action"
+    },
+    "amount_over_limit": {
+      "type": "number",
+      "description": "Days/hours over the limit (if applicable)"
+    },
+    "last_leave_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of most recent leave taken"
+    },
+    "leave_liability": {
+      "type": "object",
+      "description": "Financial liability for unused leave",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "Dollar value of unused leave"
+        },
+        "currency": {
+          "type": "string",
+          "default": "USD",
+          "description": "Currency"
+        }
+      }
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the report"
+    },
+    "report_period": {
+      "type": "string",
+      "description": "Period covered by the report (e.g., Q4 2024)"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "leave_balance_report",
+        "leave_audit_summary",
+        "accrual_statement",
+        "liability_report"
+      ],
+      "description": "Type of leave document"
+    }
+  },
+  "additionalProperties": false
+}

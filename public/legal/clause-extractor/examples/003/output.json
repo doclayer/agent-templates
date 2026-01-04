@@ -1,0 +1,122 @@
+{
+  "clauses": [
+    {
+      "clause_type": "governing_law",
+      "clause_text": "6.1 Tiered Governing Law. The following governing law provisions shall apply based on which Service Provider is performing the Services:\n\n(a) For Services performed by AFS UK: This Agreement shall be governed by and construed in accordance with the laws of England and Wales, without regard to its conflicts of law principles.\n\n(b) For Services performed by AFS Ireland: This Agreement shall be governed by and construed in accordance with the laws of Ireland, without regard to its conflicts of law principles.\n\n(c) For Services performed by AFS US: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflicts of law principles.\n\n(d) For joint or combined Services: The governing law shall be determined by which Service Provider has primary responsibility as designated in the applicable Statement of Work; absent such designation, English law shall apply.",
+      "applies_to": "varies by Service Provider",
+      "risk_level": "high",
+      "notable_terms": [
+        "Tiered governing law based on which entity performs services",
+        "Three different jurisdictions possible: England/Wales, Ireland, New York",
+        "Default to English law for joint services absent SOW designation",
+        "Multi-jurisdictional complexity creates legal uncertainty"
+      ]
+    },
+    {
+      "clause_type": "dispute_resolution",
+      "clause_text": "6.2 Dispute Resolution. The parties agree to resolve disputes through the following tiered process:\n\n(a) Escalation. Any dispute arising out of or relating to this Agreement shall first be referred to the designated relationship managers of each party for resolution within thirty (30) days.\n\n(b) Mediation. If the dispute is not resolved through escalation, the parties shall attempt to resolve the dispute through mediation administered by the Centre for Effective Dispute Resolution (CEDR) in London for disputes subject to English or Irish law, or JAMS in New York for disputes subject to New York law. Mediation shall be completed within sixty (60) days.\n\n(c) Arbitration. If mediation is unsuccessful, the dispute shall be finally resolved by arbitration: (i) For disputes subject to English or Irish law: administered by the London Court of International Arbitration (LCIA) under the LCIA Rules then in force; (ii) For disputes subject to New York law: administered by the International Centre for Dispute Resolution (ICDR) under the ICDR International Arbitration Rules then in force;\n\nThe arbitration shall be conducted by three arbitrators. The seat of arbitration shall be London (for LCIA arbitration) or New York (for ICDR arbitration). The language of the arbitration shall be English.\n\n(d) Injunctive Relief. Notwithstanding the foregoing, either party may seek injunctive or other equitable relief in any court of competent jurisdiction to protect its confidential information, intellectual property rights, or to enforce the non-compete provisions herein.",
+      "applies_to": "all parties",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Four-tier dispute resolution: escalation, mediation, arbitration, litigation carve-out",
+        "Different mediation providers based on governing law (CEDR vs JAMS)",
+        "Different arbitration institutions (LCIA vs ICDR) based on governing law",
+        "Three-arbitrator panel required",
+        "Carve-out for injunctive relief in courts of competent jurisdiction"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "9.1 Exclusion of Consequential Damages. IN NO EVENT SHALL ANY SERVICE PROVIDER BE LIABLE TO CLIENT FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES, EVEN IF SUCH SERVICE PROVIDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+      "excluded_damages": [
+        "indirect damages",
+        "incidental damages",
+        "special damages",
+        "consequential damages",
+        "punitive damages",
+        "exemplary damages",
+        "loss of profits",
+        "loss of goodwill",
+        "loss of use",
+        "loss of data",
+        "other intangible losses"
+      ],
+      "applies_to": "Service Providers (AFS UK, AFS Ireland, AFS US)",
+      "risk_level": "low",
+      "notable_terms": [
+        "One-sided exclusion favoring Service Providers only",
+        "Applies even if advised of possibility of such damages"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "9.2 Aggregate Liability Cap. Subject to Section 9.4, the aggregate liability of each Service Provider under this Agreement (whether in contract, tort, negligence, strict liability, or otherwise) shall not exceed:\n\n(a) For AFS UK: the greater of (i) GBP 5,000,000 or (ii) the total fees paid by Client to AFS UK in the twelve (12) months preceding the claim;\n\n(b) For AFS Ireland: the greater of (i) EUR 5,000,000 or (ii) the total fees paid by Client to AFS Ireland in the twelve (12) months preceding the claim;\n\n(c) For AFS US: the greater of (i) USD 5,000,000 or (ii) the total fees paid by Client to AFS US in the twelve (12) months preceding the claim.\n\n9.3 Cross-Border Liability. In no event shall the aggregate liability of all Service Providers combined exceed USD 20,000,000 (or the equivalent in GBP or EUR at the prevailing exchange rate at the time of claim) for all claims arising out of or related to this Agreement during any consecutive twelve (12) month period.",
+      "liability_cap": "Per entity: greater of GBP/EUR/USD 5,000,000 or 12-month fees; Combined: USD 20,000,000 aggregate cap",
+      "applies_to": "all Service Providers",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Separate caps for each Service Provider in local currency",
+        "Higher of fixed amount or trailing 12-month fees",
+        "Combined aggregate cap across all providers of USD 20M",
+        "Currency conversion at time of claim for combined cap",
+        "Subject to carve-outs in Section 9.4"
+      ]
+    },
+    {
+      "clause_type": "limitation_of_liability",
+      "clause_text": "9.4 Carve-Outs from Liability Caps. The limitations set forth in Sections 9.1 and 9.2 shall not apply to:\n\n(a) A Service Provider's indemnification obligations under Article 10;\n(b) A Service Provider's gross negligence, willful misconduct, or fraud;\n(c) Breach of confidentiality obligations under Article 12;\n(d) Breach of data protection obligations under Article 13;\n(e) Infringement of the other party's intellectual property rights;\n(f) [Added by Third Amendment] Liability arising from a cybersecurity incident caused by a Service Provider's failure to maintain the security standards set forth in Schedule C.",
+      "exceptions": [
+        "Indemnification obligations",
+        "Gross negligence, willful misconduct, or fraud",
+        "Breach of confidentiality",
+        "Breach of data protection",
+        "Intellectual property infringement",
+        "Cybersecurity incidents from failure to maintain security standards (added by Third Amendment)"
+      ],
+      "applies_to": "Service Providers",
+      "risk_level": "high",
+      "notable_terms": [
+        "Broad carve-outs significantly limit effectiveness of liability caps",
+        "Cybersecurity carve-out added by later amendment",
+        "Unlimited liability for data protection breaches"
+      ]
+    },
+    {
+      "clause_type": "representations_warranties",
+      "clause_text": "15.1 Anti-Bribery Compliance. Each party represents, warrants, and covenants that it shall comply with:\n\n(a) The UK Bribery Act 2010 and any regulations thereunder;\n(b) The US Foreign Corrupt Practices Act of 1977 (FCPA);\n(c) The Irish Criminal Justice (Corruption Offences) Act 2018;\n(d) The Cayman Islands Anti-Corruption Law (2019 Revision);\n(e) Any other applicable anti-bribery or anti-corruption laws.\n\n15.2 Sanctions Compliance. Each party represents, warrants, and covenants that:\n\n(a) Neither it nor any of its directors, officers, employees, agents, or affiliates is a Sanctioned Person or is owned or controlled by a Sanctioned Person;\n\n(b) It shall not use any funds received under this Agreement, directly or indirectly, in connection with any activities involving a Sanctioned Person or Sanctioned Country;",
+      "obligations": [
+        "Comply with UK Bribery Act 2010",
+        "Comply with US Foreign Corrupt Practices Act (FCPA)",
+        "Comply with Irish Criminal Justice (Corruption Offences) Act 2018",
+        "Comply with Cayman Islands Anti-Corruption Law",
+        "Not be or be controlled by a Sanctioned Person",
+        "Not use funds in connection with Sanctioned Persons or Countries"
+      ],
+      "applies_to": "all parties",
+      "risk_level": "high",
+      "notable_terms": [
+        "Multi-jurisdictional anti-corruption compliance required",
+        "Covers four separate anti-bribery regimes",
+        "Sanctions compliance covers OFAC, UK HMT, EU, UN",
+        "Extends to directors, officers, employees, agents, and affiliates"
+      ]
+    },
+    {
+      "clause_type": "conditions_precedent",
+      "clause_text": "18.1 Preservation of Amendment Rights. Notwithstanding the restatement of the Original Agreement, the following provisions from prior amendments shall remain in full force and effect and are hereby incorporated by reference:\n\n(a) From First Amendment: The pricing adjustment mechanism set forth in Exhibit A-1 of the First Amendment shall continue to apply for the remainder of the initial term;\n\n(b) From Second Amendment: The enhanced data subject rights procedures in Schedule D of the Second Amendment (now incorporated as Schedule D to this Restated Agreement);\n\n(c) From Third Amendment: The cybersecurity incident response plan and notification timelines in Appendix I (now incorporated as Appendix I to this Restated Agreement).\n\n18.2 Conflict Resolution. In the event of any conflict between the terms of this Restated Agreement and any provision incorporated from a prior amendment, the terms of this Restated Agreement shall prevail, except where the prior amendment expressly states that its terms are intended to supersede any future amendments.",
+      "obligations": [
+        "Preserve pricing adjustment mechanism from First Amendment",
+        "Preserve enhanced data subject rights procedures from Second Amendment",
+        "Preserve cybersecurity incident response plan from Third Amendment"
+      ],
+      "applies_to": "all parties",
+      "risk_level": "medium",
+      "notable_terms": [
+        "Complex amendment history with selective preservation",
+        "Conflict resolution favors Restated Agreement unless prior amendment expressly supersedes",
+        "Requires reference to multiple prior documents for complete picture",
+        "Creates potential ambiguity in interpretation"
+      ]
+    }
+  ]
+}

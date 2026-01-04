@@ -1,0 +1,114 @@
+═══════════════════════════════════════════════════════════════════════════════
+            CONTROLLED SUBSTANCE PRESCRIPTION - SCHEDULE II
+═══════════════════════════════════════════════════════════════════════════════
+
+PRESCRIBER INFORMATION:
+-----------------------
+Dr. James Martinez, MD
+Pain Management Specialist
+Northwest Pain Management Center
+2500 Medical Plaza Drive
+Seattle, WA 98101
+
+Phone: (206) 555-3300
+Fax: (206) 555-3301
+NPI: 6677889900
+State License: MD-WA-778899
+DEA: BM5551234
+
+═══════════════════════════════════════════════════════════════════════════════
+
+PATIENT INFORMATION:
+--------------------
+Name: Robert Thompson
+Date of Birth: 03/08/1955
+Address: 1234 Pine Avenue, Apt 4B, Seattle, WA 98102
+Phone: (206) 555-4422
+
+Known Allergies: NKDA (No Known Drug Allergies)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+DATE: January 18, 2024
+
+Rx                                               ** SCHEDULE II **
+
+OXYCODONE HCL 10 MG IMMEDIATE RELEASE TABLETS
+
+Sig: Take one (1) tablet by mouth every six (6) hours as needed for
+     moderate to severe pain. Do not exceed 4 tablets in 24 hours.
+
+Dispense: #60 (Sixty tablets)
+Days Supply: 15
+
+Refills: NONE (Schedule II - No Refills Permitted)
+[X] DAW (Dispense as Written) - Brand Medically Necessary
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Diagnosis: Chronic low back pain with radiculopathy (M54.16)
+           Status post lumbar laminectomy
+
+Clinical Justification:
+- Patient has failed conservative therapy including PT and NSAIDs
+- MRI confirms disc herniation at L4-L5
+- Post-surgical pain management following laminectomy 12/15/2023
+- Pain score: 7/10 at rest, 9/10 with activity
+- Patient has signed opioid agreement and is monitored via WA PMP
+
+PDMP Verification: Verified - Last check 01/18/2024
+Last Fill Date: 01/03/2024 (previous 15-day supply)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+WARNING TO PATIENT:
+- This medication may cause drowsiness. Do not drive or operate machinery.
+- Do not consume alcohol while taking this medication.
+- Store securely. This is a controlled substance.
+- Take only as directed. Do not share with others.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    [HANDWRITTEN SIGNATURE REQUIRED]
+                    _________________________________
+                    Dr. James Martinez, MD
+                    Date: 01/18/2024
+
+** THIS PRESCRIPTION IS VOID IF MORE THAN ONE ITEM IS PRESCRIBED **
+** SCHEDULE II PRESCRIPTIONS EXPIRE 90 DAYS FROM DATE WRITTEN **
+
+═══════════════════════════════════════════════════════════════════════════════
+                           FOR PHARMACY USE ONLY
+═══════════════════════════════════════════════════════════════════════════════
+
+Pharmacy: SafeRx Pharmacy
+Address: 800 Hospital Way, Seattle, WA 98101
+Phone: (206) 555-8000
+NPI: 1234509876
+DEA: PS0012345
+
+Rx Number: CS-2024-55667788
+Date Filled: 01/18/2024
+Pharmacist: Susan Williams, PharmD
+
+Dispensed: 60 tablets
+Manufacturer: Mallinckrodt Pharmaceuticals
+NDC: 00406-0512-01
+Lot: M789012
+Exp: 06/2025
+
+Generic Substituted: No (DAW-1 Brand Required)
+
+ID Verified: WA Driver's License #THOMPSONR123
+PMP Reported: Yes - 01/18/2024
+
+Insurance: Aetna
+BIN: 610014
+PCN: 01
+Group: AETNA-WA
+Member ID: W987654321
+Copay: $25.00
+
+Prior Authorization: PA-2024-445566 (Valid through 04/18/2024)
+
+═══════════════════════════════════════════════════════════════════════════════

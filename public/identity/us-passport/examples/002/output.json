@@ -1,0 +1,20 @@
+{
+  "document_type": "us_passport",
+  "passport_number": "891234567",
+  "book_number": "",
+  "surname": "O'BRIEN",
+  "given_names": "SARAH ELIZABETH ANN",
+  "full_name": "SARAH ELIZABETH ANN O'BRIEN",
+  "nationality": "UNITED STATES",
+  "date_of_birth": "1995-11-03",
+  "sex": "F",
+  "place_of_birth": "BOSTON, MASSACHUSETTS, U.S.A.",
+  "issue_date": "2016-04-20",
+  "expiry_date": "2026-04-19",
+  "issuing_authority": "United States Department of State",
+  "mrz_line_1": "P<USAOBRIEN<<SARAH<ELIZABETH<ANN<<<<<<<<<<<<<",
+  "mrz_line_2": "8912345673USA9511030F2604190<<<<<<<<<<<<<<04",
+  "mrz_valid": true,
+  "endorsements": "SEE PAGE 27",
+  "document_status": "expiring_soon"
+}

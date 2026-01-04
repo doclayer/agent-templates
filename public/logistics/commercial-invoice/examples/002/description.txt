@@ -1,0 +1,1 @@
+Commercial invoice with incoterm details and payment terms for component parts shipment between trading partners. Shows detailed line items with HS codes, origin information, and freight/insurance calculations for customs declarations.

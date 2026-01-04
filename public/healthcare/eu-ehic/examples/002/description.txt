@@ -1,0 +1,1 @@
+Example European Health Insurance Card from Austrian system with multi-language formatting. Demonstrates extraction of insurance institution details and cross-border healthcare coverage information.

@@ -1,0 +1,642 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Health Insurance Card Extraction Schema",
+  "description": "Schema for extracted health insurance card data including member information, plan details, and coverage data",
+  "type": "object",
+  "required": [
+    "document_type",
+    "insurance_company",
+    "plan_info",
+    "member_info"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "insurance_card",
+      "description": "Document type identifier"
+    },
+    "card_side": {
+      "type": "string",
+      "enum": [
+        "front",
+        "back",
+        "both"
+      ],
+      "description": "Which side(s) of the card were captured"
+    },
+    "insurance_company": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Insurance company name"
+        },
+        "logo_identified": {
+          "type": "boolean",
+          "description": "Whether the company logo was identified"
+        },
+        "parent_company": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Parent company if applicable"
+        },
+        "plan_administrator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Third-party administrator if different from insurer"
+        }
+      },
+      "description": "Insurance company"
+    },
+    "plan_info": {
+      "type": "object",
+      "required": [
+        "plan_type"
+      ],
+      "properties": {
+        "plan_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Plan name"
+        },
+        "plan_type": {
+          "type": "string",
+          "enum": [
+            "PPO",
+            "HMO",
+            "EPO",
+            "POS",
+            "HDHP",
+            "Medicare",
+            "Medicare Advantage",
+            "Medicaid",
+            "CHIP",
+            "TRICARE",
+            "VA",
+            "Medigap",
+            "Other"
+          ],
+          "description": "Type of health plan"
+        },
+        "group_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Group number for employer/organization plans"
+        },
+        "group_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Employer or group name"
+        },
+        "plan_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Plan ID if shown"
+        },
+        "network": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Network name (e.g., Blue Card, First Health)"
+        },
+        "effective_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Coverage effective date in ISO 8601 format"
+        },
+        "termination_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Coverage termination date if shown"
+        }
+      },
+      "description": "Plan info"
+    },
+    "member_info": {
+      "type": "object",
+      "required": [
+        "member_id"
+      ],
+      "properties": {
+        "member_id": {
+          "type": "string",
+          "description": "Member/Subscriber ID"
+        },
+        "member_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Member name as shown on card"
+        },
+        "relationship": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "subscriber",
+            "spouse",
+            "dependent",
+            "child",
+            null
+          ],
+          "description": "Relationship to primary subscriber"
+        },
+        "date_of_birth": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Member date of birth if shown"
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Suffix for family members (01, 02, etc.)"
+        }
+      },
+      "description": "Member info"
+    },
+    "subscriber_info": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "subscriber_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Subscriber ID if different from member ID"
+        },
+        "subscriber_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Primary subscriber name"
+        },
+        "ssn_last_4": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}$",
+          "description": "Last 4 digits of SSN if shown"
+        }
+      },
+      "description": "Subscriber info"
+    },
+    "coverage_details": {
+      "type": "object",
+      "properties": {
+        "medical_coverage": {
+          "type": "boolean",
+          "description": "Whether medical coverage is included"
+        },
+        "pharmacy_coverage": {
+          "type": "boolean",
+          "description": "Whether pharmacy/prescription coverage is included"
+        },
+        "dental_coverage": {
+          "type": "boolean",
+          "description": "Whether dental coverage is included"
+        },
+        "vision_coverage": {
+          "type": "boolean",
+          "description": "Whether vision coverage is included"
+        },
+        "mental_health_coverage": {
+          "type": "boolean",
+          "description": "Whether mental health coverage is included"
+        }
+      },
+      "description": "Coverage details"
+    },
+    "copay_info": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "office_visit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Office visit copay amount"
+        },
+        "specialist": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Specialist visit copay amount"
+        },
+        "urgent_care": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Urgent care copay amount"
+        },
+        "emergency_room": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Emergency room copay amount"
+        },
+        "rx_generic": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Generic prescription copay"
+        },
+        "rx_preferred_brand": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Preferred brand prescription copay"
+        },
+        "rx_non_preferred": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Non-preferred brand prescription copay"
+        },
+        "rx_specialty": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Specialty prescription copay"
+        }
+      },
+      "description": "Copay info"
+    },
+    "pharmacy_benefit": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "rxbin": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "RxBIN number"
+        },
+        "rxpcn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "RxPCN number"
+        },
+        "rxgroup": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Rx Group number"
+        },
+        "rxid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Rx Member ID if different from main member ID"
+        },
+        "pbm_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Pharmacy Benefit Manager name"
+        }
+      },
+      "description": "Pharmacy benefit"
+    },
+    "claims_info": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "claims_address": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Claims mailing address"
+        },
+        "payer_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Electronic payer ID"
+        },
+        "claims_phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Claims phone number"
+        }
+      },
+      "description": "Claims info"
+    },
+    "contact_info": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "member_services_phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Member services phone number"
+        },
+        "provider_services_phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Provider services phone number"
+        },
+        "nurse_line": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "24/7 nurse advice line"
+        },
+        "mental_health_phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Behavioral health phone number"
+        },
+        "website": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Member portal URL"
+        },
+        "app_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Mobile app name"
+        }
+      },
+      "description": "Contact info"
+    },
+    "medicare_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Medicare-specific fields (only present for Medicare cards)",
+      "properties": {
+        "medicare_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Medicare Beneficiary Identifier (MBI)"
+        },
+        "mbi_format_valid": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether MBI follows valid format"
+        },
+        "part_a_effective": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Part A effective date"
+        },
+        "part_b_effective": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Part B effective date"
+        },
+        "part_c_plan": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Medicare Advantage plan name"
+        },
+        "part_d_plan": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Part D plan name"
+        },
+        "part_d_rxbin": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Part D RxBIN"
+        },
+        "part_d_rxpcn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Part D RxPCN"
+        },
+        "part_d_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Part D group"
+        },
+        "lics": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Low Income Cost Sharing level"
+        }
+      }
+    },
+    "medicaid_specific": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Medicaid-specific fields (only present for Medicaid cards)",
+      "properties": {
+        "state": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Issuing state"
+        },
+        "medicaid_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Medicaid ID number"
+        },
+        "mco_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Managed Care Organization name"
+        },
+        "aid_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Aid category code"
+        },
+        "share_of_cost": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Share of cost amount if applicable"
+        }
+      }
+    },
+    "network_identifiers": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "blue_cross_prefix": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{3}$",
+          "description": "3-letter BCBS alpha prefix"
+        },
+        "suitcase_logo": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether BlueCard suitcase logo is present"
+        },
+        "national_network": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "National network participation"
+        }
+      },
+      "description": "Network identifiers"
+    },
+    "authorization_requirements": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "preauth_phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Prior authorization phone number"
+        },
+        "preauth_required": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Services requiring prior authorization"
+        },
+        "referral_required": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether referrals are required for specialists"
+        }
+      },
+      "description": "Authorization requirements"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "card_appears_valid": {
+          "type": "boolean",
+          "description": "Whether the card appears to be valid/authentic"
+        },
+        "all_key_fields_present": {
+          "type": "boolean",
+          "description": "Whether all key identification fields are present"
+        },
+        "id_format_valid": {
+          "type": "boolean",
+          "description": "Whether ID numbers follow expected formats"
+        },
+        "dates_reasonable": {
+          "type": "boolean",
+          "description": "Whether dates are reasonable and not expired"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

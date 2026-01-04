@@ -1,0 +1,20 @@
+{
+  "document_type": "us_passport",
+  "passport_number": "567891234",
+  "book_number": "",
+  "surname": "ANDERSON",
+  "given_names": "MICHAEL JAMES",
+  "full_name": "MICHAEL JAMES ANDERSON",
+  "nationality": "UNITED STATES",
+  "date_of_birth": "1988-07-22",
+  "sex": "M",
+  "place_of_birth": "CHICAGO, ILLINOIS, U.S.A.",
+  "issue_date": "2022-03-15",
+  "expiry_date": "2032-03-14",
+  "issuing_authority": "United States Department of State",
+  "mrz_line_1": "P<USAANDERSON<<MICHAEL<JAMES<<<<<<<<<<<<<<<<<",
+  "mrz_line_2": "5678912347USA8807221M3203140<<<<<<<<<<<<<<02",
+  "mrz_valid": true,
+  "endorsements": "",
+  "document_status": "valid"
+}

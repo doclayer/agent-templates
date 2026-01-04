@@ -1,0 +1,232 @@
+{
+  "document_type": "lease_agreement",
+  "lease_type": "sublease",
+  "lease_structure": "gross",
+  "effective_date": "2025-03-01",
+
+  "parties": {
+    "landlord": {
+      "name": "Jennifer Martinez",
+      "type": "individual",
+      "address": "2847 Willow Creek Drive, Apt 12B, Austin, TX 78704",
+      "contact": "(512) 555-3456, jmartinez@email.com"
+    },
+    "tenant": {
+      "name": "David Kumar",
+      "type": "individual",
+      "address": "1542 Oak Street, Houston, TX 77002",
+      "contact": "(713) 555-7890, dkumar@email.com"
+    },
+    "guarantor": {
+      "present": false,
+      "name": null,
+      "guarantee_type": null
+    }
+  },
+
+  "premises": {
+    "property_address": {
+      "street": "2847 Willow Creek Drive",
+      "suite_unit": "Apartment 12B",
+      "city": "Austin",
+      "state": "Texas",
+      "zip": "78704"
+    },
+    "building_name": null,
+    "rentable_sqft": 1150,
+    "usable_sqft": 1150,
+    "load_factor": null,
+    "floor": null,
+    "parking_spaces": 1,
+    "storage": "One storage unit in building basement",
+    "permitted_use": "Residential purposes only, no business or commercial use",
+    "exclusive_use": null
+  },
+
+  "term": {
+    "commencement_date": "2025-04-01",
+    "rent_commencement": "2025-04-01",
+    "expiration_date": "2025-12-31",
+    "term_months": 9,
+    "early_access": "March 30, 2025 for move-in purposes",
+    "holdover": "200% of monthly rent as liquidated damages per day, unauthorized holdover constitutes default"
+  },
+
+  "rent": {
+    "base_rent": {
+      "monthly_amount": "$2,200.00",
+      "annual_amount": "$26,400.00",
+      "per_sqft_rate": "$1.91/SF/month",
+      "payment_due": "1st day of each month"
+    },
+    "rent_schedule": [
+      { "period": "Months 1-9", "monthly_rent": "$2,200.00", "annual_rent": "$26,400.00" }
+    ],
+    "escalations": {
+      "type": null,
+      "annual_increase": null,
+      "cpi_floor": null,
+      "cpi_ceiling": null
+    },
+    "free_rent": {
+      "months": 0,
+      "conditions": null
+    }
+  },
+
+  "additional_rent": {
+    "cam_charges": {
+      "estimated_monthly": null,
+      "cap": null,
+      "base_year": null,
+      "tenant_share": null
+    },
+    "property_taxes": {
+      "included": true,
+      "tenant_pays": false,
+      "base_year": null
+    },
+    "insurance": {
+      "included": true,
+      "tenant_pays": false
+    },
+    "utilities": {
+      "included": ["Water and sewer", "Trash removal", "Basic cable TV", "Building amenities"],
+      "tenant_pays": ["Electricity", "Gas", "Internet/WiFi", "Renter's insurance"],
+      "submeter": false
+    }
+  },
+
+  "security_deposit": {
+    "amount": "$2,200.00",
+    "months_rent": 1,
+    "letter_of_credit": false,
+    "reduction_schedule": null,
+    "interest": false,
+    "return_timing": "30 days following Expiration Date and surrender"
+  },
+
+  "renewal_options": {
+    "available": false,
+    "number_of_options": 0,
+    "term_per_option": null,
+    "notice_required": null,
+    "rent_determination": null,
+    "fair_market_value": false,
+    "fixed_increase": null
+  },
+
+  "expansion_rights": {
+    "right_of_first_refusal": false,
+    "right_of_first_offer": false,
+    "expansion_space": null,
+    "exercise_notice": null
+  },
+
+  "termination": {
+    "early_termination_right": true,
+    "termination_fee": "One month's rent plus forfeiture of security deposit",
+    "termination_notice": "60 days written notice",
+    "casualty_termination": null,
+    "condemnation_termination": null
+  },
+
+  "tenant_improvements": {
+    "tenant_improvement_allowance": null,
+    "ti_per_sqft": null,
+    "landlord_work": null,
+    "tenant_work": null,
+    "construction_timeline": null,
+    "excess_costs": null
+  },
+
+  "maintenance_repairs": {
+    "landlord_responsible": [
+      "Repairs under Master Lease responsibility of Master Landlord",
+      "Emergency repairs (via Master Landlord)"
+    ],
+    "tenant_responsible": [
+      "Keep Premises clean and sanitary",
+      "Dispose of garbage properly",
+      "Replace light bulbs and air filters",
+      "Not damage or alter the Premises",
+      "Report maintenance issues"
+    ],
+    "hvac": null,
+    "structural": "Master Landlord",
+    "roof": "Master Landlord",
+    "common_areas": "Master Landlord"
+  },
+
+  "insurance_requirements": {
+    "tenant_insurance": {
+      "general_liability": "$100,000",
+      "property_insurance": "$30,000 personal property coverage",
+      "workers_comp": false,
+      "additional_insured": true,
+      "waiver_of_subrogation": false
+    },
+    "landlord_insurance": "Not specified - Sublandlord not responsible for Subtenant's personal property"
+  },
+
+  "assignment_subletting": {
+    "permitted": false,
+    "landlord_consent": "Required from both Sublandlord and Master Landlord",
+    "recapture_right": false,
+    "profit_sharing": null,
+    "affiliate_transfers": null
+  },
+
+  "alterations": {
+    "consent_required": true,
+    "structural_changes": "Requires consent of both Sublandlord and Master Landlord",
+    "signage": null,
+    "removal_at_termination": null
+  },
+
+  "default_remedies": {
+    "monetary_default_cure": "3 days written notice to pay or vacate",
+    "non_monetary_cure": "7 days written notice to cure",
+    "landlord_remedies": [
+      "Terminate Sublease",
+      "Pursue eviction proceedings",
+      "Recover unpaid rent and damages",
+      "Recover attorney's fees and costs"
+    ],
+    "tenant_remedies": []
+  },
+
+  "miscellaneous": {
+    "quiet_enjoyment": true,
+    "subordination": true,
+    "estoppel_certificates": null,
+    "relocation_right": false,
+    "force_majeure": false,
+    "governing_law": "State of Texas",
+    "attorneys_fees": "Recoverable by prevailing party"
+  },
+
+  "exhibits": [
+    { "exhibit_id": "Exhibit A", "title": "Furniture Inventory", "description": "List of furnished items included" },
+    { "exhibit_id": "Exhibit B", "title": "Move-In/Move-Out Checklist", "description": "Condition documentation" },
+    { "exhibit_id": "Exhibit C", "title": "Master Lease Excerpts", "description": "Relevant portions of Master Lease" },
+    { "exhibit_id": "Exhibit D", "title": "Master Landlord Consent", "description": "Written consent to sublease" }
+  ],
+
+  "signatures": {
+    "landlord_signed": true,
+    "landlord_signatory": "Jennifer Martinez",
+    "tenant_signed": true,
+    "tenant_signatory": "David Kumar",
+    "guarantor_signed": false,
+    "date_signed": "2025-03-01"
+  },
+
+  "validation": {
+    "premises_identified": true,
+    "term_specified": true,
+    "rent_clear": true,
+    "use_defined": true,
+    "maintenance_allocated": true
+  }
+}

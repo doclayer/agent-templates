@@ -1,0 +1,1 @@
+Texas driver license with REAL ID certification star. Tests extraction of state-specific formats, restrictions, and federal compliance markers from US state IDs.

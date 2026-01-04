@@ -1,0 +1,291 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.bill-of-lading
+  displayName: Bill of Lading Extractor
+  version: 1.0.0
+  description: 'Extract shipping data from ocean/sea Bills of Lading (B/L). Captures shipper, consignee, cargo details, container information, and shipping terms for maritime freight.'
+  tags:
+  - logistics
+  - shipping
+  - bill-of-lading
+  - ocean-freight
+  - maritime
+  - container
+  - trade
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Bill of Lading data for ocean freight and maritime shipping.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    BILL OF LADING OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A Bill of Lading (B/L) serves three functions:
+    1. Receipt for goods shipped
+    2. Evidence of contract of carriage
+    3. Document of title (negotiable B/L)
+
+    Types:
+    - Master Bill of Lading (MBL): Issued by carrier
+    - House Bill of Lading (HBL): Issued by freight forwarder
+    - Straight B/L: Non-negotiable (named consignee)
+    - Order B/L: Negotiable (to order of shipper/consignee)
+    - Clean B/L: No noted damage/shortage
+    - Claused/Dirty B/L: Notes damage or discrepancies
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "bill_of_lading",
+      "bl_type": "master/house",
+      "bl_number": "B/L number",
+      "booking_number": "Booking reference",
+      "document_date": "YYYY-MM-DD",
+
+      "carrier_info": {
+        "carrier_name": "Shipping line name",
+        "carrier_code": "SCAC code",
+        "vessel_name": "Vessel name",
+        "voyage_number": "Voyage number",
+        "flag_state": "Vessel flag country",
+        "imo_number": "IMO vessel number"
+      },
+
+      "shipper": {
+        "name": "Shipper/Exporter name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "contact": "Contact person",
+        "phone": "Phone number",
+        "email": "Email address"
+      },
+
+      "consignee": {
+        "name": "Consignee name",
+        "to_order": true/false,
+        "to_order_of": "To order of (if applicable)",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "contact": "Contact person",
+        "phone": "Phone number"
+      },
+
+      "notify_party": {
+        "name": "Notify party name",
+        "address": "Full address",
+        "phone": "Phone number"
+      },
+
+      "routing": {
+        "port_of_loading": "POL name",
+        "port_of_loading_code": "UN/LOCODE",
+        "port_of_discharge": "POD name",
+        "port_of_discharge_code": "UN/LOCODE",
+        "place_of_receipt": "Place of receipt",
+        "place_of_delivery": "Final destination",
+        "transshipment_port": "Transshipment port if applicable",
+        "on_board_date": "YYYY-MM-DD",
+        "estimated_arrival": "YYYY-MM-DD"
+      },
+
+      "containers": [
+        {
+          "container_number": "Container ID (e.g., MSCU1234567)",
+          "container_type": "20GP/40GP/40HC/20RF/45HC/etc.",
+          "container_size": "20/40/45 feet",
+          "container_status": "FCL/LCL",
+          "seal_number": "Seal number",
+          "tare_weight": "Container tare weight",
+          "tare_weight_unit": "KG/LBS",
+          "vgm": "Verified Gross Mass",
+          "vgm_method": "Method 1/Method 2",
+          "temperature": "Temperature setting (reefer)",
+          "humidity": "Humidity setting (reefer)"
+        }
+      ],
+
+      "cargo_details": [
+        {
+          "marks_numbers": "Shipping marks",
+          "description": "Cargo description",
+          "hs_code": "HS/HTS code",
+          "package_count": "Number of packages",
+          "package_type": "Cartons/Pallets/Drums/etc.",
+          "gross_weight": "Gross weight",
+          "gross_weight_unit": "KG/LBS",
+          "net_weight": "Net weight",
+          "net_weight_unit": "KG/LBS",
+          "volume": "Volume/Measurement",
+          "volume_unit": "CBM/CFT"
+        }
+      ],
+
+      "cargo_totals": {
+        "total_packages": "Total package count",
+        "total_gross_weight": "Total gross weight",
+        "total_gross_weight_unit": "KG/LBS",
+        "total_volume": "Total volume",
+        "total_volume_unit": "CBM/CFT",
+        "total_containers": "Total container count"
+      },
+
+      "freight_charges": {
+        "freight_terms": "Prepaid/Collect",
+        "freight_payable_at": "Location",
+        "freight_amount": "Freight charge amount",
+        "currency": "Currency code",
+        "incoterms": "Incoterm (FOB/CIF/CFR/etc.)",
+        "incoterms_place": "Incoterms named place"
+      },
+
+      "bl_terms": {
+        "shipped_on_board": true/false,
+        "clean_bl": true/false,
+        "clauses": ["Any clauses or remarks"],
+        "number_of_originals": "Number of original B/Ls issued",
+        "negotiable": true/false,
+        "liner_terms": "Liner/FIFO/FILO/etc."
+      },
+
+      "documentary_credit": {
+        "lc_number": "Letter of Credit number",
+        "lc_issuing_bank": "Issuing bank name",
+        "lc_date": "YYYY-MM-DD"
+      },
+
+      "references": {
+        "shipper_reference": "Shipper's reference",
+        "forwarder_reference": "Forwarder's reference",
+        "po_number": "Purchase order number",
+        "export_reference": "Export declaration number"
+      },
+
+      "agent_info": {
+        "agent_name": "Carrier's agent at destination",
+        "agent_address": "Agent address"
+      },
+
+      "issue_info": {
+        "place_of_issue": "Place B/L issued",
+        "date_of_issue": "YYYY-MM-DD",
+        "signatory": "Signatory name/title"
+      },
+
+      "validation": {
+        "bl_number_present": true/false,
+        "parties_complete": true/false,
+        "container_numbers_valid": true/false,
+        "weights_provided": true/false,
+        "on_board_notation": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CONTAINER TYPES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Standard Dry:
+    - 20GP: 20' General Purpose (standard)
+    - 40GP: 40' General Purpose (standard)
+    - 40HC: 40' High Cube
+    - 45HC: 45' High Cube
+
+    Refrigerated:
+    - 20RF: 20' Reefer
+    - 40RF: 40' Reefer
+    - 40RH: 40' Reefer High Cube
+
+    Special:
+    - 20OT: 20' Open Top
+    - 40OT: 40' Open Top
+    - 20FR: 20' Flat Rack
+    - 40FR: 40' Flat Rack
+    - 20TK: 20' Tank Container
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CONTAINER NUMBER FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Format: AAAA1234567
+    - First 4 characters: Owner code (letters)
+    - Next 6 characters: Serial number (digits)
+    - Last character: Check digit (digit)
+
+    Example: MSCU1234567
+    - MSCU: Mediterranean Shipping Company
+    - 123456: Serial number
+    - 7: Check digit
+
+  tools:
+  - name: langextract_tool
+    description: Extract Bill of Lading data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - bill_of_lading_processing
+  - ocean_freight
+  - container_tracking
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

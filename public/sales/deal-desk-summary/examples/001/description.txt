@@ -1,0 +1,1 @@
+Example demonstrating extraction of key deal parameters including opportunity value, timeline, competitive landscape, and approval requirements. Produces structured deal summary for pricing and contract negotiations.

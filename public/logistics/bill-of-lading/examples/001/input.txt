@@ -1,0 +1,88 @@
+BILL OF LADING
+MSC MEDITERRANEAN SHIPPING COMPANY S.A.
+
+SHIPPED ON BOARD BILL OF LADING
+B/L No: MSCU24031567890
+Booking No: BK789456123
+
+Shipper:
+SHANGHAI SUNRISE MANUFACTURING CO., LTD
+No. 888 Pudong Avenue, Building C
+Pudong New District
+Shanghai 200120, China
+Tel: +86 21 5888 9999
+Email: export@shanghaisunrise.cn
+
+Consignee:
+EUROPARTS DISTRIBUTION B.V.
+Waalhaven Zuid 58
+3089 JH Rotterdam
+Netherlands
+Tel: +31 10 495 8800
+
+Notify Party:
+DUTCH LOGISTICS PARTNERS
+Westblaak 100
+3012 KM Rotterdam
+Netherlands
+Tel: +31 10 411 2233
+
+Vessel: MSC ISABELLA
+Voyage No: IA412W
+Flag: Panama
+IMO: 9839430
+
+Port of Loading: SHANGHAI, CHINA
+Port of Discharge: ROTTERDAM, NETHERLANDS
+Place of Receipt: Shanghai CFS
+Place of Delivery: Rotterdam
+
+Container Information:
+Container No.    Type    Seal No.      VGM (KG)
+MSCU4567891     40HC    SH2024789     28,450
+MSCU4567892     40HC    SH2024790     27,890
+MSCU4567893     40HC    SH2024791     28,120
+
+Marks & Numbers:
+EUROPARTS
+ROTTERDAM
+PO# EP-2024-0892
+C/NO. 1-450
+MADE IN CHINA
+
+Description of Goods:
+AUTOMOTIVE SPARE PARTS
+- BRAKE PADS AND ROTORS
+- SUSPENSION COMPONENTS
+- ENGINE PARTS
+HS CODE: 8708.30.5000, 8708.80.9000
+
+Total: 450 CARTONS
+
+Gross Weight: 25,460 KG
+Measurement: 95.5 CBM
+
+FREIGHT PREPAID
+Freight Payable at: SHANGHAI
+
+Incoterms: FOB SHANGHAI
+
+Number of Original B/Ls: THREE (3)
+
+SHIPPED ON BOARD DATE: March 18, 2024
+
+Laden on Board the Vessel:
+MSC ISABELLA V.IA412W
+On: 18 MAR 2024
+At: Shanghai, China
+
+CLEAN ON BOARD
+
+For the Carrier:
+MSC MEDITERRANEAN SHIPPING COMPANY S.A.
+
+Place of Issue: Shanghai, China
+Date of Issue: March 18, 2024
+
+As Agent for the Carrier
+[SIGNED AND STAMPED]

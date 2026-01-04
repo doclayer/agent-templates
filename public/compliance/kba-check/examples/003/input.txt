@@ -1,0 +1,140 @@
+KBA VERIFICATION - SYSTEM ERROR / PARTIAL SESSION
+==================================================
+
+Provider: TrustVerify International
+Session Reference: ERR-2024-07-15-INCOMPLETE
+Date: 15-Jul-2024 (non-ISO format)
+
+CUSTOMER DATA (Partially Recovered)
+-----------------------------------
+Name: Maria Garcia-Rodriguez (or Maria Garcia Rodriguez - name format unclear)
+Alt Name: Maria del Carmen Garcia Rodriguez (full Spanish naming convention)
+Customer ID: [SYSTEM ERROR - ID NOT RECORDED]
+DOB: 15/03/1988 (DD/MM/YYYY format - European)
+SSN: Not Applicable (non-US customer)
+National ID: [REDACTED FOR PRIVACY]
+Country: Spain / Mexico (dual citizenship)
+Current Address: Calle Principal 45, 3A
+               28001 Madrid, Espana
+
+SESSION DETAILS
+---------------
+Start Time: 2024-07-15T11:30:00+02:00 (CEST timezone)
+End Time: UNKNOWN - Session terminated abnormally
+Duration: ??? (cannot calculate)
+Attempt: 3rd (previous attempts on 2024-07-10 and 2024-07-12)
+Connection: Mobile device, unstable connection
+IP: 83.???.???.??? (partial - logging failure)
+Device: [CONNECTION LOST DURING FINGERPRINTING]
+
+QUESTIONS - PARTIAL DATA RECOVERY
+---------------------------------
+
+Question 1: ADDRESS_HISTORY
+Q: "En cual de las siguientes ciudades ha vivido usted?"
+   (Translation: In which of the following cities have you lived?)
+Options: A) Barcelona, B) Valencia, C) Sevilla, D) Bilbao, E) Ninguna
+Answer: C) Sevilla
+Expected: C) Sevilla
+Result: MATCH
+Source: Padron Municipal (Spanish Census Registry)
+Time: 42 seconds
+
+Question 2: FINANCIAL
+Q: "Cual entidad bancaria tiene su hipoteca?"
+   (Translation: Which bank holds your mortgage?)
+Options: A) Santander, B) BBVA, C) CaixaBank, D) Sabadell, E) No tengo hipoteca
+Answer: B) BBVA
+Expected: A) Santander
+Result: NO_MATCH
+Source: Registro de la Propiedad (Spanish Property Registry)
+Time: 38 seconds
+Note: Customer may have refinanced - records may be outdated
+
+Question 3: PROPERTY
+Q: [QUESTION TEXT CORRUPTED - DATA LOSS]
+Options: [NOT RECOVERED]
+Answer: [SESSION INTERRUPTED]
+Expected: [N/A]
+Result: TIMEOUT
+Source: N/A
+Time: 120 seconds (max timeout reached)
+System Note: Mobile connection dropped during question display
+
+Question 4: EMPLOYMENT
+Status: NOT REACHED - Session terminated before Q4
+
+Question 5: PERSONAL
+Status: NOT REACHED - Session terminated before Q5
+
+SESSION RECOVERY ATTEMPT
+------------------------
+Status: FAILED
+Error Code: ERR_CONN_TIMEOUT_520
+Details: Session cannot be resumed. Customer must start new session.
+
+PARTIAL RESULTS (UNRELIABLE)
+---------------------------
+Questions Presented: 3
+Questions Answered: 2
+Questions Correct: 1
+Questions Incorrect: 1
+Questions Timeout: 1
+Questions Not Reached: 2
+
+Pass Threshold: 4/5 (80%)
+Partial Score: 1/3 (33%) - INCOMPLETE DATA
+Overall Result: INCONCLUSIVE
+Confidence: UNABLE TO CALCULATE
+
+DATA SOURCE STATUS
+------------------
+Source 1: Padron Municipal - AVAILABLE
+Source 2: Registro de la Propiedad - AVAILABLE (but data may be stale)
+Source 3: Seguridad Social - CONNECTION TIMEOUT
+Source 4: Agencia Tributaria - NOT QUERIED (session ended)
+Source 5: AEAT (Spanish Tax Agency) - NOT QUERIED
+
+RISK INDICATORS
+---------------
+1. MULTIPLE_ATTEMPTS (MEDIUM)
+   - Third attempt in 5 days
+   - Previous attempts also incomplete/failed
+
+2. CONNECTION_INSTABILITY (LOW)
+   - Mobile connection
+   - Known issue with rural Spanish mobile coverage
+
+3. DATA_SOURCE_TIMEOUT (MEDIUM)
+   - Some government sources unresponsive
+   - May indicate system maintenance window
+
+4. INTERNATIONAL_CUSTOMER (INFO)
+   - Non-US verification
+   - Different data sources and question types apply
+   - Spanish naming convention handling required
+
+SYSTEM NOTES
+------------
+- Customer contacted support during session
+- Agent notes: "Customer frustrated, third attempt due to connection issues.
+  Customer reports she is in a rural area with poor mobile coverage.
+  Suggested she retry from location with stable WiFi."
+- Support ticket: SUPP-2024-07892 (OPEN)
+
+RECOMMENDED ACTION: RETRY_ALLOWED
+Allow customer to retry from stable connection.
+Do not count this as a failed verification attempt.
+Session invalidated due to technical issues, not customer failure.
+
+NEXT STEPS
+----------
+[ ] Resolve support ticket SUPP-2024-07892
+[ ] Verify Seguridad Social connection status
+[ ] Schedule retry during confirmed system uptime window
+[ ] Consider alternative verification method (video call KYC)
+
+---
+SYSTEM WARNING: This report contains incomplete data.
+Verification cannot be completed based on this session.
+Reference for technical support only.

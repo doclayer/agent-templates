@@ -1,0 +1,74 @@
+FACTUUR / INVOICE
+
+Factuurnummer: NL-2024-005678
+Factuurdatum: 15 April 2024
+Leverdatum: 15 April 2024
+
+VAN / FROM:
+CloudServices Nederland B.V.
+Herengracht 280
+1016 BX Amsterdam
+Nederland
+BTW-nummer / VAT: NL123456789B01
+KvK: 12345678
+Tel: +31 20 123 4567
+Email: billing@cloudservices.nl
+
+AAN / TO:
+Müller GmbH
+Königstraße 45
+70173 Stuttgart
+Deutschland
+USt-IdNr. / VAT: DE987654321
+Bestellreferenz: MU-2024-3456
+
+FACTUURREGELS / LINE ITEMS:
+================================================================================
+Omschrijving / Description            Aantal    Prijs      Korting    Bedrag
+================================================================================
+Cloud Hosting - Premium               12 mnd    EUR 450.00  10%       EUR 4,860.00
+  (Monthly hosting package)
+
+Data Storage - 5TB                    12 mnd    EUR 150.00  -         EUR 1,800.00
+  (Additional storage allocation)
+
+SSL Certificate - Wildcard            2 pcs     EUR 250.00  -         EUR 500.00
+  (*.example.com)
+
+DDoS Protection Service               12 mnd    EUR 200.00  -         EUR 2,400.00
+  (Enterprise level protection)
+
+Setup & Migration Fee                 1         EUR 1,500.00 -        EUR 1,500.00
+  (One-time setup charge)
+================================================================================
+
+BTW-SPECIFICATIE / VAT BREAKDOWN:
+================================================================================
+BTW-tarief / Rate     Grondslag / Base     BTW / VAT Amount
+================================================================================
+0% (B2B EU)           EUR 11,060.00        EUR 0.00
+================================================================================
+
+TOTALEN / TOTALS:
+================================================================================
+Subtotaal excl. BTW / Subtotal excl. VAT:    EUR 11,060.00
+BTW / VAT:                                    EUR 0.00
+TOTAAL incl. BTW / Total incl. VAT:           EUR 11,060.00
+================================================================================
+
+BIJZONDERE VERMELDING / SPECIAL NOTE:
+BTW verlegd - artikel 44 en 196 BTW-richtlijn
+Reverse charge - VAT to be accounted for by the recipient
+pursuant to Article 44 and 196 of EU VAT Directive 2006/112/EC
+
+BETALINGSINFORMATIE / PAYMENT INFORMATION:
+Betalingstermijn / Payment terms: 14 dagen netto / 14 days net
+Vervaldatum / Due date: 29 April 2024
+
+Bank: ING Bank N.V.
+IBAN: NL91 INGB 0001 2345 67
+BIC: INGBNL2A
+Betalingskenmerk / Reference: NL-2024-005678
+
+Bij niet tijdige betaling wordt de wettelijke rente in rekening gebracht.
+Late payment will incur statutory interest charges.

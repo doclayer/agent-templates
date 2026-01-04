@@ -1,0 +1,119 @@
+RISK ASSESSMENT SUMMARY
+
+Contract: Professional Services MSA - TechVenture Partners and GlobalOps Consulting LLC
+Assessment Date: June 15, 2025
+Reviewer: Legal Department - Risk Management Team
+
+EXECUTIVE SUMMARY
+
+This risk assessment evaluates the Master Services Agreement between TechVenture Partners (Client) and GlobalOps Consulting LLC (Service Provider) for strategic consulting and implementation services. The assessment identifies high, medium, and low-risk clauses requiring attention.
+
+================================================================================
+HIGH-RISK CLAUSES
+================================================================================
+
+1. UNLIMITED LIABILITY FOR IP INFRINGEMENT
+   Section 8.2 states: "Provider shall have unlimited liability for any claims that the Services or Deliverables infringe any third-party intellectual property rights."
+
+   Risk: Unlimited IP indemnification exposure with no cap creates significant financial risk.
+   Recommendation: Negotiate a reasonable cap tied to fees paid or insurance coverage.
+
+2. NO LIMITATION ON CONSEQUENTIAL DAMAGES FOR DATA BREACH
+   Section 6.4 provides: "The exclusion of consequential damages shall not apply to breaches of data security or data privacy obligations."
+
+   Risk: Data breach liability is uncapped and includes consequential damages, potentially exposing Provider to unlimited liability in case of security incident.
+   Recommendation: Negotiate a separate, higher cap for data breach claims rather than unlimited exposure.
+
+3. TERMINATION WITHOUT CAUSE PENALTY: 6 MONTHS FEES
+   Section 5.3 states: "If Provider terminates for convenience, Provider shall pay Client a termination fee equal to six (6) months of projected fees under outstanding SOWs."
+
+   Risk: Significant financial penalty for exercising termination rights, creating lock-in effect.
+   Recommendation: Reduce termination fee to 2-3 months or remove asymmetric termination penalties.
+
+4. AUTOMATIC PRICE INCREASES OF 10% ANNUALLY
+   Section 4.5 provides: "Fees shall increase by 10% on each anniversary of the Effective Date, without notice required."
+
+   Risk: Above-market automatic increases without negotiation opportunity.
+   Recommendation: Negotiate CPI-based increases or cap at 3-5%.
+
+5. CLIENT AUDIT RIGHTS WITH NO COST RECOVERY
+   Section 12.1 states: "Client may audit Provider's records at any time with 48 hours notice. Provider shall bear all costs of such audits regardless of findings."
+
+   Risk: Unlimited audit exposure with no protection against frivolous or frequent audits.
+   Recommendation: Limit audits to annual frequency with reasonable notice; Provider pays only if material discrepancy found.
+
+================================================================================
+MEDIUM-RISK CLAUSES
+================================================================================
+
+1. DATA BREACH NOTIFICATION: 24 HOURS
+   Section 9.2 requires notification "within twenty-four (24) hours of discovery of any suspected breach."
+
+   Risk: Very short notification window may be difficult to meet; potential breach of contract for minor delays.
+   Recommendation: Standard is 48-72 hours; negotiate extension to 48 hours minimum.
+
+2. LIABILITY CAP: 12 MONTHS FEES
+   Section 6.1 caps total liability at "fees paid in the twelve (12) months preceding the claim."
+
+   Risk: Relatively low cap for significant enterprise engagement; may not cover major losses.
+   Evaluation: Market standard for professional services; acceptable but monitor contract value.
+
+3. SERVICE LEVEL CREDITS: 10% OF MONTHLY FEE MAXIMUM
+   Section 7.4 limits service credits to "ten percent (10%) of the monthly fee for the affected service."
+
+   Risk: Low credit cap provides limited remedy for service failures.
+   Recommendation: Negotiate higher credit cap of 25-50% and termination right for persistent failures.
+
+4. EXCLUSIVE REMEDY CLAUSE FOR SERVICE FAILURES
+   Section 7.5 states: "Service credits are Client's sole and exclusive remedy for any service level failures."
+
+   Risk: Limits remedies for potentially significant operational impacts.
+   Recommendation: Preserve termination rights for material persistent failures.
+
+5. NON-SOLICITATION: 2 YEARS
+   Section 14.2 prohibits solicitation of Provider's employees for 2 years after termination.
+
+   Risk: May limit hiring options; standard duration but review for necessity.
+   Evaluation: Industry standard; acceptable.
+
+================================================================================
+LOW-RISK CLAUSES
+================================================================================
+
+1. STANDARD WARRANTY TERMS
+   Section 10.1 provides 90-day warranty for Services conforming to specifications.
+
+   Evaluation: Industry standard warranty period and scope.
+
+2. STANDARD CONFIDENTIALITY PROVISIONS
+   Section 11 includes mutual confidentiality with 5-year survival, standard exceptions, and return/destruction obligations.
+
+   Evaluation: Balanced, market-standard terms.
+
+3. INSURANCE REQUIREMENTS
+   Provider required to maintain $5M professional liability, $2M general liability, and $3M cyber liability.
+
+   Evaluation: Appropriate coverage levels for engagement scope.
+
+4. GOVERNING LAW: DELAWARE
+   Section 15.1 designates Delaware law and Delaware courts for disputes.
+
+   Evaluation: Neutral jurisdiction; acceptable.
+
+5. FORCE MAJEURE
+   Standard force majeure clause with 60-day termination trigger.
+
+   Evaluation: Balanced terms protecting both parties.
+
+================================================================================
+OVERALL RISK ASSESSMENT: ELEVATED
+================================================================================
+
+The Agreement contains several high-risk provisions, particularly around unlimited IP indemnification, uncapped data breach liability, and asymmetric termination penalties. These should be renegotiated before execution.
+
+Recommended Actions:
+1. Negotiate caps on IP and data breach liability
+2. Remove or reduce termination penalty
+3. Cap annual price increases at market rates
+4. Extend data breach notification to 48 hours
+5. Limit audit frequency and cost exposure

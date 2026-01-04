@@ -1,0 +1,173 @@
+PROFESSIONAL SERVICES VENDOR AGREEMENT
+
+This Professional Services Vendor Agreement ("Agreement") is entered into as of July 15, 2025 (the "Effective Date"), by and between:
+
+BUYER:
+Horizon Financial Services, Inc., a New York corporation, with offices at 200 Park Avenue, 35th Floor, New York, NY 10166 ("Buyer" or "Horizon"),
+
+and
+
+VENDOR:
+TechForce Consulting Group, LLC, a New Jersey limited liability company, with offices at 100 Corporate Center Drive, Suite 500, Parsippany, NJ 07054 ("Vendor" or "Consultant").
+
+WHEREAS, Buyer requires IT consulting and software development services; and
+
+WHEREAS, Vendor has the expertise and resources to provide such services;
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. SERVICES
+
+1.1 Description. Vendor shall provide IT consulting, software development, project management, and technical support services as set forth in individual Statements of Work ("SOW") executed pursuant to this Agreement.
+
+1.2 Specifications. Services shall be performed in accordance with the specifications, deliverables, and timelines set forth in each SOW.
+
+1.3 Substitutions. Key personnel identified in any SOW may not be substituted without Buyer's prior written approval. Vendor shall provide at least two (2) weeks notice of any proposed substitution.
+
+2. PRICING
+
+2.1 Rate Schedule. Professional services rates are as follows:
+
+- Senior Consultant: $225 per hour
+- Technical Lead: $275 per hour
+- Project Manager: $250 per hour
+- Software Developer: $175 per hour
+- Quality Assurance: $150 per hour
+
+2.2 Pricing Model. Time and materials, unless SOW specifies fixed price.
+
+2.3 Price Protection. Rates are fixed for the Initial Term.
+
+2.4 Rate Changes. Upon renewal, Vendor may propose rate adjustments with ninety (90) days written notice. Annual rate increases shall not exceed 4%.
+
+2.5 Most Favored Customer. Not applicable.
+
+3. ORDERING
+
+3.1 Process. Buyer shall issue individual SOWs for specific projects. Each SOW becomes binding when signed by both parties.
+
+3.2 Lead Time. Vendor shall staff projects within three (3) weeks of SOW execution for standard engagements.
+
+3.3 Delivery Terms. Not applicable - professional services delivered remotely and/or on-site.
+
+3.4 Work Location. Services may be performed at Vendor's facilities, Buyer's offices, or remotely as specified in each SOW.
+
+3.5 Title Transfer. All work product and deliverables become Buyer's property upon creation (work made for hire).
+
+3.6 Risk of Loss. Not applicable.
+
+4. QUALITY AND ACCEPTANCE
+
+4.1 Quality Standards. Vendor shall perform services in a professional and workmanlike manner consistent with industry standards. Key personnel shall have relevant certifications and experience.
+
+4.2 Inspection Rights. Buyer shall have the right to review work in progress, attend status meetings, and access project documentation.
+
+4.3 Acceptance Period. Buyer shall have fifteen (15) business days to accept or reject deliverables following submission.
+
+4.4 Rejection Process. If deliverables do not meet SOW requirements, Buyer shall provide written notice specifying deficiencies. Vendor shall correct deficiencies within five (5) business days at no additional cost.
+
+4.5 Warranty.
+
+(a) Period: Vendor warrants that deliverables will conform to SOW specifications for sixty (60) days following acceptance.
+
+(b) Coverage: Software defects and material non-conformance with specifications.
+
+(c) Remedy: Correction of defects at no additional cost. Failure to cure constitutes breach.
+
+5. TERM AND TERMINATION
+
+5.1 Initial Term. Two (2) years from the Effective Date.
+
+5.2 Renewal. Automatic renewal for one (1) year terms unless sixty (60) days written notice of non-renewal.
+
+5.3 Termination for Convenience. Either party may terminate this Agreement or any SOW with thirty (30) days written notice. Buyer shall pay for all services rendered through the termination date.
+
+5.4 Termination for Cause. Either party may terminate immediately for material breach uncured within fifteen (15) days of written notice.
+
+6. PAYMENT
+
+6.1 Payment Terms. Net Thirty (30) days from invoice date.
+
+6.2 Invoicing. Vendor shall invoice monthly for services performed in the prior month. Invoices shall include detailed time records, personnel names, and project/SOW references.
+
+6.3 Expenses. Pre-approved expenses are reimbursable at cost. Travel expenses must be pre-approved and comply with Buyer's travel policy.
+
+6.4 Disputed Invoices. Buyer may dispute invoice items within fifteen (15) days. Undisputed amounts remain due.
+
+7. COMPLIANCE
+
+7.1 Regulatory Compliance. Vendor shall comply with all applicable laws, including those relating to employment, data protection, and financial services regulations.
+
+7.2 Code of Conduct. Vendor and its personnel shall comply with Buyer's Vendor Code of Conduct and workplace policies while on Buyer premises.
+
+7.3 Background Checks. Vendor personnel with access to Buyer systems or data must pass background checks acceptable to Buyer.
+
+7.4 Audit Rights. Buyer may audit Vendor's compliance with this Agreement, time records, and invoicing accuracy with reasonable notice.
+
+7.5 Data Protection. Vendor shall comply with all applicable data protection laws, including GLBA, CCPA, and GDPR where applicable. Vendor shall not access, use, or disclose Buyer data except as necessary to perform services.
+
+8. INSURANCE AND INDEMNITY
+
+8.1 Insurance. Vendor shall maintain:
+
+(a) Professional Liability/E&O: $3,000,000 per claim, $5,000,000 aggregate;
+(b) Commercial General Liability: $1,000,000 per occurrence;
+(c) Workers' Compensation: As required by law;
+(d) Cyber Liability: $2,000,000.
+
+8.2 Indemnification. Vendor indemnifies Buyer against claims arising from:
+
+(a) Vendor's negligence or misconduct;
+(b) Employment disputes with Vendor personnel;
+(c) Infringement of third-party intellectual property rights;
+(d) Data breaches caused by Vendor.
+
+8.3 Liability Cap. Vendor's aggregate liability shall not exceed the greater of: (a) $2,000,000, or (b) fees paid under this Agreement in the prior twelve (12) months. This cap does not apply to indemnification obligations, willful misconduct, or breaches of confidentiality.
+
+9. INTELLECTUAL PROPERTY
+
+9.1 Work Product. All work product, including software, documentation, and deliverables, shall be Buyer's exclusive property (work made for hire). Vendor assigns all rights to Buyer.
+
+9.2 Pre-Existing Materials. Vendor retains ownership of pre-existing materials and tools. Vendor grants Buyer a perpetual, royalty-free license to use such materials as incorporated into deliverables.
+
+9.3 Third-Party Components. Vendor shall obtain appropriate licenses for any third-party components used in deliverables.
+
+10. CONFIDENTIALITY
+
+10.1 Scope. Confidential Information includes Buyer's business information, customer data, systems architecture, and any information marked confidential.
+
+10.2 Obligations. Vendor shall protect Confidential Information, use it only for performing services, and not disclose it to third parties.
+
+10.3 Return. Upon termination or request, Vendor shall return or destroy all Confidential Information.
+
+10.4 Survival. Three (3) years after termination.
+
+11. GENERAL PROVISIONS
+
+11.1 Governing Law. State of New York, without regard to conflicts of law.
+
+11.2 Dispute Resolution. Disputes shall be resolved in state or federal courts located in New York County.
+
+11.3 Independent Contractor. Vendor is an independent contractor, not an employee, agent, or joint venturer.
+
+11.4 Non-Solicitation. Neither party shall solicit the other's employees who were involved in performing services for one (1) year after termination.
+
+11.5 Entire Agreement. This Agreement, together with executed SOWs, constitutes the entire agreement.
+
+11.6 Amendments. Amendments must be in writing and signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+HORIZON FINANCIAL SERVICES, INC.
+
+By: _________________________
+Name: Jennifer Walsh
+Title: Chief Technology Officer
+Date: July 15, 2025
+
+TECHFORCE CONSULTING GROUP, LLC
+
+By: _________________________
+Name: David Nakamura
+Title: Managing Partner
+Date: July 15, 2025

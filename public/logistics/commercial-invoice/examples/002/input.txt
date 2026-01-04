@@ -1,0 +1,138 @@
+COMMERCIAL INVOICE
+
+RAJASTHAN TEXTILE EXPORTS PVT. LTD.
+Plot No. 45, RIICO Industrial Area
+Bhiwadi, Rajasthan 301019
+India
+
+GSTIN: 08AABCR1234A1Z5
+IEC: 0807012345
+PAN: AABCR1234A
+Tel: +91 1493 220100
+Email: exports@rajasthantextile.in
+
+Invoice Number: RTE/EXP/2024/0567
+Invoice Date: April 10, 2024
+
+BUYER:                                        SHIP TO:
+BRITISH HOME TEXTILES LTD                     MANCHESTER DISTRIBUTION CENTRE
+45 Oxford Street                              Unit 12, Trafford Park
+London W1D 2DZ                                Manchester M17 1WS
+United Kingdom                                United Kingdom
+VAT: GB123456789
+EORI: GB123456789000
+Contact: Emma Williams
+Tel: +44 20 7123 4567
+Email: ewilliams@bhtextiles.co.uk
+
+REFERENCES:
+Purchase Order: BHT-2024-03892
+L/C Number: BARCGB22-LC-2024-00456
+L/C Issuing Bank: Barclays Bank PLC, London
+Contract: RTE-BHT-2024-001
+
+SHIPPING DETAILS:
+Ship Date: April 15, 2024
+Ship Via: Sea Freight (FCL)
+Vessel: MSC ANNA V.AE415W
+B/L Number: MSCU24041567890
+Port of Loading: Mundra, India
+Port of Discharge: Felixstowe, UK
+Final Destination: Manchester, UK
+Country of Origin: India
+
+TERMS:
+Incoterms 2020: CIF FELIXSTOWE
+Payment: Irrevocable L/C at 30 Days Sight
+Currency: GBP
+
+LINE ITEMS:
+-------------------------------------------------------------------------------------------------
+Line   Item Code        Description                              HS Code        Qty      Unit    Unit Price   Total GBP
+-------------------------------------------------------------------------------------------------
+1      RTE-BC-001      100% Cotton Bed Sheets                   6302.21.0000   5,000    PCS        8.50     42,500.00
+                       King Size (108" x 108")
+                       300 TC Sateen Weave
+                       Various Colors
+                       Made in India
+
+2      RTE-BC-002      Cotton Duvet Cover Sets                  6302.21.0000   3,000    SET       15.00     45,000.00
+                       King Size with 2 Pillow Cases
+                       250 TC Percale
+                       Made in India
+
+3      RTE-TW-001      100% Cotton Bath Towels                  6302.60.0000   8,000    PCS        4.25     34,000.00
+                       30" x 60" / 600 GSM
+                       White & Assorted Colors
+                       Made in India
+
+4      RTE-TW-002      Hand Towels                              6302.60.0000   10,000   PCS        2.00     20,000.00
+                       16" x 30" / 500 GSM
+                       Matching Colors
+                       Made in India
+
+5      RTE-CT-001      Cotton Table Cloths                      6302.51.0000   2,000    PCS        6.75     13,500.00
+                       60" x 90" Rectangle
+                       Block Print Design
+                       Made in India
+-------------------------------------------------------------------------------------------------
+
+TOTALS:
+Subtotal:                                    GBP 155,000.00
+Discount:                                    GBP       0.00
+FOB Value:                                   GBP 155,000.00
+Ocean Freight:                               GBP   4,850.00
+Marine Insurance (0.5%):                     GBP     775.00
+CIF VALUE:                                   GBP 160,625.00
+
+WEIGHT & MEASUREMENT:
+Total Packages: 185 Cartons on 8 Pallets
+Total Net Weight: 6,420 KG
+Total Gross Weight: 7,150 KG
+Total Volume: 42.8 CBM
+
+MARKS & NUMBERS:
+BHT MANCHESTER
+L/C: BARCGB22-LC-2024-00456
+PO: BHT-2024-03892
+CTN NO: 1-185
+MADE IN INDIA
+
+CONTAINER: MSCU7654321 (40HC)
+SEAL: IN2024045678
+
+CERTIFICATIONS:
+- OEKO-TEX Standard 100 Certified
+- GOTS (Global Organic Textile Standard) - Products 1-2
+
+EXPORT DOCUMENTATION:
+Shipping Bill No: 8945612/2024
+AED Code: 0807012345
+
+BANK DETAILS FOR L/C:
+Bank: HDFC Bank Ltd
+Branch: Jaipur Main Branch
+Account Name: Rajasthan Textile Exports Pvt. Ltd.
+Account Number: 50100123456789
+IFSC: HDFC0001234
+SWIFT: HDFCINBB
+
+DECLARATION:
+We declare that this invoice shows the actual price of the goods described,
+that all particulars are true and correct, and that the goods are of Indian origin.
+
+The value declared is the actual transaction value and includes the cost of goods,
+packing, and all charges up to CIF Felixstowe.
+
+This shipment qualifies for GSP treatment (Developing Countries preference)
+under the UK's Generalised Scheme of Preferences.
+
+GSP Form A Reference: RTE-GSP-2024-0567
+
+_________________________________
+Vikram Sharma
+Director - Exports
+Rajasthan Textile Exports Pvt. Ltd.
+
+Date: April 10, 2024
+Place: Bhiwadi, Rajasthan, India

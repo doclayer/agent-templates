@@ -1,0 +1,117 @@
+{
+  "document_type": "1099-div",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": true,
+  "void": false,
+  "payer": {
+    "name": "VANGUARD INTERNATIONAL GROWTH FUND ADMIRAL SHARES",
+    "address": {
+      "street": "PO BOX 2600",
+      "city": "VALLEY FORGE",
+      "state": "PA",
+      "zip": "19482-2600"
+    },
+    "tin": "XX-XXX4924",
+    "phone": "(800) 662-7447"
+  },
+  "recipient": {
+    "name": "ELIZABETH M THORNTON REVOCABLE TRUST U/A DATED 04/15/2018",
+    "address": {
+      "street": "C/O THORNTON FAMILY OFFICE, 2400 WEALTH MANAGEMENT PLAZA",
+      "city": "GREENWICH",
+      "state": "CT",
+      "zip": "06830"
+    },
+    "tin": "XXX-XX-5678",
+    "tin_type": "EIN",
+    "account_number": "****3456"
+  },
+  "dividend_amounts": {
+    "box_1a_total_ordinary_dividends": "47892.34",
+    "box_1b_qualified_dividends": "40560.81",
+    "box_2a_total_capital_gain": "12456.78",
+    "box_2b_unrecaptured_1250_gain": "0.00",
+    "box_2c_section_1202_gain": "0.00",
+    "box_2d_collectibles_28_rate_gain": "0.00",
+    "box_2e_section_897_ordinary_dividends": "892.45",
+    "box_2f_section_897_capital_gain": "456.23",
+    "box_3_nondividend_distributions": "3456.78",
+    "box_4_federal_tax_withheld": "4789.23",
+    "box_5_section_199a_dividends": "0.00",
+    "box_6_investment_expenses": "234.56",
+    "box_7_foreign_tax_paid": "2847.91",
+    "box_8_foreign_country": "VARIOUS (SEE STMT)",
+    "box_9_cash_liquidation": "0.00",
+    "box_10_noncash_liquidation": "0.00",
+    "box_11_fatca_filing": true,
+    "box_12_exempt_interest_dividends": "0.00",
+    "box_13_private_activity_bond_dividends": "0.00"
+  },
+  "state_info": [
+    {
+      "state": "CT",
+      "state_id": "00-0000000",
+      "state_tax_withheld": "1234.56"
+    },
+    {
+      "state": "NY",
+      "state_id": "00-0000000",
+      "state_tax_withheld": "567.89"
+    }
+  ],
+  "fund_specific": {
+    "fund_name": "Vanguard International Growth Fund Admiral Shares (VWIGX)",
+    "cusip": "922908504",
+    "percentage_federal_obligation": "0.00%",
+    "percentage_qualified_dividends": "84.7%",
+    "percentage_section_199a": "0.00%"
+  },
+  "foreign_tax_detail": {
+    "total_foreign_tax_paid": "2847.91",
+    "income_category": "Passive",
+    "country_breakdown": [
+      {"country": "United Kingdom", "tax_paid": "487.23"},
+      {"country": "Germany", "tax_paid": "312.45"},
+      {"country": "France", "tax_paid": "289.67"},
+      {"country": "Switzerland", "tax_paid": "445.89"},
+      {"country": "Japan", "tax_paid": "523.41"},
+      {"country": "Australia", "tax_paid": "178.34"},
+      {"country": "Canada", "tax_paid": "234.56"},
+      {"country": "Netherlands", "tax_paid": "145.67"},
+      {"country": "Sweden", "tax_paid": "112.34"},
+      {"country": "Other Countries", "tax_paid": "118.35"}
+    ],
+    "gross_foreign_source_income": "28456.78",
+    "net_foreign_source_income": "25608.87",
+    "form_1116_required": true,
+    "simplified_credit_eligible": false
+  },
+  "return_of_capital": {
+    "distribution_amount": "3456.78",
+    "beginning_cost_basis": "892456.78",
+    "adjusted_cost_basis": "889000.00",
+    "basis_reduced_to_zero": false
+  },
+  "section_897_firpta": {
+    "ordinary_dividends_usrpi": "892.45",
+    "capital_gain_usrpi": "456.23",
+    "total_firpta_income": "1348.68"
+  },
+  "special_notices": {
+    "pfic_exposure": true,
+    "fatca_reporting_required": true,
+    "form_8938_may_apply": true
+  },
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "box_1b_le_box_1a": true,
+    "dividends_reported": true,
+    "year_valid": true,
+    "qualified_dividend_percentage_matches": true,
+    "foreign_tax_breakdown_reconciles": true,
+    "return_of_capital_basis_math_correct": true,
+    "multi_state_withholding_present": true
+  }
+}

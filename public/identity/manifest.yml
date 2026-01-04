@@ -1,0 +1,96 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: identity.identity
+  displayName: Identity Document Analysis
+  version: 1.0.0
+  description: 'Base identity document extraction: Extract personal information, document validity, and verification data from identity documents.'
+  tags:
+  - identity
+  - kyc
+  - verification
+  - compliance
+  - document-processing
+  category: identity
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: vision
+  vision_config:
+    dpi: 300
+    max_concurrent_pages: 2
+    model_id: gemini-2.5-flash
+    temperature: 0.1
+  instructions: |
+    Extract identity document information in a structured format. For each field:
+    - document_type: Type of identity document (passport, drivers_license, national_id, etc.)
+    - document_number: Primary document identifier
+    - issuing_country: Country that issued the document (ISO 3166-1 alpha-2 code)
+    - full_name: Complete name as shown on document
+    - date_of_birth: Date of birth (format: YYYY-MM-DD)
+    - expiry_date: Document expiration date (format: YYYY-MM-DD)
+    - issue_date: Document issue date (format: YYYY-MM-DD)
+    - gender: Gender as shown (M/F/X)
+    - nationality: Nationality (ISO 3166-1 alpha-2 code)
+
+    Always extract actual values from the document. Use empty string "" if a field is not found.
+    For dates, normalize to YYYY-MM-DD format when possible.
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from identity documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        PASSPORT
+        UNITED STATES OF AMERICA
+        Surname: SMITH
+        Given Names: JOHN WILLIAM
+        Nationality: UNITED STATES
+        Date of Birth: 15 MAR 1985
+        Sex: M
+        Place of Birth: NEW YORK
+        Date of Issue: 20 JAN 2020
+        Date of Expiration: 19 JAN 2030
+        Passport No: 123456789
+      output:
+        document_type: "passport"
+        document_number: "123456789"
+        issuing_country: "US"
+        full_name: "JOHN WILLIAM SMITH"
+        date_of_birth: "1985-03-15"
+        expiry_date: "2030-01-19"
+        issue_date: "2020-01-20"
+        gender: "M"
+        nationality: "US"
+  capabilities:
+  - identity_extraction
+  - document_verification
+  - kyc_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 3
+    max_tokens: 2000
+  chunking:
+    enabled: false
+    strategy: none
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 10
+    max_llm_calls_per_run: 15
+    max_tokens_per_run: 30000
+    timeout_seconds: 180
+    max_cost_per_run_usd: 2.00
+  integration:
+    a2a_enabled: true

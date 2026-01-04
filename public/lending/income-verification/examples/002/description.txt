@@ -1,0 +1,1 @@
+Healthcare worker paystub showing employment and earnings history. Shows extraction of medical professional income data for household income calculation in family loan scenarios.

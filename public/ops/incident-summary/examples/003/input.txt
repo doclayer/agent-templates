@@ -1,0 +1,65 @@
+SLACK EXPORT - #incident-mystery-20250325
+Channel: incident-response
+Date: March 25, 2025
+
+[07:15:22] @pagerduty-bot
+ALERT: Multiple services degraded
+Severity: Unknown
+Services: Various
+
+[07:16:45] @on-call-engineer
+What's happening? Seeing errors but not sure where they're coming from.
+
+[07:18:33] @on-call-engineer
+Dashboards are loading slowly. Can't access Datadog properly.
+
+[07:19:00] @on-call-engineer
+Grafana is also down? Or just slow?
+
+[07:22:15] @team-lead
+I'm joining. What do we know so far?
+
+[07:23:00] @on-call-engineer
+Not much. Everything seems broken but nothing specific. Customer complaints coming in.
+
+[07:25:30] @support-team
+Customers reporting: login issues, slow page loads, failed transactions, and 504 errors. Volume: high (50+ tickets in 10 min)
+
+[07:28:00] @team-lead
+Let's split up investigation. @on-call-engineer check network, I'll look at databases.
+
+[07:32:00] @on-call-engineer
+Network looks... normal? Maybe? Hard to tell with monitoring partially down.
+
+[07:35:00] @team-lead
+Database connections look okay from what I can see.
+
+[07:38:00] @on-call-engineer
+Wait, just noticed - our cloud provider status page shows degradation in us-east-1
+
+[07:40:00] @team-lead
+Confirmed. AWS is reporting issues with EC2 and related services in us-east-1.
+
+[07:42:00] @on-call-engineer
+So this is upstream from us? Nothing we can do?
+
+[07:45:00] @team-lead
+Activating DR failover to us-west-2. This will take 15-20 minutes.
+
+[08:05:00] @team-lead
+Failover complete. Services recovering.
+
+[08:15:00] @pagerduty-bot
+RESOLVED: Services normalized
+
+[08:20:00] @team-lead
+Incident closed. AWS issue.
+
+---
+
+Notes:
+- We never identified exact root cause internally
+- No specific service was "the problem"
+- External dependency failure
+- Monitoring was also affected so visibility was limited
+- No official PIR scheduled yet

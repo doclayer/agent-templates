@@ -1,0 +1,416 @@
+{
+  "document_type": "ub_04",
+  "claim_type": "Late Charge - Replacement",
+
+  "provider_info": {
+    "fl_1_provider_name": "Children's Hospital of the Southwest",
+    "fl_1_address": {
+      "street": "5000 Pediatric Way",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85016"
+    },
+    "fl_2_pay_to_name": "Children's Hospital Billing Services",
+    "fl_2_pay_to_address": "P.O. Box 33445, Phoenix, AZ 85067",
+    "fl_3a_pat_control_number": "PEDS-2024-NIC-0092",
+    "fl_3b_med_rec_number": "MRN-BABY-778899",
+    "fl_4_type_of_bill": "0117",
+    "fl_5_fed_tax_id": "86-XXXXXXX",
+    "fl_56_npi": "1987654321",
+    "fl_57_other_provider_id": "AZ-PEDS-HOSP-001"
+  },
+
+  "type_of_bill_breakdown": {
+    "first_digit": "1 - Hospital",
+    "second_digit": "1 - Inpatient (Part A)",
+    "third_digit": "7 - Replacement of Prior Claim",
+    "description": "Hospital Inpatient - Replacement of Prior Claim (Late Charges)"
+  },
+
+  "patient_info": {
+    "fl_8a_patient_id": "MCD-AZ-123456789",
+    "fl_8b_patient_name": "[Baby Boy] Garcia",
+    "patient_name_note": "Infant - Mother's surname used. Legal name pending - birth certificate not yet filed.",
+    "fl_9_patient_address": {
+      "street": "C/O Maria Garcia (Mother), 2234 Sunflower Drive",
+      "city": "Mesa",
+      "state": "AZ",
+      "zip": "85201",
+      "country": "USA"
+    },
+    "fl_10_birthdate": "2024-12-15",
+    "fl_10_note": "Newborn",
+    "fl_11_sex": "M",
+    "fl_12_admission_date": "2024-12-15",
+    "fl_13_admission_hour": "03",
+    "fl_14_admission_type": "4",
+    "fl_14_admission_type_desc": "Newborn",
+    "fl_15_admission_source": "5",
+    "fl_15_admission_source_desc": "Newborn - Born inside this hospital",
+    "fl_16_discharge_hour": null,
+    "fl_16_note": "Patient still inpatient - interim bill",
+    "fl_17_discharge_status": "30",
+    "fl_17_discharge_status_desc": "Still Patient"
+  },
+
+  "condition_codes": {
+    "fl_18_28": ["C5", "P7", "20", "21"],
+    "condition_code_meanings": {
+      "C5": "Infant under 28 days",
+      "P7": "SNF - not applicable",
+      "20": "Beneficiary requested billing",
+      "21": "Billing for denial purposes (some charges disputed)"
+    }
+  },
+
+  "occurrence_codes": {
+    "fl_31_34": [
+      {
+        "code": "05",
+        "date": "2024-12-15",
+        "description": "Accident - Birth/Delivery"
+      },
+      {
+        "code": "11",
+        "date": "2024-12-15",
+        "description": "Onset of Symptoms/Illness"
+      },
+      {
+        "code": "25",
+        "date": "2024-12-15",
+        "description": "Date benefits terminated by primary payer"
+      },
+      {
+        "code": "51",
+        "date": "2024-12-15",
+        "description": "SNF admission - N/A"
+      }
+    ]
+  },
+
+  "occurrence_span_codes": {
+    "fl_35_36": []
+  },
+
+  "value_codes": {
+    "fl_39_41": [
+      {
+        "code": "A3",
+        "amount": "21",
+        "description": "Estimated number of covered days"
+      },
+      {
+        "code": "54",
+        "amount": "$0.00",
+        "description": "Newborn birth weight in grams = 2450 (5 lbs 6 oz)"
+      },
+      {
+        "code": "80",
+        "amount": "$345,678.00",
+        "description": "Total charges on original claim"
+      }
+    ]
+  },
+
+  "revenue_lines": [
+    {
+      "fl_42_rev_code": "0173",
+      "fl_43_description": "NICU Level IV - Additional days not on original",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 3,
+      "fl_47_total_charges": "$18,750.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0250",
+      "fl_43_description": "Pharmacy (NICU) - Surfactant omitted from original",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$8,456.75",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0636",
+      "fl_43_description": "Drugs Req Dtl Coding - Poractant Alfa (Curosurf) 200mg",
+      "fl_44_hcpcs_cpt": "J2001",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$1,245.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0258",
+      "fl_43_description": "IV Solutions (TPN) - TPN charges missed on original",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$4,567.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0710",
+      "fl_43_description": "Recovery Rm (Post-Proc) - PDA Ligation Recovery",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$2,340.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0360",
+      "fl_43_description": "OR Services - Surgery time underbilled (3.5 hrs actual vs 2 hrs billed)",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 3.5,
+      "fl_47_total_charges": "$12,450.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0390",
+      "fl_43_description": "Blood - Processing (PRBC Transfusions x 2)",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 2,
+      "fl_47_total_charges": "$890.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0391",
+      "fl_43_description": "Blood - Admin",
+      "fl_44_hcpcs_cpt": "P9016",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 2,
+      "fl_47_total_charges": "$425.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0942",
+      "fl_43_description": "Misc (Other Implants) - PDA Closure Device",
+      "fl_44_hcpcs_cpt": "C1767",
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": 1,
+      "fl_47_total_charges": "$5,670.00",
+      "fl_48_non_covered": "$0.00"
+    },
+    {
+      "fl_42_rev_code": "0001",
+      "fl_43_description": "Total Late Charges",
+      "fl_44_hcpcs_cpt": null,
+      "fl_44_modifiers": [],
+      "fl_45_service_date": null,
+      "fl_46_units": null,
+      "fl_47_total_charges": "$54,793.75",
+      "fl_48_non_covered": "$0.00"
+    }
+  ],
+
+  "payer_info": {
+    "primary": {
+      "fl_50_payer_name": "AHCCCS (AZ Medicaid)",
+      "fl_51_health_plan_id": "AZAHC",
+      "fl_52_release_info": "Y",
+      "fl_53_assignment": "Y",
+      "fl_54_prior_payments": "$276,542.40",
+      "fl_54_note": "Paid on original claim",
+      "fl_55_est_amount_due": "$43,835.00",
+      "fl_58_insured_name": "Garcia, Maria",
+      "fl_58_note": "Mother - newborn covered under mother's Medicaid",
+      "fl_59_relationship": "19",
+      "fl_59_relationship_desc": "Child",
+      "fl_60_subscriber_id": "MCD-AZ-123456789",
+      "fl_61_group_name": "AHCCCS",
+      "fl_62_insurance_group": "AZ-ACUTE-CARE",
+      "fl_63_treatment_auth": "AUTH-2024-NICU-77889",
+      "fl_64_document_control": "2024789456123000",
+      "fl_64_note": "Original claim ICN",
+      "fl_65_employer_name": "N/A"
+    },
+    "secondary": null,
+    "tertiary": null
+  },
+
+  "diagnosis_codes": {
+    "fl_66_icd_version": "0",
+    "principal_diagnosis": {
+      "fl_67_code": "P07.02",
+      "fl_67a_poa": "Y",
+      "fl_67_description": "Extremely low birth weight - 1000-1499g",
+      "coding_review_flag": "ACTUAL BIRTH WEIGHT: 2450g - Coding discrepancy needs review"
+    },
+    "other_diagnoses": [
+      {
+        "code": "P22.0",
+        "poa": "Y",
+        "description": "Respiratory distress syndrome"
+      },
+      {
+        "code": "P25.1",
+        "poa": "N",
+        "description": "Interstitial emphysema - developed day 3"
+      },
+      {
+        "code": "P29.30",
+        "poa": "Y",
+        "description": "Patent ductus arteriosus in preterm infant"
+      },
+      {
+        "code": "P61.2",
+        "poa": "N",
+        "description": "Anemia of prematurity"
+      },
+      {
+        "code": "P59.9",
+        "poa": "Y",
+        "description": "Neonatal jaundice, unspecified"
+      },
+      {
+        "code": "Q21.0",
+        "poa": "Y",
+        "description": "Ventricular septal defect - small, muscular"
+      },
+      {
+        "code": "P70.4",
+        "poa": "Y",
+        "description": "Other neonatal hypoglycemia"
+      },
+      {
+        "code": "P28.5",
+        "poa": "N",
+        "description": "Respiratory failure of newborn"
+      },
+      {
+        "code": "P07.38",
+        "poa": "Y",
+        "description": "Other preterm newborn - 32 weeks"
+      }
+    ],
+    "fl_69_admitting_diagnosis": "P07.38",
+    "fl_69_admitting_description": "Preterm newborn, 32 weeks",
+    "fl_70_patient_reason": ["Z38.00", "P07.02"],
+    "fl_70_descriptions": ["Single liveborn infant, born in hospital", "Low birth weight"],
+    "fl_71_pps_code": "790",
+    "fl_71_pps_description": "Extreme Immaturity or Respiratory Distress Syndrome, Neonate",
+    "fl_72_external_cause": []
+  },
+
+  "procedure_codes": {
+    "fl_74_principal_procedure": {
+      "code": "02VQ3DZ",
+      "date": "2024-12-20",
+      "description": "Restriction of pulmonary artery duct - PDA ligation",
+      "note": "Procedure not included on original claim"
+    },
+    "fl_74_other_procedures": [
+      {
+        "code": "5A1945Z",
+        "date": "2024-12-15",
+        "description": "Respiratory ventilation, 24-96 hrs"
+      },
+      {
+        "code": "3E0G76Z",
+        "date": "2024-12-16",
+        "description": "Introduction of surfactant, endotracheal"
+      },
+      {
+        "code": "30233N1",
+        "date": "2024-12-18",
+        "description": "Transfusion of RBCs, peripheral"
+      },
+      {
+        "code": "30233N1",
+        "date": "2024-12-21",
+        "description": "Transfusion of RBCs, peripheral"
+      }
+    ]
+  },
+
+  "attending_provider": {
+    "fl_76_npi": "1122334455",
+    "fl_76_qualifier": null,
+    "fl_76_id": null,
+    "fl_76_name": "Wong, Elizabeth K MD",
+    "specialty": "Neonatologist"
+  },
+
+  "operating_provider": {
+    "fl_77_npi": "2233445566",
+    "fl_77_name": "Patel, Rajesh A MD",
+    "specialty": "Pediatric CV Surgeon",
+    "procedure": "PDA Ligation"
+  },
+
+  "other_providers": {
+    "other_1": {
+      "fl_78_79_npi": "3344556677",
+      "fl_78_79_qualifier": "DK",
+      "fl_78_79_qualifier_desc": "Ordering",
+      "fl_78_79_name": "Santos, Carlos M MD",
+      "specialty": "Pediatric Pulmonology"
+    }
+  },
+
+  "remarks": {
+    "fl_80_remarks": "LATE CHARGE CLAIM - REPLACEMENT TYPE. Original claim ICN: 2024789456123000. Reason for late charges: 1. PDA ligation surgery and supplies inadvertently omitted 2. Additional NICU days (12/23-12/25) not on original billing 3. Surfactant administration charge omitted from pharmacy 4. OR time underbilled by 1.5 hours 5. Blood product charges not captured. Patient remains inpatient in NICU. Additional claims will follow upon discharge or at next interim billing cycle."
+  },
+
+  "late_charge_info": {
+    "original_claim_icn": "2024789456123000",
+    "original_claim_total": "$345,678.00",
+    "prior_payments": "$276,542.40",
+    "late_charge_total": "$54,793.75",
+    "new_claim_total": "$400,471.75",
+    "estimated_new_amount_due": "$43,835.00",
+    "reasons_for_late_charges": [
+      "PDA ligation surgery and supplies inadvertently omitted",
+      "Additional NICU days (12/23-12/25) not on original billing",
+      "Surfactant administration charge omitted from pharmacy",
+      "OR time underbilled by 1.5 hours",
+      "Blood product charges not captured"
+    ],
+    "late_charge_reason_codes": ["LRC-01", "LRC-03", "LRC-07"]
+  },
+
+  "totals": {
+    "fl_47_total_charges": "$54,793.75",
+    "fl_48_total_non_covered": "$0.00",
+    "page_of": "1 of 1",
+    "creation_date": "2025-01-05"
+  },
+
+  "calculated_fields": {
+    "total_revenue_lines": 9,
+    "total_covered_charges": "$54,793.75",
+    "patient_still_inpatient": true,
+    "is_interim_bill": true
+  },
+
+  "data_quality_issues": {
+    "coding_review_needed": true,
+    "coding_review_reason": "Principal DX code P07.02 (1000-1499g) may not accurately reflect actual birth weight of 2450g"
+  },
+
+  "validation": {
+    "tob_valid": true,
+    "required_fields_present": true,
+    "revenue_codes_valid": true,
+    "icd_codes_valid": true,
+    "npi_format_valid": true,
+    "charges_sum_correctly": true,
+    "dates_logical": true,
+    "poa_required_present": true,
+    "is_late_charge_claim": true,
+    "original_claim_referenced": true,
+    "coding_discrepancy_flagged": true
+  }
+}

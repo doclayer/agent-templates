@@ -1,0 +1,198 @@
+{
+  "document_type": "air_waybill",
+  "awb_type": "master",
+  "awb_number": "180-87654321",
+  "awb_prefix": "180",
+  "awb_serial": "87654321",
+  "document_date": "2024-11-27",
+  "airline_info": {
+    "airline_name": "Korean Air Cargo",
+    "airline_code": "KE",
+    "icao_code": "KAL",
+    "flight_numbers": ["KE924", "KE703"],
+    "flight_dates": ["2024-11-28", "2024-11-29"]
+  },
+  "shipper": {
+    "name": "ISOTECH MEDICAL SOLUTIONS AG",
+    "account_number": null,
+    "address": {
+      "street": "Industrieweg 45",
+      "city": "Wallisellen",
+      "state_province": null,
+      "postal_code": "CH-8304",
+      "country": "Switzerland",
+      "country_code": "CH"
+    },
+    "contact": "Dr. Hans Muller, Radiation Safety Officer",
+    "phone": "+41 44 908 7654"
+  },
+  "consignee": {
+    "name": "TOKYO METROPOLITAN CANCER CENTER",
+    "account_number": null,
+    "address": {
+      "street": "1-3-1 Ariake, Koto-ku",
+      "city": "Tokyo",
+      "state_province": null,
+      "postal_code": "135-8550",
+      "country": "Japan",
+      "country_code": "JP"
+    },
+    "contact": "Dr. Yuki Tanaka",
+    "phone": "+81 3 3520 0111"
+  },
+  "issuing_agent": {
+    "name": "SWISS WORLD CARGO SERVICES",
+    "iata_code": "31-8 4567",
+    "account_number": null,
+    "city": "Zurich Airport",
+    "cass_address": null
+  },
+  "routing": {
+    "airport_of_departure": "Zurich",
+    "departure_code": "ZRH",
+    "airport_of_destination": "Tokyo Narita",
+    "destination_code": "NRT",
+    "routing_and_destination": [
+      {
+        "to": "ICN",
+        "by_carrier": "KE",
+        "flight": "KE924"
+      },
+      {
+        "to": "NRT",
+        "by_carrier": "KE",
+        "flight": "KE703"
+      }
+    ],
+    "requested_flight_date": "2024-11-28"
+  },
+  "accounting_info": {
+    "accounting_information": null,
+    "currency": "CHF",
+    "chgs_code": null,
+    "weight_charge": "Prepaid",
+    "other_charges": "Prepaid",
+    "declared_value_carriage": "CHF 850,000.00",
+    "declared_value_customs": "CHF 850,000.00"
+  },
+  "handling_info": {
+    "handling_codes": ["RAC", "CAO"],
+    "handling_information": "RADIOACTIVE MATERIAL - CATEGORY II-YELLOW, CARGO AIRCRAFT ONLY, TRANSPORT INDEX: 0.8, KEEP UPRIGHT AT ALL TIMES, NOTIFY CONSIGNEE 24 HOURS PRIOR TO ARRIVAL",
+    "sci": "RAC",
+    "remarks": "COMPETENT AUTHORITY APPROVAL: CH/0234/S-96"
+  },
+  "cargo_details": {
+    "number_of_pieces": 3,
+    "gross_weight": 45.0,
+    "weight_unit": "K",
+    "chargeable_weight": 85.0,
+    "rate_class": "S",
+    "commodity_item_no": null,
+    "rate_charge": 28.50,
+    "total_charge": 2422.50,
+    "nature_quantity_goods": "RADIOACTIVE MATERIAL, TYPE A PACKAGE (UN2915) - I-131 SODIUM IODIDE THERAPEUTIC CAPSULES, 3 TYPE A PACKAGES (SPEC 7A), TOTAL ACTIVITY: 37 GBq, HS CODE: 2844.40.2000, COUNTRY OF ORIGIN: SWITZERLAND",
+    "dimensions": "3 packages @ 40x40x50 CM each",
+    "volume": "85.0 KG"
+  },
+  "rate_description": [
+    {
+      "pieces": 3,
+      "gross_weight": 45.0,
+      "rate_class": "S",
+      "rate": 28.50,
+      "total": 2422.50,
+      "nature_of_goods": "RADIOACTIVE MATERIAL, TYPE A PACKAGE (UN2915)"
+    }
+  ],
+  "charges": {
+    "weight_charge_prepaid": 2422.50,
+    "weight_charge_collect": 0,
+    "valuation_charge_prepaid": 850.00,
+    "valuation_charge_collect": 0,
+    "tax_prepaid": 0,
+    "tax_collect": 0,
+    "other_charges_prepaid": 3150.00,
+    "other_charges_collect": 0,
+    "total_prepaid": 6422.50,
+    "total_collect": 0,
+    "currency_conversion_rate": null
+  },
+  "other_charges": [
+    {
+      "charge_code": "RC",
+      "entitlement": "A",
+      "amount": 1850.00
+    },
+    {
+      "charge_code": "SC",
+      "entitlement": "A",
+      "amount": 425.00
+    },
+    {
+      "charge_code": "MY",
+      "entitlement": "A",
+      "amount": 185.00
+    },
+    {
+      "charge_code": "DG",
+      "entitlement": "A",
+      "amount": 350.00
+    },
+    {
+      "charge_code": "IC",
+      "entitlement": "A",
+      "amount": 275.00
+    },
+    {
+      "charge_code": "AW",
+      "entitlement": "C",
+      "amount": 65.00
+    }
+  ],
+  "shipper_certification": {
+    "signature": true,
+    "date": "2024-11-27",
+    "place": "Zurich, Switzerland"
+  },
+  "carrier_execution": {
+    "signature": true,
+    "date": "2024-11-27",
+    "place": "Zurich Airport",
+    "carrier_name": "KOREAN AIR CARGO"
+  },
+  "insurance": {
+    "insurance_requested": true,
+    "insurance_amount": "CHF 850,000.00"
+  },
+  "customs_info": {
+    "customs_origin": "Switzerland",
+    "export_declaration_number": null,
+    "import_license_number": "JNFL-2024-0892"
+  },
+  "references": {
+    "shipper_reference": null,
+    "agent_reference": null,
+    "mawb_number": null
+  },
+  "radioactive_cargo": {
+    "is_radioactive": true,
+    "un_number": "UN2915",
+    "proper_shipping_name": "RADIOACTIVE MATERIAL, TYPE A PACKAGE",
+    "radionuclide": "Iodine-131 (I-131)",
+    "activity": "37 GBq (1 Ci)",
+    "physical_form": "SOLID (CAPSULES)",
+    "package_category": "II-YELLOW",
+    "transport_index": 0.8,
+    "surface_radiation_level": "< 0.5 mSv/h",
+    "radiation_level_1m": "< 0.01 mSv/h",
+    "competent_authority_approval": "CH/0234/S-96"
+  },
+  "validation": {
+    "awb_format_valid": true,
+    "weights_consistent": true,
+    "charges_calculated": true,
+    "routing_complete": true,
+    "radioactive_certification_present": true,
+    "cargo_aircraft_only": true
+  }
+}

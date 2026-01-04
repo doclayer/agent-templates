@@ -1,0 +1,362 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.saas
+  displayName: SaaS Agreement Extractor
+  version: 1.0.0
+  description: 'Extract terms from SaaS, subscription, and cloud service agreements. Captures service terms, data handling, SLAs, and subscription-specific provisions.'
+  tags:
+  - contracts
+  - saas
+  - subscription
+  - cloud
+  - software
+  - technology
+  - data-processing
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract SaaS/Subscription Agreement terms and provisions.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SAAS AGREEMENT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    A SaaS Agreement typically covers:
+    - Subscription to cloud-hosted software
+    - Service levels and availability
+    - Data handling and security
+    - Usage limits and overages
+    - Support and maintenance
+    - Pricing and billing
+
+    Key SaaS-Specific Issues:
+    - Data ownership and portability
+    - Security and compliance certifications
+    - Uptime guarantees and credits
+    - API access and integrations
+    - Multi-tenancy considerations
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "saas_agreement",
+      "document_title": "Agreement title",
+      "effective_date": "YYYY-MM-DD",
+      "order_form_number": "Order form reference",
+
+      "parties": {
+        "provider": {
+          "name": "SaaS provider name",
+          "address": "Address",
+          "defined_term": "How referred to"
+        },
+        "customer": {
+          "name": "Customer name",
+          "address": "Address",
+          "defined_term": "How referred to"
+        }
+      },
+
+      "services": {
+        "service_description": "Description of SaaS service",
+        "service_name": "Product/Service name",
+        "features_included": ["List of included features"],
+        "modules_licensed": ["Specific modules"],
+        "api_access": {
+          "included": true/false,
+          "api_limits": "API call limits",
+          "documentation": "API documentation provided"
+        },
+        "integrations": ["Supported integrations"],
+        "mobile_access": true/false,
+        "offline_access": true/false
+      },
+
+      "subscription": {
+        "subscription_term": {
+          "initial_term": "Duration of initial term",
+          "term_start": "YYYY-MM-DD",
+          "term_end": "YYYY-MM-DD",
+          "auto_renewal": true/false,
+          "renewal_term": "Duration of renewal terms",
+          "cancellation_notice_days": "Days notice to cancel"
+        },
+        "user_licenses": {
+          "license_type": "Named user/Concurrent/Enterprise",
+          "quantity": "Number of licenses",
+          "license_minimum": "Minimum commitment",
+          "additional_users": "Cost for additional users"
+        },
+        "usage_limits": {
+          "storage": "Storage limit",
+          "api_calls": "API call limit",
+          "transactions": "Transaction limit",
+          "other_limits": ["Other usage limits"]
+        },
+        "overage_charges": {
+          "applicable": true/false,
+          "overage_rates": "Rate for overage",
+          "notification": "Overage notification process"
+        }
+      },
+
+      "pricing_payment": {
+        "fee_structure": "Monthly/Annual/Usage-based",
+        "subscription_fee": {
+          "amount": "Fee amount",
+          "billing_frequency": "Monthly/Annual",
+          "per_user_fee": "Per user cost"
+        },
+        "implementation_fees": {
+          "amount": "One-time implementation fee",
+          "included_services": "What's included"
+        },
+        "professional_services": {
+          "rate": "Hourly/Daily rate",
+          "prepaid_hours": "Prepaid hours included"
+        },
+        "price_increases": {
+          "permitted": true/false,
+          "cap": "Maximum annual increase",
+          "notice_days": "Days notice before increase"
+        },
+        "payment_terms": "Net 30/Annual upfront",
+        "invoice_timing": "When invoices are sent",
+        "payment_methods": ["Credit card", "ACH", "Invoice"],
+        "late_payment": {
+          "interest_rate": "Late payment interest",
+          "suspension_right": true/false
+        }
+      },
+
+      "service_levels": {
+        "uptime_sla": {
+          "target": "99.9%/99.95%/etc.",
+          "measurement_period": "Monthly",
+          "exclusions": ["Scheduled maintenance", "etc."]
+        },
+        "service_credits": {
+          "available": true/false,
+          "credit_structure": "Credit calculation",
+          "credit_cap": "Maximum credits",
+          "request_process": "How to claim credits"
+        },
+        "support": {
+          "support_hours": "24x7/Business hours",
+          "response_times": "By severity level",
+          "support_channels": ["Email", "Phone", "Chat"],
+          "dedicated_support": true/false
+        },
+        "maintenance_windows": {
+          "scheduled_maintenance": "When maintenance occurs",
+          "notification": "Hours advance notice",
+          "emergency_maintenance": "Emergency maintenance process"
+        }
+      },
+
+      "data_terms": {
+        "customer_data": {
+          "ownership": "Customer owns all customer data",
+          "license_to_provider": "License provider needs to provide service",
+          "no_data_mining": true/false,
+          "aggregated_data": "Use of anonymized/aggregated data"
+        },
+        "data_location": {
+          "regions": "Data center locations",
+          "customer_choice": true/false,
+          "data_residency": "Data residency guarantees"
+        },
+        "data_portability": {
+          "export_format": "Formats available for export",
+          "export_frequency": "How often can export",
+          "export_assistance": "Assistance provided",
+          "post_termination_access": "Days to retrieve data"
+        },
+        "data_deletion": {
+          "upon_termination": "When data is deleted",
+          "deletion_certificate": true/false,
+          "backup_retention": "Backup deletion timeline"
+        }
+      },
+
+      "security_compliance": {
+        "security_measures": {
+          "encryption_at_rest": true/false,
+          "encryption_in_transit": true/false,
+          "access_controls": "Access control measures",
+          "audit_logging": true/false
+        },
+        "certifications": ["SOC 2", "ISO 27001", "HIPAA", "etc."],
+        "compliance_attestations": "Attestation reports available",
+        "penetration_testing": {
+          "frequency": "Testing frequency",
+          "customer_access": "Access to reports"
+        },
+        "security_incident": {
+          "notification_hours": "Hours to notify",
+          "notification_content": "What notification includes",
+          "cooperation": "Incident response cooperation"
+        },
+        "subprocessors": {
+          "list_available": true/false,
+          "notification_of_changes": "Days notice for changes",
+          "objection_right": true/false
+        }
+      },
+
+      "data_processing": {
+        "dpa_included": true/false,
+        "gdpr_compliance": true/false,
+        "ccpa_compliance": true/false,
+        "controller_processor": "Customer controller/Provider processor",
+        "standard_contractual_clauses": true/false,
+        "international_transfers": "Data transfer mechanisms"
+      },
+
+      "intellectual_property": {
+        "service_ownership": "Provider owns service and platform",
+        "customer_data_ownership": "Customer owns customer data",
+        "customizations": "Ownership of customizations",
+        "feedback": "Ownership of customer feedback/suggestions"
+      },
+
+      "restrictions": {
+        "use_restrictions": ["Prohibited uses"],
+        "reverse_engineering": "Prohibited",
+        "resale": "Prohibited without consent",
+        "benchmarking": "Publication restrictions",
+        "competitive_use": "Use for competing service"
+      },
+
+      "warranties": {
+        "service_warranty": "Service will perform materially as documented",
+        "malware_warranty": "Service free of malware",
+        "compliance_warranty": "Compliance with laws",
+        "disclaimers": ["Warranties disclaimed"]
+      },
+
+      "indemnification": {
+        "provider_indemnifies": {
+          "ip_infringement": true/false,
+          "cap": "Indemnification cap"
+        },
+        "customer_indemnifies": {
+          "customer_data": true/false,
+          "misuse": true/false
+        }
+      },
+
+      "limitation_of_liability": {
+        "cap": "Liability cap",
+        "cap_basis": "12 months fees/Total fees paid",
+        "consequential_damages": "Excluded",
+        "uncapped_items": ["Indemnification", "Confidentiality breach"]
+      },
+
+      "termination": {
+        "termination_for_breach": {
+          "cure_period_days": "Days to cure",
+          "notice_required": "Written notice"
+        },
+        "termination_for_convenience": {
+          "permitted": true/false,
+          "notice_days": "Days notice",
+          "refund": "Refund of prepaid fees"
+        },
+        "effect_of_termination": {
+          "service_cessation": "When service ends",
+          "data_retrieval_period": "Days to retrieve data",
+          "survival": ["Provisions that survive"]
+        }
+      },
+
+      "general_provisions": {
+        "governing_law": "Jurisdiction",
+        "dispute_resolution": "Arbitration/Litigation",
+        "assignment": "Assignment restrictions",
+        "entire_agreement": true/false,
+        "amendments": "How agreement is amended"
+      },
+
+      "order_form": {
+        "products_ordered": ["Product/Module list"],
+        "quantity": "User/License count",
+        "term": "Subscription term",
+        "pricing": "Pricing details",
+        "special_terms": "Order-specific terms"
+      },
+
+      "signatures": {
+        "provider_signed": true/false,
+        "customer_signed": true/false,
+        "date_signed": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "services_defined": true/false,
+        "pricing_clear": true/false,
+        "data_handling_addressed": true/false,
+        "sla_specified": true/false,
+        "termination_rights_clear": true/false
+      }
+    }
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract SaaS agreement terms
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - saas_analysis
+  - subscription_terms
+  - data_protection
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 120000
+    timeout_seconds: 600
+    max_cost_per_run_usd: 8.00
+
+  integration:
+    a2a_enabled: true

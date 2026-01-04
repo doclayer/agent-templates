@@ -1,0 +1,243 @@
+===============================================================================
+              PRIOR AUTHORIZATION APPEAL - SECOND LEVEL
+                    ** EXPEDITED/URGENT REVIEW **
+===============================================================================
+
+                        PACIFIC HEALTH PARTNERS
+                    Utilization Management Department
+                    Appeals and Grievances Unit
+                    P.O. Box 98765, Portland, OR 97204
+                    Fax: 1-888-555-2222 | Phone: 1-888-555-1111
+
+===============================================================================
+                         APPEAL INFORMATION
+===============================================================================
+
+Date of Appeal Submission: December 28, 2024
+Original PA Request Date: November 15, 2024
+Initial Denial Date: November 22, 2024
+First Appeal Submitted: December 1, 2024
+First Appeal Denial Date: December 15, 2024
+
+** THIS IS A SECOND-LEVEL APPEAL **
+** EXPEDITED REVIEW REQUESTED - PATIENT'S CONDITION DETERIORATING **
+
+Original Authorization Request #: PA-2024-ORG-445566
+First Appeal Reference #: APP-2024-L1-778899
+Second Appeal Reference #: APP-2024-L2-PENDING
+
+Appeal Type: [X] Expedited   [ ] Standard
+Reason for Expedited: Patient experiencing rapid disease progression;
+                      current treatment failing; irreversible harm if delayed
+
+===============================================================================
+                        MEMBER INFORMATION
+===============================================================================
+
+Member Name: Chen, Li Wei
+Member ID: PHP-889900112
+Date of Birth: 09/03/1967
+Group Number: GRP-BIOTECH-2024
+Plan Name: Pacific Health Platinum HMO
+Phone: (503) 555-7890
+Language Preference: Mandarin (interpreter required)
+
+Address:
+8847 Cherry Blossom Lane
+Portland, OR 97201
+
+Authorized Representative: Michael Chen (Son)
+Representative Phone: (503) 555-7891
+Authorization for Rep on File: YES (HIPAA authorization dated 11/10/2024)
+
+===============================================================================
+                    REQUESTING PROVIDER INFORMATION
+===============================================================================
+
+Provider Name: Dr. Amanda Rodriguez, MD, PhD
+NPI: 4455667788
+Specialty: Hematology/Oncology
+Board Certifications: Medical Oncology, Hematology
+Practice Name: Pacific Northwest Cancer Institute
+
+Address:
+1000 Cancer Center Way, Suite 500
+Portland, OR 97239
+
+Phone: (503) 555-3456
+Fax: (503) 555-3457
+Contact Person: Nancy Williams, RN, BSN (Oncology Navigator)
+
+Peer-to-Peer Contact: Dr. Rodriguez available for immediate P2P
+Direct Line for P2P: (503) 555-3460
+
+===============================================================================
+                    MEDICATION/TREATMENT REQUESTED
+===============================================================================
+
+Requested Medication: OPDIVO (nivolumab) + YERVOY (ipilimumab)
+                      Combination Immunotherapy Regimen
+
+NDC Numbers:
+- Opdivo: 0003-3772-11 (100mg/10mL)
+- Yervoy: 0003-2327-11 (50mg/10mL)
+
+Requested Dosage:
+- Opdivo: 3 mg/kg IV every 3 weeks
+- Yervoy: 1 mg/kg IV every 3 weeks x 4 doses, then Opdivo monotherapy
+
+Duration Requested: 24 months (or until disease progression)
+
+Estimated Cost: $38,500 per cycle (combination phase)
+                $14,200 per cycle (monotherapy phase)
+
+Place of Service: Pacific NW Cancer Institute Infusion Center (NPI: 5566778899)
+
+Start Date Requested: URGENT - Within 7 days of approval
+
+===============================================================================
+                    DIAGNOSIS INFORMATION
+===============================================================================
+
+Primary Diagnosis:
+C43.9 - Malignant melanoma of skin, unspecified
+        Stage IV (M1c) - Metastatic to liver and lung
+
+Secondary Diagnoses:
+C78.7 - Secondary malignant neoplasm of liver
+C78.00 - Secondary malignant neoplasm of unspecified lung
+Z85.820 - Personal history of malignant melanoma of skin
+
+BRAF Status: Wild-type (BRAF V600 negative)
+PD-L1 Expression: 85% (High expression - favorable for immunotherapy)
+ECOG Performance Status: 1 (Ambulatory, capable of self-care)
+
+===============================================================================
+                    CLINICAL HISTORY & RATIONALE
+===============================================================================
+
+DISEASE PROGRESSION TIMELINE:
+- June 2024: Initial diagnosis - Stage IIIC melanoma, right upper back
+- July 2024: Wide local excision + sentinel lymph node biopsy (positive)
+- Aug-Oct 2024: Adjuvant pembrolizumab (Keytruda) x 3 cycles
+- Nov 2024: Surveillance CT shows new liver lesions (3) and lung nodules (2)
+- Nov 2024: Biopsy confirmed metastatic melanoma
+- Dec 2024: Repeat imaging shows 40% increase in tumor burden
+
+PRIOR TREATMENTS:
+1. Pembrolizumab (Keytruda) 200mg IV q3w x 3 cycles - FAILED
+   - Started: August 2024
+   - Discontinued: November 2024
+   - Reason: Disease progression while on therapy (Primary resistance)
+
+2. Dabrafenib/Trametinib - NOT ELIGIBLE
+   - Patient is BRAF wild-type
+
+MEDICAL NECESSITY FOR OPDIVO + YERVOY:
+Per NCCN Guidelines (Melanoma v4.2024) and FDA-approved indications:
+- Nivolumab + ipilimumab is a Category 1 recommendation for unresectable
+  or metastatic melanoma regardless of BRAF status
+- Patient has progressed on prior anti-PD-1 therapy (pembrolizumab)
+- Combination ipilimumab/nivolumab has shown efficacy in anti-PD-1
+  refractory patients (CheckMate 067, pooled analyses)
+- High PD-L1 expression (85%) suggests potential response to immunotherapy
+- ECOG 1 status indicates patient can tolerate combination therapy
+- No contraindications to immunotherapy present
+
+===============================================================================
+                    DENIAL HISTORY & RESPONSE
+===============================================================================
+
+ORIGINAL DENIAL (November 22, 2024):
+Denial Reason Code: MNC-005 (Not medically necessary)
+Denial Rationale: "Single-agent nivolumab is preferred per step therapy
+                   requirement. Combination therapy not justified."
+
+OUR RESPONSE: Patient already failed anti-PD-1 monotherapy (pembrolizumab).
+              Per FDA label and NCCN, combination is appropriate for
+              prior anti-PD-1 failures.
+
+-------------------------------------------------------------------------------
+
+FIRST APPEAL DENIAL (December 15, 2024):
+Denial Reason Code: EXP-002 (Experimental/Investigational for this indication)
+Denial Rationale: "Use of ipilimumab + nivolumab after prior PD-1 failure
+                   is not established in the published literature."
+
+Reviewing Physician: Dr. [Name Redacted], MD (Board Certified: Family Medicine)
+
+OUR RESPONSE: This rationale is factually incorrect.
+1. Combination is FDA-approved for advanced melanoma (no prior therapy
+   requirement in label)
+2. CheckMate 067 5-year data published in NEJM (2019) included patients
+   who received prior therapy
+3. NCCN Guidelines explicitly list this combination for prior-IO failure
+4. Reviewer was not an oncologist - request oncology specialist review
+
+===============================================================================
+                    ADDITIONAL DOCUMENTATION ATTACHED
+===============================================================================
+
+[X] Complete medical records (July 2024 - Present)
+[X] Pathology reports (primary and metastatic sites)
+[X] Imaging reports (CT chest/abd/pelvis, PET scan)
+[X] Genetic testing results (BRAF, PD-L1, TMB)
+[X] NCCN Guidelines excerpt (Melanoma v4.2024)
+[X] FDA package insert (Opdivo + Yervoy)
+[X] Published literature supporting combination after PD-1 failure:
+    - Zimmer L, et al. Ann Oncol. 2017 (Ipilimumab after anti-PD-1)
+    - Olson DJ, et al. J Clin Oncol. 2021 (Sequence analysis)
+    - Postow MA, et al. JAMA Oncol. 2018 (Salvage ipilimumab)
+[X] Letter of Medical Necessity (Dr. Rodriguez, dated 12/26/2024)
+[X] Tumor Board recommendation (dated 12/20/2024)
+[X] Peer-to-peer request form
+
+===============================================================================
+                    PEER-TO-PEER REVIEW REQUEST
+===============================================================================
+
+We formally request a peer-to-peer review with a board-certified
+Medical Oncologist or Hematologist/Oncologist.
+
+Dr. Rodriguez is available for immediate peer-to-peer discussion:
+- Direct Line: (503) 555-3460
+- Available: Weekdays 8am-5pm PT, or by appointment
+
+Prior P2P Attempts:
+- 12/05/2024: P2P requested, not scheduled by plan
+- 12/12/2024: P2P requested again, declined by plan as "not necessary"
+
+We assert the right to P2P with a specialist in the same or related
+field per Oregon insurance regulations (OAR 836-053-1400).
+
+===============================================================================
+                    PROVIDER ATTESTATION
+===============================================================================
+
+I certify that the above information is accurate and that the requested
+treatment is medically necessary for this patient. Failure to provide
+this treatment in a timely manner will result in irreversible harm
+including disease progression and decreased survival.
+
+I am available for peer-to-peer review at any time.
+
+Provider Signature: [Electronic Signature - Amanda Rodriguez, MD, PhD]
+Date: December 28, 2024
+NPI: 4455667788
+
+===============================================================================
+                     FOR HEALTH PLAN USE ONLY
+===============================================================================
+
+Second Level Appeal Received: _______________
+Assigned Reviewer: _______________  (Must be same or similar specialty)
+External Review Requested: [ ] Yes  [ ] No
+Decision Due Date: _______________  (72 hours for expedited)
+Decision: [ ] Approved  [ ] Upheld (Denied)  [ ] Partially Approved
+Authorization Number: _______________
+
+External Review Rights:
+If this appeal is denied, member has the right to request an
+Independent External Review within 4 months of this decision.
+
+===============================================================================

@@ -1,0 +1,1 @@
+Trademark clearance search analysis identifying existing marks in USPTO database relevant to software services. Shows risk assessment of proposed trademark registrations.

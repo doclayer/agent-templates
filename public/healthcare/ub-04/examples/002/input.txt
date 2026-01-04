@@ -1,0 +1,193 @@
+===============================================================================
+                              UB-04 (CMS-1450)
+                         INSTITUTIONAL CLAIM FORM
+                       OUTPATIENT EMERGENCY SERVICES
+===============================================================================
+
+PAGE 1 OF 1                                    CREATION DATE: 12/18/2024
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 1-5)
+===============================================================================
+
+FL 1 - PROVIDER NAME, ADDRESS, TELEPHONE:
+        LAKESIDE COMMUNITY HOSPITAL
+        875 LAKESHORE BOULEVARD
+        AUSTIN, TX 78701
+        TEL: (512) 555-3000
+
+FL 2 - PAY-TO NAME AND ADDRESS:
+        LAKESIDE HEALTH SYSTEM
+        P.O. BOX 88900
+        AUSTIN, TX 78765
+
+FL 3a - PATIENT CONTROL NUMBER: ER-2024-127789
+
+FL 3b - MEDICAL RECORD NUMBER: MRN-221144889
+
+FL 4 - TYPE OF BILL: 0131
+        (Hospital Outpatient - Admit Through Discharge)
+
+FL 5 - FEDERAL TAX NUMBER: 74-XXXXXXX
+
+===============================================================================
+                    PATIENT INFORMATION (FL 8-17)
+===============================================================================
+
+FL 8a - PATIENT IDENTIFIER: PT-556677882
+
+FL 8b - PATIENT NAME: GARCIA, MARIA ELENA
+
+FL 9 - PATIENT ADDRESS:
+        4521 RIVERSIDE DRIVE, APT 12
+        AUSTIN, TX 78704
+        USA
+
+FL 10 - BIRTHDATE: 11/08/1990
+
+FL 11 - SEX: F
+
+FL 12 - ADMISSION DATE: 12/17/2024
+
+FL 13 - ADMISSION HOUR: 22
+
+FL 14 - TYPE OF ADMISSION: 1 (Emergency)
+
+FL 15 - SOURCE OF ADMISSION: 1 (Non-Healthcare Facility Point of Origin)
+
+FL 16 - DISCHARGE HOUR: 03
+
+FL 17 - PATIENT STATUS: 01 (Discharged to Home)
+
+===============================================================================
+                    CONDITION CODES (FL 18-28)
+===============================================================================
+
+FL 18-28: [None reported]
+
+===============================================================================
+                    OCCURRENCE CODES AND DATES (FL 31-34)
+===============================================================================
+
+FL 31: Code 11  Date: 12/17/2024  (Onset of Current Symptoms)
+
+===============================================================================
+                    VALUE CODES AND AMOUNTS (FL 39-41)
+===============================================================================
+
+FL 39-41: [None reported]
+
+===============================================================================
+                    REVENUE CODES AND CHARGES (FL 42-48)
+===============================================================================
+
+LINE  REV CD  DESCRIPTION                HCPCS      MOD    DATE        UNITS  CHARGES    NON-COV
+----  ------  -------------------------  ---------  ----   ----------  -----  ---------  --------
+001   0450    EMERGENCY ROOM             99284      25     12/17/2024  1      $1,875.00    $0.00
+002   0450    EMERGENCY ROOM-PROC        12001      -      12/17/2024  1      $425.00      $0.00
+003   0636    DRUGS-DETAIL CODE          J1100      -      12/17/2024  1      $85.00       $0.00
+004   0636    DRUGS-DETAIL CODE          J3010      -      12/17/2024  1      $125.00      $0.00
+005   0270    MED-SUR SUPPLIES           A4550      -      12/17/2024  1      $67.50       $0.00
+006   0272    STERILE SUPPLY             -          -      12/17/2024  1      $145.00      $0.00
+007   0300    LABORATORY                 85025      -      12/17/2024  1      $95.00       $0.00
+008   0300    LABORATORY                 80053      -      12/17/2024  1      $185.00      $0.00
+009   0320    DX X-RAY                   73600      -      12/17/2024  1      $275.00      $0.00
+010   0001    TOTAL CHARGES              -          -      -           -      $3,277.50    $0.00
+
+===============================================================================
+                    PAYER INFORMATION (FL 50-65)
+===============================================================================
+
+                           PRIMARY (A)
+                           ---------------
+FL 50 - PAYER NAME:        BLUE CROSS BLUE SHIELD OF TEXAS
+FL 51 - HEALTH PLAN ID:    84129
+FL 52 - RELEASE INFO:      Y
+FL 53 - ASSIGNMENT:        Y
+FL 54 - PRIOR PAYMENTS:    $0.00
+FL 55 - EST AMOUNT DUE:    $2,622.00
+FL 58 - INSURED'S NAME:    GARCIA, MARIA E
+FL 59 - PATIENT REL:       01 (Self)
+FL 60 - INSURED'S ID:      XWT556677882
+FL 61 - GROUP NAME:        TECH INNOVATIONS INC
+FL 62 - INS GROUP NO:      TI-PPO-2024
+FL 63 - TREATMENT AUTH:    -
+FL 64 - DOC CONTROL NO:    -
+FL 65 - EMPLOYER NAME:     TECH INNOVATIONS INC
+
+===============================================================================
+                    DIAGNOSIS CODES (FL 66-72)
+===============================================================================
+
+FL 66 - ICD VERSION INDICATOR: 0 (ICD-10-CM)
+
+FL 67 - PRINCIPAL DIAGNOSIS:
+        Code: S61.401A
+        (Unspecified open wound of right hand, initial encounter)
+
+FL 67A-Q - OTHER DIAGNOSIS CODES:
+        A: W26.0XXA  (Contact with knife, initial encounter)
+
+FL 69 - ADMITTING DIAGNOSIS: S61.401A
+
+FL 70 - PATIENT'S REASON FOR VISIT:
+        a: S61.401A (Open wound right hand)
+
+FL 71 - PPS CODE (DRG): [Not applicable - Outpatient]
+
+FL 72 - EXTERNAL CAUSE OF INJURY:
+        a: W26.0XXA (Contact with knife)
+        b: Y93.G3   (Activity, food preparation and clean up)
+        c: Y99.0    (Civilian activity done for income or pay)
+
+===============================================================================
+                    PROCEDURE CODES (FL 74)
+===============================================================================
+
+FL 74 - PRINCIPAL PROCEDURE CODE:
+        [Not applicable - Outpatient]
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 76-79)
+===============================================================================
+
+FL 76 - ATTENDING PROVIDER:
+        NPI: 3344556677
+        JOHNSON, RACHEL A MD
+
+FL 77 - OPERATING PROVIDER:
+        [Not applicable]
+
+FL 78-79 - OTHER PROVIDER:
+        [None]
+
+===============================================================================
+                    REMARKS (FL 80)
+===============================================================================
+
+FL 80 - REMARKS:
+        Patient presented to ER with 3cm laceration to right palm sustained
+        while cutting vegetables at work. Wound cleaned, irrigated, and
+        closed with 5 simple sutures. Tetanus updated. Patient discharged
+        with wound care instructions and follow-up with PCP in 10-14 days
+        for suture removal.
+
+===============================================================================
+                    TOTALS
+===============================================================================
+
+TOTAL CHARGES (FL 47):           $3,277.50
+TOTAL NON-COVERED (FL 48):       $0.00
+ESTIMATED PATIENT RESPONSIBILITY: $655.50 (20% coinsurance after $250 ER copay)
+
+===============================================================================
+                    FACILITY CERTIFICATION
+===============================================================================
+
+FL 56 - FACILITY NPI: 1456789012
+FL 57 - OTHER PROVIDER ID: TX-OP-0098765
+
+PREPARED BY: Emergency Department Billing
+DATE: 12/18/2024
+
+===============================================================================

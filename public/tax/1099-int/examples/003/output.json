@@ -1,0 +1,143 @@
+{
+  "document_type": "1099-int",
+  "tax_year": "2024",
+  "form_copy": "B",
+  "corrected": true,
+  "void": false,
+
+  "payer": {
+    "name": "CREDIT SUISSE (USA) INC.",
+    "address": {
+      "street": "ELEVEN MADISON AVENUE",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10010-3629"
+    },
+    "tin": "13-XXXX042",
+    "phone": "1-800-354-4123"
+  },
+
+  "recipient": {
+    "name": "SVETLANA PETROV",
+    "address": {
+      "street": "1847 OCEAN PARKWAY APT 12B",
+      "city": "BROOKLYN",
+      "state": "NY",
+      "zip": "11223"
+    },
+    "tin": "XXX-XX-3456",
+    "tin_type": "SSN",
+    "account_number": "INTL-7891234-USD"
+  },
+
+  "interest_amounts": {
+    "box_1_interest_income": "18456.78",
+    "box_2_early_withdrawal_penalty": "0.00",
+    "box_3_us_savings_treasury": "2340.00",
+    "box_4_federal_tax_withheld": "5536.93",
+    "box_5_investment_expenses": "125.00",
+    "box_6_foreign_tax_paid": "892.45",
+    "box_7_foreign_country": "Switzerland",
+    "box_8_tax_exempt_interest": "12780.00",
+    "box_9_private_activity_bond_interest": "8450.00",
+    "box_10_market_discount": "345.67",
+    "box_11_bond_premium": "0.00",
+    "box_12_bond_premium_treasury": "0.00",
+    "box_13_bond_premium_tax_exempt": "567.89",
+    "box_14_cusip_number": "123456AB7"
+  },
+
+  "fatca_info": {
+    "fatca_filing_required": true,
+    "account_reportable": true,
+    "maximum_value_2024": 285450.00,
+    "year_end_balance": 267890.00,
+    "fbar_may_apply": true,
+    "form_8938_may_apply": true
+  },
+
+  "backup_withholding": {
+    "applied": true,
+    "rate": "30%",
+    "amount": 5536.93,
+    "reason": "Missing W-9 certification - correct TIN not furnished",
+    "resolution": "Submit certified Form W-9 to stop backup withholding"
+  },
+
+  "foreign_account_details": {
+    "country": "Switzerland",
+    "account_type": "Swiss Franc Account",
+    "foreign_tax_withheld_local": "CHF 1,000",
+    "foreign_tax_withheld_usd": 892.45,
+    "exchange_rate": "0.8923 CHF/USD",
+    "converted_interest": 7660.00
+  },
+
+  "tax_exempt_details": {
+    "total_tax_exempt": 12780.00,
+    "california_go_bonds": 4330.00,
+    "ny_state_bonds": 3450.00,
+    "private_activity_bonds": 5000.00,
+    "amt_preference_amount": 8450.00
+  },
+
+  "private_activity_bonds": {
+    "total_interest": 8450.00,
+    "subject_to_amt": true,
+    "cusip_numbers": ["123456AB7", "234567CD8", "345678EF9"],
+    "issuers": "Various Airport/Housing Authorities"
+  },
+
+  "state_info": [
+    {
+      "state": "NY",
+      "state_id": "13-2640042",
+      "state_tax_withheld": "1845.68",
+      "ny_exempt_interest": 3450.00,
+      "ny_taxable_interest": 9330.00
+    }
+  ],
+
+  "account_breakdown": [
+    {
+      "account": "US Dollar Savings Account (INTL-7891234-USD)",
+      "interest_type": "Taxable",
+      "amount": 8456.78,
+      "fatca_reportable": true
+    },
+    {
+      "account": "Municipal Bond Portfolio",
+      "interest_type": "Tax-Exempt",
+      "amount": 12780.00,
+      "amt_portion": 5000.00
+    },
+    {
+      "account": "Private Activity Bond Holdings",
+      "interest_type": "Tax-Exempt (AMT Preference)",
+      "amount": 8450.00,
+      "subject_to_amt": true
+    },
+    {
+      "account": "Treasury Securities",
+      "interest_type": "Taxable (State Exempt)",
+      "amount": 2340.00,
+      "state_exempt": true
+    },
+    {
+      "account": "Swiss Franc Account",
+      "interest_type": "Taxable (Foreign)",
+      "amount": 7660.00,
+      "foreign_tax_credit_available": true
+    }
+  ],
+
+  "validation": {
+    "payer_tin_valid": true,
+    "recipient_tin_valid": true,
+    "amounts_present": true,
+    "year_valid": true,
+    "fatca_reported": true,
+    "backup_withholding_documented": true,
+    "amt_interest_identified": true
+  }
+}

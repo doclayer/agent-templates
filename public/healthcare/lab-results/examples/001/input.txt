@@ -1,0 +1,144 @@
+METROPOLITAN CLINICAL LABORATORY
+1234 Medical Center Drive, Suite 500
+Chicago, IL 60601
+Phone: (312) 555-0100  Fax: (312) 555-0101
+CLIA: 14D0987654  NPI: 1234567890
+Medical Director: Robert Chen, MD, PhD
+
+===============================================================================
+                        LABORATORY REPORT
+===============================================================================
+
+PATIENT INFORMATION
+-------------------
+Name: DOE, JANE MARIE
+DOB: 03/15/1975
+Gender: Female
+MRN: MRN-445566
+Account #: ACC-2024-78901
+
+ORDERING PROVIDER
+-----------------
+Dr. Sarah Williams, MD
+Internal Medicine Associates
+NPI: 0987654321
+Order Date: 01/10/2024
+Order #: ORD-20240110-5544
+
+SPECIMEN INFORMATION
+--------------------
+Specimen Type: Blood (Venous)
+Collection Date: 01/10/2024
+Collection Time: 08:15
+Received Date: 01/10/2024
+Received Time: 09:30
+Fasting: Yes
+Specimen ID: SP-2024-112233
+
+===============================================================================
+                    COMPREHENSIVE METABOLIC PANEL (CMP)
+===============================================================================
+Report Date: 01/10/2024  Time: 14:22  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+Glucose, Fasting        95          mg/dL       70-100
+BUN                     18          mg/dL       7-20
+Creatinine              0.9         mg/dL       0.6-1.1
+eGFR (calculated)       85          mL/min      >60
+BUN/Creatinine Ratio    20.0                    10-20
+Sodium                  142         mEq/L       136-145
+Potassium               4.2         mEq/L       3.5-5.0
+Chloride                103         mEq/L       98-106
+CO2 (Bicarbonate)       25          mEq/L       23-29
+Anion Gap               14          mEq/L       8-16
+Calcium                 9.4         mg/dL       8.5-10.5
+Total Protein           7.1         g/dL        6.0-8.3
+Albumin                 4.2         g/dL        3.5-5.0
+Globulin                2.9         g/dL        2.0-3.5
+A/G Ratio               1.4                     1.1-2.5
+Bilirubin, Total        0.8         mg/dL       0.1-1.2
+Alkaline Phosphatase    72          U/L         44-147
+AST (SGOT)              24          U/L         10-40
+ALT (SGPT)              28          U/L         7-56
+
+===============================================================================
+                         LIPID PANEL
+===============================================================================
+Report Date: 01/10/2024  Time: 14:22  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+Total Cholesterol       218         mg/dL       <200                H
+Triglycerides           165         mg/dL       <150                H
+HDL Cholesterol         52          mg/dL       >50
+LDL Cholesterol (calc)  133         mg/dL       <100                H
+VLDL Cholesterol        33          mg/dL       5-40
+Total Chol/HDL Ratio    4.2                     <5.0
+
+INTERPRETATION:
+Lipid panel shows borderline high total cholesterol with elevated LDL and
+triglycerides. HDL is at lower end of normal range. Cardiovascular risk
+assessment and lifestyle modifications recommended. Consider repeat testing
+in 3 months.
+
+===============================================================================
+                        COMPLETE BLOOD COUNT (CBC)
+===============================================================================
+Report Date: 01/10/2024  Time: 13:45  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+WBC                     7.2         x10^3/uL    4.5-11.0
+RBC                     4.45        x10^6/uL    4.0-5.0
+Hemoglobin              13.2        g/dL        12.0-16.0
+Hematocrit              39.5        %           36.0-48.0
+MCV                     88.8        fL          80-100
+MCH                     29.7        pg          27-33
+MCHC                    33.4        g/dL        32-36
+RDW                     13.2        %           11.5-14.5
+Platelets               245         x10^3/uL    150-400
+MPV                     9.8         fL          7.5-11.5
+
+Differential:
+Neutrophils             58          %           40-70
+Lymphocytes             32          %           20-40
+Monocytes               7           %           2-8
+Eosinophils             2           %           1-4
+Basophils               1           %           0-2
+
+Absolute Counts:
+Abs Neutrophils         4.18        x10^3/uL    1.8-7.7
+Abs Lymphocytes         2.30        x10^3/uL    1.0-4.8
+Abs Monocytes           0.50        x10^3/uL    0.2-0.8
+Abs Eosinophils         0.14        x10^3/uL    0.0-0.4
+Abs Basophils           0.07        x10^3/uL    0.0-0.1
+
+===============================================================================
+                         THYROID PANEL
+===============================================================================
+Report Date: 01/10/2024  Time: 14:22  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+TSH                     2.35        mIU/L       0.40-4.50
+Free T4                 1.1         ng/dL       0.8-1.8
+Free T3                 2.8         pg/mL       2.3-4.2
+
+===============================================================================
+
+OVERALL INTERPRETATION:
+Comprehensive metabolic panel within normal limits indicating normal kidney
+and liver function. Lipid panel indicates hyperlipidemia requiring attention.
+CBC shows no abnormalities. Thyroid function is normal.
+
+CLINICAL COMMENTS:
+- Patient fasting status confirmed at time of collection
+- Recommend dietary consultation for lipid management
+- Follow-up lipid panel in 3 months recommended
+
+Report electronically signed by:
+James Morrison, MD - Laboratory Director
+01/10/2024 15:30
+
+--- END OF REPORT ---

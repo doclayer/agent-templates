@@ -1,0 +1,33 @@
+{
+  "document_type": "us_drivers_license",
+  "license_number": "123456789",
+  "state": "NY",
+  "state_full": "New York",
+  "full_name": "MIGUEL ANTONIO RODRIGUEZ JR",
+  "last_name": "RODRIGUEZ",
+  "first_name": "MIGUEL",
+  "middle_name": "ANTONIO",
+  "suffix": "JR",
+  "date_of_birth": "1978-12-03",
+  "sex": "M",
+  "height": "5-11",
+  "weight": "180",
+  "eye_color": "BRN",
+  "hair_color": "",
+  "address": {
+    "street": "789 BROADWAY",
+    "city": "NEW YORK",
+    "state": "NY",
+    "zip": "10003"
+  },
+  "issue_date": "2018-12-03",
+  "expiry_date": "2026-12-03",
+  "license_class": "D",
+  "restrictions": "NONE",
+  "endorsements": "M",
+  "real_id_compliant": false,
+  "organ_donor": true,
+  "veteran": true,
+  "document_discriminator": "123456789012345",
+  "document_status": "expiring_soon"
+}

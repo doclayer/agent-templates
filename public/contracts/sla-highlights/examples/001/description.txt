@@ -1,0 +1,1 @@
+Executive summary of cloud service SLA extracting key performance targets, uptime guarantees, and support response times. Highlights critical metrics and service credit calculation methodology.

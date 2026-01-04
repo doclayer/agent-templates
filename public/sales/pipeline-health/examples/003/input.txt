@@ -1,0 +1,105 @@
+PIPELINE HEALTH REPORT - ANOMALY DETECTED
+
+Period: Q1 2025
+Report Date: March 15, 2025
+Scope: EMEA Sales Team
+
+WARNING: Data quality issues detected during analysis
+
+=== PIPELINE OVERVIEW ===
+
+Q1 Quota: $12.0M
+Total Open Pipeline: $4.8M
+Coverage Ratio: 0.4x
+
+ALERT: Coverage ratio critically below target (3x minimum)
+
+=== DATA ANOMALIES ===
+
+Issue #1: Negative deal values
+- 3 deals have negative amounts in CRM (-$50K, -$120K, -$85K)
+- Likely data entry errors or cancellations not properly recorded
+
+Issue #2: Future close dates in the past
+- 8 deals have "Expected Close Date" in 2024 but still marked "Open"
+- Oldest: Expected close July 2024 (8 months overdue for update)
+
+Issue #3: Orphaned opportunities
+- 12 deals assigned to reps who have left the company
+- Combined value: $2.1M
+- No current owner assigned
+
+Issue #4: Duplicate entries
+- 4 apparent duplicate deals (same customer, similar amount)
+- May be inflating pipeline by ~$800K
+
+Issue #5: Stage regression
+- 5 deals moved backward in stage (Negotiation -> Discovery)
+- No notes explaining regression
+
+Issue #6: Zero-value deals
+- 7 deals have $0 amount
+- Taking up pipeline slots but providing no value data
+
+Issue #7: Stale records
+- 45 deals with no activity in 90+ days
+- 23 deals with no activity in 180+ days
+
+=== ATTEMPTED METRICS (UNRELIABLE) ===
+
+Win Rate: Cannot calculate - historical data incomplete
+Average Deal Size: $65K (excluding anomalies) or $42K (including)
+Sales Cycle: 180+ days average (skewed by stale deals)
+Pipeline by Stage: Distribution appears inverted (more in early stages)
+
+Stage Distribution (raw data):
+- Lead: $2.1M (44%)
+- Discovery: $1.4M (29%)
+- Proposal: $0.8M (17%)
+- Negotiation: $0.4M (8%)
+- Contract: $0.1M (2%)
+
+=== PARTIAL METRICS (HIGHER CONFIDENCE) ===
+
+Deals closed this quarter: 8
+- Won: 3 deals, $380K
+- Lost: 5 deals, $720K
+Win Rate (Q1 only): 37.5% by count, 34.5% by value
+
+New deals created Q1: 15 ($1.2M)
+vs Q4 2024: -40% (was 25 deals, $2.0M)
+
+=== SYSTEMATIC ISSUES IDENTIFIED ===
+
+1. CRM Hygiene: Poor data entry practices
+2. Process Gap: No regular pipeline reviews/cleanups
+3. Rep Turnover: Territory gaps from departures
+4. Forecasting: Cannot reliably forecast with this data
+5. Reporting: All historical reports may be inaccurate
+
+=== WHAT WE CAN'T DETERMINE ===
+
+- True pipeline value (data quality too poor)
+- Accurate stage distribution (stale deals skew)
+- Real win rate trend (incomplete history)
+- Reliable forecast (insufficient clean data)
+- Rep performance comparison (territory assignments unclear)
+
+=== RECOMMENDATIONS ===
+
+CRITICAL (Before any reporting):
+1. Immediate pipeline scrub to fix anomalies
+2. Reassign orphaned deals
+3. Remove/archive deals with no activity >180 days
+4. Resolve duplicate entries
+5. Correct negative and zero values
+
+AFTER DATA CLEANUP:
+6. Re-run all Q1 metrics
+7. Implement mandatory CRM hygiene standards
+8. Weekly pipeline review cadence
+9. Automated data validation rules
+
+Report Generated: March 15, 2025
+Confidence Level: LOW
+Report Status: FOR INTERNAL USE ONLY - DO NOT SHARE WITH LEADERSHIP UNTIL CLEANED

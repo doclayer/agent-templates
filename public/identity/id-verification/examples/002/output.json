@@ -1,0 +1,117 @@
+{
+  "verification_result": "REVIEW",
+  "confidence_score": 0.72,
+  "risk_level": "HIGH",
+  "document_classification": {
+    "document_type": "passport",
+    "issuing_country": "FR",
+    "issuing_country_name": "France",
+    "document_subtype": "ordinary",
+    "format_version": "EU standard biometric passport"
+  },
+  "extracted_data": {
+    "document_number": "15FR98765",
+    "full_name": "JEAN PIERRE MARTIN",
+    "surname": "MARTIN",
+    "given_names": "JEAN PIERRE",
+    "date_of_birth": "1975-09-22",
+    "sex": "M",
+    "nationality": "FRANCAISE",
+    "expiry_date": "2025-01-09",
+    "issue_date": "2020-01-10",
+    "place_of_birth": "PARIS",
+    "address": "",
+    "mrz_data": "P<FRAMARTIN<<JEAN<PIERRE<<<<<<<<<<<<<<<<<<<<15FR987659FRA7509224M2501099<<<<<<<<<<<<<<06"
+  },
+  "consistency_checks": {
+    "mrz_visual_match": true,
+    "mrz_checksum_valid": true,
+    "dates_logical": true,
+    "name_format_valid": true,
+    "document_number_format": true,
+    "details": [
+      "MRZ name matches visual zone",
+      "Check digits valid",
+      "DOB consistent between zones",
+      "Document number format valid for France"
+    ]
+  },
+  "fraud_indicators": {
+    "tampering_detected": false,
+    "font_inconsistencies": true,
+    "photo_manipulation": false,
+    "security_features_present": true,
+    "unusual_wear_pattern": false,
+    "mrz_alterations": false,
+    "indicators_found": [
+      "Font weight inconsistency detected in name field",
+      "Photo alignment slightly off from standard position",
+      "Biometric chip symbol appears faded"
+    ],
+    "fraud_score": 0.45
+  },
+  "security_features": {
+    "hologram_visible": "unknown",
+    "uv_features": "unknown",
+    "microprinting": "unknown",
+    "biometric_chip_symbol": true,
+    "watermark": "unknown",
+    "security_thread": "unknown",
+    "features_expected": ["hologram", "biometric_chip", "microprinting", "uv_features"],
+    "features_verified": ["biometric_chip"]
+  },
+  "compliance_assessment": {
+    "kyc_acceptable": false,
+    "document_expired": true,
+    "document_expiring_soon": false,
+    "age_verified": true,
+    "minimum_age_check": {
+      "required_age": 18,
+      "actual_age": 50,
+      "passes": true
+    },
+    "pep_screening_recommended": false,
+    "sanctions_screening_recommended": false,
+    "additional_verification_needed": [
+      "Physical document inspection recommended",
+      "Request higher quality image or original document",
+      "Verify document against issuing authority records"
+    ]
+  },
+  "issues": [
+    {
+      "severity": "HIGH",
+      "category": "FRAUD",
+      "description": "Font weight inconsistency detected between name field and other text",
+      "field_affected": "given_names",
+      "recommendation": "Manual inspection of physical document required"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "DATA_QUALITY",
+      "description": "Photo alignment appears slightly off from standard position",
+      "field_affected": "photo",
+      "recommendation": "Request clearer image or physical document"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "EXPIRY",
+      "description": "Document has expired",
+      "field_affected": "expiry_date",
+      "recommendation": "Request valid, non-expired document"
+    },
+    {
+      "severity": "LOW",
+      "category": "DATA_QUALITY",
+      "description": "Biometric chip symbol appears faded or unclear",
+      "field_affected": "biometric_chip",
+      "recommendation": "Verify chip functionality if physical document available"
+    }
+  ],
+  "audit_trail": {
+    "verification_timestamp": "2026-01-02T14:45:00Z",
+    "model_used": "claude-sonnet-4",
+    "extraction_confidence": 0.72,
+    "verification_version": "1.0.0"
+  }
+}

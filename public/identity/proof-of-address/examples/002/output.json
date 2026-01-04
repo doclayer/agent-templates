@@ -1,0 +1,48 @@
+{
+  "document_type": "bank_statement",
+  "document_subtype": "savings_account_statement",
+  "proof_tier": "TIER_1",
+  "issuer": {
+    "name": "HSBC UK Bank plc",
+    "type": "bank",
+    "country": "GB",
+    "contact": "03457 404 404"
+  },
+  "addressee": {
+    "full_name": "Mrs Sarah Elizabeth Thompson",
+    "title": "Mrs",
+    "first_name": "Sarah",
+    "last_name": "Thompson",
+    "account_number": "****8934"
+  },
+  "address": {
+    "full_address": "Flat 12, Kensington Court, 48 Holland Road, London, W14 8BA, United Kingdom",
+    "address_line_1": "Flat 12, Kensington Court",
+    "address_line_2": "48 Holland Road",
+    "city": "London",
+    "state_province": "",
+    "postal_code": "W14 8BA",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "document_date": "2025-11-02",
+  "statement_period": {
+    "start_date": "2025-10-01",
+    "end_date": "2025-10-31"
+  },
+  "amount": {
+    "total": "14225.23",
+    "currency": "GBP"
+  },
+  "validity_assessment": {
+    "is_valid_poa": true,
+    "document_age_days": 61,
+    "within_90_days": true,
+    "within_6_months": true,
+    "address_complete": true,
+    "name_present": true,
+    "date_present": true,
+    "issues": []
+  },
+  "confidence_score": 0.97
+}

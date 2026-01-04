@@ -1,0 +1,1 @@
+Example demonstrating extraction of mortgage interest and property tax information from Form 1098. Captures borrower details, property address, and interest paid for itemized deduction calculations.

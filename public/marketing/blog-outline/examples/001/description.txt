@@ -1,0 +1,1 @@
+Blog outline for technical article on Kubernetes microservices targeting backend developers and DevOps engineers. Includes target audience analysis, content requirements, SEO keywords, and multiple call-to-action options.

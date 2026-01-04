@@ -1,0 +1,126 @@
+{
+  "organization": "NovaTech Solutions GmbH",
+  "assessment_date": "2024-03-28",
+  "iso_standard_version": "ISO 27001:2022",
+  "assessor_name": "Michael Weber, Information Security Manager",
+  "assessor_organization": null,
+  "scope": "Cloud-based SaaS platform and supporting infrastructure including AWS EU (Frankfurt) region infrastructure, development and operations teams (45 employees), and customer data processing activities",
+  "controls_total": 79,
+  "controls_implemented": 76,
+  "controls_partially_implemented": 2,
+  "controls_not_implemented": 1,
+  "controls_not_applicable": 14,
+  "compliance_score": 0.975,
+  "category_scores": {
+    "organizational": 0.97,
+    "people": 1.0,
+    "physical": null,
+    "technological": 0.97
+  },
+  "missing_controls": [
+    {
+      "control_id": "A.5.24",
+      "control_name": "Information security incident management planning",
+      "category": "Organizational",
+      "priority": "MEDIUM",
+      "evidence_required": ["Approved incident management plan document"],
+      "remediation_effort": "LOW"
+    }
+  ],
+  "implemented_controls": [
+    {
+      "control_id": "A.5.1",
+      "control_name": "Policies for information security",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Information Security Policy v3.2"],
+      "last_reviewed": "2024-01-15"
+    },
+    {
+      "control_id": "A.5.7",
+      "control_name": "Threat intelligence",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Recorded Future subscription", "AlienVault OTX integration", "SIEM integration documentation"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.5.23",
+      "control_name": "Information security for use of cloud services",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["AWS Security assessment", "Shared responsibility matrix", "Cloud Security Policy v2.0"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.5.27",
+      "control_name": "Learning from information security incidents",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.85,
+      "evidence_available": ["Incident post-mortem process"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.6.3",
+      "control_name": "Information security awareness, education and training",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Annual security training records", "100% completion rate", "Phishing simulation results", "Developer specialized training"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.8",
+      "control_name": "Management of technical vulnerabilities",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["Qualys vulnerability scanning (weekly)", "Patch management procedure", "SLA compliance reports"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.12",
+      "control_name": "Data leakage prevention",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["AWS Macie deployment", "CrowdStrike endpoint DLP", "Microsoft 365 email DLP"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.16",
+      "control_name": "Monitoring activities",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["AWS CloudWatch", "CrowdStrike Falcon", "Splunk SIEM deployment", "24/7 managed SOC"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.25",
+      "control_name": "Secure development life cycle",
+      "status": "IMPLEMENTED",
+      "implementation_percentage": 1.0,
+      "evidence_available": ["SDLC Policy v2.1", "CI/CD security gates", "Threat modeling templates", "Security champions program"],
+      "last_reviewed": null
+    },
+    {
+      "control_id": "A.8.28",
+      "control_name": "Secure coding",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "implementation_percentage": 0.90,
+      "evidence_available": ["Secure coding guidelines", "Developer training records"],
+      "last_reviewed": null
+    }
+  ],
+  "critical_gaps": [],
+  "risk_level": "LOW",
+  "certification_readiness": "READY",
+  "remediation_timeline": "30 days",
+  "next_review_date": "2024-05-01",
+  "recommendations": [
+    "Create incident knowledge base in Confluence for lessons learned (A.5.27)",
+    "Complete SonarQube integration for legacy repository (A.8.28)",
+    "Finalize and obtain management approval for incident management plan (A.5.24)",
+    "Consider expanding threat intelligence to include industry-specific feeds",
+    "Document succession planning for key security roles",
+    "Evaluate automation opportunities for access review process"
+  ],
+  "document_type": "iso_gap_analysis"
+}

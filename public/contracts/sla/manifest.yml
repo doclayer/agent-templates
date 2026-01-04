@@ -1,0 +1,287 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.sla
+  displayName: Service Level Agreement Extractor
+  version: 1.0.0
+  description: 'Extract service level commitments from SLAs and service level exhibits. Captures metrics, targets, measurement methods, credits, and escalation procedures.'
+  tags:
+  - contracts
+  - sla
+  - service-levels
+  - metrics
+  - uptime
+  - performance
+  - credits
+  category: contracts
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract Service Level Agreement (SLA) terms and metrics.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SLA OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    An SLA defines:
+    - Service level targets and metrics
+    - Measurement methodology
+    - Remedies for failure (credits, termination rights)
+    - Exclusions and exceptions
+    - Reporting and review processes
+
+    Common SLA Types:
+    - Availability SLA (uptime guarantees)
+    - Performance SLA (response times, throughput)
+    - Support SLA (response/resolution times)
+    - Operational SLA (maintenance windows, backups)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "sla",
+      "sla_title": "SLA document title",
+      "effective_date": "YYYY-MM-DD",
+      "version": "SLA version number",
+      "related_agreement": "Reference to MSA or main agreement",
+
+      "service_description": {
+        "services_covered": ["List of services covered by SLA"],
+        "services_excluded": ["Services not covered"],
+        "environments": ["Production/Staging/Development"]
+      },
+
+      "availability_sla": {
+        "target_uptime": "99.9%/99.95%/99.99%",
+        "measurement_period": "Monthly/Quarterly/Annual",
+        "calculation_method": "How uptime is calculated",
+        "downtime_definition": "What constitutes downtime",
+        "planned_maintenance": {
+          "excluded": true/false,
+          "notification_hours": "Hours advance notice",
+          "maintenance_window": "When maintenance occurs",
+          "maximum_per_month": "Maximum planned downtime"
+        },
+        "availability_tiers": [
+          {
+            "tier": "Tier name",
+            "target": "Uptime target",
+            "services": ["Services in this tier"]
+          }
+        ]
+      },
+
+      "performance_sla": [
+        {
+          "metric_name": "Metric name",
+          "description": "What is being measured",
+          "target": "Target value",
+          "threshold": "Minimum acceptable",
+          "unit": "ms/seconds/percentage/etc.",
+          "measurement_method": "How measured",
+          "measurement_frequency": "How often measured"
+        }
+      ],
+
+      "support_sla": {
+        "support_hours": "24x7/Business hours/etc.",
+        "support_channels": ["Phone", "Email", "Portal", "Chat"],
+        "severity_levels": [
+          {
+            "level": "P1/Critical/Severity 1",
+            "definition": "Definition of this severity",
+            "response_time": "Time to first response",
+            "update_frequency": "Frequency of updates",
+            "resolution_target": "Target resolution time",
+            "escalation_trigger": "When to escalate"
+          }
+        ],
+        "escalation_path": [
+          {
+            "level": "Level 1/2/3",
+            "contact": "Contact or team",
+            "timeframe": "When escalation occurs"
+          }
+        ]
+      },
+
+      "service_credits": {
+        "credits_available": true/false,
+        "credit_calculation": {
+          "method": "Percentage of monthly fees/Fixed amount",
+          "tiers": [
+            {
+              "availability_range": "99.9% - 99.5%",
+              "credit_percentage": "10%"
+            },
+            {
+              "availability_range": "99.5% - 99.0%",
+              "credit_percentage": "25%"
+            },
+            {
+              "availability_range": "Below 99.0%",
+              "credit_percentage": "50%"
+            }
+          ]
+        },
+        "credit_cap": {
+          "per_month": "Maximum monthly credit",
+          "percentage_of_fees": "Percentage cap"
+        },
+        "credit_request_process": {
+          "request_required": true/false,
+          "request_deadline_days": "Days to submit request",
+          "documentation_required": "Required documentation"
+        },
+        "credit_application": "Future invoice credit/Refund",
+        "exclusive_remedy": true/false
+      },
+
+      "termination_rights": {
+        "chronic_failure_termination": true/false,
+        "chronic_failure_definition": "Definition (e.g., 3 consecutive months)",
+        "termination_notice": "Notice period for SLA-based termination",
+        "additional_remedies": "Other remedies beyond credits"
+      },
+
+      "exclusions": {
+        "sla_exclusions": [
+          "Scheduled maintenance",
+          "Customer-caused issues",
+          "Force majeure",
+          "Third-party failures",
+          "Beta services"
+        ],
+        "customer_responsibilities": ["Customer dependencies for SLA"],
+        "dependencies": ["External dependencies that may affect SLA"]
+      },
+
+      "measurement_reporting": {
+        "measurement_tools": "Tools used for measurement",
+        "data_source": "Source of measurement data",
+        "customer_visibility": "Customer access to data",
+        "reporting_frequency": "How often reports provided",
+        "report_contents": ["What reports include"],
+        "dispute_process": "How measurement disputes are handled"
+      },
+
+      "review_governance": {
+        "review_frequency": "Quarterly/Annual review",
+        "review_participants": "Who participates in reviews",
+        "sla_modification": "How SLA can be modified",
+        "continuous_improvement": "Improvement commitments"
+      },
+
+      "definitions": [
+        {
+          "term": "Defined term",
+          "definition": "Definition text"
+        }
+      ],
+
+      "operational_commitments": {
+        "backup_frequency": "Backup schedule",
+        "backup_retention": "Backup retention period",
+        "disaster_recovery": {
+          "rto": "Recovery Time Objective",
+          "rpo": "Recovery Point Objective",
+          "dr_testing": "DR testing frequency"
+        },
+        "security_requirements": ["Security-related SLAs"],
+        "compliance_requirements": ["Compliance-related SLAs"]
+      },
+
+      "validation": {
+        "metrics_defined": true/false,
+        "targets_specified": true/false,
+        "credits_structure_clear": true/false,
+        "measurement_method_defined": true/false,
+        "exclusions_documented": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON AVAILABILITY TARGETS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    99.9% ("Three Nines")   = 8.76 hours downtime/year
+    99.95%                  = 4.38 hours downtime/year
+    99.99% ("Four Nines")   = 52.56 minutes downtime/year
+    99.999% ("Five Nines")  = 5.26 minutes downtime/year
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TYPICAL SEVERITY LEVELS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    P1/Critical: Complete service outage, no workaround
+    - Response: 15-30 minutes
+    - Resolution target: 4 hours
+
+    P2/High: Major impact, limited workaround
+    - Response: 1-2 hours
+    - Resolution target: 8 hours
+
+    P3/Medium: Moderate impact, workaround available
+    - Response: 4-8 hours
+    - Resolution target: 2-5 business days
+
+    P4/Low: Minor issue, no significant impact
+    - Response: 1 business day
+    - Resolution target: Next release
+
+  tools:
+  - name: langextract_tool
+    description: Extract SLA terms and metrics
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - contract_extraction
+  - sla_analysis
+  - metric_extraction
+  - credit_calculation
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4500
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 70000
+    timeout_seconds: 360
+    max_cost_per_run_usd: 5.00
+
+  integration:
+    a2a_enabled: true

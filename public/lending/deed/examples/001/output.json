@@ -1,0 +1,85 @@
+{
+  "document_type": "deed",
+  "deed_type": "warranty",
+  "recording_info": {
+    "recording_date": "2024-10-29",
+    "document_number": "2024-0987654",
+    "book": "2024",
+    "page": "54321",
+    "county": "Maricopa",
+    "state": "AZ",
+    "recorder_office": "Maricopa County Recorder"
+  },
+  "execution_info": {
+    "execution_date": "2024-10-28",
+    "acknowledgment_date": "2024-10-28",
+    "notary_name": "Jennifer Adams",
+    "notary_county": "Maricopa",
+    "notary_state": "AZ",
+    "notary_commission_expiration": "2027-03-15"
+  },
+  "grantor": {
+    "names": ["ROBERT ALAN WILLIAMS", "NANCY LEE WILLIAMS"],
+    "type": "married_couple",
+    "marital_status": "married",
+    "address": "789 Seller Avenue, Scottsdale, AZ 85255",
+    "capacity": "husband and wife"
+  },
+  "grantee": {
+    "names": ["JAMES MICHAEL PARKER", "SARAH JANE PARKER"],
+    "type": "married_couple",
+    "vesting": "Joint Tenants with Right of Survivorship",
+    "address": "456 Current Street, Phoenix, AZ 85004"
+  },
+  "property": {
+    "property_address": {
+      "street": "1234 Desert Rose Lane",
+      "city": "Scottsdale",
+      "county": "Maricopa",
+      "state": "AZ",
+      "zip": "85255"
+    },
+    "legal_description": "Lot 47, of DESERT ROSE ESTATES PHASE II, according to the plat of record in the office of the County Recorder of Maricopa County, Arizona, recorded in Book 892 of Maps, Page 45.",
+    "legal_description_type": "lot_block",
+    "parcel_number": "123-45-678-A",
+    "subdivision": "Desert Rose Estates Phase II",
+    "lot": "47"
+  },
+  "consideration": {
+    "amount": "575000.00",
+    "type": "cash",
+    "transfer_tax": "632.50"
+  },
+  "covenants_warranties": {
+    "covenant_of_seisin": true,
+    "covenant_of_right_to_convey": true,
+    "covenant_against_encumbrances": true,
+    "covenant_of_quiet_enjoyment": true,
+    "covenant_of_warranty": true,
+    "covenant_of_further_assurance": true
+  },
+  "encumbrances_exceptions": {
+    "subject_to": [
+      "Real property taxes and assessments for the year 2024 and subsequent years, not yet due and payable",
+      "Easements, restrictions, reservations, covenants, conditions and rights of way of record"
+    ],
+    "easements": [],
+    "restrictions": [
+      "CC&Rs for Desert Rose Estates as recorded in Docket 4521, Page 789"
+    ]
+  },
+  "signatures": {
+    "grantor_signed": true,
+    "notarized": true
+  },
+  "title_references": {
+    "prior_deed_reference": "Book 892 of Maps, Page 45"
+  },
+  "validation": {
+    "legally_sufficient": true,
+    "properly_executed": true,
+    "property_identified": true,
+    "recorded": true,
+    "notarization_complete": true
+  }
+}

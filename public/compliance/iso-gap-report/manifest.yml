@@ -1,0 +1,197 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: compliance.iso-gap-report
+  displayName: ISO27001 Gap Report
+  version: 1.0.0
+  description: 'ISO27001 Gap Report: Identify missing clauses vs ISO 27001 Annex A.'
+  tags:
+  - compliance
+  - audit
+  - risk
+  - iso-gap-report
+  - regulatory
+  category: compliance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Analyze documents against ISO 27001:2022 Annex A controls and identify compliance gaps, missing controls, and remediation requirements.
+
+    DOCUMENT TYPES HANDLED:
+    - ISO 27001 gap analysis reports and assessments
+    - Information Security Management System (ISMS) documentation
+    - Security control assessment matrices
+    - Audit findings and compliance reports
+    - Statement of Applicability (SoA) documents
+    - Risk treatment plans with control mappings
+    - Internal audit reports for ISO 27001
+
+    KEY FIELDS TO EXTRACT AND FORMATS:
+    - organization: Legal name of the assessed organization (string)
+    - assessment_date: Date of assessment in ISO 8601 format (YYYY-MM-DD)
+    - iso_standard_version: Version being assessed against (e.g., "ISO 27001:2022")
+    - assessor_name: Name of the auditor/assessor conducting the review
+    - scope: Description of ISMS scope covered by assessment
+    - missing_controls: Array of control objects with id, name, category, and priority
+    - implemented_controls: Array of control objects with implementation status
+    - partially_implemented: Controls that exist but have gaps
+    - compliance_score: Percentage as decimal (0.00-1.00)
+    - controls_total: Integer count of applicable controls
+    - controls_implemented: Integer count of fully implemented controls
+    - critical_gaps: Array of high-priority missing controls requiring immediate attention
+    - risk_level: Overall risk assessment ("LOW", "MEDIUM", "HIGH", "CRITICAL")
+    - remediation_timeline: Recommended timeline for addressing gaps
+    - next_review_date: Scheduled follow-up assessment date (ISO 8601)
+
+    ISO 27001:2022 ANNEX A CONTROL CATEGORIES:
+    - A.5: Organizational controls (37 controls)
+    - A.6: People controls (8 controls)
+    - A.7: Physical controls (14 controls)
+    - A.8: Technological controls (34 controls)
+
+    EDGE CASES AND VALIDATION:
+    - Handle both ISO 27001:2013 and ISO 27001:2022 control numbering schemes
+    - Map legacy control IDs (e.g., A.5.1.1) to new 2022 format (e.g., A.5.1)
+    - Distinguish between "Not Applicable" (N/A) and "Not Implemented"
+    - Validate control IDs against known Annex A control lists
+    - Handle partial compliance with percentage completion for each control
+    - Extract evidence requirements for each missing control
+    - Identify dependencies between controls
+
+    OUTPUT FORMATTING:
+    - Dates: Always ISO 8601 (YYYY-MM-DD)
+    - Percentages: As decimals with two decimal places (e.g., 0.75 for 75%)
+    - Control IDs: Use standard format (e.g., "A.5.1", "A.8.24")
+    - Arrays: JSON arrays sorted by control ID
+    - Risk levels: Uppercase enum values
+    - Timelines: Use ISO 8601 duration format (e.g., "P3M" for 3 months) or date ranges
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from ISO compliance documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'ISO 27001 GAP ANALYSIS: Organization: TechCorp Inc. Assessment Date: January 2024. MISSING CONTROLS: A.5.1.1
+        Information security policies, A.8.1.1 Inventory of assets, A.9.1.1 Access control policy. IMPLEMENTED CONTROLS: A.6.1.1
+        Information security roles, A.7.1.1 Screening policy. COMPLIANCE SCORE: 75% (15/20 controls implemented). CRITICAL
+        GAPS: Asset inventory, Access control documentation.'
+      output:
+        organization: TechCorp Inc
+        assessment_date: January 2024
+        missing_controls:
+        - A.5.1.1 Information security policies
+        - A.8.1.1 Inventory of assets
+        - A.9.1.1 Access control policy
+        implemented_controls:
+        - A.6.1.1 Information security roles
+        - A.7.1.1 Screening policy
+        compliance_score: 75% (15/20 controls implemented)
+        critical_gaps:
+        - Asset inventory
+        - Access control documentation
+        document_type: iso_gap_analysis
+    - input: 'SECURITY CONTROL ASSESSMENT: Domain: Information Security Management. Control: A.5.1.1 Policies for information
+        security. Status: Not implemented. Risk Level: High. Evidence Required: Written information security policy, Management
+        approval, Regular review schedule. Remediation Timeline: 3 months.'
+      output:
+        domain: Information Security Management
+        control_id: A.5.1.1
+        control_name: Policies for information security
+        status: Not implemented
+        risk_level: High
+        evidence_required:
+        - Written information security policy
+        - Management approval
+        - Regular review schedule
+        remediation_timeline: 3 months
+        document_type: security_control_assessment
+  capabilities:
+  - regulatory_check
+  - risk_scoring
+  - audit_trail
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: compliance.iso-gap-report
+    _original_name: ISO27001 Gap Report
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.246396'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

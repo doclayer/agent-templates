@@ -1,0 +1,14 @@
+{
+  "requirement_m1": "SOC 2 Type II",
+  "m1_status": "COMPLIANT",
+  "m1_evidence": "Audit report 2024-09-15",
+  "requirement_m2": "FERPA",
+  "m2_status": "COMPLIANT",
+  "requirement_p1": "Mobile Application",
+  "p1_status": "PARTIAL",
+  "p1_gap": "Android in development Q2 2025",
+  "requirement_t4": "RBAC",
+  "t4_status": "COMPLIANT",
+  "overall_compliance": "Mostly compliant, 1 partial",
+  "document_type": "rfp_compliance_matrix"
+}

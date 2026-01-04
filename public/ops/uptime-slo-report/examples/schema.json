@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Uptime SLO Report",
+  "description": "Uptime SLO Report: Compute SLO compliance from uptime CSV and produce report.",
+  "type": "object",
+  "properties": {
+    "service": {
+      "type": "string",
+      "description": "Service"
+    },
+    "slo_target": {
+      "type": "string",
+      "description": "Slo target"
+    },
+    "actual_uptime": {
+      "type": "string",
+      "description": "Actual uptime"
+    },
+    "slo_status": {
+      "type": "string",
+      "description": "Slo status"
+    },
+    "total_downtime": {
+      "type": "string",
+      "description": "Total "
+    },
+    "incident_count": {
+      "type": "string",
+      "description": "Incident count"
+    },
+    "error_budget_total": {
+      "type": "string",
+      "description": "Error budget total"
+    },
+    "error_budget_used": {
+      "type": "string",
+      "description": "Error budget used"
+    },
+    "error_budget_remaining": {
+      "type": "string",
+      "description": "Error budget remaining"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "quarterly_average": {
+      "type": "string",
+      "description": "Quarterly average"
+    },
+    "quarterly_status": {
+      "type": "string",
+      "description": "Quarterly status"
+    },
+    "months_met": {
+      "type": "string",
+      "description": "Months met"
+    },
+    "months_breached": {
+      "type": "string",
+      "description": "Months breached"
+    },
+    "breach_month": {
+      "type": "string",
+      "description": "Breach month"
+    },
+    "breach_downtime": {
+      "type": "string",
+      "description": "Breach downtime"
+    },
+    "breach_cause": {
+      "type": "string",
+      "description": "Breach cause"
+    },
+    "recommendations": {
+      "type": "string",
+      "description": "Recommendations"
+    }
+  },
+  "required": [
+    "document_type",
+    "service",
+    "slo_target"
+  ]
+}

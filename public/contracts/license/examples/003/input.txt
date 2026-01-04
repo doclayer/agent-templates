@@ -1,0 +1,308 @@
+PATENT AND TECHNOLOGY CROSS-LICENSE AGREEMENT
+
+This Patent and Technology Cross-License Agreement ("Agreement") is entered into as of September 1, 2025 (the "Effective Date"), by and between:
+
+BIOTECH INNOVATIONS AG, a Swiss corporation, with offices at Aeschenvorstadt 71, 4051 Basel, Switzerland ("BioTech")
+
+AND
+
+PHARMAGENIX CORPORATION, a Delaware corporation, with offices at 1200 Research Park Drive, Cambridge, MA 02139, USA ("PharmaGenix")
+
+AND
+
+MEDICAL DEVICES JAPAN K.K., a Japanese corporation (Kabushiki Kaisha), with offices at 2-3-1 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan ("MDJ")
+
+(each a "Party" and collectively the "Parties")
+
+RECITALS
+
+WHEREAS, BioTech is the owner of certain patents and proprietary technology relating to novel drug delivery systems;
+
+WHEREAS, PharmaGenix is the owner of certain patents and proprietary technology relating to pharmaceutical compound formulations;
+
+WHEREAS, MDJ is the owner of certain patents and proprietary technology relating to medical device manufacturing processes;
+
+WHEREAS, the Parties wish to grant to each other licenses under their respective intellectual property rights to enable the development, manufacture, and commercialization of combination products; and
+
+WHEREAS, this Agreement supersedes the Prior Agreements as defined herein and is intended to simplify and consolidate the Parties' licensing relationship.
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the Parties agree as follows:
+
+ARTICLE 1: DEFINITIONS
+
+1.1 "Affiliate" means any entity that controls, is controlled by, or is under common control with a Party.
+
+1.2 "Background IP" means all intellectual property owned or controlled by a Party as of the Effective Date, as listed in the applicable Schedule (Schedules A, B, and C for BioTech, PharmaGenix, and MDJ respectively).
+
+1.3 "Combination Product" means any product that incorporates technology licensed from two or more Parties under this Agreement.
+
+1.4 "Field" means the development, manufacture, and commercialization of:
+(a) Drug-device combination products for oncology treatment (primary field)
+(b) Drug-device combination products for autoimmune disorders (secondary field - subject to separate commercialization payments)
+[NOTE: Cardiovascular field excluded per settlement of Patent Dispute No. CV-2024-1847]
+
+1.5 "Foreground IP" means any intellectual property conceived or reduced to practice by one or more Parties in the performance of activities under this Agreement.
+
+1.6 "Licensed Patents" means:
+(a) BioTech Licensed Patents: The patents and patent applications listed in Schedule A (currently 47 patent families)
+(b) PharmaGenix Licensed Patents: The patents and patent applications listed in Schedule B (currently 32 patent families)
+(c) MDJ Licensed Patents: The patents and patent applications listed in Schedule C (currently 28 patent families, with 3 applications pending in Japan)
+
+1.7 "Net Sales" means [Definition to conform to PharmaGenix standard - see Exhibit 1]
+
+1.8 "Prior Agreements" means:
+(a) BioTech-PharmaGenix License Agreement dated March 15, 2019
+(b) BioTech-MDJ Collaboration Agreement dated July 1, 2020
+(c) PharmaGenix-MDJ Technology Transfer Agreement dated December 10, 2021
+(d) Amendment No. 1 to BioTech-PharmaGenix License Agreement dated September 30, 2022
+[All terminated and superseded as of the Effective Date]
+
+1.9 "Territory" means:
+(a) For BioTech and PharmaGenix: Worldwide
+(b) For MDJ: Japan, South Korea, Taiwan, Hong Kong, Singapore, and Australia (the "APAC Territory")
+[NOTE: MDJ's expansion to EU Territory requires separate approval and additional fees per Article 3.6]
+
+ARTICLE 2: LICENSE GRANTS
+
+2.1 BioTech License Grant
+
+BioTech hereby grants to:
+(a) PharmaGenix: A non-exclusive (exclusive in the oncology field), royalty-bearing, sublicensable (with consent) license under the BioTech Licensed Patents and BioTech Know-How to develop, make, have made, use, sell, offer for sale, and import Combination Products in the Territory within the Field.
+
+(b) MDJ: An exclusive license under the BioTech Licensed Patents and BioTech Know-How in the APAC Territory to develop, make, have made, use, sell, offer for sale, and import Combination Products within the Field. Exclusivity is subject to MDJ achieving the Minimum Sales Thresholds set forth in Article 3.5.
+
+2.2 PharmaGenix License Grant
+
+PharmaGenix hereby grants to:
+(a) BioTech: A non-exclusive, royalty-free (subject to cross-balancing in Article 3.4), worldwide license under the PharmaGenix Licensed Patents and PharmaGenix Know-How to develop and manufacture Combination Products within the Field. Commercialization rights are limited to the European Union.
+
+(b) MDJ: An exclusive license under the PharmaGenix Licensed Patents and PharmaGenix Know-How in the APAC Territory, subject to the same terms as the BioTech license grant in Article 2.1(b).
+
+2.3 MDJ License Grant
+
+MDJ hereby grants to:
+(a) BioTech and PharmaGenix: A non-exclusive, royalty-bearing license under the MDJ Licensed Patents and MDJ Manufacturing Know-How to manufacture Combination Products worldwide, provided that manufacturing for the APAC Territory is subcontracted to MDJ or its designated Affiliates at the prices set forth in Schedule D.
+
+2.4 Improvements and Foreground IP
+
+(a) Sole Inventions: Each Party shall own any Foreground IP conceived solely by its employees or contractors.
+
+(b) Joint Inventions: Foreground IP conceived jointly by employees or contractors of two or more Parties shall be jointly owned by such Parties, with each joint owner having the right to practice and license without accounting to the other joint owners, subject to the Field restrictions of this Agreement.
+
+(c) Grant-Back: Each Party hereby grants to the other Parties a non-exclusive, royalty-free license to use such Party's Sole Inventions solely for the purpose of exercising rights under this Agreement.
+
+[NOTE: Article 2.4(b) may conflict with Japanese law regarding joint ownership - legal review pending]
+
+2.5 Retained Rights
+
+Each Party retains all rights not expressly granted herein. For the avoidance of doubt:
+(a) BioTech retains exclusive rights outside the Field
+(b) PharmaGenix retains exclusive commercialization rights in North America (other than for Combination Products incorporating MDJ technology)
+(c) MDJ retains exclusive rights in the APAC Territory for products outside the Field
+
+ARTICLE 3: FINANCIAL TERMS
+
+3.1 Upfront Payments
+
+Upon execution of this Agreement:
+(a) PharmaGenix shall pay to BioTech: USD 15,000,000
+(b) PharmaGenix shall pay to MDJ: USD 8,000,000
+(c) MDJ shall pay to BioTech: JPY 500,000,000 (approximately USD 3.3 million)
+
+[NOTE: Payments under (a) and (c) received. Payment under (b) disputed - see Article 10.2]
+
+3.2 Milestone Payments
+
+The following development and commercial milestones shall be payable:
+
+BioTech to receive:
+- First IND Filing: USD 2,000,000 [ACHIEVED - Q1 2024]
+- First Phase 2 Initiation: USD 5,000,000 [ACHIEVED - Q3 2024]
+- First Phase 3 Initiation: USD 10,000,000
+- First Regulatory Approval (US): USD 20,000,000
+- First Regulatory Approval (EU): USD 15,000,000
+- First Regulatory Approval (Japan): USD 10,000,000
+- Cumulative Net Sales reaching USD 500M: USD 25,000,000
+- Cumulative Net Sales reaching USD 1B: USD 50,000,000
+
+[Schedule of MDJ and PharmaGenix milestones - See Schedule E]
+
+3.3 Royalties
+
+(a) PharmaGenix shall pay to BioTech running royalties on Net Sales of Combination Products as follows:
+- Net Sales up to USD 250M annually: 5%
+- Net Sales from USD 250M to USD 500M annually: 6%
+- Net Sales above USD 500M annually: 7%
+
+(b) MDJ shall pay to BioTech and PharmaGenix (split 60/40) running royalties on Net Sales of Combination Products in the APAC Territory:
+- Standard royalty: 8%
+- Reduced royalty if patent coverage lapses in applicable country: 4%
+
+(c) Royalty stacking: If royalties payable under this Agreement combined with royalties payable to third parties exceed [__]% of Net Sales, the Parties shall negotiate in good faith to adjust. [PERCENTAGE TO BE AGREED]
+
+3.4 Cross-Balancing
+
+To the extent that the royalty obligations between BioTech and PharmaGenix would result in a net payment exceeding USD 5,000,000 in any calendar year, the Parties shall net settle such amounts quarterly.
+
+3.5 Minimum Sales Thresholds
+
+MDJ's exclusivity under Article 2.1(b) and 2.2(b) is conditioned on achieving:
+- Year 1: USD 10,000,000 in Net Sales
+- Year 2: USD 25,000,000 in Net Sales
+- Year 3 and each year thereafter: USD 50,000,000 in Net Sales
+
+Failure to achieve these thresholds for two consecutive years shall result in conversion to non-exclusive license.
+
+3.6 Territory Expansion
+
+MDJ may request expansion of its Territory to include the European Union upon:
+(a) Written notice to BioTech and PharmaGenix
+(b) Payment of EUR 20,000,000 expansion fee
+(c) Approval by both BioTech and PharmaGenix (not to be unreasonably withheld)
+
+ARTICLE 4: INTELLECTUAL PROPERTY MANAGEMENT
+
+4.1 Patent Prosecution
+
+Each Party shall be responsible for prosecuting and maintaining its own Licensed Patents at its own expense, provided that:
+(a) No Party shall abandon any Licensed Patent without 90 days' prior written notice to the other Parties
+(b) The other Parties shall have the option to assume prosecution and maintenance at their own expense
+
+4.2 Enforcement
+
+(a) Each Party shall promptly notify the others of any suspected infringement of Licensed Patents.
+(b) The Party with primary commercial interest shall have the first right to enforce, with the other Parties having step-in rights if no action is taken within 180 days.
+(c) Costs and recoveries shall be shared proportionally among Parties that participate in enforcement.
+
+4.3 Defense of Validity
+
+If any Licensed Patent is challenged, the owning Party shall defend the validity at its own cost, subject to reimbursement from licensing revenues if defense is successful.
+
+[NOTE: Patent validity challenge pending for BioTech Patent Family No. 12 - IPR2024-00892 at USPTO]
+
+ARTICLE 5: REPRESENTATIONS AND WARRANTIES
+
+Each Party represents and warrants that:
+
+5.1 It has the full right and authority to enter into this Agreement and grant the licenses herein.
+
+5.2 To its knowledge, the exercise of rights granted herein will not infringe any third-party intellectual property rights. [SUBJECT TO: Known third-party IP identified in Schedule F - freedom to operate opinions pending for 3 patent families]
+
+5.3 It is not aware of any facts that would render any of its Licensed Patents invalid or unenforceable.
+
+5.4 The Licensed Patents listed in the Schedules are accurate and complete as of the Effective Date.
+
+DISCLAIMER: EXCEPT AS EXPRESSLY SET FORTH IN THIS ARTICLE 5, ALL LICENSED PATENTS AND KNOW-HOW ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. THE PARTIES EXPRESSLY DISCLAIM ALL IMPLIED WARRANTIES INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+ARTICLE 6: TERM AND TERMINATION
+
+6.1 Term
+
+This Agreement shall remain in effect until the later of:
+(a) The expiration of the last-to-expire Licensed Patent; or
+(b) Fifteen (15) years from the Effective Date
+
+whichever is later, unless earlier terminated pursuant to Article 6.2.
+
+6.2 Termination for Cause
+
+Any Party may terminate this Agreement upon:
+(a) Material breach by another Party that remains uncured for 90 days after written notice
+(b) Bankruptcy or insolvency of another Party
+(c) Challenge by a licensee Party to the validity of the licensor Party's Licensed Patents (subject to the outcome of the Patent Challenge Committee review process)
+
+6.3 Termination for Convenience
+
+(a) MDJ may terminate its rights and obligations under this Agreement upon 12 months' prior written notice.
+(b) BioTech and PharmaGenix may not terminate for convenience during the Initial Exclusivity Period (Years 1-5).
+
+6.4 Effects of Termination
+
+Upon termination:
+(a) All licenses granted hereunder shall terminate except as provided in Article 6.5
+(b) Accrued payment obligations shall survive
+(c) Each Party shall return or destroy confidential information of the other Parties
+
+6.5 Survival of Rights
+
+Upon termination, licenses for products in clinical development or commercial sale as of the termination date shall survive on a non-exclusive, royalty-bearing basis for an additional 5 years to permit orderly wind-down.
+
+ARTICLE 7: CONFIDENTIALITY
+
+[Standard mutual confidentiality provisions - 5 year term - per agreed template]
+
+ARTICLE 8: INDEMNIFICATION AND LIABILITY
+
+8.1 Mutual Indemnification
+
+Each Party ("Indemnifying Party") shall indemnify the other Parties against third-party claims arising from:
+(a) Breach of representations and warranties
+(b) Gross negligence or willful misconduct
+(c) Product liability claims to the extent attributable to the Indemnifying Party's products or technology
+
+8.2 Limitation of Liability
+
+EXCEPT FOR BREACHES OF CONFIDENTIALITY, INFRINGEMENT OF INTELLECTUAL PROPERTY, AND INDEMNIFICATION OBLIGATIONS, NO PARTY'S AGGREGATE LIABILITY SHALL EXCEED THE GREATER OF (i) AMOUNTS PAID OR PAYABLE UNDER THIS AGREEMENT DURING THE 24 MONTHS PRECEDING THE CLAIM, OR (ii) USD 50,000,000.
+
+IN NO EVENT SHALL ANY PARTY BE LIABLE FOR CONSEQUENTIAL, INCIDENTAL, OR PUNITIVE DAMAGES.
+
+ARTICLE 9: GOVERNANCE
+
+9.1 Joint Steering Committee
+
+The Parties shall establish a Joint Steering Committee ("JSC") consisting of two representatives from each Party to oversee the relationship and resolve disputes. The JSC shall meet quarterly.
+
+9.2 Decision Making
+
+JSC decisions shall require unanimous consent. If the JSC cannot reach consensus within 60 days, disputes shall be escalated to the CEOs.
+
+ARTICLE 10: MISCELLANEOUS
+
+10.1 Governing Law and Dispute Resolution
+
+This Agreement shall be governed by Swiss law. Disputes shall be resolved by arbitration in Zurich under ICC Rules, with three arbitrators. The language of arbitration shall be English.
+
+10.2 Pending Disputes
+
+The Parties acknowledge that the following disputes are currently pending and shall be resolved separately:
+(a) PharmaGenix-MDJ upfront payment dispute (USD 8,000,000) - mediation scheduled January 2026
+(b) Patent validity challenge IPR2024-00892 - decision expected Q2 2026
+(c) Cardiovascular field exclusion interpretation - to be resolved by Patent Challenge Committee
+
+10.3 Entire Agreement
+
+This Agreement, including all Schedules and Exhibits, constitutes the entire agreement between the Parties. All Prior Agreements are hereby terminated.
+
+10.4 Amendments
+
+This Agreement may only be amended by written instrument signed by all three Parties.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+BIOTECH INNOVATIONS AG
+
+By: _______________________
+Name: Dr. Hans Keller
+Title: Chief Executive Officer
+
+PHARMAGENIX CORPORATION
+
+By: _______________________
+Name: [SIGNATURE PENDING - AWAITING BOARD APPROVAL]
+Title: Chief Executive Officer
+
+MEDICAL DEVICES JAPAN K.K.
+
+By: _______________________
+Name: Takeshi Yamamoto
+Title: Representative Director
+
+SCHEDULES AND EXHIBITS
+
+Schedule A - BioTech Licensed Patents [47 patent families - attached]
+Schedule B - PharmaGenix Licensed Patents [32 patent families - attached]
+Schedule C - MDJ Licensed Patents [28 patent families, 3 pending - attached]
+Schedule D - MDJ Manufacturing Pricing [attached]
+Schedule E - MDJ and PharmaGenix Milestone Schedule [attached]
+Schedule F - Known Third-Party IP [TO BE FINALIZED]
+Exhibit 1 - Net Sales Definition [PENDING AGREEMENT]

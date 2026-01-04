@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "required": [
+    "parties",
+    "term",
+    "governing_law",
+    "obligations"
+  ],
+  "properties": {
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "description": "Parties"
+    },
+    "term": {
+      "type": "string",
+      "description": "Term"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Obligations"
+    },
+    "confidential_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Confidential information"
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Exclusions"
+    },
+    "remedies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Remedies"
+    },
+    "return_of_information": {
+      "type": "string",
+      "description": "Return of information"
+    }
+  },
+  "additionalProperties": false
+}

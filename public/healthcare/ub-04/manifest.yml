@@ -1,0 +1,362 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: healthcare.ub-04
+  displayName: UB-04 Institutional Claim Extractor
+  version: 1.0.0
+  description: 'Extract institutional/hospital claim data from UB-04 (CMS-1450) forms. Captures facility, patient, diagnosis, procedure, revenue codes, and billing information.'
+  tags:
+  - healthcare
+  - claims
+  - ub-04
+  - cms-1450
+  - institutional-claims
+  - hospital-billing
+  - hipaa
+  category: healthcare
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract UB-04 institutional claim form data for hospital and facility claims processing.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    UB-04 OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    The UB-04 (CMS-1450) is the standard claim form for institutional providers:
+    - Hospitals (inpatient and outpatient)
+    - Skilled Nursing Facilities (SNF)
+    - Home Health Agencies
+    - Hospice
+    - Critical Access Hospitals
+    - Ambulatory Surgical Centers (some)
+    - Psychiatric facilities
+    - Rehabilitation facilities
+
+    Electronic equivalent: ANSI X12 837I transaction
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "ub_04",
+
+      "provider_info": {
+        "fl_1_provider_name": "Facility name",
+        "fl_1_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code"
+        },
+        "fl_2_pay_to_name": "Pay-to name if different",
+        "fl_2_pay_to_address": "Pay-to address",
+        "fl_3a_pat_control_number": "Patient control number",
+        "fl_3b_med_rec_number": "Medical record number",
+        "fl_4_type_of_bill": "Type of bill code (4 digits)",
+        "fl_5_fed_tax_id": "XX-XXXXXXX (masked)",
+        "fl_56_npi": "Facility NPI",
+        "fl_57_other_provider_id": "Other provider ID"
+      },
+
+      "type_of_bill_breakdown": {
+        "first_digit": "Type of facility",
+        "second_digit": "Bill classification",
+        "third_digit": "Frequency",
+        "description": "Description of bill type"
+      },
+
+      "patient_info": {
+        "fl_8a_patient_id": "Patient identifier",
+        "fl_8b_patient_name": "Patient name (last, first, middle)",
+        "fl_9_patient_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "country": "Country code"
+        },
+        "fl_10_birthdate": "YYYY-MM-DD",
+        "fl_11_sex": "M/F/U",
+        "fl_12_admission_date": "YYYY-MM-DD",
+        "fl_13_admission_hour": "HH (24-hour format)",
+        "fl_14_admission_type": "Admission type code",
+        "fl_15_admission_source": "Point of origin code",
+        "fl_16_discharge_hour": "HH",
+        "fl_17_discharge_status": "Patient status code"
+      },
+
+      "condition_codes": {
+        "fl_18_28": ["Condition code 1", "Condition code 2", "...up to 11 codes"]
+      },
+
+      "occurrence_codes": {
+        "fl_31_34": [
+          {
+            "code": "Occurrence code",
+            "date": "YYYY-MM-DD"
+          }
+        ]
+      },
+
+      "occurrence_span_codes": {
+        "fl_35_36": [
+          {
+            "code": "Occurrence span code",
+            "from_date": "YYYY-MM-DD",
+            "through_date": "YYYY-MM-DD"
+          }
+        ]
+      },
+
+      "value_codes": {
+        "fl_39_41": [
+          {
+            "code": "Value code",
+            "amount": "Dollar amount"
+          }
+        ]
+      },
+
+      "revenue_lines": [
+        {
+          "fl_42_rev_code": "Revenue code (4 digits)",
+          "fl_43_description": "Revenue code description",
+          "fl_44_hcpcs_cpt": "HCPCS/CPT code",
+          "fl_44_modifiers": ["Modifier 1", "Modifier 2"],
+          "fl_45_service_date": "YYYY-MM-DD",
+          "fl_46_units": "Service units",
+          "fl_47_total_charges": "Total charges for line",
+          "fl_48_non_covered": "Non-covered charges"
+        }
+      ],
+
+      "payer_info": {
+        "primary": {
+          "fl_50_payer_name": "Primary payer name",
+          "fl_51_health_plan_id": "Health plan ID",
+          "fl_52_release_info": "Y/N",
+          "fl_53_assignment": "Y/N",
+          "fl_54_prior_payments": "Prior payments",
+          "fl_55_est_amount_due": "Estimated amount due",
+          "fl_58_insured_name": "Insured's name",
+          "fl_59_relationship": "Patient relationship to insured",
+          "fl_60_subscriber_id": "Subscriber ID",
+          "fl_61_group_name": "Group name",
+          "fl_62_insurance_group": "Insurance group number",
+          "fl_63_treatment_auth": "Treatment authorization code",
+          "fl_64_document_control": "Document control number",
+          "fl_65_employer_name": "Employer name"
+        },
+        "secondary": {
+          "fl_50_payer_name": "Secondary payer",
+          "fl_51_health_plan_id": "Health plan ID",
+          "fl_58_insured_name": "Insured name",
+          "fl_60_subscriber_id": "Subscriber ID"
+        },
+        "tertiary": {
+          "fl_50_payer_name": "Tertiary payer",
+          "fl_51_health_plan_id": "Health plan ID"
+        }
+      },
+
+      "diagnosis_codes": {
+        "fl_66_icd_version": "0 (ICD-10) or 9 (ICD-9)",
+        "principal_diagnosis": {
+          "fl_67_code": "Principal diagnosis code",
+          "fl_67a_poa": "Present on admission indicator"
+        },
+        "other_diagnoses": [
+          {
+            "code": "Diagnosis code",
+            "poa": "POA indicator"
+          }
+        ],
+        "fl_69_admitting_diagnosis": "Admitting diagnosis code",
+        "fl_70_patient_reason": ["Patient reason for visit codes"],
+        "fl_71_pps_code": "DRG code",
+        "fl_72_external_cause": ["External cause of injury codes"]
+      },
+
+      "procedure_codes": {
+        "fl_74_principal_procedure": {
+          "code": "Principal procedure code",
+          "date": "YYYY-MM-DD"
+        },
+        "fl_74_other_procedures": [
+          {
+            "code": "Procedure code",
+            "date": "YYYY-MM-DD"
+          }
+        ]
+      },
+
+      "attending_provider": {
+        "fl_76_npi": "Attending NPI",
+        "fl_76_qualifier": "Qualifier",
+        "fl_76_id": "Other ID",
+        "fl_76_name": "Attending physician name (last, first)"
+      },
+
+      "other_providers": {
+        "operating": {
+          "fl_77_npi": "Operating NPI",
+          "fl_77_name": "Operating physician name"
+        },
+        "other_1": {
+          "fl_78_79_npi": "Other provider NPI",
+          "fl_78_79_qualifier": "Qualifier code",
+          "fl_78_79_name": "Provider name"
+        }
+      },
+
+      "remarks": {
+        "fl_80_remarks": "Remarks field content"
+      },
+
+      "totals": {
+        "fl_47_total_charges": "Total of all charges",
+        "fl_48_total_non_covered": "Total non-covered",
+        "page_of": "Page X of Y",
+        "creation_date": "YYYY-MM-DD"
+      },
+
+      "calculated_fields": {
+        "total_revenue_lines": "Count of revenue lines",
+        "total_covered_charges": "Total charges minus non-covered",
+        "length_of_stay": "Days between admission and discharge"
+      },
+
+      "validation": {
+        "tob_valid": true/false,
+        "required_fields_present": true/false,
+        "revenue_codes_valid": true/false,
+        "icd_codes_valid": true/false,
+        "npi_format_valid": true/false,
+        "charges_sum_correctly": true/false,
+        "dates_logical": true/false,
+        "poa_required_present": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    TYPE OF BILL (FL 4) STRUCTURE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    First digit (Type of Facility):
+    1 - Hospital
+    2 - Skilled Nursing Facility
+    3 - Home Health
+    4 - Religious Nonmedical (Hospital)
+    5 - Religious Nonmedical (Extended Care)
+    6 - Intermediate Care
+    7 - Clinic or Hospital-Based Renal Dialysis
+    8 - Special Facility or Hospital ASC Surgery
+    9 - Reserved
+
+    Second digit (Bill Classification):
+    1 - Inpatient (Part A)
+    2 - Inpatient (Part B)
+    3 - Outpatient
+    4 - Other (Part B)
+    5 - Intermediate Care - Level I
+    6 - Intermediate Care - Level II
+    7 - Subacute Inpatient
+    8 - Swing Beds
+
+    Third digit (Frequency):
+    0 - Non-Payment/Zero Claim
+    1 - Admit Through Discharge
+    2 - Interim - First Claim
+    3 - Interim - Continuing Claim
+    4 - Interim - Last Claim
+    5 - Late Charge Only
+    6 - Reserved
+    7 - Replacement of Prior Claim
+    8 - Void/Cancel Prior Claim
+    9 - Final Claim (Home Health PPS)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    COMMON REVENUE CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    0001 - Total Charges
+    0100-0109 - Room & Board (General)
+    0110-0119 - Room & Board (Private)
+    0120-0129 - Room & Board (Semi-Private)
+    0200-0219 - Intensive Care
+    0250-0259 - Pharmacy
+    0260-0269 - IV Therapy
+    0270-0279 - Medical/Surgical Supplies
+    0300-0319 - Laboratory
+    0320-0329 - Radiology - Diagnostic
+    0350-0359 - CT Scan
+    0360-0369 - OR Services
+    0370-0379 - Anesthesia
+    0400-0409 - Other Imaging
+    0450-0459 - Emergency Room
+    0500-0509 - Outpatient Services
+    0510-0519 - Clinic
+    0610-0619 - MRI
+    0636 - Drugs Requiring Specific ID
+    0730-0739 - EKG/ECG
+    0750-0759 - Gastro-Intestinal Services
+    0940-0949 - Other Therapeutic Services
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract UB-04 institutional claim data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - healthcare_extraction
+  - institutional_claims
+  - ub_04_extraction
+  - revenue_code_processing
+  - drg_extraction
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 5000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 3
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 70000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  integration:
+    a2a_enabled: true

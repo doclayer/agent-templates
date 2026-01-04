@@ -1,0 +1,378 @@
+SAAS SUBSCRIPTION AGREEMENT
+
+This SaaS Subscription Agreement ("Agreement") is entered into as of April 1, 2025 (the "Effective Date"), by and between:
+
+PROVIDER:
+CloudMetrics Analytics Inc., a Delaware corporation, with principal offices at 1500 Technology Center Drive, Suite 200, Seattle, Washington 98109 ("Provider" or "CloudMetrics"),
+
+and
+
+CUSTOMER:
+Riverside Healthcare Systems, a California nonprofit corporation, with offices at 4200 Medical Center Parkway, Sacramento, California 95817 ("Customer").
+
+ORDER FORM NUMBER: ORD-2025-0456
+
+RECITALS
+
+WHEREAS, Provider has developed and operates a cloud-based healthcare analytics and business intelligence platform known as "CloudMetrics Health Intelligence" (the "Service"); and
+
+WHEREAS, Customer desires to subscribe to and access the Service pursuant to the terms and conditions set forth herein;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements herein contained, the parties agree as follows:
+
+ARTICLE 1 - SERVICES
+
+1.1 Service Description. Provider shall provide Customer with access to CloudMetrics Health Intelligence, a cloud-based software-as-a-service platform that provides healthcare analytics, patient population management, clinical decision support, and regulatory compliance reporting capabilities.
+
+1.2 Service Name. CloudMetrics Health Intelligence Platform, Enterprise Edition.
+
+1.3 Features Included. The subscription includes the following features:
+
+(a) Core Analytics Dashboard with real-time data visualization;
+(b) Patient Population Health Management module;
+(c) Clinical Quality Measures (CQM) reporting;
+(d) Financial Performance Analytics;
+(e) Regulatory Compliance Reports (CMS, Joint Commission);
+(f) Predictive Analytics Engine;
+(g) Custom Report Builder;
+(h) Data Integration Hub.
+
+1.4 Modules Licensed. Customer is licensed to use the following modules:
+
+(a) Population Health Management;
+(b) Revenue Cycle Analytics;
+(c) Clinical Quality Reporting;
+(d) Patient Engagement Dashboard;
+(e) Executive Scorecard.
+
+1.5 API Access.
+
+(a) Included: Yes, Customer has access to Provider's API;
+(b) API Limits: Up to 100,000 API calls per month;
+(c) Documentation: Full API documentation available at docs.cloudmetrics.com/api.
+
+1.6 Integrations. The Service supports integration with:
+
+(a) Epic Systems EHR;
+(b) Cerner Millennium;
+(c) Microsoft Power BI;
+(d) Tableau;
+(e) FHIR-compliant systems.
+
+1.7 Mobile Access. Mobile applications for iOS and Android are included at no additional charge.
+
+1.8 Offline Access. Limited offline access is available for viewing downloaded reports and dashboards.
+
+ARTICLE 2 - SUBSCRIPTION TERMS
+
+2.1 Subscription Term.
+
+(a) Initial Term: Three (3) years from the Effective Date;
+(b) Term Start Date: April 1, 2025;
+(c) Term End Date: March 31, 2028;
+(d) Auto-Renewal: This Agreement will automatically renew for successive one (1) year terms unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term;
+(e) Renewal Term: One (1) year;
+(f) Cancellation Notice: Ninety (90) days written notice required.
+
+2.2 User Licenses.
+
+(a) License Type: Named User;
+(b) Quantity: Two Hundred Fifty (250) Named User licenses;
+(c) License Minimum: Customer must maintain a minimum of Two Hundred (200) licenses throughout the term;
+(d) Additional Users: Additional licenses may be added at $85 per user per month, billed annually.
+
+2.3 Usage Limits.
+
+(a) Storage: 5 Terabytes of data storage;
+(b) API Calls: 100,000 API calls per month;
+(c) Transactions: Unlimited patient record transactions;
+(d) Other Limits: Maximum of 50 concurrent report generations.
+
+2.4 Overage Charges.
+
+(a) Applicable: Yes, overage charges apply for exceeding usage limits;
+(b) Overage Rates: Storage: $0.10 per GB per month over limit; API calls: $0.001 per call over limit;
+(c) Notification: Provider will notify Customer when usage reaches 80% and 100% of limits.
+
+ARTICLE 3 - PRICING AND PAYMENT
+
+3.1 Fee Structure. Annual subscription, paid in advance.
+
+3.2 Subscription Fee.
+
+(a) Amount: $425,000 per year ($35,416.67 per month);
+(b) Billing Frequency: Annually in advance;
+(c) Per User Fee: Approximately $141.67 per user per month (based on 250 users).
+
+3.3 Implementation Fees.
+
+(a) One-Time Implementation Fee: $125,000;
+(b) Included Services: Project management, data migration, system configuration, EHR integration, user training (up to 40 hours), and go-live support.
+
+3.4 Professional Services.
+
+(a) Hourly Rate: $250 per hour for additional professional services;
+(b) Prepaid Hours: Twenty (20) hours of professional services included annually.
+
+3.5 Price Increases.
+
+(a) Permitted: Yes, price increases are permitted upon renewal;
+(b) Cap: Annual increases shall not exceed 5% of the prior year's subscription fee;
+(c) Notice: Provider shall provide at least sixty (60) days written notice before any price increase.
+
+3.6 Payment Terms. Net Thirty (30) days from invoice date.
+
+3.7 Invoice Timing. Annual invoices issued thirty (30) days prior to the start of each subscription year.
+
+3.8 Payment Methods. ACH transfer, wire transfer, or check.
+
+3.9 Late Payment.
+
+(a) Interest Rate: 1.5% per month on overdue amounts;
+(b) Suspension Right: Provider may suspend access after thirty (30) days written notice of non-payment.
+
+ARTICLE 4 - SERVICE LEVELS
+
+4.1 Uptime SLA.
+
+(a) Target: 99.9% availability during each calendar month;
+(b) Measurement Period: Monthly;
+(c) Exclusions: Scheduled maintenance, emergency maintenance, Customer-caused issues, force majeure events.
+
+4.2 Service Credits.
+
+(a) Available: Yes, service credits are available for uptime failures;
+(b) Credit Structure:
+    - 99.0% to 99.9%: 10% credit of monthly fee
+    - 98.0% to 99.0%: 25% credit of monthly fee
+    - Below 98.0%: 50% credit of monthly fee
+(c) Credit Cap: Maximum service credits in any month shall not exceed 50% of monthly fee;
+(d) Request Process: Customer must submit credit request within thirty (30) days of the incident.
+
+4.3 Support.
+
+(a) Support Hours: 24x7 for critical issues; Business hours (8am-8pm ET, M-F) for non-critical issues;
+(b) Response Times:
+    - Critical (system down): 1 hour
+    - High (major feature impaired): 4 hours
+    - Medium (minor feature impaired): 8 business hours
+    - Low (general inquiry): 2 business days
+(c) Support Channels: Phone, email, in-app chat, customer portal;
+(d) Dedicated Support: Customer assigned a dedicated Customer Success Manager.
+
+4.4 Maintenance Windows.
+
+(a) Scheduled Maintenance: Sundays 2:00 AM - 6:00 AM ET;
+(b) Notification: Five (5) business days advance notice for scheduled maintenance;
+(c) Emergency Maintenance: Provider will use reasonable efforts to provide advance notice.
+
+ARTICLE 5 - DATA TERMS
+
+5.1 Customer Data.
+
+(a) Ownership: Customer retains all right, title, and interest in Customer Data;
+(b) License to Provider: Customer grants Provider a limited license to use Customer Data solely to provide the Service;
+(c) No Data Mining: Provider shall not mine Customer Data for any purpose other than providing the Service;
+(d) Aggregated Data: Provider may use de-identified, aggregated data for product improvement and benchmarking, provided no Customer or patient is identifiable.
+
+5.2 Data Location.
+
+(a) Regions: United States only (AWS us-west-2 and us-east-1);
+(b) Customer Choice: Customer may designate primary data center region;
+(c) Data Residency: All Customer Data will remain within the United States.
+
+5.3 Data Portability.
+
+(a) Export Format: JSON, CSV, XML, HL7 FHIR;
+(b) Export Frequency: Unlimited self-service exports;
+(c) Export Assistance: Provider will assist with bulk exports at no additional charge;
+(d) Post-Termination Access: Customer shall have sixty (60) days after termination to export data.
+
+5.4 Data Deletion.
+
+(a) Upon Termination: Customer Data will be deleted within ninety (90) days after the post-termination access period;
+(b) Deletion Certificate: Provider will provide written certification of deletion upon request;
+(c) Backup Retention: Backup copies deleted within one hundred eighty (180) days.
+
+ARTICLE 6 - SECURITY AND COMPLIANCE
+
+6.1 Security Measures.
+
+(a) Encryption at Rest: Yes, AES-256 encryption;
+(b) Encryption in Transit: Yes, TLS 1.3;
+(c) Access Controls: Role-based access control, multi-factor authentication required for all users;
+(d) Audit Logging: Yes, comprehensive audit logs retained for seven (7) years.
+
+6.2 Certifications. Provider maintains the following certifications:
+
+(a) SOC 2 Type II;
+(b) HITRUST CSF Certified;
+(c) ISO 27001;
+(d) HIPAA compliant (BAA executed separately).
+
+6.3 Compliance Attestations. Annual SOC 2 and HITRUST reports available upon request under NDA.
+
+6.4 Penetration Testing.
+
+(a) Frequency: Annual third-party penetration testing;
+(b) Customer Access: Executive summary available upon request.
+
+6.5 Security Incident.
+
+(a) Notification: Within twenty-four (24) hours of confirmed breach affecting Customer Data;
+(b) Notification Content: Nature of incident, data affected, remediation steps, point of contact;
+(c) Cooperation: Full cooperation with Customer's incident response team.
+
+6.6 Subprocessors.
+
+(a) List Available: Yes, current list at cloudmetrics.com/subprocessors;
+(b) Notification of Changes: Thirty (30) days advance notice of new subprocessors;
+(c) Objection Right: Customer may object to new subprocessors within fifteen (15) days.
+
+ARTICLE 7 - DATA PROCESSING
+
+7.1 DPA Included. Yes, Data Processing Agreement attached as Exhibit A.
+
+7.2 GDPR Compliance. Yes, Provider is GDPR compliant for any EU data subjects.
+
+7.3 CCPA Compliance. Yes, Provider acts as Service Provider under CCPA.
+
+7.4 Controller/Processor. Customer is the Controller; Provider is the Processor.
+
+7.5 Standard Contractual Clauses. Yes, incorporated for international transfers.
+
+7.6 International Transfers. Customer Data may be accessed by Provider support personnel in the EU and Canada, subject to appropriate safeguards.
+
+ARTICLE 8 - INTELLECTUAL PROPERTY
+
+8.1 Service Ownership. Provider owns all right, title, and interest in the Service, including all software, technology, and intellectual property.
+
+8.2 Customer Data Ownership. Customer owns all right, title, and interest in Customer Data.
+
+8.3 Customizations. Any customizations developed by Provider for Customer at Customer's expense shall be owned by Provider, with Customer receiving a perpetual license.
+
+8.4 Feedback. Any feedback or suggestions provided by Customer may be freely used by Provider without compensation.
+
+ARTICLE 9 - RESTRICTIONS
+
+9.1 Use Restrictions. Customer shall not:
+
+(a) Sublicense, sell, or transfer access to the Service;
+(b) Use the Service for illegal purposes;
+(c) Attempt to gain unauthorized access to Provider's systems;
+(d) Introduce viruses or malicious code;
+(e) Use the Service to store or transmit infringing content.
+
+9.2 Reverse Engineering. Customer shall not reverse engineer, decompile, or disassemble the Service.
+
+9.3 Resale. Resale of the Service is prohibited without Provider's written consent.
+
+9.4 Benchmarking. Customer may not publish benchmarking results without Provider's prior written consent.
+
+9.5 Competitive Use. Customer shall not use the Service to develop a competing product.
+
+ARTICLE 10 - WARRANTIES
+
+10.1 Service Warranty. Provider warrants that the Service will perform materially in accordance with the documentation.
+
+10.2 Malware Warranty. Provider warrants that the Service will be free of viruses and malicious code.
+
+10.3 Compliance Warranty. Provider warrants compliance with applicable laws, including HIPAA.
+
+10.4 Disclaimers. EXCEPT AS EXPRESSLY PROVIDED, PROVIDER DISCLAIMS ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+ARTICLE 11 - INDEMNIFICATION
+
+11.1 Provider Indemnification.
+
+(a) IP Infringement: Provider shall indemnify Customer against claims that the Service infringes third-party intellectual property rights;
+(b) Cap: Provider's indemnification obligation shall not exceed the total fees paid by Customer under this Agreement.
+
+11.2 Customer Indemnification.
+
+(a) Customer Data: Customer shall indemnify Provider against claims arising from Customer Data;
+(b) Misuse: Customer shall indemnify Provider against claims arising from Customer's misuse of the Service.
+
+ARTICLE 12 - LIMITATION OF LIABILITY
+
+12.1 Cap. Each party's total aggregate liability shall not exceed the fees paid or payable by Customer during the twelve (12) months preceding the claim.
+
+12.2 Cap Basis. Twelve months of fees paid.
+
+12.3 Consequential Damages. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES.
+
+12.4 Uncapped Items. The foregoing limitations do not apply to:
+
+(a) Indemnification obligations;
+(b) Breach of confidentiality;
+(c) Willful misconduct or gross negligence;
+(d) Provider's breach of data security obligations.
+
+ARTICLE 13 - TERMINATION
+
+13.1 Termination for Breach.
+
+(a) Cure Period: Thirty (30) days to cure material breach after written notice;
+(b) Notice Required: Written notice specifying the breach.
+
+13.2 Termination for Convenience.
+
+(a) Permitted: Customer may terminate for convenience after the Initial Term;
+(b) Notice: Ninety (90) days written notice required;
+(c) Refund: Pro-rata refund of prepaid fees for the unused portion of the term.
+
+13.3 Effect of Termination.
+
+(a) Service Cessation: Access terminates at end of notice period;
+(b) Data Retrieval Period: Sixty (60) days to retrieve Customer Data;
+(c) Survival: Confidentiality, indemnification, limitation of liability, and governing law provisions survive.
+
+ARTICLE 14 - GENERAL PROVISIONS
+
+14.1 Governing Law. This Agreement shall be governed by the laws of the State of Washington.
+
+14.2 Dispute Resolution. Disputes shall be resolved through binding arbitration in Seattle, Washington, under AAA Commercial Rules.
+
+14.3 Assignment. Neither party may assign without the other's written consent, except to an affiliate or in connection with a merger or acquisition.
+
+14.4 Entire Agreement. This Agreement constitutes the entire agreement between the parties.
+
+14.5 Amendments. Amendments must be in writing and signed by both parties.
+
+ARTICLE 15 - ORDER FORM
+
+15.1 Products Ordered:
+- CloudMetrics Health Intelligence Platform, Enterprise Edition
+- Population Health Management Module
+- Revenue Cycle Analytics Module
+- Clinical Quality Reporting Module
+- Patient Engagement Dashboard
+- Executive Scorecard
+
+15.2 Quantity: 250 Named User Licenses
+
+15.3 Term: 3 years (April 1, 2025 - March 31, 2028)
+
+15.4 Pricing:
+- Annual Subscription Fee: $425,000
+- Implementation Fee (one-time): $125,000
+- Total Year 1: $550,000
+- Years 2-3: $425,000 per year (subject to price increase cap)
+
+15.5 Special Terms: Customer is entitled to early termination without penalty if Provider fails to achieve HITRUST recertification.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+CLOUDMETRICS ANALYTICS INC.
+
+By: _________________________
+Name: David Park
+Title: Chief Revenue Officer
+Date: April 1, 2025
+
+RIVERSIDE HEALTHCARE SYSTEMS
+
+By: _________________________
+Name: Dr. Maria Santos
+Title: Chief Information Officer
+Date: April 1, 2025

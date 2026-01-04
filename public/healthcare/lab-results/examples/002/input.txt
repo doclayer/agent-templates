@@ -1,0 +1,201 @@
+URGENT CARE DIAGNOSTIC LABORATORY
+5678 Emergency Lane
+Houston, TX 77001
+Phone: (713) 555-9000  Fax: (713) 555-9001
+CLIA: 45D1234567  NPI: 9876543210
+Medical Director: Patricia Nguyen, MD
+
+===============================================================================
+                  ** CRITICAL VALUE ALERT - LABORATORY REPORT **
+===============================================================================
+
+PATIENT INFORMATION
+-------------------
+Name: SMITH, JOHN ROBERT
+DOB: 11/22/1958
+Gender: Male
+MRN: MRN-889900
+Account #: ER-2024-33221
+Location: Emergency Department - Bed 12
+
+ORDERING PROVIDER
+-----------------
+Dr. Michael Torres, MD
+Emergency Medicine
+NPI: 5566778899
+Order Date: 01/15/2024
+Order #: STAT-20240115-001
+
+SPECIMEN INFORMATION
+--------------------
+Specimen Type: Blood (Venous) / Urine
+Collection Date: 01/15/2024
+Collection Time: 03:45
+Received Date: 01/15/2024
+Received Time: 03:52
+Fasting: No (Emergency)
+Specimen ID: STAT-2024-556677
+
+===============================================================================
+                    ** CRITICAL VALUE NOTIFICATION **
+===============================================================================
+
+CRITICAL VALUE: Potassium 6.8 mEq/L (Reference: 3.5-5.0)
+Notification Time: 04:15 on 01/15/2024
+Notified: Dr. Michael Torres, MD via direct call
+Read-back confirmed: YES
+Documented by: Lab Tech Jennifer Adams, MT(ASCP)
+
+===============================================================================
+                    BASIC METABOLIC PANEL (BMP) - STAT
+===============================================================================
+Report Date: 01/15/2024  Time: 04:10  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+Glucose                 287         mg/dL       70-100              HH
+BUN                     58          mg/dL       7-20                H
+Creatinine              4.2         mg/dL       0.7-1.3             HH
+eGFR (calculated)       14          mL/min      >60                 L
+Sodium                  131         mEq/L       136-145             L
+Potassium               6.8         mEq/L       3.5-5.0             HH **CRITICAL**
+Chloride                96          mEq/L       98-106              L
+CO2 (Bicarbonate)       16          mEq/L       23-29               L
+Anion Gap               19          mEq/L       8-16                H
+Calcium                 7.8         mg/dL       8.5-10.5            L
+
+** HH indicates Critical High requiring immediate physician notification
+
+INTERPRETATION:
+Results consistent with acute kidney injury with hyperkalemia. Metabolic
+acidosis present (low CO2 with elevated anion gap). Hyperglycemia suggests
+possible diabetic ketoacidosis or hyperosmolar state. IMMEDIATE INTERVENTION
+REQUIRED for critical potassium level.
+
+===============================================================================
+                         COMPLETE BLOOD COUNT - STAT
+===============================================================================
+Report Date: 01/15/2024  Time: 04:05  Status: Final
+
+Test Name               Result      Units       Reference Range     Flag
+-------------------------------------------------------------------------------
+WBC                     15.8        x10^3/uL    4.5-11.0            H
+RBC                     3.21        x10^6/uL    4.5-5.5             L
+Hemoglobin              9.8         g/dL        14.0-18.0           L
+Hematocrit              29.4        %           40-54               L
+MCV                     91.6        fL          80-100
+MCH                     30.5        pg          27-33
+MCHC                    33.3        g/dL        32-36
+RDW                     16.8        %           11.5-14.5           H
+Platelets               89          x10^3/uL    150-400             L
+
+Differential:
+Neutrophils             82          %           40-70               H
+Bands                   8           %           0-5                 H
+Lymphocytes             8           %           20-40               L
+Monocytes               2           %           2-8
+
+INTERPRETATION:
+Leukocytosis with left shift (elevated bands) suggesting infection/stress.
+Normocytic anemia present. Thrombocytopenia noted - possible consumption
+or bone marrow suppression. Clinical correlation required.
+
+===============================================================================
+                         URINALYSIS - STAT
+===============================================================================
+Report Date: 01/15/2024  Time: 04:20  Status: Final
+
+MACROSCOPIC:
+Color:          Dark Amber
+Clarity:        Cloudy
+Specific Grav:  1.035 (H)
+
+CHEMICAL:
+pH:             5.0
+Protein:        3+ (300 mg/dL)
+Glucose:        4+ (>1000 mg/dL)
+Ketones:        2+ (Moderate)
+Blood:          2+ (Moderate)
+Bilirubin:      Negative
+Urobilinogen:   Normal
+Nitrite:        Positive
+Leuk Esterase:  3+ (Large)
+
+MICROSCOPIC:
+WBC:            50-100 /HPF (H)
+RBC:            10-25 /HPF (H)
+Bacteria:       Many
+Squamous Cells: Few
+Casts:          Granular casts 5-10 /LPF
+                WBC casts 2-5 /LPF
+
+INTERPRETATION:
+Urinalysis highly suggestive of urinary tract infection with possible
+pyelonephritis (WBC casts present). Glucosuria and ketonuria consistent
+with uncontrolled diabetes. Proteinuria indicates renal involvement.
+
+===============================================================================
+                         URINE CULTURE
+===============================================================================
+Report Date: 01/15/2024  Time: 04:30  Status: Preliminary
+
+Collection Site: Clean Catch Midstream
+Gram Stain: Gram negative rods, numerous WBCs
+
+PRELIMINARY RESULT (24 hours):
+>100,000 CFU/mL Escherichia coli isolated
+
+Final identification and sensitivities to follow in 48-72 hours.
+
+-------------------------------------------------------------------------------
+Report Date: 01/17/2024  Time: 10:15  Status: Final
+
+FINAL CULTURE RESULT:
+Organism: Escherichia coli
+Colony Count: >100,000 CFU/mL
+
+ANTIBIOTIC SUSCEPTIBILITY:
+Antibiotic               MIC         Interpretation
+-------------------------------------------------------------------------------
+Ampicillin               >32         R (Resistant)
+Amoxicillin/Clavulanate  8           S (Sensitive)
+Ceftriaxone              <=1         S (Sensitive)
+Ciprofloxacin            <=0.25      S (Sensitive)
+Levofloxacin             <=0.5       S (Sensitive)
+Nitrofurantoin           32          S (Sensitive)
+Trimethoprim/Sulfa       >4/76       R (Resistant)
+Gentamicin               <=1         S (Sensitive)
+Piperacillin/Tazo        <=4         S (Sensitive)
+
+Comment: Extended-spectrum beta-lactamase (ESBL) screen negative.
+
+===============================================================================
+                         BLOOD CULTURE
+===============================================================================
+Report Date: 01/15/2024  Time: 04:00  Status: Preliminary
+Collection: 2 sets, aerobic and anaerobic
+
+PRELIMINARY (24 hours): No growth to date
+PRELIMINARY (48 hours): No growth to date
+
+Report Date: 01/20/2024  Time: 08:00  Status: Final
+FINAL (5 days): No growth - NEGATIVE
+
+===============================================================================
+
+OVERALL SUMMARY:
+- Critical hyperkalemia requiring immediate treatment
+- Acute kidney injury (AKI) with significantly elevated creatinine
+- Diabetic emergency (DKA vs HHS) - elevated glucose with ketones
+- Urinary tract infection with E. coli (>100,000 CFU/mL)
+- Possible early sepsis (leukocytosis, thrombocytopenia)
+
+CRITICAL VALUES COMMUNICATED:
+1. Potassium 6.8 - notified Dr. Torres at 04:15, read-back confirmed
+2. Glucose 287 - notified with potassium call
+
+Report electronically signed by:
+Patricia Nguyen, MD - Laboratory Director
+01/15/2024 05:00
+
+--- END OF REPORT ---

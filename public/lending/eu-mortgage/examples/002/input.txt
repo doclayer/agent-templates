@@ -1,0 +1,228 @@
+================================================================================
+       EUROPEAN STANDARDISED INFORMATION SHEET (ESIS)
+       FICHE D'INFORMATION STANDARDISEE EUROPEENNE
+================================================================================
+
+Ce document a ete etabli pour: Jean-Pierre MARTIN
+Date d'emission: 20 Octobre 2024
+
+Ce document ne constitue pas une offre de pret. Il est etabli sur la base
+des informations que vous avez fournies et des conditions actuelles du marche.
+
+================================================================================
+1. PRETEUR / LENDER
+================================================================================
+
+Nom: Credit Immobilier de France
+Adresse: 45 Avenue des Champs-Elysees, 75008 Paris, France
+Telephone: +33 1 44 55 66 77
+Email: contact@credit-immobilier.fr
+Autorite de Surveillance: Autorite de Controle Prudentiel et de Resolution (ACPR)
+Numero d'Enregistrement: FR-789456123
+
+================================================================================
+2. INTERMEDIAIRE DE CREDIT / CREDIT INTERMEDIARY
+================================================================================
+
+Nom: Courtage Habitat SARL
+Adresse: 12 Rue de la Paix, 75002 Paris
+ORIAS: 12345678
+
+================================================================================
+3. CARACTERISTIQUES PRINCIPALES DU PRET / MAIN FEATURES OF THE LOAN
+================================================================================
+
+Type de Credit: Pret Immobilier avec garantie hypothecaire
+Objet du Credit: Acquisition residence principale
+
+Montant du Pret: EUR 280,000.00
+Devise: Euro (EUR)
+Duree: 240 mois (20 ans)
+Date de Debut: 01 Novembre 2024
+Date d'Echeance: 01 Novembre 2044
+
+Type de Taux: Taux fixe sur toute la duree
+Taux d'Interet Nominal: 3.45% par an
+
+Type de Remboursement: Amortissable (Mensualites constantes)
+
+Montant Total Du: EUR 396,456.00
+  - Comprend le capital, les interets et tous les frais obligatoires
+
+Mensualite: EUR 1,615.23
+
+================================================================================
+4. TAUX D'INTERET ET AUTRES FRAIS / INTEREST RATE AND OTHER COSTS
+================================================================================
+
+Taux Annuel Effectif Global (TAEG): 3.78%
+
+Le TAEG inclut:
+- Taux d'interet nominal: 3.45%
+- Frais de dossier: EUR 1,400.00 (0.50% du montant)
+- Frais d'expertise: EUR 350.00
+- Frais de garantie (Caution Credit Logement): EUR 2,240.00
+- Frais de courtage: EUR 2,800.00 (1% du montant)
+
+Couts NON inclus dans le TAEG:
+- Assurance habitation (obligatoire): environ EUR 45.00/mois
+- Assurance emprunteur (obligatoire): EUR 65.00/mois
+
+================================================================================
+5. FREQUENCE ET NOMBRE DES VERSEMENTS / FREQUENCY AND NUMBER OF PAYMENTS
+================================================================================
+
+Frequence de Paiement: Mensuel
+Nombre de Paiements: 240
+Montant Mensuel: EUR 1,615.23
+
+Echeancier:
+Mois 1-240: EUR 1,615.23 par mois (taux fixe)
+
+================================================================================
+6. MONTANT DE CHAQUE TRANCHE / AMOUNT OF EACH INSTALMENT
+================================================================================
+
+Mensualite fixe sur 20 ans:
+Paiement Mensuel: EUR 1,615.23
+  - Part capital (An 1): environ EUR 810.00
+  - Part interets (An 1): environ EUR 805.23
+
+A la fin du pret (Annee 20):
+- Solde restant: EUR 0.00
+
+================================================================================
+7. TABLEAU D'AMORTISSEMENT INDICATIF / ILLUSTRATIVE REPAYMENT TABLE
+================================================================================
+
+Annee   Paiement      Capital       Interets      Solde
+----    -----------   -----------   -----------   -----------
+1       19,382.76     9,720.00      9,662.76      270,280.00
+2       19,382.76     10,057.00     9,325.76      260,223.00
+3       19,382.76     10,406.00     8,976.76      249,817.00
+4       19,382.76     10,768.00     8,614.76      239,049.00
+5       19,382.76     11,143.00     8,239.76      227,906.00
+...
+20      19,382.76     18,456.00     926.76        0.00
+
+================================================================================
+8. OBLIGATIONS SUPPLEMENTAIRES / ADDITIONAL OBLIGATIONS
+================================================================================
+
+Conditions pour l'obtention du pret:
+
+1. GARANTIE: Caution Credit Logement (garantie bancaire)
+   - Pas d'inscription hypothecaire
+   - Frais de mainlevee non applicables
+
+2. ASSURANCE EMPRUNTEUR: Assurance deces-invalidite obligatoire
+   - Quotite: 100% sur chaque tete
+   - Possibilite de delegation d'assurance (loi Lagarde)
+
+3. DOMICILIATION: Domiciliation des revenus pendant 10 ans
+   - Avantage: reduction de taux de 0.10%
+
+4. RATIO D'ENDETTEMENT: Ne doit pas exceder 35%
+
+================================================================================
+9. REMBOURSEMENT ANTICIPE / EARLY REPAYMENT
+================================================================================
+
+Vous avez le droit de rembourser ce pret par anticipation, en tout ou partie.
+
+Conditions de Remboursement Anticipe:
+- Autorise a tout moment pendant la duree du pret
+- Remboursement partiel minimum: EUR 10% du capital initial
+
+Indemnite de Remboursement Anticipe (IRA):
+- Maximum legal: 3% du capital restant du OU 6 mois d'interets
+  (le montant le plus faible)
+- Exoneration si: vente suite a mutation professionnelle, deces,
+  cessation d'activite
+
+================================================================================
+10. CARACTERISTIQUES FLEXIBLES / FLEXIBLE FEATURES
+================================================================================
+
+Modulation des Echeances:
+- Augmentation: jusqu'a +30% de la mensualite initiale
+- Diminution: jusqu'a -30% de la mensualite initiale (max 2 fois)
+- Disponible apres 12 mois de remboursement
+
+Report d'Echeance:
+- Disponible apres 24 mois
+- Maximum 12 mois sur la duree du pret
+- Les interets continuent a courir
+
+Transférabilité:
+- Le pret peut etre transfere sur un nouveau bien sous reserve
+  d'accord du preteur
+
+================================================================================
+11. AUTRES DROITS DE L'EMPRUNTEUR / OTHER RIGHTS OF THE BORROWER
+================================================================================
+
+Delai de Reflexion:
+- Vous disposez d'un delai de reflexion de 10 jours calendaires minimum
+- Ce delai commence a la reception de l'offre de pret
+- L'offre ne peut etre acceptee avant le 11eme jour
+
+================================================================================
+12. RECLAMATIONS / COMPLAINTS
+================================================================================
+
+Pour toute reclamation:
+Credit Immobilier de France
+Service Reclamations
+45 Avenue des Champs-Elysees
+75008 Paris
+
+En cas de litige non resolu:
+Mediateur de l'ASF
+75854 Paris Cedex 17
+
+================================================================================
+13. NON-RESPECT DES ENGAGEMENTS / NON-COMPLIANCE WITH COMMITMENTS
+================================================================================
+
+Consequences en cas de Retard de Paiement:
+- Frais de lettre de relance: EUR 15.00
+- Interets de retard: taux nominal + 3%
+- Apres 60 jours: le pret peut etre declare exigible
+- La garantie Credit Logement peut etre mise en jeu
+
+================================================================================
+14. INFORMATIONS COMPLEMENTAIRES / ADDITIONAL INFORMATION
+================================================================================
+
+Details du Bien:
+Adresse: 23 Rue du Faubourg Saint-Honore, 75008 Paris, France
+Type: Appartement (3 pieces)
+Surface: 72 metres carres
+Annee de Construction: 1920 (renove 2018)
+Cadastre: Section AB, Parcelle 456
+
+Evaluation:
+Prix d'Acquisition: EUR 380,000.00
+Valeur Estimee: EUR 380,000.00
+Ratio Pret/Valeur (LTV): 73.7%
+Apport Personnel: EUR 100,000.00
+
+================================================================================
+15. AUTORITE DE SURVEILLANCE / SUPERVISORY AUTHORITY
+================================================================================
+
+Le preteur est supervise par:
+Autorite de Controle Prudentiel et de Resolution (ACPR)
+4 Place de Budapest
+75436 Paris Cedex 09
+France
+
+================================================================================
+
+Je/Nous accusons reception de ce document ESIS.
+
+Signature: _________________________ Date: _____________
+           Jean-Pierre MARTIN
+
+================================================================================

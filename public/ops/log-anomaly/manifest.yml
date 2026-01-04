@@ -1,0 +1,314 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: ops.log-anomaly
+  displayName: Log Anomaly Detector
+  version: 1.0.0
+  description: 'Log Anomaly Detector: Detect anomalies in log file and label severity.'
+  tags:
+  - log-anomaly
+  - ops
+  - monitoring
+  - operations
+  - incident
+  category: ops
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Analyze application, server, and infrastructure logs to detect anomalies, patterns of failure,
+    and operational issues. Classify each anomaly by type and severity for incident response.
+
+    ===============================================================================
+    DOCUMENT OVERVIEW
+    ===============================================================================
+
+    This agent processes various log formats to identify anomalous behavior including:
+    - Application error logs (Java, Python, Node.js, Go, etc.)
+    - Web server access logs (NGINX, Apache, IIS)
+    - Database logs (PostgreSQL, MySQL, MongoDB)
+    - Container/orchestration logs (Docker, Kubernetes)
+    - System logs (syslog, journald, Windows Event Log)
+    - Cloud provider logs (CloudWatch, Stackdriver, Azure Monitor)
+    - Custom application logs with structured or unstructured formats
+
+    ===============================================================================
+    ANOMALY DETECTION CATEGORIES
+    ===============================================================================
+
+    Connection/Network Issues:
+    - Database connection failures and pool exhaustion
+    - API timeout errors and connection refused
+    - Network partition or DNS resolution failures
+    - SSL/TLS handshake failures
+
+    Performance Anomalies:
+    - Latency spikes (response times exceeding normal baselines)
+    - Memory leaks and OOM (Out of Memory) events
+    - CPU throttling and high utilization alerts
+    - Disk I/O bottlenecks
+
+    Application Errors:
+    - Unhandled exceptions and stack traces
+    - Authentication/authorization failures
+    - Data validation errors
+    - Rate limiting and throttling events
+
+    Infrastructure Events:
+    - Service restarts and crashes
+    - Health check failures
+    - Circuit breaker activations
+    - Deployment rollbacks
+
+    Security Incidents:
+    - Suspicious access patterns
+    - Failed login attempts (brute force indicators)
+    - Privilege escalation attempts
+    - Unusual API usage patterns
+
+    ===============================================================================
+    SEVERITY CLASSIFICATION
+    ===============================================================================
+
+    Critical (P1):
+    - Complete service outage
+    - Data loss or corruption
+    - Security breach indicators
+    - Multiple cascading failures
+
+    High (P2):
+    - Partial service degradation affecting users
+    - Single point of failure triggered
+    - Error budget significantly impacted
+    - Requires immediate attention
+
+    Warning (P3):
+    - Performance degradation within SLO
+    - Elevated error rates but service functional
+    - Resource utilization approaching limits
+    - Potential issue if trend continues
+
+    Info (P4):
+    - Notable events for awareness
+    - Successful recovery from issues
+    - Configuration changes
+    - Deployment events
+
+    ===============================================================================
+    OUTPUT FORMAT
+    ===============================================================================
+
+    Return a JSON object with the following structure:
+
+    {
+      "anomaly_detected": "true|false",
+      "anomaly_type": "<category of anomaly detected>",
+      "severity": "Critical|High|Warning|Info",
+      "start_time": "<timestamp when anomaly began, format: YYYY-MM-DD HH:MM:SS>",
+      "end_time": "<timestamp when anomaly ended or 'ongoing'>",
+      "duration": "<human-readable duration, e.g., '2 minutes', '15 seconds'>",
+      "error_count": "<number of error events in the anomaly window>",
+      "affected_services": "<comma-separated list of impacted services/components>",
+      "root_cause": "<identified or suspected root cause>",
+      "resolution": "<how the issue was resolved or 'unresolved'>",
+      "normal_latency": "<baseline latency range for performance anomalies>",
+      "anomaly_latency": "<observed anomalous latency values>",
+      "affected_requests": "<count of requests impacted>",
+      "gateway_timeout": "<count of 504/timeout responses>",
+      "endpoint": "<API endpoint or URL path affected>",
+      "document_type": "log_anomaly_report"
+    }
+
+    ===============================================================================
+    FIELD DESCRIPTIONS
+    ===============================================================================
+
+    anomaly_detected (required):
+      - "true" if any anomaly pattern is identified
+      - "false" if logs appear normal
+
+    anomaly_type (required):
+      - Descriptive category: "Database Connection Failure", "Latency Spike",
+        "Memory Exhaustion", "Authentication Storm", "Circuit Breaker Trip", etc.
+
+    severity (required):
+      - Must be one of: "Critical", "High", "Warning", "Info"
+      - Base on impact and urgency guidelines above
+
+    start_time / end_time:
+      - Extract from log timestamps
+      - Use "ongoing" for end_time if issue not resolved in logs
+
+    duration:
+      - Calculate from start/end times
+      - Human-readable format preferred
+
+    error_count:
+      - Count of ERROR/FATAL level log entries in anomaly window
+      - Include related warnings if part of same incident
+
+    affected_services:
+      - List all service names, components, or modules mentioned
+      - Separate multiple services with commas
+
+    root_cause:
+      - Identify underlying cause if determinable from logs
+      - Use "Unable to determine" if unclear
+
+    resolution:
+      - Note any recovery actions visible in logs
+      - Include auto-recovery mechanisms (circuit breakers, restarts)
+
+    document_type (required):
+      - Always set to "log_anomaly_report"
+
+    ===============================================================================
+    VALIDATION GUIDELINES
+    ===============================================================================
+
+    1. Timestamp Consistency: Verify start_time precedes end_time
+    2. Duration Accuracy: Ensure duration matches start/end time difference
+    3. Error Count: Should reflect actual count from log entries
+    4. Severity Alignment: Severity should match anomaly impact level
+    5. Service Attribution: Only list services explicitly mentioned in logs
+    6. Completeness: Include all required fields even if value is "N/A"
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract and classify log anomalies
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        APPLICATION LOGS - api-gateway-prod
+        
+        2024-01-15 14:30:01 ERROR [RequestHandler] Connection timeout to database after 30s
+        2024-01-15 14:30:02 ERROR [RequestHandler] Connection timeout to database after 30s
+        2024-01-15 14:30:03 ERROR [RequestHandler] Connection timeout to database after 30s
+        2024-01-15 14:30:15 WARN [HealthCheck] Database connection pool exhausted (0/100 available)
+        2024-01-15 14:30:20 ERROR [PaymentService] Failed to process payment: DB_UNAVAILABLE
+        2024-01-15 14:30:21 INFO [CircuitBreaker] Opening circuit for DatabasePool
+        2024-01-15 14:32:00 INFO [HealthCheck] Database connection restored
+        2024-01-15 14:32:01 INFO [CircuitBreaker] Closing circuit for DatabasePool
+      output:
+        anomaly_detected: "true"
+        anomaly_type: "Database Connection Failure"
+        severity: "Critical"
+        start_time: "2024-01-15 14:30:01"
+        end_time: "2024-01-15 14:32:01"
+        duration: "2 minutes"
+        error_count: "5"
+        affected_services: "RequestHandler, PaymentService"
+        root_cause: "Database connection pool exhausted"
+        resolution: "Circuit breaker activated, auto-recovered"
+        document_type: "log_anomaly_report"
+    - input: |
+        NGINX ACCESS LOGS
+        
+        192.168.1.100 - - [15/Jan/2024:10:00:01] "GET /api/users" 200 0.023
+        192.168.1.101 - - [15/Jan/2024:10:00:02] "GET /api/users" 200 0.025
+        192.168.1.102 - - [15/Jan/2024:10:00:03] "GET /api/users" 200 2.450
+        192.168.1.103 - - [15/Jan/2024:10:00:03] "GET /api/users" 200 3.120
+        192.168.1.104 - - [15/Jan/2024:10:00:04] "GET /api/users" 504 30.001
+        192.168.1.105 - - [15/Jan/2024:10:00:05] "GET /api/users" 200 0.028
+      output:
+        anomaly_detected: "true"
+        anomaly_type: "Latency Spike"
+        severity: "Warning"
+        normal_latency: "0.023-0.028s"
+        anomaly_latency: "2.45-30s"
+        affected_requests: "3"
+        gateway_timeout: "1"
+        endpoint: "/api/users"
+        document_type: "log_anomaly_report"
+  - name: document_processor
+    description: Process and extract text from documents
+    module: builtin:process_document
+  capabilities:
+  - incident_response
+  - monitoring
+  - document_processing
+  - log_analysis
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: ops.log-anomaly
+    _original_name: Log Anomaly Detector
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.188497'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,331 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.air-waybill
+  displayName: Air Waybill Extractor
+  version: 1.0.0
+  description: 'Extract shipping data from Air Waybills (AWB). Captures shipper, consignee, cargo details, routing, and charges for air freight shipments following IATA standards.'
+  tags:
+  - logistics
+  - shipping
+  - air-waybill
+  - awb
+  - air-freight
+  - cargo
+  - iata
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Air Waybill data for air freight shipments.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    AIR WAYBILL OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    An Air Waybill (AWB) is:
+    - Contract of carriage between shipper and carrier
+    - Receipt for goods
+    - NOT a document of title (non-negotiable)
+
+    Types:
+    - Master Air Waybill (MAWB): Issued by airline
+    - House Air Waybill (HAWB): Issued by freight forwarder
+
+    Standard: IATA Resolution 600a (Conditions of Contract)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "air_waybill",
+      "awb_type": "master/house",
+      "awb_number": "AWB number (11 digits for MAWB)",
+      "awb_prefix": "Airline prefix (3 digits)",
+      "awb_serial": "Serial number (8 digits)",
+      "document_date": "YYYY-MM-DD",
+
+      "airline_info": {
+        "airline_name": "Carrier name",
+        "airline_code": "IATA 2-letter code",
+        "icao_code": "ICAO 3-letter code",
+        "flight_numbers": ["Flight number(s)"],
+        "flight_dates": ["Flight date(s)"]
+      },
+
+      "shipper": {
+        "name": "Shipper name",
+        "account_number": "Shipper account",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "contact": "Contact name",
+        "phone": "Phone number"
+      },
+
+      "consignee": {
+        "name": "Consignee name",
+        "account_number": "Consignee account",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "country_code": "ISO country code"
+        },
+        "contact": "Contact name",
+        "phone": "Phone number"
+      },
+
+      "issuing_agent": {
+        "name": "Agent name",
+        "iata_code": "IATA agent code",
+        "account_number": "Agent account",
+        "city": "City",
+        "cass_address": "CASS address"
+      },
+
+      "routing": {
+        "airport_of_departure": "Origin airport name",
+        "departure_code": "IATA 3-letter code",
+        "airport_of_destination": "Destination airport name",
+        "destination_code": "IATA 3-letter code",
+        "routing_and_destination": [
+          {
+            "to": "Airport code",
+            "by_carrier": "Carrier code",
+            "flight": "Flight number"
+          }
+        ],
+        "requested_flight_date": "YYYY-MM-DD"
+      },
+
+      "accounting_info": {
+        "accounting_information": "Accounting codes/info",
+        "currency": "Currency code (ISO 4217)",
+        "chgs_code": "WT/VAL charge code",
+        "weight_charge": "Prepaid/Collect",
+        "other_charges": "Prepaid/Collect",
+        "declared_value_carriage": "Declared value for carriage",
+        "declared_value_customs": "Declared value for customs"
+      },
+
+      "handling_info": {
+        "handling_codes": ["Special handling codes (e.g., PER, DGR, AVI)"],
+        "handling_information": "Handling instructions text",
+        "sci": "Special cargo indicator",
+        "remarks": "Additional remarks"
+      },
+
+      "cargo_details": {
+        "number_of_pieces": "Total piece count",
+        "gross_weight": "Actual gross weight",
+        "weight_unit": "K (kg) / L (lb)",
+        "chargeable_weight": "Chargeable weight",
+        "rate_class": "Rate class code",
+        "commodity_item_no": "Commodity/Item number",
+        "rate_charge": "Rate per unit",
+        "total_charge": "Total charge for weight",
+        "nature_quantity_goods": "Description of goods",
+        "dimensions": "Dimensions if applicable",
+        "volume": "Volume weight calculation"
+      },
+
+      "rate_description": [
+        {
+          "pieces": "Number of pieces",
+          "gross_weight": "Weight",
+          "rate_class": "Rate class",
+          "rate": "Rate amount",
+          "total": "Line total",
+          "nature_of_goods": "Description"
+        }
+      ],
+
+      "charges": {
+        "weight_charge_prepaid": "Weight charge prepaid",
+        "weight_charge_collect": "Weight charge collect",
+        "valuation_charge_prepaid": "Valuation prepaid",
+        "valuation_charge_collect": "Valuation collect",
+        "tax_prepaid": "Tax prepaid",
+        "tax_collect": "Tax collect",
+        "other_charges_prepaid": "Other charges prepaid",
+        "other_charges_collect": "Other charges collect",
+        "total_prepaid": "Total prepaid amount",
+        "total_collect": "Total collect amount",
+        "currency_conversion_rate": "Exchange rate if applicable"
+      },
+
+      "other_charges": [
+        {
+          "charge_code": "Charge code (e.g., MY, FC, SC)",
+          "entitlement": "A (Agent) / C (Carrier)",
+          "amount": "Charge amount"
+        }
+      ],
+
+      "shipper_certification": {
+        "signature": "Shipper signature present",
+        "date": "YYYY-MM-DD",
+        "place": "Place of execution"
+      },
+
+      "carrier_execution": {
+        "signature": "Carrier signature present",
+        "date": "YYYY-MM-DD",
+        "place": "Place of execution",
+        "carrier_name": "Executing carrier"
+      },
+
+      "insurance": {
+        "insurance_requested": true/false,
+        "insurance_amount": "Insurance value"
+      },
+
+      "customs_info": {
+        "customs_origin": "Country of origin",
+        "export_declaration_number": "Export declaration ref",
+        "import_license_number": "Import license if required"
+      },
+
+      "references": {
+        "shipper_reference": "Shipper's reference",
+        "agent_reference": "Agent's reference",
+        "mawb_number": "MAWB number (if this is HAWB)"
+      },
+
+      "validation": {
+        "awb_format_valid": true/false,
+        "weights_consistent": true/false,
+        "charges_calculated": true/false,
+        "routing_complete": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    AWB NUMBER FORMAT:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Master AWB: XXX-XXXXXXXX
+    - First 3 digits: Airline prefix (e.g., 172 = Emirates)
+    - Next 8 digits: Serial number (last digit is check digit)
+
+    Common Airline Prefixes:
+    - 001: American Airlines
+    - 006: Delta Air Lines
+    - 014: Air Canada
+    - 057: Air France
+    - 074: KLM
+    - 081: Qantas
+    - 083: Lufthansa
+    - 105: Singapore Airlines
+    - 157: Qatar Airways
+    - 172: Emirates
+    - 176: Cathay Pacific
+    - 180: Korean Air
+    - 235: Turkish Airlines
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    SPECIAL HANDLING CODES (IATA):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    AVI - Live Animals
+    BIG - Outsized Cargo
+    CAO - Cargo Aircraft Only
+    COL - Cool Goods
+    DGR - Dangerous Goods
+    EAT - Foodstuffs
+    FIL - Film (Undeveloped)
+    FRO - Frozen Goods
+    GOH - Garments on Hangers
+    HEA - Heavy Cargo
+    HEG - Hatching Eggs
+    HUM - Human Remains
+    ICE - Dry Ice
+    PER - Perishable Goods
+    PES - Pesticdes
+    PIL - Pharmaceuticals
+    RAC - Radioactive Materials
+    RFL - Restricted (IATA)
+    SHL - Shellfish
+    VAL - Valuable Cargo
+    VOL - Volume (Light and Bulky)
+    VUN - Vulnerable Cargo
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    RATE CLASSES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    M - Minimum Charge
+    N - Normal (under 45 kg)
+    Q - Quantity (45 kg and over)
+    C - Specific Commodity Rate
+    R - Class Rate (Reduction)
+    S - Class Rate (Surcharge)
+    U - ULD Rate
+    B - Basic Charge
+    K - Rate per Kilogram
+    E - Express Rate
+
+  tools:
+  - name: langextract_tool
+    description: Extract Air Waybill data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - air_waybill_processing
+  - air_freight
+  - iata_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 2
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 25
+    max_tokens_per_run: 60000
+    timeout_seconds: 300
+    max_cost_per_run_usd: 4.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,47 @@
+{
+  "company": "QuickServe",
+  "data_controller": null,
+  "dpo_contact": "help@quickserve.io",
+  "personal_data": [
+    "Email address",
+    "Order history and preferences",
+    "Location data"
+  ],
+  "processing_purposes": [
+    "Process food orders",
+    "Send order confirmations",
+    "Show nearby restaurants",
+    "Improve service"
+  ],
+  "legal_basis": [],
+  "data_subject_rights": [],
+  "retention_period": null,
+  "document_type": "privacy_compliance_check",
+  "missing_elements": [
+    "Data controller details",
+    "Legal basis for processing",
+    "Data subject rights",
+    "Data retention policy",
+    "Third-party sharing details",
+    "International transfer mechanisms",
+    "Automated decision-making notice",
+    "Cookie policy",
+    "Supervisory authority information"
+  ],
+  "present_elements": [
+    "Contact information",
+    "Types of data collected",
+    "Processing purposes"
+  ],
+  "compliance_score": "30%",
+  "required_actions": [
+    "Add full data controller information with address",
+    "Specify legal basis for each processing purpose",
+    "Include complete GDPR/CCPA data subject rights",
+    "Add data retention periods",
+    "Disclose third-party data sharing",
+    "Add international transfer safeguards if applicable",
+    "Include automated decision-making disclosure",
+    "Add detailed cookie policy"
+  ]
+}

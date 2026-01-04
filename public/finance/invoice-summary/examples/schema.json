@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "required": [
+    "invoice_number",
+    "vendor",
+    "invoice_date",
+    "due_date",
+    "total_amount"
+  ],
+  "properties": {
+    "invoice_number": {
+      "type": "string",
+      "description": "Invoice number"
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor"
+    },
+    "vendor_address": {
+      "type": "string",
+      "description": "Vendor address"
+    },
+    "client": {
+      "type": "string",
+      "description": "Client"
+    },
+    "client_address": {
+      "type": "string",
+      "description": "Client address"
+    },
+    "invoice_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Invoice date"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Due date"
+    },
+    "po_number": {
+      "type": "string",
+      "description": "Po number"
+    },
+    "services": {
+      "type": "string",
+      "description": "Services"
+    },
+    "total_amount": {
+      "type": "string",
+      "description": "Total "
+    }
+  },
+  "additionalProperties": false
+}

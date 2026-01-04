@@ -1,0 +1,82 @@
+{
+  "title": "Efficacy and Safety of GLP-1 Receptor Agonists for Weight Management in Adults with Overweight or Obesity: A Systematic Review and Network Meta-Analysis",
+  "authors": [
+    "Jennifer K. Martinez",
+    "David Chen",
+    "Sarah Thompson",
+    "Michael O'Brien",
+    "Amanda Liu",
+    "Robert Fischer",
+    "Elena Petrova",
+    "James Williams",
+    "Karen Singh",
+    "Thomas Anderson",
+    "Global Obesity Research Consortium"
+  ],
+  "publication_date": "2024-06-15",
+  "venue": "The Lancet Diabetes & Endocrinology",
+  "venue_type": "journal",
+  "doi": "10.1016/S2213-8587(24)00147-2",
+  "arxiv_id": "",
+  "abstract": "Systematic review and network meta-analysis of 47 RCTs (n=52,847) comparing GLP-1 receptor agonists for weight management, finding dual/triple incretin agonists (tirzepatide, retatrutide) achieve 20-24% weight loss, representing a paradigm shift in pharmacological obesity treatment.",
+  "methodology": [
+    "Systematic literature search of MEDLINE, Embase, Cochrane CENTRAL, ClinicalTrials.gov",
+    "Bayesian network meta-analysis with random effects models",
+    "SUCRA (Surface Under Cumulative Ranking Curve) ranking analysis",
+    "Risk of bias assessment using Cochrane RoB 2 tool",
+    "PRISMA 2020 and GRADE evidence frameworks",
+    "Comparison-adjusted funnel plots for publication bias assessment",
+    "PROSPERO pre-registration (CRD42024512847)"
+  ],
+  "results": "47 RCTs (n=52,847) analyzed. Weight loss vs placebo at 52-68 weeks: retatrutide 12mg -24.2%, tirzepatide 15mg -20.9%, tirzepatide 10mg -19.5%, semaglutide 2.4mg SC -14.9%, liraglutide 3.0mg -7.8%. For >=15% weight loss: tirzepatide 15mg achieved 72.4% (OR 28.4 vs placebo). Moderate heterogeneity (I2=48%), low risk of bias in 72% of trials. No increase in serious adverse events.",
+  "impact": "Establishes evidence hierarchy for GLP-1 agonist selection in obesity treatment; demonstrates dual/triple incretin agonists achieve weight loss comparable to bariatric surgery; provides framework for tiered treatment approach based on efficacy targets and tolerability",
+  "citation_count": null,
+  "key_contributions": [
+    "Largest network meta-analysis comparing all approved and investigational GLP-1 agonists (47 RCTs, 52,847 participants)",
+    "First comparative efficacy ranking including novel triple agonist retatrutide",
+    "SUCRA rankings: retatrutide (0.98), tirzepatide 15mg (0.89), tirzepatide 10mg (0.78)",
+    "Demonstrates 20-24% weight loss with dual/triple agonists approaches surgical outcomes",
+    "Comprehensive safety analysis showing no increased serious adverse events vs placebo"
+  ],
+  "keywords": [
+    "GLP-1 receptor agonists",
+    "Obesity",
+    "Weight management",
+    "Network meta-analysis",
+    "Tirzepatide",
+    "Semaglutide",
+    "Systematic review",
+    "Incretin agonists"
+  ],
+  "research_field": "Endocrinology / Obesity Medicine / Clinical Pharmacology",
+  "document_type": "journal_article",
+  "study_design": "Systematic review and network meta-analysis",
+  "meta_analysis_details": {
+    "databases_searched": [
+      "MEDLINE",
+      "Embase",
+      "Cochrane CENTRAL",
+      "ClinicalTrials.gov"
+    ],
+    "search_date_range": "Inception to March 1, 2024",
+    "included_studies": 47,
+    "total_participants": 52847,
+    "treatments_compared": 9,
+    "statistical_framework": "Bayesian random effects model",
+    "heterogeneity": "Moderate (tau=0.04, I2=48%)",
+    "risk_of_bias": "Low in 72%, some concerns in 23%, high in 4%",
+    "registration": "PROSPERO CRD42024512847"
+  },
+  "primary_outcome": "Percentage change in body weight from baseline at 52-68 weeks",
+  "secondary_outcomes": [
+    "Proportion achieving >=5%, >=10%, >=15%, >=20% weight loss",
+    "Changes in HbA1c, systolic blood pressure, triglycerides",
+    "Treatment discontinuation due to adverse events"
+  ],
+  "funding": [
+    "NIH R01DK124589",
+    "UK Medical Research Council MR/T025115/1",
+    "Novo Nordisk Foundation NNF20OC0064828"
+  ],
+  "conflicts_of_interest": "Lead author consulting fees from Novo Nordisk and Eli Lilly; one author research funding from Pfizer"
+}

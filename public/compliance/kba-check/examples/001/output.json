@@ -1,0 +1,87 @@
+{
+  "customer_name": "Jennifer Marie Anderson",
+  "customer_id": "CUST-2024-00892",
+  "date_of_birth": "1987-09-14",
+  "ssn_last_four": "6742",
+  "verification_date": "2024-05-22T14:32:18Z",
+  "verification_provider": "IDVerify Solutions",
+  "session_id": "KBA-2024-05-22-78432",
+  "attempt_number": 1,
+  "questions": [
+    {
+      "question_id": "Q1",
+      "category": "ADDRESS_HISTORY",
+      "question_text": "Which of the following streets have you previously lived on?",
+      "answer_provided": "Oak Street",
+      "correct_answer": "Oak Street",
+      "result": "MATCH",
+      "data_source": "Credit Bureau Records",
+      "response_time_seconds": 28
+    },
+    {
+      "question_id": "Q2",
+      "category": "FINANCIAL",
+      "question_text": "Which bank held your auto loan between 2019 and 2021?",
+      "answer_provided": "Bank of America",
+      "correct_answer": "Bank of America",
+      "result": "MATCH",
+      "data_source": "Credit Bureau Records",
+      "response_time_seconds": 45
+    },
+    {
+      "question_id": "Q3",
+      "category": "PROPERTY",
+      "question_text": "What is the approximate purchase price range of your current property?",
+      "answer_provided": "$350,000-$500,000",
+      "correct_answer": "$350,000-$500,000",
+      "result": "MATCH",
+      "data_source": "Public Property Records",
+      "response_time_seconds": 32
+    },
+    {
+      "question_id": "Q4",
+      "category": "EMPLOYMENT",
+      "question_text": "Which of the following companies were you employed by between 2015 and 2018?",
+      "answer_provided": "TechStart Inc",
+      "correct_answer": "TechStart Inc",
+      "result": "MATCH",
+      "data_source": "Employment Verification Database",
+      "response_time_seconds": 51
+    },
+    {
+      "question_id": "Q5",
+      "category": "PERSONAL",
+      "question_text": "In which city was your mother born?",
+      "answer_provided": "Boston",
+      "correct_answer": "Boston",
+      "result": "MATCH",
+      "data_source": "Public Records",
+      "response_time_seconds": 38
+    }
+  ],
+  "questions_total": 5,
+  "questions_correct": 5,
+  "questions_incorrect": 0,
+  "questions_timeout": 0,
+  "questions_no_data": 0,
+  "pass_threshold": 4,
+  "overall_result": "PASS",
+  "confidence_score": 0.98,
+  "verification_sources": [
+    "Experian Credit Bureau",
+    "TransUnion Credit Bureau",
+    "Public Property Records (County Assessor)",
+    "Employment Verification Database",
+    "Public Records (Vital Statistics)"
+  ],
+  "risk_indicators": [],
+  "fraud_flags": [],
+  "session_duration_seconds": 263,
+  "ip_address": "98.45.123.67",
+  "device_info": "Chrome 124.0 on Windows 11",
+  "geographic_location": "Portland, Oregon, USA",
+  "recommended_action": "APPROVE",
+  "action_taken": null,
+  "reviewer_notes": null,
+  "document_type": "kba_verification_report"
+}

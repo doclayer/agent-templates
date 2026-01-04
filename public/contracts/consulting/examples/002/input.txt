@@ -1,0 +1,210 @@
+INDEPENDENT CONTRACTOR AGREEMENT
+
+This Independent Contractor Agreement (the "Agreement") is entered into effective as of April 15, 2025 ("Effective Date"), by and between:
+
+FINTECH DYNAMICS LLC
+A California limited liability company
+1200 Financial District Plaza, 25th Floor
+San Francisco, CA 94111
+("Client")
+
+AND
+
+APEX TECHNOLOGY CONSULTING, INC.
+A New York corporation
+350 Madison Avenue, Suite 1500
+New York, NY 10017
+("Contractor")
+
+1. ENGAGEMENT
+
+1.1 Client hereby engages Contractor to provide specialized financial technology consulting services as described in Exhibit A (the "Services").
+
+1.2 This is a project-based engagement for the development and implementation of a real-time fraud detection system.
+
+2. TERM
+
+2.1 Project Duration. This Agreement shall be effective from the Effective Date and shall continue until project completion, estimated to be December 31, 2025, unless earlier terminated.
+
+2.2 Milestones. The project shall be completed according to the following milestones:
+- Phase 1 (Requirements & Design): May 31, 2025
+- Phase 2 (Development): August 31, 2025
+- Phase 3 (Testing & Integration): October 31, 2025
+- Phase 4 (Deployment & Training): December 31, 2025
+
+2.3 Termination by Client. Client may terminate this Agreement at any time upon fourteen (14) days written notice. Upon such termination, Client shall pay for all Services completed through the termination date plus any non-cancellable expenses.
+
+2.4 Termination for Cause. Either party may terminate immediately if the other party commits a material breach that is not cured within ten (10) days of written notice, or upon the other party's insolvency.
+
+3. COMPENSATION
+
+3.1 Fixed Project Fee. Client shall pay Contractor a total fixed fee of Four Hundred Seventy-Five Thousand Dollars ($475,000.00) for completion of all Services, payable as follows:
+
+(a) Upon execution: $95,000 (20%)
+(b) Phase 1 completion: $71,250 (15%)
+(c) Phase 2 completion: $118,750 (25%)
+(d) Phase 3 completion: $118,750 (25%)
+(e) Final delivery & acceptance: $71,250 (15%)
+
+3.2 Payment Terms. Invoices are due within fifteen (15) days of receipt (Net 15).
+
+3.3 Late Payment. Late payments shall accrue interest at 1.5% per month (18% annually) or the maximum rate allowed by law.
+
+3.4 Expenses. This is a fixed-fee engagement. All expenses are included in the project fee except for Client-requested travel, which shall be reimbursed at cost with prior written approval.
+
+4. INTELLECTUAL PROPERTY
+
+4.1 Work for Hire. All work product, code, documentation, and materials created by Contractor specifically for Client under this Agreement ("Deliverables") shall be considered works made for hire and shall be owned exclusively by Client.
+
+4.2 Assignment of Rights. Contractor hereby assigns to Client all right, title, and interest in and to the Deliverables, including all patent, copyright, trade secret, and other intellectual property rights.
+
+4.3 Contractor Tools. Contractor shall retain ownership of its proprietary tools, libraries, and frameworks existing prior to this Agreement or developed independently ("Contractor Tools"). Client is granted a non-exclusive, perpetual, royalty-free license to use any Contractor Tools incorporated into the Deliverables.
+
+4.4 Third-Party Components. Any third-party or open-source components shall be identified in the technical documentation, and Client shall be responsible for compliance with applicable licenses.
+
+4.5 No License Back to Contractor. Contractor shall have no right to use the Deliverables after project completion.
+
+5. INDEPENDENT CONTRACTOR
+
+5.1 Status. Contractor is engaged as an independent contractor. Nothing in this Agreement creates an employment relationship, agency, partnership, or joint venture.
+
+5.2 No Employment Benefits. Contractor is not entitled to any employment benefits including health insurance, retirement benefits, workers' compensation, unemployment insurance, or paid leave.
+
+5.3 Tax Obligations. Contractor is solely responsible for all income taxes, self-employment taxes, and any other tax obligations. Client will report payments on IRS Form 1099.
+
+5.4 Contractor's Personnel. Contractor may use employees or subcontractors to perform Services, provided that:
+(a) Contractor remains fully responsible for their performance;
+(b) All personnel are bound by confidentiality obligations at least as protective as this Agreement;
+(c) Key personnel (as identified in Exhibit B) may not be replaced without Client's prior consent.
+
+5.5 Insurance Obligations. Contractor shall maintain at its own expense:
+(a) Commercial General Liability: $2,000,000 per occurrence
+(b) Professional Liability (E&O): $5,000,000 per claim
+(c) Cyber Liability: $5,000,000 per occurrence
+(d) Workers' Compensation: As required by law
+
+5.6 Control of Work. Contractor has sole control over the manner and means of performing the Services, subject only to the requirement to meet project milestones and specifications.
+
+6. CONFIDENTIALITY
+
+6.1 Definition. "Confidential Information" includes all non-public business, technical, and financial information of Client, including customer data, algorithms, source code, business strategies, and system architecture.
+
+6.2 Protection. Contractor shall:
+(a) Protect Confidential Information using the same degree of care as for its own confidential information, but no less than reasonable care;
+(b) Limit access to personnel with a need to know;
+(c) Not use Confidential Information for any purpose other than performing Services;
+(d) Not disclose to any third party without prior written consent.
+
+6.3 Exceptions. Confidential Information excludes information that is publicly available through no fault of Contractor, already known to Contractor, independently developed, or required to be disclosed by law (with prompt notice to Client).
+
+6.4 Financial Data. Given the nature of Services, Contractor may have access to sensitive financial and personal data subject to regulations including GLBA, SOX, and state privacy laws. Contractor shall implement appropriate technical and organizational safeguards.
+
+6.5 Duration. Confidentiality obligations shall continue for five (5) years following completion or termination of this Agreement. Trade secrets shall be protected indefinitely.
+
+6.6 Return of Information. Upon completion or termination, Contractor shall return or securely destroy all Confidential Information and certify destruction in writing.
+
+7. DATA SECURITY
+
+7.1 Security Requirements. Contractor shall implement and maintain security controls consistent with SOC 2 Type II standards and Client's security policies (Exhibit C).
+
+7.2 Access Controls. Contractor personnel shall access Client systems only through approved methods with individual credentials.
+
+7.3 Background Checks. All Contractor personnel with access to Client systems shall have passed background checks within the past two (2) years.
+
+7.4 Incident Notification. Contractor shall notify Client within twenty-four (24) hours of discovering any security incident potentially affecting Client data.
+
+8. NON-SOLICITATION
+
+8.1 During the term and for eighteen (18) months thereafter, neither party shall directly solicit for employment any employee of the other party who was substantially involved in performing or receiving Services under this Agreement.
+
+8.2 This restriction does not apply to general recruiting efforts not targeted at specific individuals.
+
+9. REPRESENTATIONS AND WARRANTIES
+
+9.1 Contractor Warranties. Contractor represents and warrants that:
+(a) It has full authority to enter into this Agreement;
+(b) Services will be performed in a professional manner by qualified personnel;
+(c) Deliverables will materially conform to specifications for a period of ninety (90) days following acceptance;
+(d) Deliverables will not infringe any third-party intellectual property rights;
+(e) Contractor is in compliance with all applicable laws and regulations.
+
+9.2 Client Warranties. Client represents and warrants that:
+(a) It has authority to enter into this Agreement;
+(b) It has all necessary rights in any materials provided to Contractor.
+
+10. INDEMNIFICATION
+
+10.1 By Contractor. Contractor shall indemnify and defend Client from third-party claims arising from:
+(a) Contractor's breach of this Agreement;
+(b) Contractor's negligence or willful misconduct;
+(c) Infringement of intellectual property rights by the Deliverables;
+(d) Contractor's failure to comply with applicable laws;
+(e) Employment claims by Contractor's personnel.
+
+10.2 By Client. Client shall indemnify Contractor from third-party claims arising from:
+(a) Client's breach of this Agreement;
+(b) Client's use of Deliverables in violation of this Agreement or law;
+(c) Client materials infringing third-party rights.
+
+10.3 Procedure. The indemnifying party shall have control of defense and settlement, provided settlement does not require admission of liability by the indemnified party.
+
+11. LIMITATION OF LIABILITY
+
+11.1 Cap. EXCEPT FOR BREACHES OF CONFIDENTIALITY, INTELLECTUAL PROPERTY INFRINGEMENT, AND INDEMNIFICATION OBLIGATIONS, NEITHER PARTY'S TOTAL LIABILITY SHALL EXCEED THE TOTAL FEES PAID OR PAYABLE UNDER THIS AGREEMENT ($475,000).
+
+11.2 Consequential Damages. NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS, LOST DATA, OR BUSINESS INTERRUPTION.
+
+11.3 Exceptions. The limitations in this Section 11 shall not apply to:
+(a) Contractor's breach of confidentiality obligations;
+(b) Infringement of intellectual property rights;
+(c) Contractor's gross negligence or willful misconduct;
+(d) Contractor's indemnification obligations.
+
+12. INSURANCE
+
+12.1 Certificates. Contractor shall provide certificates of insurance within ten (10) days of execution and upon each policy renewal.
+
+12.2 Additional Insured. Client shall be named as additional insured on Contractor's Commercial General Liability policy.
+
+12.3 Claims Reporting. Contractor shall promptly notify Client of any claim that may affect coverage.
+
+13. GENERAL PROVISIONS
+
+13.1 Governing Law. This Agreement shall be governed by the laws of the State of California.
+
+13.2 Dispute Resolution. Disputes shall be resolved by binding arbitration under JAMS Comprehensive Arbitration Rules in San Francisco, California. The prevailing party shall be entitled to recover reasonable attorneys' fees.
+
+13.3 Entire Agreement. This Agreement, including all Exhibits, constitutes the entire agreement and supersedes all prior agreements.
+
+13.4 Amendments. Modifications require written agreement signed by authorized representatives of both parties.
+
+13.5 Assignment. Neither party may assign without prior written consent, except to an affiliate or in connection with a merger or sale of substantially all assets.
+
+13.6 Notices. Notices shall be in writing and delivered to the addresses above by certified mail, overnight courier, or email with confirmation.
+
+13.7 Severability. Invalid provisions shall be modified to the minimum extent necessary, with remaining provisions continuing in effect.
+
+13.8 Waiver. No waiver shall be effective unless in writing and signed by the waiving party.
+
+13.9 Counterparts. This Agreement may be executed in counterparts, including electronic signatures.
+
+IN WITNESS WHEREOF, the parties execute this Agreement as of the Effective Date.
+
+FINTECH DYNAMICS LLC                    APEX TECHNOLOGY CONSULTING, INC.
+
+By: _________________________          By: _________________________
+Name: Jennifer Park                    Name: Michael Rodriguez
+Title: Chief Technology Officer        Title: Managing Director
+Date: April 15, 2025                   Date: April 15, 2025
+
+
+EXHIBIT A - SCOPE OF SERVICES
+[Detailed technical specifications for fraud detection system]
+
+EXHIBIT B - KEY PERSONNEL
+Project Lead: Dr. Robert Chang
+Senior Architect: Maria Gonzalez
+Lead Developer: James Wilson
+
+EXHIBIT C - SECURITY REQUIREMENTS
+[Client security policies and SOC 2 requirements]

@@ -1,0 +1,96 @@
+QBR PREP DATA - CUSTOMER IN TRANSITION
+
+Customer: Nexus Healthcare Solutions
+Period: Q4 2024
+CSM: Position vacant (Maria Garcia resigned Dec 1)
+
+=== ACCOUNT STATUS ===
+
+MAJOR CHANGES THIS QUARTER:
+- Customer acquired by ParentCo Holdings (closed November 15)
+- Integration with parent company systems in progress
+- New executive team installed
+- Budget frozen pending integration planning
+- Previous CSM resigned during transition
+
+=== AVAILABLE DATA (Partial) ===
+
+Usage Data (October only - tracking broke Nov 1):
+- Active Users: 320 (target was 400)
+- API Calls: 1.4M
+- Feature Adoption: 10/15
+
+Usage Data (November-December): NOT AVAILABLE
+- Reason: Customer's SSO changed, broke our analytics integration
+- Status: Engineering ticket open, no ETA
+
+Support Data:
+- October: 8 tickets, 4.5/5 CSAT
+- November: 2 tickets (both "system access issues")
+- December: 0 tickets
+- Note: Zero tickets may indicate disengagement, not satisfaction
+
+=== STAKEHOLDER CHANGES ===
+
+Previous Contacts (pre-acquisition):
+- VP Operations: Sarah Mitchell - LEFT COMPANY
+- IT Director: James Park - PROMOTED to ParentCo CTO
+- Project Manager: Lisa Wong - STILL WITH CUSTOMER (new role TBD)
+
+New Contacts (post-acquisition):
+- Unknown - no introductions made yet
+- ParentCo has existing relationship with our competitor
+
+=== FINANCIAL STATUS ===
+
+Contract Status: Complex
+- Original contract: $180K ARR, expires March 2025
+- Acquisition clause triggered - contract under review
+- ParentCo Legal reviewing all vendor agreements
+- May be consolidated with ParentCo's existing tools
+
+Payment Status:
+- October payment: Received
+- November payment: "Pending review"
+- December payment: "Pending review"
+- AR Team note: "Don't escalate - sensitive situation"
+
+=== WHAT WE DON'T KNOW ===
+
+1. Will contract be renewed, renegotiated, or terminated?
+2. Who are the new decision makers?
+3. Is usage continuing or have they stopped using the product?
+4. What is ParentCo's existing tech stack?
+5. Are we a strategic fit for the combined entity?
+6. When will CSM position be filled?
+7. Will payments resume or is this a soft churn signal?
+
+=== BUSINESS VALUE ===
+
+ROI from pre-acquisition period:
+- Time savings: 200 hours/month (per customer's old VP)
+- But: Can't validate with new team
+- Success stories: 3 case studies approved
+- But: May need to be retracted if customer churns
+
+=== CSM NOTES (Last entry: November 30) ===
+
+"Customer going through acquisition. All projects paused. New contacts TBD.
+Recommend holding QBR until situation stabilizes. Cannot accurately report
+on Q4 given data gaps and organizational changes."
+
+=== QBR READINESS ===
+
+Required for QBR:
+- [ ] Usage metrics: INCOMPLETE
+- [ ] Executive attendees confirmed: NOT CONFIRMED
+- [ ] CSAT/NPS: NOT COLLECTED (no survey sent)
+- [ ] Renewal discussion: PREMATURE
+- [ ] Expansion opportunity: NOT APPLICABLE
+- [ ] Success metrics: OUTDATED
+
+Recommendation: Delay QBR until Q1 2025 when:
+1. New CSM assigned
+2. Analytics integration restored
+3. New stakeholders identified
+4. Contract status clarified

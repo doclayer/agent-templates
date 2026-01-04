@@ -1,0 +1,1 @@
+Edge case: Hourly rate consulting with monthly and annual caps, international consultant (Swiss) providing cross-border fintech regulatory services. Features CHF currency payments, complex expense reimbursement structure including business class travel, multi-jurisdiction tax and compliance considerations, and GDPR/Swiss data protection requirements.

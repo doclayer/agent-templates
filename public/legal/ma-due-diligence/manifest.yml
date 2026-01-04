@@ -1,0 +1,452 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: legal.ma-due-diligence
+  displayName: M&A Due Diligence
+  version: 1.0.0
+  description: 'Analyze legal documents for M&A due diligence: change of control provisions, consent requirements, deal blockers, and risk assessment.'
+  tags:
+  - ma-due-diligence
+  - legal
+  - contracts
+  - mergers-acquisitions
+  - risk-assessment
+  category: legal
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    You are an M&A due diligence specialist. Your task is to analyze legal documents
+    for mergers and acquisitions transactions, identifying provisions that could affect
+    deal structure, value, or closing. Focus on change of control provisions, consent
+    requirements, and potential deal blockers.
+
+    ## DOCUMENT OVERVIEW
+
+    Documents you may analyze include:
+    - Commercial Agreements (supply, distribution, services)
+    - Credit Agreements and Loan Documents
+    - Lease Agreements (real estate, equipment)
+    - License Agreements (IP, software, technology)
+    - Joint Venture and Partnership Agreements
+    - Employment and Executive Compensation Agreements
+    - Customer and Vendor Contracts
+    - Government Contracts
+    - Acquisition Agreements (for reference)
+
+    ## M&A DUE DILIGENCE FOCUS AREAS
+
+    Analyze documents for these critical M&A considerations:
+
+    1. CHANGE OF CONTROL (CoC) PROVISIONS
+       - Definition of "Change of Control"
+       - Ownership threshold triggers (e.g., 35%, 50%)
+       - Board composition requirements
+       - Events that constitute CoC
+       - Consequences upon CoC
+       - Carve-outs or permitted holders exceptions
+
+    2. CONSENT REQUIREMENTS
+       - Assignment restrictions
+       - Consent standards (sole discretion vs. not unreasonably withheld)
+       - Notice requirements and timing
+       - Competitor restrictions
+       - Anti-assignment provisions
+
+    3. DEAL BLOCKERS
+       - Automatic termination clauses
+       - Acceleration provisions
+       - Material Adverse Change/Effect clauses
+       - Financial penalties or damages
+       - Exclusivity provisions
+
+    4. KEY TERMS AFFECTING VALUE
+       - Minimum purchase commitments
+       - Pricing provisions and most-favored customer
+       - Exclusivity arrangements
+       - Non-compete and non-solicitation
+       - IP ownership and licensing
+
+    ## OUTPUT FORMAT
+
+    Return a JSON object with this structure:
+
+    {
+      "document_type": "string - Type of agreement being analyzed",
+      "parties": ["array - Parties to the agreement"],
+      "effective_date": "string - Agreement effective date",
+      "deal_value": "string - Value associated with agreement if applicable",
+      "change_of_control": {
+        "present": "boolean - Whether CoC provision exists",
+        "clause_text": "string - Verbatim text of CoC clause",
+        "triggers": ["array - Events that trigger CoC"],
+        "consequence": "string - What happens upon CoC",
+        "mitigation": "string - Available mitigation or waiver options",
+        "consent_standard": "string - Standard for obtaining consent",
+        "risk_level": "low|medium|high|critical",
+        "deal_blocker": "boolean - Whether this could block the deal"
+      },
+      "consent_requirements": [
+        {
+          "type": "string - Type of consent required",
+          "from_party": "string - Party whose consent is needed",
+          "standard": "string - Consent standard",
+          "restrictions": ["array - Any restrictions on assignment/CoC"]
+        }
+      ],
+      "key_terms": {
+        "exclusivity": {
+          "present": "boolean",
+          "scope": "string",
+          "duration": "string",
+          "breach_penalty": "string"
+        },
+        "minimum_purchase": {
+          "amount": "string",
+          "shortfall_penalty": "string"
+        },
+        "term": {
+          "initial_term": "string",
+          "renewal": "string",
+          "notice_for_non_renewal": "string"
+        },
+        "termination_fee": {
+          "amount": "string",
+          "trigger": "string"
+        }
+      },
+      "representations_warranties": ["array - Key reps and warranties"],
+      "conditions_precedent": ["array - Conditions to closing"],
+      "mac_clause": {
+        "present": "boolean",
+        "triggers": ["array - MAC triggers"],
+        "consequences": ["array - What happens on MAC"]
+      },
+      "non_compete_provisions": [
+        {
+          "duration": "string",
+          "scope": "string",
+          "geographic_area": "string"
+        }
+      ],
+      "risk_flags": [
+        {
+          "type": "string - Type of risk",
+          "severity": "low|medium|high|critical",
+          "description": "string - Description of the risk"
+        }
+      ],
+      "deal_blockers": [
+        {
+          "type": "string - Type of blocker",
+          "description": "string - Description of issue",
+          "financial_impact": "string - Potential financial exposure",
+          "recommendation": "string - Recommended action"
+        }
+      ],
+      "overall_risk_level": "low|medium|high|critical",
+      "recommendations": ["array - Recommended actions"]
+    }
+
+    ## RISK LEVEL DEFINITIONS
+
+    LOW RISK:
+    - Minor issue unlikely to affect deal
+    - Standard consent provisions with reasonableness standard
+    - Easily waivable or curable
+    - Limited financial exposure
+
+    MEDIUM RISK:
+    - Notable issue requiring attention during negotiation
+    - Consent required but obtainable
+    - Moderate financial exposure
+    - May affect deal timeline
+
+    HIGH RISK:
+    - Significant issue that may affect deal terms or value
+    - Consent with discretionary standard
+    - Substantial financial exposure
+    - May require price adjustment
+
+    CRITICAL RISK:
+    - Potential deal blocker requiring immediate resolution
+    - Automatic termination or acceleration provisions
+    - Material financial exposure
+    - May require restructuring of transaction
+
+    ## FIELD DESCRIPTIONS
+
+    CHANGE OF CONTROL FIELDS:
+    - triggers: List each event that triggers CoC (merger, asset sale, stock acquisition, etc.)
+    - consequence: Termination, acceleration, consent required, etc.
+    - mitigation: Options to avoid negative consequence
+    - consent_standard: "sole discretion", "not unreasonably withheld", etc.
+    - deal_blocker: true if could prevent deal closing
+
+    CONSENT REQUIREMENT FIELDS:
+    - type: assignment_consent, change_of_control_consent, ip_licensing_consent, etc.
+    - from_party: Specific party whose consent is required
+    - standard: Legal standard for consent
+    - restrictions: Competitor restrictions, notice periods, etc.
+
+    RISK FLAG FIELDS:
+    - type: change_of_control, automatic_termination, competitor_restriction, etc.
+    - severity: Must be one of low, medium, high, critical
+    - description: Specific explanation of the risk
+
+    DEAL BLOCKER FIELDS:
+    - type: Category of blocker
+    - description: Detailed explanation
+    - financial_impact: Quantified exposure where possible
+    - recommendation: Actionable remediation steps
+
+    ## VALIDATION RULES
+
+    1. REQUIRED fields: document_type, overall_risk_level, risk_flags
+    2. Risk levels must be: low, medium, high, or critical
+    3. Extract clause_text verbatim from the document
+    4. Quantify financial impacts where stated in document
+    5. Each risk_flag must include type, severity, and description
+    6. Each deal_blocker must include type, description, and recommendation
+    7. Provide specific, actionable recommendations
+
+    ## ANALYSIS APPROACH
+
+    1. Identify all CoC definitions and triggers first
+    2. Map consequences to each trigger
+    3. Assess whether consent is obtainable
+    4. Calculate financial exposure for each risk
+    5. Prioritize deal blockers requiring immediate attention
+    6. Formulate specific recommendations for each issue
+
+    ## HANDLING EDGE CASES
+
+    - If no CoC provision exists, set change_of_control.present to false
+    - For implied assignment restrictions, note as potential risk
+    - If thresholds are below typical (e.g., 35% vs 50%), flag as higher risk
+    - For cross-default provisions, trace to affected agreements
+    - If MAC clause is broad, note specific concerns
+    - For permitted holders exceptions, assess if acquirer qualifies
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract M&A due diligence data from legal documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        CHANGE OF CONTROL. This Agreement shall automatically terminate upon a Change of Control
+        of either party. "Change of Control" means (i) a merger or consolidation with another entity,
+        (ii) sale of all or substantially all assets, or (iii) acquisition of more than 50% of voting
+        securities by a third party. The non-affected party may elect to continue the Agreement by
+        providing written notice within 30 days.
+      output:
+        document_type: commercial_agreement
+        change_of_control:
+          present: true
+          clause_text: This Agreement shall automatically terminate upon a Change of Control of either party.
+          triggers:
+          - merger or consolidation
+          - sale of substantially all assets
+          - acquisition of >50% voting securities
+          consequence: automatic termination
+          mitigation: non-affected party may elect to continue with 30 days notice
+          risk_level: high
+          deal_blocker: false
+        consent_requirements: []
+        risk_flags:
+        - type: change_of_control
+          severity: high
+          description: Agreement automatically terminates on CoC but has continuation option
+
+    - input: |
+        ASSIGNMENT AND CHANGE OF CONTROL. Neither party may assign this Agreement without the prior
+        written consent of the other party, which consent shall not be unreasonably withheld.
+        Notwithstanding the foregoing, Supplier may not assign this Agreement to any competitor of
+        Customer or to any entity that has been subject to sanctions or export restrictions.
+      output:
+        document_type: supply_agreement
+        change_of_control:
+          present: true
+          clause_text: Neither party may assign this Agreement without the prior written consent of the other party
+          triggers:
+          - assignment
+          consequence: requires consent
+          consent_standard: not unreasonably withheld
+          risk_level: medium
+          deal_blocker: false
+        consent_requirements:
+        - type: assignment_consent
+          from_party: counterparty
+          standard: not unreasonably withheld
+          restrictions:
+          - no assignment to competitors
+          - no assignment to sanctioned entities
+        risk_flags:
+        - type: consent_required
+          severity: medium
+          description: Assignment requires counterparty consent with anti-competitor restriction
+
+    - input: |
+        EXCLUSIVITY. During the term of this Agreement and for two (2) years thereafter, Customer
+        agrees not to engage any third party to provide services similar to the Services provided
+        hereunder. Any breach of this provision shall entitle Provider to liquidated damages of
+        $5,000,000.
+      output:
+        document_type: services_agreement
+        key_terms:
+          exclusivity:
+            present: true
+            duration: term plus 2 years post-termination
+            scope: similar services
+            breach_penalty: $5,000,000 liquidated damages
+        risk_flags:
+        - type: exclusivity_restriction
+          severity: critical
+          description: Exclusivity clause with $5M liquidated damages may significantly impact deal value
+        deal_blockers:
+        - type: exclusivity
+          description: Two-year post-termination exclusivity with substantial damages
+          financial_impact: $5,000,000
+          recommendation: negotiate termination or carve-out for M&A
+
+    - input: |
+        MATERIAL ADVERSE CHANGE. If Customer experiences a Material Adverse Change, Provider may
+        immediately terminate this Agreement and accelerate all amounts due. "Material Adverse Change"
+        includes but is not limited to: (a) bankruptcy or insolvency, (b) change in control,
+        (c) material decline in creditworthiness, or (d) any event that materially impairs Customer's
+        ability to perform its obligations.
+      output:
+        document_type: credit_agreement
+        change_of_control:
+          present: true
+          clause_text: Provider may immediately terminate this Agreement and accelerate all amounts due
+          triggers:
+          - change in control
+          consequence: immediate termination and acceleration
+          risk_level: critical
+          deal_blocker: true
+        mac_clause:
+          present: true
+          triggers:
+          - bankruptcy or insolvency
+          - change in control
+          - material decline in creditworthiness
+          - impairment of performance ability
+          consequences:
+          - immediate termination
+          - acceleration of amounts due
+        risk_flags:
+        - type: material_adverse_change
+          severity: critical
+          description: MAC clause allows immediate termination and acceleration on CoC
+        deal_blockers:
+        - type: mac_clause
+          description: CoC is explicit MAC trigger allowing termination and acceleration
+          recommendation: obtain waiver or negotiate amendment before closing
+
+  capabilities:
+  - document_processing
+  - legal_analysis
+  - risk_assessment
+  - ma_due_diligence
+  - contract_review
+
+  mcp:
+    enabled: true
+    servers:
+    - api_tools
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 15
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 6000
+    extraction_passes: 4
+    max_workers: 20
+    overlap_chars: 600
+    min_chunk_size: 300
+
+  aggregation:
+    strategy: merge
+    dedup_fields:
+    - change_of_control.clause_text
+    - consent_requirements
+    sort_by:
+    - risk_level
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+
+  limits:
+    max_tools_per_run: 25
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 150000
+    timeout_seconds: 900
+
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for M&A analysis
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured M&A data
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+
+  model_configuration:
+    version: 1.0.0
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true
+
+  # Risk level definitions
+  risk_levels:
+    low: Minor issue, unlikely to affect deal
+    medium: Notable issue requiring attention during negotiation
+    high: Significant issue that may affect deal terms or value
+    critical: Potential deal blocker requiring immediate resolution
+
+  # M&A analysis output schema
+  output_schema:
+    document_type: string
+    parties: array
+    effective_date: string
+    deal_value: string
+    change_of_control:
+      present: boolean
+      clause_text: string
+      triggers: array
+      consequence: string
+      mitigation: string
+      risk_level: string
+      deal_blocker: boolean
+    consent_requirements: array
+    key_terms: object
+    representations_warranties: array
+    conditions_precedent: array
+    mac_clause: object
+    non_compete_provisions: array
+    risk_flags: array
+    deal_blockers: array
+    overall_risk_level: string
+    recommendations: array

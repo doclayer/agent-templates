@@ -1,0 +1,1 @@
+Example HMO health insurance membership card with integrated medical and dental benefits. Demonstrates extraction of network information, authorization requirements, and special coverage provisions.

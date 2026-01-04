@@ -1,0 +1,31 @@
+{
+  "document_type": "cap_table",
+  "as_of_date": "2024-12-31",
+  "company_name": "TechStart Inc.",
+  "authorized_shares": "15,000,000",
+  "total_shares": "8,000,000",
+  "fully_diluted_shares": "10,000,000",
+  "common_shares": "6,000,000",
+  "common_percentage": "75.00%",
+  "common_percentage_fully_diluted": "60.00%",
+  "preferred_shares": "2,000,000",
+  "preferred_percentage": "25.00%",
+  "preferred_percentage_fully_diluted": "20.00%",
+  "option_pool": "2,000,000",
+  "option_pool_percentage": "20.00%",
+  "options_granted": "1,200,000",
+  "options_available": "800,000",
+  "founders": [
+    "Sarah Chen (Founder/CEO) - 2,400,000 shares (24.00% FD)",
+    "Michael Park (Founder/CTO) - 2,400,000 shares (24.00% FD)"
+  ],
+  "investors": [
+    "Venture Capital Fund I - 1,200,000 Series A (12.00% FD)",
+    "Angel Investor Group - 800,000 Series A (8.00% FD)"
+  ],
+  "employees": [
+    "Early Employees Pool - 1,200,000 shares (12.00% FD)"
+  ],
+  "validation_status": "PASS",
+  "validation_issues": []
+}

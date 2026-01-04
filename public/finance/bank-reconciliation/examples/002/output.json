@@ -1,0 +1,240 @@
+{
+  "document_type": "bank_reconciliation",
+  "reconciliation_date": "2024-11-08",
+  "prepared_by": "Jennifer Martinez",
+  "reviewed_by": "David Kim",
+  "account_info": {
+    "company_name": "Pacific Coast Distributors, LLC",
+    "bank_name": "Wells Fargo Business Banking",
+    "account_number": "XXXX-7892",
+    "account_type": "Checking",
+    "currency": "USD"
+  },
+  "bank_statement": {
+    "statement_date": "2024-10-31",
+    "beginning_balance": "$45,890.23",
+    "total_deposits": "$189,500.00",
+    "total_withdrawals": "$178,234.56",
+    "ending_balance": "$57,155.67"
+  },
+  "book_balance": {
+    "general_ledger_balance": "$48,976.12",
+    "as_of_date": "2024-10-31"
+  },
+  "reconciliation": {
+    "starting_point": "Bank balance",
+    "adjustments_to_bank": {
+      "deposits_in_transit": {
+        "total": "$37,500.00",
+        "items": [
+          {
+            "date": "2024-10-30",
+            "description": "Payroll funding transfer",
+            "amount": "$15,000.00"
+          },
+          {
+            "date": "2024-10-31",
+            "description": "Payroll funding transfer",
+            "amount": "$22,500.00"
+          }
+        ]
+      },
+      "outstanding_checks": {
+        "total": "$12,713.36",
+        "items": [
+          {
+            "check_number": "5421",
+            "date": "2024-10-10",
+            "payee": "T. Williams",
+            "amount": "$892.34"
+          },
+          {
+            "check_number": "5425",
+            "date": "2024-10-15",
+            "payee": "R. Garcia",
+            "amount": "$1,245.67"
+          },
+          {
+            "check_number": "5430",
+            "date": "2024-10-22",
+            "payee": "Payroll correction",
+            "amount": "$456.00"
+          },
+          {
+            "check_number": "5432",
+            "date": "2024-10-25",
+            "payee": "M. Johnson",
+            "amount": "$2,100.00"
+          },
+          {
+            "check_number": "5435",
+            "date": "2024-10-28",
+            "payee": "S. Anderson",
+            "amount": "$678.90"
+          },
+          {
+            "check_number": "5436",
+            "date": "2024-10-29",
+            "payee": "Benefits vendor",
+            "amount": "$4,500.00"
+          },
+          {
+            "check_number": "5438",
+            "date": "2024-10-30",
+            "payee": "L. Thompson",
+            "amount": "$1,890.45"
+          },
+          {
+            "check_number": "5439",
+            "date": "2024-10-31",
+            "payee": "K. Chen",
+            "amount": "$950.00"
+          }
+        ]
+      },
+      "bank_errors": {
+        "total": "$1,500.00",
+        "items": [
+          "Bank posted check to wrong account (correction pending) - $1,500.00"
+        ]
+      },
+      "adjusted_bank_balance": "$83,442.31"
+    },
+    "adjustments_to_books": {
+      "bank_charges": {
+        "total": "$125.00",
+        "items": [
+          {
+            "date": "2024-10-31",
+            "description": "Monthly maintenance fee",
+            "amount": "$35.00"
+          },
+          {
+            "date": "2024-10-31",
+            "description": "Wire transfer fees",
+            "amount": "$75.00"
+          },
+          {
+            "date": "2024-10-31",
+            "description": "ACH return fee",
+            "amount": "$15.00"
+          }
+        ]
+      },
+      "interest_earned": "$23.45",
+      "nsf_checks": {
+        "total": "$850.00",
+        "items": [
+          {
+            "date": "2024-10-18",
+            "from": "J. Brown",
+            "amount": "$500.00"
+          },
+          {
+            "date": "2024-10-22",
+            "from": "Garnishment refund",
+            "amount": "$350.00"
+          }
+        ]
+      },
+      "electronic_collections": "$2,456.78",
+      "electronic_payments": "$33,517.34",
+      "book_errors": {
+        "total": "-$9.00",
+        "items": [
+          "Check #5420 recorded as $1,234.00, actual $1,243.00"
+        ]
+      },
+      "adjusted_book_balance": "$18,154.01"
+    }
+  },
+  "reconciled_balance": {
+    "adjusted_bank_balance": "$83,442.31",
+    "adjusted_book_balance": "$18,154.01",
+    "difference": "$65,288.30",
+    "reconciled": false
+  },
+  "outstanding_items_aging": {
+    "current_0_30_days": "$10,569.35",
+    "aged_31_60_days": "$2,137.67",
+    "aged_61_90_days": "$6.34",
+    "aged_over_90_days": "$0.00"
+  },
+  "required_journal_entries": [
+    {
+      "description": "Record Interest Income",
+      "debit_account": "Cash - Payroll (1015)",
+      "debit_amount": "$23.45",
+      "credit_account": "Interest Income (4200)",
+      "credit_amount": "$23.45"
+    },
+    {
+      "description": "Record State Tax Refund",
+      "debit_account": "Cash - Payroll (1015)",
+      "debit_amount": "$2,456.78",
+      "credit_account": "Payroll Tax Expense (6500)",
+      "credit_amount": "$2,456.78"
+    },
+    {
+      "description": "Record Bank Fees",
+      "debit_account": "Bank Charges (6100)",
+      "debit_amount": "$125.00",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$125.00"
+    },
+    {
+      "description": "Record NSF Checks",
+      "debit_account": "Employee Advances Receivable (1300) / Other Receivables (1350)",
+      "debit_amount": "$850.00",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$850.00"
+    },
+    {
+      "description": "Record 401(k) Contribution",
+      "debit_account": "401(k) Payable (2100)",
+      "debit_amount": "$28,500.00",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$28,500.00"
+    },
+    {
+      "description": "Record Health Insurance Payment",
+      "debit_account": "Benefits Payable (2150)",
+      "debit_amount": "$4,125.00",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$4,125.00"
+    },
+    {
+      "description": "Record State Payroll Taxes",
+      "debit_account": "Payroll Tax Payable (2200)",
+      "debit_amount": "$892.34",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$892.34"
+    },
+    {
+      "description": "Correct Check Recording Error",
+      "debit_account": "Payroll Expense (6000)",
+      "debit_amount": "$9.00",
+      "credit_account": "Cash - Payroll (1015)",
+      "credit_amount": "$9.00"
+    },
+    {
+      "description": "Reverse Duplicate Debit",
+      "debit_account": "Cash - Payroll (1015)",
+      "debit_amount": "$1,200.00",
+      "credit_account": "Payroll Expense (6000)",
+      "credit_amount": "$1,200.00"
+    }
+  ],
+  "approvals": {
+    "prepared_date": "2024-11-08",
+    "prepared_signature": true,
+    "reviewed_date": "2024-11-10",
+    "reviewed_signature": false
+  },
+  "validation": {
+    "balances_reconcile": false,
+    "outstanding_items_listed": true,
+    "adjustments_documented": true,
+    "approvals_present": false
+  }
+}

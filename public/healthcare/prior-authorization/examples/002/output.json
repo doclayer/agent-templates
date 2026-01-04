@@ -1,0 +1,165 @@
+{
+  "document_type": "prior_authorization",
+  "document_subtype": "determination",
+  "document_date": "2024-12-03",
+
+  "authorization_info": {
+    "authorization_number": "PA-2024-1128-92847",
+    "request_date": "2024-11-28",
+    "determination_date": "2024-12-03",
+    "status": "Denied",
+    "urgency": "Standard",
+    "turnaround_time": "5 calendar days"
+  },
+
+  "member_info": {
+    "member_name": "Linda Marie Thompson",
+    "member_id": "SHI-998877665",
+    "date_of_birth": "1965-09-12",
+    "group_number": "GRP-TECHCORP-2024",
+    "plan_name": "Summit Select HMO"
+  },
+
+  "requesting_provider": {
+    "provider_name": "Dr. Michael Rodriguez, MD",
+    "provider_npi": "5556667778",
+    "specialty": "Rheumatology",
+    "practice_name": "Chicago Rheumatology Specialists",
+    "phone": "(312) 555-8900",
+    "fax": "(312) 555-8901",
+    "address": "250 East Superior Street, Suite 1500, Chicago, IL 60611",
+    "contact_person": null
+  },
+
+  "servicing_provider": null,
+
+  "service_requested": {
+    "service_type": "Medication",
+    "service_description": "Humira (adalimumab) 40mg/0.4mL pre-filled pen",
+    "cpt_codes": null,
+    "icd_10_codes": ["M06.9"],
+    "quantity": "2 pens",
+    "frequency": "Every 14 days",
+    "duration": "28 days supply with 12 refills",
+    "place_of_service": null,
+    "start_date": "2024-12-10",
+    "end_date": null
+  },
+
+  "medication_request": {
+    "drug_name": "Humira (adalimumab)",
+    "strength": "40mg/0.4mL",
+    "dosage_form": "Pre-filled pen",
+    "quantity": "2 pens",
+    "days_supply": "28",
+    "refills": "12",
+    "tier": null,
+    "step_therapy_required": true,
+    "prior_medications_tried": [
+      "Methotrexate 10mg weekly for 6 weeks (inadequate trial - did not meet requirements)"
+    ],
+    "specialty_drug": true
+  },
+
+  "dme_request": null,
+
+  "clinical_information": {
+    "primary_diagnosis": "Rheumatoid arthritis, unspecified",
+    "secondary_diagnoses": null,
+    "clinical_rationale": "Patient has tried methotrexate for only 6 weeks at a dose of 10mg weekly. This does not meet the required 12-week trial at therapeutic dosing (15-25mg weekly). No documentation of trial with second conventional DMARD was provided.",
+    "symptoms": null,
+    "duration_of_condition": null,
+    "prior_treatments": [
+      "Methotrexate 10mg weekly for 6 weeks"
+    ],
+    "treatment_outcomes": "Inadequate trial duration and dosing",
+    "clinical_notes_attached": true,
+    "lab_results_attached": false,
+    "imaging_attached": false
+  },
+
+  "criteria_references": {
+    "guidelines_used": "ACR/EULAR Guidelines for Rheumatoid Arthritis Treatment 2021",
+    "policy_number": "MP-RH-2024-003",
+    "criteria_met": false,
+    "criteria_details": "Coverage for biologic DMARDs requires: 1) Trial and failure of methotrexate at therapeutic dose (15-25mg/week) for at least 12 weeks, unless contraindicated. 2) Trial and failure of at least one other conventional DMARD (leflunomide, sulfasalazine, or hydroxychloroquine) for at least 12 weeks."
+  },
+
+  "determination": {
+    "decision": "Denied",
+    "decision_date": "2024-12-03",
+    "effective_date": null,
+    "expiration_date": null,
+    "approved_quantity": null,
+    "approved_units": null,
+    "approved_visits": null,
+    "approved_days": null,
+    "approved_cpt_codes": null,
+    "modifications": null
+  },
+
+  "denial_info": {
+    "denial_reason_code": "ST-001",
+    "denial_reason": "Step Therapy Requirements Not Met",
+    "clinical_rationale": "Based on current evidence-based guidelines and medical policy, the standard of care for rheumatoid arthritis treatment begins with conventional DMARDs. Biologic agents are reserved for patients who have failed adequate trials of conventional therapy. The clinical documentation provided does not demonstrate that step therapy requirements have been fulfilled.",
+    "alternative_recommended": "Continue methotrexate therapy, increasing dose to 20-25mg weekly for a minimum of 12 weeks total. If inadequate response after therapeutic trial, resubmit authorization request with documentation of duration of methotrexate at therapeutic dose, disease activity measures (DAS28, CDAI), and trial of second conventional DMARD if combination therapy attempted.",
+    "reviewer_name": "Dr. Patricia Williams, MD, FACR",
+    "reviewer_specialty": "Rheumatology",
+    "reviewer_npi": "1112223334"
+  },
+
+  "appeal_rights": {
+    "appeal_available": true,
+    "appeal_deadline": "2025-06-01",
+    "days_to_appeal": "180",
+    "appeal_address": "Summit Health Insurance - Appeals Department, P.O. Box 54321, Chicago, IL 60601",
+    "appeal_phone": "1-800-555-2775",
+    "appeal_fax": "1-800-555-4321",
+    "peer_to_peer_available": true,
+    "peer_to_peer_phone": "1-800-555-7277",
+    "external_review_available": true
+  },
+
+  "appeal_info": null,
+
+  "peer_to_peer": {
+    "p2p_requested": false,
+    "p2p_date": null,
+    "p2p_time": null,
+    "requesting_physician": null,
+    "reviewing_physician": null,
+    "outcome": null
+  },
+
+  "timeline": {
+    "request_received": "2024-11-28",
+    "additional_info_requested": null,
+    "additional_info_received": null,
+    "determination_made": "2024-12-03",
+    "member_notified": "2024-12-03",
+    "provider_notified": "2024-12-03"
+  },
+
+  "regulatory_info": {
+    "state": "Illinois",
+    "turnaround_compliant": true,
+    "cms_requirements_met": null,
+    "erisa_plan": false
+  },
+
+  "attachments": {
+    "clinical_notes": true,
+    "lab_results": false,
+    "imaging_reports": false,
+    "consultation_notes": false,
+    "prescription_history": false,
+    "letter_of_medical_necessity": false
+  },
+
+  "validation": {
+    "all_required_fields_present": true,
+    "diagnosis_supports_service": true,
+    "provider_in_network": true,
+    "timeline_compliant": true
+  }
+}

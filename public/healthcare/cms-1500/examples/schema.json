@@ -1,0 +1,726 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CMS-1500 Claim Form Extraction",
+  "description": "Schema for extracted data from CMS-1500 (HCFA-1500) professional claim forms",
+  "type": "object",
+  "required": [
+    "document_type",
+    "patient_info",
+    "diagnosis_codes",
+    "service_lines",
+    "billing_provider"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "cms_1500",
+      "description": "Document type identifier"
+    },
+    "form_version": {
+      "type": "string",
+      "description": "CMS-1500 form version (e.g., 02/12)"
+    },
+    "carrier_info": {
+      "type": "object",
+      "description": "Insurance carrier/payer information",
+      "properties": {
+        "box_1": {
+          "type": "string",
+          "enum": [
+            "Medicare",
+            "Medicaid",
+            "Tricare",
+            "ChampVA",
+            "Group Health Plan",
+            "FECA",
+            "Other"
+          ],
+          "description": "Type of health insurance coverage"
+        },
+        "payer_name": {
+          "type": "string",
+          "description": "Insurance company name"
+        },
+        "payer_address": {
+          "type": "string",
+          "description": "Payer mailing address"
+        },
+        "payer_id": {
+          "type": "string",
+          "description": "Payer identification number"
+        }
+      }
+    },
+    "insured_info": {
+      "type": "object",
+      "description": "Information about the insured person",
+      "properties": {
+        "box_1a_id": {
+          "type": "string",
+          "description": "Insured's ID number (policy number)"
+        },
+        "box_4_name": {
+          "type": "string",
+          "description": "Insured's name (Last, First, MI)"
+        },
+        "box_7_address": {
+          "type": "object",
+          "description": "Insured's address",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "phone": {
+              "type": "string",
+              "description": "Phone"
+            }
+          }
+        },
+        "box_11_group": {
+          "type": "string",
+          "description": "Insured's group or FECA number"
+        },
+        "box_11a_dob": {
+          "type": "string",
+          "description": "Insured's date of birth"
+        },
+        "box_11a_sex": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F"
+          ],
+          "description": "Insured's sex"
+        },
+        "box_11b_other_claim_id": {
+          "type": "string",
+          "description": "Other claim ID"
+        },
+        "box_11c_plan_name": {
+          "type": "string",
+          "description": "Insurance plan name or program name"
+        },
+        "box_11d_other_insurance": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Is there another health benefit plan?"
+        }
+      }
+    },
+    "patient_info": {
+      "type": "object",
+      "description": "Patient demographic information",
+      "required": [
+        "box_2_name",
+        "box_3_dob",
+        "box_3_sex"
+      ],
+      "properties": {
+        "box_2_name": {
+          "type": "string",
+          "description": "Patient's name (Last, First, MI)"
+        },
+        "box_3_dob": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Patient's date of birth (YYYY-MM-DD)"
+        },
+        "box_3_sex": {
+          "type": "string",
+          "enum": [
+            "M",
+            "F"
+          ],
+          "description": "Patient's sex"
+        },
+        "box_5_address": {
+          "type": "object",
+          "description": "Patient's address",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "phone": {
+              "type": "string",
+              "description": "Phone"
+            }
+          }
+        },
+        "box_6_relationship": {
+          "type": "string",
+          "enum": [
+            "Self",
+            "Spouse",
+            "Child",
+            "Other"
+          ],
+          "description": "Patient's relationship to insured"
+        },
+        "box_8_reserved": {
+          "type": "string",
+          "description": "Reserved for NUCC use"
+        },
+        "box_10a_employment_related": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Is condition related to employment?"
+        },
+        "box_10b_auto_accident": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Is condition related to auto accident?"
+        },
+        "box_10b_state": {
+          "type": "string",
+          "description": "State where auto accident occurred"
+        },
+        "box_10c_other_accident": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Is condition related to other accident?"
+        }
+      }
+    },
+    "other_insurance": {
+      "type": "object",
+      "description": "Other insurance information (secondary)",
+      "properties": {
+        "box_9_other_insured_name": {
+          "type": "string",
+          "description": "Other insured's name"
+        },
+        "box_9a_other_policy": {
+          "type": "string",
+          "description": "Other insured's policy or group number"
+        },
+        "box_9b_reserved": {
+          "type": "string",
+          "description": "Reserved for NUCC use"
+        },
+        "box_9c_reserved": {
+          "type": "string",
+          "description": "Reserved for NUCC use"
+        },
+        "box_9d_other_plan": {
+          "type": "string",
+          "description": "Insurance plan name or program name"
+        }
+      }
+    },
+    "condition_info": {
+      "type": "object",
+      "description": "Condition and dates information",
+      "properties": {
+        "box_10d_claim_codes": {
+          "type": "string",
+          "description": "Claim codes (condition codes)"
+        },
+        "box_14_date_of_illness": {
+          "type": "string",
+          "description": "Date of current illness, injury, or pregnancy (LMP)"
+        },
+        "box_14_qualifier": {
+          "type": "string",
+          "enum": [
+            "431",
+            "484"
+          ],
+          "description": "Qualifier: 431=Onset, 484=LMP"
+        },
+        "box_15_other_date": {
+          "type": "string",
+          "description": "Other date related to condition"
+        },
+        "box_15_qualifier": {
+          "type": "string",
+          "enum": [
+            "454",
+            "304"
+          ],
+          "description": "Qualifier: 454=Initial Treatment, 304=Latest Visit"
+        },
+        "box_16_dates_unable_work": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "From"
+            },
+            "to": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "To"
+            }
+          },
+          "description": "Dates patient unable to work"
+        },
+        "box_18_hospitalization_dates": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "From"
+            },
+            "to": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "To"
+            }
+          },
+          "description": "Hospitalization dates related to current services"
+        }
+      }
+    },
+    "referring_provider": {
+      "type": "object",
+      "description": "Referring provider information",
+      "properties": {
+        "box_17_name": {
+          "type": "string",
+          "description": "Referring provider name"
+        },
+        "box_17_qualifier": {
+          "type": "string",
+          "enum": [
+            "DN",
+            "DK",
+            "DQ"
+          ],
+          "description": "Qualifier: DN=Referring, DK=Ordering, DQ=Supervising"
+        },
+        "box_17a_other_id": {
+          "type": "string",
+          "description": "Other ID number"
+        },
+        "box_17b_npi": {
+          "type": "string",
+          "pattern": "^\\d{10}$",
+          "description": "Referring provider NPI (10 digits)"
+        }
+      }
+    },
+    "diagnosis_codes": {
+      "type": "object",
+      "description": "ICD diagnosis codes (Box 21)",
+      "required": [
+        "box_21_icd_indicator",
+        "diagnosis_a"
+      ],
+      "properties": {
+        "box_21_icd_indicator": {
+          "type": "string",
+          "enum": [
+            "0",
+            "9"
+          ],
+          "description": "ICD indicator: 0=ICD-10, 9=ICD-9"
+        },
+        "diagnosis_a": {
+          "type": "string",
+          "description": "Primary diagnosis code"
+        },
+        "diagnosis_b": {
+          "type": "string",
+          "description": "Secondary diagnosis code"
+        },
+        "diagnosis_c": {
+          "type": "string",
+          "description": "Tertiary diagnosis code"
+        },
+        "diagnosis_d": {
+          "type": "string",
+          "description": "Diagnosis D"
+        },
+        "diagnosis_e": {
+          "type": "string",
+          "description": "Diagnosis E"
+        },
+        "diagnosis_f": {
+          "type": "string",
+          "description": "Diagnosis F"
+        },
+        "diagnosis_g": {
+          "type": "string",
+          "description": "Diagnosis G"
+        },
+        "diagnosis_h": {
+          "type": "string",
+          "description": "Diagnosis H"
+        },
+        "diagnosis_i": {
+          "type": "string",
+          "description": "Diagnosis I"
+        },
+        "diagnosis_j": {
+          "type": "string",
+          "description": "Diagnosis J"
+        },
+        "diagnosis_k": {
+          "type": "string",
+          "description": "Diagnosis K"
+        },
+        "diagnosis_l": {
+          "type": "string",
+          "description": "Diagnosis L"
+        }
+      }
+    },
+    "service_lines": {
+      "type": "array",
+      "description": "Service line items (Box 24)",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "line_number",
+          "box_24a_dos",
+          "box_24d_cpt_hcpcs",
+          "box_24f_charges"
+        ],
+        "properties": {
+          "line_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6,
+            "description": "Service line number (1-6)"
+          },
+          "box_24a_dos": {
+            "type": "object",
+            "description": "Date(s) of service",
+            "required": [
+              "from"
+            ],
+            "properties": {
+              "from": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "description": "From"
+              },
+              "to": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "description": "To"
+              }
+            }
+          },
+          "box_24b_pos": {
+            "type": "string",
+            "description": "Place of service code"
+          },
+          "box_24c_emg": {
+            "type": "string",
+            "enum": [
+              "Y",
+              "N",
+              ""
+            ],
+            "description": "Emergency indicator"
+          },
+          "box_24d_cpt_hcpcs": {
+            "type": "string",
+            "description": "CPT/HCPCS procedure code"
+          },
+          "box_24d_modifiers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4,
+            "description": "Procedure modifiers (up to 4)"
+          },
+          "box_24e_diagnosis_pointer": {
+            "type": "string",
+            "description": "Diagnosis pointer(s) (e.g., A, AB, ABC)"
+          },
+          "box_24f_charges": {
+            "type": "string",
+            "description": "Line charges in dollars"
+          },
+          "box_24g_units": {
+            "type": "string",
+            "description": "Days or units"
+          },
+          "box_24h_epsdt": {
+            "type": "string",
+            "description": "EPSDT/Family Plan indicator"
+          },
+          "box_24i_id_qualifier": {
+            "type": "string",
+            "description": "ID qualifier for rendering provider"
+          },
+          "box_24j_rendering_npi": {
+            "type": "string",
+            "pattern": "^\\d{10}$",
+            "description": "Rendering provider NPI"
+          },
+          "box_24j_other_id": {
+            "type": "string",
+            "description": "Rendering provider other ID"
+          }
+        }
+      }
+    },
+    "billing_info": {
+      "type": "object",
+      "description": "Billing and payment information",
+      "properties": {
+        "box_25_federal_tax_id": {
+          "type": "string",
+          "description": "Federal tax ID (masked for privacy)"
+        },
+        "box_25_ssn_ein": {
+          "type": "string",
+          "enum": [
+            "SSN",
+            "EIN"
+          ],
+          "description": "SSN or EIN indicator"
+        },
+        "box_26_patient_account": {
+          "type": "string",
+          "description": "Patient account number"
+        },
+        "box_27_accept_assignment": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Accept assignment?"
+        },
+        "box_28_total_charge": {
+          "type": "string",
+          "description": "Total charge amount"
+        },
+        "box_29_amount_paid": {
+          "type": "string",
+          "description": "Amount paid"
+        },
+        "box_30_reserved": {
+          "type": "string",
+          "description": "Reserved for NUCC use"
+        },
+        "box_31_signature": {
+          "type": "string",
+          "description": "Signature of physician/supplier and date"
+        }
+      }
+    },
+    "facility_info": {
+      "type": "object",
+      "description": "Service facility information (Box 32)",
+      "properties": {
+        "box_32_service_facility": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Facility name"
+            },
+            "address": {
+              "type": "string",
+              "description": "Facility address"
+            },
+            "npi": {
+              "type": "string",
+              "pattern": "^\\d{10}$",
+              "description": "Facility NPI"
+            },
+            "other_id": {
+              "type": "string",
+              "description": "Other facility ID"
+            }
+          },
+          "description": "Box 32 service facility"
+        }
+      }
+    },
+    "billing_provider": {
+      "type": "object",
+      "description": "Billing provider information (Box 33)",
+      "required": [
+        "box_33_name",
+        "box_33a_npi"
+      ],
+      "properties": {
+        "box_33_name": {
+          "type": "string",
+          "description": "Billing provider name"
+        },
+        "box_33_address": {
+          "type": "object",
+          "properties": {
+            "street": {
+              "type": "string",
+              "description": "Street"
+            },
+            "city": {
+              "type": "string",
+              "description": "City"
+            },
+            "state": {
+              "type": "string",
+              "description": "State"
+            },
+            "zip": {
+              "type": "string",
+              "description": "Zip"
+            },
+            "phone": {
+              "type": "string",
+              "description": "Phone"
+            }
+          },
+          "description": "Box 33 address"
+        },
+        "box_33a_npi": {
+          "type": "string",
+          "pattern": "^\\d{10}$",
+          "description": "Billing provider NPI (10 digits)"
+        },
+        "box_33b_other_id": {
+          "type": "string",
+          "description": "Other provider ID"
+        }
+      }
+    },
+    "prior_authorization": {
+      "type": "object",
+      "description": "Prior authorization information",
+      "properties": {
+        "box_23_prior_auth": {
+          "type": "string",
+          "description": "Prior authorization number"
+        }
+      }
+    },
+    "additional_claim_info": {
+      "type": "object",
+      "description": "Additional claim information",
+      "properties": {
+        "box_19_additional_info": {
+          "type": "string",
+          "description": "Additional claim information"
+        },
+        "box_20_outside_lab": {
+          "type": "string",
+          "enum": [
+            "Yes",
+            "No"
+          ],
+          "description": "Outside lab?"
+        },
+        "box_20_charges": {
+          "type": "string",
+          "description": "Outside lab charges"
+        },
+        "box_22_resubmission": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Resubmission code"
+            },
+            "original_ref": {
+              "type": "string",
+              "description": "Original reference number"
+            }
+          },
+          "description": "Box 22 resubmission"
+        }
+      }
+    },
+    "calculated_fields": {
+      "type": "object",
+      "description": "Calculated/derived fields",
+      "properties": {
+        "total_line_charges": {
+          "type": "string",
+          "description": "Sum of all service line charges"
+        },
+        "line_count": {
+          "type": "integer",
+          "description": "Number of service lines"
+        },
+        "diagnosis_count": {
+          "type": "integer",
+          "description": "Number of diagnosis codes"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation results",
+      "properties": {
+        "required_fields_present": {
+          "type": "boolean",
+          "description": "All required fields are present"
+        },
+        "npi_format_valid": {
+          "type": "boolean",
+          "description": "NPI numbers are valid format (10 digits)"
+        },
+        "icd_codes_valid": {
+          "type": "boolean",
+          "description": "ICD codes appear valid"
+        },
+        "cpt_codes_valid": {
+          "type": "boolean",
+          "description": "CPT/HCPCS codes appear valid"
+        },
+        "pos_codes_valid": {
+          "type": "boolean",
+          "description": "Place of service codes are valid"
+        },
+        "charges_match_total": {
+          "type": "boolean",
+          "description": "Line charges sum matches total"
+        },
+        "dates_logical": {
+          "type": "boolean",
+          "description": "Service dates are logical"
+        }
+      }
+    }
+  }
+}

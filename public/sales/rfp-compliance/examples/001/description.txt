@@ -1,0 +1,1 @@
+Example demonstrating RFP requirement extraction and compliance matching against organizational capabilities. Produces gap analysis and response recommendations for proposal development.

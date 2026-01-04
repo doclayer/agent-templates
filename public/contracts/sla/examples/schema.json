@@ -1,0 +1,655 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SLA Extraction Schema",
+  "description": "Schema for extracting Service Level Agreement details",
+  "type": "object",
+  "required": [
+    "document_type",
+    "availability_sla",
+    "service_credits"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "sla",
+      "description": "Document type"
+    },
+    "sla_title": {
+      "type": "string",
+      "description": "Sla title"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Version"
+    },
+    "related_agreement": {
+      "type": "string",
+      "description": "Related agreement"
+    },
+    "service_description": {
+      "type": "object",
+      "properties": {
+        "services_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Services covered"
+        },
+        "services_excluded": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Services excluded"
+        },
+        "environments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Environments"
+        }
+      },
+      "description": "Service description"
+    },
+    "availability_sla": {
+      "type": "object",
+      "properties": {
+        "target_uptime": {
+          "type": "string",
+          "description": "Target uptime"
+        },
+        "measurement_period": {
+          "type": "string",
+          "description": "Measurement period"
+        },
+        "calculation_method": {
+          "type": "string",
+          "description": "Calculation method"
+        },
+        "downtime_definition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Downtime definition"
+        },
+        "planned_maintenance": {
+          "type": "object",
+          "properties": {
+            "excluded": {
+              "type": "boolean",
+              "description": "Excluded"
+            },
+            "notification_hours": {
+              "type": "number",
+              "description": "Notification hours"
+            },
+            "maintenance_window": {
+              "type": "string",
+              "description": "Maintenance window"
+            },
+            "maximum_per_month": {
+              "type": "string",
+              "description": "Maximum per month"
+            },
+            "max_per_occurrence": {
+              "type": "string",
+              "description": "Max per occurrence"
+            },
+            "emergency_notice": {
+              "type": "string",
+              "description": "Emergency notice"
+            }
+          },
+          "description": "Planned maintenance"
+        },
+        "availability_tiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tier": {
+                "type": "string",
+                "description": "Tier"
+              },
+              "target": {
+                "type": "string",
+                "description": "Target"
+              },
+              "services": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Services"
+              },
+              "max_downtime_per_month": {
+                "type": "string",
+                "description": "Max downtime per month"
+              },
+              "measurement": {
+                "type": "string",
+                "description": "Measurement"
+              }
+            }
+          },
+          "description": "Availability tiers"
+        }
+      },
+      "description": "Availability sla"
+    },
+    "performance_sla": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric_name": {
+            "type": "string",
+            "description": "Metric name"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "target": {
+            "type": "string",
+            "description": "Target"
+          },
+          "threshold": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Threshold"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit"
+          },
+          "measurement_method": {
+            "type": "string",
+            "description": "Measurement method"
+          },
+          "measurement_frequency": {
+            "type": "string",
+            "description": "Measurement frequency"
+          }
+        }
+      },
+      "description": "Performance sla"
+    },
+    "support_sla": {
+      "type": "object",
+      "properties": {
+        "support_hours": {
+          "type": "string",
+          "description": "Support hours"
+        },
+        "support_channels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Support channels"
+        },
+        "severity_levels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string",
+                "description": "Level"
+              },
+              "definition": {
+                "type": "string",
+                "description": "Definition"
+              },
+              "response_time": {
+                "type": "string",
+                "description": "Response time"
+              },
+              "update_frequency": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Update frequency"
+              },
+              "resolution_target": {
+                "type": "string",
+                "description": "Resolution target"
+              },
+              "escalation_trigger": {
+                "type": "string",
+                "description": "Escalation trigger"
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Examples"
+              }
+            }
+          },
+          "description": "Severity levels"
+        },
+        "escalation_path": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string",
+                "description": "Level"
+              },
+              "contact": {
+                "type": "string",
+                "description": "Contact"
+              },
+              "timeframe": {
+                "type": "string",
+                "description": "Timeframe"
+              }
+            }
+          },
+          "description": "Escalation path"
+        },
+        "first_call_resolution_target": {
+          "type": "string",
+          "description": "First call resolution target"
+        }
+      },
+      "description": "Support sla"
+    },
+    "service_credits": {
+      "type": "object",
+      "properties": {
+        "credits_available": {
+          "type": "boolean",
+          "description": "Credits available"
+        },
+        "credit_calculation": {
+          "type": "object",
+          "properties": {
+            "method": {
+              "type": "string",
+              "description": "Method"
+            },
+            "tiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "tier": {
+                    "type": "string",
+                    "description": "Tier"
+                  },
+                  "levels": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "availability_range": {
+                          "type": "string",
+                          "description": "Availability range"
+                        },
+                        "credit_percentage": {
+                          "type": "string",
+                          "description": "Credit percentage"
+                        },
+                        "misses": {
+                          "type": "string",
+                          "description": "Misses"
+                        }
+                      }
+                    },
+                    "description": "Levels"
+                  }
+                }
+              },
+              "description": "Tiers"
+            }
+          },
+          "description": "Credit calculation"
+        },
+        "support_credits": {
+          "type": "object",
+          "properties": {
+            "first_occurrence": {
+              "type": "string",
+              "description": "First occurrence"
+            },
+            "second_occurrence": {
+              "type": "string",
+              "description": "Second occurrence"
+            },
+            "third_or_more": {
+              "type": "string",
+              "description": "Third or more"
+            }
+          },
+          "description": "Support credits"
+        },
+        "credit_cap": {
+          "type": "object",
+          "properties": {
+            "per_month": {
+              "type": "string",
+              "description": "Per month"
+            },
+            "per_year": {
+              "type": "string",
+              "description": "Per year"
+            }
+          },
+          "description": "Credit cap"
+        },
+        "minimum_claim": {
+          "type": "string",
+          "description": "Minimum claim"
+        },
+        "credit_request_process": {
+          "type": "object",
+          "properties": {
+            "request_required": {
+              "type": "boolean",
+              "description": "Request required"
+            },
+            "request_deadline_days": {
+              "type": "number",
+              "description": "Request deadline days"
+            },
+            "documentation_required": {
+              "type": "string",
+              "description": "Documentation required"
+            },
+            "response_time": {
+              "type": "string",
+              "description": "Response time"
+            }
+          },
+          "description": "Credit request process"
+        },
+        "credit_application": {
+          "type": "string",
+          "description": "Credit application"
+        },
+        "exclusive_remedy": {
+          "type": "boolean",
+          "description": "Exclusive remedy"
+        }
+      },
+      "description": "Service credits"
+    },
+    "termination_rights": {
+      "type": "object",
+      "properties": {
+        "chronic_failure_termination": {
+          "type": "boolean",
+          "description": "Chronic failure termination"
+        },
+        "chronic_failure_definition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Chronic failure definition"
+        },
+        "termination_notice": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Termination notice"
+        },
+        "additional_remedies": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Additional remedies"
+        }
+      },
+      "description": "Termination rights"
+    },
+    "exclusions": {
+      "type": "object",
+      "properties": {
+        "sla_exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Sla exclusions"
+        },
+        "customer_responsibilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Customer responsibilities"
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Dependencies"
+        }
+      },
+      "description": "Exclusions"
+    },
+    "measurement_reporting": {
+      "type": "object",
+      "properties": {
+        "measurement_tools": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Measurement tools"
+        },
+        "data_source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Data source"
+        },
+        "customer_visibility": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Customer visibility"
+        },
+        "reporting_frequency": {
+          "type": "string",
+          "description": "Reporting frequency"
+        },
+        "report_contents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Report contents"
+        },
+        "report_delivery": {
+          "type": "string",
+          "description": "Report delivery"
+        },
+        "dispute_process": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Dispute process"
+        }
+      },
+      "description": "Measurement reporting"
+    },
+    "review_governance": {
+      "type": "object",
+      "properties": {
+        "review_frequency": {
+          "type": "string",
+          "description": "Review frequency"
+        },
+        "review_participants": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Review participants"
+        },
+        "sla_modification": {
+          "type": "string",
+          "description": "Sla modification"
+        },
+        "continuous_improvement": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Continuous improvement"
+        },
+        "quarterly_review_agenda": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Quarterly review agenda"
+        }
+      },
+      "description": "Review governance"
+    },
+    "definitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "term": {
+            "type": "string",
+            "description": "Term"
+          },
+          "definition": {
+            "type": "string",
+            "description": "Definition"
+          }
+        }
+      },
+      "description": "Definitions"
+    },
+    "operational_commitments": {
+      "type": "object",
+      "properties": {
+        "backup_frequency": {
+          "type": "string",
+          "description": "Backup frequency"
+        },
+        "backup_retention": {
+          "type": "string",
+          "description": "Backup retention"
+        },
+        "disaster_recovery": {
+          "type": "object",
+          "properties": {
+            "rto": {
+              "type": "string",
+              "description": "Rto"
+            },
+            "rpo": {
+              "type": "string",
+              "description": "Rpo"
+            },
+            "dr_testing": {
+              "type": "string",
+              "description": "Dr testing"
+            }
+          },
+          "description": "Disaster recovery"
+        },
+        "security_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Security requirements"
+        },
+        "compliance_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Compliance requirements"
+        }
+      },
+      "description": "Operational commitments"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "provider_signed": {
+          "type": "boolean",
+          "description": "Provider signed"
+        },
+        "provider_signatory": {
+          "type": "string",
+          "description": "Provider signatory"
+        },
+        "customer_signed": {
+          "type": "boolean",
+          "description": "Customer signed"
+        },
+        "customer_signatory": {
+          "type": "string",
+          "description": "Customer signatory"
+        },
+        "date_signed": {
+          "type": "string",
+          "format": "date",
+          "description": "Date signed"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "metrics_defined": {
+          "type": "boolean",
+          "description": "Metrics defined"
+        },
+        "targets_specified": {
+          "type": "boolean",
+          "description": "Targets specified"
+        },
+        "credits_structure_clear": {
+          "type": "boolean",
+          "description": "Credits structure clear"
+        },
+        "measurement_method_defined": {
+          "type": "boolean",
+          "description": "Measurement method defined"
+        },
+        "exclusions_documented": {
+          "type": "boolean",
+          "description": "Exclusions documented"
+        }
+      },
+      "description": "Validation"
+    }
+  }
+}

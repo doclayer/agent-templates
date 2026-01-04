@@ -1,0 +1,1 @@
+Example showing extraction of Form 1099-MISC with rents, royalties, and federal income tax withheld. Handles complex miscellaneous income scenarios and validates reporting thresholds for various income types.

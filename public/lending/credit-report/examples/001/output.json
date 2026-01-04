@@ -1,0 +1,245 @@
+{
+  "document_type": "credit_report",
+  "report_date": "2024-10-15",
+  "report_type": "tri_merge",
+  "report_number": "RMCR-2024-987654",
+  "consumer_info": {
+    "name": "ANTHONY JAMES MARTINEZ",
+    "ssn": "XXX-XX-4567",
+    "date_of_birth": "1985-03-15",
+    "current_address": {
+      "street": "1847 Oak Valley Drive",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80220",
+      "reported_date": "2019-03"
+    },
+    "previous_addresses": [
+      {
+        "address": "456 Maple Street, Aurora, CO 80012",
+        "dates": "01/2016 - 02/2019"
+      },
+      {
+        "address": "789 Pine Avenue, Boulder, CO 80301",
+        "dates": "06/2012 - 12/2015"
+      }
+    ],
+    "employers": [
+      {
+        "name": "Colorado Tech Industries",
+        "dates": "Current - 06/2018"
+      },
+      {
+        "name": "Boulder Software Inc.",
+        "dates": "01/2015 - 05/2018"
+      }
+    ]
+  },
+  "credit_scores": {
+    "equifax": {
+      "score": 752,
+      "score_type": "FICO",
+      "model": "FICO Score 5",
+      "factors": [
+        "Length of credit history",
+        "Amounts owed on accounts",
+        "New credit applications",
+        "Types of credit in use"
+      ]
+    },
+    "experian": {
+      "score": 748,
+      "score_type": "FICO",
+      "model": "FICO Score 2",
+      "factors": [
+        "Amounts owed on accounts",
+        "Length of credit history",
+        "New credit applications",
+        "Credit mix"
+      ]
+    },
+    "transunion": {
+      "score": 755,
+      "score_type": "FICO",
+      "model": "FICO Score 4",
+      "factors": [
+        "Amounts owed on accounts",
+        "Length of credit history",
+        "Recent credit activity",
+        "Available credit"
+      ]
+    },
+    "representative_score": 752
+  },
+  "credit_summary": {
+    "total_accounts": 18,
+    "open_accounts": 8,
+    "closed_accounts": 10,
+    "derogatory_accounts": 0,
+    "total_balance": "287450.00",
+    "total_monthly_payments": "3125.00",
+    "total_credit_limit": "85000.00",
+    "credit_utilization": "12%",
+    "oldest_account_age": "15 years",
+    "average_account_age": "6.5 years"
+  },
+  "tradelines": [
+    {
+      "creditor": "CHASE BANK - VISA SIGNATURE",
+      "account_number": "XXXX-4521",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2016-08",
+      "high_credit": "25000.00",
+      "current_balance": "3450.00",
+      "monthly_payment": "125.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0,
+        "late_120_plus": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "BANK OF AMERICA - PLATINUM VISA",
+      "account_number": "XXXX-8901",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2019-03",
+      "high_credit": "15000.00",
+      "current_balance": "1200.00",
+      "monthly_payment": "50.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "TOYOTA FINANCIAL SERVICES",
+      "account_number": "XXXX-7890",
+      "account_type": "installment",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2022-02",
+      "high_credit": "35000.00",
+      "current_balance": "18000.00",
+      "monthly_payment": "625.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "DISCOVER CARD",
+      "account_number": "XXXX-2345",
+      "account_type": "revolving",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2012-11",
+      "high_credit": "18000.00",
+      "current_balance": "2800.00",
+      "monthly_payment": "100.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    },
+    {
+      "creditor": "NAVIENT - STUDENT LOAN",
+      "account_number": "XXXX-6789",
+      "account_type": "installment",
+      "account_status": "open",
+      "responsibility": "individual",
+      "date_opened": "2009-09",
+      "high_credit": "45000.00",
+      "current_balance": "12000.00",
+      "monthly_payment": "175.00",
+      "payment_history": {
+        "late_30": 0,
+        "late_60": 0,
+        "late_90": 0
+      },
+      "bureaus_reporting": ["equifax", "experian", "transunion"],
+      "remarks": "Pays as agreed"
+    }
+  ],
+  "mortgage_tradelines": [
+    {
+      "creditor": "WELLS FARGO HOME MORTGAGE",
+      "original_lender": "Wells Fargo Bank",
+      "account_type": "first_mortgage",
+      "property_address": "1847 Oak Valley Drive, Denver, CO 80220",
+      "original_amount": "320000.00",
+      "current_balance": "275000.00",
+      "monthly_payment": "2150.00",
+      "payment_status": "current",
+      "date_opened": "2019-04",
+      "loan_type": "conventional"
+    }
+  ],
+  "public_records": {
+    "bankruptcies": [],
+    "foreclosures": [],
+    "tax_liens": [],
+    "judgments": []
+  },
+  "collections": [],
+  "inquiries": {
+    "hard_inquiries": [
+      {
+        "creditor": "First National Mortgage",
+        "date": "2024-10-01",
+        "type": "mortgage"
+      },
+      {
+        "creditor": "Bank of America",
+        "date": "2024-09-15",
+        "type": "credit_card"
+      },
+      {
+        "creditor": "Capital One",
+        "date": "2024-03-22",
+        "type": "credit_card"
+      }
+    ],
+    "inquiry_count_last_6_months": 2,
+    "inquiry_count_last_12_months": 3
+  },
+  "liabilities_for_underwriting": {
+    "total_revolving_payment": "275.00",
+    "total_installment_payment": "800.00",
+    "total_mortgage_payment": "2150.00",
+    "total_monthly_liabilities": "3225.00",
+    "collections_to_be_paid": "0.00",
+    "judgments_to_be_paid": "0.00"
+  },
+  "underwriting_flags": {
+    "disputed_accounts": false,
+    "disputed_count": 0,
+    "authorized_user_accounts": 1,
+    "recent_derogatory": false,
+    "fraud_alert": false,
+    "credit_freeze": false,
+    "active_military": false,
+    "identity_verification_needed": false
+  },
+  "validation": {
+    "all_bureaus_reporting": true,
+    "ssn_variations": false,
+    "address_consistent": true,
+    "scores_available": true
+  }
+}

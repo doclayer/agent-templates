@@ -1,0 +1,317 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: lending.credit-report
+  displayName: Credit Report Extractor
+  version: 1.0.0
+  description: 'Extract credit data from tri-merge credit reports for mortgage underwriting. Captures credit scores, tradelines, public records, and liability information.'
+  tags:
+  - lending
+  - mortgage
+  - credit-report
+  - credit-score
+  - underwriting
+  - compliance
+  category: lending
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  examples_path: ./examples
+  instructions: |
+    Extract credit report data for mortgage underwriting analysis.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CREDIT REPORT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Tri-merge credit reports combine data from:
+    - Equifax
+    - Experian
+    - TransUnion
+
+    Key sections:
+    - Credit scores
+    - Personal information
+    - Tradelines (credit accounts)
+    - Public records
+    - Inquiries
+    - Employment history
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "credit_report",
+      "report_date": "YYYY-MM-DD",
+      "report_type": "tri_merge/single_bureau",
+      "report_number": "Credit report reference number",
+
+      "consumer_info": {
+        "name": "Consumer name",
+        "aliases": ["Other names used"],
+        "ssn": "XXX-XX-NNNN (masked)",
+        "date_of_birth": "YYYY-MM-DD",
+        "current_address": {
+          "street": "Street address",
+          "city": "City",
+          "state": "State",
+          "zip": "ZIP code",
+          "reported_date": "YYYY-MM-DD"
+        },
+        "previous_addresses": [
+          {
+            "address": "Full address",
+            "dates": "Date range"
+          }
+        ],
+        "employers": [
+          {
+            "name": "Employer name",
+            "dates": "Employment dates"
+          }
+        ]
+      },
+
+      "credit_scores": {
+        "equifax": {
+          "score": "Credit score",
+          "score_type": "FICO/VantageScore",
+          "model": "Score model version",
+          "factors": ["Score factors"]
+        },
+        "experian": {
+          "score": "Credit score",
+          "score_type": "FICO/VantageScore",
+          "model": "Score model version",
+          "factors": ["Score factors"]
+        },
+        "transunion": {
+          "score": "Credit score",
+          "score_type": "FICO/VantageScore",
+          "model": "Score model version",
+          "factors": ["Score factors"]
+        },
+        "representative_score": "Middle or lowest score used"
+      },
+
+      "credit_summary": {
+        "total_accounts": "Number of tradelines",
+        "open_accounts": "Currently open accounts",
+        "closed_accounts": "Closed accounts",
+        "derogatory_accounts": "Accounts with negative info",
+        "total_balance": "Total outstanding balances",
+        "total_monthly_payments": "Total monthly payments",
+        "total_credit_limit": "Total available credit",
+        "credit_utilization": "Utilization percentage",
+        "oldest_account_age": "Age of oldest account",
+        "average_account_age": "Average account age"
+      },
+
+      "tradelines": [
+        {
+          "creditor": "Creditor name",
+          "account_number": "XXXX (masked)",
+          "account_type": "revolving/installment/mortgage/auto/student/other",
+          "account_status": "open/closed/paid/charged_off/collection",
+          "responsibility": "individual/joint/authorized_user/cosigner",
+          "date_opened": "YYYY-MM-DD",
+          "date_closed": "YYYY-MM-DD",
+          "high_credit": "Credit limit or high balance",
+          "current_balance": "Current balance",
+          "monthly_payment": "Monthly payment",
+          "past_due": "Past due amount",
+          "payment_history": {
+            "months_reviewed": "Number of months",
+            "late_30": "30-day lates",
+            "late_60": "60-day lates",
+            "late_90": "90-day lates",
+            "late_120_plus": "120+ day lates"
+          },
+          "bureaus_reporting": ["equifax", "experian", "transunion"],
+          "remarks": "Account remarks or comments"
+        }
+      ],
+
+      "mortgage_tradelines": [
+        {
+          "creditor": "Mortgage servicer",
+          "original_lender": "Original lender",
+          "account_type": "first_mortgage/second_mortgage/heloc",
+          "property_address": "Property address if shown",
+          "original_amount": "Original loan amount",
+          "current_balance": "Current balance",
+          "monthly_payment": "Monthly payment",
+          "payment_status": "current/30_late/60_late/90_late/foreclosure",
+          "date_opened": "YYYY-MM-DD",
+          "loan_type": "conventional/fha/va/usda"
+        }
+      ],
+
+      "public_records": {
+        "bankruptcies": [
+          {
+            "type": "chapter_7/chapter_13/chapter_11",
+            "filed_date": "YYYY-MM-DD",
+            "discharged_date": "YYYY-MM-DD",
+            "court": "Court name",
+            "case_number": "Case number",
+            "status": "filed/discharged/dismissed",
+            "liabilities": "Amount"
+          }
+        ],
+        "foreclosures": [
+          {
+            "date": "YYYY-MM-DD",
+            "amount": "Amount",
+            "property": "Property address"
+          }
+        ],
+        "tax_liens": [
+          {
+            "type": "federal/state",
+            "filed_date": "YYYY-MM-DD",
+            "released_date": "YYYY-MM-DD",
+            "amount": "Amount"
+          }
+        ],
+        "judgments": [
+          {
+            "plaintiff": "Plaintiff name",
+            "filed_date": "YYYY-MM-DD",
+            "amount": "Amount",
+            "status": "open/satisfied"
+          }
+        ]
+      },
+
+      "collections": [
+        {
+          "collection_agency": "Agency name",
+          "original_creditor": "Original creditor",
+          "date_opened": "YYYY-MM-DD",
+          "balance": "Balance",
+          "status": "open/paid",
+          "is_medical": true/false
+        }
+      ],
+
+      "inquiries": {
+        "hard_inquiries": [
+          {
+            "creditor": "Inquiring party",
+            "date": "YYYY-MM-DD",
+            "type": "mortgage/auto/credit_card/other"
+          }
+        ],
+        "inquiry_count_last_6_months": "Number of inquiries",
+        "inquiry_count_last_12_months": "Number of inquiries"
+      },
+
+      "liabilities_for_underwriting": {
+        "total_revolving_payment": "Minimum payments on revolving",
+        "total_installment_payment": "Installment payments",
+        "total_mortgage_payment": "All mortgage payments",
+        "total_monthly_liabilities": "Total monthly obligations",
+        "collections_to_be_paid": "Collections requiring payoff",
+        "judgments_to_be_paid": "Judgments requiring payoff"
+      },
+
+      "underwriting_flags": {
+        "disputed_accounts": true/false,
+        "disputed_count": "Number of disputed accounts",
+        "authorized_user_accounts": "Count of AU accounts",
+        "recent_derogatory": true/false,
+        "fraud_alert": true/false,
+        "credit_freeze": true/false,
+        "active_military": true/false,
+        "identity_verification_needed": true/false
+      },
+
+      "validation": {
+        "all_bureaus_reporting": true/false,
+        "ssn_variations": true/false,
+        "address_consistent": true/false,
+        "scores_available": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CREDIT SCORE REQUIREMENTS:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Conventional (Fannie/Freddie):
+    - Minimum: 620 (may vary by LTV/DTI)
+    - Best pricing: 740+
+
+    FHA:
+    - 580+ for 3.5% down
+    - 500-579 for 10% down
+
+    VA:
+    - No minimum (lenders may have overlays)
+    - Typically 620+ required
+
+    USDA:
+    - Minimum: 640
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    REPRESENTATIVE SCORE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Single borrower: Middle of 3 scores
+    Co-borrowers: Lower of the two representative scores
+
+  tools:
+  - name: langextract_tool
+    description: Extract credit report data for lending
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - lending_extraction
+  - credit_report_analysis
+  - liability_calculation
+  - underwriting_support
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    max_tokens: 4000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 8000
+    extraction_passes: 2
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 30
+    max_tokens_per_run: 80000
+    timeout_seconds: 420
+    max_cost_per_run_usd: 6.00
+
+  integration:
+    a2a_enabled: true

@@ -1,0 +1,111 @@
+{
+  "document_type": "government_letter",
+  "document_subtype": "tax_notice",
+  "proof_tier": "TIER_1",
+  "issuer": {
+    "name": "HM Revenue & Customs",
+    "abbreviation": "HMRC",
+    "type": "government",
+    "country": "GB",
+    "contact": ""
+  },
+  "addressee": {
+    "full_name": "Mrs ZHANG Wei-Lin",
+    "name_variants": [
+      "Mrs Wei-Lin ZHANG",
+      "Mrs W ZHANG"
+    ],
+    "name_convention": "Chinese (family name first)",
+    "title": "Mrs",
+    "first_name": "Wei-Lin",
+    "last_name": "ZHANG",
+    "account_number": ""
+  },
+  "address": {
+    "full_address": "Flat 3B, 28 Westminster Gardens, LONDON, SW1P 4AA",
+    "address_line_1": "28 Westminster Gardens",
+    "address_line_2": "Flat 3B",
+    "city": "LONDON",
+    "state_province": "",
+    "postal_code": "SW1P 4AA",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "document_date": "2024-08-15",
+  "reference_number": "1234567890K",
+  "tax_year": "2023 to 2024",
+  "statement_period": {
+    "start_date": "2023-04-06",
+    "end_date": "2024-04-05"
+  },
+  "amount": {
+    "total": "847.23",
+    "currency": "GBP",
+    "description": "Tax underpayment to be collected via PAYE"
+  },
+  "financial_details": {
+    "employment_income": 68500.00,
+    "employer": "GLOBAL FINANCE PLC",
+    "savings_interest": 423.17,
+    "total_income": 68923.17,
+    "total_tax_due": 12901.27,
+    "tax_paid": 12054.04,
+    "underpayment": 847.23,
+    "currency": "GBP"
+  },
+  "partial_pii": {
+    "ni_number_masked": "JN ** ** ** A",
+    "ni_number_format_valid": true
+  },
+  "validity_assessment": {
+    "is_valid_poa": false,
+    "document_age_days": 517,
+    "within_90_days": false,
+    "within_6_months": false,
+    "within_12_months": false,
+    "address_complete": true,
+    "name_present": true,
+    "date_present": true,
+    "issues": [
+      "Document is approximately 17 months old - exceeds typical 3-6 month KYC threshold",
+      "May exceed 12-month limit for government documents at some institutions",
+      "Contains multiple name variants which may complicate identity matching"
+    ]
+  },
+  "name_matching_considerations": {
+    "multiple_formats": true,
+    "chinese_naming_convention": true,
+    "western_order": "Wei-Lin ZHANG",
+    "chinese_order": "ZHANG Wei-Lin",
+    "matching_recommendation": "Match against both name orderings"
+  },
+  "postcode_validation": {
+    "valid_format": true,
+    "area": "Westminster, Central London",
+    "postcode": "SW1P 4AA"
+  },
+  "document_authenticity_indicators": {
+    "letterhead_present": true,
+    "reference_format_valid": true,
+    "ni_number_format_valid": true,
+    "tax_year_format_valid": true,
+    "employer_named": true,
+    "amounts_formatted_correctly": true,
+    "official_verification": "Not possible without HMRC system access"
+  },
+  "confidence_score": 0.88,
+  "acceptance_recommendation": {
+    "standard_kyc": "REJECT - Document too old for typical 3-6 month requirement",
+    "extended_acceptance": "CONDITIONAL - Some institutions accept government docs up to 12 months, but this exceeds",
+    "action_required": "Request more recent proof of address document"
+  },
+  "pii_handling_notes": [
+    "Contains partial National Insurance number",
+    "Contains employment income figures (sensitive)",
+    "Contains employer name",
+    "Contains tax payment/underpayment details",
+    "This document has higher PII sensitivity than typical POA",
+    "Subject to UK GDPR and HMRC data handling requirements",
+    "Financial data should be protected with enhanced controls"
+  ]
+}

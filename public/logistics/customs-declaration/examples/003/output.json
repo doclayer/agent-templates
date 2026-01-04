@@ -1,0 +1,279 @@
+{
+  "document_type": "customs_declaration",
+  "declaration_type": "import",
+  "form_type": "SAD",
+  "declaration_number": "DE/2024/IP/892567-001",
+  "declaration_date": "2024-11-20",
+
+  "customs_office": {
+    "entry_port": "DE004800 - Hamburg",
+    "customs_office_code": "DE004800",
+    "district_port": "Hauptzollamt Hamburg-Hafen",
+    "country": "Germany"
+  },
+
+  "importer_exporter": {
+    "name": "BAYERN AUTOMOTIVE COMPONENTS GMBH",
+    "address": "Industriestrasse 45-47, D-85748 Garching bei Muenchen, Germany",
+    "country": "Germany",
+    "importer_number": null,
+    "eori_number": "DE789012345678901",
+    "ein_ssn": null,
+    "bond_number": null,
+    "bond_type": null,
+    "vat_number": "DE123456789"
+  },
+
+  "consignee": {
+    "name": "BAYERN AUTOMOTIVE COMPONENTS GMBH",
+    "address": "Industriestrasse 45-47, D-85748 Garching bei Muenchen, Germany",
+    "id_number": "DE789012345678901"
+  },
+
+  "exporter_manufacturer": {
+    "name": "NINGBO ALUMINUM PRODUCTS CO., LTD",
+    "address": "No. 168 Beilun Development Zone, Ningbo, Zhejiang 315800",
+    "country": "China",
+    "mid": null
+  },
+
+  "broker_agent": {
+    "name": "DEUTSCHE ZOLLAGENTEN GMBH",
+    "license_number": "DE-ZA-2024-00456",
+    "address": "Flughafen Muenchen, Cargo City Sued, D-85356 Muenchen-Flughafen",
+    "phone": null,
+    "reference": null,
+    "eori": "DE567890123456789",
+    "representative_status": "2 (Direct representation)"
+  },
+
+  "transport_info": {
+    "mode_of_transport": "Sea",
+    "carrier_code": null,
+    "vessel_aircraft": "COSCO SHIPPING ARIES",
+    "voyage_flight": null,
+    "bill_of_lading": null,
+    "master_bill": null,
+    "house_bill": null,
+    "export_date": null,
+    "import_date": "2024-11-20",
+    "arrival_date": "2024-11-20",
+    "imo_number": "9783456"
+  },
+
+  "countries": {
+    "country_of_origin": "China",
+    "country_of_export": "China",
+    "country_of_destination": "Germany"
+  },
+
+  "line_items": [
+    {
+      "line_number": "1",
+      "description": "ALUMINUM ALLOY AUTOMOTIVE WHEEL RIMS, UNFINISHED, REQUIRING MACHINING AND COATING, FOR PASSENGER VEHICLES, ALLOY: A356.0 (AlSi7Mg)",
+      "hs_code": "8708.70.50.10.90",
+      "tariff_description": "Wheel rims and parts thereof",
+      "country_of_origin": "CN",
+      "quantity_1": 4800,
+      "uom_1": "pieces",
+      "quantity_2": 1200,
+      "uom_2": "cartons",
+      "gross_weight": null,
+      "net_weight": 18500,
+      "entered_value": 263169.00,
+      "currency": "EUR",
+      "duty_rate": "4.5%",
+      "duty_amount": 11842.61,
+      "preference_code": "100",
+      "preference_claimed": null,
+      "anti_dumping": true,
+      "ad_rate": "30.4%",
+      "ad_status": "SUSPENDED",
+      "countervailing": false,
+      "cvd_rate": null,
+      "quota_category": "09.8765"
+    },
+    {
+      "line_number": "2",
+      "description": "ALUMINUM ALLOY SUSPENSION COMPONENTS, UNFINISHED CASTINGS, CONTROL ARMS AND KNUCKLES",
+      "hs_code": "8708.80.99.10.90",
+      "tariff_description": "Suspension components",
+      "country_of_origin": "CN",
+      "quantity_1": 3200,
+      "uom_1": "pieces",
+      "quantity_2": 800,
+      "uom_2": "cartons",
+      "gross_weight": null,
+      "net_weight": 12800,
+      "entered_value": 118195.20,
+      "currency": "EUR",
+      "duty_rate": "3.0%",
+      "duty_amount": 3545.86,
+      "preference_code": "100",
+      "preference_claimed": null,
+      "anti_dumping": false,
+      "ad_rate": null,
+      "countervailing": false,
+      "cvd_rate": null,
+      "quota_category": null
+    },
+    {
+      "line_number": "3",
+      "description": "ALUMINUM ALLOY ENGINE BRACKETS, UNFINISHED CASTINGS",
+      "hs_code": "8708.99.97.90.90",
+      "tariff_description": "Engine brackets and mountings",
+      "country_of_origin": "CN",
+      "quantity_1": 2000,
+      "uom_1": "pieces",
+      "quantity_2": 500,
+      "uom_2": "cartons",
+      "gross_weight": null,
+      "net_weight": 8200,
+      "entered_value": 66484.80,
+      "currency": "EUR",
+      "duty_rate": "3.5%",
+      "duty_amount": 2326.97,
+      "preference_code": "100",
+      "preference_claimed": null,
+      "anti_dumping": false,
+      "ad_rate": null,
+      "countervailing": false,
+      "cvd_rate": null,
+      "quota_category": null
+    }
+  ],
+
+  "value_info": {
+    "transaction_value": 485000.00,
+    "currency": "USD",
+    "exchange_rate": 0.9234,
+    "additions": {
+      "packing_costs": null,
+      "selling_commission": null,
+      "assists": null,
+      "royalties": null,
+      "proceeds": null
+    },
+    "deductions": {
+      "freight_after_import": null,
+      "insurance_after_import": null,
+      "duties_taxes": null
+    },
+    "total_customs_value": 447849.00,
+    "customs_value_currency": "EUR"
+  },
+
+  "duties_taxes": {
+    "total_duty": 17715.44,
+    "total_mpf": null,
+    "total_hmf": null,
+    "total_taxes": 85091.31,
+    "total_ad_cvd": 0,
+    "total_other_fees": 0,
+    "grand_total": 102806.75,
+    "duty_status": "SUSPENDED",
+    "suspension_reason": "Inward Processing Regime"
+  },
+
+  "eu_sad_specific": {
+    "box_1_declaration_type": "IM/A/Y",
+    "box_2_consignor": "NINGBO ALUMINUM PRODUCTS CO., LTD, Ningbo, China",
+    "box_8_consignee": "BAYERN AUTOMOTIVE COMPONENTS GMBH, Garching, Germany, EORI: DE789012345678901",
+    "box_14_declarant": "DEUTSCHE ZOLLAGENTEN GMBH, Representative Status: 2",
+    "box_15_country_dispatch": "CN (China)",
+    "box_17_country_destination": "DE (Germany)",
+    "box_20_delivery_terms": "CIF HAMBURG",
+    "box_22_currency_total": "USD 485,000.00",
+    "box_25_mode_transport": "1 (Sea transport)",
+    "box_33_commodity_code": "8708.70.50.10.90, 8708.80.99.10.90, 8708.99.97.90.90",
+    "box_37_procedure": "5100 (Inward Processing, no previous procedure)",
+    "box_44_additional_info": "Inward Processing Authorization DE/IP/2024/000892, Anti-Dumping exemption Y929, Quota allocation QA-2024-DE-892567",
+    "box_47_duties": "Total suspended: EUR 102,806.75"
+  },
+
+  "us_cbp_specific": null,
+
+  "licenses_permits": {
+    "import_license": null,
+    "export_license": null,
+    "license_type": null,
+    "fda_registration": null,
+    "usda_permit": null,
+    "epa_certification": null,
+    "fcc_certification": null,
+    "other_permits": ["Inward Processing Authorization DE/IP/2024/000892", "Quota allocation QA-2024-DE-892567"]
+  },
+
+  "container_info": [
+    {
+      "container_number": "COSU7891234",
+      "seal_number": null,
+      "size_type": "40HC"
+    },
+    {
+      "container_number": "COSU7891235",
+      "seal_number": null,
+      "size_type": "40HC"
+    }
+  ],
+
+  "payment_info": {
+    "payment_method": "Deferred Payment",
+    "payment_date": null,
+    "payment_reference": "DE/DPA/2024/000123",
+    "payer_id": "DE789012345678901"
+  },
+
+  "declarations_certifications": {
+    "nafta_usmca_certificate": false,
+    "certificate_origin": true,
+    "origin_declaration_text": "Non-preferential origin - China",
+    "signature": "Klaus Schmidt",
+    "date_signed": "2024-11-20"
+  },
+
+  "inward_processing": {
+    "authorization_number": "DE/IP/2024/000892",
+    "valid_from": "2024-01-01",
+    "valid_until": "2025-12-31",
+    "discharge_period_months": 12,
+    "processing_location": "DE/IP/WH/892567 - Bayern Automotive Components GmbH, Garching",
+    "guarantee_amount": 102806.75,
+    "guarantee_currency": "EUR"
+  },
+
+  "quota_info": {
+    "quota_applicable": true,
+    "quota_order_number": "09.8765",
+    "quota_status": "ALLOCATED",
+    "allocation_reference": "QA-2024-DE-892567"
+  },
+
+  "anti_dumping_info": {
+    "regulation": "Commission Regulation (EU) 2024/1234",
+    "product_description": "Aluminum products from China",
+    "applicable_rate": "30.4%",
+    "status": "SUSPENDED",
+    "exemption_code": "Y929"
+  },
+
+  "status": {
+    "declaration_status": "Released",
+    "release_date": "2024-11-20",
+    "release_time": "14:35 CET",
+    "liquidation_date": null,
+    "exam_required": false,
+    "examination_type": "Documentary check only",
+    "control_decision": "Green channel",
+    "hold_reason": null
+  },
+
+  "validation": {
+    "all_fields_complete": true,
+    "hs_codes_valid": true,
+    "values_consistent": true,
+    "duties_calculated": true,
+    "ip_authorization_valid": true,
+    "quota_allocated": true
+  }
+}

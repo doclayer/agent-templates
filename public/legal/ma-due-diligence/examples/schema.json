@@ -1,0 +1,249 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "M&A Due Diligence",
+  "description": "Analyze legal documents for M&A due diligence: change of control provisions, consent requirements, deal blockers, and risk assessment.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Type of document being analyzed"
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parties to the agreement"
+    },
+    "effective_date": {
+      "type": "string",
+      "description": "Date the agreement became effective"
+    },
+    "deal_value": {
+      "type": "string",
+      "description": "Value associated with the agreement if applicable"
+    },
+    "change_of_control": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Whether a change of control provision exists"
+        },
+        "clause_text": {
+          "type": "string",
+          "description": "Verbatim text of the change of control clause"
+        },
+        "triggers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Events that trigger the change of control provision"
+        },
+        "consequence": {
+          "type": "string",
+          "description": "What happens when change of control is triggered"
+        },
+        "mitigation": {
+          "type": "string",
+          "description": "Available mitigation or waiver options"
+        },
+        "consent_standard": {
+          "type": "string",
+          "description": "Standard for obtaining consent if required"
+        },
+        "risk_level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "description": "Risk level of the change of control provision"
+        },
+        "deal_blocker": {
+          "type": "boolean",
+          "description": "Whether this provision could block the deal"
+        }
+      },
+      "description": "Change of control provision details"
+    },
+    "consent_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "from_party": {
+            "type": "string",
+            "description": "From party"
+          },
+          "standard": {
+            "type": "string",
+            "description": "Standard"
+          },
+          "restrictions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Restrictions"
+          }
+        }
+      },
+      "description": "Consent requirements that must be satisfied"
+    },
+    "key_terms": {
+      "type": "object",
+      "description": "Key contractual terms affecting the transaction"
+    },
+    "representations_warranties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Representations and warranties in the agreement"
+    },
+    "conditions_precedent": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Conditions that must be met before closing"
+    },
+    "mac_clause": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "triggers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Triggers"
+        },
+        "consequences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Consequences"
+        }
+      },
+      "description": "Material Adverse Change clause details"
+    },
+    "non_compete_provisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "duration": {
+            "type": "string",
+            "description": "Duration"
+          },
+          "scope": {
+            "type": "string",
+            "description": "Scope"
+          },
+          "geographic_area": {
+            "type": "string",
+            "description": "Geographic area"
+          }
+        }
+      },
+      "description": "Non-competition provisions"
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical"
+            ],
+            "description": "Severity"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        },
+        "required": [
+          "type",
+          "severity",
+          "description"
+        ]
+      },
+      "description": "Identified risk flags for the M&A transaction"
+    },
+    "deal_blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "financial_impact": {
+            "type": "string",
+            "description": "Financial impact"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommendation"
+          }
+        },
+        "required": [
+          "type",
+          "description",
+          "recommendation"
+        ]
+      },
+      "description": "Issues that could block the transaction"
+    },
+    "overall_risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "description": "Overall risk assessment for the M&A transaction"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommended actions for the M&A transaction"
+    }
+  },
+  "required": [
+    "document_type",
+    "overall_risk_level",
+    "risk_flags"
+  ]
+}

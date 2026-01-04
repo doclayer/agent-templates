@@ -1,0 +1,324 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: logistics.delivery-note
+  displayName: Delivery Note Extractor
+  version: 1.0.0
+  description: 'Extract delivery information from delivery notes, proof of delivery (POD), and delivery receipts. Captures shipment details, delivery confirmation, and recipient signatures.'
+  tags:
+  - logistics
+  - delivery
+  - pod
+  - proof-of-delivery
+  - receipt
+  - last-mile
+  - fulfillment
+  category: logistics
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Delivery Note and Proof of Delivery data.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DELIVERY DOCUMENT OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Document Types:
+    - Delivery Note: Accompanies goods, details contents
+    - Proof of Delivery (POD): Confirms receipt with signature
+    - Delivery Receipt: Acknowledgment of goods received
+    - Consignment Note: CMR (road transport contract)
+    - Goods Received Note (GRN): Buyer's receipt document
+
+    Used for:
+    - Confirming delivery completion
+    - Triggering payment/invoice
+    - Claims for damage/shortage
+    - Supply chain tracking
+    - Legal evidence of delivery
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "delivery_note",
+      "document_subtype": "delivery_note/pod/receipt/cmr/grn",
+      "document_number": "Delivery note number",
+      "document_date": "YYYY-MM-DD",
+
+      "sender": {
+        "name": "Sender/Shipper name",
+        "address": {
+          "street": "Street address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country"
+        },
+        "contact": "Contact person",
+        "phone": "Phone number",
+        "email": "Email"
+      },
+
+      "recipient": {
+        "name": "Recipient/Consignee name",
+        "address": {
+          "street": "Delivery address",
+          "city": "City",
+          "state_province": "State/Province",
+          "postal_code": "Postal code",
+          "country": "Country"
+        },
+        "contact": "Contact person",
+        "phone": "Phone number",
+        "delivery_instructions": "Special delivery instructions"
+      },
+
+      "carrier_info": {
+        "carrier_name": "Carrier/Logistics provider",
+        "driver_name": "Driver name",
+        "vehicle_number": "Vehicle/Truck number",
+        "trailer_number": "Trailer number",
+        "tracking_number": "Tracking/Consignment number"
+      },
+
+      "shipment_details": {
+        "ship_date": "YYYY-MM-DD",
+        "ship_time": "HH:MM",
+        "expected_delivery_date": "YYYY-MM-DD",
+        "expected_delivery_time": "HH:MM or time window",
+        "service_type": "Standard/Express/Same-day/Scheduled",
+        "priority": "Normal/High/Critical"
+      },
+
+      "delivery_details": {
+        "delivery_date": "YYYY-MM-DD",
+        "delivery_time": "HH:MM",
+        "delivery_status": "Delivered/Partial/Refused/Failed",
+        "delivery_location": "Door/Reception/Warehouse/etc.",
+        "delivery_attempt": "Attempt number (1, 2, 3)",
+        "left_with": "Neighbor/Reception/Safe place"
+      },
+
+      "items": [
+        {
+          "line_number": "Line item number",
+          "item_number": "SKU/Part number",
+          "description": "Item description",
+          "quantity_ordered": "Quantity ordered",
+          "quantity_shipped": "Quantity shipped",
+          "quantity_received": "Quantity received",
+          "quantity_damaged": "Damaged quantity",
+          "quantity_short": "Shortage quantity",
+          "unit": "PCS/KG/CTN/etc.",
+          "batch_lot": "Batch/Lot number",
+          "serial_numbers": ["Serial numbers if applicable"],
+          "condition": "Good/Damaged/Partial"
+        }
+      ],
+
+      "package_info": {
+        "total_packages": "Total package count",
+        "package_types": ["Carton/Pallet/etc."],
+        "packages_received": "Packages actually received",
+        "total_weight": "Total weight",
+        "weight_unit": "KG/LBS",
+        "total_volume": "Total volume",
+        "volume_unit": "CBM/CFT"
+      },
+
+      "references": {
+        "order_number": "Customer order number",
+        "purchase_order": "PO number",
+        "sales_order": "SO number",
+        "invoice_number": "Related invoice",
+        "asn_number": "Advance Ship Notice number",
+        "bill_of_lading": "B/L number",
+        "shipment_id": "Shipment ID"
+      },
+
+      "receipt_confirmation": {
+        "received_by": "Name of person receiving",
+        "signature_captured": true/false,
+        "signature_type": "Physical/Electronic/Photo",
+        "printed_name": "Printed name",
+        "title_position": "Title/Position",
+        "company_stamp": true/false,
+        "date_signed": "YYYY-MM-DD",
+        "time_signed": "HH:MM"
+      },
+
+      "condition_notes": {
+        "goods_condition": "Good/Damaged/Mixed",
+        "packaging_condition": "Intact/Damaged/Opened",
+        "damage_description": "Description of any damage",
+        "photos_taken": true/false,
+        "photo_count": "Number of photos",
+        "discrepancies": ["List of discrepancies noted"],
+        "shortages": ["Items short or missing"],
+        "overages": ["Items over-delivered"]
+      },
+
+      "exceptions": {
+        "exception_type": "Damage/Shortage/Refusal/Wrong Item/etc.",
+        "exception_description": "Details of exception",
+        "reported_to": "Who was notified",
+        "exception_date": "YYYY-MM-DD",
+        "claim_filed": true/false,
+        "claim_number": "Claim reference number"
+      },
+
+      "cmr_specific": {
+        "cmr_number": "CMR consignment note number",
+        "sender_instructions": "Sender's instructions",
+        "payment_instructions": "Carriage charges payment",
+        "goods_nature": "Nature of goods",
+        "adr_class": "ADR class (if dangerous goods)",
+        "customs_info": "Customs information",
+        "successive_carriers": ["List of carriers"],
+        "reservations": "Carrier's reservations"
+      },
+
+      "timestamps": {
+        "created_date": "YYYY-MM-DD HH:MM",
+        "dispatched_date": "YYYY-MM-DD HH:MM",
+        "in_transit_date": "YYYY-MM-DD HH:MM",
+        "out_for_delivery_date": "YYYY-MM-DD HH:MM",
+        "delivered_date": "YYYY-MM-DD HH:MM",
+        "confirmed_date": "YYYY-MM-DD HH:MM"
+      },
+
+      "special_services": {
+        "signature_required": true/false,
+        "age_verification": true/false,
+        "id_checked": true/false,
+        "temperature_monitored": true/false,
+        "temperature_reading": "Temperature at delivery",
+        "white_glove": true/false,
+        "installation": true/false,
+        "return_pickup": true/false
+      },
+
+      "return_info": {
+        "returns_included": true/false,
+        "return_items": ["Items being returned"],
+        "return_reason": "Reason for return",
+        "return_authorization": "RMA number"
+      },
+
+      "validation": {
+        "document_complete": true/false,
+        "quantities_match": true/false,
+        "signature_present": true/false,
+        "delivery_confirmed": true/false,
+        "exceptions_documented": true/false
+      }
+    }
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    DELIVERY STATUS CODES:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Common Status:
+    - DEL: Delivered
+    - POD: Proof of Delivery obtained
+    - PAR: Partial delivery
+    - REF: Refused
+    - DAM: Damaged - held
+    - ATT: Attempted delivery
+    - RTN: Returned to sender
+    - HLD: On hold
+    - OFD: Out for delivery
+    - ARR: Arrived at facility
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    CMR CONSIGNMENT NOTE:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    CMR Convention governs international road transport:
+    - Required for cross-border road shipments in Europe
+    - Contract between sender and carrier
+    - Three original copies (sender, carrier, consignee)
+    - Evidence of contract and condition of goods
+
+    Key CMR Boxes:
+    1. Sender (name, address)
+    2. Consignee (name, address)
+    3. Place of delivery
+    4. Place/Date of taking over
+    5-9. Goods details
+    10-12. Freight charges
+    13-15. Instructions/Declarations
+    16. Carrier details
+    17-19. Successive carriers
+    20-21. Payment terms
+    22-23. Signatures
+    24. Goods received
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    EXCEPTION HANDLING:
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Best Practices:
+    - Document all exceptions at time of delivery
+    - Take photographs of damage
+    - Note exceptions on delivery document before signing
+    - Keep copy of signed delivery note with exceptions
+    - Report to carrier/shipper within required timeframe
+    - CMR: 7 days for visible damage, 21 days for concealed
+
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract delivery note and POD data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - logistics_extraction
+  - delivery_confirmation
+  - pod_processing
+  - exception_handling
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 4
+    max_tokens: 3500
+
+  chunking:
+    enabled: true
+    strategy: simple
+    max_char_buffer: 5000
+    extraction_passes: 1
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 12
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 45000
+    timeout_seconds: 240
+    max_cost_per_run_usd: 3.00
+
+  integration:
+    a2a_enabled: true

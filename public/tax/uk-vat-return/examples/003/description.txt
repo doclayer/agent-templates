@@ -1,0 +1,1 @@
+Edge case: Amended UK VAT Return with error correction (VAT652), Construction Industry Scheme (CIS) domestic reverse charge, Flat Rate Scheme with expired first-year discount, Capital Goods Scheme recovery, and interest calculations. Tests extraction of complex construction sector VAT scenarios, DRC supplies, and MTD error correction procedures.

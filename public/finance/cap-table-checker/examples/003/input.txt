@@ -1,0 +1,135 @@
+ACME ROBOTICS INC.
+CAPITALIZATION TABLE - POST SERIES B
+As of December 31, 2024 (RESTATED)
+
+NOTE: This cap table has been restated to correct rounding errors
+identified during the Series B due diligence process.
+
+AUTHORIZED SHARES: 50,000,000
+
+================================================================================
+SHARE CLASS SUMMARY
+================================================================================
+
+                                Shares          % Outstanding    % Fully Diluted
+Common Stock                  12,500,000              50.00%           41.6667%
+Series A Preferred             5,000,000              20.00%           16.6667%
+Series B Preferred             7,500,000              30.00%           25.0000%
+                             -----------             -------          --------
+Total Outstanding             25,000,000             100.00%           83.3334%
+
+Option Pool (Reserved)         5,000,000                               16.6666%
+                             -----------                              --------
+Fully Diluted Total           30,000,000                              100.0000%
+
+WARNING: Percentages show minor rounding discrepancy (100.0000% vs 99.9999%)
+         Due to fractional share conversions from Series A.
+
+================================================================================
+COMMON STOCKHOLDERS (with fractional shares)
+================================================================================
+
+Holder Name                        Shares        % Outstanding    % Fully Diluted
+--------------------------------------------------------------------------------
+David Chen (Founder/CEO)         4,999,999.67         20.00%           16.6667%
+Lisa Wong (Founder/CTO)          4,999,999.67         20.00%           16.6667%
+Early Employees Pool             2,500,000.66         10.00%            8.3333%
+                                -----------          -------          --------
+Total Common                    12,500,000.00         50.00%           41.6667%
+
+NOTE: Fractional shares resulting from anti-dilution adjustments
+      following the Series A down round. Fractional amounts will
+      be rounded to nearest whole share at next financing event.
+
+================================================================================
+SERIES A PREFERRED STOCKHOLDERS
+================================================================================
+
+Holder Name                        Shares        % Outstanding    % Fully Diluted
+--------------------------------------------------------------------------------
+Velocity Ventures Fund II        3,000,000            12.00%           10.0000%
+Tech Angels Syndicate            1,500,000             6.00%            5.0000%
+Strategic Partner Corp.            500,000             2.00%            1.6667%
+                                -----------          -------          --------
+Total Series A Preferred         5,000,000            20.00%           16.6667%
+
+Series A Terms:
+- Original Issue Price: $2.00
+- Current Conversion Price: $1.85 (adjusted for anti-dilution)
+- Liquidation Preference: 1x non-participating
+- Conversion Ratio: 1.081 (due to weighted-average anti-dilution)
+
+================================================================================
+SERIES B PREFERRED STOCKHOLDERS
+================================================================================
+
+Holder Name                        Shares        % Outstanding    % Fully Diluted
+--------------------------------------------------------------------------------
+Growth Capital Partners          4,500,000            18.00%           15.0000%
+Velocity Ventures Fund II        1,500,000             6.00%            5.0000%
+  (Pro-rata participation)
+International Tech Fund          1,500,000             6.00%            5.0000%
+                                -----------          -------          --------
+Total Series B Preferred         7,500,000            30.00%           25.0000%
+
+Series B Terms:
+- Issue Price: $4.00
+- Liquidation Preference: 1x participating (capped at 2x)
+- Anti-dilution: Broad-based weighted average
+
+================================================================================
+OPTION POOL ANALYSIS
+================================================================================
+
+Total Reserved:                  5,000,000                            16.6666%
+Options Granted:                 3,750,000                            12.5000%
+Options Exercised:                 250,000                             0.8333%
+Options Cancelled/Expired:         125,000                             0.4167%
+Options Outstanding:             3,500,000                            11.6667%
+Options Available:               1,000,000                             3.3333%
+
+ISSUE: Option pool percentage (16.67%) exceeds typical range of 10-15%
+       Board to review reducing pool at next financing.
+
+================================================================================
+CONVERTIBLE NOTES (Not reflected in share counts above)
+================================================================================
+
+Outstanding Convertible Notes:
+- SAFE #1: $500,000 at $8M valuation cap
+- SAFE #2: $250,000 at $10M valuation cap
+- Convertible Note: $1,000,000, 20% discount, $12M cap
+
+Potential Additional Dilution: Approximately 5-8% depending on next round price
+
+================================================================================
+PRO-FORMA CAP TABLE (Assuming Note Conversion at $4.00/share)
+================================================================================
+
+                                Pro-Forma      % Fully Diluted
+                                Shares         (with notes)
+--------------------------------------------------------------------------------
+Common Stock                  12,500,000            38.46%
+Series A Preferred             5,000,000            15.38%
+Series B Preferred             7,500,000            23.08%
+Note/SAFE Conversion           2,500,000             7.69%
+Option Pool                    5,000,000            15.38%
+                             -----------           -------
+Pro-Forma Fully Diluted       32,500,000           100.00%
+
+================================================================================
+VALIDATION SUMMARY
+================================================================================
+
+Share totals reconcile: YES (with fractional share note)
+Percentage totals: 100.00% (Outstanding), 100.0000% (Fully Diluted - minor rounding)
+Option pool within normal range: NO - exceeds 15% threshold (16.67%)
+
+ISSUES FLAGGED:
+1. Fractional shares present - requires cleanup
+2. Option pool above typical range
+3. Outstanding convertible securities not in primary cap table
+4. Rounding discrepancy of 0.0001% in fully diluted calculation
+
+Prepared by: External Legal Counsel
+Date: January 5, 2025

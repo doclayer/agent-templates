@@ -1,0 +1,1 @@
+FHA mortgage application in legacy format showing loan type, property details, and loan amount. Demonstrates extraction of government-backed mortgage application data for compliance verification.

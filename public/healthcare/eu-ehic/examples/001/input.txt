@@ -1,0 +1,80 @@
+===============================================================================
+                    EUROPEAN HEALTH INSURANCE CARD
+                    EUROPAISCHE KRANKENVERSICHERUNGSKARTE
+===============================================================================
+
+[EU Flag - Circle of 12 gold stars on blue background]
+
+-------------------------------------------------------------------------------
+                              CARD DETAILS
+-------------------------------------------------------------------------------
+
+Field 1 - Surname / Name:
+MULLER
+
+Field 2 - Given Names / Vornamen:
+THOMAS ANDREAS
+
+Field 3 - Date of Birth / Geburtsdatum:
+15/03/1985
+
+Field 4 - Personal Identification Number / Personliche Kennnummer:
+DE-123456789012
+
+Field 5 - Institution Identification Number / Kennnummer des Tragers:
+109034013
+
+Field 6 - Card Identification Number / Kennnummer der Karte:
+80756099820123456789
+
+Field 7 - Expiry Date / Ablaufdatum:
+31/12/2027
+
+Field 8 - Country Code / Landerkode:
+DE
+
+Field 9 - Institution Name / Name des Tragers:
+AOK Bayern - Die Gesundheitskasse
+
+-------------------------------------------------------------------------------
+                           ISSUING INSTITUTION
+-------------------------------------------------------------------------------
+
+Institution: AOK Bayern - Die Gesundheitskasse
+Address: Carl-Wery-Strasse 28, 81739 Munchen, Germany
+Service Hotline: +49 89 224411
+
+Issue Date: 01/01/2023
+
+-------------------------------------------------------------------------------
+                              CARD DESIGN
+-------------------------------------------------------------------------------
+
+Front Side:
+- Blue card with EU flag (circle of stars)
+- "European Health Insurance Card" in local language
+- Machine-readable zone (MRZ) at bottom
+- Holographic security feature
+
+Back Side:
+- Cardholder data in standardized format
+- Magnetic stripe
+- Contact information for national liaison body
+
+-------------------------------------------------------------------------------
+                           COVERAGE INFORMATION
+-------------------------------------------------------------------------------
+
+This card entitles the holder to receive necessary healthcare during
+temporary stays in any EU/EEA member state and Switzerland under the
+same conditions as residents of that country.
+
+Coverage includes:
+- Emergency medical treatment
+- Treatment of pre-existing chronic conditions
+- Routine medical care during temporary stay
+- Maternity care
+
+This card does NOT replace travel insurance.
+
+===============================================================================

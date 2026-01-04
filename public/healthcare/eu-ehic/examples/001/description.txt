@@ -1,0 +1,1 @@
+Example European Health Insurance Card from German AOK system. Demonstrates extraction of international card data including personal identification numbers and EU coverage entitlements.

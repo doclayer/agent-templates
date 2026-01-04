@@ -1,0 +1,16 @@
+{
+  "parties": ["Global Tech Solutions Ltd.", "Startup Innovations Inc."],
+  "term": "3 years from date of disclosure",
+  "governing_law": "England and Wales",
+  "obligations": [
+    "Not disclose Confidential Information to third parties without consent",
+    "Use Confidential Information solely for evaluating business opportunities"
+  ],
+  "confidential_information": [
+    "Business plans",
+    "Financial projections",
+    "Customer data",
+    "Proprietary technology"
+  ],
+  "return_of_information": "Return or destroy all Confidential Information upon request"
+}

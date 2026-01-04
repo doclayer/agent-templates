@@ -1,0 +1,76 @@
+GLOBALSERV SOLUTIONS
+DEPARTMENTAL PAYROLL VARIANCE ANALYSIS
+Q4 2024: December vs November
+
+================================================================================
+DEPARTMENT SUMMARY
+================================================================================
+
+Department          Dec 2024      Nov 2024      Variance     % Change   Status
+--------------------------------------------------------------------------------
+Engineering        $245,000      $210,000     +$35,000      +16.67%    WARNING
+Product            $125,000      $120,000      +$5,000       +4.17%    OK
+Sales              $185,000      $205,000     -$20,000       -9.76%    WARNING
+Marketing           $95,000       $92,000      +$3,000       +3.26%    OK
+Operations         $110,000      $108,000      +$2,000       +1.85%    OK
+Finance             $85,000       $82,000      +$3,000       +3.66%    OK
+HR                  $55,000       $53,000      +$2,000       +3.77%    OK
+--------------------------------------------------------------------------------
+TOTAL              $900,000      $870,000     +$30,000       +3.45%    OK
+
+================================================================================
+VARIANCE DETAILS BY DEPARTMENT
+================================================================================
+
+ENGINEERING (+16.67% - WARNING)
+Current: $245,000 | Previous: $210,000 | Headcount: 18 -> 21
+Drivers:
+- 3 new senior software engineers hired ($15,000/mo each)
+- No terminations
+- Year-end bonus accrual: $5,000 additional
+
+SALES (-9.76% - WARNING)
+Current: $185,000 | Previous: $205,000 | Headcount: 15 -> 13
+Drivers:
+- 2 sales representatives departed (-$16,000/mo)
+- Commission payout lower due to seasonal slowdown (-$8,000)
+- One promotion to Sales Director (+$4,000/mo)
+
+PRODUCT (+4.17%)
+Current: $125,000 | Previous: $120,000 | Headcount: 10 -> 10
+Drivers:
+- Cost of living adjustment: 3% for all staff
+- No headcount changes
+
+MARKETING (+3.26%)
+Current: $95,000 | Previous: $92,000 | Headcount: 8 -> 8
+Drivers:
+- One merit increase (+$2,000/mo)
+- Contractor conversion to FTE (+$1,000/mo)
+
+OPERATIONS (+1.85%)
+Current: $110,000 | Previous: $108,000 | Headcount: 12 -> 12
+Drivers:
+- Standard annual increment
+
+FINANCE (+3.66%)
+Current: $85,000 | Previous: $82,000 | Headcount: 7 -> 7
+Drivers:
+- Year-end audit overtime (+$3,000)
+
+HR (+3.77%)
+Current: $55,000 | Previous: $53,000 | Headcount: 5 -> 5
+Drivers:
+- Benefits administration bonus
+
+================================================================================
+HEADCOUNT SUMMARY
+================================================================================
+
+                    December    November    Change
+Total Employees          75          73        +2
+New Hires                 3           -         -
+Terminations              2           -         -
+Net Change               +1           -         -
+
+Analysis Date: January 5, 2025

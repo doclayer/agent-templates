@@ -1,0 +1,139 @@
+{
+  "document_type": "restated_income_statement",
+  "period": "FY 2024",
+  "company": "Horizon Manufacturing Corp.",
+  "restatement_notes": [
+    "Prior period adjustment for inventory valuation error ($2,450K)",
+    "Discontinued operations reclassification (Industrial Division)",
+    "Change in revenue recognition timing per ASC 606 adoption"
+  ],
+  "continuing_operations": {
+    "revenue": {
+      "product_sales": "$185,670,000",
+      "service_revenue": "$42,890,000",
+      "licensing_royalties": "$8,450,000",
+      "deferred_recognition_adjustment": "-$3,560,000",
+      "net_revenue": "$233,450,000"
+    },
+    "cost_of_revenue": {
+      "cost_of_products": "$98,670,000",
+      "cost_of_services": "$21,560,000",
+      "inventory_valuation_adjustment": "$2,450,000",
+      "total": "$122,680,000"
+    },
+    "gross_profit": "$110,770,000",
+    "gross_margin": "47.45%",
+    "operating_expenses": {
+      "research_development": "$28,450,000",
+      "sales_marketing": "$35,670,000",
+      "general_admin": "$22,340,000",
+      "restructuring_charges": "$4,560,000",
+      "asset_impairment": "$3,200,000",
+      "total": "$94,220,000"
+    },
+    "operating_income": "$16,550,000",
+    "operating_margin": "7.09%",
+    "other_income_expense": {
+      "interest_income": "$890,000",
+      "interest_expense": "-$4,560,000",
+      "foreign_exchange_loss": "-$1,230,000",
+      "gain_on_investment_sale": "$2,340,000",
+      "other": "-$340,000",
+      "net": "-$2,900,000"
+    },
+    "income_before_taxes": "$13,650,000",
+    "income_tax": {
+      "current": "$4,120,000",
+      "deferred_benefit": "-$1,450,000",
+      "prior_period_adjustment": "-$735,000",
+      "total": "$1,935,000",
+      "effective_rate": "14.18%"
+    },
+    "net_income_continuing": "$11,715,000"
+  },
+  "discontinued_operations": {
+    "revenue": "$8,450,000",
+    "operating_loss": "-$2,340,000",
+    "gain_on_disposal": "$5,670,000",
+    "tax_effect": "-$1,180,000",
+    "net_income": "$2,150,000",
+    "description": "Industrial Division - divested November 2024"
+  },
+  "net_income": "$13,865,000",
+  "comprehensive_income": {
+    "net_income": "$13,865,000",
+    "other_comprehensive_income": {
+      "foreign_currency_translation": "-$2,890,000",
+      "unrealized_gain_securities": "$450,000",
+      "pension_liability_adjustment": "-$1,120,000",
+      "total_oci": "-$3,560,000"
+    },
+    "total_comprehensive_income": "$10,305,000"
+  },
+  "earnings_per_share": {
+    "shares_basic": "45,670,000",
+    "shares_diluted": "47,120,000",
+    "continuing_operations": {
+      "basic": "$0.26",
+      "diluted": "$0.25"
+    },
+    "total": {
+      "basic": "$0.30",
+      "diluted": "$0.29"
+    }
+  },
+  "non_gaap_metrics": {
+    "adjusted_net_income": "$21,190,000",
+    "adjustments": [
+      {"item": "Restructuring Charges", "amount": "$4,560,000"},
+      {"item": "Asset Impairment", "amount": "$3,200,000"},
+      {"item": "Inventory Valuation Adjustment", "amount": "$2,450,000"},
+      {"item": "Prior Period Tax Adjustment", "amount": "-$735,000"},
+      {"item": "Discontinued Operations (net)", "amount": "-$2,150,000"}
+    ]
+  },
+  "ebitda": {
+    "operating_income": "$16,550,000",
+    "depreciation": "$8,670,000",
+    "amortization": "$3,450,000",
+    "ebitda": "$28,670,000",
+    "ebitda_margin": "12.28%"
+  },
+  "adjusted_ebitda": {
+    "ebitda": "$28,670,000",
+    "restructuring_add_back": "$4,560,000",
+    "impairment_add_back": "$3,200,000",
+    "inventory_adjustment_add_back": "$2,450,000",
+    "adjusted_ebitda": "$38,880,000",
+    "adjusted_ebitda_margin": "16.66%"
+  },
+  "key_metrics": {
+    "revenue_growth_yoy": "12.96%",
+    "gross_margin": "47.45%",
+    "operating_margin": "7.09%",
+    "ebitda_margin": "12.28%",
+    "adjusted_ebitda_margin": "16.66%",
+    "net_margin": "5.94%",
+    "effective_tax_rate": "14.18%"
+  },
+  "comparison": {
+    "vs_as_reported": {
+      "revenue_difference": "-$6,010,000",
+      "net_income_difference": "$105,000",
+      "gross_margin_difference": "-1.32%",
+      "operating_margin_difference": "-2.33%"
+    },
+    "prior_year_restated": {
+      "fy2023_revenue": "$206,650,000",
+      "fy2023_net_income": "$11,260,000",
+      "fy2023_gross_margin": "47.35%",
+      "fy2023_operating_margin": "9.91%"
+    }
+  },
+  "validation": {
+    "restatement_disclosed": true,
+    "prior_period_restated": true,
+    "discontinued_ops_separated": true,
+    "non_gaap_reconciled": true
+  }
+}

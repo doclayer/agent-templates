@@ -1,0 +1,1 @@
+GDPR compliance question answering extracting answers about lawful processing conditions and consent requirements. Demonstrates regulatory question resolution from legal documents.

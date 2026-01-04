@@ -1,0 +1,1 @@
+Multi-vendor expense batch with hotel, airfare, and meal receipts from business travel. Shows normalization of expenses across vendors, currency conversion, and compliance verification against policy limits.

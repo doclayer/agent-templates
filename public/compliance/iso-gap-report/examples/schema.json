@@ -1,0 +1,235 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ISO 27001 Gap Analysis Report",
+  "description": "Schema for ISO 27001:2022 gap analysis results identifying missing and implemented controls",
+  "type": "object",
+  "required": ["organization", "assessment_date", "iso_standard_version", "compliance_score", "risk_level"],
+  "properties": {
+    "organization": {
+      "type": "string",
+      "description": "Legal name of the assessed organization"
+    },
+    "assessment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of assessment in ISO 8601 format (YYYY-MM-DD)"
+    },
+    "iso_standard_version": {
+      "type": "string",
+      "enum": ["ISO 27001:2013", "ISO 27001:2022"],
+      "description": "Version of ISO 27001 standard being assessed against"
+    },
+    "assessor_name": {
+      "type": ["string", "null"],
+      "description": "Name of the auditor or assessor"
+    },
+    "assessor_organization": {
+      "type": ["string", "null"],
+      "description": "Organization of the assessor (if external audit)"
+    },
+    "scope": {
+      "type": ["string", "null"],
+      "description": "Description of ISMS scope covered by assessment"
+    },
+    "controls_total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of applicable Annex A controls"
+    },
+    "controls_implemented": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of fully implemented controls"
+    },
+    "controls_partially_implemented": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of partially implemented controls"
+    },
+    "controls_not_implemented": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of controls not implemented"
+    },
+    "controls_not_applicable": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of controls marked as not applicable"
+    },
+    "compliance_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Overall compliance score as decimal (0.00-1.00)"
+    },
+    "missing_controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["control_id", "control_name"],
+        "properties": {
+          "control_id": {
+            "type": "string",
+            "pattern": "^A\\.[5-8]\\.[0-9]+$",
+            "description": "Annex A control identifier (e.g., A.5.1)"
+          },
+          "control_name": {
+            "type": "string",
+            "description": "Name of the control"
+          },
+          "category": {
+            "type": "string",
+            "enum": ["Organizational", "People", "Physical", "Technological"],
+            "description": "Control category"
+          },
+          "priority": {
+            "type": "string",
+            "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+            "description": "Implementation priority"
+          },
+          "evidence_required": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Evidence needed to demonstrate implementation"
+          },
+          "remediation_effort": {
+            "type": "string",
+            "enum": ["LOW", "MEDIUM", "HIGH"],
+            "description": "Estimated effort to implement"
+          }
+        }
+      },
+      "description": "List of controls not implemented"
+    },
+    "implemented_controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["control_id", "control_name", "status"],
+        "properties": {
+          "control_id": {
+            "type": "string",
+            "pattern": "^A\\.[5-8]\\.[0-9]+$",
+            "description": "Annex A control identifier"
+          },
+          "control_name": {
+            "type": "string",
+            "description": "Name of the control"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["IMPLEMENTED", "PARTIALLY_IMPLEMENTED"],
+            "description": "Implementation status"
+          },
+          "implementation_percentage": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Percentage of implementation (for partial)"
+          },
+          "evidence_available": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Evidence documenting implementation"
+          },
+          "last_reviewed": {
+            "type": "string",
+            "format": "date",
+            "description": "Date control was last reviewed"
+          }
+        }
+      },
+      "description": "List of implemented or partially implemented controls"
+    },
+    "critical_gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "control_id": {
+            "type": "string",
+            "description": "Annex A control identifier"
+          },
+          "control_name": {
+            "type": "string",
+            "description": "Name of the missing control"
+          },
+          "risk_impact": {
+            "type": "string",
+            "description": "Description of risk if not addressed"
+          },
+          "recommended_timeline": {
+            "type": "string",
+            "description": "Recommended implementation timeline"
+          }
+        }
+      },
+      "description": "High-priority gaps requiring immediate attention"
+    },
+    "category_scores": {
+      "type": "object",
+      "properties": {
+        "organizational": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Compliance score for A.5 Organizational controls"
+        },
+        "people": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Compliance score for A.6 People controls"
+        },
+        "physical": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Compliance score for A.7 Physical controls"
+        },
+        "technological": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Compliance score for A.8 Technological controls"
+        }
+      },
+      "description": "Compliance scores by control category"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Overall risk level based on gap analysis"
+    },
+    "remediation_timeline": {
+      "type": "string",
+      "description": "Overall recommended timeline to achieve compliance"
+    },
+    "next_review_date": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Scheduled follow-up assessment date"
+    },
+    "certification_readiness": {
+      "type": "string",
+      "enum": ["READY", "MINOR_GAPS", "SIGNIFICANT_GAPS", "NOT_READY"],
+      "description": "Assessment of readiness for certification audit"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of recommendations for improving compliance"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of source document processed"
+    }
+  },
+  "additionalProperties": false
+}

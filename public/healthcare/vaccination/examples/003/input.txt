@@ -1,0 +1,225 @@
+===============================================================================
+            PEDIATRIC IMMUNIZATION RECORD - INCOMPLETE SERIES
+                  WITH MEDICAL EXEMPTION
+===============================================================================
+
+RIVERSIDE CHILDREN'S HOSPITAL
+Pediatric Primary Care Clinic
+7890 Children's Way
+San Diego, CA 92101
+Phone: (619) 555-3200
+
+===============================================================================
+                     PATIENT INFORMATION
+===============================================================================
+
+Patient Name: MARTINEZ, SOFIA ELENA
+Date of Birth: 08/22/2019
+Age: 4 years, 5 months
+Patient ID: PED-2019-44782
+Gender: Female
+Address: 1234 Oak Lane, San Diego, CA 92103
+
+Parent/Guardian: Maria Martinez (Mother)
+Emergency Contact: Carlos Martinez (Father) - (619) 555-8877
+
+Record Generated: January 20, 2024
+Primary Care Provider: Dr. Jennifer Walsh, MD (Pediatrics)
+
+===============================================================================
+                        VACCINATION HISTORY
+===============================================================================
+
+** NOTE: Immunization schedule interrupted due to severe allergic reaction.
+   See medical exemption documentation below. **
+
+VACCINE                  DATE         LOT #        SITE      PROVIDER/NOTES
+-------------------------------------------------------------------------------
+
+HEPATITIS B SERIES - COMPLETE (3 of 3 doses)
+Dose 1 - Recombivax HB  08/22/2019   V3145A       R Thigh   Hospital nursery
+         Merck                                              (0.5 mL IM)
+         CVX: 08  NDC: 00006-4094-02
+
+Dose 2 - Recombivax HB  10/24/2019   V3298B       L Thigh   Dr. Walsh office
+         Merck                                              (0.5 mL IM)
+         CVX: 08  NDC: 00006-4094-02
+
+Dose 3 - Recombivax HB  03/15/2020   V3501C       R Thigh   Dr. Walsh office
+         Merck                                              (0.5 mL IM)
+         CVX: 08  NDC: 00006-4094-02
+
+-------------------------------------------------------------------------------
+
+ROTAVIRUS - INCOMPLETE (1 of 2 doses)
+Dose 1 - Rotarix        10/24/2019   A21CC034A    Oral      Dr. Walsh office
+         GlaxoSmithKline                                    (1.0 mL)
+         CVX: 119  NDC: 58160-0854-01
+
+Dose 2 - NOT GIVEN - Series expired (patient over age limit)
+         Note: Missed due to illness at scheduled appointment
+
+-------------------------------------------------------------------------------
+
+DTAP - INCOMPLETE (2 of 5 doses) ** CONTRAINDICATED **
+Dose 1 - Infanrix       10/24/2019   AC3F109DA    R Thigh   Dr. Walsh office
+         GlaxoSmithKline                                    (0.5 mL IM)
+         CVX: 20  NDC: 58160-0810-11
+
+Dose 2 - Infanrix       01/15/2020   AC3G122DB    L Thigh   Dr. Walsh office
+         GlaxoSmithKline                                    (0.5 mL IM)
+         CVX: 20  NDC: 58160-0810-11
+
+** ADVERSE EVENT FOLLOWING DOSE 2 **
+Documented reaction: Encephalopathy within 7 days of DTaP administration.
+Seizure activity observed 5 days post-vaccination. Hospitalized 3 days.
+VAERS Report Filed: #2020-0024456
+Neurology consultation: Dr. Robert Chen, Rady Children's Hospital
+Recommendation: Permanent contraindication to pertussis-containing vaccines
+
+Doses 3, 4, 5 - CONTRAINDICATED - Medical exemption in place
+
+-------------------------------------------------------------------------------
+
+HIB - INCOMPLETE (2 of 3 doses)
+Dose 1 - ActHIB         10/24/2019   C4125AA      L Thigh   Dr. Walsh office
+         Sanofi Pasteur                                     (0.5 mL IM)
+         CVX: 48  NDC: 49281-0545-05
+
+Dose 2 - ActHIB         01/15/2020   C4198BB      R Thigh   Dr. Walsh office
+         Sanofi Pasteur                                     (0.5 mL IM)
+         CVX: 48  NDC: 49281-0545-05
+
+Dose 3 - [PENDING] - Deferred pending neurology clearance
+         Note: Neurology eval scheduled 02/2024
+
+-------------------------------------------------------------------------------
+
+PCV13 (PNEUMOCOCCAL) - INCOMPLETE (2 of 4 doses)
+Dose 1 - Prevnar 13     10/24/2019   F12345       L Thigh   Dr. Walsh office
+         Pfizer                                             (0.5 mL IM)
+         CVX: 133  NDC: 00005-1971-02
+
+Dose 2 - Prevnar 13     01/15/2020   F12789       R Thigh   Dr. Walsh office
+         Pfizer                                             (0.5 mL IM)
+         CVX: 133  NDC: 00005-1971-02
+
+Doses 3, 4 - [PENDING] - Deferred, may proceed with neurology clearance
+
+-------------------------------------------------------------------------------
+
+IPV (POLIO) - INCOMPLETE (2 of 4 doses)
+Dose 1 - IPOL           10/24/2019   P789456      R Thigh   Dr. Walsh office
+         Sanofi Pasteur                                     (0.5 mL IM/SC)
+         CVX: 10  NDC: 49281-0860-10
+
+Dose 2 - IPOL           01/15/2020   P789789      L Thigh   Dr. Walsh office
+         Sanofi Pasteur                                     (0.5 mL IM/SC)
+         CVX: 10  NDC: 49281-0860-10
+
+Doses 3, 4 - [PENDING] - Deferred, may proceed with neurology clearance
+
+-------------------------------------------------------------------------------
+
+MMR - NOT STARTED (0 of 2 doses)
+Note: Deferred due to reaction history. Neurology to evaluate.
+First dose typically due at 12-15 months.
+
+-------------------------------------------------------------------------------
+
+VARICELLA - NOT STARTED (0 of 2 doses)
+Note: Deferred due to reaction history. Neurology to evaluate.
+First dose typically due at 12-15 months.
+
+-------------------------------------------------------------------------------
+
+INFLUENZA - CURRENT SEASON GIVEN
+Fluzone Quad Ped        10/05/2023   UL9876       L Arm     CVS Pharmacy
+Sanofi Pasteur          0.5 mL IM                           (619) 555-4500
+CVX: 197  NDC: 49281-0418-10
+
+Note: Patient tolerates inactivated vaccines well. Annual flu given without
+incident for past 2 years.
+
+===============================================================================
+                     MEDICAL EXEMPTION DOCUMENTATION
+===============================================================================
+
+Date Issued: February 28, 2020
+Issuing Physician: Dr. Robert Chen, MD
+                   Pediatric Neurology, Rady Children's Hospital
+                   NPI: 1122334455
+
+EXEMPT FROM THE FOLLOWING VACCINES:
+[X] DTaP / Tdap - All pertussis-containing vaccines (PERMANENT)
+[ ] MMR - Under evaluation (TEMPORARY pending assessment)
+[ ] Varicella - Under evaluation (TEMPORARY pending assessment)
+
+MEDICAL JUSTIFICATION:
+"This patient experienced a serious adverse event following DTaP vaccination,
+characterized by encephalopathy with seizure activity documented 5 days
+post-immunization. Per CDC/ACIP guidelines, pertussis-containing vaccines
+are permanently contraindicated. Live virus vaccines (MMR, Varicella) are
+temporarily deferred pending comprehensive neurological evaluation to assess
+seizure risk. Patient may receive other inactivated vaccines with close
+monitoring and extended observation period (30 minutes minimum)."
+
+Exemption Valid Until:
+- DTaP/Pertussis: PERMANENT
+- Live vaccines: August 31, 2024 (re-evaluation required)
+
+California SB 277 Exemption Filed: Yes
+School Notification: San Diego Unified School District notified
+
+===============================================================================
+                     CATCH-UP SCHEDULE NOTES
+===============================================================================
+
+Based on neurology consultation (Dr. Chen, 12/15/2023):
+
+APPROVED TO RECEIVE (with 30-min observation):
+- Hib (dose 3) - Schedule when available
+- PCV13 (doses 3, 4) - Schedule when available
+- IPV (doses 3, 4) - Schedule when available
+- Annual influenza - Continue as tolerated
+- Hepatitis A (2-dose series) - May initiate
+
+PERMANENTLY CONTRAINDICATED:
+- Any vaccine containing pertussis component (DTaP, Tdap)
+- Recommendation: DT (diphtheria-tetanus without pertussis) when age-appropriate
+
+PENDING FURTHER EVALUATION (Next appointment 02/28/2024):
+- MMR
+- Varicella
+- Live vaccines in general
+
+===============================================================================
+                     ADMINISTERING ORGANIZATIONS
+===============================================================================
+
+Riverside Children's Hospital - Pediatric Primary Care
+7890 Children's Way, San Diego, CA 92101
+Phone: (619) 555-3200
+NPI: 1234567890
+
+CVS Pharmacy #2847
+9500 Mira Mesa Blvd, San Diego, CA 92126
+Phone: (619) 555-4500
+NPI: 6677889900
+
+Rady Children's Hospital (Neurology consultation)
+3020 Children's Way, San Diego, CA 92123
+Phone: (858) 555-6000
+Consulting Physician: Dr. Robert Chen, MD, Pediatric Neurology
+
+===============================================================================
+
+This immunization record reflects an incomplete schedule due to documented
+medical contraindication. School/daycare forms require attached medical
+exemption documentation.
+
+Record is current as of: 01/20/2024
+
+For questions regarding exemption status, contact:
+Dr. Jennifer Walsh, MD - (619) 555-3200
+===============================================================================

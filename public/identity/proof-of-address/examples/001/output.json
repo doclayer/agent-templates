@@ -1,0 +1,48 @@
+{
+  "document_type": "utility_bill",
+  "document_subtype": "electricity_bill",
+  "proof_tier": "TIER_1",
+  "issuer": {
+    "name": "Consolidated Edison Company of New York, Inc.",
+    "type": "utility",
+    "country": "US",
+    "contact": "1-800-752-6633"
+  },
+  "addressee": {
+    "full_name": "MARIA T RODRIGUEZ",
+    "title": "",
+    "first_name": "MARIA",
+    "last_name": "RODRIGUEZ",
+    "account_number": "52-4839-2847-0012"
+  },
+  "address": {
+    "full_address": "APT 7B, 425 WEST 57TH STREET, NEW YORK NY 10019-2847",
+    "address_line_1": "425 WEST 57TH STREET",
+    "address_line_2": "APT 7B",
+    "city": "NEW YORK",
+    "state_province": "NY",
+    "postal_code": "10019-2847",
+    "country": "United States",
+    "country_code": "US"
+  },
+  "document_date": "2025-12-10",
+  "statement_period": {
+    "start_date": "2025-11-08",
+    "end_date": "2025-12-07"
+  },
+  "amount": {
+    "total": "195.86",
+    "currency": "USD"
+  },
+  "validity_assessment": {
+    "is_valid_poa": true,
+    "document_age_days": 23,
+    "within_90_days": true,
+    "within_6_months": true,
+    "address_complete": true,
+    "name_present": true,
+    "date_present": true,
+    "issues": []
+  },
+  "confidence_score": 0.98
+}

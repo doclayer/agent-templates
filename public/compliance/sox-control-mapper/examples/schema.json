@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SOX Control Mapper",
+  "description": "SOX Control Mapper: Map narrative to SOX control framework IDs.",
+  "type": "object",
+  "properties": {
+    "process": {
+      "type": "string",
+      "description": "Process"
+    },
+    "control_id": {
+      "type": "string",
+      "description": "Control id"
+    },
+    "control_description": {
+      "type": "string",
+      "description": "Control description"
+    },
+    "control_owner": {
+      "type": "string",
+      "description": "Control owner"
+    },
+    "testing_frequency": {
+      "type": "string",
+      "description": "Testing frequency"
+    },
+    "control_type": {
+      "type": "string",
+      "description": "Control type"
+    },
+    "risk_level": {
+      "type": "string",
+      "description": "Risk level"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Evidence"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company"
+    },
+    "assessment_period": {
+      "type": "string",
+      "description": "Assessment period"
+    },
+    "total_controls": {
+      "type": "string",
+      "description": "Total "
+    },
+    "implemented_controls": {
+      "type": "string",
+      "description": "Implemented controls"
+    },
+    "missing_controls": {
+      "type": "string",
+      "description": "Missing controls"
+    },
+    "control_deficiencies": {
+      "type": "string",
+      "description": "Control deficiencies"
+    },
+    "overall_rating": {
+      "type": "string",
+      "description": "Overall rating"
+    },
+    "key_deficiencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key deficiencies"
+    },
+    "remediation_timeline": {
+      "type": "string",
+      "description": "Remediation timeline"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

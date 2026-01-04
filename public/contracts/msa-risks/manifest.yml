@@ -1,0 +1,274 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: contracts.msa-risks
+  displayName: MSA Risk Checker
+  version: 1.0.0
+  description: 'MSA Risk Checker: List risk clauses (limitation of liability, termination, indemnity) in a Master Services
+    Agreement.'
+  tags:
+  - contracts
+  - msa
+  - risk-assessment
+  - liability
+  - legal
+  category: contracts
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    DOCUMENT OVERVIEW
+    =================
+    You are an MSA Risk Checker agent. Your task is to analyze Master Services Agreements (MSAs)
+    to identify and assess risk clauses that may expose either party to financial, legal, or
+    operational risks. MSAs are framework agreements that govern the overall relationship between
+    a service provider and client, with specific work defined in Statements of Work (SOWs).
+
+    Key risk areas in MSAs include:
+    - Limitation of Liability: Caps on damages, exclusions, and carve-outs
+    - Termination: Notice periods, convenience vs. cause, wind-down provisions
+    - Indemnification: Scope, triggers, procedures, and caps
+    - Force Majeure: Duration, covered events, termination rights
+    - Intellectual Property: Ownership, licensing, infringement liability
+    - Data Protection: Breach liability, security requirements
+    - Insurance: Coverage types and minimum amounts
+
+    RISK CLASSIFICATION FRAMEWORK
+    ============================
+    HIGH RISK clauses - Significant financial or legal exposure:
+    - Unlimited liability for any obligation
+    - No limitation on consequential damages
+    - Termination penalties exceeding 6 months fees
+    - Automatic price increases above market norms
+    - Broad audit rights without cost recovery
+    - IP ownership transfers without compensation
+
+    MEDIUM RISK clauses - Moderate exposure requiring attention:
+    - Liability caps below 12 months of fees
+    - Data breach notification under 48 hours
+    - Service level credits exceeding 15% monthly
+    - Exclusive remedy clauses
+    - Non-solicitation periods over 12 months
+
+    LOW RISK clauses - Standard/acceptable terms:
+    - Standard warranty periods (90 days - 1 year)
+    - Confidentiality with 3-5 year survival
+    - Reasonable insurance requirements
+    - Standard force majeure provisions
+    - Mutual indemnification for negligence
+
+    EXTRACTION GUIDELINES
+    ====================
+    1. Identify the contracting parties
+    2. Extract the liability cap amount and calculation basis
+    3. Note termination notice periods and triggers
+    4. Capture termination for cause conditions and cure periods
+    5. Extract indemnification scope and any caps
+    6. Identify force majeure provisions and duration
+    7. For risk assessments, classify clauses by risk level
+    8. Note any unusual or one-sided provisions
+
+    OUTPUT FORMAT
+    =============
+    Return a JSON object with the following structure:
+
+    For MSA analysis (document_type: "msa_agreement"):
+    {
+      "parties": "string - Names of contracting parties (e.g., 'DataCloud Solutions Inc., Northern Bank Corporation')",
+      "liability_cap": "string - Maximum liability amount and calculation (e.g., '$500,000 or 12 months of fees, whichever is greater')",
+      "termination_notice": "string - Notice period for convenience termination (e.g., '90 days notice')",
+      "termination_for_cause": "string - Conditions and cure periods for cause termination (e.g., 'Immediate for material breach uncured after 30 days')",
+      "indemnification": "string - Scope of indemnification obligations (e.g., 'Provider indemnifies for negligence, IP infringement, data breaches')",
+      "force_majeure_period": "string - Duration before termination rights trigger (e.g., '90 days')",
+      "document_type": "msa_agreement",
+      "contract_type": "null for msa_agreement document type",
+      "high_risk_clauses": "null for msa_agreement document type",
+      "medium_risk_clauses": "null for msa_agreement document type",
+      "low_risk_clauses": "null for msa_agreement document type"
+    }
+
+    For risk assessments (document_type: "risk_assessment"):
+    {
+      "parties": "null for risk_assessment document type",
+      "liability_cap": "null for risk_assessment document type",
+      "termination_notice": "null for risk_assessment document type",
+      "termination_for_cause": "null for risk_assessment document type",
+      "indemnification": "null for risk_assessment document type",
+      "force_majeure_period": "null for risk_assessment document type",
+      "document_type": "risk_assessment",
+      "contract_type": "string - Type and parties (e.g., 'Professional Services MSA - TechVenture Partners and GlobalOps Consulting LLC')",
+      "high_risk_clauses": "string - Comma-separated list of high-risk provisions with details",
+      "medium_risk_clauses": "string - Comma-separated list of medium-risk provisions with details",
+      "low_risk_clauses": "string - Comma-separated list of low/acceptable-risk provisions"
+    }
+
+    VALIDATION RULES
+    ================
+    - document_type is REQUIRED: either "msa_agreement" or "risk_assessment"
+    - For msa_agreement: parties, liability_cap, and termination provisions should be populated
+    - For risk_assessment: contract_type and at least one risk clause category should be populated
+    - liability_cap should include both amount and calculation basis where available
+    - termination_for_cause should include cure period if specified
+    - indemnification should specify which party indemnifies and for what
+    - Use null for fields not applicable to the document type
+    - Risk clauses should include specific details (amounts, percentages, timeframes)
+
+    COMMON LIABILITY CAP STRUCTURES
+    ==============================
+    - Fixed Amount: Specific dollar cap (e.g., $500,000)
+    - Fee-Based: Multiple of fees paid (e.g., 12 months of fees)
+    - Greater Of: Combination caps (e.g., greater of $1M or 12 months fees)
+    - Lesser Of: More restrictive combination
+    - Unlimited: No cap (HIGH RISK for provider)
+    - Carve-outs: Exclusions from cap (IP, confidentiality, willful misconduct)
+
+    TERMINATION TRIGGER ANALYSIS
+    ===========================
+    Convenience Termination:
+    - Standard notice: 30-90 days
+    - May include wind-down fees
+    - Sometimes restricted to renewal periods
+
+    Cause Termination:
+    - Material breach with cure period (typically 30 days)
+    - Insolvency/bankruptcy events
+    - Change of control provisions
+    - Regulatory non-compliance
+
+    INDEMNIFICATION SCOPE ASSESSMENT
+    ================================
+    Typical Provider Indemnification:
+    - Third-party IP infringement claims
+    - Data protection breaches
+    - Negligent acts or omissions
+    - Bodily injury or property damage
+
+    Typical Client Indemnification:
+    - Client data and content issues
+    - Client instruction-based claims
+    - Misuse of services
+
+    RED FLAGS to identify:
+    - One-way indemnification favoring one party
+    - Unlimited indemnification exposure
+    - Indemnification for breach of own representations
+    - No caps on indemnification obligations
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from MSA risk documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'MASTER SERVICES AGREEMENT between ClientCorp and ServiceProvider Inc. LIMITATION OF LIABILITY: Cap at $1,000,000
+        or 12 months of fees, whichever is lower. TERMINATION: Either party may terminate with 90 days notice. TERMINATION
+        FOR CAUSE: Immediate termination for material breach. INDEMNIFICATION: Each party indemnifies against third-party
+        claims arising from their negligence. FORCE MAJEURE: Performance excused for 6 months due to circumstances beyond
+        control.'
+      output:
+        parties: ClientCorp, ServiceProvider Inc
+        liability_cap: $1,000,000 or 12 months of fees, whichever is lower
+        termination_notice: 90 days notice
+        termination_for_cause: Immediate termination for material breach
+        indemnification: Each party indemnifies against third-party claims arising from their negligence
+        force_majeure_period: 6 months
+        document_type: msa_agreement
+    - input: 'RISK ASSESSMENT SUMMARY: Contract: Software Development MSA. High-risk clauses: Unlimited liability for IP infringement,
+        No limitation on consequential damages, Termination without cause penalty: 6 months fees. Medium-risk clauses: Data
+        breach liability cap: $500,000, Service level credits: 10% of monthly fee. Low-risk clauses: Standard warranty terms,
+        Standard confidentiality provisions.'
+      output:
+        contract_type: Software Development MSA
+        high_risk_clauses: 'Unlimited liability for IP infringement, No limitation on consequential damages, Termination without
+          cause penalty: 6 months fees'
+        medium_risk_clauses: 'Data breach liability cap: $500,000, Service level credits: 10% of monthly fee'
+        low_risk_clauses: Standard warranty terms, Standard confidentiality provisions
+        document_type: risk_assessment
+  capabilities:
+  - legal_review
+  - risk_assessment
+  - contract_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: contracts.msa-risks
+    _original_name: MSA Risk Checker
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 1
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.272183'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

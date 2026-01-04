@@ -1,0 +1,64 @@
+DATASET METADATA - LEGACY INTERNAL DATASET
+
+File: dataset_v3_final_FINAL_v2_USE_THIS_ONE.csv
+Location: //old-server/research/datasets/misc/
+Last Modified: 2019-08-15
+
+=== WHAT WE KNOW ===
+
+This dataset was created by Dr. James Chen's research group sometime between 2017-2019.
+Dr. Chen has since left the university. His students have graduated.
+
+Contents:
+- Approximately 50,000 rows (exact count unknown - file too large to open in Excel)
+- 47 columns (some appear to be duplicates with slightly different names)
+- Mix of text and numeric data
+- Some columns are entirely empty
+- File size: 2.3 GB
+
+Column names (from header row):
+id, ID, Id, patient_id, age, Age, AGE, gender, sex, diagnosis_code,
+diagnosis, dx, date, Date, DATE, timestamp, notes, Notes, NOTES,
+lab_result_1, lab_result_2, ... lab_result_25, misc_1, misc_2,
+unnamed_column_1, unnamed_column_2, Unnamed: 0, Unnamed: 1
+
+=== KNOWN ISSUES ===
+
+Data Quality:
+- Date formats inconsistent (MM/DD/YYYY, YYYY-MM-DD, DD-Mon-YY all present)
+- Missing values encoded as: "", "NA", "N/A", "null", "NULL", -999, 999999
+- Age column has values from -5 to 150 (data entry errors)
+- Some diagnosis codes appear to be test data ("TEST", "XXXX", "DELETE_ME")
+
+Privacy Concerns:
+- May contain PII (patient_id column exists)
+- No documentation of de-identification process
+- IRB approval status unknown
+- Original consent forms not located
+
+Provenance:
+- Original data source unknown (hospital? survey? synthetic?)
+- No data dictionary exists
+- Preprocessing steps not documented
+- Multiple versions of file exist with unclear relationships
+
+=== USAGE HISTORY ===
+
+- Cited in 2 internal papers (unpublished)
+- Used by 3 students for thesis work (theses not publicly available)
+- Referenced in one grant application (status unknown)
+
+=== RESTRICTIONS ===
+
+- NOT APPROVED for external sharing
+- NOT APPROVED for model training
+- May only be used for internal exploratory analysis pending review
+- Contact legal-review@university.edu before any publication
+
+=== TODO ===
+
+- Determine if data can be reconstructed from original source
+- Complete de-identification audit
+- Create proper data dictionary
+- Establish clear data governance
+- Decide retention vs deletion

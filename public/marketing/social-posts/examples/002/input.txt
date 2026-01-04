@@ -1,0 +1,28 @@
+PRESS RELEASE FOR SOCIAL PROMOTION
+
+FOR IMMEDIATE RELEASE
+Date: March 15, 2025
+
+Cloudwise Announces General Availability of DataSync 3.0
+Industry's First AI-Powered Data Integration Platform with Zero-Code Transformations
+
+SAN FRANCISCO - Cloudwise, a leading data integration platform, today announced the general availability of DataSync 3.0, featuring breakthrough AI capabilities that enable business users to create complex data pipelines without writing code.
+
+KEY HIGHLIGHTS:
+- Natural language interface for pipeline creation
+- 95% reduction in data integration setup time
+- Pre-built connectors for 200+ enterprise applications
+- SOC 2 Type II and HIPAA compliance
+- Automatic schema detection and mapping
+
+CUSTOMER QUOTE:
+"DataSync 3.0 transformed how our team handles data integration. What used to take our engineers weeks now takes business analysts hours." - Jennifer Martinez, VP of Data Operations, Retail Corp
+
+PRICING AND AVAILABILITY:
+DataSync 3.0 is available immediately with plans starting at $500/month for teams. Enterprise pricing available upon request. Free 14-day trial at cloudwise.io/trial
+
+ABOUT CLOUDWISE:
+Cloudwise is trusted by 2,000+ companies worldwide to connect, transform, and deliver data across their organizations. Founded in 2019, the company has raised $85M in funding and is headquartered in San Francisco.
+
+CONTACT:
+press@cloudwise.io

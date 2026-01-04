@@ -1,0 +1,1 @@
+Australian passport demonstrating Southern Hemisphere jurisdiction and current document format. Tests extraction of non-European biometric passport standards.

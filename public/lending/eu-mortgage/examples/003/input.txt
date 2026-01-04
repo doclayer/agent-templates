@@ -1,0 +1,363 @@
+================================================================================
+       EUROPEAN STANDARDISED INFORMATION SHEET (ESIS)
+       FICHE D'INFORMATION STANDARDISEE EUROPEENNE
+================================================================================
+
+This document was produced for: Andrzej KOWALSKI and Marta KOWALSKA
+Date of issue: 25 October 2024
+
+This document does not constitute an offer to lend. It is based on the
+information you have provided and current market conditions.
+
+SPECIAL NOTE: This mortgage involves a CURRENCY CONVERSION from Swiss Francs
+(CHF) to Polish Zloty (PLN). Exchange rate fluctuations may significantly
+affect your payment obligations.
+
+================================================================================
+1. LENDER / KREDYTODAWCA
+================================================================================
+
+Name: mBank S.A.
+Address: ul. Prosta 18, 00-850 Warsaw, Poland
+Telephone: +48 22 555 1234
+Email: kredyty@mbank.pl
+Regulatory Authority: Komisja Nadzoru Finansowego (KNF)
+Registration Number: PL-KRS-0000025237
+
+================================================================================
+2. CREDIT INTERMEDIARY / POSREDNIK KREDYTOWY
+================================================================================
+
+Name: Expander Advisors Sp. z o.o.
+Address: ul. Pulawska 2, 02-566 Warsaw
+UKNF Number: RPU-12345
+Commission: 1.5% of loan amount (paid by lender)
+
+================================================================================
+3. MAIN FEATURES OF THE LOAN / GLOWNE CECHY KREDYTU
+================================================================================
+
+Type of Credit: Foreign Currency Mortgage Loan (Kredyt Hipoteczny Walutowy)
+Purpose of Credit: Purchase of residential property
+Currency of Loan: Swiss Franc (CHF)
+Currency of Payments: Polish Zloty (PLN)
+
+CURRENCY CONVERSION WARNING:
+This loan is denominated in CHF but your income is in PLN. Your monthly
+payment amount in PLN will vary based on the CHF/PLN exchange rate.
+A 20% depreciation of PLN against CHF would increase your payment by
+approximately 20%.
+
+Loan Amount: CHF 350,000.00
+Equivalent in PLN (at current rate): PLN 1,645,000.00
+Exchange Rate Used: 1 CHF = 4.70 PLN (as of 25/10/2024)
+
+Loan Term: 360 months (30 years)
+Start Date: 01 December 2024
+Maturity Date: 01 December 2054
+
+Interest Rate Type: Variable (linked to CHF SARON)
+Current Interest Rate: 2.45% per annum
+Reference Rate: SARON 3-month (current: 1.70%)
+Margin: 0.75%
+Rate Adjustment: Quarterly
+
+Repayment Type: Annuity (equal instalments in CHF)
+
+Total Amount Payable (at current rate): CHF 493,847.00
+  Equivalent in PLN: approximately PLN 2,321,080.00
+  - This assumes constant exchange rate (unlikely)
+
+Monthly Payment: CHF 1,371.80
+  Equivalent in PLN (current rate): PLN 6,447.46
+
+================================================================================
+4. INTEREST RATE AND OTHER COSTS / OPROCENTOWANIE I INNE KOSZTY
+================================================================================
+
+Annual Percentage Rate of Charge (APRC / RRSO): 3.28%
+
+The APRC includes:
+- Nominal interest rate: 2.45%
+- Arrangement fee: CHF 3,500.00 (1% of loan amount)
+- Currency conversion spread: 0.5% per transaction
+- Valuation fee: PLN 1,200.00
+- Land registry fees: PLN 1,800.00
+- Notary fees (estimated): PLN 4,500.00
+- Mortgage tax (PCC): PLN 3,290.00 (0.2% of loan amount in PLN)
+
+Costs NOT included in APRC:
+- Property insurance (obligatory): approx. PLN 250.00/month
+- Life insurance (required by lender): approx. PLN 180.00/month
+- Currency conversion costs for each payment
+
+CURRENCY SPREAD DISCLOSURE:
+Each payment conversion from PLN to CHF includes a spread of 0.5%
+over the mid-market exchange rate. Annual cost approximately PLN 386.00
+
+================================================================================
+5. CURRENCY RISK ILLUSTRATION / ILUSTRACJA RYZYKA WALUTOWEGO
+================================================================================
+
+The following table illustrates how exchange rate changes affect your payment:
+
+Exchange Rate     Monthly Payment    Change from Current
+CHF/PLN           (in PLN)           Payment
+-----------       ---------------    -------------------
+4.00 (CHF weak)   PLN 5,487.20       -14.9%
+4.70 (current)    PLN 6,447.46       Baseline
+5.00 (+6.4%)      PLN 6,859.00       +6.4%
+5.50 (+17.0%)     PLN 7,544.90       +17.0%
+6.00 (+27.7%)     PLN 8,230.80       +27.7%
+6.50 (+38.3%)     PLN 8,916.70       +38.3%
+
+HISTORICAL CONTEXT:
+- CHF/PLN has fluctuated between 3.20 and 4.85 over the past 10 years
+- In January 2015, CHF appreciated 20% against PLN in one day following
+  the Swiss National Bank's removal of the EUR/CHF floor
+
+WARNING: Past exchange rate movements do not guarantee future performance.
+The CHF/PLN rate could move beyond historical ranges.
+
+================================================================================
+6. FREQUENCY AND NUMBER OF PAYMENTS / CZESTOTLIWOSC I LICZBA PLATNOSCI
+================================================================================
+
+Payment Frequency: Monthly
+Number of Payments: 360
+Monthly Payment Amount: CHF 1,371.80
+
+Payment is debited from your PLN account. The bank converts PLN to CHF
+at the bank's sell rate on the payment date.
+
+================================================================================
+7. AMOUNT OF EACH INSTALMENT / KWOTA KAZDEJ RATY
+================================================================================
+
+Monthly Instalment (in CHF): CHF 1,371.80
+  - Principal portion (Year 1): approx. CHF 658.00
+  - Interest portion (Year 1): approx. CHF 713.80
+
+Equivalent in PLN (at current rate): PLN 6,447.46
+
+At end of loan term (Year 30):
+- Estimated remaining balance: CHF 0.00
+
+================================================================================
+8. ILLUSTRATIVE REPAYMENT TABLE / PRZYKLADOWY HARMONOGRAM SPLAT
+================================================================================
+
+Year    Payment      Principal     Interest      Balance      PLN Equiv.
+        (CHF)        (CHF)         (CHF)         (CHF)        (at 4.70)
+----    ----------   ----------    ----------    ----------   ----------
+1       16,461.60    7,896.00      8,565.60      342,104.00   1,608,089
+2       16,461.60    8,091.00      8,370.60      334,013.00   1,569,861
+3       16,461.60    8,290.00      8,171.60      325,723.00   1,530,898
+4       16,461.60    8,494.00      7,967.60      317,229.00   1,490,976
+5       16,461.60    8,703.00      7,758.60      308,526.00   1,450,072
+...
+30      16,461.60    15,987.00     474.60        0.00         0
+
+Note: PLN equivalent assumes constant 4.70 exchange rate.
+Actual PLN amounts will vary with exchange rate fluctuations.
+
+================================================================================
+9. ADDITIONAL OBLIGATIONS / DODATKOWE ZOBOWIAZANIA
+================================================================================
+
+Conditions for obtaining the loan:
+
+1. SECURITY: First-ranking mortgage (hipoteka) on the property in favor
+   of the lender, registered in Land and Mortgage Register.
+
+2. INSURANCE:
+   a. Property insurance: Full replacement value, lender as beneficiary
+   b. Life insurance: Required for both borrowers, minimum sum insured
+      equal to loan balance
+
+3. GUARANTOR: Due to currency risk, a guarantor is required.
+   Proposed Guarantor: Tomasz KOWALSKI (borrower's father)
+   Guarantor's Annual Income: PLN 180,000.00
+   Guarantor's Assets: Real property valued at PLN 850,000.00
+   Guarantee Type: Joint and several liability (solidarna)
+
+4. INCOME VERIFICATION:
+   - Stress test at 6.00% interest rate: PASSED
+   - Stress test at CHF/PLN 5.50: PASSED (with guarantor support)
+   - Stress test at both: REQUIRES GUARANTOR
+
+5. CURRENCY RISK ACKNOWLEDGMENT:
+   Borrowers must sign separate currency risk disclosure confirming
+   understanding of exchange rate risks.
+
+================================================================================
+10. EARLY REPAYMENT / WCZESNIEJSZA SPLATA
+================================================================================
+
+You have the right to repay this loan early, in full or in part.
+
+Early Repayment Conditions:
+- Allowed at any time
+- Minimum partial repayment: CHF 5,000.00
+- Payment must be made in CHF or equivalent PLN converted at bank's rate
+
+Early Repayment Compensation:
+- If repaying with PLN: Bank applies sell rate spread (0.5%)
+- No additional penalty for early repayment
+- Maximum fee: 3% of amount repaid if repaid within first 36 months
+  (per Polish Consumer Credit Act)
+
+================================================================================
+11. FLEXIBLE FEATURES / ELASTYCZNE FUNKCJE
+================================================================================
+
+Overpayments:
+- Permitted at any time without penalty after 36 months
+- Can be made in CHF (wire transfer) or PLN (converted)
+
+Payment Holidays:
+- Available after 24 months of payments
+- Maximum 3 months over life of loan
+- Interest continues to accrue in CHF
+- May increase total loan cost significantly if CHF appreciates
+
+Currency Conversion Option:
+- After 60 months, borrower may request conversion to PLN-denominated loan
+- Conversion at then-current exchange rate
+- New interest rate applies (PLN WIBOR + margin)
+- One-time conversion fee: 0.25% of remaining balance
+
+================================================================================
+12. OTHER RIGHTS OF THE BORROWER / INNE PRAWA KREDYTOBIORCY
+================================================================================
+
+Right of Withdrawal:
+- You have 14 calendar days to withdraw from this credit agreement
+- Withdrawal period begins upon signing
+
+Right to Information:
+- Bank must provide annual statement showing balance in CHF and PLN equivalent
+- Bank must notify of interest rate changes within 14 days
+
+================================================================================
+13. COMPLAINTS / REKLAMACJE
+================================================================================
+
+For complaints, contact:
+mBank S.A.
+Departament Reklamacji
+ul. Prosta 18
+00-850 Warsaw
+
+If not resolved satisfactorily:
+Rzecznik Finansowy (Financial Ombudsman)
+Al. Jerozolimskie 87
+02-001 Warsaw
+
+================================================================================
+14. NON-COMPLIANCE WITH COMMITMENTS / NIEWYKONANIE ZOBOWIAZAN
+================================================================================
+
+Late Payment Consequences:
+- Late payment fee: PLN 50.00 per reminder
+- Default interest: Statutory rate (currently 12.25% p.a.)
+- After 90 days: Loan may be called due in full
+- Guarantor becomes immediately liable
+- Property may be subject to enforcement proceedings (egzekucja)
+
+================================================================================
+15. ADDITIONAL INFORMATION / INFORMACJE DODATKOWE
+================================================================================
+
+Property Details:
+Address: ul. Sloneczna 42/15, 02-956 Warsaw, Poland
+Type: Apartment (Lokal mieszkalny)
+Size: 85 square meters
+Year Built: 2022
+Land and Mortgage Register: WA1M/00456789/1
+
+Valuation:
+Market Value: PLN 1,950,000.00
+Equivalent in CHF: CHF 414,893.62
+Loan-to-Value (LTV) in CHF: 84.4%
+Loan-to-Value (LTV) in PLN: 84.4% (at current rate)
+
+Borrower Information:
+Combined Monthly Income: PLN 32,000.00
+  - Andrzej KOWALSKI: PLN 18,000.00 (employed - IT sector)
+  - Marta KOWALSKA: PLN 14,000.00 (employed - banking sector)
+Currency of Income: Polish Zloty (PLN)
+
+Debt-to-Income Ratio:
+  At current rate (4.70): 20.15%
+  Stress scenario (5.50): 23.58%
+
+================================================================================
+16. GUARANTOR INFORMATION / INFORMACJE O PORECZNIKU
+================================================================================
+
+Guarantor: Tomasz KOWALSKI
+Relationship to Borrowers: Father of Andrzej KOWALSKI
+Address: ul. Kwiatowa 12, 02-785 Warsaw
+
+Guarantor Financial Information:
+Annual Income: PLN 180,000.00 (pension and rental income)
+Existing Debt: PLN 0.00
+Real Property Owned: House valued at PLN 850,000.00 (unencumbered)
+
+Guarantee Terms:
+Type: Joint and several liability (porecczenie cywilne)
+Duration: Until full repayment of credit
+Scope: 100% of outstanding principal, interest, and costs
+Guarantor's Right: Subrogation upon payment
+
+WARNING TO GUARANTOR:
+By signing this guarantee, you accept liability for the entire loan
+amount. If the borrowers cannot pay, you will be required to pay.
+The bank may pursue you for payment without first exhausting remedies
+against the borrowers.
+
+================================================================================
+17. SUPERVISORY AUTHORITY / ORGAN NADZORU
+================================================================================
+
+The lender is supervised by:
+Komisja Nadzoru Finansowego (KNF)
+Plac Powstancow Warszawy 1
+00-030 Warsaw
+Poland
+
+================================================================================
+
+I/We acknowledge receipt of this ESIS document and the separate currency
+risk disclosure. I/We have been advised to seek independent financial
+and legal advice before proceeding.
+
+Signature: _________________________ Date: _____________
+           Andrzej KOWALSKI
+
+Signature: _________________________ Date: _____________
+           Marta KOWALSKA
+
+Guarantor Signature: _________________________ Date: _____________
+                     Tomasz KOWALSKI
+
+================================================================================
+CURRENCY RISK DISCLOSURE ACKNOWLEDGMENT
+
+I/We, Andrzej KOWALSKI and Marta KOWALSKA, acknowledge that:
+
+1. This loan is denominated in Swiss Francs (CHF)
+2. Our income is in Polish Zloty (PLN)
+3. Exchange rate fluctuations can significantly increase our debt burden
+4. The bank has provided illustrations of how rate changes affect payments
+5. We have had opportunity to consider this risk and seek advice
+6. We accept this risk and wish to proceed with the CHF-denominated loan
+
+Signature: _________________________ Date: _____________
+           Andrzej KOWALSKI
+
+Signature: _________________________ Date: _____________
+           Marta KOWALSKA
+
+================================================================================

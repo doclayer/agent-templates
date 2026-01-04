@@ -1,0 +1,1 @@
+Example showing comprehensive pipeline analysis with win rate trends, cycle time metrics, and deal quality assessment. Produces actionable insights on pipeline composition and conversion risk factors.

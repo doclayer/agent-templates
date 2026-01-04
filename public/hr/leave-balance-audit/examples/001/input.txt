@@ -1,0 +1,84 @@
+EMPLOYEE LEAVE BALANCE REPORT
+Q4 2025 - Quarterly Review
+Report Generated: 2025-12-15
+Report Period: October 1, 2025 - December 31, 2025
+
+═══════════════════════════════════════════════════════════════════
+EMPLOYEE INFORMATION
+═══════════════════════════════════════════════════════════════════
+
+Employee Name: Jennifer Martinez
+Employee ID: EMP-2847
+Department: Marketing
+Manager: David Chen
+Hire Date: 2019-06-15
+Employment Status: Full-Time
+
+═══════════════════════════════════════════════════════════════════
+CURRENT LEAVE BALANCES
+═══════════════════════════════════════════════════════════════════
+
+Leave Type              Balance     Maximum     Status
+-----------------------------------------------------------
+Annual Leave (PTO)      37 days     30 days     OVER LIMIT
+Sick Leave              12 days     Unlimited   OK
+Personal Leave           3 days      5 days     OK
+Floating Holiday         2 days      2 days     OK
+Compensatory Time       16 hours    40 hours    OK
+
+TOTAL COMBINED BALANCE: 54 days + 16 hours
+
+═══════════════════════════════════════════════════════════════════
+ACCRUAL INFORMATION
+═══════════════════════════════════════════════════════════════════
+
+Accrual Rate: 1.75 days per month (based on 6+ years tenure)
+Period Type: Monthly
+Accrued This Period (Q4): 5.25 days
+Used This Period (Q4): 0 days
+Year-to-Date Accrued: 21 days
+Year-to-Date Used: 3 days
+
+═══════════════════════════════════════════════════════════════════
+CARRYOVER FROM PREVIOUS YEAR
+═══════════════════════════════════════════════════════════════════
+
+Carryover Amount: 19 days
+Carryover Expiration: 2026-03-31
+Days at Risk of Forfeiture: 7 days (exceeds 30-day cap)
+
+═══════════════════════════════════════════════════════════════════
+PENDING LEAVE REQUESTS
+═══════════════════════════════════════════════════════════════════
+
+No pending leave requests on file.
+
+═══════════════════════════════════════════════════════════════════
+AUDIT FLAGS
+═══════════════════════════════════════════════════════════════════
+
+[X] EXCEEDS CAP: Annual leave balance (37 days) exceeds maximum limit (30 days)
+[X] CARRYOVER RISK: Carryover days will expire on 2026-03-31
+[X] NO LEAVE TAKEN: Employee has not taken leave in the past 6 months
+[ ] NEGATIVE BALANCE: N/A
+[ ] DISCREPANCY: N/A
+
+═══════════════════════════════════════════════════════════════════
+LEAVE LIABILITY
+═══════════════════════════════════════════════════════════════════
+
+Daily Rate: $423.08 (based on annual salary $110,000)
+Leave Liability: $22,846.32 (54 days x $423.08)
+Currency: USD
+
+═══════════════════════════════════════════════════════════════════
+AUDIT STATUS: FLAGGED
+═══════════════════════════════════════════════════════════════════
+
+Flag Reason: Exceeds maximum accrual limit; carryover at risk of expiration
+Action Required: Manager must schedule mandatory leave usage before Q1 2026 end
+
+Last Leave Taken: 2025-05-20
+
+HR Contact: hr-benefits@company.com
+Document Type: Leave Balance Report

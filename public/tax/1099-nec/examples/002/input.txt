@@ -1,0 +1,41 @@
+1099-NEC                                                    2024
+Nonemployee Compensation                                   Copy B
+                                                          For Recipient
+
+PAYER'S name, street address, city, state, ZIP code:
+NORTHEAST MARKETING AGENCY LLC
+750 BOYLSTON STREET, SUITE 1200
+BOSTON, MA 02116
+
+PAYER'S TIN: 04-8765432
+PAYER'S telephone number: (617) 555-2345
+
+RECIPIENT'S TIN: 20-9876543
+
+RECIPIENT'S name, street address, city, state, ZIP code:
+CREATIVE DESIGN STUDIO LLC
+422 CONGRESS STREET
+PORTLAND, ME 04101
+
+Account number: VENDOR-2024-0156
+
+                                                          OMB No. 1545-0116
+
+1   Nonemployee compensation .................................... $42,750.00
+2   [X] Payer made direct sales totaling $5,000 or more of
+        consumer products to recipient for resale
+4   Federal income tax withheld ................................. $10,260.00
+
+5   State   6 State/Payer's state no.   7 State income
+    MA         04-8765432                  $42,750.00
+    ME         04-8765432                  $42,750.00
+
+Form 1099-NEC                   www.irs.gov/Form1099NEC      Department of the Treasury - IRS
+
+This is important tax information and is being furnished to the IRS.
+If you are required to file a return, a negligence penalty or other
+sanction may be imposed on you if this income is taxable and the IRS
+determines that it has not been reported.
+
+IMPORTANT: This income is subject to self-employment tax. You may
+need to make quarterly estimated tax payments.

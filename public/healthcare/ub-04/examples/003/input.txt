@@ -1,0 +1,281 @@
+===============================================================================
+                              UB-04 (CMS-1450)
+                         INSTITUTIONAL CLAIM FORM
+                  ** LATE CHARGE CLAIM - BILLING CORRECTION **
+===============================================================================
+
+PAGE 1 OF 1                                    CREATION DATE: 01/05/2025
+
+** CLAIM TYPE: LATE CHARGE (TOB 0117) **
+** REFERENCE TO ORIGINAL CLAIM: 2024789456123000 **
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 1-5)
+===============================================================================
+
+FL 1 - PROVIDER NAME, ADDRESS, TELEPHONE:
+        CHILDREN'S HOSPITAL OF THE SOUTHWEST
+        5000 PEDIATRIC WAY
+        PHOENIX, AZ 85016
+        TEL: (602) 555-KIDS (5437)
+
+FL 2 - PAY-TO NAME AND ADDRESS:
+        CHILDREN'S HOSPITAL BILLING SERVICES
+        P.O. BOX 33445
+        PHOENIX, AZ 85067
+
+FL 3a - PATIENT CONTROL NUMBER: PEDS-2024-NIC-0092
+
+FL 3b - MEDICAL RECORD NUMBER: MRN-BABY-778899
+
+FL 4 - TYPE OF BILL: 0117
+        (Hospital Inpatient - Replacement of Prior Claim)
+        ** LATE CHARGE SUBMISSION FOR ADDITIONAL NICU CHARGES **
+
+FL 5 - FEDERAL TAX NUMBER: 86-XXXXXXX
+
+===============================================================================
+                    PATIENT INFORMATION (FL 8-17)
+===============================================================================
+
+FL 8a - PATIENT IDENTIFIER: MCD-AZ-123456789
+
+FL 8b - PATIENT NAME: [BABY BOY] GARCIA
+        ** INFANT - MOTHER'S SURNAME USED PER POLICY **
+        ** LEGAL NAME PENDING - BIRTH CERTIFICATE NOT YET FILED **
+
+FL 9 - PATIENT ADDRESS:
+        C/O MARIA GARCIA (MOTHER)
+        2234 SUNFLOWER DRIVE
+        MESA, AZ 85201
+        USA
+
+FL 10 - BIRTHDATE: 12/15/2024   ** NEWBORN **
+
+FL 11 - SEX: M
+
+FL 12 - ADMISSION DATE: 12/15/2024
+
+FL 13 - ADMISSION HOUR: 03
+
+FL 14 - TYPE OF ADMISSION: 4 (Newborn)
+
+FL 15 - SOURCE OF ADMISSION: 5 (Newborn - Born inside this hospital)
+
+FL 16 - DISCHARGE HOUR: [PATIENT STILL INPATIENT]
+        ** INTERIM BILL - PATIENT REMAINS IN NICU **
+
+FL 17 - PATIENT STATUS: 30 (Still Patient)
+
+===============================================================================
+                    CONDITION CODES (FL 18-28)
+===============================================================================
+
+FL 18-28: C5, P7, 20, 21
+          C5 = Infant under 28 days
+          P7 = SNF - not applicable
+          20 = Beneficiary requested billing
+          21 = Billing for denial purposes (some charges disputed)
+
+===============================================================================
+                    OCCURRENCE CODES AND DATES (FL 31-34)
+===============================================================================
+
+FL 31: Code 05  Date: 12/15/2024  (Accident - Birth/Delivery)
+FL 32: Code 11  Date: 12/15/2024  (Onset of Symptoms/Illness)
+FL 33: Code 25  Date: 12/15/2024  (Date benefits terminated by primary payer)
+FL 34: Code 51  Date: 12/15/2024  (SNF admission - N/A)
+
+===============================================================================
+                    VALUE CODES AND AMOUNTS (FL 39-41)
+===============================================================================
+
+FL 39: Code A3  Amount: 21       (Estimated number of covered days)
+FL 40: Code 54  Amount: $0.00    (Newborn birth weight in grams = 2450)
+       ** Note: Birth weight 2450 grams = 5 lbs 6 oz **
+FL 41: Code 80  Amount: $345,678.00 (Total charges on original claim)
+
+===============================================================================
+                    REVENUE CODES AND CHARGES (FL 42-48)
+            ** LATE CHARGES ONLY - ADDITIONS TO ORIGINAL CLAIM **
+===============================================================================
+
+LINE  REV CD  DESCRIPTION                HCPCS      UNITS  CHARGES    NON-COV
+----  ------  -------------------------  ---------  -----  ---------  --------
+001   0173    NICU LEVEL IV              -          3      $18,750.00  $0.00
+              ** ADDITIONAL DAYS NOT ON ORIG **
+
+002   0250    PHARMACY (NICU)            -          1      $8,456.75   $0.00
+              ** SURFACTANT OMITTED FROM ORIG **
+
+003   0636    DRUGS REQ DTL CODING       J2001      1      $1,245.00   $0.00
+              PORACTANT ALFA (CUROSURF)
+              200 mg dose
+
+004   0258    IV SOLUTIONS (TPN)         -          1      $4,567.00   $0.00
+              ** TPN CHARGES MISSED ON ORIG **
+
+005   0710    RECOVERY RM (POST-PROC)    -          1      $2,340.00   $0.00
+              PDA LIGATION RECOVERY
+
+006   0360    OR SERVICES                -          3.5    $12,450.00  $0.00
+              ** SURGERY TIME UNDERBILLED **
+              (3.5 hours actual vs 2 hours billed)
+
+007   0390    BLOOD - PROCESSING         -          2      $890.00     $0.00
+              PRBC TRANSFUSIONS x 2
+
+008   0391    BLOOD - ADMIN              P9016      2      $425.00     $0.00
+
+009   0942    MISC (OTHER IMPLANTS)      C1767      1      $5,670.00   $0.00
+              PDA CLOSURE DEVICE
+
+010   0001    TOTAL LATE CHARGES         -          -      $54,793.75  $0.00
+
+===============================================================================
+                    PAYER INFORMATION (FL 50-65)
+===============================================================================
+
+                           PRIMARY (A)           SECONDARY (B)
+                           ---------------       ---------------
+FL 50 - PAYER NAME:        AHCCCS (AZ MEDICAID)  NONE
+FL 51 - HEALTH PLAN ID:    AZAHC                 -
+FL 52 - RELEASE INFO:      Y                     -
+FL 53 - ASSIGNMENT:        Y                     -
+FL 54 - PRIOR PAYMENTS:    $276,542.40           -
+        (Paid on original claim)
+FL 55 - EST AMOUNT DUE:    $43,835.00            -
+FL 58 - INSURED'S NAME:    GARCIA, MARIA         -
+        (MOTHER - NEWBORN COVERED)
+FL 59 - PATIENT REL:       19 (Child)            -
+FL 60 - INSURED'S ID:      MCD-AZ-123456789      -
+FL 61 - GROUP NAME:        AHCCCS                -
+FL 62 - INS GROUP NO:      AZ-ACUTE-CARE         -
+FL 63 - TREATMENT AUTH:    AUTH-2024-NICU-77889  -
+FL 64 - DOC CONTROL NO:    2024789456123000      -
+        (ORIGINAL CLAIM ICN)
+FL 65 - EMPLOYER NAME:     N/A                   -
+
+===============================================================================
+                    DIAGNOSIS CODES (FL 66-72)
+===============================================================================
+
+FL 66 - ICD VERSION INDICATOR: 0 (ICD-10-CM)
+
+FL 67 - PRINCIPAL DIAGNOSIS:
+        Code: P07.02    POA: Y
+        (Extremely low birth weight - 1000-1499g)
+        ** ACTUAL BIRTH WEIGHT: 2450g - CODING REVIEW NEEDED **
+
+FL 67A-Q - OTHER DIAGNOSIS CODES:
+        A: P22.0    POA: Y  (Respiratory distress syndrome)
+        B: P25.1    POA: N  (Interstitial emphysema - developed day 3)
+        C: P29.30   POA: Y  (Patent ductus arteriosus in preterm infant)
+        D: P61.2    POA: N  (Anemia of prematurity)
+        E: P59.9    POA: Y  (Neonatal jaundice, unspecified)
+        F: Q21.0    POA: Y  (Ventricular septal defect - small, muscular)
+        G: P70.4    POA: Y  (Other neonatal hypoglycemia)
+        H: P28.5    POA: N  (Respiratory failure of newborn)
+        I: P07.38   POA: Y  (Other preterm newborn - 32 weeks)
+
+FL 69 - ADMITTING DIAGNOSIS: P07.38 (Preterm newborn, 32 weeks)
+
+FL 70 - PATIENT'S REASON FOR VISIT:
+        a: Z38.00 (Single liveborn infant, born in hospital)
+        b: P07.02 (Low birth weight)
+        c: -
+
+FL 71 - PPS CODE (DRG): 790
+        (Extreme Immaturity or Respiratory Distress Syndrome, Neonate)
+
+FL 72 - EXTERNAL CAUSE OF INJURY: [Not applicable]
+
+===============================================================================
+                    PROCEDURE CODES (FL 74)
+===============================================================================
+
+FL 74 - PRINCIPAL PROCEDURE CODE:
+        Code: 02VQ3DZ   Date: 12/20/2024
+        (Restriction of pulmonary artery duct - PDA ligation)
+        ** PROCEDURE NOT INCLUDED ON ORIGINAL CLAIM **
+
+FL 74A-E - OTHER PROCEDURE CODES:
+        A: 5A1945Z   Date: 12/15/2024  (Respiratory ventilation, 24-96 hrs)
+        B: 3E0G76Z   Date: 12/16/2024  (Introduction of surfactant, endo)
+        C: 30233N1   Date: 12/18/2024  (Transfusion of RBCs, peripheral)
+        D: 30233N1   Date: 12/21/2024  (Transfusion of RBCs, peripheral)
+
+===============================================================================
+                    PROVIDER INFORMATION (FL 76-79)
+===============================================================================
+
+FL 76 - ATTENDING PROVIDER:
+        NPI: 1122334455
+        WONG, ELIZABETH K MD
+        ** NEONATOLOGIST **
+
+FL 77 - OPERATING PROVIDER:
+        NPI: 2233445566
+        PATEL, RAJESH A MD
+        ** PEDIATRIC CV SURGEON - PDA LIGATION **
+
+FL 78-79 - OTHER PROVIDER:
+        NPI: 3344556677
+        Qualifier: DK (Ordering)
+        SANTOS, CARLOS M MD
+        ** PEDIATRIC PULMONOLOGY **
+
+===============================================================================
+                    REMARKS (FL 80)
+===============================================================================
+
+FL 80 - REMARKS:
+        ** LATE CHARGE CLAIM - REPLACEMENT TYPE **
+        Original claim ICN: 2024789456123000
+        Reason for late charges:
+        1. PDA ligation surgery and supplies inadvertently omitted
+        2. Additional NICU days (12/23-12/25) not on original billing
+        3. Surfactant administration charge omitted from pharmacy
+        4. OR time underbilled by 1.5 hours
+        5. Blood product charges not captured
+
+        Patient remains inpatient in NICU. Additional claims will follow
+        upon discharge or at next interim billing cycle.
+
+        Coding review flag: Principal DX code P07.02 may not accurately
+        reflect birth weight of 2450g. Please review.
+
+===============================================================================
+                    TOTALS
+===============================================================================
+
+TOTAL LATE CHARGES (FL 47):      $54,793.75
+TOTAL NON-COVERED (FL 48):       $0.00
+
+ORIGINAL CLAIM TOTAL:            $345,678.00
+PRIOR PAYMENTS RECEIVED:         $276,542.40
+NEW CLAIM TOTAL:                 $400,471.75
+ESTIMATED NEW AMOUNT DUE:        $43,835.00
+
+PAGE: 1 OF 1
+CREATION DATE: 01/05/2025
+
+===============================================================================
+                    FACILITY CERTIFICATION
+===============================================================================
+
+FL 56 - FACILITY NPI: 1987654321
+FL 57 - OTHER PROVIDER ID: AZ-PEDS-HOSP-001
+
+PREPARED BY: NICU Billing Department - Jennifer Martinez
+DATE: 01/05/2025
+REVIEWED BY: Inpatient Coding Supervisor - Thomas Chen
+
+LATE CHARGE REASON CODES:
+LRC-01: Surgery/procedure charges omitted
+LRC-03: Pharmacy charges missed
+LRC-07: Length of stay extended after original bill
+
+** EXPEDITED REVIEW REQUESTED - PATIENT STILL INPATIENT **
+
+===============================================================================

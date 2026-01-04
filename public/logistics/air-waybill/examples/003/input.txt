@@ -1,0 +1,126 @@
+AIR WAYBILL
+Issued by: KOREAN AIR CARGO
+NOT NEGOTIABLE
+
+AWB No: 180-87654321
+
+*** CARGO AIRCRAFT ONLY ***
+*** RADIOACTIVE MATERIAL - CLASS 7 ***
+
+Shipper's Name and Address:
+ISOTECH MEDICAL SOLUTIONS AG
+Industrieweg 45
+CH-8304 Wallisellen
+Switzerland
+VAT: CHE-123.456.789
+Contact: Dr. Hans Muller, Radiation Safety Officer
+24-Hour Emergency: +41 44 908 7654
+Email: rso@isotech-med.ch
+
+Consignee's Name and Address:
+TOKYO METROPOLITAN CANCER CENTER
+1-3-1 Ariake, Koto-ku
+Tokyo 135-8550
+Japan
+Contact: Dr. Yuki Tanaka
+Tel: +81 3 3520 0111
+Import License: JNFL-2024-0892
+
+Issuing Carrier's Agent Name and City:
+SWISS WORLD CARGO SERVICES
+IATA Code: 31-8 4567
+Zurich Airport, Switzerland
+
+Airport of Departure: ZURICH (ZRH)
+Airport of Destination: TOKYO NARITA (NRT)
+
+Routing and Destination:
+To: ICN  By First Carrier: KE  Flight/Date: KE924/28NOV2024 (CAO)
+To: NRT  By: KE  Flight/Date: KE703/29NOV2024 (CAO)
+
+Currency: CHF
+WT/VAL: PPD   Other: PPD
+Declared Value for Carriage: CHF 850,000.00
+Declared Value for Customs: CHF 850,000.00
+
+Handling Information:
+*** RADIOACTIVE MATERIAL - CATEGORY II-YELLOW ***
+*** CARGO AIRCRAFT ONLY ***
+TRANSPORT INDEX: 0.8
+UN NUMBER: UN2915
+PROPER SHIPPING NAME: RADIOACTIVE MATERIAL, TYPE A PACKAGE
+IODINE-131 (I-131) FOR MEDICAL USE
+ACTIVITY: 37 GBq (1 Ci)
+PHYSICAL FORM: SOLID (CAPSULES)
+KEEP UPRIGHT AT ALL TIMES
+NOTIFY CONSIGNEE 24 HOURS PRIOR TO ARRIVAL
+COMPETENT AUTHORITY APPROVAL: CH/0234/S-96
+
+Special Cargo Indicator: RAC
+
+No. of Pieces: 3
+Gross Weight: 45.0 K
+Rate Class: S
+Chargeable Weight: 85.0
+Rate: 28.50
+Total: 2422.50
+
+Nature and Quantity of Goods:
+1. RADIOACTIVE MATERIAL, TYPE A PACKAGE (UN2915)
+   - I-131 SODIUM IODIDE THERAPEUTIC CAPSULES
+   - 3 TYPE A PACKAGES (SPEC 7A)
+   - TOTAL ACTIVITY: 37 GBq
+   - HS CODE: 2844.40.2000
+   COUNTRY OF ORIGIN: SWITZERLAND
+
+Dimensions: 3 packages @ 40x40x50 CM each
+Volume Weight: 85.0 KG
+
+Transport Index (TI): 0.8
+Package Category: II-YELLOW
+Surface Radiation Level: < 0.5 mSv/h
+Radiation Level at 1m: < 0.01 mSv/h
+
+Other Charges:
+RC  A  1,850.00   Radioactive Handling
+SC  A    425.00   Security Surcharge
+MY  A    185.00   Fuel Surcharge
+DG  A    350.00   Dangerous Goods Charge
+IC  A    275.00   Insurance Charge
+AW  C     65.00   AWB Fee
+
+Total Other Charges Due Agent: 3,085.00
+Total Other Charges Due Carrier: 65.00
+
+Weight Charge Prepaid: 2,422.50
+Valuation Charge: 850.00
+Tax: NIL
+Total Other Charges: 3,150.00
+Total Prepaid: 6,422.50
+Total Collect: NIL
+
+Shipper's Certification for Radioactive Materials:
+
+This is to certify that the contents of this consignment are fully and accurately described above by the proper shipping name and are classified, packaged, marked, labeled and in proper condition for carriage by air according to applicable national governmental regulations and the current edition of the IATA Dangerous Goods Regulations.
+
+I declare that the contents of this consignment are not restricted as per the IATA Dangerous Goods Regulations.
+
+The shipper certifies that this package has been prepared in accordance with IAEA Regulations for the Safe Transport of Radioactive Material (SSR-6).
+
+Competent Authority Approval: CH/0234/S-96 (Swiss Federal Nuclear Safety Inspectorate)
+
+Emergency Contact (24-Hour):
+Primary: +41 44 908 7654 (Dr. Hans Muller)
+Secondary: +41 800 100 100 (Swiss Emergency Response)
+
+Signatory Name: Dr. Hans Muller
+Title: Radiation Safety Officer
+Signature: [SIGNED]
+Date: 2024-11-27
+Place: Zurich, Switzerland
+Training Certification: IATA DGR Cat 6 - Valid through Dec 2025
+
+Executed on: 2024-11-27
+At: Zurich Airport
+Signature of Issuing Carrier or its Agent: [SIGNED]
+For Carrier: KOREAN AIR CARGO

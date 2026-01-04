@@ -1,0 +1,309 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.financial-statements
+  displayName: Financial Statements Extractor
+  version: 1.0.0
+  description: 'Extract data from financial statements including balance sheets, income statements, cash flow statements, and statements of equity. Supports GAAP and IFRS formats.'
+  tags:
+  - finance
+  - financial-statements
+  - balance-sheet
+  - income-statement
+  - cash-flow
+  - gaap
+  - ifrs
+  category: finance
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  extraction_mode: text
+  instructions: |
+    Extract Financial Statement data for analysis and reporting.
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    FINANCIAL STATEMENTS OVERVIEW
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    Primary Financial Statements:
+    - Balance Sheet (Statement of Financial Position)
+    - Income Statement (Statement of Operations/P&L)
+    - Cash Flow Statement
+    - Statement of Changes in Equity
+    - Notes to Financial Statements
+
+    Reporting Frameworks:
+    - US GAAP (SEC filers, US companies)
+    - IFRS (International companies)
+    - Modified Cash Basis (Small businesses)
+
+    ═══════════════════════════════════════════════════════════════════════════════
+    OUTPUT FORMAT (JSON):
+    ═══════════════════════════════════════════════════════════════════════════════
+
+    {
+      "document_type": "financial_statements",
+      "statement_type": "balance_sheet/income_statement/cash_flow/equity/comprehensive",
+      "reporting_standard": "GAAP/IFRS/Other",
+      "period_end": "YYYY-MM-DD",
+      "period_type": "Annual/Quarterly/Monthly",
+      "comparative_periods": true/false,
+
+      "entity_info": {
+        "company_name": "Company legal name",
+        "ticker_symbol": "Stock ticker if public",
+        "fiscal_year_end": "Month-Day",
+        "reporting_currency": "USD/EUR/GBP/etc.",
+        "industry": "Industry classification"
+      },
+
+      "balance_sheet": {
+        "as_of_date": "YYYY-MM-DD",
+
+        "assets": {
+          "current_assets": {
+            "cash_and_equivalents": "Amount",
+            "short_term_investments": "Amount",
+            "accounts_receivable_net": "Amount",
+            "inventory": "Amount",
+            "prepaid_expenses": "Amount",
+            "other_current_assets": "Amount",
+            "total_current_assets": "Amount"
+          },
+          "non_current_assets": {
+            "property_plant_equipment_net": "Amount",
+            "intangible_assets": "Amount",
+            "goodwill": "Amount",
+            "long_term_investments": "Amount",
+            "deferred_tax_assets": "Amount",
+            "other_non_current_assets": "Amount",
+            "total_non_current_assets": "Amount"
+          },
+          "total_assets": "Amount"
+        },
+
+        "liabilities": {
+          "current_liabilities": {
+            "accounts_payable": "Amount",
+            "accrued_expenses": "Amount",
+            "short_term_debt": "Amount",
+            "current_portion_long_term_debt": "Amount",
+            "deferred_revenue": "Amount",
+            "other_current_liabilities": "Amount",
+            "total_current_liabilities": "Amount"
+          },
+          "non_current_liabilities": {
+            "long_term_debt": "Amount",
+            "deferred_tax_liabilities": "Amount",
+            "pension_obligations": "Amount",
+            "other_non_current_liabilities": "Amount",
+            "total_non_current_liabilities": "Amount"
+          },
+          "total_liabilities": "Amount"
+        },
+
+        "equity": {
+          "common_stock": "Amount",
+          "preferred_stock": "Amount",
+          "additional_paid_in_capital": "Amount",
+          "retained_earnings": "Amount",
+          "treasury_stock": "Amount (negative)",
+          "accumulated_other_comprehensive_income": "Amount",
+          "non_controlling_interest": "Amount",
+          "total_stockholders_equity": "Amount"
+        },
+
+        "total_liabilities_and_equity": "Amount"
+      },
+
+      "income_statement": {
+        "period_start": "YYYY-MM-DD",
+        "period_end": "YYYY-MM-DD",
+
+        "revenue": {
+          "net_revenue": "Amount",
+          "revenue_breakdown": [
+            {
+              "segment": "Segment name",
+              "amount": "Amount"
+            }
+          ]
+        },
+
+        "cost_of_revenue": {
+          "cost_of_goods_sold": "Amount",
+          "cost_of_services": "Amount",
+          "total_cost_of_revenue": "Amount"
+        },
+
+        "gross_profit": "Amount",
+
+        "operating_expenses": {
+          "research_development": "Amount",
+          "selling_general_admin": "Amount",
+          "depreciation_amortization": "Amount",
+          "restructuring_charges": "Amount",
+          "other_operating_expenses": "Amount",
+          "total_operating_expenses": "Amount"
+        },
+
+        "operating_income": "Amount",
+
+        "other_income_expense": {
+          "interest_income": "Amount",
+          "interest_expense": "Amount",
+          "other_income": "Amount",
+          "total_other_income_expense": "Amount"
+        },
+
+        "income_before_taxes": "Amount",
+        "income_tax_expense": "Amount",
+        "net_income_continuing": "Amount",
+        "discontinued_operations": "Amount",
+        "net_income": "Amount",
+        "net_income_attributable_to_parent": "Amount",
+
+        "earnings_per_share": {
+          "basic_eps": "Amount",
+          "diluted_eps": "Amount",
+          "weighted_avg_shares_basic": "Shares",
+          "weighted_avg_shares_diluted": "Shares"
+        }
+      },
+
+      "cash_flow_statement": {
+        "period_start": "YYYY-MM-DD",
+        "period_end": "YYYY-MM-DD",
+
+        "operating_activities": {
+          "net_income": "Amount",
+          "adjustments": {
+            "depreciation_amortization": "Amount",
+            "stock_based_compensation": "Amount",
+            "deferred_taxes": "Amount",
+            "other_adjustments": "Amount"
+          },
+          "changes_in_working_capital": {
+            "accounts_receivable": "Amount",
+            "inventory": "Amount",
+            "accounts_payable": "Amount",
+            "other_working_capital": "Amount"
+          },
+          "net_cash_from_operating": "Amount"
+        },
+
+        "investing_activities": {
+          "capital_expenditures": "Amount",
+          "acquisitions": "Amount",
+          "purchases_of_investments": "Amount",
+          "sales_of_investments": "Amount",
+          "other_investing": "Amount",
+          "net_cash_from_investing": "Amount"
+        },
+
+        "financing_activities": {
+          "debt_issued": "Amount",
+          "debt_repaid": "Amount",
+          "shares_issued": "Amount",
+          "shares_repurchased": "Amount",
+          "dividends_paid": "Amount",
+          "other_financing": "Amount",
+          "net_cash_from_financing": "Amount"
+        },
+
+        "effect_of_fx_changes": "Amount",
+        "net_change_in_cash": "Amount",
+        "beginning_cash": "Amount",
+        "ending_cash": "Amount"
+      },
+
+      "statement_of_equity": {
+        "beginning_balance": "Amount",
+        "net_income": "Amount",
+        "other_comprehensive_income": "Amount",
+        "dividends_declared": "Amount",
+        "stock_compensation": "Amount",
+        "shares_issued": "Amount",
+        "shares_repurchased": "Amount",
+        "ending_balance": "Amount"
+      },
+
+      "key_metrics": {
+        "revenue_growth": "Percentage",
+        "gross_margin": "Percentage",
+        "operating_margin": "Percentage",
+        "net_margin": "Percentage",
+        "current_ratio": "Ratio",
+        "debt_to_equity": "Ratio",
+        "return_on_equity": "Percentage",
+        "return_on_assets": "Percentage"
+      },
+
+      "auditor_info": {
+        "auditor_name": "Audit firm",
+        "audit_opinion": "Unqualified/Qualified/Adverse/Disclaimer",
+        "audit_date": "YYYY-MM-DD"
+      },
+
+      "validation": {
+        "balance_sheet_balances": true/false,
+        "income_statement_foots": true/false,
+        "cash_flow_reconciles": true/false,
+        "all_periods_present": true/false
+      }
+    }
+
+  tools:
+  - name: langextract_tool
+    description: Extract financial statement data
+    module: extractors.langextract_tool:extract_with_langextract
+
+  capabilities:
+  - financial_extraction
+  - statement_analysis
+  - gaap_compliance
+  - ifrs_compliance
+
+  models:
+    llm:
+      provider: google
+      model: gemini-2.5-flash
+
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+
+  model_args:
+    temperature: 0.1
+    max_steps: 8
+    max_tokens: 6000
+
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 10000
+    extraction_passes: 3
+    max_workers: 5
+
+  aggregation:
+    strategy: merge
+    dedup_fields: []
+    sort_by: []
+
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+
+  limits:
+    max_tools_per_run: 20
+    max_llm_calls_per_run: 40
+    max_tokens_per_run: 120000
+    timeout_seconds: 600
+    max_cost_per_run_usd: 8.00
+
+  examples_path: ./examples
+
+  integration:
+    a2a_enabled: true

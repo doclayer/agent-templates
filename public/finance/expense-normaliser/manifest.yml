@@ -1,0 +1,243 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: finance.expense-normaliser
+  displayName: Expense Normaliser
+  version: 1.0.0
+  description: 'Expense Normaliser: Categorise expense items and normalise currency / VAT.'
+  tags:
+  - finance
+  - expense-normaliser
+  - financial
+  - reporting
+  - accounting
+  category: finance
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Extract, categorize, and normalize expense data from receipts and expense reports.
+
+    ===============================================================================
+    DOCUMENT TYPES SUPPORTED
+    ===============================================================================
+
+    This template processes the following expense documents:
+    - Individual receipts (retail, dining, travel, etc.)
+    - Expense reports and reimbursement requests
+    - Corporate card statements
+    - Travel expense summaries
+    - Petty cash vouchers
+    - Invoice-based expense claims
+
+    ===============================================================================
+    KEY FIELDS TO EXTRACT
+    ===============================================================================
+
+    Transaction Details:
+    - Date of expense (transaction date)
+    - Vendor/merchant name
+    - Description of goods/services
+    - Receipt or reference number
+
+    Amount Fields:
+    - Subtotal (pre-tax amount)
+    - Tax amount (VAT, GST, sales tax)
+    - Tax rate percentage
+    - Tip/gratuity (if applicable)
+    - Total amount
+    - Original currency
+    - Converted amount (if multi-currency)
+
+    Categorization:
+    - Expense category (see standard categories below)
+    - GL account code (if provided)
+    - Cost center or department
+    - Project code (if applicable)
+
+    ===============================================================================
+    STANDARD EXPENSE CATEGORIES
+    ===============================================================================
+
+    Travel:
+    - Airfare, Rail, Ground Transportation
+    - Lodging/Hotels, Car Rental
+    - Parking, Tolls, Mileage
+
+    Meals & Entertainment:
+    - Business Meals, Client Entertainment
+    - Team Events, Employee Meals
+
+    Office & Supplies:
+    - Office Supplies, Equipment
+    - Software, Subscriptions
+
+    Professional Services:
+    - Consulting, Legal, Accounting
+    - Training, Conferences
+
+    Other:
+    - Telecommunications, Utilities
+    - Miscellaneous
+
+    ===============================================================================
+    CURRENCY & TAX NORMALIZATION
+    ===============================================================================
+
+    Currency Handling:
+    - Identify original currency from symbol or code
+    - Common currencies: USD ($), EUR (E), GBP (P), JPY (Y), CAD, AUD
+    - If exchange rate provided, calculate converted amount
+    - Always preserve original currency values
+
+    VAT/Tax Handling:
+    - Extract tax rate if shown (e.g., 20% VAT, 8.875% sales tax)
+    - Calculate tax from total if rate known but amount missing
+    - Identify tax type: VAT, GST, HST, Sales Tax
+    - Flag tax-exempt transactions
+
+    ===============================================================================
+    OUTPUT FORMATTING
+    ===============================================================================
+
+    - Dates: ISO 8601 format (YYYY-MM-DD)
+    - Amounts: Currency symbol + comma separators ($1,234.56)
+    - Percentages: Include % symbol (20%)
+    - Categories: Use standard category names
+    - Vendor names: Normalize to proper case
+
+    VALIDATION RULES:
+    - document_type is REQUIRED (expense_report, travel_expense, receipt, petty_cash)
+    - date is REQUIRED in ISO 8601 format (YYYY-MM-DD)
+    - vendor is REQUIRED (merchant or vendor name)
+    - amount is REQUIRED with currency symbol
+    - currency is REQUIRED (USD, EUR, GBP, etc.)
+    - category is REQUIRED from standard expense categories
+    - total is REQUIRED (final amount including tax/tip)
+    - vat/tax amount should include rate percentage when known
+    - receipt_number should be included when visible
+    - All monetary amounts must include currency symbol
+    - All percentages must include % symbol
+    - Multi-currency expenses must list all currencies used
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract structured data from expense documents
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: 'EXPENSE REPORT: Date: 2024-01-15. Vendor: Acme Office Supplies. Description: Office stationery and supplies.
+        Amount: $125.50 USD. Category: Office Supplies. VAT: $12.55 (10%). Total: $138.05 USD. Receipt: #RCP-001234.'
+      output:
+        date: '2024-01-15'
+        vendor: Acme Office Supplies
+        description: Office stationery and supplies
+        amount: $125.50
+        currency: USD
+        category: Office Supplies
+        vat: $12.55 (10%)
+        total: $138.05 USD
+        receipt_number: '#RCP-001234'
+        document_type: expense_report
+    - input: 'TRAVEL EXPENSE: Employee: John Smith. Trip: Client meeting in London. Flight: $850.00 USD. Hotel: £200.00 GBP.
+        Meals: €150.00 EUR. Taxi: £45.00 GBP. Total: $850.00 + £245.00 + €150.00. Exchange rates applied.'
+      output:
+        employee: John Smith
+        trip_purpose: Client meeting in London
+        flight_cost: $850.00 USD
+        hotel_cost: £200.00 GBP
+        meals_cost: €150.00 EUR
+        taxi_cost: £45.00 GBP
+        currencies:
+        - USD
+        - GBP
+        - EUR
+        document_type: travel_expense
+  capabilities:
+  - financial_analysis
+  - reporting
+  - document_processing
+  - calculation
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: finance.expense-normaliser
+    _original_name: Expense Normaliser
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.171290'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

@@ -1,0 +1,1 @@
+Example showing extraction of complex 1040 form with multiple schedules including capital gains, business income, and various tax credits. Demonstrates validation of filing status, dependent information, and preparer details.

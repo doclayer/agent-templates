@@ -1,0 +1,83 @@
+{
+  "document_type": "w2",
+  "tax_year": "2024",
+  "form_variant": "W-2",
+  "employee": {
+    "ssn": "XXX-XX-6789",
+    "ssn_last_4": "6789",
+    "first_name": "JAMES",
+    "middle_initial": "R",
+    "last_name": "MARTINEZ",
+    "suffix": "",
+    "full_name": "JAMES R MARTINEZ",
+    "address": {
+      "street": "2847 LINCOLN AVENUE, APT 12",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60614"
+    }
+  },
+  "employer": {
+    "ein": "36-1234567",
+    "name": "MIDWEST MANUFACTURING CORP",
+    "address": {
+      "street": "1500 INDUSTRIAL PARKWAY",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60601"
+    },
+    "control_number": "W2-2024-00458"
+  },
+  "wages_and_compensation": {
+    "box_1_wages_tips": "78500.00",
+    "box_2_federal_tax": "12450.00",
+    "box_3_ss_wages": "78500.00",
+    "box_4_ss_tax": "4867.00",
+    "box_5_medicare_wages": "78500.00",
+    "box_6_medicare_tax": "1138.25",
+    "box_7_ss_tips": "",
+    "box_8_allocated_tips": "",
+    "box_10_dependent_care": "",
+    "box_11_nonqualified_plans": ""
+  },
+  "box_12_codes": [
+    {
+      "code": "D",
+      "description": "Elective deferrals to 401(k)",
+      "amount": "8500.00"
+    },
+    {
+      "code": "DD",
+      "description": "Cost of employer-sponsored health coverage",
+      "amount": "12840.00"
+    }
+  ],
+  "box_13_checkboxes": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "description": "UNION DUES",
+      "amount": "624.00"
+    }
+  ],
+  "state_local_info": [
+    {
+      "state": "IL",
+      "state_id": "36-1234567",
+      "state_wages": "78500.00",
+      "state_tax": "3728.75",
+      "local_wages": "78500.00",
+      "local_tax": "785.00",
+      "locality_name": "CHICAGO"
+    }
+  ],
+  "verification": {
+    "all_boxes_extracted": true,
+    "amounts_valid": true,
+    "ssn_format_valid": true,
+    "ein_format_valid": true
+  }
+}

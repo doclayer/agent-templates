@@ -1,0 +1,230 @@
+UNIFORM RESIDENTIAL LOAN APPLICATION
+Fannie Mae Form 1003 (Legacy Format)
+
+═══════════════════════════════════════════════════════════════════════════════
+LENDER INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Lender: Pacific Coast Mortgage
+NMLS ID: 789012
+Loan Number: PCM-2024-FHA-00456
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION I: TYPE OF MORTGAGE AND TERMS OF LOAN
+═══════════════════════════════════════════════════════════════════════════════
+
+Mortgage Type: [X] FHA  [ ] VA  [ ] Conventional  [ ] USDA
+Loan Amount: $290,000.00
+Interest Rate: 6.50%
+Number of Months: 360
+Amortization Type: [X] Fixed Rate  [ ] ARM
+
+FHA Case Number: 123-4567890
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION II: PROPERTY INFORMATION AND PURPOSE OF LOAN
+═══════════════════════════════════════════════════════════════════════════════
+
+Subject Property Address:
+2456 Sunset Boulevard, Unit 12
+Los Angeles, CA 90028
+County: Los Angeles
+
+Legal Description: Unit 12, Sunset Towers Condominiums,
+as per Condominium Plan recorded in Book 1234, Page 56
+
+Year Built: 2015
+Purpose of Loan: [X] Purchase  [ ] Refinance  [ ] Construction
+
+Property Type: [ ] Single Family  [X] Condo  [ ] PUD  [ ] Manufactured
+
+Property Will Be:
+[X] Primary Residence  [ ] Secondary Residence  [ ] Investment
+
+Purchase Price: $300,000.00
+Est. Prepaid Items: $4,500.00
+Est. Closing Costs: $8,500.00
+PMI/MIP: $5,075.00 (Upfront)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION III: BORROWER INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+BORROWER:
+Name: Maria Elena Gonzalez
+SSN: XXX-XX-2187
+Home Phone: N/A
+DOB: 02/14/1990
+Years School: 16 (Bachelor's Degree)
+
+Marital Status: [X] Unmarried  [ ] Married  [ ] Separated
+Dependents: 1 (age 4)
+
+Present Address:
+789 Wilshire Blvd, Apt 202
+Los Angeles, CA 90017
+[X] Rent  [ ] Own
+Monthly Rent: $2,100.00
+Time at Address: 2 years 8 months
+
+Mailing Address: Same as above
+
+If residing at present address less than 2 years, complete the following:
+Former Address:
+1234 Venice Blvd, Apt 5
+Los Angeles, CA 90034
+Dates: 01/2019 - 04/2022
+[ ] Own  [X] Rent
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION IV: EMPLOYMENT INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+
+BORROWER EMPLOYMENT:
+Employer: Creative Design Agency LLC
+Address: 5500 Wilshire Blvd, Floor 10, Los Angeles, CA 90036
+Phone: (323) 555-7890
+
+Position/Title: Senior Graphic Designer
+Type of Business: Marketing/Advertising
+Self Employed: [ ] Yes  [X] No
+Dates: 09/2019 - Present (5 years)
+
+Monthly Income:
+Base: $6,250.00 ($75,000/year)
+Overtime: $0.00
+Bonuses: $416.67 (avg $5,000/year)
+Commissions: $0.00
+Total: $6,666.67
+
+Previous Employment (if less than 2 years at current):
+N/A - Over 2 years at current employer
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION V: MONTHLY INCOME AND HOUSING EXPENSE
+═══════════════════════════════════════════════════════════════════════════════
+
+                            BORROWER    CO-BORROWER    TOTAL
+Base Employment Income      $6,250.00   $0.00          $6,250.00
+Overtime                    $0.00       $0.00          $0.00
+Bonuses                     $416.67     $0.00          $416.67
+Commissions                 $0.00       $0.00          $0.00
+Dividends/Interest          $0.00       $0.00          $0.00
+Net Rental Income           $0.00       $0.00          $0.00
+Other                       $0.00       $0.00          $0.00
+─────────────────────────────────────────────────────────────────
+TOTAL                       $6,666.67   $0.00          $6,666.67
+
+PROPOSED HOUSING EXPENSE:
+First Mortgage (P&I): $1,832.77
+Other Financing (P&I): $0.00
+Hazard Insurance: $125.00
+Real Estate Taxes: $312.50
+Mortgage Insurance: $241.33
+HOA Dues: $350.00
+Other: $0.00
+─────────────────────────────────────────────────────────────────
+TOTAL: $2,861.60
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION VI: ASSETS AND LIABILITIES
+═══════════════════════════════════════════════════════════════════════════════
+
+ASSETS:
+Bank of America - Checking #XXXX3456
+Balance: $12,450.00
+
+Wells Fargo - Savings #XXXX7890
+Balance: $35,200.00
+
+Vanguard 401(k) - Retirement
+Value: $48,750.00
+
+Gift Funds (from mother, Maria Gonzalez Sr.):
+Amount: $10,000.00
+
+TOTAL ASSETS: $106,400.00
+
+LIABILITIES:
+1. Discover Card #XXXX1234
+   Type: Revolving
+   Balance: $2,800.00
+   Monthly Payment: $85.00
+
+2. Toyota Financial - Auto Loan #XXXX5678
+   Type: Installment
+   Balance: $8,450.00
+   Monthly Payment: $295.00
+
+TOTAL LIABILITIES: $11,250.00
+TOTAL MONTHLY PAYMENTS: $380.00
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION VII: DETAILS OF TRANSACTION
+═══════════════════════════════════════════════════════════════════════════════
+
+a. Purchase Price: $300,000.00
+b. Alterations/Improvements: $0.00
+c. Land (if acquired separately): $0.00
+d. Refinance: $0.00
+e. Estimated Prepaid Items: $4,500.00
+f. Estimated Closing Costs: $8,500.00
+g. PMI/MIP Upfront: $5,075.00
+h. Discount: $0.00
+i. Total Costs (a through h): $318,075.00
+
+j. Subordinate Financing: $0.00
+k. Borrower's Closing Costs Paid by Seller: $6,000.00
+l. Other Credits: $0.00
+m. Loan Amount: $290,000.00
+n. PMI/MIP Financed: $5,075.00
+o. Total Credits (j through n): $301,075.00
+
+p. Cash from/to Borrower: $17,000.00 (from borrower)
+
+Down Payment: $10,000.00 (3.33%)
+Seller Concession: $6,000.00 (2% of purchase price)
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION VIII: DECLARATIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+a. Are there any outstanding judgments against you? [ ] Yes [X] No
+b. Have you been declared bankrupt within the past 7 years? [ ] Yes [X] No
+c. Have you had property foreclosed upon in the last 7 years? [ ] Yes [X] No
+d. Are you a party to a lawsuit? [ ] Yes [X] No
+e. Have you directly or indirectly been obligated on any loan
+   which resulted in foreclosure? [ ] Yes [X] No
+f. Are you presently delinquent or in default on any Federal debt? [ ] Yes [X] No
+g. Are you obligated to pay alimony, child support, or
+   separate maintenance? [X] Yes [ ] No
+   If Yes, amount: $400.00/month (Child Support received, not paid)
+h. Is any part of the down payment borrowed? [ ] Yes [X] No
+   (Gift funds documented with gift letter)
+i. Are you a co-maker or endorser on a note? [ ] Yes [X] No
+j. Are you a U.S. citizen? [ ] Yes [X] No
+k. Are you a permanent resident alien? [X] Yes [ ] No
+   Alien Registration #: A123456789
+l. Do you intend to occupy the property as your primary residence? [X] Yes [ ] No
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION IX: ACKNOWLEDGMENT AND AGREEMENT
+═══════════════════════════════════════════════════════════════════════════════
+
+Borrower's Signature: Maria Elena Gonzalez
+Date: 11/01/2024
+
+═══════════════════════════════════════════════════════════════════════════════
+INFORMATION FOR GOVERNMENT MONITORING PURPOSES
+═══════════════════════════════════════════════════════════════════════════════
+
+Ethnicity: [X] Hispanic or Latino  [ ] Not Hispanic or Latino
+Race: [ ] American Indian  [ ] Asian  [ ] Black  [ ] Native Hawaiian  [X] White
+Sex: [X] Female  [ ] Male
+
+This information was provided:
+[X] In a face-to-face interview
+[ ] By mail or telephone
+[ ] By internet
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,93 @@
+SOX COMPLIANCE ASSESSMENT REPORT
+=================================
+
+Company: GlobalFinance Corp
+Assessment Period: Q3 2024 (July - September)
+Report Date: October 15, 2024
+Prepared By: Internal Audit Department
+Reviewed By: Chief Compliance Officer
+
+EXECUTIVE SUMMARY
+-----------------
+
+This report presents the results of our quarterly SOX control framework assessment covering all material business processes and IT general controls.
+
+ASSESSMENT SCOPE
+----------------
+
+Total Controls in Scope: 78
+Key Controls: 45
+Non-Key Controls: 33
+
+Processes Assessed:
+- Revenue Recognition (12 controls)
+- Procure-to-Pay (15 controls)
+- Financial Close and Reporting (18 controls)
+- Treasury and Cash Management (10 controls)
+- IT General Controls (23 controls)
+
+ASSESSMENT RESULTS
+------------------
+
+Implemented Controls: 73
+Missing Controls: 2
+Controls with Deficiencies: 3
+
+Overall Rating: Needs Improvement
+
+CONTROL DEFICIENCY SUMMARY
+--------------------------
+
+DEFICIENCY #1: IT-AC-003 (Access Controls)
+Severity: Significant
+Description: User access reviews for the ERP system were not completed within the required 90-day cycle. Q3 review was 45 days late.
+Root Cause: Resource constraints in IT Security team
+Remediation Owner: IT Security Manager
+Remediation Plan: Hire additional staff and implement automated access review tool
+Target Completion: December 31, 2024
+
+DEFICIENCY #2: FIN-JE-002 (Journal Entry Approval)
+Severity: Material Weakness
+Description: 15% of sampled journal entries over $50,000 lacked required dual approval before posting
+Root Cause: Workflow system configuration error
+Remediation Owner: Finance Controller
+Remediation Plan: Reconfigure approval workflows, provide refresher training
+Target Completion: November 30, 2024
+
+DEFICIENCY #3: PTP-INV-004 (Invoice Three-Way Match)
+Severity: Control Deficiency
+Description: Three-way match tolerance thresholds exceeded policy limits in 8% of transactions
+Root Cause: Tolerance settings not updated after policy change
+Remediation Owner: AP Manager
+Remediation Plan: Update system tolerance parameters, implement monitoring dashboard
+Target Completion: November 15, 2024
+
+MISSING CONTROLS
+----------------
+
+1. ITG-CHG-007: Change management approval for database modifications
+   - Identified gap during process walkthrough
+   - Design phase in progress
+
+2. FIN-EST-003: Quarterly estimate review and approval
+   - Process exists informally but lacks documentation
+   - Formalization in progress
+
+MANAGEMENT ACTION PLAN
+----------------------
+
+All deficiencies have assigned owners and target remediation dates. Weekly status meetings scheduled with executive oversight. External auditor has been notified of material weakness finding.
+
+Remediation Timeline: 6 months maximum for all findings
+
+CONCLUSION
+----------
+
+While the majority of SOX controls are operating effectively, the identified material weakness in journal entry approvals requires immediate management attention. A follow-up assessment is scheduled for Q4 to validate remediation progress.
+
+Signed:
+
+_____________________
+Michael Thompson
+Chief Audit Executive
+October 15, 2024

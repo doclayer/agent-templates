@@ -1,0 +1,1 @@
+Example illustrating medium-risk SMB account analysis with 29% login decline and billing issues. Shows extraction of usage trends, customer satisfaction metrics, and recommended escalation actions for CSM intervention.

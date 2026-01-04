@@ -1,0 +1,55 @@
+{
+  "company": "TechVentures Inc.",
+  "data_controller": "TechVentures Inc., 500 Innovation Boulevard, Suite 200, San Francisco, CA 94105, United States",
+  "dpo_contact": "privacy@techventures.com",
+  "personal_data": [
+    "Name and contact information",
+    "Account credentials",
+    "Payment information",
+    "Device information",
+    "Usage data",
+    "Cookies and tracking identifiers",
+    "Location data"
+  ],
+  "processing_purposes": [
+    "Service delivery and account management",
+    "Payment processing and fraud prevention",
+    "Customer support and communication",
+    "Product improvement and analytics",
+    "Marketing and promotional communications",
+    "Legal compliance and security"
+  ],
+  "legal_basis": [
+    "Contract performance",
+    "Legitimate interests",
+    "Consent",
+    "Legal obligation"
+  ],
+  "data_subject_rights": [
+    "Right to access",
+    "Right to rectification",
+    "Right to erasure",
+    "Right to data portability",
+    "Right to restrict processing",
+    "Right to object",
+    "Right to withdraw consent",
+    "Right to lodge complaint"
+  ],
+  "retention_period": "5 years after account closure",
+  "document_type": "privacy_notice",
+  "missing_elements": [],
+  "present_elements": [
+    "Data controller information",
+    "DPO contact",
+    "Personal data categories",
+    "Processing purposes",
+    "Legal basis",
+    "Data subject rights",
+    "Retention period",
+    "International transfers",
+    "Third-party sharing",
+    "Automated decision-making"
+  ],
+  "compliance_score": "95%",
+  "required_actions": []
+}

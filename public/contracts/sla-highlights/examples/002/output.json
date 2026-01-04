@@ -1,0 +1,14 @@
+{
+  "parties": [
+    "DataSync Cloud Services",
+    "GlobalRetail Enterprises"
+  ],
+  "month": "December 2025",
+  "actual_uptime": "99.72%",
+  "target_uptime": "99.9%",
+  "variance": "-0.18%",
+  "service_credits": "$4,750 (10% of monthly fee of $47,500)",
+  "critical_incidents": "1 resolved within SLA (database failover due to hardware failure, 1 hour 47 minutes duration, 8-minute response time)",
+  "average_response_time": "45 minutes for critical issues (SLA commitment: 1 hour - 100% met)",
+  "document_type": "sla_performance_report"
+}

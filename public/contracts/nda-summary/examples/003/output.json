@@ -1,0 +1,42 @@
+{
+  "parties": [
+    "Atlantis Holdings PLC (Target - UK)",
+    "Pacific Acquisition Corp. (Initial Bidder - Delaware/USA)",
+    "EuroVentures S.A. (Consortium Lead - Luxembourg)",
+    "Asian Infrastructure Partners Pte. Ltd. (Consortium Member - Singapore)",
+    "Deutsche Kapital GmbH (Financial Advisor/Sponsor - Germany)",
+    "Sovereign Wealth Fund of [REDACTED] (Co-Investor - jurisdiction pending)"
+  ],
+  "term": "Varying durations: General information 2 years; Trade secrets 5 years or perpetual while secret; Personal data perpetual; Transaction process information DISPUTED (Target: perpetual, Initial Bidder: 12 months, Consortium: 2 years)",
+  "governing_law": "DISPUTED/INCOMPLETE: England and Wales for Target-Bidder and Target-Consortium relationships; Consortium internal relationships disputed (Luxembourg, Singapore, or English law); Co-Investor to be determined pending foreign investment approval",
+  "obligations": [
+    "Hold all Confidential Information in strict confidence",
+    "Use solely for purpose of evaluating the Transaction",
+    "Not disclose except to Representatives with need to know bound by similar obligations",
+    "Protect with at least same degree of care as own confidential information",
+    "Consortium Members may share among themselves for joint offer coordination (DISPUTED by Initial Bidder - Takeover Panel referral pending)",
+    "Asymmetric access: Initial Bidder receives Category A+B; Consortium initially Category A only pending formal offer; Co-Investor receives summary only pending regulatory approval",
+    "Standstill: 12 months prohibition on acquiring securities, public announcements, proxy solicitation (with fall-away for Consortium if Target announces third-party agreement)"
+  ],
+  "confidential_information": [
+    "Due diligence materials in virtual data room",
+    "Management presentations and Q&A sessions",
+    "Financial models, projections, and budgets",
+    "Customer and supplier contracts and relationships",
+    "Employee information and compensation data",
+    "Pending and threatened litigation",
+    "Regulatory correspondence and investigations",
+    "Existence of discussions or negotiations",
+    "Terms of any offer or indication of interest",
+    "[Additional categories to be specified]"
+  ],
+  "exclusions": [
+    "Information publicly disclosed via cleansing statement under regulatory requirement, Takeover Panel/Code requirement, or to ensure informed market",
+    "[Standard exclusions not explicitly listed in this draft]"
+  ],
+  "remedies": [
+    "Injunctive relief without bond requirement",
+    "[Indemnification provisions under negotiation - Section 8.2 reserved]"
+  ],
+  "return_of_information": "DISPUTED: Upon Target request, return or destroy and certify compliance. Retention requirements in conflict: Initial Bidder claims 7-year US litigation hold; Consortium Lead claims 10-year Luxembourg requirement; Sponsor claims 6-year German regulatory requirement; Target requires 30-day destruction with limited litigation hold exception. Electronic copies destruction acknowledged impracticable - wording under negotiation."
+}

@@ -1,0 +1,1 @@
+Comprehensive offer letter for senior staff engineer with competitive compensation package including base salary, signing bonus, RSUs, and full benefits. Tests extraction of all compensation elements and employment contingencies.

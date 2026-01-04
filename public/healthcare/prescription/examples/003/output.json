@@ -1,0 +1,242 @@
+{
+  "document_type": "prescription",
+  "prescription_type": "printed",
+  "prescription_date": "2025-01-08",
+  "is_compound": true,
+  "compound_prescription_count": 3,
+
+  "prescriber_info": {
+    "name": "Gregory A. Morrison, MD, DABPM",
+    "credentials": "MD, DABPM",
+    "specialty": "Pain Management, Anesthesiology",
+    "board_certifications": ["Pain Management", "Anesthesiology"],
+    "npi": "1456789012",
+    "dea_number": "FM2847561",
+    "state_license": "MD-AZ-28471",
+    "practice_name": "Southwest Pain & Spine Institute",
+    "address": {
+      "street": "2847 Desert Ridge Boulevard, Suite 150",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85028"
+    },
+    "phone": "(602) 555-7890",
+    "fax": "(602) 555-7891"
+  },
+
+  "patient_info": {
+    "name": "Margaret E. Sullivan",
+    "date_of_birth": "1952-03-15",
+    "address": "1247 Ocotillo Lane, Scottsdale, AZ 85255",
+    "phone": "(480) 555-2234",
+    "weight": "68 kg",
+    "height": "165 cm",
+    "allergies": [
+      "Morphine (severe nausea/vomiting)",
+      "NSAIDs (GI bleeding history)",
+      "Preservatives (contact dermatitis)"
+    ],
+    "medical_conditions": [
+      "Complex Regional Pain Syndrome (CRPS) Type I, right lower extremity",
+      "Diabetic peripheral neuropathy",
+      "Failed back surgery syndrome",
+      "Chemotherapy-induced peripheral neuropathy (breast cancer, in remission)"
+    ]
+  },
+
+  "compound_prescriptions": [
+    {
+      "rx_number": "CMP-2025-00147",
+      "compound_name": "Compounded Topical Analgesic Cream",
+      "dosage_form": "topical cream",
+      "route": "topical",
+      "ingredients": [
+        {"name": "Ketamine HCl", "concentration": "10%", "unit": "w/w", "schedule": "III"},
+        {"name": "Baclofen", "concentration": "2%", "unit": "w/w", "schedule": null},
+        {"name": "Amitriptyline HCl", "concentration": "4%", "unit": "w/w", "schedule": null},
+        {"name": "Gabapentin", "concentration": "6%", "unit": "w/w", "schedule": null},
+        {"name": "Clonidine HCl", "concentration": "0.2%", "unit": "w/w", "schedule": null},
+        {"name": "Lidocaine HCl", "concentration": "5%", "unit": "w/w", "schedule": null}
+      ],
+      "base": "PLO (Pluronic Lecithin Organogel), preservative-free",
+      "sig": {
+        "sig_code": "Apply 1g to affected area TID-QID PRN pain",
+        "sig_expanded": "Apply 1 gram (approximately 1/4 teaspoon) to affected area on right lower leg and foot three to four times daily as needed for pain. Massage gently until absorbed. Wash hands after application unless hands are the treatment area.",
+        "dose": "1 gram per application",
+        "route": "topical",
+        "frequency": "Three to four times daily as needed",
+        "maximum_daily_dose": "4 grams",
+        "prn": true,
+        "prn_reason": "pain",
+        "special_instructions": "Avoid application to broken skin or open wounds. External use only. Keep away from eyes, nose, and mouth."
+      },
+      "quantity": {
+        "quantity_prescribed": 120,
+        "quantity_unit": "grams",
+        "days_supply": 30
+      },
+      "refills": {
+        "refills_authorized": 2,
+        "no_refill_date": "2025-07-08"
+      },
+      "beyond_use_date": "90 days refrigerated, 30 days room temperature",
+      "prior_authorization": {
+        "pa_required": true,
+        "pa_number": "OPT-2025-78421",
+        "pa_status": "Approved"
+      },
+      "copay": "$125.00"
+    },
+    {
+      "rx_number": "CMP-2025-00148",
+      "compound_name": "Compounded Oral Solution for Breakthrough Pain",
+      "dosage_form": "oral solution",
+      "route": "PO",
+      "ingredients": [
+        {"name": "Oxycodone HCl", "concentration": "5", "unit": "mg/mL", "schedule": "II"},
+        {"name": "Hydromorphone HCl", "concentration": "0.5", "unit": "mg/mL", "schedule": "II"},
+        {"name": "Dexamethasone", "concentration": "0.1", "unit": "mg/mL", "schedule": null}
+      ],
+      "vehicle": "Ora-Sweet SF (Sugar-Free), preservative-free",
+      "sig": {
+        "sig_code": "Take 2.5 mL PO q6h PRN severe pain",
+        "sig_expanded": "Take 2.5 mL (containing Oxycodone 12.5 mg + Hydromorphone 1.25 mg) by mouth every 6 hours as needed for severe breakthrough pain not controlled by topical therapy.",
+        "dose": "2.5 mL (Oxycodone 12.5 mg + Hydromorphone 1.25 mg)",
+        "route": "PO",
+        "frequency": "Every 6 hours as needed",
+        "maximum_daily_dose": "10 mL (4 doses)",
+        "prn": true,
+        "prn_reason": "severe breakthrough pain",
+        "special_instructions": "Do not drive or operate machinery after taking this medication. Do not consume alcohol. Store in refrigerator."
+      },
+      "quantity": {
+        "quantity_prescribed": 60,
+        "quantity_unit": "mL",
+        "days_supply": "6-30 (PRN usage)"
+      },
+      "refills": {
+        "refills_authorized": 0,
+        "no_refill_reason": "Schedule II - no refills permitted"
+      },
+      "beyond_use_date": "14 days refrigerated",
+      "prior_authorization": {
+        "pa_required": true,
+        "pa_number": "OPT-2025-78422",
+        "pa_status": "Approved"
+      },
+      "copay": "$85.00"
+    },
+    {
+      "rx_number": "CMP-2025-00149",
+      "compound_name": "Compounded Rectal Suppository for Severe Episodes",
+      "dosage_form": "suppository",
+      "route": "PR",
+      "ingredients": [
+        {"name": "Ketamine HCl", "concentration": "25", "unit": "mg per suppository", "schedule": "III"},
+        {"name": "Diazepam", "concentration": "5", "unit": "mg per suppository", "schedule": "IV"},
+        {"name": "Ondansetron", "concentration": "4", "unit": "mg per suppository", "schedule": null}
+      ],
+      "base": "Fattibase, 2 grams per suppository",
+      "sig": {
+        "sig_code": "Insert 1 supp PR q8h PRN severe pain",
+        "sig_expanded": "Insert one (1) suppository rectally every 8 hours as needed for severe pain episodes with muscle spasm when oral route not tolerated.",
+        "dose": "1 suppository",
+        "route": "PR",
+        "frequency": "Every 8 hours as needed",
+        "maximum_daily_dose": "3 suppositories",
+        "prn": true,
+        "prn_reason": "severe pain episodes with muscle spasm when oral route not tolerated",
+        "special_instructions": "May cause drowsiness - do not drive or operate machinery. Store in refrigerator."
+      },
+      "quantity": {
+        "quantity_prescribed": 12,
+        "quantity_unit": "suppositories",
+        "days_supply": "4-30 (PRN usage)"
+      },
+      "refills": {
+        "refills_authorized": 2,
+        "no_refill_date": "2025-07-08"
+      },
+      "beyond_use_date": "180 days refrigerated",
+      "prior_authorization": {
+        "pa_required": true,
+        "pa_number": "OPT-2025-78423",
+        "pa_status": "Approved"
+      },
+      "copay": "$65.00"
+    }
+  ],
+
+  "controlled_substance": {
+    "is_controlled": true,
+    "schedules_present": ["II", "III", "IV"],
+    "dea_required": true,
+    "state_pmp_reported": true,
+    "pmp_check_date": "2025-01-08",
+    "pmp_findings": "No concerning patterns identified",
+    "pain_management_agreement": true,
+    "total_controlled_content": {
+      "oxycodone_mg": 300,
+      "hydromorphone_mg": 30,
+      "ketamine_mg": 12300,
+      "diazepam_mg": 60
+    }
+  },
+
+  "daw_code": {
+    "code": 1,
+    "meaning": "Substitution Not Allowed by Prescriber - Specific compounding required per formulation",
+    "brand_medically_necessary": true
+  },
+
+  "pharmacy_info": {
+    "pharmacy_name": "Precision Compounding Pharmacy",
+    "pharmacy_address": "8945 North Hayden Road, Suite 200, Scottsdale, AZ 85258",
+    "pharmacy_phone": "(480) 555-4567",
+    "pharmacy_npi": "1234598765",
+    "pharmacy_license": "PHA-0012847",
+    "pharmacist_name": "Dr. Lisa Chen, PharmD, FIACP",
+    "pharmacy_type": "Compounding",
+    "rx_number": "CMP-2025-00147, CMP-2025-00148, CMP-2025-00149",
+    "date_received": "2025-01-08"
+  },
+
+  "compounding_documentation": {
+    "master_formulation_record": true,
+    "compounding_log_completed": true,
+    "quality_control_testing": true,
+    "potency_verification": "Within 90-110% of label claim",
+    "stability_data_reviewed": true,
+    "patient_counseling_scheduled": true
+  },
+
+  "insurance_info": {
+    "plan_name": "OptumRx Specialty Pharmacy Benefits",
+    "bin": "610494",
+    "pcn": "9999",
+    "group": "RX7847",
+    "member_id": "MSU847291034",
+    "total_copay": "$275.00",
+    "tier": "Specialty"
+  },
+
+  "clinical_info": {
+    "diagnosis": "Complex regional pain syndrome I, diabetic polyneuropathy, chronic pain syndrome, drug-induced polyneuropathy, low back pain",
+    "icd_codes": ["G90.59", "E11.42", "G89.4", "G62.0", "M54.5"],
+    "clinical_justification": "Complex, multi-mechanism chronic pain from CRPS, diabetic neuropathy, failed back surgery, and chemotherapy-induced neuropathy. Cannot tolerate oral NSAIDs or morphine-based opioids. Compounded topical provides multi-modal analgesia with reduced systemic exposure. Oral solution for breakthrough pain with proven tolerance (stable regimen 18 months). Rectal suppositories for severe episodes when nausea prevents oral administration.",
+    "weight_based_dosing": false,
+    "patient_weight": "68 kg"
+  },
+
+  "validation": {
+    "prescriber_signature_present": true,
+    "date_valid": true,
+    "quantity_reasonable": true,
+    "controlled_requirements_met": true,
+    "all_required_fields_present": true,
+    "dea_verified": true,
+    "pmp_checked": true,
+    "compound_compatibility_verified": true,
+    "prior_authorizations_approved": true
+  }
+}

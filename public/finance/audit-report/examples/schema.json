@@ -1,0 +1,431 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Audit Report Extractor",
+  "description": "Extract data from audit reports, auditor opinions, and assurance reports.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "audit_report",
+        "review_report",
+        "soc_report",
+        "compliance_audit"
+      ],
+      "description": "Document type"
+    },
+    "report_type": {
+      "type": "string",
+      "description": "Report type"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "auditor_info": {
+      "type": "object",
+      "properties": {
+        "firm_name": {
+          "type": "string",
+          "description": "Firm name"
+        },
+        "firm_location": {
+          "type": "string",
+          "description": "Firm location"
+        },
+        "pcaob_registered": {
+          "type": "boolean",
+          "description": "Pcaob registered"
+        },
+        "partner_name": {
+          "type": "string",
+          "description": "Partner name"
+        },
+        "auditor_id": {
+          "type": "string",
+          "description": "Auditor id"
+        },
+        "auditor_tenure_since": {
+          "type": "string",
+          "description": "Auditor tenure since"
+        },
+        "credentials": {
+          "type": "string",
+          "description": "Credentials"
+        }
+      },
+      "description": "Auditor info"
+    },
+    "client_info": {
+      "type": "object",
+      "properties": {
+        "company_name": {
+          "type": "string",
+          "description": "Company name"
+        },
+        "fiscal_year_end": {
+          "type": "string",
+          "description": "Fiscal year end"
+        },
+        "public_company": {
+          "type": "boolean",
+          "description": "Public company"
+        },
+        "sec_filer": {
+          "type": "boolean",
+          "description": "Sec filer"
+        },
+        "industry": {
+          "type": "string",
+          "description": "Industry"
+        }
+      },
+      "description": "Client info"
+    },
+    "audit_scope": {
+      "type": "object",
+      "properties": {
+        "statements_audited": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Statements audited"
+        },
+        "periods_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Periods covered"
+        },
+        "comparative_periods": {
+          "type": "boolean",
+          "description": "Comparative periods"
+        },
+        "standards_applied": {
+          "type": "string",
+          "description": "Standards applied"
+        }
+      },
+      "description": "Audit scope"
+    },
+    "opinion": {
+      "type": "object",
+      "properties": {
+        "opinion_type": {
+          "type": "string",
+          "enum": [
+            "Unqualified",
+            "Qualified",
+            "Adverse",
+            "Disclaimer"
+          ],
+          "description": "Opinion type"
+        },
+        "opinion_date": {
+          "type": "string",
+          "description": "Opinion date"
+        },
+        "opinion_text": {
+          "type": "string",
+          "description": "Opinion text"
+        },
+        "going_concern": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean",
+              "description": "Present"
+            },
+            "emphasis_of_matter": {
+              "type": "boolean",
+              "description": "Emphasis of matter"
+            },
+            "language": {
+              "type": "string",
+              "description": "Language"
+            }
+          },
+          "description": "Going concern"
+        }
+      },
+      "description": "Opinion"
+    },
+    "basis_for_opinion": {
+      "type": "object",
+      "properties": {
+        "audit_standards": {
+          "type": "string",
+          "description": "Audit standards"
+        },
+        "independence_statement": {
+          "type": "boolean",
+          "description": "Independence statement"
+        },
+        "ethical_requirements": {
+          "type": "string",
+          "description": "Ethical requirements"
+        },
+        "sufficient_evidence": {
+          "type": "boolean",
+          "description": "Sufficient evidence"
+        }
+      },
+      "description": "Basis for opinion"
+    },
+    "basis_for_qualified_opinion": {
+      "type": "object",
+      "properties": {
+        "qualification_reason": {
+          "type": "string",
+          "description": "Qualification reason"
+        },
+        "description": {
+          "type": "string",
+          "description": "Description"
+        },
+        "affected_accounts": {
+          "type": "string",
+          "description": "Affected accounts"
+        },
+        "applicable_standard": {
+          "type": "string",
+          "description": "Applicable standard"
+        },
+        "effects_determined": {
+          "type": "boolean",
+          "description": "Effects determined"
+        }
+      },
+      "description": "Basis for qualified opinion"
+    },
+    "going_concern_details": {
+      "type": "object",
+      "properties": {
+        "indicators": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Indicators"
+        },
+        "management_plans": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Management plans"
+        },
+        "dependency": {
+          "type": "string",
+          "description": "Dependency"
+        },
+        "note_reference": {
+          "type": "string",
+          "description": "Note reference"
+        }
+      },
+      "description": "Going concern details"
+    },
+    "critical_audit_matters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cam_title": {
+            "type": "string",
+            "description": "Cam title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "principal_considerations": {
+            "type": "string",
+            "description": "Principal considerations"
+          },
+          "audit_procedures": {
+            "type": "string",
+            "description": "Audit procedures"
+          },
+          "financial_statement_accounts": {
+            "type": "string",
+            "description": "Financial statement accounts"
+          }
+        }
+      },
+      "description": "Critical audit matters"
+    },
+    "key_audit_matters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "matter_title": {
+            "type": "string",
+            "description": "Matter title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "audit_response": {
+            "type": "string",
+            "description": "Audit response"
+          },
+          "related_disclosures": {
+            "type": "string",
+            "description": "Related disclosures"
+          }
+        }
+      },
+      "description": "Key audit matters"
+    },
+    "emphasis_of_matter": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "matter": {
+            "type": "string",
+            "description": "Matter"
+          },
+          "note_reference": {
+            "type": "string",
+            "description": "Note reference"
+          }
+        }
+      },
+      "description": "Emphasis of matter"
+    },
+    "internal_control_opinion": {
+      "type": "object",
+      "properties": {
+        "included": {
+          "type": "boolean",
+          "description": "Included"
+        },
+        "opinion_type": {
+          "type": "string",
+          "description": "Opinion type"
+        },
+        "opinion_date": {
+          "type": "string",
+          "description": "Opinion date"
+        },
+        "framework": {
+          "type": "string",
+          "description": "Framework"
+        },
+        "material_weakness": {
+          "type": "object",
+          "properties": {
+            "identified": {
+              "type": "boolean",
+              "description": "Identified"
+            }
+          },
+          "description": "Material weakness"
+        },
+        "significant_deficiencies": {
+          "type": "object",
+          "properties": {
+            "identified": {
+              "type": "boolean",
+              "description": "Identified"
+            }
+          },
+          "description": "Significant deficiencies"
+        }
+      },
+      "description": "Internal control opinion"
+    },
+    "management_responsibilities": {
+      "type": "object",
+      "properties": {
+        "fair_presentation": {
+          "type": "boolean",
+          "description": "Fair presentation"
+        },
+        "internal_control": {
+          "type": "boolean",
+          "description": "Internal control"
+        },
+        "going_concern_assessment": {
+          "type": "boolean",
+          "description": "Going concern assessment"
+        }
+      },
+      "description": "Management responsibilities"
+    },
+    "auditor_responsibilities": {
+      "type": "object",
+      "properties": {
+        "reasonable_assurance": {
+          "type": "boolean",
+          "description": "Reasonable assurance"
+        },
+        "material_misstatement": {
+          "type": "string",
+          "description": "Material misstatement"
+        },
+        "internal_control_understanding": {
+          "type": "boolean",
+          "description": "Internal control understanding"
+        }
+      },
+      "description": "Auditor responsibilities"
+    },
+    "signatures": {
+      "type": "object",
+      "properties": {
+        "firm_signature": {
+          "type": "boolean",
+          "description": "Firm signature"
+        },
+        "date": {
+          "type": "string",
+          "description": "Date"
+        }
+      },
+      "description": "Signatures"
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "opinion_clearly_stated": {
+          "type": "boolean",
+          "description": "Opinion clearly stated"
+        },
+        "periods_specified": {
+          "type": "boolean",
+          "description": "Periods specified"
+        },
+        "signatures_present": {
+          "type": "boolean",
+          "description": "Signatures present"
+        },
+        "standards_identified": {
+          "type": "boolean",
+          "description": "Standards identified"
+        },
+        "qualification_basis_explained": {
+          "type": "boolean",
+          "description": "Qualification basis explained"
+        },
+        "going_concern_adequately_disclosed": {
+          "type": "boolean",
+          "description": "Going concern adequately disclosed"
+        }
+      },
+      "description": "Validation"
+    }
+  },
+  "required": [
+    "document_type",
+    "report_date",
+    "opinion"
+  ]
+}

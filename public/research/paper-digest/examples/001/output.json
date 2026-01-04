@@ -1,0 +1,39 @@
+{
+  "title": "Neural Architecture Search for Efficient Vision Transformers",
+  "authors": [
+    "Elena Rodriguez",
+    "Michael Chen",
+    "Sarah Patel",
+    "James Williams"
+  ],
+  "publication_date": "2024-07-21",
+  "venue": "Proceedings of the 41st International Conference on Machine Learning (ICML 2024)",
+  "venue_type": "conference",
+  "doi": "10.1109/ICML.2024.00847",
+  "abstract": "Presents NAS-ViT, a neural architecture search framework for discovering efficient vision transformer architectures using differentiable search with hardware-aware constraints.",
+  "methodology": [
+    "Differentiable neural architecture search",
+    "Hardware-aware search constraints",
+    "Variable patch size mechanism",
+    "Attention head configuration optimization",
+    "Depth-width trade-off exploration"
+  ],
+  "results": "94.2% top-1 accuracy on ImageNet with 4.8 GFLOPs (2.3x efficiency improvement over DeiT-Base); 52.1 mAP on COCO object detection; 48.7 mIoU on ADE20K segmentation",
+  "impact": "Demonstrates that neural architecture search can significantly reduce computational requirements for vision transformers while maintaining high accuracy, with transferable benefits across multiple vision tasks",
+  "citation_count": 127,
+  "key_contributions": [
+    "Novel search space including variable patch sizes and attention configurations",
+    "Hardware-aware differentiable search algorithm",
+    "2.3x efficiency improvement over baseline ViT models",
+    "Demonstrated transferability to detection and segmentation tasks",
+    "Ablation studies identifying key efficiency mechanisms"
+  ],
+  "keywords": [
+    "Neural Architecture Search",
+    "Vision Transformers",
+    "Efficient Deep Learning",
+    "Computer Vision"
+  ],
+  "research_field": "Computer Vision / Machine Learning",
+  "document_type": "conference_paper"
+}

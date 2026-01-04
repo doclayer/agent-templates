@@ -1,0 +1,1 @@
+Example showing comprehensive RFP evaluation with technical requirement mapping, pricing constraints, and win probability assessment. Generates compliance matrix for proposal team collaboration.

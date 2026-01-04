@@ -1,0 +1,9 @@
+{
+  "invoice_number": "N/A",
+  "vendor": "TechCorp Inc.",
+  "invoice_date": "2025-01-15",
+  "due_date": "2025-02-14",
+  "po_number": "N/A",
+  "services": "Consulting - Project Alpha",
+  "total_amount": "USD 7,500.50"
+}

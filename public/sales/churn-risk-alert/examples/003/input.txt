@@ -1,0 +1,66 @@
+ACCOUNT HEALTH REPORT - CONFLICTING SIGNALS
+
+Report Generated: January 25, 2025
+Account: Quantum Dynamics Inc
+Account ID: ACC-99421
+Industry: Technology
+Segment: Enterprise
+ARR: $520,000
+
+=== CONTRADICTORY DATA ===
+
+USAGE METRICS (Positive Trend):
+- Active Users: 180 -> 245 (+36% QoQ) -- GROWING
+- API Calls: 1.2M -> 2.8M (+133% QoQ) -- GROWING
+- Feature Adoption: 8/15 -> 13/15 features -- EXPANDING
+- Storage: 2TB -> 4.5TB (+125%) -- EXPANDING
+- Login Frequency: Up 40% -- ENGAGED
+
+SENTIMENT METRICS (Negative Signals):
+- NPS Score: -42 (Detractor) -- CRITICAL
+- CSAT: 2.0/5.0 -- POOR
+- Support Tickets: 89 in Q4 (up from 12 in Q3) -- 642% increase
+- Escalations: 12 to Engineering -- HIGH
+- Executive Sponsor: "Frustrated with constant bugs"
+
+FINANCIAL STATUS (Mixed):
+- Payment Status: Current, no issues
+- Recently signed 2-year extension
+- Negotiated 15% discount at renewal
+- Requested quarterly billing (was annual)
+
+ENGAGEMENT (Contradictory):
+- CSM Meetings: Declined last 3 scheduled check-ins
+- But: Attended product advisory board
+- Executive Sponsor: Active on LinkedIn praising competitor
+- But: Internal champion submitted 5 feature requests this month
+
+COMPETITIVE INTEL:
+- VP Engineering posted job req for "Alternative platform evaluation"
+- But: CTO spoke positively at our user conference last month
+- Procurement requested security docs for competitor eval
+- But: Just expanded license count by 50 seats
+
+INTERNAL NOTES:
+CSM Note (Jan 10): "Account seems happy, just busy"
+Support Note (Jan 15): "Customer threatened to cancel during P1 ticket"
+Sales Note (Jan 20): "Just closed expansion deal, they love us"
+Engineering Note (Jan 22): "Customer escalated to CEO, very unhappy"
+
+=== ANOMALY ===
+
+Why is usage growing while satisfaction is plummeting?
+Possible explanations:
+1. Captive customer - product is embedded, can't easily leave despite frustration
+2. Different stakeholder groups (IT loves it, business users hate it)
+3. Usage growth driven by workarounds for bugs
+4. Data quality issue in one of the systems
+
+Health Score Algorithm Output:
+- Usage Component: 95/100 (Excellent)
+- Engagement Component: 35/100 (Poor)
+- Sentiment Component: 15/100 (Critical)
+- Financial Component: 85/100 (Good)
+- Composite Score: ERROR - conflicting signals exceed confidence threshold
+
+HUMAN REVIEW REQUIRED

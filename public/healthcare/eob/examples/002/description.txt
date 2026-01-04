@@ -1,0 +1,1 @@
+Example EOB showing claim denial scenario with multiple service denials, explanation of benefits limitations, and member appeal rights information.

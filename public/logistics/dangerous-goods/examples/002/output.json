@@ -1,0 +1,173 @@
+{
+  "document_type": "dangerous_goods_declaration",
+  "declaration_type": "sea",
+  "form_type": "IMO DG Form",
+  "document_date": "2024-12-03",
+
+  "shipper": {
+    "name": "Pacific Petrochemicals Pte Ltd",
+    "address": "25 Jurong Port Road, Singapore 619100",
+    "country": "Singapore",
+    "contact": "Jennifer Lim, DG Compliance Manager",
+    "phone": "+65 6265 HAZM (4296)",
+    "email": "dgcompliance@pacpetro.com.sg"
+  },
+
+  "consignee": {
+    "name": "Santos Quimica Industrial S.A.",
+    "address": "Avenida Industrial 4500, Santos, SP 11013-000",
+    "country": "Brazil"
+  },
+
+  "transport_info": {
+    "air_waybill": null,
+    "bill_of_lading": "SGBR-2024-78945",
+    "booking_reference": "CSLU-SIN-2024-4521",
+    "aircraft_type": null,
+    "vessel_name": "COSCO SHIPPING GEMINI",
+    "departure_airport_port": "Singapore (SGSIN)",
+    "destination_airport_port": "Santos, Brazil (BRSSZ)",
+    "cargo_only": null,
+    "passenger_cargo": null
+  },
+
+  "dangerous_goods": [
+    {
+      "item_number": "1",
+      "un_number": "UN1170",
+      "proper_shipping_name": "ETHANOL (ETHYL ALCOHOL)",
+      "technical_name": "Ethanol, denatured",
+      "class_division": "3",
+      "subsidiary_risks": [],
+      "packing_group": "II",
+      "quantity": "18,000 L",
+      "quantity_unit": "L",
+      "net_quantity_per_package": "18,000 L",
+      "number_of_packages": 1,
+      "package_type": "T11 Tank Container",
+      "packing_instruction": "T4",
+      "authorization": null,
+      "radioactive_info": {
+        "is_radioactive": false,
+        "radionuclide": null,
+        "activity": null,
+        "category": null,
+        "transport_index": null,
+        "criticality_index": null,
+        "physical_form": null,
+        "chemical_form": null
+      },
+      "limited_quantity": false,
+      "excepted_quantity": false,
+      "marine_pollutant": false,
+      "environmentally_hazardous": false,
+      "ems_number": "F-E, S-D",
+      "stowage_segregation": "Category B, SW1, SG35",
+      "labels_required": ["FLAMMABLE LIQUID"],
+      "marks_required": ["UN1170", "Proper Shipping Name"]
+    },
+    {
+      "item_number": "2",
+      "un_number": "UN1993",
+      "proper_shipping_name": "FLAMMABLE LIQUID, N.O.S.",
+      "technical_name": "Toluene 60%, Xylene 40%",
+      "class_division": "3",
+      "subsidiary_risks": [],
+      "packing_group": "II",
+      "quantity": "960 L",
+      "quantity_unit": "L",
+      "net_quantity_per_package": "20 L",
+      "number_of_packages": 48,
+      "package_type": "1A1",
+      "packing_instruction": null,
+      "authorization": null,
+      "radioactive_info": {
+        "is_radioactive": false,
+        "radionuclide": null,
+        "activity": null,
+        "category": null,
+        "transport_index": null,
+        "criticality_index": null,
+        "physical_form": null,
+        "chemical_form": null
+      },
+      "limited_quantity": false,
+      "excepted_quantity": false,
+      "marine_pollutant": true,
+      "environmentally_hazardous": true,
+      "ems_number": "F-E, S-E",
+      "stowage_segregation": "Category B, SW1, SG35",
+      "labels_required": ["FLAMMABLE LIQUID", "MARINE POLLUTANT"],
+      "marks_required": ["UN1993", "Marine Pollutant Mark", "Proper Shipping Name with Technical Name"]
+    }
+  ],
+
+  "package_details": {
+    "total_packages": 49,
+    "package_types": ["Tank Container", "Steel drums"],
+    "gross_weight": 16120,
+    "gross_weight_unit": "KG",
+    "net_weight": 15920,
+    "net_weight_unit": "KG"
+  },
+
+  "handling_info": {
+    "special_handling": [],
+    "temperature_control": false,
+    "temperature_range": null,
+    "orientation_required": false,
+    "cargo_aircraft_only": null,
+    "state_variations": [],
+    "overpack_used": false,
+    "all_packed_one_overpack": false
+  },
+
+  "emergency_info": {
+    "emergency_contact": "Pacific Petrochemicals Emergency Response Team",
+    "emergency_phone": "+65 6265 HAZM (4296)",
+    "erg_guide_number": "127, 128",
+    "first_aid": null,
+    "fire_fighting": "Use alcohol-resistant foam, dry chemical, CO2. Water spray to cool containers. Evacuate area if tank involved in fire.",
+    "spill_response": "Eliminate ignition sources. Stop leak if safe to do so. Contain spill with absorbent material. Prevent entry to drains/waterways."
+  },
+
+  "compliance_info": {
+    "iata_dgr_edition": null,
+    "imdg_code_amendment": "Amendment 41-22 (2024)",
+    "adr_version": "2023",
+    "dot_revision": "Current revision",
+    "training_required": null,
+    "competent_authority_approval": null
+  },
+
+  "certifications": {
+    "shipper_declaration": "I hereby declare that the contents of this consignment are fully and accurately described above by the proper shipping name and are classified, packaged, marked and labelled/placarded and are in all respects in proper condition for transport according to the applicable international and national government regulations.",
+    "signatory_name": "Jennifer Lim",
+    "signatory_title": "DG Compliance Manager",
+    "signature_date": "2024-12-03",
+    "signature_place": "Singapore",
+    "packed_according_to": "IMDG Code Amendment 41-22",
+    "shipper_certified": true
+  },
+
+  "aircraft_limitations": null,
+
+  "sea_specific": {
+    "imdg_class": "3",
+    "flashpoint": "13C (UN1170), 4C (UN1993)",
+    "ems_fire": "F-E",
+    "ems_spill": "S-D, S-E",
+    "stowage_category": "B",
+    "segregation_group": "SG35",
+    "container_packing_certificate": true
+  },
+
+  "validation": {
+    "un_numbers_valid": true,
+    "proper_shipping_names_correct": true,
+    "packing_groups_valid": true,
+    "quantities_within_limits": true,
+    "declaration_complete": true,
+    "certification_signed": true
+  }
+}

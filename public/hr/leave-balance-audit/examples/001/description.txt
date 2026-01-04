@@ -1,0 +1,1 @@
+Employee with over-accrued leave balance exceeding policy limits. Demonstrates multiple audit flags including carryover at risk of expiration and no recent leave usage. Tests detection of compliance issues and liability calculations.

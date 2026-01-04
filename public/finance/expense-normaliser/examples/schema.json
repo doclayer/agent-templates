@@ -1,0 +1,323 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Expense Normaliser",
+  "description": "Expense Normaliser: Categorise expense items and normalise currency / VAT.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date"
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor"
+    },
+    "vendor_address": {
+      "type": "string",
+      "description": "Vendor address"
+    },
+    "receipt_number": {
+      "type": "string",
+      "description": "Receipt number"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description"
+    },
+    "category": {
+      "type": "string",
+      "description": "Category"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string",
+            "description": "Item"
+          },
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          }
+        }
+      },
+      "description": "Line items"
+    },
+    "amount": {
+      "type": "string",
+      "description": "Amount"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Currency"
+    },
+    "tax_type": {
+      "type": "string",
+      "description": "Tax type"
+    },
+    "tax_rate": {
+      "type": "string",
+      "description": "Tax rate"
+    },
+    "vat": {
+      "type": "string",
+      "description": "Vat"
+    },
+    "total": {
+      "type": "string",
+      "description": "Total"
+    },
+    "payment_method": {
+      "type": "string",
+      "description": "Payment method"
+    },
+    "gl_code": {
+      "type": "string",
+      "description": "Gl code"
+    },
+    "cost_center": {
+      "type": "string",
+      "description": "Cost center"
+    },
+    "employee": {
+      "type": "string",
+      "description": "Employee"
+    },
+    "employee_id": {
+      "type": "string",
+      "description": "Employee id"
+    },
+    "department": {
+      "type": "string",
+      "description": "Department"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "trip_purpose": {
+      "type": "string",
+      "description": "Trip purpose"
+    },
+    "travel_dates": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date",
+          "description": "Start"
+        },
+        "end": {
+          "type": "string",
+          "format": "date",
+          "description": "End"
+        }
+      },
+      "description": "Travel dates"
+    },
+    "expenses": {
+      "type": "object",
+      "properties": {
+        "airfare": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string",
+              "description": "Description"
+            },
+            "reference": {
+              "type": "string",
+              "description": "Reference"
+            },
+            "amount": {
+              "type": "string",
+              "description": "Amount"
+            },
+            "currency": {
+              "type": "string",
+              "description": "Currency"
+            }
+          },
+          "description": "Airfare"
+        },
+        "lodging": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "vendor": {
+                "type": "string",
+                "description": "Vendor"
+              },
+              "nights": {
+                "type": "integer",
+                "description": "Nights"
+              },
+              "reference": {
+                "type": "string",
+                "description": "Reference"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              },
+              "amount_usd": {
+                "type": "string",
+                "description": "Amount usd"
+              }
+            }
+          },
+          "description": "Lodging"
+        },
+        "ground_transportation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              }
+            }
+          },
+          "description": "Ground transportation"
+        },
+        "meals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "attendees": {
+                "type": "string",
+                "description": "Attendees"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              },
+              "currency": {
+                "type": "string",
+                "description": "Currency"
+              },
+              "vat": {
+                "type": "string",
+                "description": "Vat"
+              }
+            }
+          },
+          "description": "Meals"
+        },
+        "other": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "description": "Description"
+              },
+              "amount": {
+                "type": "string",
+                "description": "Amount"
+              },
+              "vat": {
+                "type": "string",
+                "description": "Vat"
+              }
+            }
+          },
+          "description": "Other"
+        }
+      },
+      "description": "Expenses"
+    },
+    "flight_cost": {
+      "type": "string",
+      "description": "Flight cost"
+    },
+    "hotel_cost": {
+      "type": "string",
+      "description": "Hotel cost"
+    },
+    "meals_cost": {
+      "type": "string",
+      "description": "Meals cost"
+    },
+    "taxi_cost": {
+      "type": "string",
+      "description": "Taxi cost"
+    },
+    "currencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Currencies"
+    },
+    "exchange_rates": {
+      "type": "object",
+      "properties": {
+        "GBP_USD": {
+          "type": "number",
+          "description": "Gbp usd"
+        },
+        "EUR_USD": {
+          "type": "number",
+          "description": "Eur usd"
+        },
+        "as_of_date": {
+          "type": "string",
+          "format": "date",
+          "description": "As of date"
+        }
+      },
+      "description": "Exchange rates"
+    },
+    "totals_by_currency": {
+      "type": "object",
+      "properties": {
+        "USD": {
+          "type": "string",
+          "description": "Usd"
+        },
+        "GBP": {
+          "type": "string",
+          "description": "Gbp"
+        },
+        "EUR": {
+          "type": "string",
+          "description": "Eur"
+        }
+      },
+      "description": "Totals by currency"
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "Approved by"
+    },
+    "approval_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Approval date"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

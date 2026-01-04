@@ -1,0 +1,276 @@
+{
+  "document_type": "msa",
+  "document_title": "Master Services Agreement - Restated and Amended (Post-Acquisition Integration)",
+  "effective_date": "2026-01-01",
+  "agreement_number": null,
+  "agreement_status": "pending_signatures",
+  "supersedes": [
+    "Original MSA between Client Corp and AlphaTech Services (March 1, 2019)",
+    "Original MSA between Client Corp and BetaSolutions Inc. (July 15, 2020)",
+    "First Amendment to AlphaTech MSA (December 1, 2021)",
+    "Emergency COVID Amendment (April 1, 2020)"
+  ],
+
+  "parties": {
+    "service_provider": {
+      "name": "UnifiedTech Solutions, Inc.",
+      "type": "corporation",
+      "jurisdiction": null,
+      "address": null,
+      "defined_term": "Provider",
+      "predecessor_companies": ["AlphaTech Services", "BetaSolutions Inc."],
+      "merger_effective": "2025-10-01"
+    },
+    "client": {
+      "name": "Client Corp",
+      "type": "Fortune 500 company",
+      "jurisdiction": null,
+      "address": null,
+      "defined_term": "Client"
+    }
+  },
+
+  "services_overview": {
+    "general_description": "IT Infrastructure Management, Application Development, and Cybersecurity Services",
+    "service_categories": [
+      {"category": "A", "name": "IT Infrastructure Management", "source": "AlphaTech", "fte": 45},
+      {"category": "B", "name": "Application Development", "source": "BetaSolutions", "fte": 62},
+      {"category": "C", "name": "Cybersecurity Services", "source": "Combined - NEW", "fte": 18}
+    ],
+    "total_fte": 125,
+    "integration_deadline": "2026-03-31",
+    "integration_status": "Delayed from January 31, 2026 due to system compatibility issues",
+    "sow_required": null,
+    "sow_process": null
+  },
+
+  "term_termination": {
+    "initial_term": "5 years",
+    "initial_term_years": 5,
+    "term_start": "2026-01-01",
+    "term_end": "2030-12-31",
+    "harmonization_note": "From AlphaTech 3-year and BetaSolutions 5-year terms",
+    "auto_renewal": true,
+    "renewal_term": "2 years",
+    "renewal_notice_days": 180,
+    "termination_for_convenience": true,
+    "convenience_notice_days": 180,
+    "carve_out_right": "Client may carve out individual categories with 120 days' notice",
+    "termination_for_cause": {
+      "material_breach": true,
+      "cure_period_days": 30,
+      "bankruptcy": true,
+      "change_of_control": "Client option if Provider acquired by competitor"
+    },
+    "effect_of_termination": "12 months transition assistance at T&M rates",
+    "survival_provisions": null
+  },
+
+  "pricing_payment": {
+    "pricing_model": "Fixed annual fees plus hourly rates for additional work",
+    "annual_fees": {
+      "category_a": "$8,200,000",
+      "category_b": "$12,400,000",
+      "category_c": "$2,800,000",
+      "total": "$23,400,000"
+    },
+    "predecessor_comparison": {
+      "prior_alphatech_total": "$9,600,000",
+      "prior_betasolutions_total": "$14,400,000",
+      "combined_prior": "$24,000,000",
+      "net_savings": "$600,000 (2.5% reduction)"
+    },
+    "rates": {
+      "rate_card_attached": true,
+      "senior_consultant": "$225/hour (blended from $240 AlphaTech, $210 BetaSolutions)",
+      "consultant": "$175/hour",
+      "analyst": "$125/hour"
+    },
+    "price_protection": {
+      "years_1_2": "Rates frozen",
+      "years_3_5": "Maximum 3% annual increase",
+      "harmonization_note": "From AlphaTech CPI cap and BetaSolutions 2.5% cap"
+    },
+    "invoicing": null,
+    "payment": {
+      "payment_terms_days": null,
+      "late_payment_interest": null,
+      "disputed_invoice_process": "Mediation within 90 days of Effective Date"
+    }
+  },
+
+  "disputed_charges": {
+    "total_disputed": "$847,000",
+    "alphatech_matters": [
+      {"invoice": "AT-2024-0892", "amount": "$312,000", "issue": "Disputed scope"},
+      {"invoice": "AT-2024-1104", "amount": "$85,000", "issue": "Duplicate billing claimed"}
+    ],
+    "betasolutions_matters": [
+      {"invoice": "BS-2024-0456", "amount": "$275,000", "issue": "Change order dispute"},
+      {"invoice": "BS-2024-0789", "amount": "$175,000", "issue": "Quality deduction contested"}
+    ],
+    "undisputed_paid": "$19,800,000",
+    "resolution": "Mediation within 90 days"
+  },
+
+  "service_levels": {
+    "sla_included": true,
+    "sla_reference": "Exhibit A (harmonized version)",
+    "harmonized_terms": {
+      "uptime": "99.7% (from AlphaTech 99.9%, BetaSolutions 99.5%)",
+      "p1_response": "20 minutes (from AlphaTech 15 min, BetaSolutions 30 min)",
+      "credits_cap": "15% max (from AlphaTech 10%, BetaSolutions 25%)"
+    },
+    "negotiation_note": "Client requested 99.9% - declined due to cost; compromised at 99.7%"
+  },
+
+  "personnel": {
+    "key_personnel": {
+      "identified": true,
+      "positions": [
+        {"role": "Engagement Director", "name": "TO BE NAMED", "status": "Selection underway"},
+        {"role": "Category A Lead", "name": "James Morrison", "source": "AlphaTech"},
+        {"role": "Category B Lead", "name": "Sarah Chen", "source": "BetaSolutions"},
+        {"role": "Category C Lead", "name": "VACANT", "status": "Hiring in progress"}
+      ]
+    },
+    "transition_commitments": {
+      "retention_period": "12 months minimum",
+      "reduction_notice": "60 days after retention period",
+      "key_personnel_approval": "Client approval required"
+    },
+    "background_checks": {
+      "required": true,
+      "policy": "Client's Global Security Policy (Exhibit B)",
+      "status": "12 BetaSolutions personnel pending - deadline February 28, 2026"
+    }
+  },
+
+  "intellectual_property": {
+    "predecessor_conflict": {
+      "alphatech_position": "All deliverables work-for-hire owned by Client",
+      "betasolutions_position": "Provider retains reusable components and tools"
+    },
+    "harmonized_term": "Client owns custom deliverables; Provider retains pre-existing tools with perpetual license to Client",
+    "disputed_deliverables": [
+      {"item": "ClientConnect platform", "dispute": "AlphaTech claims reusable; Client claims custom"},
+      {"item": "DataSync module", "dispute": "BetaSolutions claims tool; Client claims specification-driven"},
+      {"item": "Integration Framework", "dispute": "Both predecessors contributed; ownership unclear"}
+    ],
+    "resolution": "Independent IP counsel within 60 days; pending resolution, Client has irrevocable license",
+    "source_code_escrow": "Iron Mountain - to be established within 90 days (PENDING)"
+  },
+
+  "confidentiality": {
+    "mutual": true,
+    "definition": null,
+    "obligations": null,
+    "term_years": "5 years (harmonized from 3-year AlphaTech, 7-year BetaSolutions)",
+    "return_destruction": null
+  },
+
+  "indemnification": {
+    "provider_indemnifies": {
+      "ip_infringement": true,
+      "third_party_claims": false,
+      "negligence": true,
+      "breach": false,
+      "personal_injury": false,
+      "data_breaches": true,
+      "employment_claims": true
+    },
+    "client_indemnifies": {
+      "content_claims": false,
+      "third_party_claims": false,
+      "negligence": false,
+      "objected_instructions": true,
+      "client_materials": true
+    },
+    "predecessor_claims": "Governed by applicable predecessor agreement terms (Exhibit D)"
+  },
+
+  "limitation_of_liability": {
+    "cap": {
+      "amount": "24 months of fees",
+      "calculation": "Fees paid or payable",
+      "harmonization": "From AlphaTech 12 months, BetaSolutions 36 months"
+    },
+    "exclusions_from_cap": [
+      "Breaches of confidentiality",
+      "IP indemnification",
+      "Gross negligence or willful misconduct",
+      "Data protection breaches (subject to cyber insurance)"
+    ],
+    "consequential_damages": {
+      "excluded": true,
+      "exceptions": ["Confidentiality breaches", "Data protection breaches"]
+    }
+  },
+
+  "insurance": {
+    "required": true,
+    "types": [
+      {"type": "General Liability", "minimum_coverage": "$5,000,000"},
+      {"type": "E&O/Professional Liability", "minimum_coverage": "$10,000,000"},
+      {"type": "Cyber Liability", "minimum_coverage": "$25,000,000", "status": "Current $15M; additional being procured by Feb 1, 2026"},
+      {"type": "Workers' Compensation", "minimum_coverage": "Statutory"}
+    ]
+  },
+
+  "data_protection": {
+    "data_processing_terms": true,
+    "dpa_reference": "Exhibit C (DRAFT - under review)",
+    "predecessor_data": "Held by Provider as successor; inventory in progress Q1 2026",
+    "subprocessors": {
+      "list_reference": "Exhibit E (PENDING UPDATES)",
+      "issue": "3 BetaSolutions sub-processors not approved - transition plan required"
+    }
+  },
+
+  "audit_rights": {
+    "financial_audit": true,
+    "security_audit": true,
+    "compliance_audit": true,
+    "frequency": "Annual",
+    "notice_days": 30,
+    "soc2": {
+      "required": true,
+      "status": "Post-merger audit in progress - expected March 2026; 2024 predecessor reports available"
+    }
+  },
+
+  "governance": {
+    "joint_steering_committee": "Quarterly with executive participation",
+    "operational_meetings": "Monthly for each service category",
+    "integration_oversight": "Weekly until transition complete"
+  },
+
+  "governing_law": {
+    "jurisdiction": "New York (harmonized from California AlphaTech, Texas BetaSolutions)",
+    "dispute_resolution": "Negotiation 30 days, Mediation 60 days, AAA Arbitration"
+  },
+
+  "pending_claims": [
+    {"source": "AlphaTech", "matter": "2023 implementation warranty claim", "exposure": "$450,000"},
+    {"source": "BetaSolutions", "matter": "Q3 2024 SLA credit dispute", "claimed": "$125,000"}
+  ],
+
+  "signatures": {
+    "provider_signed": false,
+    "provider_signatory": "TBD - New CEO starts January 15, 2026",
+    "client_signed": false,
+    "client_signatory": "Pending CFO approval",
+    "date_signed": null
+  },
+
+  "validation": {
+    "parties_identified": true,
+    "services_defined": true,
+    "pricing_clear": true,
+    "term_specified": true,
+    "liability_addressed": true,
+    "ip_ownership_clear": false,
+    "active_disputes": true,
+    "document_status": "Pending signatures; multiple integration and dispute items outstanding"
+  }
+}

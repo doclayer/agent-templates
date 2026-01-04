@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QBR Slide Generator",
+  "description": "QBR Slide Generator: Generate QBR summary slides from usage & support tickets.",
+  "type": "object",
+  "properties": {
+    "customer": {
+      "type": "string",
+      "description": "Customer"
+    },
+    "period": {
+      "type": "string",
+      "description": "Period"
+    },
+    "csm": {
+      "type": "string",
+      "description": "Csm"
+    },
+    "active_users": {
+      "type": "string",
+      "description": "Active users"
+    },
+    "usage_growth": {
+      "type": "string",
+      "description": "Usage growth"
+    },
+    "feature_adoption": {
+      "type": "string",
+      "description": "Feature adoption"
+    },
+    "support_tickets": {
+      "type": "string",
+      "description": "Support tickets"
+    },
+    "resolution_time": {
+      "type": "string",
+      "description": "Resolution time"
+    },
+    "csat_score": {
+      "type": "string",
+      "description": "Csat score"
+    },
+    "roi_achieved": {
+      "type": "string",
+      "description": "Roi achieved"
+    },
+    "renewal_date": {
+      "type": "string",
+      "description": "Renewal date"
+    },
+    "current_arr": {
+      "type": "string",
+      "description": "Current arr"
+    },
+    "expansion_opportunity": {
+      "type": "string",
+      "description": "Expansion opportunity"
+    },
+    "health_status": {
+      "type": "string",
+      "description": "Health status"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "dau": {
+      "type": "string",
+      "description": "Dau"
+    },
+    "top_feature": {
+      "type": "string",
+      "description": "Top feature"
+    },
+    "pain_points": {
+      "type": "string",
+      "description": "Pain points"
+    },
+    "success_metrics": {
+      "type": "string",
+      "description": "Success metrics"
+    },
+    "next_quarter_goals": {
+      "type": "string",
+      "description": "Next quarter goals"
+    }
+  },
+  "required": [
+    "customer",
+    "document_type"
+  ]
+}

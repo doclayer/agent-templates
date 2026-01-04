@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Social Posts",
+  "description": "Social Posts: Generate 5 LinkedIn post variations from article.",
+  "type": "object",
+  "properties": {
+    "article_title": {
+      "type": "string",
+      "description": "Title of the source article"
+    },
+    "article_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL of the source article"
+    },
+    "article_summary": {
+      "type": "string",
+      "description": "Brief summary of the article content"
+    },
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "integer",
+            "description": "Post number in the sequence"
+          },
+          "text": {
+            "type": "string",
+            "description": "Full text content of the post"
+          },
+          "type": {
+            "type": "string",
+            "description": "Post type (hook_stats, thought_leadership, listicle, case_study, question)"
+          },
+          "hashtags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Hashtags to include with the post"
+          },
+          "character_count": {
+            "type": "integer",
+            "description": "Character count of the post text"
+          },
+          "estimated_engagement": {
+            "type": "string",
+            "description": "Estimated engagement level (high, medium, low)"
+          }
+        }
+      },
+      "description": "Array of generated social media posts"
+    },
+    "key_stats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key statistics extracted from the article"
+    },
+    "target_audience": {
+      "type": "string",
+      "description": "Target audience for the posts"
+    },
+    "best_posting_times": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommended times to post for maximum engagement"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the posts were generated"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of document (social_post_variations)"
+    },
+    "post_1": {
+      "type": "string",
+      "description": "Legacy: Text of post 1"
+    },
+    "post_1_type": {
+      "type": "string",
+      "description": "Legacy: Type of post 1"
+    },
+    "post_2": {
+      "type": "string",
+      "description": "Legacy: Text of post 2"
+    },
+    "post_2_type": {
+      "type": "string",
+      "description": "Legacy: Type of post 2"
+    },
+    "post_3": {
+      "type": "string",
+      "description": "Legacy: Text of post 3"
+    },
+    "post_3_type": {
+      "type": "string",
+      "description": "Legacy: Type of post 3"
+    },
+    "post_4": {
+      "type": "string",
+      "description": "Legacy: Text of post 4"
+    },
+    "post_4_type": {
+      "type": "string",
+      "description": "Legacy: Type of post 4"
+    },
+    "post_5": {
+      "type": "string",
+      "description": "Legacy: Text of post 5"
+    },
+    "post_5_type": {
+      "type": "string",
+      "description": "Legacy: Type of post 5"
+    }
+  },
+  "required": [
+    "document_type"
+  ]
+}

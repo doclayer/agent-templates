@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Clause Extractor",
+  "description": "Extract and categorize clauses from legal documents for version comparison and analysis.",
+  "type": "object",
+  "properties": {
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clause_type": {
+            "type": "string",
+            "description": "Clause type"
+          },
+          "clause_text": {
+            "type": "string",
+            "description": "Clause text"
+          },
+          "obligations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Obligations"
+          },
+          "rights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Rights"
+          },
+          "survival_period": {
+            "type": "string",
+            "description": "Survival period"
+          },
+          "applies_to": {
+            "type": "string",
+            "description": "Applies to"
+          },
+          "risk_level": {
+            "type": "string",
+            "description": "Risk level"
+          },
+          "notable_terms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Notable terms"
+          },
+          "indemnifying_party": {
+            "type": "string",
+            "description": "Indemnifying party"
+          },
+          "indemnified_party": {
+            "type": "string",
+            "description": "Indemnified party"
+          },
+          "triggers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Triggers"
+          },
+          "covered_costs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Covered costs"
+          },
+          "excluded_damages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Excluded damages"
+          },
+          "liability_cap": {
+            "type": "string",
+            "description": "Liability cap"
+          },
+          "exceptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Exceptions"
+          },
+          "termination_type": {
+            "type": "string",
+            "description": "Termination type"
+          },
+          "notice_period": {
+            "type": "string",
+            "description": "Notice period"
+          },
+          "termination_rights": {
+            "type": "string",
+            "description": "Termination rights"
+          },
+          "post_termination_obligations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Post termination obligations"
+          },
+          "general_rule": {
+            "type": "string",
+            "description": "General rule"
+          },
+          "change_of_control_trigger": {
+            "type": "boolean",
+            "description": "Change of control trigger"
+          }
+        },
+        "required": [
+          "clause_text",
+          "clause_type",
+          "risk_level"
+        ]
+      },
+      "description": "Clauses"
+    }
+  },
+  "required": [
+    "clauses"
+  ]
+}

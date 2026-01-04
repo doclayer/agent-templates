@@ -1,0 +1,130 @@
+================================================================================
+                            PAYSTUB / EARNINGS STATEMENT
+================================================================================
+
+EMPLOYER INFORMATION:
+Springfield General Hospital
+1000 Health Center Blvd
+Springfield, IL 62703
+Phone: (217) 555-9000
+Federal EIN: XX-XXX7890
+
+EMPLOYEE INFORMATION:
+Sarah Elizabeth Thompson
+Employee ID: SGH-78901
+SSN: XXX-XX-7834
+Address: 1234 Maple Avenue, Apt 5B
+         Springfield, IL 62701
+Department: Emergency Services
+
+================================================================================
+PAY PERIOD INFORMATION
+================================================================================
+
+Pay Period: September 8, 2024 - September 21, 2024
+Pay Date: September 27, 2024
+Pay Frequency: Bi-Weekly (26 pay periods/year)
+
+================================================================================
+CURRENT PERIOD EARNINGS
+================================================================================
+
+Description              Hours       Rate          Current         YTD
+----------------------   ------      ------        -----------     -----------
+Regular                  80.00       $33.65        $2,692.00       $52,494.00
+Overtime (1.5x)          12.00       $50.48        $605.76         $8,472.64
+Shift Differential       40.00       $4.00         $160.00         $2,880.00
+  (Evening Premium)
+On-Call Pay              8.00        $8.00         $64.00          $1,024.00
+Holiday Pay              0.00        $67.30        $0.00           $673.00
+------------------------------------------------------------------------------
+GROSS PAY                                          $3,521.76       $65,543.64
+
+================================================================================
+CURRENT PERIOD DEDUCTIONS
+================================================================================
+
+Description                          Current         YTD
+--------------------------------     -----------     -----------
+PRE-TAX DEDUCTIONS:
+  403(b) Contribution (5%)           $176.09         $3,277.18
+  Health Insurance (Family)          $312.50         $6,093.75
+  Dental Insurance                   $28.00          $546.00
+  Vision Insurance                   $8.50           $165.75
+  FSA - Healthcare                   $50.00          $975.00
+--------------------------------     -----------     -----------
+Total Pre-Tax Deductions             $575.09         $11,057.68
+
+TAXES:
+  Federal Income Tax                 $412.34         $8,154.22
+  State Income Tax (IL)              $136.12         $2,690.79
+  Social Security (OASDI)            $218.35         $4,063.71
+  Medicare                           $51.07          $950.38
+--------------------------------     -----------     -----------
+Total Taxes                          $817.88         $15,859.10
+
+POST-TAX DEDUCTIONS:
+  Union Dues (SEIU)                  $45.00          $877.50
+  Short-Term Disability              $22.00          $429.00
+  Life Insurance (Voluntary)         $18.00          $351.00
+--------------------------------     -----------     -----------
+Total Post-Tax Deductions            $85.00          $1,657.50
+
+================================================================================
+PAY SUMMARY
+================================================================================
+
+                                     Current         YTD
+--------------------------------     -----------     -----------
+GROSS PAY                            $3,521.76       $65,543.64
+TOTAL DEDUCTIONS                     $1,477.97       $28,574.28
+NET PAY                              $2,043.79       $36,969.36
+
+================================================================================
+LEAVE BALANCES
+================================================================================
+
+Type                     Available     Used YTD      Accrued YTD
+----------------------   -----------   -----------   -----------
+PTO (Hours)              96.00         64.00         160.00
+Extended Illness (Hours) 120.00        0.00          120.00
+
+================================================================================
+EMPLOYER CONTRIBUTIONS (Not Included in Gross Pay)
+================================================================================
+
+Description                          Current         YTD
+--------------------------------     -----------     -----------
+403(b) Employer Match (4%)           $140.87         $2,621.75
+Health Insurance (Employer)          $625.00         $12,187.50
+Life Insurance (Basic)               $8.50           $165.75
+Tuition Reimbursement                $0.00           $2,500.00
+
+================================================================================
+DIRECT DEPOSIT INFORMATION
+================================================================================
+
+Bank 1: First National Bank
+Account: Checking XXXX7891
+Amount: $1,543.79
+
+Bank 2: Sunrise Credit Union
+Account: Savings XXXX2345
+Amount: $500.00
+
+================================================================================
+ADDITIONAL INFORMATION
+================================================================================
+
+- Hourly Rate: $33.65/hour
+- Standard Hours: 80 hours/bi-weekly (2,080 annual)
+- Shift: 7pm - 7am (Night Shift)
+- Certification: RN, BLS, ACLS, PALS
+- Hire Date: August 1, 2015
+
+This pay period includes:
+- 12.0 hours of approved overtime
+- 40.0 hours of evening differential
+- 8.0 hours of on-call coverage
+
+================================================================================

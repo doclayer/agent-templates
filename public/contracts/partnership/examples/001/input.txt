@@ -1,0 +1,245 @@
+LIMITED LIABILITY COMPANY OPERATING AGREEMENT
+
+OF
+
+EVERGREEN REAL ESTATE VENTURES LLC
+
+A Delaware Limited Liability Company
+
+Effective Date: January 1, 2025
+
+This Limited Liability Company Operating Agreement ("Agreement") is entered into by and among the Members listed on Schedule A attached hereto, effective as of January 1, 2025.
+
+ARTICLE I - ORGANIZATION
+
+1.1 Formation. Evergreen Real Estate Ventures LLC (the "Company") was formed as a Delaware limited liability company on December 15, 2024 by filing a Certificate of Formation with the Delaware Secretary of State.
+
+1.2 Name. The name of the Company is "Evergreen Real Estate Ventures LLC."
+
+1.3 Entity Type. The Company is a manager-managed limited liability company.
+
+1.4 Principal Office. The principal office of the Company is located at 300 Investment Boulevard, Suite 500, Denver, CO 80202.
+
+1.5 Purpose. The Company is formed for the purpose of:
+(a) Acquiring, developing, managing, and disposing of commercial real estate properties;
+(b) Any other lawful business activities.
+
+1.6 Term. The Company shall continue until dissolved in accordance with this Agreement or Delaware law.
+
+ARTICLE II - MEMBERS AND CAPITAL
+
+2.1 Members. The Members of the Company and their respective ownership interests are:
+
+Name                              Type              Ownership %   Capital Contribution   Voting %
+---------------------------------------------------------------------------------------------------
+Pinnacle Capital Partners LP      Managing Member      45%         $4,500,000            45%
+Mountain View Investments Inc.    Member               30%         $3,000,000            30%
+Heritage Family Trust             Member               15%         $1,500,000            15%
+David Chen                        Member               10%         $1,000,000            10%
+---------------------------------------------------------------------------------------------------
+TOTAL                                                 100%        $10,000,000           100%
+
+2.2 Initial Capital. Each Member has contributed the initial capital set forth in Section 2.1. Total initial capital is Ten Million Dollars ($10,000,000).
+
+2.3 Additional Capital Contributions.
+
+(a) Capital Calls. The Manager may issue capital calls for additional contributions upon 30 days' written notice. Each Member shall contribute its pro rata share based on Ownership Percentage.
+
+(b) Failure to Contribute. If a Member fails to contribute when due ("Defaulting Member"):
+    - The non-defaulting Members may contribute the shortfall pro rata
+    - The Defaulting Member's Ownership Percentage shall be diluted by 1.5x the unpaid amount relative to the aggregate contributions
+    - The Defaulting Member shall lose voting rights until the default is cured
+    - Interest shall accrue on unpaid amounts at 12% per annum
+
+(c) Voluntary Contributions. No Member may make voluntary additional contributions without Manager consent.
+
+2.4 Capital Accounts. The Company shall maintain a separate Capital Account for each Member in accordance with Treasury Regulation Section 1.704-1(b)(2)(iv).
+
+2.5 Interest on Capital. No interest shall be paid on Capital Contributions except as expressly provided herein.
+
+ARTICLE III - GOVERNANCE
+
+3.1 Management Structure. The Company shall be MANAGER-MANAGED. Pinnacle Capital Partners LP shall serve as the initial Manager.
+
+3.2 Managing Member Authority. The Manager shall have full authority to manage the business and affairs of the Company, including:
+(a) Day-to-day operations
+(b) Hiring and managing personnel
+(c) Executing contracts up to $500,000
+(d) Managing properties and tenants
+(e) Maintaining books and records
+(f) Making tax elections
+
+3.3 Major Decisions. The following decisions require approval by Members holding at least 66.67% of the Ownership Interests (a "Supermajority"):
+(a) Acquisition or disposition of real property exceeding $1,000,000
+(b) Incurrence of debt exceeding $500,000
+(c) Capital expenditures exceeding $250,000 per project
+(d) Admission of new Members
+(e) Amendment of this Agreement
+(f) Merger, consolidation, or sale of substantially all assets
+(g) Dissolution of the Company
+(h) Removal or replacement of the Manager
+(i) Any related party transactions
+(j) Material change in the Company's business purpose
+
+3.4 Ordinary Matters. Ordinary business decisions not listed in Section 3.3 may be made by the Manager or by a Majority vote (more than 50% of Ownership Interests).
+
+3.5 Voting. Each Member shall have voting rights proportionate to its Ownership Percentage. Voting may be conducted at meetings or by written consent.
+
+3.6 Meetings.
+
+(a) Annual Meeting. The Company shall hold an annual meeting of Members within 90 days of fiscal year end.
+
+(b) Special Meetings. Special meetings may be called by the Manager or by Members holding at least 25% of Ownership Interests upon 10 days' notice.
+
+(c) Quorum. Members holding at least 60% of Ownership Interests shall constitute a quorum.
+
+3.7 Deadlock Resolution. In the event of a deadlock on any Major Decision:
+(a) The Members shall negotiate in good faith for 30 days;
+(b) If unresolved, the matter shall be submitted to mediation;
+(c) If mediation fails, any Member may initiate the buyout provisions of Article VIII.
+
+ARTICLE IV - ALLOCATIONS AND DISTRIBUTIONS
+
+4.1 Allocation of Profits and Losses. Profits and Losses shall be allocated to the Members in proportion to their Ownership Percentages, subject to the requirements of Section 704(b) of the Internal Revenue Code.
+
+4.2 Distributions.
+
+(a) Timing. Distributions of Available Cash shall be made quarterly, within 45 days after each calendar quarter end, subject to reasonable reserves for operations and contingencies as determined by the Manager.
+
+(b) Priority (Waterfall). Distributions shall be made in the following order:
+
+    First: To all Members in proportion to their Ownership Percentages until each Member has received cumulative distributions equal to its Capital Contributions (return of capital);
+
+    Second: To all Members in proportion to their Ownership Percentages until each Member has received a cumulative 8% annual preferred return on unreturned capital contributions;
+
+    Third: 80% to Members in proportion to their Ownership Percentages and 20% to the Manager as a promoted interest (carried interest);
+
+    Thereafter: In accordance with Ownership Percentages.
+
+(c) Tax Distributions. The Company shall make tax distributions sufficient to enable Members to pay their tax liabilities arising from Company income, calculated at the highest marginal rate.
+
+4.3 Draws. The Manager may receive a monthly management fee of 1.5% of gross revenues as compensation for management services, which shall be treated as a guaranteed payment.
+
+ARTICLE V - TRANSFER RESTRICTIONS
+
+5.1 General Prohibition. No Member may Transfer all or any portion of its Membership Interest without compliance with this Article V.
+
+5.2 Right of First Refusal.
+
+(a) Before any Transfer to a non-Member, the transferring Member ("Transferor") shall first offer the Interest to the other Members pro rata based on their Ownership Percentages.
+
+(b) Non-transferring Members shall have 30 days to elect to purchase all (but not less than all) of the offered Interest at the proposed transfer price.
+
+5.3 Tag-Along Rights.
+
+(a) If a Member proposes to Transfer 50% or more of its Interest to a third party, the other Members shall have the right to participate in such sale on the same terms, pro rata based on their Ownership Percentages.
+
+(b) Notice of tag-along rights must be given within 15 days of receiving Transfer notice.
+
+5.4 Drag-Along Rights.
+
+(a) If Members holding at least 75% of Ownership Interests approve a sale of 100% of the Company or its assets, such Members may require all other Members to participate in the sale on the same terms.
+
+(b) Drag-along notice must be provided at least 30 days prior to closing.
+
+5.5 Permitted Transfers. Notwithstanding the foregoing, a Member may Transfer to:
+(a) An Affiliate of the Member
+(b) A trust for estate planning purposes
+(c) A successor entity in a reorganization
+provided that the transferee agrees to be bound by this Agreement.
+
+ARTICLE VI - WITHDRAWAL AND EXIT
+
+6.1 Voluntary Withdrawal. A Member may withdraw from the Company upon 180 days' prior written notice, subject to the buyout provisions of Section 6.3.
+
+6.2 Expulsion. A Member may be expelled by vote of Members holding 75% of the other Members' Ownership Interests (excluding the subject Member) if the Member:
+(a) Commits a material breach of this Agreement that remains uncured for 60 days;
+(b) Becomes bankrupt or insolvent;
+(c) Is convicted of a felony;
+(d) Engages in fraud, willful misconduct, or gross negligence.
+
+6.3 Buyout.
+
+(a) Trigger Events. Upon death, disability, retirement (after age 65), voluntary withdrawal, or expulsion, the Company or remaining Members shall have the right (but not obligation) to purchase the departing Member's Interest.
+
+(b) Valuation Method. Fair Market Value shall be determined by:
+    - Mutual agreement of the parties; or
+    - If no agreement within 30 days, appraisal by a qualified appraiser selected by the Manager; or
+    - If disputed, each party selects an appraiser and the two appraisers select a third; the average of the three appraisals shall be binding.
+
+(c) Payment Terms. The buyout price shall be paid:
+    - 20% at closing (within 90 days of triggering event)
+    - 80% in equal quarterly installments over 3 years
+    - Interest at the Prime Rate on unpaid balance
+
+6.4 Non-Compete on Exit. Upon withdrawal or expulsion, a departing Member (and any individual controlling such Member) shall not compete with the Company in commercial real estate investment within a 100-mile radius of any Company property for a period of 2 years.
+
+ARTICLE VII - DISSOLUTION
+
+7.1 Dissolution Events. The Company shall be dissolved upon:
+(a) Vote of Members holding at least 75% of Ownership Interests;
+(b) Sale of all Company assets;
+(c) Entry of a judicial decree of dissolution;
+(d) Any event requiring dissolution under Delaware law.
+
+7.2 Winding Up. Upon dissolution, the Manager shall wind up the Company's affairs and liquidate its assets.
+
+7.3 Liquidation Priority. Proceeds from liquidation shall be distributed in the following order:
+(a) Payment of creditors (other than Members);
+(b) Payment of amounts owed to Members as creditors;
+(c) Setting aside reserves for contingent liabilities;
+(d) Distribution to Members in accordance with their positive Capital Account balances.
+
+ARTICLE VIII - FIDUCIARY DUTIES
+
+8.1 Duty of Loyalty. Each Member and the Manager shall owe a duty of loyalty to the Company, including:
+(a) Not competing with the Company without disclosure and consent;
+(b) Not usurping Company opportunities;
+(c) Not engaging in self-dealing transactions without approval.
+
+8.2 Duty of Care. Members and the Manager shall discharge their duties with the care that a person in a similar position would reasonably exercise under similar circumstances.
+
+8.3 Competing Activities. Subject to Section 6.4, Members (other than the Manager) may engage in other investments and businesses, including real estate investments, provided they do not usurp specific Company opportunities.
+
+ARTICLE IX - DISPUTE RESOLUTION
+
+9.1 Mediation. Any dispute arising under this Agreement shall first be submitted to mediation under JAMS rules in Denver, Colorado.
+
+9.2 Arbitration. If mediation does not resolve the dispute within 60 days, the dispute shall be resolved by binding arbitration under JAMS rules in Denver, Colorado.
+
+9.3 Governing Law. This Agreement shall be governed by the laws of the State of Delaware.
+
+ARTICLE X - SIGNATURES
+
+IN WITNESS WHEREOF, the undersigned Members have executed this Agreement as of the Effective Date.
+
+PINNACLE CAPITAL PARTNERS LP
+By: Pinnacle Capital GP LLC, its General Partner
+
+By: _________________________________
+Name: Richard Sterling
+Title: Managing Partner
+Date: January 1, 2025
+
+MOUNTAIN VIEW INVESTMENTS INC.
+
+By: _________________________________
+Name: Jennifer Liu
+Title: President
+Date: January 1, 2025
+
+HERITAGE FAMILY TRUST
+By: First National Bank, Trustee
+
+By: _________________________________
+Name: Thomas Wright
+Title: Trust Officer
+Date: January 1, 2025
+
+_________________________________
+David Chen, Individually
+Date: January 1, 2025
+
+SCHEDULE A - MEMBER INFORMATION
+
+[Detailed contact information and capital contribution records for each Member]

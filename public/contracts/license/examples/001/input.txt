@@ -1,0 +1,278 @@
+SOFTWARE LICENSE AGREEMENT
+
+Agreement No.: SLA-2025-0147
+
+This Software License Agreement ("Agreement") is entered into as of February 1, 2025 ("Effective Date"), by and between:
+
+LICENSOR:
+CLOUDSTREAM TECHNOLOGIES INC., a Delaware corporation ("Licensor" or "CloudStream")
+Principal Address: 5000 Innovation Drive, Suite 200, Redwood City, CA 94063
+Contact: licensing@cloudstream.com
+
+LICENSEE:
+MERIDIAN HEALTHCARE SYSTEMS LLC, a Maryland limited liability company ("Licensee" or "Meridian")
+Principal Address: 8500 Medical Center Drive, Baltimore, MD 21201
+Contact: procurement@meridianhealth.com
+
+RECITALS
+
+WHEREAS, Licensor has developed and owns certain proprietary software known as CloudStream Analytics Platform; and
+
+WHEREAS, Licensee desires to obtain a license to use such software for its healthcare data analytics operations;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agree as follows:
+
+ARTICLE 1 - DEFINITIONS
+
+1.1 "Documentation" means user manuals, technical specifications, and other materials provided by Licensor describing the Software.
+
+1.2 "Licensed Software" means the CloudStream Analytics Platform, Version 8.5, including all modules, components, and updates provided during the Maintenance Term.
+
+1.3 "Permitted Users" means Licensee's employees and authorized contractors who have agreed to confidentiality obligations.
+
+ARTICLE 2 - LICENSED PROPERTY
+
+2.1 Software Description. The Licensed Software consists of:
+
+(a) CloudStream Analytics Platform v8.5
+    - Core analytics engine
+    - Data integration module
+    - Predictive modeling suite
+    - Real-time dashboard system
+    - Report generation tools
+
+(b) Associated Documentation
+    - Administrator Guide (v8.5)
+    - User Manual (v8.5)
+    - API Reference Documentation
+    - Implementation Guide
+
+2.2 Copyrights. The Licensed Software includes the following registered copyrights:
+    - CloudStream Analytics Platform, Registration No. TX-8-547-892, Type: Software
+    - CloudStream User Interface, Registration No. VA-2-189-456, Type: Software
+
+2.3 Trademarks. Licensee acknowledges Licensor's ownership of:
+    - "CloudStream" (Reg. No. 5,847,293) - Class 9 (Software), Class 42 (SaaS)
+    - "CloudStream Analytics" (Reg. No. 5,963,147) - Class 9, Class 42
+
+2.4 Trade Secrets. The Licensed Software incorporates proprietary algorithms and methodologies constituting trade secrets of Licensor, including the predictive analytics engine and data optimization processes.
+
+ARTICLE 3 - LICENSE GRANT
+
+3.1 Grant. Subject to the terms of this Agreement and payment of all fees, Licensor grants Licensee a non-exclusive license to:
+
+(a) Install and use the Licensed Software on Licensee's internal servers;
+(b) Permit up to five hundred (500) Permitted Users to access the Licensed Software;
+(c) Make backup copies for disaster recovery purposes;
+(d) Create derivative reports and analyses using the Licensed Software output.
+
+3.2 License Type. This license is NON-EXCLUSIVE.
+
+3.3 Scope. The license is limited to:
+    - Internal business operations of Licensee
+    - Healthcare data analytics and business intelligence
+    - Patient outcome analysis and operational reporting
+
+3.4 Territory. The license is valid for use within the United States and Canada only.
+
+3.5 Field of Use. The Licensed Software may only be used for healthcare industry applications, including hospital operations, clinical research, and healthcare administration.
+
+3.6 Rights Reserved. Licensor expressly reserves all rights not granted herein, including:
+    - Right to license to other parties
+    - Right to modify and create derivative works
+    - Right to use Licensed Software for any purpose
+    - All intellectual property rights
+
+3.7 Sublicense Rights. Licensee may NOT sublicense the Licensed Software to third parties. Affiliated entities may use the Software only upon written consent of Licensor and payment of additional fees.
+
+ARTICLE 4 - TERM AND TERMINATION
+
+4.1 Initial Term. This Agreement shall have an initial term of three (3) years, commencing on February 1, 2025 and ending on January 31, 2028.
+
+4.2 Renewal. Upon expiration of the Initial Term, this Agreement shall automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+4.3 Termination for Convenience. Licensee may terminate this Agreement for convenience upon ninety (90) days' prior written notice. Licensor may not terminate for convenience during the Initial Term.
+
+4.4 Termination for Cause.
+
+(a) Either party may terminate this Agreement immediately upon written notice if the other party:
+    - Files for bankruptcy or becomes insolvent
+    - Commits a material breach that remains uncured for thirty (30) days after written notice
+
+(b) Licensor may terminate immediately if Licensee:
+    - Violates the license scope or restrictions
+    - Attempts to reverse engineer the Licensed Software
+    - Fails to pay fees within sixty (60) days of due date
+
+4.5 Effect of Termination.
+
+(a) Upon termination, all license rights shall immediately cease;
+(b) Licensee shall have thirty (30) days to export its data and cease all use;
+(c) Licensee shall certify in writing the destruction of all copies of the Licensed Software;
+(d) The following provisions shall survive termination: Articles 6 (Confidentiality), 8 (Indemnification), 9 (Limitation of Liability), 11 (Governing Law), and payment obligations for services rendered.
+
+ARTICLE 5 - FEES AND PAYMENT
+
+5.1 Fee Structure. Licensee shall pay fees as follows:
+
+(a) Upfront License Fee: $750,000 (due upon execution)
+(b) Annual Maintenance Fee: $150,000 per year (due on each anniversary)
+(c) Per-User Fee: For users exceeding 500, $500 per additional user per year
+
+5.2 Milestone Payments. If Licensee elects to implement optional modules:
+    - Advanced AI Module: $100,000 upon deployment
+    - Enterprise Reporting: $75,000 upon deployment
+
+5.3 Payment Terms. All invoices are due Net 30 days from invoice date. Payments shall be made in US Dollars.
+
+5.4 Late Payment Interest. Overdue amounts shall accrue interest at 1.5% per month or the maximum rate permitted by law, whichever is less.
+
+5.5 Taxes. All fees are exclusive of taxes. Licensee shall pay all applicable sales, use, and value-added taxes.
+
+ARTICLE 6 - CONFIDENTIALITY
+
+6.1 Mutual Obligation. Each party agrees to maintain the confidentiality of the other party's Confidential Information.
+
+6.2 Definition. "Confidential Information" includes non-public technical, business, or financial information disclosed by either party. The Licensed Software source code, algorithms, and documentation are Licensor's Confidential Information.
+
+6.3 Obligations. The receiving party shall:
+    - Use Confidential Information only for purposes of this Agreement
+    - Limit disclosure to personnel with a need to know
+    - Protect Confidential Information with reasonable safeguards
+
+6.4 Duration. Confidentiality obligations shall survive termination for five (5) years, except trade secrets which shall be protected indefinitely.
+
+ARTICLE 7 - REPRESENTATIONS AND WARRANTIES
+
+7.1 Licensor Warranties. Licensor represents and warrants that:
+
+(a) It has full authority and rights to grant the license herein;
+(b) The Licensed Software does not knowingly infringe any third-party intellectual property rights;
+(c) The Licensed Software will perform materially in accordance with the Documentation for twelve (12) months following delivery;
+(d) Licensor will provide commercially reasonable support and maintenance services.
+
+7.2 Licensee Warranties. Licensee represents and warrants that:
+
+(a) It has authority to enter into this Agreement;
+(b) It will use the Licensed Software only as permitted herein;
+(c) It will comply with all applicable laws, including HIPAA requirements.
+
+7.3 DISCLAIMER. EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, LICENSOR MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+ARTICLE 8 - INDEMNIFICATION
+
+8.1 Licensor Indemnification. Licensor shall indemnify and defend Licensee against third-party claims that the Licensed Software infringes any patent, copyright, or trade secret, provided that:
+    - Licensee promptly notifies Licensor of the claim
+    - Licensor has sole control of the defense and settlement
+    - Licensee cooperates with the defense
+
+Licensor's total liability for IP indemnification shall not exceed Two Million Dollars ($2,000,000).
+
+8.2 Licensee Indemnification. Licensee shall indemnify and defend Licensor against third-party claims arising from:
+    - Licensee's misuse of the Licensed Software
+    - Licensee's violation of applicable laws
+    - Claims related to Licensee's data or content
+
+8.3 Indemnification Procedure. The indemnified party shall provide prompt written notice of any claim and cooperate reasonably with the indemnifying party's defense.
+
+ARTICLE 9 - LIMITATION OF LIABILITY
+
+9.1 Liability Cap. EXCEPT FOR EXCLUDED CLAIMS, NEITHER PARTY'S TOTAL LIABILITY SHALL EXCEED THE FEES PAID OR PAYABLE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+9.2 Consequential Damages. NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFITS, LOST DATA, OR BUSINESS INTERRUPTION, EVEN IF ADVISED OF THE POSSIBILITY.
+
+9.3 Exclusions from Cap. The limitations in this Article shall not apply to:
+    - Breaches of confidentiality
+    - IP indemnification obligations
+    - Gross negligence or willful misconduct
+    - Licensee's payment obligations
+
+ARTICLE 10 - RESTRICTIONS
+
+10.1 Use Restrictions. Licensee shall NOT:
+    - Use the Software for service bureau or time-sharing purposes
+    - License, sell, or transfer the Software to third parties
+    - Use the Software outside the permitted Territory or Field of Use
+    - Process data for entities other than Licensee and its affiliates
+
+10.2 Reverse Engineering. Licensee shall NOT reverse engineer, decompile, or disassemble the Licensed Software, except as expressly permitted by applicable law.
+
+10.3 Modification. Licensee shall NOT modify the Licensed Software without prior written consent from Licensor.
+
+10.4 Export Controls. Licensee shall comply with all applicable export control laws and shall not export the Licensed Software to prohibited countries or persons.
+
+ARTICLE 11 - SUPPORT AND MAINTENANCE
+
+11.1 Support Included. Annual Maintenance Fee includes:
+    - Technical support during business hours (8 AM - 6 PM ET, Monday-Friday)
+    - Bug fixes and patches
+    - Minor updates (version 8.x)
+
+11.2 Updates. Minor updates and patches are included. Major upgrades (version 9.0 and beyond) may require additional fees.
+
+11.3 Support Levels.
+    - Critical issues: 4-hour response, 24-hour resolution target
+    - High priority: 8-hour response, 3-business-day resolution target
+    - Standard: 24-hour response, 5-business-day resolution target
+
+11.4 Separate Agreement. Enhanced support options (24/7 support, dedicated support engineer) are available under a separate Support Agreement.
+
+ARTICLE 12 - INTELLECTUAL PROPERTY
+
+12.1 Ownership. Licensor retains all right, title, and interest in the Licensed Software, including all intellectual property rights.
+
+12.2 Improvements. Any improvements, modifications, or derivative works of the Licensed Software created by either party shall be owned exclusively by Licensor.
+
+12.3 Feedback. Licensee may provide suggestions or feedback regarding the Licensed Software. Licensor shall own all rights in such feedback and may use it without restriction or compensation.
+
+12.4 Patent Prosecution. Licensor shall be responsible for maintaining and prosecuting its patents at its sole expense.
+
+12.5 Enforcement. Licensor shall have the sole right to enforce its intellectual property rights. If Licensee becomes aware of infringement, it shall notify Licensor promptly.
+
+ARTICLE 13 - REPORTING AND AUDIT
+
+13.1 Usage Reports. Licensee shall maintain accurate records of Licensed Software usage, including user counts.
+
+13.2 Audit Rights. Upon thirty (30) days' written notice, Licensor may audit Licensee's use of the Licensed Software no more than once per calendar year. Audits shall be conducted during normal business hours.
+
+13.3 Audit Costs. If an audit reveals underpayment exceeding 5% of fees owed, Licensee shall pay Licensor's reasonable audit costs plus the underpayment with interest.
+
+13.4 Records Retention. Licensee shall retain usage records for three (3) years following termination.
+
+ARTICLE 14 - GOVERNING LAW AND DISPUTES
+
+14.1 Governing Law. This Agreement shall be governed by the laws of the State of Delaware, without regard to conflicts of law principles.
+
+14.2 Venue. Any litigation shall be brought exclusively in the state or federal courts located in Wilmington, Delaware.
+
+14.3 Arbitration. At either party's election, disputes may be resolved by binding arbitration under JAMS rules in Wilmington, Delaware.
+
+ARTICLE 15 - GENERAL PROVISIONS
+
+15.1 Assignment. Neither party may assign this Agreement without prior written consent, except to an affiliate or in connection with a merger or sale of substantially all assets.
+
+15.2 Entire Agreement. This Agreement constitutes the entire agreement and supersedes all prior agreements.
+
+15.3 Amendment. This Agreement may be amended only by written instrument signed by both parties.
+
+15.4 Severability. If any provision is unenforceable, the remaining provisions shall remain in effect.
+
+15.5 Notices. All notices shall be in writing and sent to the addresses above via email, overnight courier, or certified mail.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+LICENSOR:
+CLOUDSTREAM TECHNOLOGIES INC.
+
+By: _________________________________
+Name: Rachel Wong
+Title: Chief Revenue Officer
+Date: February 1, 2025
+
+LICENSEE:
+MERIDIAN HEALTHCARE SYSTEMS LLC
+
+By: _________________________________
+Name: Dr. James Patterson
+Title: Chief Information Officer
+Date: February 1, 2025

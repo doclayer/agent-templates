@@ -1,0 +1,155 @@
+{
+  "document_type": "de_umsatzsteuer",
+  "form_type": "UStVA_Berichtigung",
+  "is_correction": true,
+  "original_submission_date": "2024-10-10",
+  "correction_reason": "Vorsteuerberichtigung nach Paragraph 15a UStG - Anderung der Nutzungsverhaltnisse",
+  "period": {
+    "year": "2024",
+    "period_type": "monthly",
+    "period_number": "9",
+    "start_date": "2024-09-01",
+    "end_date": "2024-09-30"
+  },
+  "business": {
+    "name": "Schmidt & Partner Steuerberatungsgesellschaft mbH",
+    "legal_form": "GmbH",
+    "is_organtrager": true,
+    "address": {
+      "street": "Konigsallee 92",
+      "plz": "40212",
+      "city": "Dusseldorf",
+      "country": "Deutschland"
+    },
+    "steuernummer": "103/5891/2345",
+    "ust_id": "DE812345678",
+    "finanzamt": "Dusseldorf-Nord"
+  },
+  "organschaft": {
+    "is_organschaft": true,
+    "organtrager": "Schmidt & Partner Steuerberatungsgesellschaft mbH",
+    "organgesellschaften": [
+      {
+        "name": "Schmidt Wirtschaftsprufung GmbH",
+        "ust_id": "DE812345679"
+      },
+      {
+        "name": "Schmidt Consulting GmbH",
+        "ust_id": "DE812345680"
+      },
+      {
+        "name": "Schmidt Digital Services GmbH",
+        "ust_id": "DE812345681"
+      }
+    ],
+    "joint_liability": true
+  },
+  "umsatzsteuer_voranmeldung": {
+    "kz_81_steuerpflichtige_umsaetze_19": "425000.00",
+    "kz_86_steuerpflichtige_umsaetze_7": "35000.00",
+    "kz_35_steuerpflichtige_umsaetze_andere": "0.00",
+    "kz_41_innergemeinschaftliche_lieferungen": "85000.00",
+    "kz_44_innergemeinschaftlicher_dreiecksgeschaeft": "45000.00",
+    "kz_49_nicht_steuerbare_ausfuhrlieferungen": "28000.00",
+    "kz_46_leistungsempfaenger_18b": "52000.00",
+    "kz_47_leistungsempfaenger_19": "35000.00",
+    "kz_73_leistungsempfaenger_7": "0.00",
+    "kz_89_innergemeinschaftliche_erwerbe_19": "22000.00",
+    "kz_93_innergemeinschaftliche_erwerbe_7": "3500.00",
+    "kz_66_vorsteuer_abziehbar": "28500.00",
+    "kz_64_vorsteuer_berichtigung": "-12450.00",
+    "kz_61_vorsteuer_einfuhr": "3200.00",
+    "kz_62_vorsteuer_innergemeinschaftlich": "4425.00",
+    "kz_63_vorsteuer_13b": "6650.00",
+    "kz_83_verbleibende_umsatzsteuer": "63950.00"
+  },
+  "calculated_tax": {
+    "output_tax_19": "80750.00",
+    "output_tax_7": "2450.00",
+    "output_tax_13b_19": "6650.00",
+    "output_tax_13b_7": "0.00",
+    "output_tax_erwerbe_19": "4180.00",
+    "output_tax_erwerbe_7": "245.00",
+    "total_output_tax": "94275.00",
+    "input_tax_invoices": "28500.00",
+    "input_tax_correction_15a": "-12450.00",
+    "input_tax_import": "3200.00",
+    "input_tax_erwerbe": "4425.00",
+    "input_tax_13b": "6650.00",
+    "total_input_tax": "30325.00",
+    "net_vat_payable": "63950.00"
+  },
+  "vorsteuerberichtigung_15a": {
+    "asset_type": "Gebaude",
+    "acquisition_year": 2020,
+    "original_vorsteuer": "185000.00",
+    "berichtigungszeitraum_years": 10,
+    "remaining_years": 6,
+    "original_usage_taxable_percent": 100,
+    "new_usage_taxable_percent": 60,
+    "change_percent": 40,
+    "annual_correction": "7400.00",
+    "correction_details": {
+      "current_month": "616.67",
+      "remaining_months_2024": "1850.00",
+      "future_years": "37000.00",
+      "total_immediate_correction": "12450.00"
+    },
+    "reason": "Teilweise Nutzung fur steuerfreie Vermietung (Paragraph 4 Nr. 12a UStG)"
+  },
+  "reverse_charge": {
+    "kz_46_leistungsempfaenger_steuerschuldner": "52000.00",
+    "kz_47_leistungsempfaenger_19": "35000.00",
+    "kz_73_leistungsempfaenger_7": "0.00",
+    "description": "Bauleistungen von polnischem Subunternehmer"
+  },
+  "triangular_transactions": {
+    "kz_44_amount": "45000.00",
+    "role": "Ersterwerber",
+    "flow": "DE -> NL -> FR"
+  },
+  "intra_community_supplies": {
+    "total": "85000.00",
+    "countries": ["FR", "NL", "AT"]
+  },
+  "exports": {
+    "total": "28000.00",
+    "countries": ["CH", "GB"]
+  },
+  "correction_summary": {
+    "original_vorauszahlung": "54700.00",
+    "corrected_vorauszahlung": "63950.00",
+    "additional_payment_required": "9250.00"
+  },
+  "special_cases": {
+    "kleinunternehmer": false,
+    "kleinunternehmer_reference": "",
+    "ist_versteuerung": true,
+    "ist_versteuerung_reference": "Paragraph 20 UStG",
+    "dauerfristverlaengerung": true,
+    "dauerfristverlaengerung_1_11": "6500.00",
+    "zusammenfassende_meldung_required": true,
+    "zm_reference": "ZM-2024-09-812345678"
+  },
+  "interest_penalties": {
+    "applicable": true,
+    "rate_per_month": "0.5%",
+    "reference": "Paragraph 233a AO",
+    "accrual_start_date": "2024-12-15"
+  },
+  "elster_info": {
+    "transfer_ticket_original": "2024-1010-DUS-45678",
+    "transfer_ticket_correction": "2024-1215-DUS-78901",
+    "submission_timestamp": "2024-12-15",
+    "telenummer": "85412369741"
+  },
+  "validation": {
+    "ust_id_format_valid": true,
+    "steuernummer_format_valid": true,
+    "calculations_correct": true,
+    "all_required_fields_present": true,
+    "organschaft_properly_declared": true,
+    "15a_correction_documented": true,
+    "zm_required_and_referenced": true
+  }
+}

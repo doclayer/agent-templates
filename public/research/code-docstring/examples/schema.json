@@ -1,0 +1,200 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Code Docstring Generator Output Schema",
+  "description": "Schema for Python code documentation extraction output",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Function, method, or class name"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "python_function",
+        "python_method",
+        "python_class",
+        "python_module",
+        "python_decorator"
+      ],
+      "description": "Type of Python construct being documented"
+    },
+    "purpose": {
+      "type": "string",
+      "description": "One-line summary of functionality"
+    },
+    "description": {
+      "type": "string",
+      "description": "Extended explanation for complex constructs"
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Parameter name"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type hint (Python 3.10+ style)"
+          },
+          "default": {
+            "type": "string",
+            "description": "Default value if any"
+          },
+          "description": {
+            "type": "string",
+            "description": "Parameter description"
+          },
+          "required": {
+            "type": "boolean",
+            "description": "Whether parameter is required"
+          }
+        },
+        "required": [
+          "name",
+          "type"
+        ]
+      },
+      "description": "Function/method parameters"
+    },
+    "return_type": {
+      "type": "string",
+      "description": "Return type annotation (Python 3.10+ style)"
+    },
+    "return_description": {
+      "type": "string",
+      "description": "Description of return value"
+    },
+    "raises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "exception": {
+            "type": "string",
+            "description": "Exception class name"
+          },
+          "condition": {
+            "type": "string",
+            "description": "When the exception is raised"
+          }
+        },
+        "required": [
+          "exception"
+        ]
+      },
+      "description": "Exceptions that may be raised"
+    },
+    "decorators": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Decorators applied to the function/class"
+    },
+    "is_async": {
+      "type": "boolean",
+      "description": "Whether this is an async function/method"
+    },
+    "is_generator": {
+      "type": "boolean",
+      "description": "Whether this function yields values"
+    },
+    "complexity": {
+      "type": "object",
+      "properties": {
+        "time": {
+          "type": "string",
+          "description": "Time complexity in Big-O notation"
+        },
+        "space": {
+          "type": "string",
+          "description": "Space complexity in Big-O notation"
+        }
+      },
+      "description": "Algorithmic complexity analysis"
+    },
+    "side_effects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Side effects or state mutations"
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Example code snippet"
+          },
+          "description": {
+            "type": "string",
+            "description": "What the example demonstrates"
+          }
+        },
+        "required": [
+          "code"
+        ]
+      },
+      "description": "Usage examples"
+    },
+    "class_attributes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name"
+          },
+          "type": {
+            "type": "string",
+            "description": "Type"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "description": "Class-level attributes (for classes)"
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Method names (for classes)"
+    },
+    "parent_class": {
+      "type": "string",
+      "description": "Parent class if inheriting"
+    },
+    "docstring_style": {
+      "type": "string",
+      "enum": [
+        "google",
+        "numpy",
+        "sphinx",
+        "epytext",
+        "none"
+      ],
+      "description": "Detected or recommended docstring style"
+    }
+  },
+  "required": [
+    "name",
+    "document_type",
+    "purpose"
+  ],
+  "additionalProperties": false
+}

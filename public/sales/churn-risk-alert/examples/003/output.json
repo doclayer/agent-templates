@@ -1,0 +1,155 @@
+{
+  "account_name": "Quantum Dynamics Inc",
+  "account_id": "ACC-99421",
+  "segment": "Enterprise",
+  "revenue_at_risk": "$520,000.00",
+  "contract_status": "Recently renewed (2-year extension)",
+  "risk_level": "INDETERMINATE",
+  "risk_level_reason": "Conflicting signals between usage metrics and sentiment indicators prevent reliable risk classification",
+  "usage_metrics": {
+    "trend": "strongly_positive",
+    "active_users": {
+      "current": 245,
+      "previous": 180,
+      "change_percentage": "+36.0%"
+    },
+    "api_calls": {
+      "current": "2.8M/month",
+      "previous": "1.2M/month",
+      "change_percentage": "+133.0%"
+    },
+    "feature_adoption": "13/15 features",
+    "storage_growth": "+125%",
+    "interpretation": "Strong usage growth - typically indicates healthy account"
+  },
+  "sentiment_metrics": {
+    "trend": "strongly_negative",
+    "nps_score": -42,
+    "nps_category": "Detractor (Strong)",
+    "csat_score": 2.0,
+    "support_tickets_current_quarter": 89,
+    "support_tickets_previous_quarter": 12,
+    "ticket_increase": "+642%",
+    "escalations": 12,
+    "interpretation": "Critical dissatisfaction - typically indicates imminent churn"
+  },
+  "signal_conflict": {
+    "detected": true,
+    "severity": "high",
+    "conflict_type": "usage_sentiment_divergence",
+    "possible_explanations": [
+      {
+        "hypothesis": "Captive customer with high switching costs",
+        "indicators": ["Deep integration", "Growing usage despite frustration"],
+        "risk_implication": "Medium-term churn risk once alternative evaluated"
+      },
+      {
+        "hypothesis": "Stakeholder fragmentation",
+        "indicators": ["IT/dev users happy", "Business users or execs frustrated"],
+        "risk_implication": "Executive override could force migration"
+      },
+      {
+        "hypothesis": "Workaround-driven usage",
+        "indicators": ["High ticket volume", "Usage up to compensate for bugs"],
+        "risk_implication": "Usage growth masks underlying product issues"
+      },
+      {
+        "hypothesis": "Data quality issue",
+        "indicators": ["Internal notes contradict each other"],
+        "risk_implication": "Need to verify data accuracy before action"
+      }
+    ]
+  },
+  "engagement_contradictions": [
+    {
+      "positive_signal": "Attended product advisory board",
+      "negative_signal": "Declined last 3 CSM check-ins"
+    },
+    {
+      "positive_signal": "Internal champion submitted 5 feature requests",
+      "negative_signal": "Executive sponsor praising competitor on LinkedIn"
+    },
+    {
+      "positive_signal": "Just expanded license count by 50 seats",
+      "negative_signal": "VP Engineering posted job req for alternative platform evaluation"
+    },
+    {
+      "positive_signal": "CTO spoke positively at user conference",
+      "negative_signal": "Customer threatened to cancel during P1 ticket"
+    }
+  ],
+  "internal_note_conflicts": [
+    {
+      "date": "2025-01-10",
+      "source": "CSM",
+      "assessment": "positive",
+      "note": "Account seems happy, just busy"
+    },
+    {
+      "date": "2025-01-15",
+      "source": "Support",
+      "assessment": "critical",
+      "note": "Customer threatened to cancel during P1 ticket"
+    },
+    {
+      "date": "2025-01-20",
+      "source": "Sales",
+      "assessment": "positive",
+      "note": "Just closed expansion deal, they love us"
+    },
+    {
+      "date": "2025-01-22",
+      "source": "Engineering",
+      "assessment": "critical",
+      "note": "Customer escalated to CEO, very unhappy"
+    }
+  ],
+  "health_score_components": {
+    "usage": 95,
+    "engagement": 35,
+    "sentiment": 15,
+    "financial": 85,
+    "composite": null,
+    "composite_reason": "Conflicting signals exceed algorithm confidence threshold"
+  },
+  "recommended_actions": [
+    {
+      "action": "Schedule urgent executive alignment call with VP Engineering and CTO",
+      "priority": "critical",
+      "rationale": "Need to understand true sentiment at executive level"
+    },
+    {
+      "action": "Conduct stakeholder mapping to identify which groups are satisfied vs. frustrated",
+      "priority": "high",
+      "rationale": "Resolve contradictory signals from different user segments"
+    },
+    {
+      "action": "Deep-dive on support ticket root causes - are bugs driving usage workarounds?",
+      "priority": "high",
+      "rationale": "Validate workaround hypothesis"
+    },
+    {
+      "action": "Align internal teams (CSM, Support, Sales, Engineering) on account status",
+      "priority": "high",
+      "rationale": "Resolve conflicting internal assessments"
+    },
+    {
+      "action": "Monitor competitor evaluation closely - get ahead of procurement process",
+      "priority": "high",
+      "rationale": "Job posting and security doc request are concerning signals"
+    },
+    {
+      "action": "Assign executive sponsor from our side for high-touch engagement",
+      "priority": "medium",
+      "rationale": "Match customer executive involvement level"
+    }
+  ],
+  "automation_override": {
+    "required": true,
+    "reason": "Automated risk scoring cannot reliably classify this account",
+    "escalate_to": "VP Customer Success"
+  },
+  "document_type": "churn_risk_alert",
+  "alert_generated_at": "2025-01-25T09:00:00Z",
+  "extraction_notes": "This account exhibits unusual signal divergence requiring human judgment. Standard churn models may not apply."
+}

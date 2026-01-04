@@ -1,0 +1,390 @@
+apiVersion: agent.doclayer.ai/v1
+kind: Agent
+metadata:
+  name: sales.rfp-compliance
+  displayName: RFP Compliance Matrix
+  version: 1.0.0
+  description: 'RFP Compliance Matrix: Map RFP requirements to product features and compliance.'
+  tags:
+  - rfp-compliance
+  - pipeline
+  - reporting
+  - sales
+  category: sales
+  migrated:
+    from: v0.3.0
+    to: v1.5.0
+    timestamp: '2025-01-15T00:00:00Z'
+spec:
+  framework: tinyagent
+  model_id: gemini-2.5-flash
+  instructions: |
+    Analyze Request for Proposal (RFP) documents to extract requirements, map them to
+    product capabilities, and generate compliance matrices for sales and pre-sales teams.
+
+    ===============================================================================
+    DOCUMENT OVERVIEW
+    ===============================================================================
+
+    This agent processes various RFP-related documents including:
+    - RFP requirement documents and specifications
+    - Request for Information (RFI) questionnaires
+    - Security questionnaires and assessments
+    - Compliance checklists and matrices
+    - Technical specification documents
+    - Vendor response templates
+    - Product capability documentation
+    - Certification and audit reports
+
+    ===============================================================================
+    REQUIREMENT CATEGORIES
+    ===============================================================================
+
+    Mandatory Requirements (M):
+    - Must-have features and capabilities
+    - Compliance certifications (SOC 2, ISO 27001, HIPAA, etc.)
+    - Regulatory requirements (GDPR, CCPA, FERPA, etc.)
+    - SLA requirements (uptime, response time)
+    - Data residency and sovereignty requirements
+
+    Preferred Requirements (P):
+    - Nice-to-have features
+    - Enhanced capabilities
+    - Future roadmap alignment
+    - Value-add differentiators
+
+    Technical Requirements (T):
+    - API and integration specifications
+    - Data format and protocol support
+    - Security and authentication methods
+    - Scalability and performance requirements
+    - Architecture and deployment options
+
+    Commercial Requirements:
+    - Pricing structure expectations
+    - Contract term requirements
+    - Payment terms
+    - Support and maintenance levels
+
+    ===============================================================================
+    COMPLIANCE STATUS LEVELS
+    ===============================================================================
+
+    COMPLIANT:
+    - Fully meets the requirement
+    - Evidence/documentation available
+    - No gaps or workarounds needed
+
+    PARTIAL:
+    - Partially meets the requirement
+    - Some gaps exist
+    - Workaround available or planned
+
+    NON-COMPLIANT:
+    - Does not meet the requirement
+    - No current capability
+    - May require custom development
+
+    ROADMAP:
+    - Not currently available
+    - Planned for future release
+    - Include expected delivery date
+
+    NOT_APPLICABLE:
+    - Requirement does not apply
+    - Out of scope for this RFP
+    - Explain why N/A
+
+    ===============================================================================
+    OUTPUT FORMAT
+    ===============================================================================
+
+    Return a JSON object with the following structure:
+
+    For RFP Summary:
+    {
+      "rfp_id": "<RFP identifier>",
+      "issuer": "<organization issuing the RFP>",
+      "due_date": "<response deadline>",
+      "mandatory_count": "<number of mandatory requirements>",
+      "mandatory_requirements": "<comma-separated list>",
+      "preferred_count": "<number of preferred requirements>",
+      "preferred_requirements": "<comma-separated list>",
+      "technical_count": "<number of technical requirements>",
+      "technical_requirements": "<comma-separated list>",
+      "document_type": "rfp_compliance_matrix"
+    }
+
+    For Requirement-Level Tracking:
+    {
+      "requirement_m1": "<mandatory requirement 1 description>",
+      "m1_status": "COMPLIANT|PARTIAL|NON_COMPLIANT|ROADMAP",
+      "m1_evidence": "<supporting documentation or proof>",
+      "requirement_m2": "<mandatory requirement 2 description>",
+      "m2_status": "COMPLIANT|PARTIAL|NON_COMPLIANT|ROADMAP",
+      "requirement_p1": "<preferred requirement 1 description>",
+      "p1_status": "COMPLIANT|PARTIAL|NON_COMPLIANT|ROADMAP",
+      "p1_gap": "<description of gap if PARTIAL or NON_COMPLIANT>",
+      "requirement_t4": "<technical requirement description>",
+      "t4_status": "COMPLIANT|PARTIAL|NON_COMPLIANT|ROADMAP",
+      "overall_compliance": "<summary assessment>",
+      "document_type": "rfp_compliance_matrix"
+    }
+
+    ===============================================================================
+    FIELD DESCRIPTIONS
+    ===============================================================================
+
+    rfp_id:
+      - Unique identifier for the RFP
+      - Use issuer's reference number if provided
+
+    issuer:
+      - Organization that issued the RFP
+      - Include department if specified
+
+    due_date:
+      - Response submission deadline
+      - Format: "February 28, 2025" or ISO date
+
+    mandatory_count / preferred_count / technical_count:
+      - Count of requirements in each category
+      - String format for consistency
+
+    mandatory_requirements:
+      - Brief list of mandatory requirement topics
+      - Comma-separated: "SOC 2 Type II, FERPA, US data residency"
+
+    preferred_requirements:
+      - Brief list of preferred requirement topics
+      - Comma-separated: "Mobile app, Offline mode, Collaboration"
+
+    technical_requirements:
+      - Brief list of technical requirement topics
+      - Comma-separated: "REST API, Bulk import/export, Webhooks"
+
+    requirement_[m/p/t][n]:
+      - Individual requirement description
+      - Use RFP's requirement ID if available
+
+    [m/p/t][n]_status:
+      - Compliance status for individual requirement
+      - Must be: COMPLIANT, PARTIAL, NON_COMPLIANT, ROADMAP, NOT_APPLICABLE
+
+    [m/p/t][n]_evidence:
+      - Documentation or proof of compliance
+      - Include dates for certifications: "Audit report 2024-09-15"
+
+    [m/p/t][n]_gap:
+      - Description of gap for PARTIAL or NON_COMPLIANT
+      - Include remediation plan or timeline if available
+
+    overall_compliance:
+      - Summary assessment of overall RFP fit
+      - Format: "Fully compliant", "Mostly compliant, 1 partial", "3 gaps identified"
+
+    document_type (required):
+      - Always set to "rfp_compliance_matrix"
+
+    ===============================================================================
+    EXTRACTION GUIDELINES
+    ===============================================================================
+
+    1. Requirement Classification:
+       - Identify mandatory vs preferred based on language
+       - Look for: "must", "shall", "required" (mandatory)
+       - Look for: "should", "preferred", "desired" (preferred)
+       - Technical requirements often in separate sections
+
+    2. Compliance Assessment:
+       - Only mark COMPLIANT with clear evidence
+       - Use PARTIAL when workarounds exist
+       - Be honest about NON_COMPLIANT items
+       - Include timeline for ROADMAP items
+
+    3. Evidence Documentation:
+       - Reference specific certifications with dates
+       - Include audit report or attestation references
+       - Note where evidence can be provided
+
+    4. Gap Analysis:
+       - Clearly describe what is missing
+       - Include workaround if available
+       - Note development timeline if on roadmap
+
+    5. Priority Flagging:
+       - Mandatory requirements are deal-breakers
+       - Highlight any mandatory gaps prominently
+       - Note competitive differentiators in preferred
+
+    ===============================================================================
+    VALIDATION GUIDELINES
+    ===============================================================================
+
+    1. Requirement Counting: Counts should match listed requirements
+    2. Status Validity: Status must be one of defined values
+    3. Evidence for Compliant: COMPLIANT items should have evidence
+    4. Gap for Non-Compliant: PARTIAL/NON_COMPLIANT should explain gap
+    5. Date Formats: Dates should be consistent and valid
+    6. Overall Assessment: Should accurately reflect individual statuses
+    7. Completeness: All identified requirements should have status
+  examples_path: ./examples
+  tools:
+  - name: langextract_tool
+    description: Extract RFP requirements and map to product capabilities
+    module: extractors.langextract_tool:extract_with_langextract
+    examples:
+    - input: |
+        RFP REQUIREMENTS DOCUMENT
+        
+        RFP ID: RFP-2025-001
+        Issuer: State Department of Education
+        Due Date: February 28, 2025
+        
+        MANDATORY REQUIREMENTS:
+        M1. SOC 2 Type II certification - REQUIRED
+        M2. FERPA compliance - REQUIRED
+        M3. Data residency in US - REQUIRED
+        M4. 99.9% uptime SLA - REQUIRED
+        M5. SSO/SAML integration - REQUIRED
+        
+        PREFERRED REQUIREMENTS:
+        P1. Mobile application (iOS/Android)
+        P2. Offline mode capability
+        P3. Real-time collaboration features
+        P4. Custom reporting builder
+        
+        TECHNICAL REQUIREMENTS:
+        T1. REST API with documentation
+        T2. Bulk data import/export (CSV, JSON)
+        T3. Webhook notifications
+        T4. Role-based access control (min 5 roles)
+      output:
+        rfp_id: "RFP-2025-001"
+        issuer: "State Department of Education"
+        due_date: "February 28, 2025"
+        mandatory_count: "5"
+        mandatory_requirements: "SOC 2 Type II, FERPA, US data residency, 99.9% SLA, SSO/SAML"
+        preferred_count: "4"
+        preferred_requirements: "Mobile app, Offline mode, Collaboration, Custom reporting"
+        technical_count: "4"
+        technical_requirements: "REST API, Bulk import/export, Webhooks, RBAC (5 roles)"
+        document_type: "rfp_compliance_matrix"
+    - input: |
+        RFP RESPONSE TRACKER
+        
+        Requirement: M1 - SOC 2 Type II Certification
+        Status: COMPLIANT
+        Evidence: Audit report dated 2024-09-15
+        Notes: Annual recertification in progress
+        
+        Requirement: M2 - FERPA Compliance
+        Status: COMPLIANT
+        Evidence: FERPA attestation letter, DPA template
+        
+        Requirement: P1 - Mobile Application
+        Status: PARTIAL
+        Notes: iOS available, Android in development (Q2 2025)
+        Gap: Android version not yet released
+        
+        Requirement: T4 - Role-based Access Control
+        Status: COMPLIANT
+        Notes: Supports unlimited custom roles
+      output:
+        requirement_m1: "SOC 2 Type II"
+        m1_status: "COMPLIANT"
+        m1_evidence: "Audit report 2024-09-15"
+        requirement_m2: "FERPA"
+        m2_status: "COMPLIANT"
+        requirement_p1: "Mobile Application"
+        p1_status: "PARTIAL"
+        p1_gap: "Android in development Q2 2025"
+        requirement_t4: "RBAC"
+        t4_status: "COMPLIANT"
+        overall_compliance: "Mostly compliant, 1 partial"
+        document_type: "rfp_compliance_matrix"
+  capabilities:
+  - reporting
+  - risk_assessment
+  - pipeline_analysis
+  - document_processing
+  mcp:
+    enabled: true
+    servers:
+    - langchain_tools
+  model_args:
+    temperature: 0.1
+    max_steps: 5
+    _migrated_from: v0.3.0
+    _original_id: sales.rfp-compliance
+    _original_name: RFP Compliance Matrix
+    max_tokens: 2000
+  chunking:
+    enabled: true
+    strategy: advanced
+    max_char_buffer: 3000
+    extraction_passes: 3
+    max_workers: 20
+    overlap_chars: 200
+    min_chunk_size: 100
+  aggregation:
+    strategy: append
+    dedup_fields: []
+    sort_by: []
+  callbacks:
+    quota_enabled: true
+    cost_tracking: true
+    observability: true
+    webhooks: []
+  limits:
+    max_tools_per_run: 15
+    max_llm_calls_per_run: 20
+    max_tokens_per_run: 50000
+    timeout_seconds: 300
+  integration:
+    a2a_enabled: true
+    mcp_enabled: true
+    webhook_enabled: true
+  models:
+    llm:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Large language model for agent reasoning and text generation
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    ocr:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: OCR model for document text extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    embeddings:
+      provider: gemini
+      model: gemini-embedding-exp-04-17
+      description: Embedding model for vector search and similarity
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    graph_extraction:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: Graph extraction model for entity and relationship extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+    langextract:
+      provider: gemini
+      model: gemini-2.5-flash
+      description: LangExtract model for structured data extraction
+      cost_multiplier: 1.0
+      performance_tier: standard
+      fallback_enabled: false
+  model_configuration:
+    version: 1.6.0
+    updated_at: '2025-09-13T20:31:27.284681'
+    template_driven: true
+    service_specific: true
+    fallback_enabled: false
+    cost_optimization: true

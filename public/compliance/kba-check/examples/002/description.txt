@@ -1,0 +1,1 @@
+Failed identity verification (20% score) with multiple fraud red flags: geographic anomaly (VPN from Netherlands), rapid responses, second failed attempt within 24 hours. Demonstrates fraud escalation scenario requiring immediate investigation and in-person verification.

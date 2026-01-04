@@ -1,0 +1,332 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "document_type",
+    "source_document",
+    "extraction_date",
+    "clauses"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "clause_extraction",
+      "description": "Document type"
+    },
+    "source_document": {
+      "type": "string",
+      "description": "Source contract name/type"
+    },
+    "extraction_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Extraction date"
+    },
+    "total_clauses_found": {
+      "type": [
+        "string",
+        "integer"
+      ],
+      "description": "Number of clauses extracted"
+    },
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "clause_id",
+          "clause_type",
+          "exact_language"
+        ],
+        "properties": {
+          "clause_id": {
+            "type": "string",
+            "description": "Unique identifier"
+          },
+          "clause_type": {
+            "type": "string",
+            "description": "Standard clause type from taxonomy"
+          },
+          "clause_category": {
+            "type": "string",
+            "enum": [
+              "parties_definitions",
+              "term_termination",
+              "financial",
+              "performance_obligations",
+              "intellectual_property",
+              "confidentiality",
+              "data_privacy",
+              "liability_indemnity",
+              "compliance",
+              "dispute_resolution",
+              "restrictive_covenants",
+              "general_provisions"
+            ],
+            "description": "Clause category"
+          },
+          "section_reference": {
+            "type": "string",
+            "description": "Section number in contract"
+          },
+          "clause_title": {
+            "type": "string",
+            "description": "Title if present"
+          },
+          "exact_language": {
+            "type": "string",
+            "description": "Verbatim clause text"
+          },
+          "summary": {
+            "type": "string",
+            "description": "Plain language summary"
+          },
+          "key_terms": {
+            "type": "object",
+            "properties": {
+              "parties_affected": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Parties affected"
+              },
+              "trigger_events": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Trigger events"
+              },
+              "time_periods": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Time periods"
+              },
+              "monetary_values": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Monetary values"
+              },
+              "percentages": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Percentages"
+              }
+            },
+            "description": "Key terms"
+          },
+          "risk_assessment": {
+            "type": "object",
+            "properties": {
+              "risk_level": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ],
+                "description": "Risk level"
+              },
+              "risk_factors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Risk factors"
+              },
+              "one_sided": {
+                "type": "boolean",
+                "description": "One sided"
+              },
+              "market_standard": {
+                "type": "boolean",
+                "description": "Market standard"
+              },
+              "missing_protections": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Missing protections"
+              }
+            },
+            "description": "Risk assessment"
+          },
+          "negotiation_notes": {
+            "type": "string",
+            "description": "Suggestions for negotiation"
+          },
+          "related_clauses": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Other clauses this references"
+          }
+        }
+      },
+      "description": "Clauses"
+    },
+    "clause_summary": {
+      "type": "object",
+      "properties": {
+        "by_category": {
+          "type": "object",
+          "properties": {
+            "parties_definitions": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Parties definitions"
+            },
+            "term_termination": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Term termination"
+            },
+            "financial": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Financial"
+            },
+            "intellectual_property": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Intellectual property"
+            },
+            "confidentiality": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Confidentiality"
+            },
+            "liability_indemnity": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Liability indemnity"
+            },
+            "compliance": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Compliance"
+            },
+            "dispute_resolution": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Dispute resolution"
+            },
+            "general_provisions": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "General provisions"
+            }
+          },
+          "description": "By category"
+        },
+        "by_risk_level": {
+          "type": "object",
+          "properties": {
+            "high_risk": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "High risk"
+            },
+            "medium_risk": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Medium risk"
+            },
+            "low_risk": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Low risk"
+            }
+          },
+          "description": "By risk level"
+        }
+      },
+      "description": "Clause summary"
+    },
+    "missing_clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clause_type": {
+            "type": "string",
+            "description": "Expected clause not found"
+          },
+          "importance": {
+            "type": "string",
+            "enum": [
+              "Critical",
+              "Important",
+              "Optional"
+            ],
+            "description": "Importance"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommendation to add"
+          }
+        }
+      },
+      "description": "Missing clauses"
+    },
+    "non_standard_provisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clause_id": {
+            "type": "string",
+            "description": "Reference to clause"
+          },
+          "description": {
+            "type": "string",
+            "description": "Why this is non-standard"
+          },
+          "concern_level": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ],
+            "description": "Concern level"
+          }
+        }
+      },
+      "description": "Non standard provisions"
+    }
+  }
+}

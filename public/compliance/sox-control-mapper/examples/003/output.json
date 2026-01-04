@@ -1,0 +1,163 @@
+{
+  "process": null,
+  "control_id": null,
+  "control_description": null,
+  "control_owner": null,
+  "testing_frequency": null,
+  "control_type": null,
+  "risk_level": null,
+  "evidence": [],
+  "document_type": "control_framework_assessment",
+  "company": null,
+  "assessment_period": "FY 2024 (Q1-Q2 only)",
+  "total_controls": null,
+  "implemented_controls": null,
+  "missing_controls": null,
+  "control_deficiencies": null,
+  "overall_rating": null,
+  "key_deficiencies": [
+    {
+      "finding_id": "FINDING 1",
+      "control_id_legacy": "ACCESS-CTRL-7",
+      "control_id_proposed": "IT-AC-007",
+      "severity_auditor": "Material Weakness",
+      "severity_management": "Significant Deficiency",
+      "severity_status": "DISPUTED",
+      "description": "Admin access to production financial systems granted to 23 users without documented business justification",
+      "status": "ESCALATED TO AUDIT COMMITTEE"
+    },
+    {
+      "finding_id": "FINDING 2",
+      "control_id": "FIN-JE-???",
+      "severity": "Material Weakness",
+      "description": "Automated journal entries totaling $4.2M posted without management review or approval",
+      "financial_impact_range": {
+        "min": 2000000,
+        "max": 8000000
+      },
+      "entries_affected_range": {
+        "min": 200,
+        "max": 500
+      },
+      "restatement_risk": "UNDER ASSESSMENT"
+    },
+    {
+      "finding_id": "FINDING 3",
+      "control_id": "REV-REC-004",
+      "severity_options": ["Significant Deficiency", "Control Deficiency"],
+      "severity_status": "TBD",
+      "description": "Revenue cut-off testing identified $1.4M in transactions recorded in wrong period",
+      "financial_impact": 1400000,
+      "classification_pending": true
+    },
+    {
+      "finding_id": "FINDING 4",
+      "control_id": null,
+      "severity": "UNDER INVESTIGATION",
+      "description": null,
+      "status": "SEALED - Referred to legal and forensic accounting team"
+    },
+    {
+      "finding_id": "FINDING 5",
+      "control_id_options": ["ITG-CHG-002", "ITG-CHG-003"],
+      "merged_finding": true,
+      "severity_auditor": "Material Weakness (aggregated)",
+      "severity_management": "Multiple Control Deficiencies (individual)",
+      "severity_status": "DISPUTED",
+      "description": "Change management failures: 42 changes without approval, 17 post-facto approvals, 8 emergency changes exceeding limits, 3 changes by terminated employees"
+    }
+  ],
+  "remediation_timeline": null,
+  "extraction_warnings": [
+    "Document marked as DRAFT - findings not finalized",
+    "Company name withheld pending investigation",
+    "External auditor name redacted",
+    "Overall rating disputed between management (Needs Improvement) and auditor (Ineffective)",
+    "Assessment period incomplete (Q1-Q2 only of FY 2024)",
+    "Scope incomplete: 87 of 120 controls tested, 18 deferred, 15 removed",
+    "Subsidiary controls not mapped to parent framework",
+    "Control counts disputed: 62 or 67 operating effectively",
+    "Control ID for Finding 1 in dispute (legacy vs new)",
+    "Control ID for Finding 2 pending assignment",
+    "Finding 3 severity classification pending",
+    "Finding 4 sealed due to fraud investigation",
+    "Finding 5 may be single or multiple findings (merger unclear)",
+    "Multiple legacy control IDs not mapped to new framework",
+    "Financial impact quantification incomplete with wide ranges",
+    "Restatement risk under assessment",
+    "Document subject to attorney-client privilege"
+  ],
+  "assessment_metadata": {
+    "status": "PRELIMINARY DRAFT",
+    "confidentiality": "ATTORNEY-CLIENT PRIVILEGED",
+    "external_auditor_signoff": false,
+    "management_response_status": "DISPUTED",
+    "audit_committee_decision": "PENDING"
+  },
+  "scope_issues": {
+    "original_scope": 120,
+    "actually_tested": 87,
+    "deferred": 18,
+    "removed_from_scope": 15,
+    "inconclusive": 5,
+    "subsidiary_integration": "IN PROGRESS"
+  },
+  "disputed_classifications": [
+    {
+      "finding": "FINDING 1",
+      "management_position": "Significant Deficiency",
+      "auditor_position": "Material Weakness",
+      "resolution": "PENDING"
+    },
+    {
+      "finding": "FINDING 5",
+      "management_position": "Individual Control Deficiencies",
+      "auditor_position": "Aggregated Material Weakness",
+      "resolution": "PENDING"
+    },
+    {
+      "finding": "OVERALL RATING",
+      "management_position": "Needs Improvement",
+      "auditor_position": "Ineffective",
+      "resolution": "PENDING"
+    }
+  ],
+  "legacy_mapping_issues": {
+    "unmapped_controls": ["OLD-FIN-003", "OLD-FIN-004"],
+    "disputed_mappings": ["OLD-IT-001"],
+    "unclear_status": ["OLD-IT-003"],
+    "merged_controls": ["OLD-PAY-002"],
+    "audit_trail_status": "PARTIALLY BROKEN"
+  },
+  "financial_impact_assessment": {
+    "status": "INCOMPLETE",
+    "revenue_misstatement_range": {
+      "min": 1400000,
+      "max": 2800000
+    },
+    "journal_entry_error_range": {
+      "min": 2000000,
+      "max": 8000000
+    },
+    "investigation_impact": "UNKNOWN",
+    "aggregate_materiality": "CANNOT DETERMINE"
+  },
+  "remediation_timeline_estimates": {
+    "finding_1": "90 days",
+    "finding_2": "30 days + retroactive review TBD",
+    "finding_3": "60 days",
+    "finding_4": "UNKNOWN",
+    "finding_5": "120 days",
+    "best_case_total": "4-6 months",
+    "worst_case_total": "12+ months (if restatement required)"
+  },
+  "open_questions": [
+    "Final control count after subsidiary integration",
+    "Resolution of management/auditor disputes",
+    "Fraud investigation outcome (Finding 4)",
+    "Aggregation decision for IT change management",
+    "Historical test evidence mapping",
+    "Restatement necessity determination",
+    "Audit Committee final assessment"
+  ]
+}

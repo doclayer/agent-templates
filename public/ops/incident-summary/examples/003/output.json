@@ -1,0 +1,150 @@
+{
+  "incident_id": "INC-20250325-001",
+  "severity": "P1/Critical",
+  "severity_note": "Initially unknown, classified as critical due to widespread impact",
+  "title": "Multi-Service Degradation - AWS us-east-1 Regional Outage",
+  "start_time": "2025-03-25T07:15:22Z",
+  "end_time": "2025-03-25T08:15:00Z",
+  "duration": "59m 38s",
+  "affected_services": [
+    "Multiple internal services (unspecified)",
+    "Login system",
+    "Transaction processing",
+    "Monitoring infrastructure (Datadog, Grafana)"
+  ],
+  "root_cause": "External - AWS EC2 and related services degradation in us-east-1 region",
+  "root_cause_classification": "external_dependency",
+  "internal_root_cause": null,
+  "internal_root_cause_note": "Not applicable - failure originated from cloud provider infrastructure",
+  "impact": {
+    "users_affected": "Unknown - monitoring impaired during incident",
+    "revenue_loss": "Unknown - transaction failures reported",
+    "description": "Widespread customer impact: login issues, slow page loads, failed transactions, 504 errors. 50+ support tickets in first 10 minutes.",
+    "error_types": [
+      "504 Gateway Timeout",
+      "Login failures",
+      "Transaction failures",
+      "Page load degradation"
+    ]
+  },
+  "timeline": [
+    {
+      "time": "2025-03-25T07:15:22Z",
+      "event": "Alert triggered - Multiple services degraded, severity unknown",
+      "actor": "pagerduty-bot",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T07:18:33Z",
+      "event": "Monitoring infrastructure (Datadog, Grafana) inaccessible or degraded",
+      "actor": "on-call-engineer",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T07:25:30Z",
+      "event": "High customer impact confirmed - 50+ tickets in 10 minutes",
+      "actor": "support-team",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T07:38:00Z",
+      "event": "AWS us-east-1 degradation identified as probable cause",
+      "actor": "on-call-engineer",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T07:40:00Z",
+      "event": "AWS status page confirmation of EC2 issues in us-east-1",
+      "actor": "team-lead",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T07:45:00Z",
+      "event": "Decision made to failover to us-west-2",
+      "actor": "team-lead",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T08:05:00Z",
+      "event": "DR failover to us-west-2 completed",
+      "actor": "team-lead",
+      "confidence": "high"
+    },
+    {
+      "time": "2025-03-25T08:15:00Z",
+      "event": "Services normalized, incident resolved",
+      "actor": "pagerduty-bot",
+      "confidence": "high"
+    }
+  ],
+  "participants": [
+    {
+      "name": "on-call-engineer",
+      "role": "Initial Responder"
+    },
+    {
+      "name": "team-lead",
+      "role": "Incident Commander"
+    },
+    {
+      "name": "support-team",
+      "role": "Customer Impact Reporter"
+    },
+    {
+      "name": "pagerduty-bot",
+      "role": "Alerting System"
+    }
+  ],
+  "actions_taken": [
+    "Investigated internal services (inconclusive due to monitoring issues)",
+    "Checked network and database connections (appeared normal)",
+    "Identified AWS us-east-1 degradation via provider status page",
+    "Activated disaster recovery failover to us-west-2",
+    "Monitored service recovery"
+  ],
+  "resolution": "Activated DR failover to us-west-2 region, bypassing degraded us-east-1 infrastructure",
+  "challenges_during_incident": [
+    "Monitoring tools (Datadog, Grafana) were also affected, limiting visibility",
+    "Initially unable to identify specific failing service",
+    "External dependency not immediately recognized as cause",
+    "Investigation delayed by impaired observability"
+  ],
+  "data_gaps": [
+    "Exact number of affected users unknown",
+    "Revenue impact not quantified",
+    "Specific internal services affected not enumerated",
+    "Time when AWS issue actually began not determined"
+  ],
+  "follow_up_items": [
+    {
+      "item": "Schedule formal post-incident review",
+      "priority": "high",
+      "owner": "team-lead",
+      "status": "not_scheduled"
+    },
+    {
+      "item": "Review multi-region failover automation and reduce 20-minute manual process",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "item": "Ensure monitoring infrastructure has redundancy across regions",
+      "priority": "high",
+      "owner": "TBD"
+    },
+    {
+      "item": "Add AWS status page integration to alerting for faster external issue detection",
+      "priority": "medium",
+      "owner": "TBD"
+    },
+    {
+      "item": "Create runbook for cloud provider outage scenarios",
+      "priority": "medium",
+      "owner": "TBD"
+    }
+  ],
+  "detection_time": "23 minutes (from first alert to identifying AWS as cause)",
+  "time_to_resolution": "59m 38s",
+  "document_type": "incident_report",
+  "extraction_notes": "Limited information due to impaired monitoring during incident. Some impact metrics could not be determined."
+}

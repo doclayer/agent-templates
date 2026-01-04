@@ -1,0 +1,88 @@
+VAT RETURN CONFIRMATION
+
+HM Revenue & Customs
+Making Tax Digital
+
+Business Details:
+Business Name: TECHBRIDGE SOLUTIONS LTD
+VAT Registration Number: GB 987 6543 21
+Address: Unit 5, Innovation Park
+         Manchester M1 2AB
+         United Kingdom
+
+Return Period: 1 October 2024 to 31 December 2024
+Period Key: 24A4
+
+Submission Details:
+Submission Date: 31 January 2025
+Submission ID: HMRC-VAT-2025-789456123
+Received by HMRC: 31 January 2025 at 14:32:05
+MTD Compliant: Yes
+
+Accounting Basis: Accrual
+VAT Scheme: Standard
+
+================================================================================
+                           VAT RETURN BOXES
+================================================================================
+
+Box 1 - VAT due on sales and other outputs:              GBP 52,450.00
+
+Box 2 - VAT due on acquisitions from other
+        EC Member States:                                 GBP 1,250.00
+
+Box 3 - Total VAT due (Box 1 + Box 2):                   GBP 53,700.00
+
+Box 4 - VAT reclaimed on purchases and
+        other inputs (including acquisitions
+        from the EC):                                     GBP 18,650.00
+
+Box 5 - Net VAT to pay to HMRC or reclaim
+        (Box 3 - Box 4):                                  GBP 35,050.00
+
+================================================================================
+
+Box 6 - Total value of sales and all other
+        outputs excluding any VAT:                        GBP 262,250.00
+
+Box 7 - Total value of purchases and all other
+        inputs excluding any VAT:                         GBP 93,250.00
+
+Box 8 - Total value of all supplies of goods
+        and related costs, excluding any VAT,
+        to EC Member States:                              GBP 28,500.00
+
+Box 9 - Total value of all acquisitions of goods
+        and related costs, excluding any VAT,
+        from EC Member States:                            GBP 6,250.00
+
+================================================================================
+
+PAYMENT INFORMATION:
+
+Amount Due to HMRC:          GBP 35,050.00
+Payment Due Date:            7 March 2025
+Payment Status:              Unpaid
+Payment Method:              Direct Debit scheduled
+
+Direct Debit Reference: DD/987654321/VAT
+
+================================================================================
+
+EC SALES LIST:
+An EC Sales List (ESL) is required for this period due to supplies
+exceeding the threshold.
+
+Intrastat Declaration:
+Not required (below threshold).
+
+================================================================================
+
+This return has been submitted digitally in compliance with the Making Tax
+Digital for VAT requirements under the VAT Regulations 2018.
+
+If you believe there is an error in this return, you may be able to make
+adjustments on your next return if the net error is GBP 10,000 or less and
+less than 1% of your Box 6 figure.
+
+For queries contact HMRC VAT helpline: 0300 200 3700

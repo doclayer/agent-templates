@@ -1,0 +1,128 @@
+{
+  "document_type": "loan_agreement",
+  "loan_type": "promissory_note",
+  "effective_date": "2025-02-10",
+
+  "parties": {
+    "lender": {
+      "name": "Maria Santos",
+      "type": "individual",
+      "address": "1875 Pacific Heights Drive, San Francisco, CA 94115"
+    },
+    "borrower": {
+      "name": "Coastal Ventures LLC",
+      "type": "llc",
+      "address": "4200 Ocean Boulevard, Suite 350, San Francisco, CA 94121"
+    },
+    "guarantors": [
+      {
+        "name": "Kevin Park",
+        "guarantee_type": "Limited"
+      }
+    ]
+  },
+
+  "facility": {
+    "commitment_amount": "$250,000.00",
+    "term_loan_amount": "$250,000.00",
+    "revolver_amount": null,
+    "currency": "USD",
+    "purpose": "Business expansion and working capital, inventory purchases, equipment acquisition"
+  },
+
+  "interest": {
+    "rate_type": "Fixed",
+    "base_rate": null,
+    "margin": null,
+    "all_in_rate": "7.00%",
+    "default_rate": "12.00%",
+    "payment_frequency": "Monthly",
+    "day_count": "Actual/365"
+  },
+
+  "fees": {
+    "commitment_fee": null,
+    "origination_fee": null,
+    "exit_fee": null,
+    "other_fees": [
+      "Late payment fee: 5% of overdue amount, minimum $50.00"
+    ]
+  },
+
+  "repayment": {
+    "maturity_date": "2029-02-10",
+    "amortization": "48 equal monthly installments of $5,984.08",
+    "principal_payments": "Monthly, starting March 10, 2025, due on 10th of each month",
+    "bullet_payment": null,
+    "prepayment": {
+      "permitted": true,
+      "penalty": "None - no prepayment penalty",
+      "notice_days": 0
+    }
+  },
+
+  "security": {
+    "secured": false,
+    "collateral": [],
+    "security_documents": [],
+    "priority": null
+  },
+
+  "covenants": {
+    "affirmative_covenants": [
+      "Provide annual financial statements within 90 days of fiscal year end",
+      "Maintain business operations in good standing",
+      "Pay all taxes and governmental charges when due",
+      "Maintain adequate insurance on business assets",
+      "Notify Lender of material adverse change"
+    ],
+    "negative_covenants": [
+      "No additional indebtedness exceeding $50,000 without consent",
+      "No sale of substantially all assets",
+      "No merger or acquisition without consent",
+      "No distributions impairing ability to make payments"
+    ],
+    "financial_covenants": []
+  },
+
+  "events_of_default": {
+    "payment_default": "Failure to make any payment within 15 days of due date",
+    "covenant_default": "Breach uncured for 30 days after written notice",
+    "cross_default": true,
+    "material_adverse_change": true,
+    "bankruptcy": true,
+    "cure_periods": "Payment: 15 days; Covenant: 30 days"
+  },
+
+  "remedies": {
+    "acceleration": "Upon Event of Default, all amounts immediately due and payable",
+    "foreclosure": null,
+    "setoff": null
+  },
+
+  "representations_warranties": {
+    "borrower_reps": [
+      "Duly organized and in good standing",
+      "Execution duly authorized",
+      "No conflicts with laws, agreements, or organizational documents",
+      "Solvent with financial ability to repay",
+      "No pending or threatened material litigation",
+      "All information provided is true and accurate"
+    ],
+    "bring_down": null
+  },
+
+  "conditions_precedent": {
+    "closing_conditions": [],
+    "draw_conditions": []
+  },
+
+  "governing_law": "State of California",
+
+  "signatures": {
+    "lender_signed": true,
+    "borrower_signed": true,
+    "guarantor_signed": true,
+    "date_signed": "2025-02-10"
+  }
+}

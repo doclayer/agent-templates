@@ -1,0 +1,21 @@
+ONE-WAY NON-DISCLOSURE AGREEMENT
+
+This One-Way Non-Disclosure Agreement is made effective as of March 15, 2025, by and between:
+
+Global Tech Solutions Ltd., a company incorporated in England and Wales with registered office at 789 Innovation Drive, London EC1A 1BB ("Discloser"),
+
+and
+
+Startup Innovations Inc., a Delaware corporation with principal place of business at 321 Startup Street, New York, NY 10001 ("Recipient").
+
+The Discloser wishes to disclose certain confidential information to the Recipient for the purpose of evaluating potential business opportunities.
+
+1. Definition of Confidential Information: "Confidential Information" means all information disclosed by Discloser to Recipient, whether orally or in writing, that is designated as confidential or that reasonably should be understood to be confidential given the nature of the information and the circumstances of disclosure, including but not limited to business plans, financial projections, customer data, and proprietary technology.
+
+2. Recipient's Obligations: Recipient agrees not to disclose Confidential Information to any third party without prior written consent and to use Confidential Information solely for the purpose stated above.
+
+3. Duration: The obligations under this Agreement shall continue for three (3) years from the date of disclosure.
+
+4. Governing Law: This Agreement shall be governed by the laws of England and Wales.
+
+5. Return/Destruction: Upon request, Recipient shall promptly return or destroy all Confidential Information.

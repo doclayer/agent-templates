@@ -1,0 +1,113 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of May 1, 2025 by and between:
+
+DATACLOUD SOLUTIONS INC. ("Provider")
+500 Market Street, Suite 2000, San Francisco, CA 94105
+
+and
+
+NORTHERN BANK CORPORATION ("Client")
+200 Park Avenue, New York, NY 10166
+
+1. SERVICES
+
+Provider agrees to provide cloud infrastructure and managed IT services as described in individual Statements of Work.
+
+2. TERM
+
+This Agreement shall commence on the Effective Date and continue for three (3) years, automatically renewing for successive one-year periods unless either party provides 90 days' written notice of non-renewal.
+
+3. FEES
+
+Client shall pay the fees set forth in each Statement of Work. Payment is due within 45 days of invoice.
+
+4. LIMITATION OF LIABILITY
+
+4.1 Liability Cap. PROVIDER'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT SHALL NOT EXCEED THE GREATER OF (A) THE FEES PAID BY CLIENT IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR (B) $500,000.
+
+4.2 Exclusion of Consequential Damages. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, LOSS OF DATA, BUSINESS INTERRUPTION, OR LOSS OF BUSINESS OPPORTUNITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+4.3 Exceptions. The limitations in Sections 4.1 and 4.2 shall NOT apply to:
+- Provider's indemnification obligations under Section 7
+- Breaches of confidentiality under Section 8
+- Provider's gross negligence or willful misconduct
+- Breaches of data security obligations under Section 9
+
+5. TERMINATION
+
+5.1 Termination for Convenience. Either party may terminate this Agreement for convenience upon ninety (90) days' prior written notice.
+
+5.2 Termination for Cause. Either party may terminate immediately upon written notice if the other party:
+(a) Commits a material breach that remains uncured for thirty (30) days after written notice; or
+(b) Becomes insolvent, files for bankruptcy, or makes an assignment for the benefit of creditors.
+
+5.3 Effect of Termination. Upon termination:
+(a) Client shall pay for all Services rendered through the termination date
+(b) Provider shall return or destroy Client's confidential information
+(c) Sections 4, 7, 8, and 10 shall survive termination
+
+6. SERVICE LEVELS
+
+Provider shall use commercially reasonable efforts to achieve the service levels set forth in Exhibit A. Service credits are Client's sole remedy for failure to meet service levels.
+
+7. INDEMNIFICATION
+
+7.1 Provider Indemnification. Provider shall indemnify, defend, and hold harmless Client and its officers, directors, employees, and agents from and against any and all third-party claims, damages, losses, and expenses (including reasonable attorneys' fees) arising from:
+(a) Provider's negligent acts or omissions in performing the Services;
+(b) Any claim that the Services infringe any patent, copyright, trademark, or trade secret of a third party;
+(c) Provider's breach of its data protection obligations;
+(d) Death or bodily injury caused by Provider's employees or agents.
+
+7.2 Client Indemnification. Client shall indemnify Provider against claims arising from Client's data, content, or Client's breach of this Agreement.
+
+7.3 Indemnification Procedure. The indemnifying party shall have sole control of the defense and settlement of any claim, provided the indemnified party receives prompt notice and provides reasonable cooperation.
+
+8. CONFIDENTIALITY
+
+8.1 Definition. "Confidential Information" means any non-public information disclosed by either party that is designated as confidential or should reasonably be understood to be confidential.
+
+8.2 Obligations. The receiving party shall: (a) use Confidential Information only for purposes of this Agreement; (b) not disclose to third parties without consent; and (c) protect with at least the same degree of care used for its own confidential information.
+
+8.3 Duration. Confidentiality obligations shall survive termination for five (5) years.
+
+9. DATA PROTECTION AND SECURITY
+
+9.1 Security Measures. Provider shall implement and maintain appropriate technical and organizational measures to protect Client data, including:
+- Encryption of data in transit and at rest
+- Access controls and authentication
+- Regular security assessments
+- Employee training
+
+9.2 Data Breach Notification. Provider shall notify Client of any suspected or confirmed security breach affecting Client data within twenty-four (24) hours of discovery.
+
+9.3 Compliance. Provider shall comply with all applicable data protection laws, including GDPR and CCPA as applicable.
+
+10. FORCE MAJEURE
+
+Neither party shall be liable for failure to perform due to causes beyond its reasonable control, including acts of God, war, terrorism, natural disasters, pandemics, or government actions. Force majeure shall not excuse payment obligations. If a force majeure event continues for more than ninety (90) days, either party may terminate affected Statements of Work.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of New York, without regard to conflicts of law principles. Any disputes shall be resolved in the state or federal courts located in New York County.
+
+12. INSURANCE
+
+Provider shall maintain:
+- Commercial General Liability: $2,000,000 per occurrence
+- Professional Liability: $5,000,000 per claim
+- Cyber Liability: $10,000,000 per occurrence
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+DATACLOUD SOLUTIONS INC.
+
+By: ___________________________
+Name: Sarah Kim
+Title: CEO
+
+NORTHERN BANK CORPORATION
+
+By: ___________________________
+Name: Michael O'Brien
+Title: CTO

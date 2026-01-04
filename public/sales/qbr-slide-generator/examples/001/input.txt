@@ -1,0 +1,25 @@
+QUARTERLY BUSINESS REVIEW DATA
+
+Customer: Global Manufacturing Inc
+Period: Q4 2024
+CSM: Emily Chen
+
+Product Usage:
+- Active Users: 450 (up 15% QoQ)
+- API Calls: 2.3M/month (up 22% QoQ)
+- Storage Used: 1.2TB of 2TB (60%)
+- Features Adopted: 9/12 core features
+
+Support Summary:
+- Tickets Opened: 23
+- Avg Resolution Time: 4.2 hours
+- CSAT Score: 4.6/5.0
+- P1 Incidents: 0
+
+Business Outcomes:
+- Time Saved: 120 hours/month
+- Process Automation: 85% of workflows
+- ROI: 340%
+
+Renewal: June 2025, $180K ARR
+Expansion Opportunity: +50 seats ($30K)

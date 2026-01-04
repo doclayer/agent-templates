@@ -1,0 +1,196 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NDA Compliance Check",
+  "description": "NDA Compliance Check: Check if NDA meets internal playbook requirements.",
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "description": "Document type"
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parties"
+    },
+    "party_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Party types"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Effective date"
+    },
+    "confidential_info": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Confidential info"
+    },
+    "marking_requirement": {
+      "type": "boolean",
+      "description": "Marking requirement"
+    },
+    "marking_details": {
+      "type": "string",
+      "description": "Marking details"
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Exclusions"
+    },
+    "permitted_disclosures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Permitted disclosures"
+    },
+    "term": {
+      "type": "string",
+      "description": "Term"
+    },
+    "survival_period": {
+      "type": "string",
+      "description": "Survival period"
+    },
+    "return_obligation": {
+      "type": "string",
+      "description": "Return obligation"
+    },
+    "non_compete_provision": {
+      "type": "object",
+      "properties": {
+        "present": {
+          "type": "boolean",
+          "description": "Present"
+        },
+        "duration": {
+          "type": "string",
+          "description": "Duration"
+        },
+        "scope": {
+          "type": "string",
+          "description": "Scope"
+        }
+      },
+      "description": "Non compete provision"
+    },
+    "anti_assignment": {
+      "type": "boolean",
+      "description": "Anti assignment"
+    },
+    "remedies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Remedies"
+    },
+    "governing_law": {
+      "type": "string",
+      "description": "Governing law"
+    },
+    "dispute_resolution": {
+      "type": "string",
+      "description": "Dispute resolution"
+    },
+    "compliance_status": {
+      "type": "object",
+      "properties": {
+        "overall": {
+          "type": "string",
+          "description": "Overall"
+        },
+        "term_compliant": {
+          "type": "boolean",
+          "description": "Term compliant"
+        },
+        "survival_compliant": {
+          "type": "boolean",
+          "description": "Survival compliant"
+        },
+        "exclusions_compliant": {
+          "type": "boolean",
+          "description": "Exclusions compliant"
+        },
+        "return_obligation_compliant": {
+          "type": "boolean",
+          "description": "Return obligation compliant"
+        },
+        "remedies_compliant": {
+          "type": "boolean",
+          "description": "Remedies compliant"
+        },
+        "definition_compliant": {
+          "type": "boolean",
+          "description": "Definition compliant"
+        }
+      },
+      "description": "Compliance status"
+    },
+    "risk_assessment": {
+      "type": "string",
+      "description": "Risk assessment"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Category"
+          },
+          "severity": {
+            "type": "string",
+            "description": "Severity"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description"
+          },
+          "clause_reference": {
+            "type": "string",
+            "description": "Clause reference"
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Recommendation"
+          }
+        }
+      },
+      "description": "Findings"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Recommendations"
+    },
+    "penalties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Penalties"
+    }
+  },
+  "required": [
+    "confidential_info",
+    "document_type",
+    "parties",
+    "term"
+  ]
+}

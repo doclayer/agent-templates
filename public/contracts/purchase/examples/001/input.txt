@@ -1,0 +1,212 @@
+ASSET PURCHASE AGREEMENT
+
+This Asset Purchase Agreement ("Agreement") is entered into as of January 15, 2025 (the "Effective Date"), by and between:
+
+SELLER:
+TechStart Innovations LLC, a Delaware limited liability company, with principal offices at 1200 Technology Park Drive, Suite 400, San Jose, California 95110 ("Seller"),
+
+and
+
+BUYER:
+Enterprise Solutions Corp., a Delaware corporation, with principal offices at 8500 Corporate Boulevard, Building C, Boston, Massachusetts 02101 ("Buyer").
+
+RECITALS
+
+WHEREAS, Seller is engaged in the business of developing and selling enterprise software solutions for customer relationship management (the "Business"); and
+
+WHEREAS, Buyer desires to purchase, and Seller desires to sell, substantially all of the assets used in the Business, subject to the terms and conditions of this Agreement;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements herein contained, and for other good and valuable consideration, the parties agree as follows:
+
+ARTICLE 1 - PURCHASE AND SALE OF ASSETS
+
+1.1 Purchased Assets. Subject to the terms and conditions of this Agreement, at the Closing, Seller shall sell, convey, transfer, assign, and deliver to Buyer, and Buyer shall purchase and acquire from Seller, free and clear of all liens (other than Permitted Liens), all of Seller's right, title, and interest in and to the following assets (collectively, the "Purchased Assets"):
+
+(a) All intellectual property rights, including software code, patents (including Patent No. US 10,123,456 "Customer Analytics System"), trademarks (including "TechStart CRM"), trade secrets, and copyrights;
+(b) All customer contracts and related customer data, including the customer list of approximately 850 active enterprise accounts;
+(c) All equipment, computers, servers, and other tangible personal property;
+(d) All inventory, including software licenses and support credits;
+(e) All accounts receivable outstanding as of the Closing Date;
+(f) All permits, licenses, and governmental authorizations;
+(g) All goodwill associated with the Business.
+
+1.2 Excluded Assets. Notwithstanding Section 1.1, the following assets are excluded from the Purchased Assets and shall be retained by Seller (collectively, the "Excluded Assets"):
+
+(a) Cash and cash equivalents;
+(b) Tax refunds and credits;
+(c) The corporate name "TechStart Innovations LLC" and related organizational documents;
+(d) Employee benefit plans and related assets;
+(e) Insurance policies and related claims.
+
+ARTICLE 2 - ASSUMED LIABILITIES
+
+2.1 Assumed Liabilities. At the Closing, Buyer shall assume and agree to pay, perform, and discharge when due the following liabilities (the "Assumed Liabilities"):
+
+(a) All obligations under customer contracts assumed by Buyer arising after the Closing Date;
+(b) Trade payables and accrued expenses arising in the ordinary course of business up to $500,000;
+(c) Obligations under assumed equipment leases.
+
+2.2 Excluded Liabilities. Buyer shall not assume, and Seller shall retain and remain responsible for, the following (the "Excluded Liabilities"):
+
+(a) Any liabilities arising from events occurring prior to the Closing Date;
+(b) All indebtedness for borrowed money;
+(c) Liabilities relating to any excluded assets;
+(d) Employment liabilities, including severance obligations;
+(e) Environmental liabilities;
+(f) Any product liability claims arising from pre-Closing sales.
+
+ARTICLE 3 - PURCHASE PRICE
+
+3.1 Purchase Price. The aggregate purchase price for the Purchased Assets shall be Forty-Five Million Dollars ($45,000,000) (the "Purchase Price"), allocated as follows:
+
+(a) Intellectual Property: $25,000,000
+(b) Customer Contracts and Goodwill: $12,000,000
+(c) Equipment and Inventory: $5,000,000
+(d) Accounts Receivable: $3,000,000
+
+3.2 Earnout. In addition to the Purchase Price, Buyer shall pay to Seller an earnout payment (the "Earnout Payment") calculated as follows:
+
+(a) Structure: 15% of Net Revenue from the Business exceeding $20,000,000 in each of the first two (2) years following Closing;
+(b) Maximum Amount: The maximum aggregate Earnout Payment shall not exceed $8,000,000;
+(c) Payment: Earnout Payments shall be made within sixty (60) days after the end of each earnout year.
+
+3.3 Working Capital Adjustment.
+
+(a) Target Working Capital: $2,500,000
+(b) Mechanism: Within ninety (90) days after Closing, Buyer shall prepare a statement of Net Working Capital as of the Closing Date. If Net Working Capital exceeds the Target by more than $100,000, Buyer shall pay Seller the excess. If Net Working Capital is less than the Target by more than $100,000, Seller shall pay Buyer the deficiency.
+
+ARTICLE 4 - PAYMENT TERMS
+
+4.1 Payment at Closing. At Closing, Buyer shall pay Seller:
+
+(a) Cash Payment: $38,000,000 by wire transfer of immediately available funds;
+(b) Less Escrow Deposit: $4,500,000 to be deposited with Escrow Agent (as defined below).
+
+4.2 Seller Financing. Seller agrees to finance $2,500,000 of the Purchase Price on the following terms:
+
+(a) Principal Amount: $2,500,000 (the "Seller Note");
+(b) Interest Rate: 6.5% per annum, compounded annually;
+(c) Term: Three (3) years from the Closing Date;
+(d) Payments: Equal quarterly principal and interest payments;
+(e) Prepayment: Buyer may prepay without penalty after the first year.
+
+4.3 Escrow.
+
+(a) Escrow Amount: $4,500,000 (10% of the Purchase Price);
+(b) Escrow Agent: First National Trust Company;
+(c) Escrow Term: Eighteen (18) months from Closing;
+(d) Release Conditions: The Escrow Amount shall be released to Seller eighteen (18) months after Closing, less any amounts subject to pending indemnification claims or resolved claims against Seller.
+
+ARTICLE 5 - CLOSING
+
+5.1 Closing Date. The closing of the transactions contemplated by this Agreement (the "Closing") shall take place at 10:00 a.m. Eastern Time on March 1, 2025 (the "Closing Date"), at the offices of Buyer's counsel, or at such other time, date, or place as mutually agreed by the parties.
+
+5.2 Conditions to Buyer's Obligations. The obligation of Buyer to consummate the Closing is subject to the satisfaction (or waiver by Buyer) of the following conditions:
+
+(a) Representations and warranties of Seller shall be true and correct in all material respects;
+(b) Seller shall have performed all covenants required to be performed prior to Closing;
+(c) No Material Adverse Effect shall have occurred;
+(d) Receipt of all required third-party consents, including consents from customers representing at least 80% of annual recurring revenue;
+(e) Receipt of any required governmental approvals;
+(f) Completion of satisfactory due diligence.
+
+5.3 Conditions to Seller's Obligations. The obligation of Seller to consummate the Closing is subject to the satisfaction (or waiver by Seller) of the following conditions:
+
+(a) Representations and warranties of Buyer shall be true and correct in all material respects;
+(b) Buyer shall have performed all covenants required to be performed prior to Closing;
+(c) Buyer shall have delivered the Closing payment and executed all required documents.
+
+5.4 Termination Rights. If the Closing has not occurred by April 30, 2025 (the "Outside Date"), either party may terminate this Agreement by written notice; provided that such terminating party is not in material breach of this Agreement.
+
+ARTICLE 6 - REPRESENTATIONS AND WARRANTIES
+
+6.1 Seller's Representations and Warranties. Seller represents and warrants to Buyer as of the date hereof and as of the Closing Date as follows:
+
+(a) Organization and Authority: Seller is duly organized and validly existing;
+(b) Title to Assets: Seller has good and marketable title to all Purchased Assets;
+(c) Intellectual Property: All intellectual property is owned or validly licensed, with no known infringement claims;
+(d) Contracts: All material contracts are valid and in full force and effect;
+(e) Financial Statements: The financial statements fairly present Seller's financial condition;
+(f) No Litigation: There is no pending or threatened litigation affecting the Business;
+(g) Compliance with Laws: The Business has been conducted in compliance with all applicable laws;
+(h) Taxes: All taxes have been properly filed and paid;
+(i) Employees: All employee matters comply with applicable laws.
+
+6.2 Buyer's Representations and Warranties. Buyer represents and warrants to Seller:
+
+(a) Organization and Authority: Buyer is duly organized and validly existing;
+(b) Financial Capability: Buyer has sufficient funds to consummate the transaction;
+(c) No Conflicts: The transaction does not violate any law or agreement.
+
+6.3 Survival Period. The representations and warranties shall survive for a period of eighteen (18) months following the Closing Date, except for Fundamental Representations (organization, authority, title to assets) which shall survive for three (3) years.
+
+6.4 Disclosure Schedules. Seller has delivered to Buyer disclosure schedules setting forth exceptions to the representations and warranties.
+
+ARTICLE 7 - COVENANTS
+
+7.1 Pre-Closing Covenants. From the date hereof until Closing, Seller shall:
+
+(a) Conduct the Business in the ordinary course;
+(b) Maintain the Purchased Assets in good condition;
+(c) Provide Buyer reasonable access to the Business and records;
+(d) Use commercially reasonable efforts to preserve relationships with customers and employees;
+(e) Not dispose of any material assets outside the ordinary course.
+
+7.2 Post-Closing Covenants. Following the Closing:
+
+(a) Seller shall provide reasonable transition assistance for up to six (6) months;
+(b) Seller shall not disparage Buyer or the Business;
+(c) Buyer shall honor employee agreements assumed at Closing.
+
+7.3 Non-Compete Covenant.
+
+(a) Scope: Seller and its principals agree not to engage in any business competitive with the Business in North America;
+(b) Duration: Three (3) years from the Closing Date;
+(c) Exceptions: The restriction does not apply to passive investments of less than 5% in public companies.
+
+ARTICLE 8 - INDEMNIFICATION
+
+8.1 Seller's Indemnification. Seller shall indemnify and hold harmless Buyer from any losses arising from:
+
+(a) Breach of any representation or warranty by Seller;
+(b) Breach of any covenant by Seller;
+(c) Excluded Liabilities;
+(d) Pre-Closing taxes.
+
+8.2 Buyer's Indemnification. Buyer shall indemnify and hold harmless Seller from any losses arising from:
+
+(a) Breach of any representation or warranty by Buyer;
+(b) Breach of any covenant by Buyer;
+(c) Assumed Liabilities.
+
+8.3 Basket. Seller shall not be liable for indemnification until aggregate losses exceed $450,000 (the "Basket"), at which point Seller shall be liable for all losses from the first dollar.
+
+8.4 Cap. Seller's maximum aggregate liability for indemnification claims (other than fraud) shall not exceed $9,000,000 (20% of the Purchase Price).
+
+8.5 Survival for Indemnification. The indemnification obligations shall survive for eighteen (18) months following the Closing Date, except for Fundamental Representations which survive for three (3) years, and tax indemnification which survives until the expiration of applicable statutes of limitation.
+
+ARTICLE 9 - MISCELLANEOUS
+
+9.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflicts of law principles.
+
+9.2 Dispute Resolution. Any dispute shall be resolved through binding arbitration in Wilmington, Delaware, under the rules of the American Arbitration Association.
+
+9.3 Entire Agreement. This Agreement constitutes the entire agreement between the parties regarding the subject matter hereof.
+
+9.4 Amendments. This Agreement may only be amended by written instrument signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+TECHSTART INNOVATIONS LLC
+
+By: _________________________
+Name: Michael Chen
+Title: Chief Executive Officer
+Date: January 15, 2025
+
+ENTERPRISE SOLUTIONS CORP.
+
+By: _________________________
+Name: Jennifer Williams
+Title: President
+Date: January 15, 2025

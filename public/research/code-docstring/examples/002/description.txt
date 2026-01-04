@@ -1,0 +1,1 @@
+Example demonstrating extraction of code documentation from complex functions with decorators, type hints, and exception handling documentation. Shows generation of structured docstring metadata from existing code comments.
